@@ -1,4 +1,4 @@
-# 每 3 小时拉一次 poe.ninja(PoE2)价格快照,有变化就提交到 data/prices/。
+# 每 3 小时拉一次 poe.ninja(PoE2)价格快照,并补齐官方 Currency Exchange 每小时摘要(data/cx/),有变化就提交。
 # 只用公开数据,不需要任何凭据。也可以在 Actions 页面手动触发。
 name: collect-prices
 
@@ -28,6 +28,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: 存档官方 Currency Exchange 每小时成交摘要
+        run: python -m poe2radar.cxarchive
       - name: 采集价格快照
         run: |
           if [ -n "${{ github.event.inputs.league }}" ]; then
@@ -39,11 +41,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/prices
+          git add data/prices data/cx
           if git diff --cached --quiet; then
             echo "价格没有变化,不提交"
           else
-            git commit -m "data: 价格快照 $(date -u +%Y-%m-%dT%H:%MZ)"
+            git commit -m "data: 价格与 cx 快照 $(date -u +%Y-%m-%dT%H:%MZ)"
             git pull --rebase --autostash
             git push
           fi

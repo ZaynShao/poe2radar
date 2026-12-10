@@ -1,0 +1,22 @@
+#!/bin/bash
+# launchd 每天 10:05、16:05、22:05(本机时间)调用;Mac 睡眠错过时醒来补跑一次。
+# 流程:拉代码 → 模板抽样(匿名直连)→ 你的挂单 → 每日摘要 → 提交推送。日志在 state/logs/。
+set -uo pipefail
+REPO="$(cd "$(dirname "$0")/.." && pwd)"
+cd "$REPO" || exit 1
+mkdir -p state/logs
+exec >>"state/logs/daily-$(date +%Y%m%d-%H%M).log" 2>&1
+echo "== $(date '+%F %T') 开始 =="
+PY="$REPO/.venv/bin/python"
+git pull --rebase --autostash -q || echo "git pull 失败,继续用本地数据"
+"$PY" -m poe2radar.sample --league auto || echo "抽样中途停止(见上方原因)"
+"$PY" -m poe2radar.listings --league auto || echo "挂单追踪失败"
+"$PY" -m poe2radar.digest --league auto || echo "摘要生成失败"
+git add data/templates data/listings reports/digest
+if git diff --cached --quiet; then
+  echo "没有新数据"
+else
+  git commit -q -m "data: 模板抽样与每日摘要 $(date -u +%Y-%m-%dT%H:%MZ)"
+  git pull --rebase --autostash -q && git push -q || echo "git push 失败,下次再推"
+fi
+echo "== $(date '+%F %T') 结束 =="

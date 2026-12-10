@@ -1,0 +1,583 @@
+{
+ "div_ex": 1213,
+ "league": "Standard",
+ "min_list_div": 0.05,
+ "templates": {
+  "boots-ms-res": {
+   "gate": "trial",
+   "gate_reason": "地板价等于最小计价单位(模板太宽,需收窄)",
+   "note": "门槛装,开荒到第 1 周需求最强",
+   "steps": {
+    "base": {
+     "acct_top_share": 0.05,
+     "ask1": 0.0008244023083264633,
+     "ask3": 0.0008244023083264633,
+     "ask5": 0.0008244023083264633,
+     "confidence": "C",
+     "disp": 1.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Standard/H4sIAAAAAAAAA3VQS4rDMAy9i9ahlIGZRa9SilEcdTA4lpHkQAm--6jJJqWdlWU9v59XUENrCpcVuFriAhdQik1wzAR92HCHryvYo5KjWCYY4J6ykexAmnxdldrEp_0IqUQhVJrCzAvNVCxoJXoyF8yNnn5zcrOv796HjxLGhjlQ3tg-CWnyMCXSm8jPufdbvx1S7WnD4X4YIxr9sjxeSqPM3OQ0Mntd7y0oyV6f-Mq_xPO6q8b_xFmkVfOqR-ods27c3v8ARzu_xnMBAAA",
+     "fees": [
+      26845,
+      19333,
+      16151,
+      23704,
+      15855,
+      26761,
+      19606,
+      19331,
+      19721,
+      22082,
+      23536,
+      19270,
+      18338,
+      26227,
+      13934,
+      23879,
+      15980,
+      21759,
+      36630,
+      24068
+     ],
+     "filters": [
+      {
+       "min": 25,
+       "stat": "pseudo.pseudo_increased_movement_speed"
+      },
+      {
+       "min": 60,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      }
+     ],
+     "floor_ids": [
+      "423b6f4e18ec8a361322c26d2d0a3da8ffc1338b6b4a69662c464829e39608b6",
+      "6a1cddf4cb031ac4bdf060cacec959a295c35d9e139483b63f3c71ec4ed4e290",
+      "610a88bc868bf81d2c9386449ef40895fb8d537b9174280308739abaf8d6cc61",
+      "de69e4285ed1822a8a4e5a2827901633ce28b56a6bf02db55ae0253096b03c41",
+      "4b2138d68e2ae9e4163622df4a508d2da7f9d51bb283b2ca92170c7b18deb042",
+      "c9f4fc38aac2eece51203d751bf87775e0cde1369e5683b65b1127e907923cb8",
+      "d8d58cb223dde0bb90a4cdece7a1a341a521d22f65afd8941ecb108c6c44a806",
+      "9f7fcd95a797be6704932bc296e39747dca3f31c2c1b39a90c51fa762c6104ec",
+      "32b5572d7b7347683433ad5708ddce99932af9e75e025ff8d95c168101327463",
+      "cfd7d0d8f5dbf568bddd9ad0bebbe45e79bfcedf79e2ec0f43f4b4db595ff581"
+     ],
+     "n_dedup": 20,
+     "qf": null,
+     "qf_div": null,
+     "qp_div": 0.0008244023083264633,
+     "query_id": "H4sIAAAAAAAAA3VQS4rDMAy9i9ahlIGZRa9SilEcdTA4lpHkQAm--6jJJqWdlWU9v59XUENrCpcVuFriAhdQik1wzAR92HCHryvYo5KjWCYY4J6ykexAmnxdldrEp_0IqUQhVJrCzAvNVCxoJXoyF8yNnn5zcrOv796HjxLGhjlQ3tg-CWnyMCXSm8jPufdbvx1S7WnD4X4YIxr9sjxeSqPM3OQ0Mntd7y0oyV6f-Mq_xPO6q8b_xFmkVfOqR-ods27c3v8ARzu_xnMBAAA",
+     "saturated": true,
+     "step": "base",
+     "template": "boots-ms-res",
+     "total": 10000,
+     "ts": "2026-12-10T17:21:12Z",
+     "verdict": {
+      "price": null,
+      "price_div": null,
+      "reason": "可信度 C,样本不足或价格太分散",
+      "verdict": "需人工"
+     },
+     "wall": 0.0008244023083264633
+    },
+    "pseudo.pseudo_increased_movement_speed>=30": {
+     "acct_top_share": 0.05,
+     "ask1": 0.0008244023083264633,
+     "ask3": 0.0008244023083264633,
+     "ask5": 0.0008244023083264633,
+     "confidence": "C",
+     "disp": 1.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Standard/H4sIAAAAAAAAA3VQzQrCMAx-l5yHCIIHX0WkxC5KoWtKkgoy-u7G7TJRT03z9fvrDGpoTeE0A1dLXOAESrEJXjNBHxbc4fMM9qzkKJYRBrilbCQrkEZfV6U28m49QipRCJXGMPGDJioWtBK9mQ_Mjd5-U3Kzw7734aeEsWEOlBe2T0KaPEyJ9CVydJFLv2xSrWnD5r4ZIxrdWZ4fpVEmbrK7Mntd7y0oyT6f-Mq_xPO6q8Z_4izSqnnVLfWGWRdu7y9Zl6iRcwEAAA",
+     "fees": [
+      22082,
+      18456,
+      24104,
+      29173,
+      20785,
+      21019,
+      18989,
+      19721,
+      24794,
+      25109,
+      24170,
+      14138,
+      22255,
+      25747,
+      24983,
+      21759,
+      34270,
+      19377,
+      18907,
+      40487
+     ],
+     "filters": [
+      {
+       "min": 30,
+       "stat": "pseudo.pseudo_increased_movement_speed"
+      },
+      {
+       "min": 60,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      }
+     ],
+     "floor_ids": [
+      "cfd7d0d8f5dbf568bddd9ad0bebbe45e79bfcedf79e2ec0f43f4b4db595ff581",
+      "251018ed61f7eb8668718fa1f31b208f5215d0e9fdb1ad0db0a6f351379a86bd",
+      "50c9cf6a6851476ec3c2831134c54c7b189c07df91b68d3a6fdd162407431f0f",
+      "30600e77f57b4257c06a296e4d089aaf77d09442d6b87911162d6ed0105a1f52",
+      "b2fa2f9e966284a1e9092a7720644a4cc834964c28807d9eba22980b5a378b5e",
+      "01ead43de88598c4a86234ad0da6bb337d9e15f12eb38173bbbd51c350e5ebf1",
+      "a92e3a454fc1d0b02812b5edc6a93e93ae8ecc4b90b8ae0ed7f94521416a832f",
+      "32b5572d7b7347683433ad5708ddce99932af9e75e025ff8d95c168101327463",
+      "362e7ec0aa8e10eef2d8050a2a3644eab915fc6c88faff8380c688e397296100",
+      "5995ff8d94cd488e273ae4d9d6eacd5972e948c293c4632bc4878fdc2d23e840"
+     ],
+     "n_dedup": 20,
+     "qf": null,
+     "qf_div": null,
+     "qp_div": 0.0008244023083264633,
+     "query_id": "H4sIAAAAAAAAA3VQzQrCMAx-l5yHCIIHX0WkxC5KoWtKkgoy-u7G7TJRT03z9fvrDGpoTeE0A1dLXOAESrEJXjNBHxbc4fMM9qzkKJYRBrilbCQrkEZfV6U28m49QipRCJXGMPGDJioWtBK9mQ_Mjd5-U3Kzw7734aeEsWEOlBe2T0KaPEyJ9CVydJFLv2xSrWnD5r4ZIxrdWZ4fpVEmbrK7Mntd7y0oyT6f-Mq_xPO6q8Z_4izSqnnVLfWGWRdu7y9Zl6iRcwEAAA",
+     "saturated": true,
+     "step": "pseudo.pseudo_increased_movement_speed>=30",
+     "template": "boots-ms-res",
+     "total": 10000,
+     "ts": "2026-12-10T17:21:12Z",
+     "verdict": {
+      "price": null,
+      "price_div": null,
+      "reason": "可信度 C,样本不足或价格太分散",
+      "verdict": "需人工"
+     },
+     "wall": 0.0008244023083264633
+    },
+    "pseudo.pseudo_increased_movement_speed>=35": {
+     "acct_top_share": 0.05,
+     "ask1": 0.00247320692497939,
+     "ask3": 0.0032976092333058533,
+     "ask5": 0.004122011541632316,
+     "confidence": "A",
+     "disp": 1.6666666666666665,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Standard/H4sIAAAAAAAAA3VQS4rDMAy9i9ahFIaZRa9SilEcdTA4lpHkQAm--6jJJqWdlWU9v59XUENrCpcVuFriAhdQik1wzAR92HCHryvYo5KjWCYY4J6ykexAmnxdldrEp_0IqUQhVJrCzAvNVCxoJXoyF8yNnn5zcrOv796HjxLGhjlQ3tg-CWnyMCXSm8jPufdbvx1S7WnD4X4YIxr9sjxeSqPM3OQ0Mntd7y0oyV6f-Mq_xPO6q8b_xFmkVfOqR-ods27c3v8AYbesznMBAAA",
+     "fees": [
+      29258,
+      26817,
+      30841,
+      36703,
+      29769,
+      40975,
+      28714,
+      31516,
+      31731,
+      35191,
+      32212,
+      31720,
+      21417,
+      26704,
+      24116,
+      20609,
+      26306,
+      35271,
+      37630,
+      27065
+     ],
+     "filters": [
+      {
+       "min": 35,
+       "stat": "pseudo.pseudo_increased_movement_speed"
+      },
+      {
+       "min": 60,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      }
+     ],
+     "floor_ids": [
+      "992ae0be59218c2bc7984a4552f7c4e62f595a8bd0368f57e772237dca82c6d7",
+      "f3badffb7a5fc7c973847e762ec2ae1db98b96c64aeaee2aee833f095d84fb02",
+      "314558ee6a2bd122878601c845f4eb8b1a21ed25f52f0a2c5e6d37007355c976",
+      "463a31cea93b2e50f99571ffb3524fdbf1d94ff49345a256d20c60b819d5dd6b",
+      "b3ba85e9cb545d1562d15e41b1c5fc63e40037616b3236fea0e853cca63a8ddb",
+      "43cc2e7d1def1b6a4a1a58c094ea6111b8666078c953ddfbb2ce7f6a9846e10f",
+      "50d5ec1a5d3f88449d338240e2e08a54e7c23b6a644e7b6735dbdd82554530e8",
+      "7b69de756a00417caade133d3f08909de21a668a4c568ad6d71d38017c6d6cbe",
+      "4a9d6486b179f328c4f99bd2a6de10d128f9b7d6241acb35b544b01fa63f8e91",
+      "87e1181008f446aed58ac047acb93551fb68f665e53a2f6e0b70371aae6626a1"
+     ],
+     "n_dedup": 20,
+     "qf": [
+      3,
+      "exalted"
+     ],
+     "qf_div": 0.00247320692497939,
+     "qp_div": 0.004122011541632316,
+     "query_id": "H4sIAAAAAAAAA3VQS4rDMAy9i9ahFIaZRa9SilEcdTA4lpHkQAm--6jJJqWdlWU9v59XUENrCpcVuFriAhdQik1wzAR92HCHryvYo5KjWCYY4J6ykexAmnxdldrEp_0IqUQhVJrCzAvNVCxoJXoyF8yNnn5zcrOv796HjxLGhjlQ3tg-CWnyMCXSm8jPufdbvx1S7WnD4X4YIxr9sjxeSqPM3OQ0Mntd7y0oyV6f-Mq_xPO6q8b_xFmkVfOqR-ods27c3v8AYbesznMBAAA",
+     "saturated": false,
+     "step": "pseudo.pseudo_increased_movement_speed>=35",
+     "template": "boots-ms-res",
+     "total": 10000,
+     "ts": "2026-12-10T17:21:12Z",
+     "verdict": {
+      "price": null,
+      "price_div": 0.00247320692497939,
+      "reason": "快速成交价低于最低挂单价 0.05 Div",
+      "verdict": "不值得"
+     },
+     "wall": 0.004122011541632316
+    },
+    "pseudo.pseudo_total_life>=70": {
+     "acct_top_share": 0.05,
+     "ask1": 0.0008244023083264633,
+     "ask3": 0.0008244023083264633,
+     "ask5": 0.0008244023083264633,
+     "confidence": "C",
+     "disp": 1.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Standard/H4sIAAAAAAAAA31Q0WrDMAz8Fz2HUgbboL8yilEdZRgcy0hyoQT_e9XkJaXdnizrdHfSLaCG1hROC3C1xAVOoBSb4CUT9GHFHf5ZwG6VHMUywgBTykayAWn0dlVqIx-2J6QShVBpDDNfaaZiQSvRg3nF3OjhNyc3-_jsfXgrYWyYA-WV7ZWQJl-mRHoR-Tr-L5LT9Er6dtK5n3enbCeG3X9XRjT6Zbk9JYUyc5PDhdkz8rAEJdnziLc8R9_PXTX-Jc4irZrns6dOmHXl9n4HF9UPG6gBAAA",
+     "fees": [
+      17747,
+      22103,
+      23254,
+      19052,
+      18898,
+      28248,
+      21558,
+      31622,
+      19331,
+      25109,
+      36630,
+      27438,
+      23905,
+      31137,
+      13415,
+      21825,
+      24249,
+      19144,
+      16662,
+      23297
+     ],
+     "filters": [
+      {
+       "min": 25,
+       "stat": "pseudo.pseudo_increased_movement_speed"
+      },
+      {
+       "min": 60,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      },
+      {
+       "min": 70,
+       "stat": "pseudo.pseudo_total_life"
+      }
+     ],
+     "floor_ids": [
+      "2bcf0d0b3db371d227cf4b85e327e8ab9185a546c405bb41c16faaddcc9b64d7",
+      "0cda9025898ee31241a0da09d2dfd1174a6f3ca7a0e94e0bc371c1e0dd9ea359",
+      "19fc685d32e00cf844200a816a33a1c7d08a48bd7fc24cce23032e0ed1eac323",
+      "f4d8dca6426e203cc42cbae100922cbe01238593e3f23e6c9336de5a5e96082e",
+      "51ee1163923636e3aa91150f0c50b39fe4d280d5e543c14a3846d2f797addc5a",
+      "55043b8cba8d82bc094972ba81b91afee37a306d85c2f3b7935dd33067222d33",
+      "5fffcede329ff0a268a02ec178f2fa25ffcfce97a1abd29bc786a67822c10163",
+      "286d1d59d1cf8092dc35ef493e841aca55d2026bb913d3aefc2685bcd55a51e2",
+      "9f7fcd95a797be6704932bc296e39747dca3f31c2c1b39a90c51fa762c6104ec",
+      "5995ff8d94cd488e273ae4d9d6eacd5972e948c293c4632bc4878fdc2d23e840"
+     ],
+     "n_dedup": 20,
+     "qf": null,
+     "qf_div": null,
+     "qp_div": 0.0008244023083264633,
+     "query_id": "H4sIAAAAAAAAA31Q0WrDMAz8Fz2HUgbboL8yilEdZRgcy0hyoQT_e9XkJaXdnizrdHfSLaCG1hROC3C1xAVOoBSb4CUT9GHFHf5ZwG6VHMUywgBTykayAWn0dlVqIx-2J6QShVBpDDNfaaZiQSvRg3nF3OjhNyc3-_jsfXgrYWyYA-WV7ZWQJl-mRHoR-Tr-L5LT9Er6dtK5n3enbCeG3X9XRjT6Zbk9JYUyc5PDhdkz8rAEJdnziLc8R9_PXTX-Jc4irZrns6dOmHXl9n4HF9UPG6gBAAA",
+     "saturated": true,
+     "step": "pseudo.pseudo_total_life>=70",
+     "template": "boots-ms-res",
+     "total": 10000,
+     "ts": "2026-12-10T17:18:55Z",
+     "verdict": {
+      "price": null,
+      "price_div": null,
+      "reason": "可信度 C,样本不足或价格太分散",
+      "verdict": "需人工"
+     },
+     "wall": 0.0008244023083264633
+    }
+   }
+  },
+  "boots-ms35-life-res": {
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "note": "高档门槛鞋;Standard 上用来演示窄模板能拿到真实价格",
+   "steps": {}
+  },
+  "ring-ele-res": {
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 1 轮)",
+   "note": "补抗戒指,开荒期门槛装",
+   "steps": {
+    "base": {
+     "acct_top_share": 0.05,
+     "ask1": 0.0008244023083264633,
+     "ask3": 0.0008244023083264633,
+     "ask5": 0.0008244023083264633,
+     "confidence": "C",
+     "disp": 1.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Standard/H4sIAAAAAAAAA3WPsQ6DMAxE_8Uzqjp14FcqhNzEoEghiWynEkL59xpYYOgU517uztlAFLUK9BvkoiEn6EHIVcZPJGjdwQ2_N9C1kFFMHjqYQlTiEwRvchGqPj_OY9SsGEeKtFDaJyYJlpQcmfeLsdLeuASrez1bG9pwiTyrxsv9MjpUmjOvt43RORIx9cEhzfvajBz0_sgk-1EzuARx_-Izcy1K_madMMrhbe0Hhv_wkzIBAAA",
+     "fees": [
+      13329,
+      7637,
+      8408,
+      6245,
+      7829,
+      13521,
+      6802,
+      9389,
+      13498,
+      16489,
+      10759,
+      16084,
+      8997,
+      11057,
+      12776,
+      7827,
+      17862,
+      13899,
+      11285,
+      16252
+     ],
+     "filters": [
+      {
+       "min": 60,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      }
+     ],
+     "floor_ids": [
+      "e3b4aa44c73f1ea590a1ad67ce568ea3d20d515a7821fc283e6dc4de131a49c5",
+      "184b4ccf7dbfed7debc580e5d960205779639a44dd585e424128297358468a67",
+      "9e3bf158d49ead19f1b9ccf8a0c674861cfc12b5c0ffd9d05c6d54bf352a160a",
+      "337313e1e5bc0c1403e273ec46838ae16b01d57e54001d37f7e0623f95416464",
+      "b6a048d5bd7c3dc59c1dea5212252544e8fe37a6b654da9f973327232e103732",
+      "82ac3f926461c00a072a5206788265baf8e1c4940fb41352f5797740e4c89c6a",
+      "1424ce7de4a9f7ffd862fd4568a6efe1b9865ff6fed3cd4e316bbcb2148e360f",
+      "0f729b4da16e0579fb4bace36c8bba7fe88efffe295bd97bfe33df92afbc3c60",
+      "1931ce40c21e83fc3755848a5f1f8f7772d141c07fe1bea3f81e8517e8b8f771",
+      "5fdf8f0ee872a8a2d609ad561b97a88a03b15f2441958a5a1956e3ef147636a9"
+     ],
+     "n_dedup": 20,
+     "qf": null,
+     "qf_div": null,
+     "qp_div": 0.0008244023083264633,
+     "query_id": "H4sIAAAAAAAAA3WPsQ6DMAxE_8Uzqjp14FcqhNzEoEghiWynEkL59xpYYOgU517uztlAFLUK9BvkoiEn6EHIVcZPJGjdwQ2_N9C1kFFMHjqYQlTiEwRvchGqPj_OY9SsGEeKtFDaJyYJlpQcmfeLsdLeuASrez1bG9pwiTyrxsv9MjpUmjOvt43RORIx9cEhzfvajBz0_sgk-1EzuARx_-Izcy1K_madMMrhbe0Hhv_wkzIBAAA",
+     "saturated": true,
+     "step": "base",
+     "template": "ring-ele-res",
+     "total": 10000,
+     "ts": "2026-12-10T17:18:55Z",
+     "verdict": {
+      "price": null,
+      "price_div": null,
+      "reason": "可信度 C,样本不足或价格太分散",
+      "verdict": "需人工"
+     },
+     "wall": 0.0008244023083264633
+    },
+    "pseudo.pseudo_total_elemental_resistance>=100": {
+     "acct_top_share": 0.05,
+     "ask1": 0.0008244023083264633,
+     "ask3": 0.0008244023083264633,
+     "ask5": 0.0016488046166529267,
+     "confidence": "C",
+     "disp": 2.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Standard/H4sIAAAAAAAAA3WPwQqEMAxE_yVnEffqrywi2RqlUNuSpAsi_feNetHDnprO68ykO4iiFoF-h5TVpwg9CLnC-AkEtTm54fcOumUyinGCBmYflPgCfjI5C5UptdcxalIMIwVaKR4Tk3hLio7M-8VQ6GhcvdW9uq7WoQ63zKtrvN1vo0OlJfH2WBmdIxFTW_ZxOfZmZK_PRybZl6rB1Yv7F5-YS1aaHtYZg5zeWn9kGMACMwEAAA",
+     "fees": [
+      13670,
+      13821,
+      17017,
+      13085,
+      16080,
+      11984,
+      11477,
+      12325,
+      19236,
+      15853,
+      12989,
+      22151,
+      12223,
+      13086,
+      14690,
+      16450,
+      15784,
+      20771,
+      16139,
+      12559
+     ],
+     "filters": [
+      {
+       "min": 100,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      }
+     ],
+     "floor_ids": [
+      "05b4efff0b03000ba236a75be7fa06680fe3a17bcc2e23a1c5ec3f62367ff7c0",
+      "738a29653f0ff949a227921ad1bbc3f65ef49f71e8ee5ddaae457dff547d41c7",
+      "4401f6c4bddf80394c73925eb4d8b6fd92f11fc29d911890859f54912448fb85",
+      "eca8b0596b11042140ded3ca04709b3e7b90e44838ed906895b98bc2e0f1ae49",
+      "5cdcb269fce9e811a4ec3e02f5c80dc533348932318798cf3e9e958bec2329e4",
+      "13d378ce2e023abf98310dc810c897791d0b3bf048e26eff658a4dfb0b9b1a2f",
+      "7a3663c0f05d8f8179cfeedf926796e5ace1e37c6690e6b504bd0bfe75b09ee5",
+      "3c0c584f4b19007332312f95eb7859ee5dec81004f65629c2d3e0a1dfa973666",
+      "a7ff63dc44eb2be086e1b8240386d3725cf1ecf55915a2fafdbb60c776005d3f",
+      "6ee15091ffba778aa02afafde6f32922137d6f825ccde461ebe7164f4d5e5a28"
+     ],
+     "n_dedup": 20,
+     "qf": null,
+     "qf_div": null,
+     "qp_div": 0.0008244023083264633,
+     "query_id": "H4sIAAAAAAAAA3WPwQqEMAxE_yVnEffqrywi2RqlUNuSpAsi_feNetHDnprO68ykO4iiFoF-h5TVpwg9CLnC-AkEtTm54fcOumUyinGCBmYflPgCfjI5C5UptdcxalIMIwVaKR4Tk3hLio7M-8VQ6GhcvdW9uq7WoQ63zKtrvN1vo0OlJfH2WBmdIxFTW_ZxOfZmZK_PRybZl6rB1Yv7F5-YS1aaHtYZg5zeWn9kGMACMwEAAA",
+     "saturated": true,
+     "step": "pseudo.pseudo_total_elemental_resistance>=100",
+     "template": "ring-ele-res",
+     "total": 10000,
+     "ts": "2026-12-10T17:18:55Z",
+     "verdict": {
+      "price": null,
+      "price_div": null,
+      "reason": "可信度 C,样本不足或价格太分散",
+      "verdict": "需人工"
+     },
+     "wall": 0.0008244023083264633
+    },
+    "pseudo.pseudo_total_elemental_resistance>=80": {
+     "acct_top_share": 0.05,
+     "ask1": 0.0008244023083264633,
+     "ask3": 0.0008244023083264633,
+     "ask5": 0.0008244023083264633,
+     "confidence": "C",
+     "disp": 1.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Standard/H4sIAAAAAAAAA3WPwQqEMAxE_yVnWfa4-CuLSLaNUqhtSdIFkf77Rr3oYU9N53Vm0g1EUatAv0EuGnKCHoRcZfxEgtYd3PB7A10LGcXkoYMpRCU-QfAmF6Hq8-M8Rs2KcaRIC6V9YpJgScmReb8YK-2NS7C617O1oQ2XyLNqvNwvo0OlOfN62xidIxFTHxzSvK_NyEHvj0yyHzWDSxD3Lz4z16Lkb9YJoxze1n5yXuklMgEAAA",
+     "fees": [
+      16865,
+      12605,
+      7541,
+      18170,
+      13640,
+      9426,
+      11930,
+      12709,
+      15000,
+      9500,
+      10897,
+      12257,
+      7391,
+      9054,
+      12111,
+      16832,
+      17862,
+      12539,
+      15906,
+      9262
+     ],
+     "filters": [
+      {
+       "min": 80,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      }
+     ],
+     "floor_ids": [
+      "1281aff8d328a18a7da0c9ebb52d69735b82a1d0811520ab01ff1bb876de0af0",
+      "a410b7f8cb8f0995acb8b9c42f2bd1c2cbb1e4252ca96eadc0f7018eb515c6ce",
+      "4b018c4b008fb32bc8bf36226fee7ca5eaa4606c42a7ea3401cd79a19c5886f6",
+      "61e344b07af8029713193af4533c5524c68098a5458513897b187462f8c18829",
+      "0f93b45fbce000c1c628b955fb5902a48a2c20f6aacd41865e8cedfce5e5f5e5",
+      "a8301cae38290dc9589f33fd414fcd6899b9970f02340094b4a3865025225a4e",
+      "95638e2076aca212ad0e762f208e40eed22aa5c30b977c003a36bda4080bbefb",
+      "86f822fbbee877b297e0852764a2a669da77b01e2e7d48c492fa1e2b1c8cb91e",
+      "bed611e8f6409b658210805098a1036e9738b893deb24da0a3a283ee1520bc28",
+      "a1498257f34b153cdedd9f93f6841d0a21b1cb8ef819fee3481c3dcb94a23fe2"
+     ],
+     "n_dedup": 20,
+     "qf": null,
+     "qf_div": null,
+     "qp_div": 0.0008244023083264633,
+     "query_id": "H4sIAAAAAAAAA3WPwQqEMAxE_yVnWfa4-CuLSLaNUqhtSdIFkf77Rr3oYU9N53Vm0g1EUatAv0EuGnKCHoRcZfxEgtYd3PB7A10LGcXkoYMpRCU-QfAmF6Hq8-M8Rs2KcaRIC6V9YpJgScmReb8YK-2NS7C617O1oQ2XyLNqvNwvo0OlOfN62xidIxFTHxzSvK_NyEHvj0yyHzWDSxD3Lz4z16Lkb9YJoxze1n5yXuklMgEAAA",
+     "saturated": true,
+     "step": "pseudo.pseudo_total_elemental_resistance>=80",
+     "template": "ring-ele-res",
+     "total": 10000,
+     "ts": "2026-12-10T17:18:55Z",
+     "verdict": {
+      "price": null,
+      "price_div": null,
+      "reason": "可信度 C,样本不足或价格太分散",
+      "verdict": "需人工"
+     },
+     "wall": 0.0008244023083264633
+    },
+    "pseudo.pseudo_total_life>=50": {
+     "acct_top_share": 0.05,
+     "ask1": 0.0008244023083264633,
+     "ask3": 0.0008244023083264633,
+     "ask5": 0.0008244023083264633,
+     "confidence": "C",
+     "disp": 1.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Standard/H4sIAAAAAAAAA31QzQqDMAx-l5xFdtkOvsoQyWqUQm0lSQciffdFvShjOzX9vn4_6QqiqFmgWSHN6lOEBoRcZnwFglLtvNHPFXSZyViMPVQw-KDEB-F7g2eh3Kf6ODpNiqGjQBPFbWISb07RkWnfGDJtiZO3uMetlOqPSfDDt-huora0px5Hv-50P40OlcbEy2VNdI5EDK3Zx3HblZG9Xh8ZZN9gDS1X3C_7xJxnpf4iHTDIri3lA3WQRSdnAQAA",
+     "fees": [
+      8319,
+      18004,
+      12355,
+      15005,
+      8919,
+      11465,
+      19662,
+      8555,
+      9487,
+      12414,
+      10805,
+      9804,
+      12688,
+      9669,
+      10597,
+      13083,
+      12377,
+      11120,
+      15781,
+      13052
+     ],
+     "filters": [
+      {
+       "min": 60,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      },
+      {
+       "min": 50,
+       "stat": "pseudo.pseudo_total_life"
+      }
+     ],
+     "floor_ids": [
+      "1c6f31c200061cc454089ed8fde78202802f9696ff8be7a56fbfadd64cfb359b",
+      "fe3d7df08dadeec11a49ecefd06387287d0da664b608e674a69c8739a9b457ea",
+      "3f83069501fc5fab7fb1a224108e53a5ddf9d150a325b9bf1db8fd068818dd09",
+      "274e398cbc85ce34d28d431b3d9138a8c5324be0e284563dfe5e4f4d82ea0191",
+      "1d1013834a4506382ea07afa4d85a9552944313615d7c48575218434967199fd",
+      "acfbcfdd3a2f9875ee1d4bc415e6a580b57584d6ed4bf01265b2471eda0fc5a3",
+      "a83c26ca666576af05519751477d980f8a9261358a8578da6e6a1e95aaa64a93",
+      "8f6209186504a2b5ecc11577d2c2050c28cbd4e7bdf52653935576b17c41899f",
+      "859a2ff47193d2732aa8691b81a75cab73f1b7f2f4e89c36e373c906b7aa505d",
+      "bc53cd69586f530ac5e1a4a687684a0e85dbf046ce8f7d4bd8eef53b21c451ed"
+     ],
+     "n_dedup": 20,
+     "qf": null,
+     "qf_div": null,
+     "qp_div": 0.0008244023083264633,
+     "query_id": "H4sIAAAAAAAAA31QzQqDMAx-l5xFdtkOvsoQyWqUQm0lSQciffdFvShjOzX9vn4_6QqiqFmgWSHN6lOEBoRcZnwFglLtvNHPFXSZyViMPVQw-KDEB-F7g2eh3Kf6ODpNiqGjQBPFbWISb07RkWnfGDJtiZO3uMetlOqPSfDDt-huora0px5Hv-50P40OlcbEy2VNdI5EDK3Zx3HblZG9Xh8ZZN9gDS1X3C_7xJxnpf4iHTDIri3lA3WQRSdnAQAA",
+     "saturated": true,
+     "step": "pseudo.pseudo_total_life>=50",
+     "template": "ring-ele-res",
+     "total": 10000,
+     "ts": "2026-12-10T17:18:55Z",
+     "verdict": {
+      "price": null,
+      "price_div": null,
+      "reason": "可信度 C,样本不足或价格太分散",
+      "verdict": "需人工"
+     },
+     "wall": 0.0008244023083264633
+    }
+   }
+  }
+ },
+ "updated": "2026-12-10T17:21:12Z"
+}

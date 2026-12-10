@@ -72,6 +72,26 @@ def wait_seconds(headers: dict) -> int:
     return need
 
 
+def carry_over_wait(headers: dict, age: float) -> int:
+    """上一个进程留下的限速状态,在过去 age 秒后还需要等多久(一半余量规则同 wait_seconds)。"""
+    h = {k.lower(): v for k, v in headers.items()}
+    need = 0.0
+    for key, limits in h.items():
+        if not key.startswith("x-rate-limit-") or key.endswith("-state") or key in ("x-rate-limit-policy", "x-rate-limit-rules"):
+            continue
+        state = h.get(key + "-state")
+        if not state:
+            continue
+        for lim, st in zip(limits.split(","), state.split(",")):
+            max_hits, period, _ = (int(x) for x in lim.split(":"))
+            hits, _, restricted = (int(x) for x in st.split(":"))
+            if restricted > 0:
+                need = max(need, restricted - age)
+            elif hits >= max_hits * 0.5:
+                need = max(need, period - age)
+    return max(0, int(need + 0.999))
+
+
 def _open_with(opener, method, url, headers, body):
     req = urllib.request.Request(url, data=body, headers=headers, method=method)
     try:
@@ -94,13 +114,15 @@ def direct_transport(method, url, headers, body):
 
 
 class TradeClient:
-    def __init__(self, secret_file, lock_file, transport=None, sleep=time.sleep):
+    def __init__(self, secret_file, lock_file, transport=None, sleep=time.sleep, rate_state_file=None):
         self._secret_file = Path(secret_file) if secret_file else None
         self._lock_file = Path(lock_file)
         self._transport = transport or _urllib_transport
         self._sleep = sleep
         self._wait = 0
         self.last_rate = {}  # 最近一次响应的限速头(只含 x-rate-limit-*,不含任何凭据)
+        self._rate_file = Path(rate_state_file) if rate_state_file else None
+        self._carry_checked = False
 
     def __repr__(self):
         return "TradeClient(anonymous)" if self._secret_file is None else "TradeClient(secret=<hidden>)"
@@ -109,6 +131,9 @@ class TradeClient:
         if self._lock_file.exists():
             raise SessionInvalid("会话已标记失效,等待重新录入凭据(S5)")
         check_endpoint(method, path)
+        if not self._carry_checked:
+            self._carry_checked = True
+            self._carry_over()
         if self._wait:
             self._sleep(self._wait)
         headers = {"User-Agent": UA, "Accept": "application/json"}
@@ -126,12 +151,33 @@ class TradeClient:
             self._lock_file.write_text(
                 f"HTTP {status} at {time.strftime('%Y-%m-%d %H:%M:%S')}:凭据失效或被拦截,请重新录入\n")
             raise SessionInvalid(f"HTTP {status}:已停用,等待重新录入凭据")
+        retry_after = int(lower.get("retry-after") or 0) if status == 429 else 0
+        self._save_rate(retry_after)
         if status == 429:
-            raise RateLimitHit(f"HTTP 429,Retry-After={lower.get('retry-after')}")
+            raise RateLimitHit(f"HTTP 429,Retry-After={lower.get('retry-after')};限速头={json.dumps(self.last_rate)}")
         self._wait = wait_seconds(lower)
         if status != 200:
             raise TradeError(f"HTTP {status}: {raw[:200]!r}")
         return json.loads(raw)
+
+    def _save_rate(self, retry_after: int = 0):
+        if self._rate_file:
+            self._rate_file.parent.mkdir(parents=True, exist_ok=True)
+            self._rate_file.write_text(json.dumps({"ts": time.time(), "headers": self.last_rate,
+                                                   "retry_after": retry_after}))
+
+    def _carry_over(self):
+        """读上一个进程留下的限速状态:仍在 429 罚时内就直接报错(不再去撞服务器),否则补足等待。"""
+        if not (self._rate_file and self._rate_file.exists()):
+            return
+        try:
+            prev = json.loads(self._rate_file.read_text())
+        except ValueError:
+            return
+        age = time.time() - prev.get("ts", 0)
+        if prev.get("retry_after") and age < prev["retry_after"]:
+            raise RateLimitHit(f"上次 429 的罚时还剩 {int(prev['retry_after'] - age)} 秒,本次不发请求")
+        self._wait = max(self._wait, carry_over_wait(prev.get("headers") or {}, age))
 
     def search(self, league: str, query: dict) -> dict:
         return self._request("POST", "/api/trade2/search/poe2/" + urllib.parse.quote(league, safe=""), query)

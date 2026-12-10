@@ -150,3 +150,44 @@ def test_client_from_env(tmp_path):
     auth = client_from_env(str(tmp_path), env={})
     assert repr(auth) == "TradeClient(secret=<hidden>)"
     assert auth._lock_file == tmp_path / "session.lock"
+
+
+# ---- 跨进程的限速状态(P1b 实跑发现:两轮间隔 30 秒,新进程不知道上一轮用了多少额度)----
+import json as _json
+
+from poe2radar.trade import carry_over_wait
+
+H_HALF = {"x-rate-limit-ip": "5:10:60,15:60:300", "x-rate-limit-ip-state": "1:10:0,8:60:0"}
+
+
+def test_carry_over_wait_from_previous_process():
+    assert carry_over_wait(H_HALF, age=20) == 40           # 60 秒窗口用过一半,还要等 40 秒
+    assert carry_over_wait(H_HALF, age=70) == 0
+    restricted = {"x-rate-limit-ip": "30:300:1800", "x-rate-limit-ip-state": "31:300:1800"}
+    assert carry_over_wait(restricted, age=100) == 1700
+
+
+def test_rate_state_persists_and_next_client_waits(tmp_path):
+    state = tmp_path / "rate.json"
+    t = FakeTransport(200, headers=H_HALF, body=b'{"id":"q","result":[]}')
+    c1 = TradeClient(None, tmp_path / "anon.lock", transport=t, sleep=lambda s: None, rate_state_file=state)
+    c1.search("Standard", {"query": {}})
+    saved = _json.loads(state.read_text())
+    assert saved["headers"]["x-rate-limit-ip-state"] == "1:10:0,8:60:0" and "ts" in saved
+    slept = []
+    c2 = TradeClient(None, tmp_path / "anon.lock", transport=t, sleep=slept.append, rate_state_file=state)
+    c2.search("Standard", {"query": {}})
+    assert slept and 55 <= slept[0] <= 60
+
+
+def test_429_is_remembered_and_next_client_does_not_hit_server(tmp_path):
+    state = tmp_path / "rate.json"
+    t = FakeTransport(429, headers={"Retry-After": "600", **H_HALF})
+    c1 = TradeClient(None, tmp_path / "anon.lock", transport=t, sleep=lambda s: None, rate_state_file=state)
+    with pytest.raises(RateLimitHit) as e:
+        c1.search("Standard", {"query": {}})
+    assert "x-rate-limit-ip-state" in str(e.value)              # 报错里带完整限速头,便于排查
+    c2 = TradeClient(None, tmp_path / "anon.lock", transport=t, sleep=lambda s: None, rate_state_file=state)
+    with pytest.raises(RateLimitHit):
+        c2.search("Standard", {"query": {}})
+    assert len(t.calls) == 1                                     # 受限期内不再请求

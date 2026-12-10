@@ -39,3 +39,22 @@ templates:
         date: 2026-12-10
         claim: "开荒门槛装包括补抗戒指与腰带(Act1 要冰抗、Act2 要火抗)"
     note: "补抗戒指,开荒期门槛装"
+
+  - id: boots-ms35-life-res
+    status: trial
+    category: armour.boots
+    rarity: rare
+    exclude_corrupted: true
+    require:
+      - {stat: pseudo.pseudo_increased_movement_speed, min: 35}
+      - {stat: pseudo.pseudo_total_life, min: 100}
+      - {stat: pseudo.pseudo_total_elemental_resistance, min: 90}
+    ladder: {}
+    evidence:
+      - source: "研究报告 Q-A 早期图鉴行(引 boostmatch、Unstoppable)"
+        date: 2026-12-10
+        claim: "第 1 周需求 30–35% 移速鞋加生命和抗;35% 移速需要 ilvl 82 底子"
+      - source: "研究报告实测 F1(35% 移速 + 100 生命 + 90 抗,一口价)"
+        date: 2026-12-10
+        claim: "Standard 上该组合一口价地板高于最小计价单位,可用于验证窄模板"
+    note: "高档门槛鞋;Standard 上用来演示窄模板能拿到真实价格"

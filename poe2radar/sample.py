@@ -150,7 +150,7 @@ def main(argv=None) -> int:
     snapshot = json.loads(ninja_file.read_text(encoding="utf-8")) if ninja_file.exists() else None
     rates = rates_from_ninja(snapshot, anc["div_ex"])
     Path(a.lock).parent.mkdir(parents=True, exist_ok=True)
-    client = TradeClient(None, Path(a.lock), transport=direct_transport)
+    client = TradeClient(None, Path(a.lock), transport=direct_transport, rate_state_file="state/rate_state.json")
     t0 = time.time()
     s = run(league, templates, client, rates, anc["div_ex"], Path(a.out))
     print(f"{league}:{s['results']} 步完成,用时 {time.time() - t0:.0f} 秒;1 Div = {anc['div_ex']:.0f} Ex"

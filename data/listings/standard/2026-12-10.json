@@ -1,0 +1,743 @@
+{
+ "league": "Standard",
+ "rounds": [
+  {
+   "gone_since_last": [],
+   "items": [
+    {
+     "base_type": "Ruby",
+     "id": "c27755e36d9d7f2b8b88e750272837cb56172e4f6299d2923ba2f6fb57bf8801",
+     "ilvl": 81,
+     "indexed": "2025-01-14T11:05:58Z",
+     "mods": [
+      "10% increased [Attack] Damage",
+      "[Minion|Minions] have 7% additional [Physical] Damage Reduction",
+      "[Minion|Minions] have 10% increased Area of Effect"
+     ],
+     "name": "Dusk Creed Ruby",
+     "price": "1 Exalted",
+     "price_div": 0.0008244023083264633,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Lapis Amulet",
+     "id": "c267458b5986c1add1ad09a0addf6a486cf5166f2d874ac9bf090c2b8eec8553",
+     "ilvl": 78,
+     "indexed": "2025-01-13T17:14:59Z",
+     "mods": [
+      "+12 to maximum [EnergyShield|Energy Shield]",
+      "18% increased maximum [EnergyShield|Energy Shield]",
+      "+33 to [Spirit|Spirit]",
+      "25% increased Cast Speed",
+      "+22% to [Resistances|Cold Resistance]",
+      "+9% to [Resistances|Lightning Resistance]"
+     ],
+     "name": "Victory Clasp Lapis Amulet",
+     "price": "1 Exalted",
+     "price_div": 0.0008244023083264633,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Ultimate Life Flask",
+     "id": "3b0ade8d0c8d4627585dd1145127f13e7b69a8278fb5dc8d572a8defb53e51d6",
+     "ilvl": 80,
+     "indexed": "2025-01-12T17:55:26Z",
+     "mods": [
+      "Gains 0.20 Charges per Second",
+      "63% increased Recovery rate"
+     ],
+     "name": "Condensed Ultimate Life Flask of the Verdant",
+     "price": "1 Exalted",
+     "price_div": 0.0008244023083264633,
+     "price_type": "~price",
+     "rarity": "Magic"
+    },
+    {
+     "base_type": "Topaz Ring",
+     "id": "c06383d8762147bc9db3e57e6c76479cb97e0d1492c8de73da7fc3b052d776c3",
+     "ilvl": 81,
+     "indexed": "2025-01-18T07:31:43Z",
+     "mods": [
+      "Adds 9 to 10 [Cold] damage to [Attack|Attacks]",
+      "30% increased [ItemRarity|Rarity of Items] found",
+      "+18 to [Strength|Strength]",
+      "+13% to [Resistances|Fire Resistance]",
+      "15% increased Mana Regeneration Rate"
+     ],
+     "name": "Victory Finger Topaz Ring",
+     "price": "2 Exalted",
+     "price_div": 0.0016488046166529267,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Bloodstone Amulet",
+     "id": "4aefa9e509478d3a6627f69386157b63bc7312220a506d8d470be0b463a37b45",
+     "ilvl": 81,
+     "indexed": "2025-01-14T14:25:49Z",
+     "mods": [
+      "11% increased [Spell] Damage",
+      "22% increased [Armour]",
+      "+49 to maximum [EnergyShield|Energy Shield]",
+      "+10% to all [ElementalDamage|Elemental] [Resistances]",
+      "+33% to [Resistances|Fire Resistance]",
+      "+25% to [Resistances|Cold Resistance]"
+     ],
+     "name": "Sol Medallion Bloodstone Amulet",
+     "price": "2 Exalted",
+     "price_div": 0.0016488046166529267,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Carved Greaves",
+     "id": "a55c9c19e7d8f0a4efb5e95c5b4de1054fdbdec63d6689114e161f80972c3a72",
+     "ilvl": 73,
+     "indexed": "2025-01-09T12:45:55Z",
+     "mods": [
+      "30% increased Movement Speed",
+      "52% increased [Armour|Armour]",
+      "+26% to [Resistances|Cold Resistance]",
+      "+22% to [Resistances|Lightning Resistance]",
+      "+252 to [StunThreshold|Stun Threshold]"
+     ],
+     "name": "Corpse Road Carved Greaves",
+     "price": "2 Exalted",
+     "price_div": 0.0016488046166529267,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Cavalry Bow",
+     "id": "1394931137c52bb1fdecd04ddb73173ca791c587c66d98754f2a41c09e2ab8b3",
+     "ilvl": 82,
+     "indexed": "2025-01-13T14:30:58Z",
+     "mods": [
+      "58% increased [Physical] Damage",
+      "Adds 62 to 100 [Fire|Fire] Damage",
+      "+31 to [Accuracy|Accuracy] Rating",
+      "+3 to Level of all [Projectile] Skills",
+      "+26 to [Dexterity|Dexterity]",
+      "Gain 37 Mana per enemy killed"
+     ],
+     "name": "Rift Thirst Cavalry Bow",
+     "price": "2 Exalted",
+     "price_div": 0.0016488046166529267,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Razor Quarterstaff",
+     "id": "cdecb6df373c638e7bb157acb98108e56d37cb2582fd9a8e6df227b5adc093b7",
+     "ilvl": 82,
+     "indexed": "2025-01-15T11:01:15Z",
+     "mods": [
+      "Adds 12 to 28 [Physical|Physical] Damage",
+      "Adds 23 to 28 [Fire|Fire] Damage",
+      "Adds 38 to 60 [Cold|Cold] Damage",
+      "16% increased [Attack] Speed",
+      "+29 to [Intelligence|Intelligence]",
+      "12% increased [Stun|Stun] Duration"
+     ],
+     "name": "Sorrow Chant Razor Quarterstaff",
+     "price": "2 Exalted",
+     "price_div": 0.0016488046166529267,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Rattling Sceptre",
+     "id": "f5a3ce49b4bd2468d28001dfd4fbefbc5b92aadbddc8f9d9a2a266b17e6592bb",
+     "ilvl": 79,
+     "indexed": "2025-01-13T12:41:18Z",
+     "mods": [
+      "22% increased [Spirit|Spirit]",
+      "+26 to maximum Mana",
+      "+3 to Level of all [Minion|Minion] Skills"
+     ],
+     "name": "Emissary's Rattling Sceptre of the Overseer",
+     "price": "2 Exalted",
+     "price_div": 0.0016488046166529267,
+     "price_type": "~price",
+     "rarity": "Magic"
+    },
+    {
+     "base_type": "Plate Belt",
+     "id": "7b4765307794670b12f8d96b93af68229efa70d76f0d206ba53168ffad4aa7a9",
+     "ilvl": 81,
+     "indexed": "2025-01-16T14:47:35Z",
+     "mods": [
+      "+139 to [Armour]",
+      "+10 to [Strength|Strength]",
+      "+3% to [MaximumResistances|Maximum Fire Resistance]",
+      "+34% to [Resistances|Fire Resistance]"
+     ],
+     "name": "Infernoclasp Plate Belt",
+     "price": "2 Exalted",
+     "price_div": 0.0016488046166529267,
+     "price_type": "~price",
+     "rarity": "Unique"
+    },
+    {
+     "base_type": "Ruby",
+     "id": "6643ad21ee0a546c37745fc49b934068ef1777da4bfd5d173433e509c151bdf3",
+     "ilvl": 81,
+     "indexed": "2025-01-14T16:20:41Z",
+     "mods": [
+      "13% increased [Melee] Damage",
+      "11% increased [Totem] Life",
+      "12% increased [Warcry|Warcry] Speed"
+     ],
+     "name": "Sol Stone Ruby",
+     "price": "2 Exalted",
+     "price_div": 0.0016488046166529267,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Swiftstalker Coat",
+     "id": "015297b6741c39153edd82c7ae9364c4327278dc377afbde75ed0681435faa36",
+     "ilvl": 67,
+     "indexed": "2025-01-26T18:32:16Z",
+     "mods": [
+      "+121 to maximum Life",
+      "+55 to [Spirit|Spirit]",
+      "+32% to [Resistances|Cold Resistance]",
+      "+16% to [Resistances|Lightning Resistance]",
+      "44% reduced [Ignite|Ignite] Duration on you",
+      "2 to 4 [Physical|Physical] [Thorns|Thorns] damage"
+     ],
+     "name": "Phoenix Shell Swiftstalker Coat",
+     "price": "2 Exalted",
+     "price_div": 0.0016488046166529267,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Ruby Ring",
+     "id": "0b10ff4edf5d5ae328f67c2de79a5bb38929260688258676a03599bab3e9f11b",
+     "ilvl": 81,
+     "indexed": "2025-01-19T14:58:14Z",
+     "mods": [
+      "Adds 19 to 24 [Fire] damage to [Attack|Attacks]",
+      "+27 to [Accuracy|Accuracy] Rating",
+      "+119 to maximum Life",
+      "12% increased [ItemRarity|Rarity of Items] found",
+      "+7 to [Strength|Strength]",
+      "55% increased Mana Regeneration Rate"
+     ],
+     "name": "Chimeric Whorl Ruby Ring",
+     "price": "2 Exalted",
+     "price_div": 0.0016488046166529267,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Jade Amulet",
+     "id": "e6c3572d1579672e0f9a919c8e3d04c95ee4decb074a01045222e3d6c5f52fc1",
+     "ilvl": 80,
+     "indexed": "2025-01-19T14:58:14Z",
+     "mods": [
+      "3% increased [Spell] Damage",
+      "36% increased [Evasion|Evasion Rating]",
+      "26% increased [ItemRarity|Rarity of Items] found",
+      "+28 to [Strength|Strength]",
+      "+15% to [Resistances|Fire Resistance]",
+      "+16% to [Resistances|Lightning Resistance]"
+     ],
+     "name": "Rune Noose Jade Amulet",
+     "price": "2 Exalted",
+     "price_div": 0.0016488046166529267,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Ruby",
+     "id": "23dce2adf238c23fbcd800ac201133be6d425e3b4377b03e3901695f528ba9a4",
+     "ilvl": 82,
+     "indexed": "2025-01-16T06:29:39Z",
+     "mods": [
+      "12% increased [Ignite|Ignite] [BuffMagnitude|Magnitude]",
+      "9% increased [Warcry|Warcry] Cooldown Recovery Rate",
+      "Gain 2 [Rage] when [Hit] by an Enemy"
+     ],
+     "name": "Dragon Essence Ruby",
+     "price": "2 Exalted",
+     "price_div": 0.0016488046166529267,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Unset Ring",
+     "id": "672438de8f4945cebe58f4f36211015141b5602295e707cd30c4a2f65cd21581",
+     "ilvl": 80,
+     "indexed": "2025-01-23T15:35:58Z",
+     "mods": [
+      "Adds 2 to 4 [Physical|Physical] Damage to [Attack|Attacks]",
+      "+126 to [Accuracy|Accuracy] Rating",
+      "+91 to maximum Life",
+      "+22 to [Strength|Strength]",
+      "+15 to [Dexterity|Dexterity]",
+      "+27 to [Intelligence|Intelligence]"
+     ],
+     "name": "Bramble Circle Unset Ring",
+     "price": "3 Exalted",
+     "price_div": 0.00247320692497939,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Bladed Quarterstaff",
+     "id": "e82af037976da1150760e3e186ea3331a84a140c26b8d1c66a203f91ab261f2a",
+     "ilvl": 78,
+     "indexed": "2025-01-18T14:38:35Z",
+     "mods": [
+      "70% increased [Physical] Damage",
+      "Adds 2 to 6 [Physical|Physical] Damage",
+      "Adds 10 to 180 [Lightning|Lightning] Damage",
+      "17% increased [Attack] Speed",
+      "[ManaLeech|Leeches] 6.59% of [Physical|Physical] Damage as Mana",
+      "29% increased [Stun|Stun] Duration"
+     ],
+     "name": "Golem Roar Bladed Quarterstaff",
+     "price": "3 Exalted",
+     "price_div": 0.00247320692497939,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Primed Quiver",
+     "id": "57d256e583a9e119828b51359f1563965f2de69f59a26c2064d6b6d16ffbdbaf",
+     "ilvl": 80,
+     "indexed": "2025-01-23T13:32:27Z",
+     "mods": [
+      "Adds 21 to 32 [Fire] damage to [Attack|Attacks]",
+      "Adds 13 to 20 [Cold] damage to [Attack|Attacks]",
+      "Adds 2 to 29 [Lightning] damage to [Attack|Attacks]",
+      "+29 to [Dexterity|Dexterity]",
+      "Gain 50 Life per enemy killed",
+      "23% chance to [Pierce|Pierce] an Enemy"
+     ],
+     "name": "Beast Dart Primed Quiver",
+     "price": "3 Exalted",
+     "price_div": 0.00247320692497939,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Sigil Crest Shield",
+     "id": "09b602377a73d7dbf4e2ea96c1ffc5d6e052a9df04ffb3fc2ecf13c6c7fc4ad2",
+     "ilvl": 78,
+     "indexed": "2025-01-19T07:57:39Z",
+     "mods": [
+      "49% increased [Block] chance",
+      "94% increased [Armour|Armour] and [EnergyShield|Energy Shield]",
+      "+50 to [Spirit|Spirit]",
+      "+21% to [Resistances|Chaos Resistance]"
+     ],
+     "name": "Oaksworn Sigil Crest Shield",
+     "price": "3 Exalted",
+     "price_div": 0.00247320692497939,
+     "price_type": "~price",
+     "rarity": "Unique"
+    },
+    {
+     "base_type": "Utility Belt",
+     "id": "47968b2eea13a06329db3dd8f2b809ff6a87951ece21b9ddef68b47bd5cd3b18",
+     "ilvl": 81,
+     "indexed": "2025-01-19T16:51:22Z",
+     "mods": [
+      "+134 to maximum Life",
+      "+61 to maximum Mana",
+      "8% increased [Charm] Effect Duration",
+      "+32% to [Resistances|Cold Resistance]",
+      "+29% to [Resistances|Lightning Resistance]",
+      "+33 to [StunThreshold|Stun Threshold]"
+     ],
+     "name": "Ambush Buckle Utility Belt",
+     "price": "3 Exalted",
+     "price_div": 0.00247320692497939,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Ruby Ring",
+     "id": "d65973c259167affb57d8aa1f1ab428e282dcec7cd164883f9d732719f046cd8",
+     "ilvl": 80,
+     "indexed": "2025-01-14T16:37:15Z",
+     "mods": [
+      "Adds 3 to 5 [Physical|Physical] Damage to [Attack|Attacks]",
+      "Adds 2 to 52 [Lightning] damage to [Attack|Attacks]",
+      "+179 to maximum Mana",
+      "+19 to [Strength|Strength]",
+      "+35% to [Resistances|Fire Resistance]",
+      "Gain 16 Mana per enemy killed"
+     ],
+     "name": "Damnation Loop Ruby Ring",
+     "price": "3 Exalted",
+     "price_div": 0.00247320692497939,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Ultimate Life Flask",
+     "id": "c5832c28682835c894b1e457787453fe2e64d5c0cd5bf7d07ea189fb9888e2c7",
+     "ilvl": 82,
+     "indexed": "2025-01-12T17:27:14Z",
+     "mods": [
+      "Gains 0.25 Charges per Second",
+      "88% more Recovery if used while on [LowLife|Low Life]"
+     ],
+     "name": "Careful Ultimate Life Flask of the Sylvan",
+     "price": "5 Exalted",
+     "price_div": 0.004122011541632316,
+     "price_type": "~price",
+     "rarity": "Magic"
+    },
+    {
+     "base_type": "Solar Amulet",
+     "id": "b4df5c41fc49f212f19335eaf12d1b197269cf86a189ec8a11be86d748902a2e",
+     "ilvl": 79,
+     "indexed": "2025-01-15T17:23:32Z",
+     "mods": [
+      "+101 to [Accuracy|Accuracy] Rating",
+      "30% increased maximum [EnergyShield|Energy Shield]",
+      "+100 to maximum Mana",
+      "+15 to [Strength|Strength]",
+      "+16% to all [ElementalDamage|Elemental] [Resistances]",
+      "+21% to [Resistances|Fire Resistance]"
+     ],
+     "name": "Rune Scarab Solar Amulet",
+     "price": "5 Exalted",
+     "price_div": 0.004122011541632316,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Azure Amulet",
+     "id": "b955a916fec229a467691f4380f3edc8ad6d4472bbe2fef65b13f5245eec3c55",
+     "ilvl": 79,
+     "indexed": "2025-01-21T16:40:14Z",
+     "mods": [
+      "+34 to maximum Life",
+      "+12 to maximum Mana",
+      "+40 to [Spirit|Spirit]",
+      "+19 to all [Attributes|Attributes]",
+      "+22 to [Dexterity|Dexterity]",
+      "+13 to [Intelligence|Intelligence]"
+     ],
+     "name": "Dragon Charm Azure Amulet",
+     "price": "5 Exalted",
+     "price_div": 0.004122011541632316,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Penetrating Quiver",
+     "id": "ab14c3d57202e6035b413da87060c09ab118e5f514d713a9f386e0a4370af2a1",
+     "ilvl": 73,
+     "indexed": "2025-01-18T11:37:47Z",
+     "mods": [
+      "Adds 18 to 32 [Fire] damage to [Attack|Attacks]",
+      "Adds 5 to 10 [Cold] damage to [Attack|Attacks]",
+      "38% increased [Projectile] Speed",
+      "34% increased [Critical|Critical Hit Chance] for [Attack|Attacks]",
+      "Gain 9 Life per enemy killed",
+      "Gain 5 Mana per enemy killed"
+     ],
+     "name": "Dread Bite Penetrating Quiver",
+     "price": "5 Exalted",
+     "price_div": 0.004122011541632316,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Ceremonial Robe",
+     "id": "aaf391c41c55192436a6f34330f8fb0fcd1ffeea852e71412e5ad5d14871beef",
+     "ilvl": 71,
+     "indexed": "2024-12-27T16:22:26Z",
+     "mods": [
+      "+23 to maximum [EnergyShield|Energy Shield]",
+      "33% increased [EnergyShield|Energy Shield]",
+      "+26 to maximum Life",
+      "+30 to [Spirit|Spirit]",
+      "+20% to [Resistances|Fire Resistance]",
+      "+40% to [Resistances|Cold Resistance]",
+      "8.2 Life Regeneration per second"
+     ],
+     "name": "Entropy Shelter Ceremonial Robe",
+     "price": "5 Exalted",
+     "price_div": 0.004122011541632316,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Lazuli Ring",
+     "id": "c5a3dcb9e0e1008a8e21dd7d5d271ee296a6ed5dd0aec9d80672149ed67f77d3",
+     "ilvl": 80,
+     "indexed": "2025-01-19T08:45:12Z",
+     "mods": [
+      "Adds 1 to 15 [Lightning] damage to [Attack|Attacks]",
+      "11% increased [Lightning] Damage",
+      "+64 to maximum Life",
+      "26% increased [ItemRarity|Rarity of Items] found",
+      "+27% to [Resistances|Fire Resistance]",
+      "4.3 Life Regeneration per second"
+     ],
+     "name": "Morbid Finger Lazuli Ring",
+     "price": "5 Exalted",
+     "price_div": 0.004122011541632316,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Ornate Belt",
+     "id": "6b201f5132fee7e46ee9933c89b0b44baf88946cc6f4f9106d4eb9aa7849b1d0",
+     "ilvl": 83,
+     "indexed": "2025-01-24T13:24:14Z",
+     "mods": [
+      "+97 to [Armour]",
+      "31% increased [Flask] Mana Recovery rate",
+      "24% increased [Charm] Effect Duration",
+      "+24 to [Strength|Strength]",
+      "+15% to [Resistances|Cold Resistance]",
+      "+24% to [Resistances|Chaos Resistance]"
+     ],
+     "name": "Damnation Tether Ornate Belt",
+     "price": "5 Exalted",
+     "price_div": 0.004122011541632316,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Amber Amulet",
+     "id": "430c0570a510016ee405d258ba8d83d3f6cbda3557f17b9cfb9a8faf5aac1064",
+     "ilvl": 78,
+     "indexed": "2025-01-18T07:45:06Z",
+     "mods": [
+      "+144 to maximum Life",
+      "+155 to maximum Mana",
+      "16% increased [ItemRarity|Rarity of Items] found",
+      "25% increased [CriticalDamageBonus|Critical Damage Bonus]",
+      "+22% to [Resistances|Fire Resistance]",
+      "+11% to [Resistances|Chaos Resistance]"
+     ],
+     "name": "Golem Idol Amber Amulet",
+     "price": "5 Exalted",
+     "price_div": 0.004122011541632316,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Ruby",
+     "id": "e4b21f97ba66c4b9a8becabf67455cf9de237ff96a988bfa8fdf092c117552fc",
+     "ilvl": 80,
+     "indexed": "2025-01-08T13:29:51Z",
+     "mods": [
+      "9% increased Life Regeneration rate",
+      "5% of Skill Mana Costs [StatConversion|Converted] to Life Costs",
+      "15% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict"
+     ],
+     "name": "Fulgent Cut Ruby",
+     "price": "5 Exalted",
+     "price_div": 0.004122011541632316,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Bound Sandals",
+     "id": "6606e9a447a4da8403bd3dcc92e81f3f290bc3678612f5d87b5c95affcda167e",
+     "ilvl": 80,
+     "indexed": "2024-12-28T18:14:45Z",
+     "mods": [
+      "25% increased Movement Speed",
+      "36% increased [EnergyShield|Energy Shield]",
+      "+14 to maximum Mana",
+      "7% increased [ItemRarity|Rarity of Items] found",
+      "35% reduced [Attributes|Attribute] Requirements",
+      "+13% to [Resistances|Cold Resistance]",
+      "+76 to [StunThreshold|Stun Threshold]"
+     ],
+     "name": "Golem Hoof Bound Sandals",
+     "price": "5 Exalted",
+     "price_div": 0.004122011541632316,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Ruby",
+     "id": "0193bcfa6f58a8f186b9898491e21e47b8c57b4ac1bd02289bf66ac2294c52ba",
+     "ilvl": 80,
+     "indexed": "2025-01-22T11:16:39Z",
+     "mods": [
+      "7% increased Life Regeneration rate",
+      "8% increased Global [Physical] Damage",
+      "[Minion|Minions] have 11% additional [Physical] Damage Reduction",
+      "22% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] from Equipped [Shield]"
+     ],
+     "name": "Brood Desire Ruby",
+     "price": "5 Exalted",
+     "price_div": 0.004122011541632316,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Primed Quiver",
+     "id": "cc98e3fbd7ff948ed118318f820fbb694ffd36e3b8bf8c72e86799108e0b6c3a",
+     "ilvl": 80,
+     "indexed": "2025-01-14T13:26:36Z",
+     "mods": [
+      "Adds 15 to 26 [Physical|Physical] Damage to [Attack|Attacks]",
+      "Adds 1 to 13 [Lightning] damage to [Attack|Attacks]",
+      "14% increased [Projectile] Speed",
+      "12% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage",
+      "+11 to [Dexterity|Dexterity]",
+      "Gain 4 Mana per enemy killed"
+     ],
+     "name": "Pandemonium Flight Primed Quiver",
+     "price": "5 Exalted",
+     "price_div": 0.004122011541632316,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Primed Quiver",
+     "id": "9f223f0aefb408d495653d68a81f5034b493ad63b7794a0398f5c0087992a805",
+     "ilvl": 82,
+     "indexed": "2025-01-17T15:55:38Z",
+     "mods": [
+      "Adds 7 to 11 [Physical|Physical] Damage to [Attack|Attacks]",
+      "Adds 10 to 14 [Fire] damage to [Attack|Attacks]",
+      "Adds 6 to 8 [Cold] damage to [Attack|Attacks]",
+      "18% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage",
+      "+19 to [Dexterity|Dexterity]",
+      "Gain 4 Mana per enemy killed"
+     ],
+     "name": "Storm Stinger Primed Quiver",
+     "price": "5 Exalted",
+     "price_div": 0.004122011541632316,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Gold Amulet",
+     "id": "d9329320ca2b1e015e3491beed3169a6ee262f27e98012956aeeac6f5a8c6516",
+     "ilvl": 79,
+     "indexed": "2025-01-15T17:23:32Z",
+     "mods": [
+      "22% increased [Spell] Damage",
+      "+16 to maximum [EnergyShield|Energy Shield]",
+      "+123 to maximum Mana",
+      "23% increased [CriticalDamageBonus|Critical Damage Bonus]",
+      "+13 to [Strength|Strength]",
+      "+32% to [Resistances|Cold Resistance]"
+     ],
+     "name": "Apocalypse Idol Gold Amulet",
+     "price": "5 Exalted",
+     "price_div": 0.004122011541632316,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Aegis Quarterstaff",
+     "id": "bfcf0a0958ece7fece642e19668ca70ac323ee23286b560634eb09c7c795f4bb",
+     "ilvl": 82,
+     "indexed": "2025-01-19T08:45:12Z",
+     "mods": [
+      "Adds 8 to 10 [Physical|Physical] Damage",
+      "Adds 46 to 81 [Fire|Fire] Damage",
+      "Adds 26 to 36 [Cold|Cold] Damage",
+      "+4 to Level of all [Melee|Melee] Skills",
+      "+29 to [Dexterity|Dexterity]",
+      "Causes 72% increased [Stun|Stun] Buildup"
+     ],
+     "name": "Bramble Pillar Aegis Quarterstaff",
+     "price": "5 Exalted",
+     "price_div": 0.004122011541632316,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Sandsworn Tiara",
+     "id": "6c0be1fb5634165d1ea20673758be444bde647df8b4129c92f7c3c144a36f92a",
+     "ilvl": 58,
+     "indexed": "2025-01-26T18:33:21Z",
+     "mods": [
+      "+14 to maximum [EnergyShield|Energy Shield]",
+      "20% increased [EnergyShield|Energy Shield]",
+      "+54 to maximum Life",
+      "+2 to Level of all [Minion|Minion] Skills",
+      "15% increased [Critical|Critical Hit] Chance",
+      "+20% to [Resistances|Cold Resistance]"
+     ],
+     "name": "Soul Visage Sandsworn Tiara",
+     "price": "5 Exalted",
+     "price_div": 0.004122011541632316,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Gemini Bow",
+     "id": "c3f5fe3b52cae8da6cb8472208e0de0d511724485ab44b17fae6d039893a847b",
+     "ilvl": 80,
+     "indexed": "2025-01-22T17:26:30Z",
+     "mods": [
+      "Adds 13 to 18 [Cold|Cold] Damage",
+      "Adds 3 to 51 [Lightning|Lightning] Damage",
+      "67% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]",
+      "13% increased [Attack] Speed",
+      "+11 to [Dexterity|Dexterity]",
+      "Gain 10 Mana per enemy killed"
+     ],
+     "name": "Hate Twine Gemini Bow",
+     "price": "5 Exalted",
+     "price_div": 0.004122011541632316,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Bloodstone Amulet",
+     "id": "095711f58e1a2bd6b6efdf9f1bf647b7b29658d43ded9ae5ef8195fd23835195",
+     "ilvl": 80,
+     "indexed": "2025-01-19T17:56:19Z",
+     "mods": [
+      "30% increased [Evasion|Evasion Rating]",
+      "49% increased maximum [EnergyShield|Energy Shield]",
+      "+85 to maximum Mana",
+      "+1 to Level of all [Projectile] Skills",
+      "+17 to [Intelligence|Intelligence]",
+      "+22% to [Resistances|Lightning Resistance]"
+     ],
+     "name": "Torment Scarab Bloodstone Amulet",
+     "price": "5 Exalted",
+     "price_div": 0.004122011541632316,
+     "price_type": "~price",
+     "rarity": "Rare"
+    },
+    {
+     "base_type": "Lunar Amulet",
+     "id": "b65adca0a1202acc045d10111213d1b70358767739dae3440029a10b42729e98",
+     "ilvl": 77,
+     "indexed": "2025-01-15T17:23:25Z",
+     "mods": [
+      "11% increased [Spell] Damage",
+      "+112 to maximum Mana",
+      "39% increased [ItemRarity|Rarity of Items] found",
+      "+10% to [Resistances|Cold Resistance]",
+      "4.2 Life Regeneration per second"
+     ],
+     "name": "Onslaught Noose Lunar Amulet",
+     "price": "5 Exalted",
+     "price_div": 0.004122011541632316,
+     "price_type": "~price",
+     "rarity": "Rare"
+    }
+   ],
+   "league": "Standard",
+   "total": 125,
+   "ts": "2026-12-10T17:50:20Z"
+  }
+ ]
+}

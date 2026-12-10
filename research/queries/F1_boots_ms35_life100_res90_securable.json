@@ -1,0 +1,47 @@
+{
+ "query": {
+  "status": {
+   "option": "securable"
+  },
+  "stats": [
+   {
+    "type": "and",
+    "filters": [
+     {
+      "id": "pseudo.pseudo_increased_movement_speed",
+      "value": {
+       "min": 35
+      }
+     },
+     {
+      "id": "pseudo.pseudo_total_life",
+      "value": {
+       "min": 100
+      }
+     },
+     {
+      "id": "pseudo.pseudo_total_elemental_resistance",
+      "value": {
+       "min": 90
+      }
+     }
+    ]
+   }
+  ],
+  "filters": {
+   "type_filters": {
+    "filters": {
+     "category": {
+      "option": "armour.boots"
+     },
+     "rarity": {
+      "option": "rare"
+     }
+    }
+   }
+  }
+ },
+ "sort": {
+  "price": "asc"
+ }
+}

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>P0(开服验证)报告与方案重评</title>
+<style>
+  body { font-family: -apple-system, "PingFang SC", "Helvetica Neue", sans-serif; max-width: 1040px; margin: 32px auto; padding: 0 20px; color: #1d1d1f; line-height: 1.65; }
+  h1 { font-size: 26px; margin-bottom: 4px; }
+  h2 { font-size: 20px; margin-top: 36px; border-bottom: 2px solid #e5e5ea; padding-bottom: 6px; }
+  h3 { font-size: 16px; margin-top: 22px; }
+  .meta { color: #6e6e73; font-size: 14px; }
+  .lead { background: #f5f5f7; border-left: 4px solid #8e44ad; padding: 12px 18px; margin: 18px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; margin: 10px 0 18px; }
+  th, td { border: 1px solid #d2d2d7; padding: 6px 9px; vertical-align: top; text-align: left; }
+  th { background: #f5f5f7; }
+  .ok { color: #1a7f37; font-weight: 600; }
+  .warn { color: #b35900; font-weight: 600; }
+  .no { color: #6e6e73; font-weight: 600; }
+  .tag { display: inline-block; font-size: 12px; padding: 0 6px; border-radius: 4px; background: #eee; }
+  .adopt { background: #e3f6e8; }
+  .modify { background: #fff3d6; }
+  .defer { background: #ececec; }
+  code { background: #f2f2f2; padding: 1px 4px; border-radius: 3px; font-size: 13px; }
+  ol li, ul li { margin: 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>P0(开服验证)报告与方案重评</h1>
+<div class="meta">2026-12-11 · 对应 Task8(汇总 P0 报告)· 依据:P0 计划 <code>docs/plans/2026-12-10-P0-plan.md</code>、方案评估 <code>docs/proposals/2026-12-10-方案评估.html</code>、研究报告 <code>docs/research/2026-12-10-阶段性价值与真实成交-研究.html</code> · 状态:报告已定;第 4 节的编号改动是提议,等用户确认后再改方案评估和 glossary</div>
+
+<div class="lead">
+<b>结论先行</b>
+<ol>
+<li><b>P0 主体通过。</b>过滤器闭环跑通(改用 F3c(官网新建页粘贴),游戏内已生效)。7 个探针里 ①②③④⑤ 通过;⑥(PoeStash)没做,建议放弃;⑦(凭据隔离)有条件不通过,原因是同一台 NAS 上有一个特权容器。</li>
+<li><b>架构成立。</b>Dots 通过 GitHub 插件读了 AGENTS.md、在独立分支提交并开了 PR,本地校验通过。所以 D7(Dots 为主脑)加 D8(GitHub 私有仓库做契约层)可以照原设计落地。</li>
+<li><b>研究结论改变了重心。</b>定价只认一口价(Instant Buyout),卖价用 QF(快速成交价)并附 A/B/C 置信度。稀有装模板抽样从 P4 提前到 P1,匿名额度就够用。凭据的价值因此收敛到一项:权重升级搜索。</li>
+<li><b>有两处偏离护栏,要纠正。</b>一是探针④试跑时,<code>run_pob2.sh --auth</code> 把凭据交给了第三方代码 pob4agents,这次是经你同意的一次性试跑。二是 wechat 特权容器。前者在 P3 之前改造,后者需要你决定怎么处理。</li>
+<li><b>开服前要就位的只有 3 件事</b>(北京时间 12-12 03:00 开服,距现在约 27 小时):cxapi 每小时存档,因为开服头几个小时的数据过后拿不到;联赛自动切换;不挂凭据的匿名抽样模式。其余工作按 P1 计划在开服后推进。</li>
+</ol>
+</div>
+
+<h2>1. 过滤器闭环(P0a)</h2>
+<p>链路:<code>strategy/rules.yaml</code> → <code>poe2radar/filtergen.py</code>(校验 G4(保守过滤)、基底名、类别名、注入)→ 拼在 NeverSink 0.10.4 SEMI-STRICT 静态版前面 → <code>filters/poe2radar.filter</code> → 官网新建私有在线过滤器 “poe2radar” → 游戏内选用。</p>
+<ul>
+<li><span class="ok">通过</span>:官网显示 “Platform: PoE 2 (Last Valid Version: 0.5.5h)”,说明通过了官方校验;你在游戏里确认已生效。</li>
+<li>落地方式从 F3a(poe2filter 导入)改成 F3c(官网新建页粘贴)。原因是 poe2filter.com 只能导入它自己生成的过滤器。F3c 也是手动操作,但多了一步官方语法校验,比 F3a 更可靠。</li>
+<li><b>开服后的注意点</b>:这次校验的游戏版本是 0.5.5h。1.0 改了底子和词缀,NeverSink 也会发 1.0 版。如果开服后过滤器报错或加载失败,先临时切回 NeverSink 的在线过滤器;等新底子表和 NeverSink 1.0 版都出来后,我重新生成,你再粘贴一次(P1 计划里的 W6)。</li>
+</ul>
+
+<h2>2. 探针结果</h2>
+<table>
+<tr><th style="width:12%">探针</th><th style="width:9%">结果</th><th>证据</th><th style="width:30%">新发现与对方案的影响</th></tr>
+<tr><td>① Dots 读写 GitHub</td><td class="ok">通过</td>
+<td>Dots 读了 AGENTS.md,在 <code>dots/p0-test</code> 分支加了一条 T3 稀有手套规则,并开了 <a href="https://github.com/ZaynShao/poe2radar/pull/1">ZaynShao/poe2radar#1</a>。只改了 <code>strategy/rules.yaml</code>,共 6 行;我在本地跑了校验和渲染,都通过。Dots 复述的职责边界和 AGENTS.md 一致:不手改生成文件、不自行加隐藏规则、不碰凭据。全程用的是 GitHub 插件,没有走 Codex 云任务。</td>
+<td>①还没测“能否按计划定时运行”,放到 P1 验证。<br>提交作者显示为你本人的 GitHub 账号,因为插件以你的身份写入。所以区分 Dots 的改动只能靠分支前缀 <code>dots/</code> 和 PR 描述,P1 要把这条写进 AGENTS.md。<br>PR 上目前没有自动检查,P1 要加 PR 校验工作流。</td></tr>
+<tr><td>② 登录态搜索</td><td class="ok">通过</td>
+<td>NAS 上的 poe-trade 容器带登录态,search 和 fetch 都正常。限速头如下(“次数/窗口”):<br>
+登录(NAS 直连,规则为账号加 IP):search 账号 3/5s;IP 8/10s、15/60s、60/300s、600/3h。fetch 账号 6/4s;IP 12/4s、16/12s、100/300s、1000/3h。<br>
+匿名(Mac 走代理,规则只有 IP):search 5/10s、15/60s、30/300s、600/6h。fetch 12/4s、16/12s、50/300s、1000/6h。</td>
+<td>登录后,5 分钟窗口和长窗口的额度大约是匿名的 2 倍。这和研究报告引用的二手说法“登录不提高单 IP 次数”不符,不过两次测量的出口 IP 不同,仍以 X9(匿名额度实跑实验)为准。<br>研究算过,日常抽样只用掉匿名额度一半余量里的 10–16%,所以多出的额度用不上。</td></tr>
+<tr><td>③ 公开价格源</td><td class="ok">通过</td>
+<td>cxapi 每小时一个快照,有 823 个市场,带 volume_traded(真实成交量)。poe.ninja 有 14 类通货接口和 7 类暗金接口,字段齐全。poe2scout 的端点没找到(404),不是必需。<code>collect.py</code> 加 Actions 每 3 小时一次的采集已经上线。</td>
+<td>poe.ninja 的暗金价是按挂单估的,有假价:上赛季有 3 件暗金都标 6628 Div。暗金价要结合 listingCount 和一口价复核。<br>cxapi 只能按整点时间戳去取,旧历史可能被删,所以要从开服第一小时起自己存档(开服前必做)。</td></tr>
+<tr><td>④ pob4agents</td><td class="warn">功能通过,方式不合规</td>
+<td>在 NAS 上用 Ed25519 签名加 SHA256 校验后安装;带凭据跑了权重搜索(authTier=auth),一次推荐发 3 个请求,约 9 秒。样例角色有 2 行 PoB 不支持的词缀,推荐结果是 0 件,推荐质量还没验证。</td>
+<td><code>--auth</code> 会把凭据挂进 pob2 容器,再以环境变量交给 pob4agents。这偏离了 S1(凭据只挂进 poe-trade 容器)和 S3(只允许我们自己的白名单客户端发请求)。<br>P3 改造:pob4agents 只在访客模式下生成查询,由 poe-trade 的白名单客户端执行;P3 落地前停用 <code>--auth</code>。前提是 pob4agents 能只输出查询而不执行,这一点还要确认。</td></tr>
+<tr><td>⑤ 按账号搜挂单</td><td class="ok">通过</td>
+<td>在 Standard 上搜到 125 件,都是 2025-01 挂的 <code>~price</code> 可议价单(method=psapi,也就是高级仓库页标价),价格在 1–30 Exalted 之间。</td>
+<td>按账号名过滤是公开搜索,理论上匿名就能做,所以 R3(调价建议)不依赖凭据。X6(用户真值回路实验)期间用匿名模式复核一次。</td></tr>
+<tr><td>⑥ PoeStash</td><td class="no">未做</td>
+<td>网站返回 429。</td>
+<td>建议放弃。RK1(读仓库没有正规途径)维持原判断:没挂卖的物品靠你在游戏里按 Ctrl+C,再用 EE2 热键查价。</td></tr>
+<tr><td>⑦ 凭据隔离</td><td class="warn">有条件不通过</td>
+<td>普通容器读不到凭据文件,日志里也没有。但同一台 NAS 上的 wechat 容器是特权模式(privileged),理论上能读宿主机上的任何文件。</td>
+<td>处理选项见第 6 节。由于 D6(凭据走乙方案)要降级,P1 和 P2 全部改走匿名,凭据只在 P3 的权重搜索时才需要,所以这件事可以推迟到 P3 之前再处理。</td></tr>
+</table>
+
+<h3>计划外产出</h3>
+<ul>
+<li><code>poe2radar/collect.py</code> 加 <code>.github/workflows/collect.yml</code>:每 3 小时拉一次 poe.ninja 快照,写到 <code>data/prices/</code>,已经在线跑。</li>
+<li>研究报告和测量脚本(<code>docs/research/</code>、<code>research/</code>,还没提交)。</li>
+<li>NAS 运行手册与 pob2 运行环境(<code>nas/README.md</code> 等 5 个文件,还没提交)。</li>
+<li>BK1(融合推荐过滤器)的前置调研:NeverSink 经济版的 447 个块都带 <code>$type/$tier</code> 标签,可以解析;但经济版全文要登录后才能复制(见驾驶舱日志)。</li>
+</ul>
+
+<h2>3. 用研究结论重新看方案:哪些变了,哪些没变</h2>
+<p><b>没变的</b>:D1–D5(只做 PoE2、国际服、Windows PC、推送走厂商 agent、只搜索不动作)、D7(Dots 为主脑)、D8(GitHub 私有仓库做契约层)、S1–S7(凭据护栏)、G1(赛季型低维护用户)、G5(可追踪可回滚)。P0 的结果都支持这些决定。</p>
+<p><b>变了的</b>有三处,都来自研究报告:</p>
+<ol>
+<li><b>价格口径</b>:从“挂单都算观察”细化为三档。ASK1 是可买到价(去重后最低一口价);QF 是快速成交价,等于 min(ASK3, WALL) 再降一个台阶,附置信度 A/B/C;QP 是耐心价,也就是 WALL(墙价,同一价位堆起来的价格)。所有价格按同一小时的 Divine 归一。</li>
+<li><b>稀有装定价的位置</b>:模板抽样从 P4 提前到 P1。由 Dots 写模板,程序抽样出三档价,阶段指标由程序算、由 Dots 定。</li>
+<li><b>凭据的分量</b>:匿名额度够日常抽样,凭据只剩权重升级搜索一个用途,D6 降为“P3 才用”。</li>
+</ol>
+
+<h2>4. 编号改动提议(待用户确认)</h2>
+<p>态度列:<span class="tag adopt">采纳</span> 照研究建议改;<span class="tag modify">修改后采纳</span> 我对研究建议做了调整;<span class="tag defer">暂缓</span> 先不改。</p>
+<table>
+<tr><th style="width:15%">编号</th><th>现状</th><th>改为</th><th style="width:11%">态度</th></tr>
+<tr><td>G2(三类价值分开算)</td><td>市场、自用、潜在价值分开打分,没给算法</td><td>市场价值用模板的 QF;潜在价值看开放词缀、fractured、做装底子信号;自用价值用 PoB2 的提升量(Gain)</td><td class="adopt">采纳</td></tr>
+<tr><td>G3(挂单≠成交)</td><td>物品价一律标“挂单观察”,只有通货例外</td><td>分三档标签:ASK1、QF(带 A/B/C)、QP;不是一口价的一律算“挂单观察”;cxapi 的例外从通货扩到所有走 Currency Exchange 的可堆叠物</td><td class="adopt">采纳</td></tr>
+<tr><td>G4(保守过滤)</td><td>低置信度规则不能隐藏</td><td>原则不变,补一条:置信度 C 的价格不得进入任何隐藏规则和卖单建议;按阶段变化的规则只加高亮</td><td class="adopt">采纳</td></tr>
+<tr><td>G6(赛季阶段由 Dots 判断)</td><td>结合进度和市场判断,不按日历</td><td>程序算指标(研究报告 Q-E (d))并给出候选阶段;Dots 把定下的阶段写进 <code>strategy/templates.yaml</code> 的 stage 字段;程序从不自己切换阶段</td><td class="adopt">采纳</td></tr>
+<tr><td>D6(凭据走乙方案)</td><td>凭据用来解锁更高额度和权重搜索</td><td>P1、P2 全部走匿名;凭据只在 P3 的权重搜索里用,而且必须经由 poe-trade 的白名单客户端执行,不交给 pob4agents</td><td class="modify">修改后采纳</td></tr>
+<tr><td>D9(NAS 只跑 poe-trade 容器)</td><td>NAS 只持凭据做搜索</td><td>匿名抽样默认也从 NAS 家宽 IP 发出。研究建议“同一客户端、不带 cookie”;我改为<b>另起一个不挂凭据文件的容器</b>,匿名任务在物理上就拿不到凭据,比代码里的开关更可靠。等 X9 证明 Actions 不会被拦,再考虑把匿名抽样迁到 Actions</td><td class="modify">修改后采纳</td></tr>
+<tr><td>S1(凭据只在 poe-trade 容器)</td><td>—</td><td>明确写出:第三方代码(包括 pob4agents)一律不挂凭据;停用 <code>run_pob2.sh --auth</code></td><td class="adopt">采纳(补漏)</td></tr>
+<tr><td>R1(每日识别热门)</td><td>Actions 采集,Dots 结合 BD 研究解读</td><td>“热门词条”定义为模板价格和存活率的变化;meta 由 Dots 人工阅读公开页面,不抓 poe.ninja 的 builds 接口</td><td class="adopt">采纳</td></tr>
+<tr><td>R2(该卖什么、标多少)</td><td>程序估价,Dots 解释</td><td>输出 QF 到 QP 的区间,加置信度和所依据的模板 id</td><td class="adopt">采纳</td></tr>
+<tr><td>R4(按阶段推荐买什么)</td><td>NAS 用登录态跑 pob4agents</td><td>pob4agents 只做离线评估、生成查询;搜索由白名单客户端执行;先过硬门槛,再按每 Divine 带来的提升排序,成本计入 gold fee</td><td class="adopt">采纳</td></tr>
+<tr><td>R6(过滤器动态维护)</td><td>Dots 写策略,程序生成</td><td>加按阶段变化的高亮:开荒期高亮能卖的门槛装,第 2 周起高亮 ilvl 82 底子。研究认为可能要给 match 加数值阈值;我建议先用 HasExplicitMod 的高档位词缀名加 <code>item_level_min</code> 来表达,不扩展 schema。1.0 的词缀名开服后用 FilterBlade 的 Mods.csv 重新校验</td><td class="modify">修改后采纳</td></tr>
+<tr><td>P1(行情和简报)</td><td>Actions 采集 → 简报 → 过滤器</td><td>加入 cxapi Divine 锚(X4)、阶段指标、模板抽样(从 P4 提前)、PR 校验工作流;详见 P1 计划</td><td class="adopt">采纳</td></tr>
+<tr><td>P2(卖侧)</td><td>验收:20 件你查过价的物品做对照</td><td>卖单和改价用 QF/QP;验收改成“20 件真实挂出后 72 小时的成交结果”(X6)</td><td class="adopt">采纳</td></tr>
+<tr><td>P3(买侧)</td><td>build code → pob4agents → 升级链接</td><td>同 R4;验收的 5 个升级都要附 Divine 价和 gold fee</td><td class="adopt">采纳</td></tr>
+<tr><td>P4(稀有估价和词条指数)</td><td>模板抽样、区间估价、回测</td><td>模板抽样移到 P1;P4 只保留区间估价回测和词条指数</td><td class="adopt">采纳</td></tr>
+<tr><td>RK3(限速与数据中心 IP 被拦)</td><td>令牌桶、每日预算、只从 NAS 发</td><td>加 X9;记录限速头里的封禁时长(5 分钟内超过 30 次 search 会被封 30 分钟)</td><td class="adopt">采纳</td></tr>
+<tr><td>RK4(稀有装估价不准)</td><td>只认一口价,给区间和置信度</td><td>具体缓解:窄模板、一维阶梯、A/B/C 置信度、存活修正、用户真值回路</td><td class="adopt">采纳</td></tr>
+<tr><td>RK5(1.0 接口和语法会变)</td><td>做适配层</td><td>开服当天重拉 <code>/data/stats</code> 和 <code>/data/filters</code> 并做 diff;过滤器按 1.0 底子重新生成并重新校验</td><td class="adopt">采纳</td></tr>
+<tr><td>RK6(数据放在 GitHub 上)</td><td>私有仓库,不存凭据</td><td>补一条:Dots 以你的 GitHub 身份提交,只能靠 <code>dots/</code> 分支前缀加 PR 描述来区分;main 分支只接受经 PR 校验的合并</td><td class="adopt">采纳(P0 新发现)</td></tr>
+<tr><td>新增 RK10–RK13</td><td>—</td><td>RK10(模板与 meta 脱节)、RK11(indexed 字段与下架的含义不明)、RK12(把计价单位通胀误判成涨价)、RK13(匿名抽样同样在 trade2 灰区)。应对措施照研究报告</td><td class="adopt">采纳</td></tr>
+<tr><td>Q11(过滤器长期落地方式)</td><td>F1 还是 F3b</td><td>开服第 1 周继续用 F3c 手动粘贴(规则一周改一两次,可以接受);第 1 周结束后和 BK1 一起定 F1、F3b,或者干脆直接关注 NeverSink 经济版加上我们自己的覆盖层</td><td class="defer">暂缓</td></tr>
+<tr><td>Q6、Q9</td><td>Dots 计划与插件;是否接受 GitHub 中转</td><td>探针①已经回答了这两个问题,标为 done</td><td class="adopt">采纳</td></tr>
+</table>
+
+<h2>5. 开服第一周实验(X1–X10)放在哪里</h2>
+<table>
+<tr><th>编号</th><th>内容</th><th>谁做</th><th>何时</th><th>需要的代码(见 P1 计划)</th></tr>
+<tr><td>X4</td><td>Divine 锚定:cxapi 多小时 VWAP 和 poe.ninja 对比</td><td>程序(Actions)</td><td>第 0 天起连续 7 天</td><td>cxapi 每小时存档(开服前)+ 锚定计算</td></tr>
+<tr><td>X9</td><td>匿名额度实跑:NAS 家宽,Actions 作对照</td><td>程序</td><td>第 0–3 天</td><td>匿名容器模式 + 抽样器</td></tr>
+<tr><td>X8</td><td>gold fee 和物品属性的关系</td><td>程序(顺带)</td><td>日常 fetch 时收集</td><td>抽样器落盘时保留 fee</td></tr>
+<tr><td>X1</td><td>一口价和全部挂单的地板价差</td><td>程序</td><td>第 1、3、7 天</td><td>抽样器支持三种状态口径</td></tr>
+<tr><td>X3</td><td>模板粒度与阶梯</td><td>Dots 写模板,程序抽样</td><td>第 1–3 天</td><td>模板校验加抽样器</td></tr>
+<tr><td>X2</td><td>存活率能否代理成交</td><td>程序</td><td>第 1–5 天</td><td>按 id 存活复查</td></tr>
+<tr><td>X7</td><td>改价、挪位、成交在 id 和 indexed 上分别怎么表现</td><td><b>你</b>挂 1–2 件并改价,程序追踪</td><td>第 2–3 天(你到 Act4 以后)</td><td>按账号追踪</td></tr>
+<tr><td>X6</td><td>用户真值回路:按 QF 和 QP 挂出,看 72 小时成交</td><td><b>你</b>挂 10–20 件,程序追踪</td><td>第 2–7 天</td><td>按账号追踪 + QF/QP</td></tr>
+<tr><td>X5</td><td>阶段价格曲线</td><td>程序加 Dots</td><td>第 1–14 天</td><td>三个篮子的指数</td></tr>
+<tr><td>X10</td><td>meta 信号滞后</td><td>Dots 记录,程序加密抽样</td><td>第 5–7 天起</td><td>模板支持临时加密</td></tr>
+</table>
+<p>X1–X10 的结果在第 7 天并入本报告的修订版,作为 P1–P4 参数(置信度阈值、QF 降几个台阶、抽样频率)的依据。</p>
+
+<h2>6. 待你决定</h2>
+<table>
+<tr><th style="width:24%">事项</th><th>选项</th><th style="width:28%">我的建议</th></tr>
+<tr><td>a. 第 4 节的编号改动</td><td>整体采纳 / 逐条调整</td><td>整体采纳。采纳后我再同步改方案评估、AGENTS.md 和 glossary</td></tr>
+<tr><td>b. ⑦ wechat 特权容器</td><td>① 推迟到 P3 之前处理(P1、P2 不用凭据);② 现在就在阿管项目里查它为什么需要 privileged,能去掉就去掉;③ 接受风险</td><td>①。凭据在 P3 之前都闲置,等真要用时再处理,省事</td></tr>
+<tr><td>c. PR #1(Dots 加的测试规则)</td><td>关掉不合并 / 合并</td><td>关掉。那条规则只为测读写,高亮所有稀有手套会增加噪音</td></tr>
+<tr><td>d. 还没提交的文件</td><td>研究报告、研究脚本、nas/ 5 个文件、P0 计划状态更新、本报告</td><td>一起提交</td></tr>
+<tr><td>e. Q11 加 BK1</td><td>开服第 1 周后再定</td><td>暂缓</td></tr>
+</table>
+
+<h2>编号说明</h2>
+<p>本报告沿用方案评估的编号:D#(决策)、G#(设计原则)、S#(凭据护栏)、F#(过滤器落地方式)、R#(需求)、RK#(风险)、P#(分期)、Q#(问题);P0 计划的 Task#、W#(用户配合节点);研究报告的 M1–M10(实测)、X1–X10(第一周实验)。价格统计名:ASK1/ASK3/ASK5 是去重后第 1/3/5 低的一口价;WALL 是墙价,也就是去重后前 20 条里至少 3 条落在同一价位的最低价位;QF 是快速成交价;QP 是耐心价。新编号在你确认后登记到 glossary。</p>
+
+</body>
+</html>

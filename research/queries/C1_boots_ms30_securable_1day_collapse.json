@@ -1,0 +1,45 @@
+{
+ "query": {
+  "status": {
+   "option": "securable"
+  },
+  "stats": [
+   {
+    "type": "and",
+    "filters": [
+     {
+      "id": "pseudo.pseudo_increased_movement_speed",
+      "value": {
+       "min": 30
+      }
+     }
+    ]
+   }
+  ],
+  "filters": {
+   "type_filters": {
+    "filters": {
+     "category": {
+      "option": "armour.boots"
+     },
+     "rarity": {
+      "option": "rare"
+     }
+    }
+   },
+   "trade_filters": {
+    "filters": {
+     "indexed": {
+      "option": "1day"
+     },
+     "collapse": {
+      "option": "true"
+     }
+    }
+   }
+  }
+ },
+ "sort": {
+  "price": "asc"
+ }
+}

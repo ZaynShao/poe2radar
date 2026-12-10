@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>阶段性价值与真实成交 · 研究</title>
+<style>
+:root{
+  --bg:#f7f6f3; --surface:#ffffff; --ink:#1d1d1f; --muted:#5f6368; --line:#e3e1dc;
+  --accent:#8a4b12; --ok:#1e7a46; --mid:#9a6a00; --bad:#b3261e; --info:#1f5f99; --no:#5f6368;
+  --ok-bg:#e6f4ec; --mid-bg:#fbf1d9; --bad-bg:#fbe7e5; --info-bg:#e5eef8; --no-bg:#eceae6; --code:#f0eee9;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#141414; --surface:#1d1d1d; --ink:#ececec; --muted:#a3a3a3; --line:#333333;
+    --accent:#e0a060; --ok:#6fd39a; --mid:#e6c15c; --bad:#ff8a80; --info:#8cb8ea; --no:#b0b0b0;
+    --ok-bg:#16301f; --mid-bg:#33290f; --bad-bg:#3a1a18; --info-bg:#162536; --no-bg:#2a2a2a; --code:#262626;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",sans-serif}
+main{max-width:980px;margin:0 auto;padding:32px 16px 80px}
+h1{font-size:26px;line-height:1.35;margin:0 0 6px}
+h2{font-size:19px;line-height:1.45;margin:46px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3{font-size:16px;margin:26px 0 8px}
+h4{font-size:15px;margin:18px 0 6px}
+p{margin:8px 0}
+.sub{color:var(--muted);font-size:13px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:12px 0}
+.card p:first-child{margin-top:0}
+.lead{font-weight:700;margin-bottom:4px}
+.rec{border-left:4px solid var(--accent)}
+.warn{border-left:4px solid var(--bad);background:var(--bad-bg)}
+.method{border:2px solid var(--ok)}
+.method ol>li{margin:7px 0}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:680px}
+.tw.sm table{min-width:520px}
+th,td{text-align:left;vertical-align:top;padding:9px 11px;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--muted);font-size:12.5px;background:var(--code)}
+tr:last-child td{border-bottom:none}
+.tag{display:inline-block;font-size:11.5px;font-weight:600;padding:0 7px;border-radius:999px;white-space:nowrap;line-height:1.65;vertical-align:1px}
+.t-off{color:var(--ok);background:var(--ok-bg)}
+.t-code{color:var(--info);background:var(--info-bg)}
+.t-meas{color:var(--surface);background:var(--ok)}
+.t-guide{color:var(--no);background:var(--no-bg)}
+.t-rmt{color:var(--bad);background:var(--bad-bg)}
+.t-snip{color:var(--mid);background:var(--mid-bg)}
+.t-inf{color:var(--accent);background:transparent;border:1px solid var(--accent)}
+.t-spec{color:var(--bad);background:transparent;border:1px dashed var(--bad)}
+code{background:var(--code);padding:1px 5px;border-radius:4px;font-size:13px;overflow-wrap:anywhere}
+pre{background:var(--code);padding:12px 14px;border-radius:8px;overflow-x:auto;font-size:12.5px;line-height:1.55;margin:10px 0}
+pre code{background:none;padding:0;overflow-wrap:normal;font-size:12.5px}
+.id{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;color:var(--accent);font-weight:700;white-space:nowrap}
+ul,ol{padding-left:22px;margin:6px 0}
+li{margin:4px 0}
+a{color:var(--accent);overflow-wrap:anywhere}
+.src li{font-size:13px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:12px 0}
+.flow .box{flex:1 1 170px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:13.5px}
+.flow .box b{display:block;margin-bottom:2px}
+.flow .box span{color:var(--muted);font-size:12.5px}
+.flow .box.main{border:2px solid var(--accent)}
+.flow .arr{align-self:center;color:var(--muted);font-size:18px}
+.keys li{margin:7px 0}
+@media (max-width:640px){
+  main{padding:22px 16px 64px}
+  h1{font-size:22px} h2{font-size:17.5px} h3{font-size:15.5px}
+  th,td{padding:7px 9px}
+  .flow .arr{display:none}
+}
+</style>
+</head>
+<body>
+<main>
+
+<h1>只认一口价:PoE2 阶段性价值的识别与定价</h1>
+<div class="sub">2026-12-10 · 状态:<b>研究报告(P0 期间支线)</b> · 对象:PoE2 国际服 1.0「Conquerors of Wraeclast」赛季(北京时间 2026-12-12 03:00 开服)· 编号含义见文末「编号说明」</div>
+
+<div class="card rec">
+<p class="lead">范围与一句话答案</p>
+<p>本报告回答一个问题:新赛季交易里,"真正有价值的部分"怎么识别、怎么定价。答案不是一张静态清单,而是三样东西相乘:<b>Dots 用 BD 与做装知识决定"看什么"</b>(词条组合模板),<b>程序用 Instant Buyout 一口价抽样决定"值多少、好不好卖"</b>,<b>阶段指标决定"现在该卖、该买还是该留"</b>。挂单价与成交价之间的落差大得惊人:本研究在 Standard 联赛实测,同一件暗金项链,"全部挂单"的最低价比"一口价"最低价低约 7000 倍;只看一口价之后,虚价几乎消失。所以全系统只用一口价定价,稀有装给出"区间 + 台阶 + 置信度",并用用户自己真实挂出的卖单做真值回路。正文依次回答 Q-A(阶段性价值与需求迁移)、Q-B(知识与市场数据的分工)、Q-C(真实成交与虚价,末尾给出可成交价估计方法)、Q-D(买侧)、Q-E(系统落地与开服第一周实验),最后列出对现有方案编号的修改建议。依据来自 6 份研究笔记、协调者综合稿,以及 <span class="id">M1</span>–<span class="id">M10</span>(本研究的 10 项匿名只读实测)。</p>
+</div>
+
+<div class="card warn">
+<p class="lead">数据口径警告(读任何数字之前先看)</p>
+<ul>
+<li><b>实测全部在 Standard 上做,只验证方法与字段,不代表新赛季价格。</b>开服前只有 Standard 与 Hardcore 两个永久联赛。Standard 存量巨大、地板极低、老挂单多;新赛季第一周供给少、价格高、变化快,文中的比例和倍数都会不同。</li>
+<li><b>很多价格与汇率数字来自出售通货或代练的商业网站</b>(timesaver、boostmatch、iggm、Switchblade 等,文中标 <span class="tag t-rmt">卖通货站</span>)。它们不给数据出处,同一网站的不同页面互相矛盾,<b>只能当量级参考</b>。</li>
+<li>1.0 改了大量词缀数值,又新增 120 多种底子,0.x 赛季的价格先验整体打折。本文所有阈值和参数都是初值,要用开服第一周的实验 <span class="id">X1</span>–<span class="id">X10</span>(第一周实验清单)校准。</li>
+<li>撰写本报告时没有调用任何 pathofexile.com 接口。<span class="id">M1</span>–<span class="id">M10</span>(本研究实测)由研究阶段以匿名只读方式完成,累计 36 次请求(本会话上限 50),全部返回 200,没有触发 429。</li>
+</ul>
+</div>
+
+<p class="sub">标签:<span class="tag t-off">官方</span> GGG 官方帖与文档 · <span class="tag t-code">代码</span> 开源代码一手阅读 · <span class="tag t-meas">实测</span> 本研究实测 · <span class="tag t-guide">攻略站</span> maxroll、Unstoppable、17173 等攻略与媒体 · <span class="tag t-rmt">卖通货站</span> 商业卖通货/代练站,只当量级 · <span class="tag t-snip">搜索摘要</span> 只见搜索摘要或二手笔记 · <span class="tag t-inf">推断</span> 本报告的推论,不是已核实事实 · <span class="tag t-spec">推测</span> 针对 1.0 的更弱推论。各节「依据」里没有标推断或推测的句子,都是带来源的事实。</p>
+
+<h2>结论先行</h2>
+<ol class="keys">
+<li><b>阶段性价值 = 模板 × 一口价抽样 × 阶段指标,不存在能事先写死的清单。</b>攻略只讲策略不讲价格;宽模板在实测里只能看到 1 Exalted 的倾销地板(<span class="id">M2</span>(宽模板地板实测))。所以由 Dots 写模板,程序抽样,阶段由 Dots 判定(<span class="id">G6</span>(赛季阶段由 Dots 判断))。</li>
+<li><b>只用 Instant Buyout(trade2 <code>status=securable</code>)挂单定价,其余一律算"挂单观察"。</b>依据 <span class="id">M3</span>(Astramentis 一口价 vs 全部挂单实测):全部挂单里 42% 来自离线卖家,最便宜的 10 条全是 1–2 Exalted 的可议价单,而一口价地板是 5 Divine,两者相差约 7000 倍。</li>
+<li><b>一口价地板是"现在点了就能买到"的上限,不是成交价。卖价用 <span class="id">QF</span>(快速成交价)≈ min(<span class="id">ASK3</span>(去重后第 3 低的一口价), <span class="id">WALL</span>(墙价))再低一个台阶,并附置信度 A/B/C。</b>依据:价格呈整数台阶,同一价位会堆成"墙"(<span class="id">M5</span>(价格台阶实测));社区共识是真价在价格簇里,不在离群单上(<a href="https://dadsofexile.com/trade-safety">Dads of Exile</a>、<a href="https://unstoppablepoe.com/en/guides/trade/">Unstoppable</a>)。置信度 C 不进卖单建议,也不触发任何隐藏(<span class="id">G4</span>(保守过滤:低置信度不隐藏))。</li>
+<li><b>"挂单消失"只当流动性代理,不当价格;真值只来自 cxapi 成交量和用户自己的卖单。</b>PoE2 没有公开的 stash river(<a href="https://www.pathofexile.com/developer/docs/reference">GGG 文档</a>、<a href="https://poe.ninja/posts/poe2-unique-items">poe.ninja</a>);实测 <code>indexed</code> 是"最近一次刷新时间"而不是上架时间,刷新后 id 不变(<span class="id">M9</span>(存活复查实测))。</li>
+<li><b>所有价格按同一小时的 Divine 归一。</b>0.5.5 赛季 Div:Ex 约从 65(第 2 天)涨到 270(第 7 天)、740(第 32 天)(<a href="https://timesaver.gg/blog/poe2-divine-exalted-exchange-rate-forbidden-rites-0-5-5">timesaver</a>,卖通货站,只当量级)。不归一,就会把计价通胀误判成物品涨价。Standard 上 cxapi 的 Div↔Ex 小时成交比与 poe.ninja 并不吻合(<span class="id">M7</span>(cxapi 快照分析)),所以要用多小时 VWAP 并交叉校验。</li>
+<li><b>需求按阶段迁移:第 1–3 天门槛装 → 第 1 周中档可用稀有 → 第 2–4 周 ilvl 82 底子与槽位独占词缀 → 中后期追逐件;第 7–10 天前后中档装商品化</b>(拐点只有卖号站一处来源)。1.0 的推测:F2P 放大门槛装需求;reforge 材料让 fractured 底子成为第 2–4 周的做装需求中心。</li>
+<li><b>模板抽样从 <span class="id">P1</span>(行情和简报)就开始,匿名额度足够。</b>匿名每 IP 每 6 小时可做 600 次 search、1000 次 fetch(<span class="id">M1</span>(trade2 查询能力实测)读到的限速头)。按一半余量算,40 个模板每天抽 3 次,只用掉约 10% 的 search 和 16% 的 fetch。<span class="id">D6</span>(凭据走乙方案)的价值收敛到权重搜索这一项。</li>
+<li><b>买侧只看一口价,成本 = 标价 + gold fee;先过硬门槛,再按每 Divine 换来的提升分档排序。</b>实测 gold fee 与价格无关(<span class="id">M4</span>(listing 字段区分一口价实测))。pob4agents 只离线使用;它默认把 POESESSID 放在本地环境变量里,这违反 <span class="id">S1</span>–<span class="id">S7</span>(凭据护栏),不能照搬。</li>
+</ol>
+
+<!-- ============================ Q-A ============================ -->
+<h2>Q-A 阶段性价值:需求从"门槛装"迁到"上限装",第 7–10 天是拐点</h2>
+
+<div class="card rec">
+<p class="lead">推荐</p>
+<p>按四个阶段管理"阶段性价值":每个阶段由 Dots 维护一组"值钱类别"模板,程序按阶段对相应模板加密或降频抽样。需求迁移看三个驱动:<b>①供给增长</b>,第 7–10 天前后做装者大量进场,中档装的利润被压平;<b>②玩家进度</b>,买家从"能进图"的门槛装转向"冲上限"的最高档组合;<b>③计价单位通胀</b>,Div:Ex 从几十涨到数百。"个性化"的另一半是自用价值,即同一件东西对用户的 BD 是不是升级,这由 Q-D 的 PoB2 差值回答;本节只讲市场侧的阶段性价值。</p>
+<p>给用户的四条出手规则 <span class="tag t-inf">推断</span>,待 <span class="id">X5</span>(阶段价格曲线实验)校验:<b>开服前 3 天卖东西尽量收 Divine;门槛装第 1 周内出手、不囤;第 2 周起只留 ilvl 82 底子和带槽位独占词缀的件;交易联赛里不用 Exalted/Divine 做练级装。</b></p>
+</div>
+
+<div class="tw"><table>
+<tr><th style="width:12%">阶段</th><th style="width:16%">需求主体</th><th style="width:38%">值钱类别与例子</th><th style="width:14%">依据强度</th><th style="width:20%">用户该做什么 <span class="tag t-inf">推断</span></th></tr>
+<tr><td><b>开荒</b><br>第 1–3 天</td><td>剧情中、刚到 Act4 解锁交易、刚进图的玩家;1.0 再叠加 F2P 新玩家</td><td><b>门槛装</b>:25%(剧情最快档)→30% 移速鞋加抗;带 2 个符文孔的物理武器;补抗戒指与腰带(Act1 要冰抗、Act2 要火抗);几个 Exalted 一件的练级暗金(<a href="https://maxroll.gg/poe2/getting-started/comprehensive-league-start-leveling-guide">maxroll</a>)。<b>构筑关键件</b>:0.5 赛季某辅助类信念宝石开服 5 天仍约 30 Divine(<a href="https://news.17173.com/content/06072026/000352685.shtml">17173</a>)。<b>通货本身</b>:0.5.5 开服第 2 天 Perfect Chaos ≈ 72 ex,贵过当时约 65 ex 的 Divine(<a href="https://timesaver.gg/blog/poe2-divine-exalted-exchange-rate-forbidden-rites-0-5-5">timesaver</a> <span class="tag t-rmt">卖通货站</span>)</td><td><span class="tag t-snip">中</span> 需求侧有攻略依据,价格没有可靠数据</td><td>卖门槛装、收 Divine;构筑关键件在开服 24–72 小时内按"挂单量骤增、地板消失快"识别</td></tr>
+<tr><td><b>早期图鉴</b><br>第 1 周</td><td>刚进图、往高阶地图冲的玩家</td><td><b>能用的中档稀有</b>:词缀第 3–4 档 + Spirit + 双抗的 ES 胸甲,卖号站估计第 1 周 1–3 Divine(<a href="https://boostmatch.gg/blog/poe-2/articles/poe2-energy-shield-crafting-early-league-profit">boostmatch</a> <span class="tag t-rmt">卖通货站</span>);30–35% 移速鞋加生命和抗;带 2–3 条抗的件;项链 +2 技能等级(<a href="https://unstoppablepoe.com/en/guides/trade/">Unstoppable</a>);Waystone 与 Tablet 续航;Divine 仍便宜</td><td><span class="tag t-rmt">弱–中</span> 主要来自卖号站估计与攻略</td><td>第 1 周内清掉中档件;不长期用 ex 标价,要么每天上调名义价,要么直接标 Divine</td></tr>
+<tr><td><b>终局冲刺</b><br>第 2–4 周</td><td>开始大规模做装的终局玩家</td><td><b>ilvl 82 底子</b>:可出全部最高档词缀(<a href="https://maxroll.gg/poe2/resources/path-of-exile-2-crafting-overview">maxroll 做装总览</a>),35% 移速也要 ilvl 82;<b>槽位独占词缀</b>:项链 +3 技能等级、法系武器 +技能等级、Spirit 胸甲、高物理/暴击武器底子;1.0 推测:最高档 fractured 词缀底子与 reforge 材料</td><td><span class="tag t-rmt">弱</span> 槽位层面有据,价格无据</td><td>只留 ilvl 82 底子与槽位独占词缀件,其余尽快清</td></tr>
+<tr><td><b>中后期</b><br>第 4 周后</td><td>少数重度玩家</td><td>追逐级暗金;接近完美词缀的稀有(如 1.0 胸甲最高档生命 225–250 再加高防和抗);项链 +3/+4;中档稀有与暗金商品化,ex 计价持续通胀</td><td><span class="tag t-rmt">弱</span> 只有汇率趋势作间接证据</td><td>低维护:只卖高价值件;一律按 Divine 看价</td></tr>
+</table></div>
+
+<h3>依据</h3>
+<p><b>开荒期的需求侧证据最扎实。</b>maxroll 开荒指南(0.5.5 版,2026-09-08 更新)写明,剧情中移速鞋的档位随等级解锁:约 1 级 10%、16 级 15%、33 级 20%、46 级 25%,25% 是 65 级前的最快档。进入终局的优先级是 75% 抗性、25–30% 移速鞋和一把能用的武器,新经济里几个 Exalted 就能凑齐。指南还建议交易联赛不要把 Exalted、Chaos、Divine 花在练级装上,并说明要完成 Act4 的 Whakapanu Island 才解锁 Currency Exchange 与异步交易(<a href="https://maxroll.gg/poe2/getting-started/comprehensive-league-start-leveling-guide">maxroll 开荒指南</a> <span class="tag t-guide">攻略站</span>)。35% 移速需要 ilvl 82 的鞋子底(<a href="https://www.sportskeeda.com/mmo/path-exile-2-increase-movement-speed-faster">Sportskeeda</a>、<a href="https://www.mmogah.com/news/path-of-exile-2/poe-2-03-how-to-craft-50-movement-speed-boots">MMOGAH</a> <span class="tag t-snip">搜索摘要</span>)。<span class="tag t-inf">推断</span> 开服头 1–2 天 30% 以上的移速鞋供给极少,因为要先有人进图拿到高 ilvl 底子,这是开荒溢价的结构性来源;买方潮出现在玩家陆续到达 Act4 之后,而不是开服那一刻。</p>
+<p><b>开荒期的溢价集中在少数几类。</b>0.5 赛季,某热门玩法的辅助类信念宝石开服 5 天后仍约 30 Divine(<a href="https://news.17173.com/content/06072026/000352685.shtml">17173 0.5 开荒</a> <span class="tag t-guide">攻略站</span>)。0.1 EA 时,Divine 在兑换处一天内从约 4 涨到 40–60 Exalted(<a href="https://www.pathofexile.com/forum/view-thread/3669686/page/2">官方论坛玩家帖</a> <span class="tag t-off">官方·玩家</span>)。0.5.5 开服第 2 天,Perfect Chaos 约 72 ex、Perfect Exalted 约 70 ex,都高于当时约 65 ex 的 Divine(<a href="https://timesaver.gg/blog/poe2-divine-exalted-exchange-rate-forbidden-rites-0-5-5">timesaver</a> <span class="tag t-rmt">卖通货站</span>,自称数据来自 poe2scout)。<span class="tag t-inf">推断</span> 开荒溢价有三类:门槛装(量大、单价低、成交快)、构筑关键件(价格取决于开服 meta)、通货自身(Divine 起点低,Perfect 级做装通货短期贵过 Divine)。</p>
+<p><b>第 1 周到第 2 周的拐点只有一处低质量来源。</b>boostmatch 估计早期 ES 做装的利润窗口约 7–10 天,之后供给追上,中档 ES 胸甲的利润从约 ×2.5 压到约 ×1.2,第二周后转向小众物品(<a href="https://boostmatch.gg/blog/poe-2/articles/poe2-energy-shield-crafting-early-league-profit">boostmatch</a> <span class="tag t-rmt">卖通货站</span>,作者估计,无数据)。Unstoppable 交易指南(页面日期 2026-11-28,价格是作者所在赛季的快照)说赛季初抗性与白底更值钱、后期门槛升高;项链 +2 技能等级赛季初就能卖,后期要 +3/+4 才值得查价(<a href="https://unstoppablepoe.com/en/guides/trade/">Unstoppable</a> <span class="tag t-guide">攻略站</span>)。终局做装多在 ilvl 82 以上的底子上进行(<a href="https://maxroll.gg/poe2/resources/path-of-exile-2-crafting-overview">maxroll 做装总览</a> <span class="tag t-snip">搜索摘要</span>);EE2 源码把 82 定为大多数物品"再高也不再解锁新档"的等级,法杖与魔杖是 81(<a href="https://github.com/Kvan7/Exiled-Exchange-2/blob/master/renderer/src/web/price-check/filters/common.ts">EE2 common.ts</a> <span class="tag t-code">代码</span>)。项链是技能等级的主要来源,+3 技能等级被当作项链的槽位独占词缀(<a href="https://boostmatch.gg/blog/poe-2/articles/poe2-league-start-gearing-guide">boostmatch 开荒装备指南</a> <span class="tag t-snip">搜索摘要</span>)。</p>
+<p><b>计价单位通胀方向一致,幅度只能当量级。</b>0.5.5 的 Div:Ex:第 2 天约 65、第 5 天约 180、第 7 天约 270、第 32 天约 740、第 43 天约 807(<a href="https://timesaver.gg/blog/poe2-divine-exalted-exchange-rate-forbidden-rites-0-5-5">timesaver 汇率页</a>、<a href="https://timesaver.gg/blog/poe2-divine-exalted-value-end-of-league-740-to-1">timesaver "740 to 1"</a> <span class="tag t-rmt">卖通货站</span>,部分只见搜索摘要)。0.3:第 1 周约 55,第 2 周末约 280,长期约 650(<a href="https://www.iggm.com/news/poe-2-1-0-curb-inflation-keep-new-players-around">iggm</a> <span class="tag t-rmt">卖通货站</span>,无出处)。Switchblade 却说 0.5 后比率稳定在 100:1 以下,与上述数字冲突(<a href="https://www.switchbladegaming.com/path-of-exile-2/economy-guide-4/">Switchblade</a> <span class="tag t-rmt">卖通货站</span>)。来源给的解释是 Exalted 持续大量掉落,而 Divine 没有商店配方、掉率很低。<span class="tag t-inf">推断</span> 1.0 的先验路径大约是:第 1–2 天 50–70 ex/div,第 5 天 150–200,第 7 天 250–300,第 4–5 周 600–800。这意味着开服头 2–3 天卖东西要收 Divine,同一个 Divine 一周后约值 4 倍的 Exalted;第 1 周内用 ex 标价的物品要每天上调名义价。</p>
+
+<h3>1.0 特有的变化</h3>
+<p>以下"已确认改动"来自攻略站与补丁转录,其中补丁英文转录是第三方镜像,疑似由中文版回译,官方原帖未取得(<a href="https://github.com/jackietieu/path-of-exile-2-1.0-patch-notes-en">1.0 补丁转录</a> <span class="tag t-snip">非官方镜像</span>)。"影响"一列全部是推测。</p>
+<div class="tw"><table>
+<tr><th style="width:38%">已确认改动(来源)</th><th style="width:40%">对阶段性价值的影响 <span class="tag t-spec">推测</span></th><th style="width:22%">开服后怎么验证</th></tr>
+<tr><td>1.0 于 2026-12-11 同日转免费(F2P)(<a href="https://www.pcgames.de/Path-of-Exile-2-Spiel-72499/Specials/Patch-10-Casual-Highlights-1560281">PC Games</a>、<a href="https://comicbook.com/gaming/news/path-of-exile-2-1-0-patch-notes-officially-revealed-bringing-major-changes-to-the-game/">ComicBook</a>)</td><td>门槛装(抗、移速、练级武器、练级暗金)的买方更多、成交更快;新玩家不懂交易,早期误标价和乱价更多</td><td><span class="id">X1</span>(一口价 vs 全部挂单地板差实验)看虚价比例;<span class="id">X5</span>(阶段价格曲线实验)看练级模板</td></tr>
+<tr><td>新增 Act 5–6(24 个区域),移除 Interludes(<a href="https://www.pcgames.de/Path-of-Exile-2-Spiel-72499/Specials/Patch-10-Casual-Highlights-1560281">PC Games</a>、<a href="https://www.poe-vault.com/poe2/news/path-of-exile-2-1-0-patch-notes-the-biggest-changes">poe-vault</a>)</td><td>剧情结构变了,开荒买方潮的时间点可能与 0.x 不同;"Act4 解锁交易"是 0.5.5 的规则,1.0 需复核</td><td>开服当天确认 Ange 的解锁位置;看 cxapi 成交量从第几小时起放量</td></tr>
+<tr><td>城堡金库掉落 reforge 材料,把不要的词缀换成<b>随机 fractured 词缀并锁定</b>(<a href="https://www.poe-vault.com/poe2/news/path-of-exile-2-1-0-patch-notes-the-biggest-changes">poe-vault</a>);Fracturing Orb 改为要求 4 条<b>可 fracture</b> 的词缀,desecrated 词缀不能 fracture(<a href="https://github.com/jackietieu/path-of-exile-2-1.0-patch-notes-en">转录</a>)</td><td>fractured 底子成为第 2–4 周的做装需求中心;但随机 fractured 会泛滥,只有"被锁的那条是高档且有需求"才值钱;材料本身第 1 周贵,随后随城堡普及下行</td><td>建 fractured 底子模板(<code>pseudo_number_of_fractured_mods</code>);若材料可堆叠,看 cxapi</td></tr>
+<tr><td>多件暗金重做,旧物品可用 Divine 升级到新数值(<a href="https://www.poe-vault.com/poe2/news/path-of-exile-2-1-0-patch-notes-the-biggest-changes">poe-vault</a>)</td><td>Divine 需求更强,开服时 Div:Ex 的低位可能更短;同名暗金新旧版本并存,价格分层</td><td><span class="id">X4</span>(Divine 锚定实验)的斜率;暗金模板按新旧数值分开</td></tr>
+<tr><td>新职业 Duelist 与 Shadow;新武器剑、匕首、陷阱,新增 40 多种剑、20 多种匕首、20 多种陷阱底子,另有 120 多种其他新底子;盾分三类(<a href="https://www.pcgames.de/Path-of-Exile-2-Spiel-72499/Specials/Patch-10-Casual-Highlights-1560281">PC Games</a>、<a href="https://github.com/jackietieu/path-of-exile-2-1.0-patch-notes-en">转录</a>)</td><td>新武器类的高物理/暴击底子在第 1–2 周供不应求;开服 meta 不可预知,构筑关键件溢价最大</td><td>Dots 在开服 24–72 小时内补模板;<span class="id">X10</span>(meta 滞后实验)</td></tr>
+<tr><td>护符槽上限 3→6,部分 Spirit 消耗下调(<a href="https://www.poe-vault.com/poe2/news/path-of-exile-2-1-0-patch-notes-the-biggest-changes">poe-vault</a>);腰带 implicit 改为 +1–2 Charm Slots(<a href="https://github.com/jackietieu/path-of-exile-2-1.0-patch-notes-en">转录</a>)</td><td>Charm 与 Spirit 相关词缀的需求上升</td><td>Spirit 胸甲、护符槽腰带模板</td></tr>
+<tr><td>Atlas 天赋树满树约 70 点,Atlas Commanders 自动推进(<a href="https://www.pcgames.de/Path-of-Exile-2-Spiel-72499/Specials/Patch-10-Casual-Highlights-1560281">PC Games</a>、<a href="https://pathofexile2.wiki.fextralife.com/All_Leagues_Guide">fextralife</a>)</td><td>推图节奏加快,第 1 周→第 2 周的需求迁移可能比 0.x 更早</td><td>15 阶以上 Waystone 在售量何时放量</td></tr>
+<tr><td>数值改动:Martial 武器暴击改为 local;胸甲最高档生命 225–250;戒指元素伤害最高档上调;施法速度、箭袋最高档下调;手套不再出暴击伤害(<a href="https://github.com/jackietieu/path-of-exile-2-1.0-patch-notes-en">转录</a>)</td><td>0.x 的档位表与价格先验失效;老经验"某词缀值钱"可能不成立</td><td>开服当天重拉 <code>/data/stats</code>;从 fetch 返回的档位与等级重建阈值</td></tr>
+<tr><td>trade2 数据端点里已出现 sanctified、twice_corrupted、mutated、foreseeing、ward(Runic Ward)等过滤字段(<span class="id">M1</span>(trade2 查询能力实测) <span class="tag t-meas">实测</span>)</td><td><span class="tag t-inf">推断</span> 部分 1.0 新机制已提前进入数据端点</td><td>开服当天重拉并做 diff</td></tr>
+</table></div>
+
+<h3>不确定性与需开服验证的点</h3>
+<ul>
+<li>0.x 各赛季都<b>没有</b>"开服 1–3 天移速鞋、练级武器、抗性装"的可靠成交价;第 7–10 天拐点只有卖号站一处来源。交给 <span class="id">X5</span>(阶段价格曲线实验)。</li>
+<li>1.0 的交易解锁位置,以及 Merchant's Tab 是否随 F2P 调整,都未确认。</li>
+<li>reforge 材料的官方英文名、能否交易、是否走 Currency Exchange,都未确认(转录疑似回译)。</li>
+<li>Div:Ex 先验路径来自互相矛盾的卖通货站,只用来设"每天上调 ex 标价"这类方向性规则,不用来定数。</li>
+</ul>
+
+<!-- ============================ Q-B ============================ -->
+<h2>Q-B 知识决定"看什么",市场决定"值多少",缺了哪边都会出错</h2>
+
+<div class="card rec">
+<p class="lead">推荐:两者结合,分工写死</p>
+<p><b>BD 与做装知识(Dots)</b>负责产出和淘汰"词条组合模板",解决冷启动和"该盯什么"。<b>市场数据(程序)</b>负责给每个模板定价、测流动性、测需求是否在涨。确定性的部分全部交给程序:词缀解析、模板匹配、抽样统计、Divine 归一、置信度分级、过滤器生成。需要读 meta、解释异常、定阶段、写建议的部分交给 Dots。两边通过两个新契约文件闭环:Dots 写 <code>strategy/templates.yaml</code>,程序写 <code>data/templates/&lt;date&gt;.json</code>(都是提议,本次未创建)。meta 信号由 Dots 低频阅读公开页面得到,<b>不做成程序自动依赖</b>,因为 poe.ninja 声明其 builds 类端点不供第三方使用。</p>
+</div>
+
+<div class="flow">
+  <div class="box main"><b>Dots · 知识</b><span>读补丁、公开 build 页面、社区 → 起草或淘汰模板,写依据与 confidence</span></div>
+  <div class="arr">→</div>
+  <div class="box"><b>程序 · 市场</b><span>按模板做一口价抽样:去重、Divine 归一、统计量、存活率、置信度</span></div>
+  <div class="arr">→</div>
+  <div class="box"><b>契约层</b><span><code>data/templates/&lt;date&gt;.json</code> + 阶段指标(提议)</span></div>
+  <div class="arr">→</div>
+  <div class="box main"><b>Dots · 判断</b><span>定阶段(<span class="id">G6</span>(赛季阶段由 Dots 判断)),解释异常,写简报与卖/留/买建议,回头改模板</span></div>
+</div>
+
+<div class="tw"><table>
+<tr><th style="width:18%"></th><th style="width:41%">能解决</th><th style="width:41%">不能解决</th></tr>
+<tr><td><b>知识侧</b><br>BD 研究 + 做装经验</td><td>哪些词条组合"可能有人要"(槽位核心维度:鞋子移速加总抗、项链 +技能等级、胸甲 Spirit 或生命);底子有没有做装价值(ilvl、空缀、fractured);冷启动:开服第 1 天还没有价格时,也知道该盯什么</td><td>值多少、卖不卖得动;会滞后于 meta(新 build 让冷门词缀变成硬需求);0.x 经验在 1.0 数值改动后失效;做装期望成本算不准,因为词缀权重拿不到</td></tr>
+<tr><td><b>市场侧</b><br>一口价抽样 + cxapi + poe.ninja / poe2scout</td><td>每个模板的可买到价、快速成交价、墙价、离散度、流动性(存活率),以及价格随阶段的变化;通货与可堆叠物的真实成交量</td><td>为什么值钱;发现还没人挂单的新组合;宽模板或稀薄市场里得不到信息(<span class="id">M2</span>(宽模板地板实测):宽模板的地板就是最小计价单位)</td></tr>
+</table></div>
+
+<div class="tw"><table>
+<tr><th style="width:50%">确定性程序可以做(可写单测)</th><th style="width:50%">必须由 Dots 判断</th></tr>
+<tr><td><ul>
+<li>词缀解析:fetch 已返回每条词缀的档位、词缀等级、该档数值区间(<span class="id">M8</span>(fetch 词缀结构实测)),可算档内百分位、前缀还是后缀、还剩几个空位</li>
+<li>开放词缀计数(<code>pseudo_number_of_empty_prefix_mods</code> 等,<span class="id">M1</span>(trade2 查询能力实测))、ilvl 与底子门槛、"有做装价值"判定(借用 EE2 规则)</li>
+<li>模板匹配,包括去掉 rune/augment 词缀后的本地复核</li>
+<li>一口价抽样、按账号去重、Divine 归一、<span class="id">ASK1</span>(去重后最低一口价)/<span class="id">ASK3</span>/<span class="id">ASK5</span>、<span class="id">WALL</span>(墙价)、离散度、存活率、阶段指标</li>
+<li>置信度 A/B/C 分级;异常低价打标(不删)</li>
+<li>过滤器规则生成与校验(现有 <code>poe2radar/filtergen.py</code>,<span class="id">G4</span>(保守过滤)由校验器强制)</li>
+</ul></td><td><ul>
+<li>读 meta(补丁、公开 build 页面、社区)→ 起草、淘汰模板,写 note</li>
+<li>解释异常:价格跳变是 meta 变化、操纵还是错标</li>
+<li>阶段判断(<span class="id">G6</span>(赛季阶段由 Dots 判断)),程序只给指标与候选</li>
+<li>写简报,在"卖、留、买"之间取舍</li>
+<li>给模板和过滤器规则定 confidence;隐藏规则仍须用户批准(<span class="id">G4</span>(保守过滤))</li>
+<li>超出模板覆盖范围的单件物品复核</li>
+</ul></td></tr>
+</table></div>
+
+<h3>依据</h3>
+<p><b>词缀结构可以直接从 trade2 算出来。</b>fetch 返回的每条显式词缀都带展示文本、stat id、词缀名,以及 <code>mods[].tier</code>(取值形如 词缀档位 P3(前缀第 3 档)、词缀档位 S2(后缀第 2 档))、<code>mods[].level</code>(词缀等级要求)和 <code>magnitudes[].min/max</code>(该档数值区间);<code>extended</code> 里还有武器 dps/pdps/edps 和词缀到 stat id 的映射(<span class="id">M8</span>(fetch 词缀结构实测) <span class="tag t-meas">实测</span>)。rare_valuation 笔记留下的缺口"交易站是否给出词缀档位",已被这条实测补上。pseudo 里有对做装底子特别有用的计数,包括空前缀、空后缀、fractured 词缀数和 desecrated 词缀数(<span class="id">M1</span>(trade2 查询能力实测) <span class="tag t-meas">实测</span>;<a href="https://github.com/yehshune/PoeXD-Extension/blob/main/public/json/poe2/locales/en/trade-filters.json">官方 filters 缓存副本</a> <span class="tag t-code">代码</span>)。</p>
+<p><b>EE2 源码给出了可以直接照搬的确定性估值规则。</b>数值默认上下浮动 10%;"精确搜索"只自动勾选档位在最高两档以内的显式词缀;空缀用 "# Empty Modifier" 伪属性表示;fractured 物品只用 fractured 词缀搜索(<a href="https://github.com/Kvan7/Exiled-Exchange-2/blob/master/renderer/src/web/price-check/filters/create-stat-filters.ts">EE2 create-stat-filters.ts</a> <span class="tag t-code">代码</span>)。"有做装价值"的判定是:物品可修改,并满足以下任一条件:fractured、ilvl 不低于"有用上限减 15"、augment 插槽比正常多、品质高于 20(<a href="https://github.com/Kvan7/Exiled-Exchange-2/blob/master/renderer/src/web/price-check/filters/common.ts">EE2 common.ts</a> <span class="tag t-code">代码</span>)。EE2 最后一次提交在 2026-09-06,还没针对 1.0 更新(<a href="https://github.com/Kvan7/Exiled-Exchange-2/releases">EE2 releases</a> <span class="tag t-code">代码</span>),所以只借规则,不借它的数据文件。</p>
+<p><b>知识侧有三处硬伤,只能由数据或人兜底。</b>其一,档位编号方向混乱:官方论坛帖指出 PoE2 游戏内档位编号与 PoE1 相反,数字越大越好(<a href="https://www.pathofexile.com/forum/view-thread/3678333">官方论坛 3678333</a> <span class="tag t-off">官方·玩家</span>),而 Mobalytics 仍写"第 1 档最高"(<a href="https://mobalytics.gg/poe-2/guides/item-modifiers">Mobalytics</a> <span class="tag t-snip">搜索摘要</span>)。因此内部只存"词缀等级 + 区间 + 档内百分位",不存裸档位号。其二,词缀权重拿不到:poe2db 明说 modifier weight 无法从游戏文件获得(<a href="https://poe2db.tw/us/Boots_dex">poe2db</a> <span class="tag t-guide">攻略站</span>),所以"做装还是直接买"默认推荐直接买成品。其三,pseudo 汇总会把 rune/augment 词缀算进去,PoB2 因此对 PoE2 关闭了 pseudo 映射(<a href="https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/Classes/TradeQueryGenerator.lua">PoB2 TradeQueryGenerator.lua</a> <span class="tag t-code">代码</span>);模板若用 pseudo 总抗或总生命筛选,fetch 后必须本地复核。</p>
+<p><b>1.0 让旧阈值整体失效,必须开服后重建。</b>repoe-fork 的 PoE2 数据导出当前仍是 0.5.5.1(<a href="https://github.com/repoe-fork/poe2">repoe-fork/poe2</a> <span class="tag t-code">代码</span>);1.0 改了武器暴击、胸甲生命、施法速度等大量数值(<a href="https://github.com/jackietieu/path-of-exile-2-1.0-patch-notes-en">转录</a>)。开服后应从 trade2 <code>/data/stats</code> 和 fetch 返回的档位与等级重建模板阈值。</p>
+<p><b>只有市场数据也不行。</b>宽模板(稀有鞋子、移速 ≥30%)在 Standard 上三种 status 的总数都被截断在 10000,一口价最便宜的 30 条全是 1 Exalted,来自 30 个不同账号(<span class="id">M2</span>(宽模板地板实测) <span class="tag t-meas">实测</span>)。没有知识去收窄模板,"最低价"永远等于一个最小计价单位。</p>
+<p><b>meta 信号有价值,但不能程序化抓取。</b>二手资料称热门 build 走红后,相关装备会在约 12–48 小时内涨价(<a href="https://poetrades.net/poe-ninja-economy-guide/">poetrades</a> <span class="tag t-snip">搜索摘要</span>);也有人建议急涨后等约 48 小时再相信,以防操纵(<a href="https://www.switchbladegaming.com/path-of-exile-2/economy-guide-4/">Switchblade</a> <span class="tag t-rmt">卖通货站</span>)。poe.ninja 文档把 economy overview 定为受支持的公开接口,builds、profile、character 等端点则是内部接口,<b>不供第三方使用</b>,滥用会被封(<a href="https://poe.ninja/docs/api">poe.ninja API 文档</a> <span class="tag t-snip">搜索摘要</span>,原页 403)。协调稿早期把"poe.ninja builds 等级分布"列为程序指标;按这条政策,本报告改为 Dots 的人工观察项。<span class="tag t-inf">推断</span> 攻略普遍只讲策略不讲价格,说明阶段性价值没法靠静态知识库给出,必须有自己的采集数据。</p>
+
+<h3>不确定性</h3>
+<ul>
+<li>fetch 里档位数字的方向(词缀档位 P3(前缀第 3 档)是好是坏)未核实;判断高低时以词缀等级 <code>level</code> 为准,不依赖档位数字。</li>
+<li>1.0 各槽位的完整档位表要等 repoe 重新导出,或从开服后抽样数据中反推。</li>
+<li>Dots 读 meta 的速度能否赶上价格变化,由 <span class="id">X10</span>(meta 滞后实验)回答。</li>
+</ul>
+
+<!-- ============================ Q-C ============================ -->
+<h2>Q-C 只有一口价可信:全部挂单的地板低了约 7000 倍,"消失"只能当流动性代理</h2>
+
+<div class="card rec">
+<p class="lead">推荐</p>
+<p>全系统<b>只用 Instant Buyout(<code>status=securable</code>)挂单定价</b>,非一口价一律标"挂单观察"。一口价地板是买方"现在能买到的价",是上限,不是成交价。卖方报价用 <span class="id">QF</span>(快速成交价)和 <span class="id">QP</span>(耐心价),并附置信度 A/B/C。"挂单消失"只作流动性代理,不换算成价格。真值只来自两处:<b>cxapi 成交量</b>(覆盖通货和所有在 Currency Exchange 交易的可堆叠物),以及<b>用户自己的卖单结果</b>。具体算法见本节末尾的"可成交价估计方法"。</p>
+</div>
+
+<h3>虚价有哪些形态,一口价能挡掉多少</h3>
+<div class="tw"><table>
+<tr><th style="width:15%">形态</th><th style="width:35%">证据</th><th style="width:24%">在一口价里还存在吗</th><th style="width:26%">程序对策</th></tr>
+<tr><td><b>假低价 / 压价</b></td><td>私聊交易时代,有人把约 300 Exalted 的物品反复挂成 1 Exalted,而且跨多个账号;卖家没有义务按挂单价成交(<a href="https://www.pathofexile.com/forum/view-thread/3679453">官方论坛 3679453</a> <span class="tag t-off">官方·玩家</span>;<a href="https://www.pathofexile.com/forum/view-thread/3675771">3675771</a>)</td><td><span class="tag t-inf">推断</span> 基本失效:一口价先完成者得、价格锁定,挂低价就会真的被买走</td><td>只用 securable;仍给异常低价打标(<span class="id">ASK1</span>(去重后最低一口价)&lt; 0.5 × <span class="id">ASK3</span>(第 3 低))</td></tr>
+<tr><td><b>过期 / 离线 / AFK</b></td><td>全部挂单最便宜的 10 条里有 9 条卖家离线,标价类型都是 <code>~price</code>,最老的 704 天(<span class="id">M3</span>(Astramentis 一口价 vs 全部挂单实测) <span class="tag t-meas">实测</span>);宽模板一口价最便宜 30 条距上次刷新的中位数为 56.5 天,63% 超过 30 天(<span class="id">M2</span>(宽模板地板实测) <span class="tag t-meas">实测</span>)</td><td>卖家离线不影响一口价成交(一口价单的 <code>account.online</code> 为 null,<span class="id">M4</span>(listing 字段区分一口价实测));但"倾销地板"仍在</td><td>只用 securable;模板收窄;地板等于最小计价单位的"饱和模板"定为置信度 C</td></tr>
+<tr><td><b>同账号多挂</b></td><td>一口价前 20 条里,一个账号挂了 4 条(<span class="id">M6</span>(同账号多挂实测) <span class="tag t-meas">实测</span>)</td><td>存在</td><td>查询带 <code>collapse</code>,本地再按账号去重</td></tr>
+<tr><td><b>非主流币种标价</b></td><td>EE2 在异步交易上线约两周后加了"多数挂单用非主流币种"的警告(<a href="https://github.com/Kvan7/Exiled-Exchange-2/blob/master/renderer/src/web/price-check/trade/TradeListing.vue">EE2 TradeListing.vue</a> <span class="tag t-code">代码</span>);同一价位出现 5 种币种(<span class="id">M5</span>(价格台阶实测) <span class="tag t-meas">实测</span>)</td><td>存在</td><td>按当小时汇率统一折算;非主流币种占多数时降置信度</td></tr>
+<tr><td><b>高价锚定</b></td><td>卖家上架和成交都不花 gold,gold 由买家付(<a href="https://www.pathofexile.com/forum/view-thread/3828185">GGG 异步交易 FAQ</a> <span class="tag t-off">官方</span>)</td><td>存在,而且没有成本</td><td>不信高尾:<span class="id">WALL</span>(墙价)和 <span class="id">QP</span>(耐心价)只从低区取</td></tr>
+<tr><td><b>已售未刷新</b></td><td>fetch 结果类型里有顶层 <code>gone</code> 字段(<a href="https://github.com/Kvan7/Exiled-Exchange-2/blob/master/renderer/src/web/price-check/trade/pathofexile-trade.ts">EE2 pathofexile-trade.ts</a> <span class="tag t-code">代码</span>);170 条样本里没出现过(<span class="id">M10</span>(listing 字段频次实测))</td><td>可能存在</td><td>被别人抢先时顺延到下一条;记录 <code>gone</code></td></tr>
+<tr><td><b>封号账号的挂单</b></td><td>国服玩家称查价显示的低价大多"挂着但买不了",因关联账号已被封(<a href="https://news.17173.com/z/poe2/content/09292025/005023570.shtml">17173 国服</a> <span class="tag t-guide">攻略站</span>)</td><td>国际服未验证</td><td>存活复查会把"永远不消失的低价"标为可疑</td></tr>
+</table></div>
+<p>GGG 自己的机制性对策是:改价或下架有冷却期,目的是防滥用;物品放入后要过一段宽限期才进交易索引;先完成交易的人得到物品。冷却期和宽限期的具体时长都没有公布(<a href="https://www.pathofexile.com/forum/view-thread/3828185">GGG 异步交易 FAQ</a> <span class="tag t-off">官方</span>)。</p>
+
+<h3>异步交易让"一口价"成为最接近真实的报价</h3>
+<p><b>机制(事实)。</b>异步交易随 0.3.0 于 2025-08-29 上线。卖家把物品放进 Merchant's Tab,经 Act4 的 NPC Ange 上架,每件单独定价,上架与成交对卖家都不花 gold。买家点 Secure Item 传送到卖家藏身处,卖家离线也能买。买家另付一笔 gold 税,金额随物品稀有度与掉落等级缩放,归系统、不归卖家。私聊面交方式仍然并存(<a href="https://www.pathofexile.com/forum/view-thread/3828185">GGG FAQ</a> <span class="tag t-off">官方</span>;<a href="https://maxroll.gg/poe2/resources/trade-in-path-of-exile-2">maxroll 交易指南</a> <span class="tag t-guide">攻略站</span>)。买下时价格锁定,中途不能被换货或抬价(<a href="https://dadsofexile.com/trade-safety">Dads of Exile</a> <span class="tag t-guide">攻略站</span>)。trade2 的 <code>status</code> 有五档:<code>securable</code> = Instant Buyout,<code>available</code> = Instant Buyout 加在线面交,另有 <code>online</code>、<code>onlineleague</code>、<code>any</code>(<a href="https://github.com/yehshune/PoeXD-Extension/blob/main/public/json/poe2/locales/en/trade-filters.json">官方 filters 缓存副本</a> <span class="tag t-code">代码</span>;<span class="id">M1</span>(trade2 查询能力实测) <span class="tag t-meas">实测</span>)。</p>
+<p><b>实测对比(Standard,只看方法)。</b>暗金项链 Astramentis 的挂单总数:any 3663,available 2112,securable 2049。即 56% 是一口价,63 条是在线面交,其余 1551 条(42%)是离线卖家的挂单。any 按价格升序最便宜的 10 条全是 1–2 Exalted、可议价、9/10 卖家离线;securable 升序最低 5 Divine(且是 corrupted),第 5 低 12 Divine,第 10 低 18 Divine,前 20 条中位约 18.5 Divine(<span class="id">M3</span>(Astramentis 一口价 vs 全部挂单实测) <span class="tag t-meas">实测</span>)。按 Standard 当时约 1393 ex/div 折算,两个地板相差约 7000 倍。</p>
+<p><b>怎么从字段上认出一口价。</b>130 条样本的交叉表里,"<code>~b/o</code> + <code>fee</code> 有值 + <code>account.online</code> 为 null"共 104 条,全部来自 securable 或 available 查询;"<code>~price</code> + 无 fee + 离线"24 条。<code>listing.method</code> 在两类里都是 <code>psapi</code>,不能用来区分(<span class="id">M4</span>(listing 字段区分一口价实测) <span class="tag t-meas">实测</span>)。所以"<code>fee != null</code> ⇔ 一口价"在本样本里 100% 成立,与 EE2 的判定规则一致(<a href="https://github.com/Kvan7/Exiled-Exchange-2/blob/master/renderer/src/web/price-check/trade/pathofexile-trade.ts">EE2</a> <span class="tag t-code">代码</span>)。<b>这条实测推翻了 price_reality 笔记的一个推断</b>:那份笔记猜"PoE2 交易站把标价类型统一成 <code>~price</code>",实测中一口价单是 <code>~b/o</code>,面交单多为 <code>~price</code>。</p>
+<p><span class="tag t-inf">推断</span> <b>这对价格真实性意味着三件事。</b>①一口价地板是买方此刻的可成交上限,另加 gold fee;最便宜那件若被抢,上限顺延到下一件。②对卖方来说它只是竞争报价,不是成交价:流动性差时,地板单可以挂很久(<span class="id">M2</span>(宽模板地板实测)里的地板单距上次刷新已有数十天)。③低尾比高尾可信:挂低价会真的亏货,挂高价没有成本。</p>
+
+<h3>"挂单消失"能否当成交代理:只能当相对的流动性指标</h3>
+<p><b>PoE2 没有被动追踪挂单的数据流。</b>GGG 文档把 Public Stashes 标为只支持 PoE1(<a href="https://www.pathofexile.com/developer/docs/reference">GGG API Reference</a> <span class="tag t-off">官方</span>);poe.ninja 2026-05 也写明 PoE2 还没有 River API,只能从官方交易 API 估价(<a href="https://poe.ninja/posts/poe2-unique-items">poe.ninja</a>)。所以只能对单个查询反复抽样,在限速内覆盖面很窄。</p>
+<p><b>实测给出两条关键语义。</b>8 分钟后重新 fetch 同一批 40 个挂单 id,40 条全都还在。其中 1 条 id 不变、价格不变(10 Divine),<code>indexed</code> 却从 14:36:12Z 变成 14:45:30Z。29 分钟后再查,仍是 40/40 在架、价格全未变,又有 1 条(11 Divine)同 id 同价刷新了 <code>indexed</code>;连 5 Divine 的 corrupted Astramentis 和 80 ex 的 corrupted 鞋这类地板单,半小时内也没人买(<span class="id">M9</span>(存活复查实测) <span class="tag t-meas">实测</span>)。所以存活复查要用小时级间隔;地板单久挂不动,本身就是"有缺陷或需求弱"的信号。由此得出:<b><code>indexed</code> 是最近一次被索引或刷新的时间,不是上架时间</b>;刷新后 id 不变,所以存活追踪可以按 id 做。这也解释了为什么宽模板加 <code>indexed=1day</code> 过滤后仍有 10000 条以上(<span class="id">M2</span>(宽模板地板实测)),并推翻了 data_sources 笔记"用 indexed 过滤能剔除陈旧挂单"的推断。EE2 类型里的 <code>gone</code>、<code>in_demand</code> 在 170 条样本中都没出现(<span class="id">M10</span>(listing 字段频次实测))。</p>
+<p><span class="tag t-inf">推断</span> <b>"消失"混杂了多种原因</b>:成交(真信号)、卖家撤单(受冷却约束)、改价(是否换 id 待 <span class="id">X7</span>(id/indexed 语义实验))、移出 Merchant 页、封号、索引延迟或 <code>gone</code>。没有找到任何公开研究量化"下架约等于成交"的准确率。因为一口价单在卖家离线时也能买,"离线"这一噪声在 securable 里最小;又因为有撤单冷却,短窗口内的消失更偏向成交。<b>用法</b>:把存活率当相对指标,比较同一模板在不同价位、不同日期的表现,不换算成价格;由 <span class="id">X2</span>(存活率实验)对照 <span class="id">X6</span>(用户真值回路实验)里的已知成交来校准。</p>
+
+<h3>官方 Currency Exchange:唯一的真实成交数据,但要会读</h3>
+<p><b>端点语义(事实)。</b><code>GET https://web.poecdn.com/api/currency-exchange[/poe2][/&lt;整点时间戳&gt;]</code> 返回按小时汇总的历史成交摘要,跨所有联赛;每个有成交的"市场"(两种可堆叠物组成的一对)一条,字段为 <code>league</code>、<code>market_id</code>、<code>market_pair</code>、<code>volume_traded</code>、<code>lowest_stock</code>、<code>highest_stock</code>、<code>lowest_ratio</code>、<code>highest_ratio</code>。拿不到当前小时,旧历史可能被删,只有 <code>volume_traded</code> 有官方说明(<a href="https://www.pathofexile.com/developer/docs/reference">GGG API Reference</a> <span class="tag t-off">官方</span>)。2026-07 的 3.29.0 起该端点经 CDN 公开(<a href="https://www.pathofexile.com/developer/docs/changelog">GGG Changelog</a> <span class="tag t-off">官方</span>)。poe2scout 的做法是:整点后约 5 分钟取上一小时,以两侧成交量之比作该对的成交均价,按成交量加权,任一侧为 0 就丢弃(<a href="https://github.com/poe2scout/poe2scout/blob/main/net/Poe2scout.CurrencyPriceLog.Worker/CurrencyPriceCalculator.cs">poe2scout CurrencyPriceCalculator.cs</a>、<a href="https://github.com/poe2scout/poe2scout/blob/main/net/Poe2scout.CurrencyExchange.Worker/CurrencyExchangeWorker.cs">CurrencyExchangeWorker.cs</a> <span class="tag t-code">代码</span>)。</p>
+<p><b>覆盖面不只通货。</b>Standard 某一小时的快照有 811 个市场,对手方以 Divine(453 个)、Exalted(172)、Chaos(143)为主,其中包括 omen、uncut support gem、lineage support gem、Verisium metal 等(<span class="id">M7</span>(cxapi 快照分析) <span class="tag t-meas">实测</span>);poe.ninja 的 PoE2 exchange 分类共 14 类,覆盖符文、精华、魂核、未切割宝石、预兆、催化剂等(<a href="https://poe.ninja/docs/api">poe.ninja API 文档</a>)。Merchant's Tab 不能放能在 Currency Exchange 交易的东西(<a href="https://www.pathofexile.com/forum/view-thread/3828185">GGG FAQ</a> <span class="tag t-off">官方</span>)。</p>
+<p><b>读法有坑。</b>811 个市场里有 282 个当小时成交量不超过 5。Chaos↔Divine 隐含 4.63 chaos/div,与 poe.ninja 同期的 4.74 吻合;Divine↔Exalted 隐含 2916 ex/div(当小时只有 52 Divine 成交),poe.ninja 显示 1393,<b>不吻合</b>;<code>lowest_ratio</code> 与 <code>highest_ratio</code> 分别是 1:9000 和 1:1000,说明比率极值不是价格(<span class="id">M7</span>(cxapi 快照分析) <span class="tag t-meas">实测</span>)。<span class="tag t-inf">推断</span> 用 cxapi 锚 Divine,要用多小时成交量加权、给小时成交量设门槛、与 poe.ninja 交叉校验;还可以用 Chaos 做三角校验(ex/div ≈ ex/chaos × chaos/div)。Standard 的 Div↔Ex 市场可能被个别倾销者主导,新赛季要复测(<span class="id">X4</span>(Divine 锚定实验))。</p>
+
+<h3>现有工具如何处理离群值</h3>
+<div class="tw"><table>
+<tr><th style="width:14%">工具</th><th style="width:20%">数据</th><th style="width:24%">价格算法</th><th style="width:22%">离群 / 虚价处理</th><th style="width:20%">我们怎么用</th></tr>
+<tr><td><b>poe.ninja</b></td><td>通货:官方 cx;暗金:从官方交易 API 估计(<a href="https://poe.ninja/posts/poe2-unique-items">公告</a>)</td><td>不公开;给 <code>primaryValue</code> 和 <code>listingCount</code>;PoE2 约每小时刷新(<a href="https://poe.ninja/docs/api">API 文档</a>)</td><td>PoE2 没有 PoE1 那种 count 和低置信度标记;Trade 按钮只看一口价</td><td>Divine 锚交叉校验(<code>core.rates</code>);暗金价与在售量作参考;不碰 builds 端点</td></tr>
+<tr><td><b>poe2scout</b></td><td>通货:cx 成交量;暗金:trade2 securable</td><td>通货 = 成交量加权价;暗金 = exalted、chaos、divine 三种标价币种各取最便宜一条,折算后取最小值(<a href="https://github.com/poe2scout/poe2scout/blob/main/net/Poe2scout.UniquePriceLog.Worker/UniquePriceLogWorker.cs">UniquePriceLogWorker.cs</a> <span class="tag t-code">代码</span>)</td><td>没有离群剔除;三次取最小会系统性偏低 <span class="tag t-inf">推断</span></td><td>历史回填(日线 OHLC + Volume)与交叉校验,不当真值</td></tr>
+<tr><td><b>EE2 / APT</b></td><td>trade2 实时</td><td>不输出单一价格,只展示最便宜的 N 行</td><td>同账号挂单折叠为 "×N";一直补抓到至少 7 行非重复卖家;标在线、AFK、一口价、Gone;非主流币种占多数时警告(<a href="https://github.com/Kvan7/Exiled-Exchange-2/blob/master/renderer/src/web/price-check/trade/trade-api.ts">EE2 trade-api.ts</a> <span class="tag t-code">代码</span>)</td><td>借鉴去重与币种规则;作为用户手动查价工具</td></tr>
+<tr><td><b>Ninja Build Pricer</b></td><td>trade2</td><td>前 10 条的中位数加最低价(<a href="https://gitea.com/Rando/ninja-build-pricer">gitea</a>)</td><td>用中位数抵抗单点</td><td>参考</td></tr>
+<tr><td><b>pob4agents</b></td><td>trade2,锁定 securable</td><td>最便宜两条的均值、中位数、样本数、区间(以 Exalted 计)</td><td>每个卖家只算一次;远低于第 3 便宜的单标为诱饵(<a href="https://github.com/Path-of-Agents/pob4agents/blob/main/poe2/docs/guides/trade.md">trade.md</a> <span class="tag t-code">代码</span>)</td><td>与本报告 <span class="id">ASK1</span>/<span class="id">ASK3</span>(去重后第 1/3 低)的规则同思路</td></tr>
+<tr><td><b>poeprices.info</b></td><td>PoE1</td><td>机器学习,方法与准确率未公开</td><td>—</td><td>没有支持 PoE2 稀有装的证据,不用</td></tr>
+</table></div>
+<p><span class="tag t-inf">推断</span> 主流工具在 PoE2 上都偏向"一口价最低价"。在一口价内部再做稳健统计(去重后第 2–5 名、墙价、离散度),是现有工具留下的空白,正好是我们要补的。</p>
+<p><b>poe.ninja 的暗金价也会被虚价污染(上赛季实例)。</b>主会话 2026-12-10 拉取的上赛季 Runes of Aldur 快照(poe.ninja <code>stash/current/item/overview</code>,本地 <code>state/prices/runesofaldur/latest.json</code>,636 行)里:Redbeak、Bluetongue、The Dancing Dervish 三把不同的暗金武器报价<b>完全相同</b>,都是 6628 Divine,7 日涨幅也都是 12.34%,挂单数分别只有 12、12、7;Winter's Bite 3290 Divine(14 条挂单)<span class="tag t-meas">实测</span>。同一赛季 1 Divine ≈ 538 Exalted,这些价格明显不是真实成交水平。poe.ninja 自己说明 PoE2 暗金价是从交易网站挂单估出来的,不是成交价(<a href="https://poe.ninja/posts/poe2-unique-items">poe.ninja</a>)。<span class="tag t-inf">推断</span> 三件不同物品同价同涨幅,更像同一批锚定挂单或估价算法的默认值,而不是三个独立市场;挂单数少(&lt;20)时 poe.ninja 的暗金价只能当"挂单观察"。由此给程序加一条规则:poe.ninja 暗金价只在 <code>listings</code> 足够多、且与我们自己的 <span class="id">ASK3</span>(去重后第 3 低的一口价)同量级时才采信,否则标 C 级。该快照里暗金只有武器和 Tablet 两类有数据,护甲、饰品类为空。</p>
+
+<div class="card method">
+<p class="lead">可成交价估计方法(在我们的约束下)</p>
+<p class="sub">约束:只读搜索(<span class="id">D5</span>(程序只搜索不动作));匿名额度;PoE2 没有成交流水;稀有装没有官方成交数据。参数都是初值,开服第一周用 <span class="id">X1</span>–<span class="id">X6</span>(第一周实验)校准。</p>
+<ol>
+<li><b>定口径(程序)。</b>每个模板做一次 search:<code>status=securable</code>、<code>sort: price asc</code>、<code>collapse=true</code>;模板要窄到地板高于最小计价单位(见 <span class="id">M2</span>(宽模板地板实测))。fetch 前 20 条(2 次 fetch)。<b>不用 <code>indexed</code> 过滤</b>,因为它是刷新时间(<span class="id">M9</span>(存活复查实测))。</li>
+<li><b>复核(程序)。</b>确认 <code>fee != null</code>(一口价);本地按账号再去重;corrupted 与 mirrored 另列,不进主统计;用 pseudo 筛过的模板,去掉 rune/augment 词缀后复核是否仍满足阈值;核对底子与 ilvl。</li>
+<li><b>归一(程序)。</b>按当小时的 Divine 价折算。主锚是 cxapi 近 6 小时 Div↔Ex、Chaos↔Div 的成交量加权价,剔除成交量过低的小时;用 poe.ninja <code>core.rates</code> 交叉校验,偏差超过阈值(初值 25%,由 <span class="id">X4</span>(Divine 锚定实验)校准)时标记,由 Dots 决定用哪个。原始币种照样显示,因为用户必须用那种币付款。</li>
+<li><b>算统计量(程序)。</b><span class="id">ASK1</span>(去重后最低一口价)、<span class="id">ASK3</span>(第 3 低)、<span class="id">ASK5</span>(第 5 低)、<span class="id">WALL</span>(墙价:去重后前 20 条里同一价位至少 3 条的最低价位)、离散度 = <span class="id">ASK5</span>(第 5 低)÷ <span class="id">ASK1</span>(最低)、去重后样本数 n、在售总数 total(等于 10000 表示被截断)、单账号最大占比。</li>
+<li><b>标异常(程序)。</b><span class="id">ASK1</span>(去重后最低一口价)&lt; 0.5 × <span class="id">ASK3</span>(第 3 低)时,标为"墙下散单:疑似错标、已售、诱饵,也可能是真捡漏"。不删除,但不作为卖价基准。</li>
+<li><b>出三档价(程序)。</b>
+  <ul>
+  <li><b>可买到价</b> = <span class="id">ASK1</span>(去重后最低一口价),复核通过时有效;买方视角,另加挂单上显示的 gold fee。</li>
+  <li><b><span class="id">QF</span>(快速成交价)</b> = min(<span class="id">ASK3</span>(第 3 低), <span class="id">WALL</span>(墙价))再低一个台阶;台阶指墙价以下最近的常用整数报价,找不到就取 −5% 到 −10%。</li>
+  <li><b><span class="id">QP</span>(耐心价)</b> = <span class="id">WALL</span>(墙价);没有墙时取 <span class="id">ASK5</span>(第 5 低)。</li>
+  </ul></li>
+<li><b>存活修正(程序,依赖 <span class="id">X2</span>(存活率实验))。</b>对上一轮地板前 10 个 id 在 6 小时和 24 小时后复查。24 小时后仍有 80% 以上在架且价格不变,说明市场在 <span class="id">ASK1</span>(最低一口价)都不出清,<span class="id">QF</span>(快速成交价)再降一个台阶,置信度降一级。地板单快速消失、新的 <span class="id">ASK1</span>(最低一口价)上移,说明需求强,<span class="id">QF</span>(快速成交价)向 <span class="id">ASK3</span>(第 3 低)或 <span class="id">WALL</span>(墙价)靠。</li>
+<li><b>定置信度(程序)。</b>A:n ≥ 15、离散度(第 5 低 ÷ 最低)≤ 2、复查数据正常。C:n &lt; 5,或离散度 &gt; 4,或地板等于最小计价单位(饱和模板)。其余为 B。<b>C 级只能叫"挂单观察",不进卖单建议,也不能触发任何隐藏</b>(<span class="id">G4</span>(保守过滤))。</li>
+<li><b>真值回路(用户 + 程序)。</b>用户按 <span class="id">QF</span>(快速成交价)或 <span class="id">QP</span>(耐心价)自己挂出物品;程序按账号名追踪 24 小时和 72 小时后是否消失,用户确认是否成交;每周据此校准"低一个台阶"的幅度(<span class="id">X6</span>(用户真值回路实验))。</li>
+<li><b>通货与可堆叠物(程序)。</b>不走上面的流程,直接用 cxapi 的成交量加权价;当小时成交量 ≤ 5 的市场标低置信;<code>lowest_ratio</code>/<code>highest_ratio</code> 只是极值,不是价格(<span class="id">M7</span>(cxapi 快照分析))。</li>
+</ol>
+<p class="sub"><b>用 <span class="id">M5</span>(价格台阶实测)的数字走一遍(只示意方法,Standard 价格不代表新赛季)</b>:严模板"稀有鞋、移速 ≥35、总生命 ≥100、总元素抗 ≥90"一口价共 765 条。前 20 条里 4 条低价单是 corrupted,另列;剩下的是一条 2 annul(按 Standard 当时 1 annul ≈ 0.15 Divine,约 0.3 Divine)、一条 555 ex(约 0.4 Divine)的墙下散单,随后 14 条都是 1 Divine。于是 <span class="id">WALL</span>(墙价)= 1 Divine;<span class="id">QF</span>(快速成交价)取墙下一个台阶,如 0.9 Divine 或等值 ex;那条 2 annul 是买方可以直接下手的 <span class="id">ASK1</span>(最低一口价),555 ex 是次低,卖方不应该跟这两条墙下散单比价。这个例子也说明了为什么必须按当小时汇率把 annul、chaos、ex 统一折成 Divine 再排序。</p>
+</div>
+
+<h3>不确定性与需开服验证的点</h3>
+<ul>
+<li>改价和下架的冷却时长、上架宽限期时长,官方都没公布。</li>
+<li>改价后 id 会不会变、<code>gone</code> 与 <code>in_demand</code> 的语义,交给 <span class="id">X7</span>(id/indexed 语义实验)。</li>
+<li>"低一个台阶"到底低多少,只能靠 <span class="id">X6</span>(用户真值回路实验)校准。</li>
+<li>开服头几天模板样本少,C 级会偏多,这是正常现象:宁可多标"挂单观察",也不给错价。</li>
+</ul>
+
+<!-- ============================ Q-D ============================ -->
+<h2>Q-D 买侧:先过硬门槛,再看每个 Divine 换来多少提升</h2>
+
+<div class="card rec">
+<p class="lead">推荐</p>
+<ol>
+<li><b>只看一口价。</b>成本 = 标价(按同一小时的 Divine 归一,同时显示原币种)+ 挂单上显示的 gold fee。gold 不可交易,但对早期角色是实打实的约束。</li>
+<li><b>时机</b> <span class="tag t-inf">推断</span>,由 <span class="id">X5</span>(阶段价格曲线实验)校验:第 1 周只买"解锁型"升级,即补抗到 75%、25–30% 移速鞋、能用的武器,它们直接提升刷图效率,省下的时间就是回报;大件(数个 Divine 以上)等第 2 周供给起来再买;追逐物等价格稳定再买,急涨后至少观察 48 小时。buy_side 笔记的方案稍宽松(第 3–4 天后开始买中档件),协调稿取了更保守的版本。</li>
+<li><b>排序。</b>先过硬门槛:抗性封顶、属性与 Spirit 需求满足、不丢 granted skill 和 BD 需要的插槽;不过门槛的列入"需要其他改动"。过了门槛的按 Gain = ΔFullDPS% + w·ΔEHP% 计算提升(w 默认 0.5,"常死"的用户选 1.0),再除以 Divine 价。按预算分四档(&lt;0.1、0.1–1、1–5、&gt;5 Divine),每档列前 3;另列一件"预算内绝对提升最大"的。需要单一列表时,用 PoB2 的对数惩罚作对照。</li>
+<li><b>pob4agents 只离线用</b>,做两件事:生成权重查询、评估物品文本。搜索只走 NAS 的 <code>poe-trade</code> 容器,用我们自己的白名单客户端。购买永远由用户本人点 Secure Item 完成(<span class="id">D5</span>(程序只搜索不动作))。</li>
+</ol>
+</div>
+
+<h3>依据</h3>
+<p><b>时机:方向有据,幅度没有。</b>Div:Ex 前两周快速上升,方向在各来源里一致(见 Q-A)。"开服 48 小时内别买升级装,价格比第 2 周高 40–60%"这类数字只出现在不引用数据的卖通货站,而且自相矛盾(<a href="https://www.switchbladegaming.com/path-of-exile-2/economy-guide-4/">Switchblade</a> <span class="tag t-rmt">卖通货站</span>)。玩家经验是:进红图大约要 20–40 Exalted 加一两个 Divine,超过 1 Divine 的物品算奢侈品(<a href="https://www.pathofexile.com/forum/view-thread/3900276">官方论坛 3900276</a> <span class="tag t-off">官方·玩家</span>);也有人指出缺抗、缺防御时"先别买"根本行不通(<a href="https://steamcommunity.com/app/2694490/discussions/0/598516531140273041">Steam 讨论</a> <span class="tag t-snip">玩家</span>)。maxroll 也说进图门槛装几个 Exalted 就够(<a href="https://maxroll.gg/poe2/getting-started/comprehensive-league-start-leveling-guide">maxroll</a> <span class="tag t-guide">攻略站</span>)。<span class="tag t-inf">推断</span> 用户每季只玩 1–2 个月,等待本身有成本(装备不足浪费游戏时间),所以解锁型升级值得早买,哪怕付一点溢价。</p>
+<p><b>gold fee。</b>官方 FAQ 写明 gold 由买家付,卖家上架与出售都不花 gold(<a href="https://www.pathofexile.com/forum/view-thread/3828185">GGG FAQ</a> <span class="tag t-off">官方</span>);fee 随稀有度与掉落等级缩放,是系统税(<a href="https://maxroll.gg/poe2/resources/trade-in-path-of-exile-2">maxroll 交易指南</a> <span class="tag t-guide">攻略站</span>)。GGG 采访称买一件稀有物的 gold 大致相当于刷一张图的收益,初始值故意偏高以防 bot(<a href="https://news.17173.com/z/poe2/content/09022025/005112605.shtml">17173 采访转述</a> <span class="tag t-guide">攻略站</span>)。实测 Standard 样本 fee 在 9k–49k gold 之间;Astramentis 5 Divine 与 18 Divine 两条挂单的 fee 都是 16871,<b>与价格无关</b>(<span class="id">M4</span>(listing 字段区分一口价实测) <span class="tag t-meas">实测</span>)。这推翻了 data_sources 笔记"fee 大概率与价格挂钩"的推断。公式未公开,由 <span class="id">X8</span>(gold fee 实验)反推。</p>
+
+<div class="tw"><table>
+<tr><th style="width:26%">买侧陷阱</th><th style="width:44%">依据</th><th style="width:30%">对策</th></tr>
+<tr><td>非一口价的诱饵低价</td><td>私聊时代的假低价(<a href="https://www.pathofexile.com/forum/view-thread/3679453">论坛 3679453</a>);有人挂低价诱导新手低价卖货(<a href="https://mein-mmo.de/en/in-path-of-exile-2-sneaky-players-exploit-a-crucial-mechanic-taking-advantage-of-newcomers-ignorance,1252789">mein-mmo</a> <span class="tag t-guide">媒体</span>)</td><td>只看 securable</td></tr>
+<tr><td>pseudo 总量含 rune/augment</td><td>PoB2 因此对 PoE2 关闭 pseudo(<a href="https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/Classes/TradeQueryGenerator.lua">TradeQueryGenerator.lua</a> <span class="tag t-code">代码</span>)</td><td>fetch 后按物品文本复核</td></tr>
+<tr><td>Weighted Sum v2 放过未达最低值的单条词缀</td><td><a href="https://webcdn.pathofexile.com/forum/view-thread/3665545">论坛 3665545</a> <span class="tag t-snip">搜索摘要</span></td><td>关键词缀用 and 组硬约束;fetch 后复核</td></tr>
+<tr><td>corrupted、mirrored 不能再改</td><td>腐化后不能再做装(<a href="https://maxroll.gg/poe2/resources/path-of-exile-2-crafting-overview">maxroll 做装</a> <span class="tag t-guide">攻略站</span>);PoB2 交易页有对应选项</td><td>作为标签显示;只有要继续做装时才硬过滤</td></tr>
+<tr><td>Ex 与 Div 混记</td><td>每条挂单只用一种币种标价(<a href="https://maxroll.gg/poe2/resources/trade-in-path-of-exile-2">maxroll</a>)</td><td>同一小时 Divine 归一,同时显示原币种</td></tr>
+<tr><td>"看起来是升级,PoB 说不是"</td><td>一个 98 级 build 的实测中,权重排名前 30 的法杖没有一把胜过现有的(<a href="https://github.com/Path-of-Agents/pob4agents/pull/172">pob4agents PR #172</a> <span class="tag t-code">代码</span>)</td><td>每件都按完整物品文本在 PoB2 里替换重算</td></tr>
+<tr><td>PoB2 交易页转换物品文本时丢掉 granted skill 与 fractured/desecrated 行</td><td>例:Chiming Staff 因此丢了 Sigil of Power(<a href="https://github.com/Path-of-Agents/pob4agents/pull/172">PR #172</a> <span class="tag t-code">代码</span>)</td><td>用 pob4agents 修过的文本转换</td></tr>
+<tr><td>被抢先、刚改价</td><td>先完成者得;改价有冷却(<a href="https://www.pathofexile.com/forum/view-thread/3828185">GGG FAQ</a> <span class="tag t-off">官方</span>)</td><td>每个推荐给 2–3 个备选链接</td></tr>
+</table></div>
+
+<p><b>排序公式有现成的积木。</b>PoB2 交易页的默认目标权重是 FullDPS 1.0、EHP 0.5,每个 stat 的增益比例有上限;价格用官方 cx 端点折成 Divine;"Stat Value / Price"排序实际是"权重 − 0.1 × log10(价格)"的对数惩罚,不是真正的比值(<a href="https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/Classes/TradeQuery.lua">PoB2 TradeQuery.lua</a> <span class="tag t-code">代码</span>)。pob4agents 按 FullDPS + EHP × w 排序,<code>--focus dps|balanced|ehp</code> 对应 w = 0、0.5、1(<a href="https://github.com/Path-of-Agents/pob4agents/blob/main/poe2/docs/guides/trade.md">trade.md</a> <span class="tag t-code">代码</span>)。量级参考:一个 98 级 build 上,头盔花 40–215 Divine 换来 EHP +1.9% 到 +6.1%,胸甲花 70 Divine 换来 EHP +7.1%(<a href="https://github.com/Path-of-Agents/pob4agents/pull/172">PR #172</a> <span class="tag t-code">代码</span>)。<span class="tag t-inf">推断</span> 纯比值会让"几乎免费的微小升级"刷屏,所以要么给价格设下限(约 0.1 Divine),要么按预算分档。抗性封顶靠重算处理,不靠显式逻辑:PoB2 的权重来自重算 build,溢出的抗性贡献约为 0;单件完整替换重算还能发现"换掉旧装备后抗性反而掉了"的情况。多槽位之间有交互(抗性和属性分摊在各槽位),逐槽位贪心排序会误导,推荐多件时要把组合清单再整体重算一次。</p>
+
+<p><b>pob4agents 能复用什么、不能照搬什么。</b>它是 GPL-3.0 项目,2026-11-12 创建,2026-12-10 发布 <code>poe2-v0.1.14</code>。<code>pob2 trade</code> 自称只读:不发私聊、不购买、不向游戏发送输入,所有查询锁定为 securable;<code>trade link</code> 只生成链接、不发请求;无会话的 guest 模式复杂度预算为 45,带会话为 160(<a href="https://github.com/Path-of-Agents/pob4agents/blob/main/poe2/docs/guides/trade.md">trade.md</a>、<a href="https://github.com/Path-of-Agents/pob4agents">仓库</a> <span class="tag t-code">代码</span>)。PR #172 的 <code>trade recommend</code> 从环境变量 <code>POB2_POESESSID</code> 读会话,没有匿名回退;"权重搜索必须登录"这一说法只出现在这个 PR 里,没有官方出处;该 PR 由 AI 编写,"已人工审阅"的勾选框没有勾(<a href="https://github.com/Path-of-Agents/pob4agents/pull/172">PR #172</a> <span class="tag t-code">代码</span>)。README 让用户从浏览器开发者工具复制 POESESSID,再让 agent 存进环境变量(<a href="https://github.com/Path-of-Agents/pob4agents">README</a>)。<b>这与 <span class="id">S1</span>(凭据只在 NAS 容器)和 <span class="id">S2</span>(由用户本人录入,任何 agent 不经手)直接冲突,不能照搬。</b></p>
+<p><b>合规的买侧流水线</b>(推荐):①Dots 把用户的 PoB2 build code 交给离线的 pob4agents,用 <code>trade link</code>(不发请求)生成权重查询,写进 <code>requests/</code>;②NAS <code>poe-trade</code> 用我们自己的白名单客户端执行 search/fetch,权重搜索若确实必须登录,也只在这里带凭据,结果推到 <code>data/</code>;③离线 PoB2 评估每条物品文本的 ΔFullDPS 和 ΔEHP,由 Dots 排序、写简报;④用户自己点 Secure Item。pob4agents 永远拿不到 POESESSID;要固定版本号,并保留"现有装备对比自身 = 0%"的自检。</p>
+
+<h3>不确定性</h3>
+<ul>
+<li>gold fee 公式未公开(<span class="id">X8</span>(gold fee 实验));推荐出来的一口价在用户动手前被抢走的比例未知(可在 <span class="id">X2</span>(存活率实验)里顺带测量)。</li>
+<li>"权重搜索必须登录"未经官方证实,由 <span class="id">P0</span>(开服验证)探针④(pob4agents 权重升级搜索)验证。</li>
+<li>EHP 权重 w 怎么设没有社区验证;PoB2 交易评估如何处理属性和 Spirit 需求不满足的情况,未在代码中核实。</li>
+</ul>
+
+<!-- ============================ Q-E ============================ -->
+<h2>Q-E 落到系统:40 个模板、每天 3 次,只用掉匿名额度的一到两成</h2>
+
+<div class="card rec">
+<p class="lead">推荐</p>
+<p>每天采五类数据:cxapi 每小时全市场;poe.ninja 与 poe2scout 每天 1–4 次;trade2 模板抽样每天 2–3 次;地板单存活复查;用户自己的挂单。程序负责算指标、分置信度、出三档价;Dots 负责维护模板、定阶段、写简报。<b>模板抽样从 <span class="id">P1</span>(行情和简报)开始</b>,匿名额度足够;匿名抽样也走同一套客户端护栏,不带 cookie。开服第一周跑 <span class="id">X1</span>–<span class="id">X10</span>(第一周实验)校准参数。</p>
+</div>
+
+<h3>(a) 数据采集字段表</h3>
+<div class="tw"><table style="min-width:860px">
+<tr><th style="width:17%">来源</th><th style="width:12%">频率</th><th style="width:27%">字段</th><th style="width:20%">用途</th><th style="width:24%">合规 / 额度备注</th></tr>
+<tr><td><b>GGG Currency Exchange 摘要</b><br><code>web.poecdn.com/api/currency-exchange/poe2/{整点}</code></td><td>每小时;整点后约 5 分钟取上一小时</td><td><code>league</code>、<code>market_id</code>、<code>market_pair</code>、<code>volume_traded</code>、<code>lowest_stock</code>/<code>highest_stock</code>、<code>lowest_ratio</code>/<code>highest_ratio</code></td><td>Divine 锚(多小时 VWAP);所有可堆叠物的可成交价;全市场成交量(阶段指标);识别薄市场</td><td>官方公开,经 CDN 缓存;拿不到当前小时;旧历史可能被删,要自己存档;在 GitHub Actions 跑;只有 <code>volume_traded</code> 有官方语义</td></tr>
+<tr><td><b>poe.ninja economy</b><br><code>economy/leagues</code>、<code>exchange/current/overview</code>(14 类)、<code>stash/current/item/overview</code>(暗金等)</td><td>每天 2–4 次(站点约每小时刷新)</td><td>exchange:<code>core.rates</code>、<code>primaryValue</code>、<code>volumePrimaryValue</code>、<code>maxVolumeCurrency</code>、<code>maxVolumeRate</code>、<code>sparkline</code>;stash:<code>primaryValue</code>、<code>listingCount</code></td><td>Divine 锚交叉校验;暗金价与在售量;每天先读当前联赛名</td><td>economy 端点是受支持的公开接口,但无 SLA;用描述性 UA;<b>builds、profile、character 端点不供第三方使用,程序不碰</b>(<a href="https://poe.ninja/docs/api">文档</a>)</td></tr>
+<tr><td><b>poe2scout API</b><br><code>/{realm}/Leagues/{ShortName}/…</code></td><td>每天 1 次</td><td><code>Leagues</code>(<code>IsCurrent</code>、<code>ShortName</code>、<code>DivinePrice</code>)、<code>Currencies/Pairs/{a}/{b}/History</code>、<code>Items/{id}/DailyStatsHistory</code>(OHLC + Volume)、暗金的 <code>CurrentPrice</code>/<code>CurrentQuantity</code></td><td>历史回填、交叉校验</td><td>没有公开条款与限额,所以低频;暗金价是"最便宜一条",会偏低,不当真值(<a href="https://api.poe2scout.com/openapi/v1.json">OpenAPI</a>)</td></tr>
+<tr><td><b>trade2 模板抽样</b><br>search(securable、price asc、collapse)+ 2 次 fetch</td><td>每模板每天 2–3 次;开服头 48 小时核心模板加密</td><td>search:<code>id</code>、<code>total</code>、<code>inexact</code>;fetch:<code>listing.indexed</code>、<code>listing.fee</code>、<code>listing.price.{amount,currency,type}</code>、<code>listing.account.{name,online}</code>、<code>gone</code>、<code>in_demand</code>;<code>item.{baseType,ilvl,rarity,corrupted,fractured,explicitMods,runeMods}</code>、<code>extended.mods[].{name,tier,level,magnitudes}</code>、<code>extended.hashes</code>、<code>extended.{dps,pdps,edps,es,ar,ev}</code></td><td>模板统计量(<span class="id">ASK1</span>/<span class="id">ASK3</span>/<span class="id">ASK5</span>(去重后第 1/3/5 低)、<span class="id">WALL</span>(墙价)、<span class="id">QF</span>(快速成交价)、<span class="id">QP</span>(耐心价))、本地复核、置信度</td><td>不在官方 API Reference 内(ToS 7i 灰区);匿名、不带 cookie;<span class="id">S3</span>(接口白名单)、<span class="id">S4</span>(限速一半余量)、<span class="id">S6</span>(诚实 UA)照样适用,429 即停;默认从 NAS 家宽 IP 发出(<span class="id">RK3</span>(限速与数据中心 IP 被拦))</td></tr>
+<tr><td><b>地板单存活复查</b><br>fetch 旧 id</td><td>每模板取上一轮地板前 10 个 id,6 小时、24 小时各一次(<span class="id">X2</span>(存活率实验)期间加 2 小时)</td><td>id 是否返回、<code>gone</code>、<code>price</code>、<code>indexed</code></td><td>存活率(流动性代理);改价检测</td><td>10 个 id 一次 fetch,只占 fetch 额度</td></tr>
+<tr><td><b>用户自己的挂单</b><br>search(<code>trade_filters.account</code>)+ fetch</td><td>每天 2 次</td><td>id、价格、<code>indexed</code>、消失时间</td><td>真值回路(<span class="id">X6</span>(用户真值回路实验));卖侧改价建议</td><td>挂单是公开数据;需要 <span class="id">W5</span>(用户提供账号名);不读仓库(<span class="id">RK1</span>(读仓库无正规途径))</td></tr>
+<tr><td><b>trade2 元数据</b><br><code>/data/stats</code>、<code>/data/filters</code>、<code>/data/items</code>、<code>/data/static</code>、<code>/data/leagues</code></td><td>开服当天一次,之后每次补丁后一次</td><td>stat id 与文本、过滤字段与选项、底子名、联赛名</td><td>模板 id 映射、名称校验、补丁检测(进 git 做 diff)</td><td>已在现有 <span class="id">S3</span>(接口白名单)内;低频</td></tr>
+<tr><td><b>repoe-fork/poe2 数据导出</b></td><td><code>exported-version.txt</code> 变化时</td><td><code>mods.json</code>、<code>base_items.json</code> 等:词缀等级、组、底子属性</td><td>重建各槽位档位表</td><td>GitHub 公开;当前仍是 0.5.5.1,等 1.0 重新导出(<a href="https://github.com/repoe-fork/poe2">repoe-fork</a>)</td></tr>
+<tr><td><b>Dots 的 meta 研究</b><br>补丁公告、公开 build 页面、社区</td><td>每天 1 次,人工式阅读</td><td>升温流派、关键词缀、发现时间</td><td>起草与淘汰模板(写进 note);<span class="id">X10</span>(meta 滞后实验)</td><td>不批量抓取;不调用 poe.ninja builds 内部接口</td></tr>
+</table></div>
+
+<h3>(b) 指标表</h3>
+<div class="tw"><table>
+<tr><th style="width:22%">指标</th><th style="width:48%">定义 / 公式</th><th style="width:30%">用途</th></tr>
+<tr><td><code>div_ex</code> / <code>chaos_div</code></td><td>近 6 小时 Σ成交量(Ex) ÷ Σ成交量(Div),只计 Divine 成交量达到门槛的小时;<code>anchor_dev</code> = 与 poe.ninja <code>core.rates</code> 的相对偏差</td><td>所有价格的归一基准;偏差过大时告警</td></tr>
+<tr><td><code>div_ex_slope</code></td><td><code>div_ex</code> 的 24 小时变化率</td><td>阶段指标(通胀速度)</td></tr>
+<tr><td><code>cx_volume_div</code></td><td>当日全市场 <code>volume_traded</code> 折成 Divine 的总和</td><td>活跃度、阶段</td></tr>
+<tr><td><span class="id">ASK1</span> / <span class="id">ASK3</span> / <span class="id">ASK5</span></td><td>去重后第 1/3/5 低的一口价(Divine)</td><td>买方可买到价;离散度</td></tr>
+<tr><td><span class="id">WALL</span>(墙价)</td><td>去重后前 20 条里,同一价位至少 3 条的最低价位</td><td><span class="id">QP</span>(耐心价);<span class="id">QF</span>(快速成交价)的上沿</td></tr>
+<tr><td><span class="id">QF</span>(快速成交价)</td><td>min(<span class="id">ASK3</span>(第 3 低), <span class="id">WALL</span>(墙价))再低一个台阶(或 −5~10%),经存活修正</td><td>卖单建议</td></tr>
+<tr><td><span class="id">QP</span>(耐心价)</td><td><span class="id">WALL</span>(墙价);无墙时取 <span class="id">ASK5</span>(第 5 低)</td><td>不急着卖时的挂价</td></tr>
+<tr><td><code>disp</code>(离散度)</td><td><span class="id">ASK5</span>(第 5 低)÷ <span class="id">ASK1</span>(最低)</td><td>置信度</td></tr>
+<tr><td><code>n_dedup</code> / <code>total</code></td><td>去重后样本数;在售总数(10000 表示被截断)</td><td>置信度、供给</td></tr>
+<tr><td><code>saturated</code></td><td><span class="id">ASK1</span>(最低一口价)等于最小计价单位(如 1 Exalted)</td><td>模板太宽 → 置信度 C,提示 Dots 收窄</td></tr>
+<tr><td><code>acct_top_share</code></td><td>前 20 条中单个账号占比的最大值</td><td>识别操纵与大卖家</td></tr>
+<tr><td><code>fresh24</code></td><td><code>indexed</code> 在 24 小时内的占比(<code>indexed</code> 是刷新时间)</td><td>卖家活跃度;不当挂单年龄</td></tr>
+<tr><td><code>surv_6h</code> / <code>surv_24h</code></td><td>上一轮地板前 10 个 id 在 6/24 小时后仍在且价格不变的比例</td><td>流动性代理;<span class="id">QF</span>(快速成交价)修正</td></tr>
+<tr><td><code>floor_drift</code></td><td>本轮与上轮 <span class="id">ASK1</span>(最低一口价)之比</td><td>需求强弱</td></tr>
+<tr><td><code>ladder_margin</code></td><td>相邻阶梯的 <span class="id">QF</span>(快速成交价)之差</td><td>某词缀多一档值多少钱,用于留/卖与做装取舍</td></tr>
+<tr><td><code>ib_share</code> / <code>floor_gap</code></td><td>securable total ÷ any total;any 最低价 ÷ securable 最低价(即两种口径下的 <span class="id">ASK1</span>(最低价)之比)</td><td>虚价比例与深度(<span class="id">X1</span>(一口价 vs 全部挂单地板差实验))</td></tr>
+<tr><td><code>idx_leveling</code> / <code>idx_mid</code> / <code>idx_endgame</code></td><td>练级、中档、终局三个模板篮子的 <span class="id">QF</span>(Divine)中位数,相对基期</td><td>需求迁移、阶段判断</td></tr>
+<tr><td><code>waystone_hi</code></td><td>15 阶以上 Waystone 模板的 <span class="id">QF</span>(快速成交价)与在售量</td><td>终局人口</td></tr>
+</table></div>
+
+<h3>(c) 稀有装"词条组合模板"抽样设计</h3>
+<p><b>模板结构。</b>一个模板 = 类别 + 底子或 ilvl 门槛 + 必需词条阈值(pseudo 或 explicit stat id 加最小值)+ 排除条件 + 阶梯 + 阶段标签 + 依据。下面是提议的 <code>strategy/templates.yaml</code> 片段(Dots 写;stat id 来自官方 filters 缓存副本;本次未创建该文件):</p>
+<pre><code>- id: boots-ms-res              # 小写加连字符,不重复
+  stage: [开荒, 早期图鉴]         # Dots 定;程序据此决定抽样频率
+  category: armour.boots
+  rarity: rare
+  require:
+    - {stat: pseudo.pseudo_increased_movement_speed,    min: 30}
+    - {stat: pseudo.pseudo_total_elemental_resistance,  min: 60}
+  exclude: {corrupted: true}
+  ladder:                       # 一维阶梯:每次只动一个维度
+    pseudo.pseudo_increased_movement_speed:   [25, 30, 35]
+    pseudo.pseudo_total_elemental_resistance: [60, 90]
+    pseudo.pseudo_total_life:                 [0, 70, 100]
+  recheck_without_augments: true # pseudo 含 rune/augment,fetch 后复核
+  confidence: medium
+  note: "门槛装:maxroll 进图门槛 = 75% 抗 + 25–30% 移速"</code></pre>
+<p><b>阶梯用一维,不用笛卡尔积。</b>以基础模板为原点,每次只动一个维度。上例 3 个维度只需 3 + 1 + 2 = 6 个查询,就能得到每个维度的边际价值(<code>ladder_margin</code>);笛卡尔积要 18 个。模板必须窄到地板高于最小计价单位,否则就是 <span class="id">M2</span>(宽模板地板实测)那样的"饱和模板",程序会标出来,提示 Dots 收窄。</p>
+<p><b>程序输出</b>(提议的 <code>data/templates/&lt;date&gt;.json</code> 中的一条;数值为虚构示例,单位 Divine):</p>
+<pre><code>{"template": "boots-ms-res", "step": {"pseudo.pseudo_increased_movement_speed": 30},
+ "ts": "2026-12-13T08:00:00Z", "div_ex": 182.4, "div_ex_src": "cx_vwap6h",
+ "total": 412, "n_dedup": 17, "ask1": 0.42, "ask3": 0.55, "ask5": 0.61, "wall": 0.6,
+ "qf": 0.5, "qp": 0.6, "disp": 1.45, "acct_top_share": 0.1, "saturated": false,
+ "flags": [], "confidence": "A", "floor_ids": ["…"], "surv_24h": null}</code></pre>
+
+<h4>单件估价流程</h4>
+<ol>
+<li><b>取物品文本。</b>用户在游戏里手动按 Ctrl+C(与 EE2 相同,符合 GGG"每次手动按键读一次剪贴板"的政策(<a href="https://www.pathofexile.com/developer/docs">GGG 第三方政策</a> <span class="tag t-off">官方</span>)),或从用户自己的公开挂单 fetch。程序不读仓库(<span class="id">RK1</span>(读仓库无正规途径)),也不读屏。</li>
+<li><b>解析。</b>每条词缀 → 词缀等级、该档区间、档内百分位、前缀或后缀;空缀数;fractured 与 desecrated;ilvl;是否 corrupted。</li>
+<li><b>匹配。</b>找出物品满足的所有模板,每个模板取满足的最高一级阶梯;命中多个模板时取 <span class="id">QF</span>(快速成交价)最高的那个。</li>
+<li><b>估价。</b>输出 <span class="id">QF</span>–<span class="id">QP</span>(快速成交价到耐心价)区间、置信度、依据模板 id 与抽样时间。</li>
+<li><b>转人工。</b>以下情况标"需人工查价",由用户用 EE2 热键查、Dots 复核:超出所有模板的最高阶梯;带模板没覆盖的稀有词缀;满足 EE2 的"有做装价值"条件(fractured、ilvl 不低于上限减 15、多出插槽、品质高于 20)。</li>
+</ol>
+
+<h4>置信度 A/B/C</h4>
+<div class="tw sm"><table>
+<tr><th style="width:10%">等级</th><th style="width:52%">条件(初值,<span class="id">X3</span>(模板粒度实验)后修订)</th><th style="width:38%">能用于</th></tr>
+<tr><td><b>A</b></td><td>n(去重)≥ 15;离散度 <span class="id">ASK5</span>(第 5 低)÷ <span class="id">ASK1</span>(最低)≤ 2;地板高于最小计价单位;复查数据正常</td><td>卖单与改价建议、简报定价、阶段指标</td></tr>
+<tr><td><b>B</b></td><td>介于 A 与 C 之间</td><td>卖单建议(附区间与提示)、简报</td></tr>
+<tr><td><b>C</b></td><td>n &lt; 5;或离散度(第 5 低 ÷ 最低)&gt; 4;或地板等于最小计价单位(饱和)</td><td>只叫"挂单观察";不进卖单建议;不触发任何隐藏(<span class="id">G4</span>(保守过滤))</td></tr>
+</table></div>
+
+<h4>额度预算算例</h4>
+<p>匿名限速头(<span class="id">M1</span>(trade2 查询能力实测) <span class="tag t-meas">实测</span>,格式为"次数:窗口秒:超限封禁秒"):search <code>5:10:60, 15:60:300, 30:300:1800, 600:21600:3600</code>;fetch <code>12:4:10, 16:12:300, 50:300:300, 1000:21600:1800</code>。<b>注意第三个数:5 分钟内超过 30 次 search,会被封 30 分钟。</b>现有 <code>poe2radar/trade.py</code> 在任一窗口用到一半时就等满整个窗口,正好符合 <span class="id">S4</span>(限速一半余量)。</p>
+<div class="tw sm"><table>
+<tr><th style="width:46%">项目</th><th style="width:14%">search / 天</th><th style="width:14%">fetch / 天</th><th style="width:26%">说明</th></tr>
+<tr><td>模板抽样:40 个模板 × 3 次</td><td>120</td><td>240</td><td>每次 1 search + 2 fetch(20 条)</td></tr>
+<tr><td>地板单存活复查:40 × 2 次</td><td>0</td><td>80</td><td>10 个 id 一次 fetch</td></tr>
+<tr><td>用户自己的挂单</td><td>2</td><td>4</td><td>每天 2 次</td></tr>
+<tr><td><b>日常合计</b></td><td><b>122</b></td><td><b>324</b></td><td></td></tr>
+<tr><td>开服头 48 小时加密:20 个核心模板每天再加 3 次</td><td>+60</td><td>+120</td><td>只在第 1–2 天</td></tr>
+<tr><td>第一周实验叠加后的峰值日(估算)</td><td>≈ 300</td><td>≈ 750</td><td>见 (f)</td></tr>
+<tr><td>匿名上限(每 IP)</td><td>2400</td><td>4000</td><td>每 6 小时 600 / 1000,一天 4 个窗口</td></tr>
+<tr><td><b>按一半余量的预算</b></td><td><b>1200</b></td><td><b>2000</b></td><td>日常占用约 10% / 16%</td></tr>
+</table></div>
+<p>短窗口才是排程约束:按一半余量,每 5 分钟最多 15 次 search、25 次 fetch。一批 40 个模板(40 search + 80 fetch)至少要约 16 分钟,所以每批铺开在 20 分钟左右跑。理论容量:fetch 是瓶颈,每 6 小时 500 ÷ 2 = 250 个模板次;留出存活复查与用户挂单后约 150 个,和 data_sources 笔记的估算一致。<span class="tag t-snip">二手</span> 有笔记称带登录态时限速改为"IP 加账号"双重计数(<a href="https://github.com/SFerenczy/poe2-agent/blob/main/.project/research/poe2-trade-api.md">poe2-agent 笔记</a>);若属实,登录并不会提高单 IP 的搜索次数,登录的真实价值在于查询复杂度,也就是权重搜索。</p>
+
+<h3>(d) 阶段判断:程序算指标,Dots 定阶段</h3>
+<div class="tw"><table>
+<tr><th style="width:20%">指标</th><th style="width:26%">程序怎么算</th><th style="width:34%">参考形态 <span class="tag t-inf">推断</span>(0.5.5 和 0.3 的先验,来自卖通货站)</th><th style="width:20%">提示的阶段</th></tr>
+<tr><td>开服天数</td><td>日历</td><td>只作先验;<span class="id">G6</span>(赛季阶段由 Dots 判断)明确不按日历划分</td><td>—</td></tr>
+<tr><td>Div:Ex 水平与斜率</td><td><code>div_ex</code>、<code>div_ex_slope</code></td><td>斜率 &gt; 20%/天;5–20%/天;连续 3 天 &lt; 3%/天(0.5.5 约为第 2→5 天 +40%/天、第 5→7 天 +22%/天、第 7→32 天平均 +4%/天)</td><td>开荒;早期图鉴到终局冲刺;中后期</td></tr>
+<tr><td>全市场成交量</td><td><code>cx_volume_div</code></td><td>快速上升后进入平台</td><td>进入平台 = 人口与供给稳定</td></tr>
+<tr><td>练级、中档、终局指数</td><td><code>idx_leveling</code>、<code>idx_mid</code>、<code>idx_endgame</code></td><td>练级指数下行,终局指数上行或持平,两者背离加大;中档指数连续 3 天每天跌 10% 以上(卖号站称第 7–10 天)</td><td>门槛装 → 上限装;中档商品化</td></tr>
+<tr><td>高阶 Waystone</td><td><code>waystone_hi</code></td><td>在售量快速上升、价格回落</td><td>大量玩家进入终局</td></tr>
+<tr><td>fractured 底子与 reforge 材料</td><td>模板抽样;材料若可堆叠则用 cxapi</td><td>第 1 周高,随后下行 <span class="tag t-spec">推测</span></td><td>1.0 的做装中心形成</td></tr>
+<tr><td>用户本人进度</td><td>用户告知或角色等级</td><td>—</td><td>自用侧阶段(买什么)</td></tr>
+<tr><td>meta(Dots 观察)</td><td>不由程序抓取</td><td>公开 build 页面、补丁、社区</td><td>构筑关键件</td></tr>
+</table></div>
+<p><b>规则。</b>程序每天把以上指标写进 <code>data/templates/&lt;date&gt;.json</code> 的 <code>phase_indicators</code> 段,附上"候选阶段"和触发它的规则。Dots 结合用户进度与 meta 定下阶段,写进简报,并写入 <code>strategy/templates.yaml</code> 顶部的 <code>stage</code> 字段(提议)。过滤器的阶段感知高亮和程序的抽样频率都读这个字段。<b>程序从不自己切换阶段</b>(<span class="id">G6</span>(赛季阶段由 Dots 判断))。表中阈值都是先验,<span class="id">X5</span>(阶段价格曲线实验)之后修订。</p>
+
+<h3>(e) Dots 与程序分工</h3>
+<div class="tw"><table>
+<tr><th style="width:15%">工作</th><th style="width:33%">程序(确定性、可测试)</th><th style="width:30%">Dots(判断)</th><th style="width:22%">产物 / 契约文件</th></tr>
+<tr><td>模板</td><td>校验 YAML 结构、stat id 是否存在于 <code>/data/stats</code>、查询复杂度预算;报告饱和和零样本模板</td><td>起草、淘汰模板;写 note 与 confidence</td><td><code>strategy/templates.yaml</code>(提议)</td></tr>
+<tr><td>抽样定价</td><td>search/fetch、去重、归一、统计量、三档价、置信度</td><td>—</td><td><code>data/templates/&lt;date&gt;.json</code>(提议)</td></tr>
+<tr><td>存活复查</td><td>按 id 复查,算存活率</td><td>解释"为什么不走"</td><td>同上</td></tr>
+<tr><td>Divine 锚</td><td>cxapi VWAP、交叉校验、偏差告警</td><td>偏差大时决定用哪个</td><td><code>data/</code></td></tr>
+<tr><td>阶段</td><td>算指标、给候选阶段</td><td>定阶段(<span class="id">G6</span>(赛季阶段由 Dots 判断))</td><td>简报 + <code>stage</code> 字段</td></tr>
+<tr><td>meta</td><td>不抓 poe.ninja builds</td><td>低频阅读公开页面、补丁、社区,写进模板 note</td><td>模板 note</td></tr>
+<tr><td>单件估价</td><td>解析、匹配模板、给区间</td><td>超出模板或有罕见词条时复核;提醒用户用 EE2 手动查价</td><td>简报</td></tr>
+<tr><td>卖单与改价</td><td>比对用户挂单与 <span class="id">QF</span>/<span class="id">QP</span>(快速成交价/耐心价)</td><td>卖还是留的取舍、措辞</td><td><code>reports/</code></td></tr>
+<tr><td>买侧</td><td>离线 PoB2 评估、硬门槛、分档排序</td><td>解释、组合购物清单的取舍</td><td><code>requests/</code> → <code>data/</code> → <code>reports/</code></td></tr>
+<tr><td>过滤器</td><td>生成与校验(强制 <span class="id">G4</span>(保守过滤))</td><td>写规则、定 tier 与 confidence;隐藏规则须用户批准</td><td><code>strategy/rules.yaml</code> → <code>filters/</code></td></tr>
+<tr><td>真值回路</td><td>追踪用户挂单何时消失</td><td>向用户确认是否成交,调整参数</td><td><code>data/</code></td></tr>
+<tr><td>异常价</td><td>打标,不删</td><td>判断是错标、操纵还是 meta 变化</td><td>简报</td></tr>
+</table></div>
+
+<h3>(f) 开服第一周实验清单</h3>
+<p class="sub">所有实验叠加在日常计划上,峰值日约 300 search / 750 fetch,仍在一半余量预算之内。<span class="id">X6</span>(用户真值回路实验)和 <span class="id">X7</span>(id/indexed 语义实验)需要用户本人到达 Act4、有 Merchant's Tab 并亲手挂单(<span class="id">D5</span>(程序只搜索不动作))。时间轴:<b>第 0 天</b>(12-12 03:00 后)重拉 <code>/data/*</code>,启动 <span class="id">X4</span>(Divine 锚定实验)、<span class="id">X8</span>(gold fee 实验)、<span class="id">X9</span>(匿名额度实跑实验);<b>第 1 天</b>做 <span class="id">X1</span>(一口价 vs 全部挂单地板差实验)第一轮和 <span class="id">X3</span>(模板粒度实验),<span class="id">X2</span>(存活率实验)开始;<b>第 2–3 天</b>做 <span class="id">X7</span>(id/indexed 语义实验),<span class="id">X6</span>(用户真值回路实验)开始;<b>第 3 天</b>判定 <span class="id">X9</span>(匿名额度实跑实验),做 <span class="id">X1</span>(地板差实验)第二轮;<b>第 5–7 天</b>初判 <span class="id">X5</span>(阶段价格曲线实验),跟踪 <span class="id">X10</span>(meta 滞后实验)事件;<b>第 7 天</b>做 <span class="id">X1</span>(地板差实验)第三轮、收 <span class="id">X6</span>(用户真值回路实验)的 72 小时结果,汇总进 <span class="id">Task8</span>(汇总开服验证报告)。</p>
+<div class="tw"><table style="min-width:980px">
+<tr><th style="width:11%">编号</th><th style="width:18%">假设</th><th style="width:24%">方法</th><th style="width:13%">数据量</th><th style="width:17%">成功标准</th><th style="width:17%">失败时怎么办</th></tr>
+<tr><td><span class="id">X1</span><br>一口价 vs 全部挂单地板差(虚价占比)</td><td>新赛季同样有大量非一口价虚价;只用 securable 能挡掉大部分</td><td>10 个模板(5 暗金 + 5 稀有)在同一时刻分别以 securable、available、any 查询,price asc,各 fetch 前 20;算 <code>ib_share</code>、<code>floor_gap</code>,以及 any 前 10 条里离线和 <code>~price</code> 的占比;第 1、3、7 天各做一次</td><td>90 search + 180 fetch(3 天合计)</td><td>any 前 10 条中非一口价 ≥ 50%,且 <code>floor_gap</code> 中位数 &lt; 0.5 → 坐实"只用 securable"</td><td><code>floor_gap</code> ≈ 1(虚价少):可把 available 作辅助观察;securable 样本太少(n &lt; 5):第 1–2 天允许 available 作 C 级参考并标注</td></tr>
+<tr><td><span class="id">X2</span><br>存活率作为成交代理</td><td>地板附近的一口价单消失主要来自成交;低于 <span class="id">QF</span>(快速成交价)的单消失快,高于 <span class="id">WALL</span>(墙价)的单留得久</td><td>每次抽样记录前 20 个 id,2、6、24 小时后 fetch 复查;分为消失、同价仍在、改价、<code>gone</code> 四类;按价位分组画存活曲线;用 <span class="id">X6</span>(用户真值回路实验)的已知成交校验"消失即成交"</td><td>20 个模板 × 20 id × 3 次复查 ≈ 每轮 120 fetch,跑 5 天</td><td>≥ 70% 的模板呈"价位越低存活越短"的单调关系;用户已知成交都表现为"消失"</td><td>存活与价位无关(撤单、改价噪声主导):放弃存活修正,<span class="id">QF</span>(快速成交价)只用 <span class="id">ASK3</span>(第 3 低)、<span class="id">WALL</span>(墙价)加真值回路校准</td></tr>
+<tr><td><span class="id">X3</span><br>模板粒度与离散度(阶梯)</td><td>一维阶梯产生单调递增的 <span class="id">QF</span>(快速成交价);窄模板 <code>disp</code>(离散度)≤ 2</td><td>6 个基础模板,每个维度 2–3 级阶梯;记录 <span class="id">ASK1</span>/<span class="id">ASK3</span>/<span class="id">ASK5</span>(去重后第 1/3/5 低)、<span class="id">WALL</span>(墙价)、n、<code>disp</code>;检查单调性与饱和</td><td>每轮约 30 search + 60 fetch,每天 2 轮 × 3 天</td><td>≥ 80% 的相邻阶梯对 <span class="id">QF</span>(快速成交价)单调;≥ 60% 的模板达到置信度 A 或 B</td><td>加约束(底子类型、ilvl ≥ 82、排除 corrupted)或合并阶梯;仍不行的槽位只做"挂单观察"</td></tr>
+<tr><td><span class="id">X4</span><br>Divine 锚定</td><td>多小时 cxapi VWAP 与 poe.ninja <code>core.rates</code>、poe2scout 的偏差 ≤ 10%</td><td>每小时拉 cxapi,算 1 小时与 6 小时 VWAP(Div↔Ex、Chaos↔Div)和 Chaos 三角校验;对比 poe.ninja 与 poe2scout 同期值;记录比率极值与小时成交量</td><td>7 天 × 24 小时 = 168 个快照(Actions,不占 trade2 额度)</td><td>6 小时 VWAP 与 ninja 偏差中位数 ≤ 10%,且没有连续 3 小时 &gt; 25%</td><td>改用 ninja 作主锚、cxapi 作校验(Standard 上已见 Div↔Ex 不吻合,<span class="id">M7</span>(cxapi 快照分析))</td></tr>
+<tr><td><span class="id">X5</span><br>阶段性价格曲线</td><td>以 Divine 计,练级模板第 1 周内下跌,终局模板第 1–2 周上升或持平,中档模板在第 7–10 天出现拐点</td><td>定 5 个练级、5 个中档、5 个终局模板,每天抽 3 次,<span class="id">QF</span>(快速成交价)按 Divine 归一,画三条指数曲线;同时保留 ex 名义价对照。开服前可先用上赛季 Runes of Aldur 的数据做先验:poe.ninja <code>/poe2/api/data/index-state</code> 里该联赛仍为 indexed,快照已有 <code>change_7d</code>;完整日线可取 poe2scout 的 DailyStatsHistory</td><td>15 个模板 × 3 次 × 14 天(跨到第 2 周)≈ 每天 45 search + 90 fetch</td><td>能看到练级与终局指数背离,能识别拐点日期</td><td>曲线全被通胀或噪声主导:阶段判断主要依赖 cx 指标与 Dots;出手规则保留为推断</td></tr>
+<tr><td><span class="id">X6</span><br>用户真值回路</td><td>按 <span class="id">QF</span>(快速成交价)挂出的物品 72 小时内成交率 ≥ 60%;按 <span class="id">QP</span>(耐心价)挂出的 ≥ 30%</td><td>用户挑 10–20 件,一半按 <span class="id">QF</span>(快速成交价)、一半按 <span class="id">QP</span>(耐心价)亲手挂出;程序每天 2 次按账号名追踪消失时间;用户在 Earnings 页确认是否成交</td><td>10–20 件;每天 2 search + 2–4 fetch</td><td><span class="id">QF</span>(快速成交价)组 24 小时成交 ≥ 40%、72 小时 ≥ 60%</td><td>调整 <span class="id">QF</span>(快速成交价)的折扣(多降一个台阶),或给该类模板降置信度;此结果替代 <span class="id">P2</span>(卖侧)原验收</td></tr>
+<tr><td><span class="id">X7</span><br>id / indexed 语义</td><td>改价不换 id、会刷新 <code>indexed</code>;挪动仓库页也会刷新 <code>indexed</code>(<span class="id">M9</span>(存活复查实测)已见一例)</td><td>用户挂 1–2 件,按记录的时间改价一次、挪位一次;程序按账号追踪 id、price、<code>indexed</code>,留意 <code>gone</code>、<code>in_demand</code>;用户顺带记下游戏内改价冷却时长</td><td>2 件 × 4 次观察</td><td>弄清改价、挪位、成交三种操作在 fetch 里各自的表现</td><td>改价会换 id:存活追踪改用"物品指纹"(底子 + 词缀哈希),而不是 id</td></tr>
+<tr><td><span class="id">X8</span><br>gold fee 与物品属性</td><td>fee 与价格无关(<span class="id">M4</span>(listing 字段区分一口价实测)),由稀有度和掉落等级决定</td><td>从日常 fetch 中收集 fee、稀有度、ilvl、底子、价格,分组回归</td><td>不额外请求;≥ 500 条挂单</td><td>(稀有度, ilvl) 能解释 ≥ 90% 的方差 → 买侧可预估 gold 成本</td><td>只显示挂单上的 fee,不做预估</td></tr>
+<tr><td><span class="id">X9</span><br>匿名额度实跑</td><td>匿名、每 IP 一半余量、连续 3 天日常采样零 429;家宽 IP 可用;GitHub Actions 的数据中心 IP 可能被拦(<span class="id">RK3</span>(限速与数据中心 IP 被拦))</td><td>NAS 家宽 IP 跑完整日常计划 3 天;Actions 每天只跑 5 次 search 作对照;记录状态码、限速头、Cloudflare 拦截页;两边都走同一客户端护栏,不带 cookie</td><td>3 天 ×(约 120 search + 320 fetch)在 NAS;Actions 共 15 search</td><td>NAS 零 429、零 403;Actions 也零拦截时,可考虑把匿名抽样迁到 Actions</td><td>出现任何 429:降到 1/4 余量;Actions 被拦:trade2 只走 NAS(维持现设计)</td></tr>
+<tr><td><span class="id">X10</span><br>meta 信号滞后</td><td>某 build 走红后,相关模板价格在 12–48 小时内上涨(二手资料)</td><td>Dots 每天记录"升温流派及其关键词缀"并打时间戳 → 程序对相关模板加密抽样(每天 4 次)→ 比较涨价时间与 Dots 发现时间</td><td>3–5 个事件 × 2–3 个模板 × 4 次/天 × 3 天</td><td>≥ 半数事件在 Dots 记录后 48 小时内上涨 ≥ 30%(按 Divine 计)→ meta 信号有前瞻价值,可用于"留/卖"建议</td><td>价格先于 Dots 发现就已上涨:meta 只用来解释,不用来预测</td></tr>
+</table></div>
+
+<!-- ============================ 影响 ============================ -->
+<h2>对现有方案的影响</h2>
+<p><b>本研究没有修改任何现有文件。</b>下表中对方案评估、AGENTS.md、glossary 的改动全部是提议,需要用户确认后另行执行。方案评估见 <code>docs/proposals/2026-12-10-方案评估.html</code>。</p>
+<div class="tw"><table style="min-width:860px">
+<tr><th style="width:17%">受影响编号</th><th style="width:25%">现状</th><th style="width:33%">建议调整</th><th style="width:25%">理由</th></tr>
+<tr><td><span class="id">G3</span>(挂单≠成交)</td><td>物品价格一律标"挂单观察",只有通货例外</td><td>细化为三档标签:可买到价(<span class="id">ASK1</span>(去重后最低一口价))、<span class="id">WALL</span>(墙价)、可成交估计(<span class="id">QF</span>(快速成交价),带置信度 A/B/C);非一口价一律"挂单观察";cxapi 例外从"通货"扩到所有在 Currency Exchange 交易的可堆叠物</td><td><span class="id">M3</span>(Astramentis 一口价 vs 全部挂单实测)、<span class="id">M5</span>(价格台阶实测)、<span class="id">M7</span>(cxapi 快照分析);poe.ninja 的 14 个 exchange 分类</td></tr>
+<tr><td><span class="id">G2</span>(三类价值分开算)</td><td>市场、自用、潜在价值分别打分,未给算法</td><td>市场价值 = 模板 <span class="id">QF</span>(快速成交价);潜在价值 = 开放词缀、fractured、做装底子信号(借 EE2 规则);自用价值 = PoB2 的 Gain</td><td>Q-B、Q-D</td></tr>
+<tr><td><span class="id">G4</span>(保守过滤:低置信度不隐藏)</td><td>低置信度规则不能隐藏</td><td>原则不变;补一条:置信度 C 的价格不得进入任何隐藏规则或卖单建议;阶段感知规则只加高亮</td><td>防止稀薄市场的噪声价驱动隐藏</td></tr>
+<tr><td><span class="id">G6</span>(赛季阶段由 Dots 判断)</td><td>由 Dots 结合进度与市场判断,不按日历</td><td>补可计算指标清单(Q-E (d));程序只给候选阶段;Dots 把阶段写进 <code>stage</code> 字段(提议)</td><td>让判断可追踪(<span class="id">G5</span>(可追踪可回滚))</td></tr>
+<tr><td><span class="id">P1</span>(行情和简报)</td><td>Actions 采集 → 简报 → 过滤器</td><td>增加 Divine 锚定(<span class="id">X4</span>(Divine 锚定实验))、阶段指标,以及从 <span class="id">P4</span>(稀有装估价和词条指数)提前来的模板抽样</td><td>匿名额度足够(<span class="id">M1</span>(trade2 查询能力实测)与预算算例)</td></tr>
+<tr><td><span class="id">P2</span>(卖侧)</td><td>验收:用 20 件你查过价的物品做对照</td><td>卖单与改价用 <span class="id">QF</span>/<span class="id">QP</span>(快速成交价/耐心价);验收改为"20 件真实挂出后的 72 小时成交结果"(<span class="id">X6</span>(用户真值回路实验))</td><td>查过价不等于能成交</td></tr>
+<tr><td><span class="id">P3</span>(买侧)</td><td>PoB2 build code → pob4agents → 升级链接;验收 5 个升级</td><td>pob4agents 只离线用;先硬门槛,再按每 Divine 提升分档;成本计入 gold fee;验收的 5 个升级每个都附 Divine 价与 gold fee</td><td>Q-D;<span class="id">S1</span>–<span class="id">S7</span>(凭据护栏)</td></tr>
+<tr><td><span class="id">P4</span>(稀有装估价和词条指数)</td><td>模板抽样、区间估价、回测</td><td>模板抽样提前到 <span class="id">P1</span>(行情和简报);<span class="id">P4</span>(稀有装估价和词条指数)保留区间估价回测与词条指数</td><td>同上</td></tr>
+<tr><td><span class="id">P0</span>(开服验证)/ <span class="id">Task8</span>(汇总开服验证报告)</td><td>7 个探针的通过/失败报告</td><td>把 <span class="id">X1</span>–<span class="id">X10</span>(第一周实验)的结果并入 <span class="id">P0</span>(开服验证)报告,作为 <span class="id">P1</span>–<span class="id">P4</span>(后续各分期)参数的依据</td><td>参数都是初值</td></tr>
+<tr><td><span class="id">D6</span>(凭据走乙方案)</td><td>用凭据解锁更高的搜索额度和权重搜索</td><td>匿名额度已够模板抽样;凭据价值收敛为"权重搜索"(若 <span class="id">P0</span>(开服验证)探针④(pob4agents 权重升级搜索)证实必须登录),优先级下调;<b>不引入 pob4agents 的本地 cookie 用法</b></td><td><span class="id">M1</span>(trade2 查询能力实测)读到的限速头;guest 与登录的复杂度预算差(45 vs 160);PR #172</td></tr>
+<tr><td><span class="id">D9</span>(NAS 只跑 poe-trade 容器)</td><td>NAS 只持凭据做搜索</td><td>匿名抽样默认也从 NAS 家宽 IP 发出,用同一客户端、不带 cookie。现有 <code>TradeClient</code> 每次请求都带凭据文件里的 cookie,需要加一个不带 cookie 的匿名模式(提议,本次未改代码);<span class="id">X9</span>(匿名额度实跑实验)证明 Actions 不被拦后再考虑迁移</td><td><span class="id">RK3</span>(限速与数据中心 IP 被拦)</td></tr>
+<tr><td><span class="id">R1</span>(每日识别热门物品和词条)</td><td>Actions 采集,Dots 结合 BD 研究解读</td><td>"热门词条" = 模板价格与存活率的变化;meta 来源改为 Dots 人工阅读,不依赖 poe.ninja builds</td><td>poe.ninja 声明 builds 端点不供第三方使用</td></tr>
+<tr><td><span class="id">R2</span>(该卖什么、标多少)</td><td>程序估价,Dots 解释排序</td><td>输出 <span class="id">QF</span>(快速成交价)到 <span class="id">QP</span>(耐心价)的区间 + 置信度 + 依据模板 id</td><td>Q-C</td></tr>
+<tr><td><span class="id">R4</span>(按阶段推荐买什么)</td><td>NAS 用登录态跑 pob4agents 的 <code>trade recommend</code></td><td>NAS 只用自己的白名单客户端执行搜索;pob4agents 不接触凭据,只做离线查询生成与评估</td><td><span class="id">S1</span>(凭据只在 NAS 容器)、<span class="id">S2</span>(任何 agent 不经手)</td></tr>
+<tr><td><span class="id">R6</span>(过滤器动态维护)</td><td>Dots 写策略,Actions 生成与校验</td><td>加阶段感知高亮:开荒期高亮可出售的门槛装(高移速鞋、带抗戒指),第 2 周起高亮 ilvl 82 底子;仍只高亮、不隐藏。现有 <code>match</code> 字段不支持数值阈值,可能要扩展 schema(提议)</td><td>Q-A;<span class="id">G4</span>(保守过滤)</td></tr>
+<tr><td><span class="id">RK4</span>(稀有装估价不准)</td><td>只认一口价,给区间和置信度</td><td>具体缓解:窄模板 + 一维阶梯 + 置信度 A/B/C + 存活修正 + 用户真值回路;pseudo 含 rune/augment 的问题靠 fetch 后本地复核</td><td>Q-C、Q-E</td></tr>
+<tr><td><span class="id">RK3</span>(限速与数据中心 IP 被拦)</td><td>令牌桶、每日预算、交易搜索只从 NAS 发出</td><td>加 <span class="id">X9</span>(匿名额度实跑实验);记录限速头里的封禁秒数(5 分钟超 30 次 search 封 30 分钟)</td><td><span class="id">M1</span>(trade2 查询能力实测)</td></tr>
+<tr><td><span class="id">RK5</span>(1.0 接口与语法可能变)</td><td>做适配层;赛季初标"数据稀疏"</td><td>开服当天重拉 <code>/data/stats</code> 和 <code>/data/filters</code> 并做 diff;从 fetch 的档位与等级重建模板阈值;不依赖未更新的 EE2 数据和 0.5.5.1 版 repoe 导出</td><td>1.0 数值改动;EE2 最后提交于 2026-09-06</td></tr>
+<tr><td><span class="id">S3</span>(接口白名单)/ <span class="id">S4</span>(限速一半余量)/ <span class="id">S6</span>(诚实 UA)</td><td>为带凭据的客户端设计</td><td>匿名抽样同样适用:同一白名单(search、fetch、<code>/data/*</code>)、同一预算、429 即停;whisper 等动作接口继续硬拒</td><td>trade2 不在官方 API Reference 内,属 ToS 7i 灰区;开源客户端里能看到 whisper 等动作端点(<a href="https://github.com/maxensas/xiletrade/blob/master/src/Xiletrade.Library/Shared/Strings/Api.cs">xiletrade</a>)</td></tr>
+</table></div>
+
+<h3>新增风险提议(编号接续 <span class="id">RK9</span>(凭据泄露或会话失效))</h3>
+<div class="tw"><table>
+<tr><th style="width:24%">编号</th><th style="width:38%">风险</th><th style="width:38%">应对</th></tr>
+<tr><td><span class="id">RK10</span>(模板与 meta 漂移)</td><td>模板反映的是 Dots 昨天的认知;meta 变了,模板没变,系统就会对热门新组合视而不见,或者给过气组合估高价</td><td>程序报告"零命中、饱和、价格骤变"的模板;Dots 每天复核;<span class="id">X10</span>(meta 滞后实验)量化滞后</td></tr>
+<tr><td><span class="id">RK11</span>(indexed 与下架语义未知)</td><td><code>indexed</code> 是刷新时间而非上架时间(<span class="id">M9</span>(存活复查实测));改价是否换 id、<code>gone</code> 的语义未知;"消失"混杂了成交、撤单、改价</td><td>存活率只当相对指标;<span class="id">X7</span>(id/indexed 语义实验)、<span class="id">X2</span>(存活率实验)校准;必要时改用物品指纹追踪</td></tr>
+<tr><td><span class="id">RK12</span>(计价单位通胀误判)</td><td>Div:Ex 前几周涨好几倍;按 ex 名义价看,会把通胀当成物品涨价;cx 薄市场小时会让锚点跳变</td><td>全部按同一小时的 Divine 归一;多小时 VWAP + poe.ninja 交叉校验 + Chaos 三角校验;<span class="id">X4</span>(Divine 锚定实验)</td></tr>
+<tr><td><span class="id">RK13</span>(trade2 非文档接口,匿名抽样同样在列)</td><td>GGG 文档写明逆向 API Reference 之外的端点违反 ToS 7i(<a href="https://www.pathofexile.com/developer/docs">GGG 开发者文档</a>);匿名抽样扩大了 trade2 的使用面;超限会触发 30–60 分钟封禁窗口</td><td>同一套护栏(<span class="id">S3</span>(接口白名单)、<span class="id">S4</span>(限速一半余量)、<span class="id">S6</span>(诚实 UA));每日预算;429 即停;只搜索不动作(<span class="id">D5</span>(程序只搜索不动作))</td></tr>
+</table></div>
+
+<h3>新契约文件提议(本次未创建)</h3>
+<ul>
+<li><code>strategy/templates.yaml</code>:Dots 写。字段:<code>id</code>、<code>stage</code>、<code>category</code>、<code>rarity</code>、<code>require</code>(stat id + min)、<code>exclude</code>、<code>ladder</code>、<code>recheck_without_augments</code>、<code>confidence</code>、<code>note</code>;顶部有全局 <code>stage</code>。程序校验 stat id 是否存在、查询复杂度是否超预算。</li>
+<li><code>data/templates/&lt;date&gt;.json</code>:程序写。每个模板的每一级阶梯一条(字段见 Q-E (c)),外加 <code>phase_indicators</code> 段和存活复查结果。</li>
+<li>AGENTS.md 将来需要补一段"模板维护规则"(什么时候加或淘汰模板、置信度 C 不得进建议、隐藏规则仍需用户批准);glossary 需要登记本报告新增的 <span class="id">M1</span>–<span class="id">M10</span>(本研究实测)、<span class="id">X1</span>–<span class="id">X10</span>(第一周实验)、<span class="id">RK10</span>–<span class="id">RK13</span>(新风险提议),以及价格统计名 <span class="id">ASK1</span>/<span class="id">ASK3</span>/<span class="id">ASK5</span>(去重后第 1/3/5 低的一口价)、<span class="id">WALL</span>(墙价)、<span class="id">QF</span>(快速成交价)、<span class="id">QP</span>(耐心价)。这些都是提议,本次未改。</li>
+</ul>
+
+<!-- ============================ 编号说明 ============================ -->
+<h2>编号说明</h2>
+<div class="tw sm"><table>
+<tr><th style="width:24%">编号</th><th style="width:46%">含义</th><th style="width:30%">出处</th></tr>
+<tr><td><span class="id">Q-A</span>…<span class="id">Q-E</span></td><td>本研究的五个问题:阶段性价值、知识 vs 数据、真实成交、买侧、系统落地</td><td>本报告;不同于方案评估的 Q1–Q11</td></tr>
+<tr><td><span class="id">M1</span>–<span class="id">M10</span></td><td>本研究实测:M1 trade2 查询能力、M2 宽模板地板、M3 Astramentis 一口价 vs 全部挂单、M4 listing 字段区分一口价、M5 价格台阶、M6 同账号多挂、M7 cxapi 快照分析、M8 fetch 词缀结构、M9 存活复查、M10 listing 字段频次</td><td>本报告(新命名空间)</td></tr>
+<tr><td><span class="id">X1</span>–<span class="id">X10</span></td><td>开服第一周实验:X1 一口价 vs 全部挂单地板差、X2 存活率、X3 模板粒度、X4 Divine 锚定、X5 阶段价格曲线、X6 用户真值回路、X7 id/indexed 语义、X8 gold fee、X9 匿名额度实跑、X10 meta 滞后</td><td>本报告(新命名空间)</td></tr>
+<tr><td><span class="id">RK10</span>–<span class="id">RK13</span></td><td>新风险提议:模板与 meta 漂移、indexed 与下架语义未知、计价单位通胀误判、trade2 非文档接口覆盖匿名抽样</td><td>本报告(接续方案评估的 RK1–RK9)</td></tr>
+<tr><td><span class="id">ASK1</span>/<span class="id">ASK3</span>/<span class="id">ASK5</span></td><td>按账号去重后第 1/3/5 低的一口价(Divine)。<b>不用 P1/P3/P5 表示分位,因为 P# 在本项目指分期</b></td><td>本报告</td></tr>
+<tr><td><span class="id">WALL</span> / <span class="id">QF</span> / <span class="id">QP</span></td><td>墙价(去重后前 20 条里同价位至少 3 条的最低价位)/ 快速成交价 / 耐心价</td><td>本报告</td></tr>
+<tr><td>置信度 A/B/C</td><td>模板定价的可信程度,定义见 Q-E (c)</td><td>本报告</td></tr>
+<tr><td>词缀档位 P#/S#</td><td>trade2 物品数据里的词缀档位,P = 前缀、S = 后缀,如"词缀档位 P3(前缀第 3 档)"。一律带"词缀档位"前缀,以免与分期 P# 和护栏 S# 混淆</td><td>trade2 fetch(<span class="id">M8</span>(fetch 词缀结构实测))</td></tr>
+<tr><td><span class="id">D#</span> / <span class="id">G#</span> / <span class="id">S#</span> / <span class="id">F#</span> / <span class="id">R#</span> / <span class="id">RK#</span> / <span class="id">P#</span> / <span class="id">Q#</span></td><td>决策 / 设计原则 / 凭据护栏 / 过滤器落地方式 / 需求 / 风险 / 分期 / 方案问题</td><td>docs/proposals/2026-12-10-方案评估.html</td></tr>
+<tr><td><span class="id">Task#</span> / <span class="id">W#</span></td><td>P0 任务 / 需要用户配合的节点</td><td>docs/plans/2026-12-10-P0-plan.md</td></tr>
+</table></div>
+
+<!-- ============================ 来源 ============================ -->
+<h2>来源</h2>
+<h4>本研究实测(本地文件,不是网址)</h4>
+<ul class="src">
+<li>脚本:<code>research/trade2_measure.py</code>(读限速头、一半余量、429 即停、预算上限)、<code>research/analyze_listings.py</code>、<code>research/recheck_listings.py</code>;查询:<code>research/queries/*.json</code>(<code>research/</code> 目前未进 git)</li>
+<li>原始响应:<code>state/research/raw/</code>;cxapi 快照 <code>state/probes/ggg_cxapi_poe2.raw</code>;探针样本 <code>state/probes/trade2_fetch_anon.raw</code>(<code>state/</code> 不进 git)</li>
+</ul>
+<h4>GGG 官方 <span class="tag t-off">官方</span></h4>
+<ul class="src">
+<li><a href="https://www.pathofexile.com/forum/view-thread/3828185">Asynchronous Trade FAQ(论坛 3828185)</a></li>
+<li><a href="https://www.pathofexile.com/developer/docs">Developer Docs:第三方政策、ToS 7i、限速</a> · <a href="https://www.pathofexile.com/developer/docs/reference">API Reference:Currency Exchange、Public Stashes 只支持 PoE1</a> · <a href="https://www.pathofexile.com/developer/docs/changelog">Changelog:3.29.0 起 cx 经 CDN 公开</a></li>
+<li>论坛(玩家帖):<a href="https://www.pathofexile.com/forum/view-thread/3679453">3679453 假低价</a> · <a href="https://www.pathofexile.com/forum/view-thread/3675771">3675771 Price Manipulation</a> · <a href="https://www.pathofexile.com/forum/view-thread/3678333">3678333 档位方向</a> · <a href="https://www.pathofexile.com/forum/view-thread/3669686/page/2">3669686 "1 Div = 99 ex"</a> · <a href="https://www.pathofexile.com/forum/view-thread/3900276">3900276 预算</a> · <a href="https://webcdn.pathofexile.com/forum/view-thread/3665545">3665545 Weighted Sum v2</a>(搜索摘要)</li>
+</ul>
+<h4>开源代码 <span class="tag t-code">代码</span></h4>
+<ul class="src">
+<li>Exiled Exchange 2:<a href="https://github.com/Kvan7/Exiled-Exchange-2/blob/master/renderer/src/web/price-check/trade/pathofexile-trade.ts">pathofexile-trade.ts</a> · <a href="https://github.com/Kvan7/Exiled-Exchange-2/blob/master/renderer/src/web/price-check/trade/TradeListing.vue">TradeListing.vue</a> · <a href="https://github.com/Kvan7/Exiled-Exchange-2/blob/master/renderer/src/web/price-check/trade/trade-api.ts">trade-api.ts</a> · <a href="https://github.com/Kvan7/Exiled-Exchange-2/blob/master/renderer/src/web/price-check/filters/common.ts">filters/common.ts</a> · <a href="https://github.com/Kvan7/Exiled-Exchange-2/blob/master/renderer/src/web/price-check/filters/create-stat-filters.ts">create-stat-filters.ts</a> · <a href="https://github.com/Kvan7/Exiled-Exchange-2/releases">releases</a></li>
+<li>poe2scout:<a href="https://github.com/poe2scout/poe2scout/blob/main/net/Poe2scout.UniquePriceLog.Worker/PoeTradeClient.cs">PoeTradeClient.cs</a> · <a href="https://github.com/poe2scout/poe2scout/blob/main/net/Poe2scout.UniquePriceLog.Worker/UniquePriceLogWorker.cs">UniquePriceLogWorker.cs</a> · <a href="https://github.com/poe2scout/poe2scout/blob/main/net/Poe2scout.CurrencyPriceLog.Worker/CurrencyPriceCalculator.cs">CurrencyPriceCalculator.cs</a> · <a href="https://github.com/poe2scout/poe2scout/blob/main/net/Poe2scout.CurrencyExchange.Worker/CurrencyExchangeWorker.cs">CurrencyExchangeWorker.cs</a></li>
+<li>Path of Building PoE2:<a href="https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/Classes/TradeQueryGenerator.lua">TradeQueryGenerator.lua</a> · <a href="https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/Classes/TradeQuery.lua">TradeQuery.lua</a></li>
+<li>pob4agents:<a href="https://github.com/Path-of-Agents/pob4agents">仓库与 README</a> · <a href="https://github.com/Path-of-Agents/pob4agents/blob/main/poe2/docs/guides/trade.md">trade.md</a> · <a href="https://github.com/Path-of-Agents/pob4agents/pull/172">PR #172 trade recommend</a>。方案评估引用的是 exilemoulei/pob4agents,本研究读取时仓库位于 Path-of-Agents 组织下(推断:已迁移)</li>
+<li><a href="https://github.com/yehshune/PoeXD-Extension/blob/main/public/json/poe2/locales/en/trade-filters.json">官方 trade2 filters 缓存副本(PoeXD)</a> · <a href="https://github.com/repoe-fork/poe2">repoe-fork/poe2</a> · <a href="https://gitea.com/Rando/ninja-build-pricer">Ninja Build Pricer</a> · <a href="https://github.com/maxensas/xiletrade/blob/master/src/Xiletrade.Library/Shared/Strings/Api.cs">xiletrade Api.cs</a> · <a href="https://github.com/SFerenczy/poe2-agent/blob/main/.project/research/poe2-trade-api.md">poe2-agent trade API 笔记</a>(二手)</li>
+</ul>
+<h4>价格站与数据端点</h4>
+<ul class="src">
+<li>poe.ninja:<a href="https://poe.ninja/docs/api">API 文档</a>(原页 403,政策内容来自搜索摘要) · <a href="https://poe.ninja/posts/poe2-unique-items">PoE2 Unique Items 公告</a> · <a href="https://poe.ninja/posts/poe2-economy-and-rise-of-the-abyssal">PoE2 Economy 上线公告</a> · <a href="https://poe.ninja/poe2/api/data/index-state">index-state</a></li>
+<li>poe2scout:<a href="https://api.poe2scout.com/openapi/v1.json">OpenAPI</a> · <a href="https://api.poe2scout.com/poe2/Leagues">Leagues</a></li>
+</ul>
+<h4>攻略站与媒体 <span class="tag t-guide">攻略站</span></h4>
+<ul class="src">
+<li>maxroll:<a href="https://maxroll.gg/poe2/getting-started/comprehensive-league-start-leveling-guide">开荒指南</a> · <a href="https://maxroll.gg/poe2/resources/path-of-exile-2-crafting-overview">做装总览</a> · <a href="https://maxroll.gg/poe2/resources/trade-in-path-of-exile-2">交易指南</a></li>
+<li><a href="https://unstoppablepoe.com/en/guides/trade/">Unstoppable 交易指南</a> · <a href="https://dadsofexile.com/trade-safety">Dads of Exile 交易安全</a> · <a href="https://mein-mmo.de/en/in-path-of-exile-2-sneaky-players-exploit-a-crucial-mechanic-taking-advantage-of-newcomers-ignorance,1252789">mein-mmo</a></li>
+<li>1.0:<a href="https://www.poe-vault.com/poe2/news/path-of-exile-2-1-0-patch-notes-the-biggest-changes">poe-vault 最大改动</a> · <a href="https://www.pcgames.de/Path-of-Exile-2-Spiel-72499/Specials/Patch-10-Casual-Highlights-1560281">PC Games 要点</a> · <a href="https://comicbook.com/gaming/news/path-of-exile-2-1-0-patch-notes-officially-revealed-bringing-major-changes-to-the-game/">ComicBook</a> · <a href="https://pathofexile2.wiki.fextralife.com/All_Leagues_Guide">fextralife 联赛表</a> · <a href="https://github.com/jackietieu/path-of-exile-2-1.0-patch-notes-en">1.0 补丁英文转录(非官方镜像,疑似回译)</a></li>
+<li>17173:<a href="https://news.17173.com/content/06072026/000352685.shtml">0.5 开荒</a> · <a href="https://news.17173.com/z/poe2/content/09292025/005023570.shtml">国服装备市场暗雷</a> · <a href="https://news.17173.com/z/poe2/content/09022025/005112605.shtml">异步交易采访转述</a></li>
+<li>poe2db:<a href="https://poe2db.tw/us/Boots_dex">Boots_dex(权重说明)</a></li>
+</ul>
+<h4>卖通货 / 代练站 <span class="tag t-rmt">卖通货站</span>(只当量级)</h4>
+<ul class="src">
+<li>timesaver:<a href="https://timesaver.gg/blog/poe2-divine-exalted-exchange-rate-forbidden-rites-0-5-5">0.5.5 汇率</a> · <a href="https://timesaver.gg/blog/poe2-divine-exalted-value-end-of-league-740-to-1">"740 to 1"</a>(搜索摘要)</li>
+<li>boostmatch:<a href="https://boostmatch.gg/blog/poe-2/articles/poe2-energy-shield-crafting-early-league-profit">早期 ES 做装</a> · <a href="https://boostmatch.gg/blog/poe-2/articles/poe2-league-start-gearing-guide">开荒装备指南</a>(搜索摘要)</li>
+<li><a href="https://www.iggm.com/news/poe-2-1-0-curb-inflation-keep-new-players-around">iggm 1.0 通胀</a> · <a href="https://www.switchbladegaming.com/path-of-exile-2/economy-guide-4/">Switchblade 经济指南</a> · <a href="https://www.mmogah.com/news/path-of-exile-2/poe-2-03-how-to-craft-50-movement-speed-boots">MMOGAH 移速鞋</a>(搜索摘要)</li>
+</ul>
+<h4>搜索摘要与社区 <span class="tag t-snip">搜索摘要</span></h4>
+<ul class="src">
+<li><a href="https://www.sportskeeda.com/mmo/path-exile-2-increase-movement-speed-faster">Sportskeeda 移速</a> · <a href="https://poetrades.net/poe-ninja-economy-guide/">poetrades poe.ninja 指南</a> · <a href="https://mobalytics.gg/poe-2/guides/item-modifiers">Mobalytics item modifiers</a> · <a href="https://steamcommunity.com/app/2694490/discussions/0/598516531140273041">Steam 讨论</a></li>
+</ul>
+
+</main>
+</body>
+</html>

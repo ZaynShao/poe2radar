@@ -70,7 +70,21 @@ a{color:var(--accent)}
 <main>
 
 <h1>流放之路交易 Agent · 方案评估</h1>
-<div class="sub">2026-12-10 · 第四版(已并入 Q1–Q5 的回答、“厂商 agent 为主”的补充、参考稿,Q4 定为乙方案)· 状态:评估稿,还没进 spec · 编号见文末</div>
+<div class="sub">2026-12-10 · 第四版(已并入 Q1–Q5 的回答、“厂商 agent 为主”的补充、参考稿,Q4 定为乙方案)· <b>2026-12-11 第五版修订:P0 后采纳的改动见下方卡片,正文中与之冲突处以卡片为准</b> · 状态:评估稿,还没进 spec · 编号见文末</div>
+<div class="card verdict">
+<p><b>第五版修订(2026-12-11,用户已整体采纳)</b>。依据:<code>docs/audits/2026-12-11-P0-报告与方案重评.html</code> 第 4 节;研究报告 <code>docs/research/2026-12-10-阶段性价值与真实成交-研究.html</code>。实施见 <code>docs/plans/2026-12-11-P1-plan.md</code>。</p>
+<p><span class="id">G2</span>(三类价值分开算):市场价值 = 模板 QF(快速成交价);潜在价值 = 开放词缀、fractured、做装底子信号;自用价值 = PoB2 的提升量。</p>
+<p><span class="id">G3</span>(挂单≠成交):三档标签 ASK1(去重后最低一口价)/ QF(快速成交价,附置信度 A/B/C)/ QP(耐心价 = WALL 墙价);非一口价一律“挂单观察”;cxapi 例外扩到所有走 Currency Exchange 的可堆叠物;所有价格按同一小时的 Divine 归一。</p>
+<p><span class="id">G4</span>(保守过滤):补一条——置信度 C 的价格不得进入任何隐藏规则或卖单建议;按阶段变化的规则只加高亮。</p>
+<p><span class="id">G6</span>(赛季阶段由 Dots 判断):程序算指标并给候选阶段,Dots 定阶段写进 <code>strategy/templates.yaml</code> 的 stage 字段;程序从不自己切换阶段。</p>
+<p><span class="id">D6</span>(凭据走乙方案)降级:P1、P2 全部匿名;凭据只在 P3 权重搜索时用,且必须经 poe-trade 白名单客户端执行,不交给 pob4agents。</p>
+<p><span class="id">D9</span>(NAS 只跑 poe-trade 容器)修订:匿名抽样也从 NAS 家宽 IP 发出,但用另一个<b>不挂凭据文件</b>的 <code>poe-trade-anon</code> 容器;X9(匿名额度实跑实验)证明 Actions 不被拦后再考虑迁移。</p>
+<p><span class="id">S1</span>(凭据只在 poe-trade 容器)补漏:第三方代码(含 pob4agents)一律不挂凭据,停用 <code>run_pob2.sh --auth</code>。</p>
+<p><span class="id">R1</span> 热门词条 = 模板价格与存活率的变化,meta 由 Dots 人工阅读公开页面;<span class="id">R2</span> 输出 QF–QP 区间 + 置信度 + 模板 id;<span class="id">R4</span> pob4agents 只做离线评估和生成查询,先过硬门槛再按每 Divine 提升排序,成本计入 gold fee;<span class="id">R6</span> 加按阶段变化的高亮,先用高档词缀名 + item_level_min 表达,不扩 schema。</p>
+<p><span class="id">P1</span> 加入 cxapi Divine 锚、阶段指标、模板抽样(从 P4 提前)、PR 校验工作流;<span class="id">P2</span> 卖单用 QF/QP,验收改为“20 件真实挂出后 72 小时的成交结果”(X6);<span class="id">P3</span> 同 R4,验收的 5 个升级附 Divine 价和 gold fee;<span class="id">P4</span> 只保留区间估价回测与词条指数。</p>
+<p><span class="id">RK3</span> 加 X9 并记录封禁时长;<span class="id">RK4</span> 缓解 = 窄模板 + 一维阶梯 + A/B/C + 存活修正 + 用户真值回路;<span class="id">RK5</span> 开服当天重拉 /data/* 做 diff、过滤器按 1.0 底子重生成;<span class="id">RK6</span> 补:Dots 以用户 GitHub 身份提交,靠 <code>dots/</code> 分支前缀与 PR 描述区分,main 只接受经 CI 校验的合并。新增 <span class="id">RK10</span>(模板与 meta 脱节)、<span class="id">RK11</span>(indexed 与下架含义不明)、<span class="id">RK12</span>(计价单位通胀误判)、<span class="id">RK13</span>(匿名抽样同在 trade2 灰区)。</p>
+<p><span class="id">F3a</span> 作废(poe2filter 只认自家过滤器),P0 起用 <span class="id">F3c</span>(官网新建页粘贴,带官方校验);<span class="id">Q11</span> 暂缓到开服第 1 周后与 BK1 一起定;<span class="id">Q6</span>、<span class="id">Q9</span> 由探针①回答,done。探针⑥(PoeStash)放弃;探针⑦的 wechat 特权容器推迟到 P3 前处理。</p>
+</div>
 
 <div class="card verdict">
 <p><b>结论:Dots 当主脑,用 GitHub 私有仓库做“契约层”,确定性程序在云端跑。本地只做非本地不可的那几件事。</b></p>

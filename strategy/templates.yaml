@@ -1,0 +1,41 @@
+# 稀有装“词条组合模板”。规则见 AGENTS.md「模板维护规则」与 docs/plans/2026-12-11-P1b-plan.md Task6。
+# - 每个模板必须带 evidence(出处、日期、结论),没有出处的模板校验不通过(先验闸)。
+# - status 只写 trial 或 retired;active 由程序按抽样结果判定(市场闸),不能手写。
+# - 阶梯一维:每次只把一个维度抬到某一级。
+version: 1
+templates:
+  - id: boots-ms-res
+    status: trial
+    category: armour.boots
+    rarity: rare
+    exclude_corrupted: true
+    require:
+      - {stat: pseudo.pseudo_increased_movement_speed, min: 25}
+      - {stat: pseudo.pseudo_total_elemental_resistance, min: 60}
+    ladder:
+      pseudo.pseudo_increased_movement_speed: [30, 35]
+      pseudo.pseudo_total_life: [70]
+    evidence:
+      - source: "研究报告 Q-A 开荒/早期图鉴行(引 maxroll 开荒指南)"
+        date: 2026-12-10
+        claim: "进入终局的门槛是 75% 抗性 + 25–30% 移速鞋;第 1 周需求 30–35% 移速鞋加生命和抗"
+      - source: "研究报告 Q-E (c) 模板示例"
+        date: 2026-12-10
+        claim: "门槛装模板:移速 25/30/35 一维阶梯,抗性 ≥60,生命阶梯"
+    note: "门槛装,开荒到第 1 周需求最强"
+
+  - id: ring-ele-res
+    status: trial
+    category: accessory.ring
+    rarity: rare
+    exclude_corrupted: true
+    require:
+      - {stat: pseudo.pseudo_total_elemental_resistance, min: 60}
+    ladder:
+      pseudo.pseudo_total_elemental_resistance: [80, 100]
+      pseudo.pseudo_total_life: [50]
+    evidence:
+      - source: "研究报告 Q-A 开荒行(引 maxroll 开荒指南)"
+        date: 2026-12-10
+        claim: "开荒门槛装包括补抗戒指与腰带(Act1 要冰抗、Act2 要火抗)"
+    note: "补抗戒指,开荒期门槛装"

@@ -1,4 +1,4 @@
-# 策略或代码变更时:跑测试,校验并生成过滤器。
+# 策略或代码变更时:跑测试,校验模板,校验并生成过滤器。
 # PR:只检查、不提交(Dots 的 PR 会在这里显示通过或失败)。
 # main 上 strategy/ 或 data/ref/items.json 变更:重新生成 filters/poe2radar.filter 并提交。
 # NeverSink 基础过滤器固定版本;换版本 = 改 NEVERSINK_REF 走一次 PR。
@@ -6,7 +6,7 @@ name: filter
 
 on:
   pull_request:
-    paths: ["strategy/**", "poe2radar/**", "tests/**", "data/ref/items.json", ".github/workflows/filter.yml"]
+    paths: ["strategy/**", "poe2radar/**", "tests/**", "data/ref/**", ".github/workflows/filter.yml"]
   push:
     branches: [main]
     paths: ["strategy/**", "data/ref/items.json", ".github/workflows/filter.yml"]
@@ -36,6 +36,8 @@ jobs:
         run: pip install -r requirements.txt
       - name: 测试
         run: python -m pytest -q
+      - name: 模板校验(出处必填、只许 trial/retired、stat id 存在)
+        run: python -m poe2radar.templates
       - name: 下载 NeverSink 基础过滤器(固定版本)
         run: |
           mkdir -p vendor/neversink

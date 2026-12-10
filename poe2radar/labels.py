@@ -1,0 +1,122 @@
+"""名字标价清单:给 PC 端“物价补丁”用(用户 12-11 决定采用改游戏文件的价签,风险自担)。
+
+数据:官方 Currency Exchange 存档(data/cx,真实成交量),最近 24 小时成交量加权:
+  某物品值多少 Divine = Σ成交的 Divine ÷ Σ成交的件数(与 Divine 的市场);只有对 Exalted 的市场时按 Divine 锚折算。
+  成交件数少于 min_volume 的不标(薄市场会乱跳)。Exalted 本身是计价单位,不标。
+输出:data/labels/<联赛 slug>/names.csv,列 metadata_path,price,price_div,volume。
+  PC 端用开源工具 weixiao030/poe2_price 的 poe2_name_price_patch.py 按 metadata_path 给中文名字加价,再用其引擎写回游戏
+  (见 pc/README.md)。价格写法:≥1 Div 写 “xD”(截断一位小数),否则写 “xE”,不足 1 Exalted 写 “<1E”。
+
+用法:python -m poe2radar.labels [--league auto] [--hours 24]
+"""
+import argparse
+import csv
+import json
+import sys
+from math import floor
+from pathlib import Path
+from typing import Dict, List
+
+from poe2radar.anchor import DIV, EX, _recent_cx, anchor_for
+from poe2radar.cxarchive import slug
+
+
+def _trunc(x: float, nd: int) -> str:
+    v = floor(x * 10 ** nd) / 10 ** nd
+    if nd == 0:
+        return str(int(v))
+    return f"{v:.{nd}f}".rstrip("0").rstrip(".")
+
+
+def fmt_price(div: float, div_ex: float) -> str:
+    if div >= 1:
+        return _trunc(div, 1) + "D"
+    ex = div * div_ex
+    if ex >= 1:
+        return (_trunc(ex, 0) if ex >= 10 else _trunc(ex, 1)) + "E"
+    return "<1E"
+
+
+def item_values(hour_docs: List[Dict], div_ex: float, min_volume: int = 3) -> Dict[str, Dict]:
+    agg: Dict[str, Dict[str, float]] = {}
+    for d in hour_docs:
+        for m in d.get("markets", []):
+            pair = m.get("market_id", "").split("|")
+            v = m.get("volume_traded") or {}
+            if len(pair) != 2 or set(pair) == {EX, DIV}:
+                continue
+            for unit, div_per_unit in ((DIV, 1.0), (EX, 1.0 / div_ex)):
+                if unit not in pair:
+                    continue
+                item = pair[0] if pair[1] == unit else pair[1]
+                n, paid = v.get(item, 0), v.get(unit, 0)
+                if n <= 0 or paid <= 0:
+                    continue
+                a = agg.setdefault(item, {"n_div": 0, "paid_div": 0.0, "n_ex": 0, "paid_ex_div": 0.0})
+                if unit == DIV:
+                    a["n_div"] += n
+                    a["paid_div"] += paid
+                else:
+                    a["n_ex"] += n
+                    a["paid_ex_div"] += paid * div_per_unit
+    out = {}
+    for item, a in agg.items():
+        if a["n_div"] >= min_volume:
+            out[item] = {"div": a["paid_div"] / a["n_div"], "volume": a["n_div"]}
+        elif a["n_ex"] >= min_volume:
+            out[item] = {"div": a["paid_ex_div"] / a["n_ex"], "volume": a["n_ex"]}
+    out[DIV] = {"div": 1.0, "volume": 0}
+    return out
+
+
+def build_label_rows(values: Dict[str, Dict], div_ex: float) -> List[Dict]:
+    rows = []
+    for path, v in sorted(values.items()):
+        price = _trunc(div_ex, 0) + "E" if path == DIV else fmt_price(v["div"], div_ex)   # Divine 本身标成多少 Ex
+        rows.append({"metadata_path": path, "price": price,
+                     "price_div": f"{v['div']:.6g}", "volume": int(v["volume"])})
+    return rows
+
+
+def write_csv(rows: List[Dict], out: Path) -> None:
+    out.parent.mkdir(parents=True, exist_ok=True)
+    with out.open("w", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=["metadata_path", "price", "price_div", "volume"])
+        w.writeheader()
+        for r in sorted(rows, key=lambda r: r["metadata_path"]):
+            w.writerow(r)
+
+
+def main(argv=None) -> int:
+    from poe2radar.cxarchive import is_trade_league
+
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--league", default="auto")
+    ap.add_argument("--hours", type=int, default=24)
+    ap.add_argument("--out", default="data/labels")
+    a = ap.parse_args(argv)
+    league = a.league
+    if league == "auto":
+        dirs = sorted((p for p in Path("data/cx").iterdir() if p.is_dir()), key=lambda p: p.name) \
+            if Path("data/cx").exists() else []
+        if not dirs:
+            print("data/cx 里还没有赛季联赛的成交存档,先不生成名字标价清单")
+            return 0
+        league_slug = max(dirs, key=lambda p: max((f.stat().st_mtime for f in p.rglob("*.json.gz")), default=0)).name
+    else:
+        league_slug = slug(league)
+    docs = _recent_cx(Path("data/cx"), league_slug, a.hours)
+    if not docs:
+        print(f"{league_slug}:没有成交存档,跳过")
+        return 0
+    league_name = docs[-1].get("league", league_slug)
+    div_ex = anchor_for(league_name)["div_ex"]
+    rows = build_label_rows(item_values(docs, div_ex), div_ex)
+    out = Path(a.out) / league_slug / "names.csv"
+    write_csv(rows, out)
+    print(f"{league_name}:{len(rows)} 种物品的名字标价 → {out}(最近 {len(docs)} 小时成交,1 Div = {div_ex:.0f} Ex)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

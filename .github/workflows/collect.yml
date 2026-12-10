@@ -32,6 +32,8 @@ jobs:
           python-version: "3.12"
       - name: 存档官方 Currency Exchange 每小时成交摘要
         run: python -m poe2radar.cxarchive
+      - name: 生成名字标价清单(给 PC 端物价补丁)
+        run: python -m poe2radar.labels || echo "名字标价清单生成失败,不影响其余步骤"
       - name: 采集价格快照
         run: |
           if [ -n "${{ github.event.inputs.league }}" ]; then
@@ -54,7 +56,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/prices data/cx filters reports/filter-legend.html
+          git add data/prices data/cx data/labels filters reports/filter-legend.html 2>/dev/null || git add data/prices data/cx filters reports/filter-legend.html
           if git diff --cached --quiet; then
             echo "价格没有变化,不提交"
           else

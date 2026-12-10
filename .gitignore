@@ -10,3 +10,8 @@ vendor/
 *.secret
 *.cookie
 .env
+
+# PC 端本机配置与运行产物
+pc/config.ps1
+pc/work/
+pc/logs/

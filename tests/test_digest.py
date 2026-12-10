@@ -50,3 +50,19 @@ def test_digest_warns_on_anchor_deviation_and_lists_my_listings():
     assert "⚠️" in md
     mine = md.split("## 你的挂单")[1]
     assert "Gale Stride" in mine and "20 Exalted" in mine and "1 件" in mine
+
+
+def test_digest_shows_reprice_advice_and_x6():
+    listings = {"ts": "2026-12-12T02:00:00Z", "gone_since_last": [], "items": [
+        {"id": "L1", "name": "Keep", "price": "100 Exalted", "price_div": 0.5, "advice": {"advice": "保持", "reason": "ok"}},
+        {"id": "L2", "name": "Lower", "price": "3 Divine", "price_div": 3,
+         "advice": {"advice": "降价", "target": "0.8 Div", "reason": "高于耐心价", "evidence_url": "https://x"}}]}
+    x6 = {"QF": {"n": 12, "24h": [6, 12], "72h": [8, 12]}, "QP": {"n": 1, "24h": [0, 1], "72h": [0, 1]},
+          "更高": {"n": 0, "24h": [0, 0], "72h": [0, 0]}, "judgement": "通过:定价可信"}
+    md = render_digest("2026-12-12", LATEST, ANCHOR, listings=listings, stats=STATS, x6=x6)
+    mine = md.split("## 你的挂单")[1].split("## X6")[0]
+    assert mine.index("Lower") < mine.index("Keep")              # 要动的排前面
+    assert "| 降价 | 0.8 Div | 高于耐心价 | [链接](https://x) |" in mine
+    x = md.split("## X6 定价验收")[1]
+    assert "6/12(50%)" in x and "8/12(67%)" in x and "通过:定价可信" in x
+    assert "## 查价工具" in md

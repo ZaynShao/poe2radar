@@ -1,6 +1,6 @@
 #!/bin/bash
 # launchd 每天 10:05、16:05、22:05(本机时间)调用;Mac 睡眠错过时醒来补跑一次。
-# 流程:拉代码 → 模板抽样(匿名直连)→ 你的挂单 → 每日摘要 → 提交推送。日志在 state/logs/。
+# 流程:拉代码 → 模板抽样(匿名直连)→ 仓库正则 → 你的挂单(含调价建议、X6 台账)→ 每日摘要 → 提交推送。日志在 state/logs/。
 set -uo pipefail
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$REPO" || exit 1
@@ -12,6 +12,7 @@ git pull --rebase --autostash -q || echo "git pull 失败,继续用本地数据"
 "$PY" -m poe2radar.refdata || echo "元数据刷新失败,沿用旧的 data/ref"
 "$PY" -m poe2radar.templates || echo "!! 模板校验未通过(开服后 stat 表可能变了),出错的模板会在抽样时被跳过,请让 Dots 按报错修"
 "$PY" -m poe2radar.sample --league auto || echo "抽样中途停止(见上方原因)"
+"$PY" -m poe2radar.stashregex --league auto || echo "仓库正则生成失败"
 "$PY" -m poe2radar.listings --league auto || echo "挂单追踪失败"
 "$PY" -m poe2radar.digest --league auto || echo "摘要生成失败"
 # Dots 想刷新用户的 build 时,在 main 上提交 requests/build_refresh(内容可为空或写角色名);这里执行后删除请求
@@ -19,7 +20,7 @@ if [ -f requests/build_refresh ]; then
   CHAR_REQ="$(tr -d '\n' < requests/build_refresh)"
   if bash mac/pob2/refresh_build.sh ${CHAR_REQ:+"$CHAR_REQ"}; then git rm -q requests/build_refresh; fi
 fi
-for path in data/ref data/templates data/listings reports/digest data/builds requests; do [ -e "$path" ] && git add -A -- "$path"; done
+for path in data/ref data/templates data/listings reports/digest reports/stash-regex.md data/builds requests; do [ -e "$path" ] && git add -A -- "$path"; done
 if git diff --cached --quiet; then
   echo "没有新数据"
 else

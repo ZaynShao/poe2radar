@@ -1,0 +1,201 @@
+import json
+from datetime import datetime, timezone
+from pathlib import Path
+
+import pytest
+
+from poe2radar import appraise as ap
+
+ZH = ap.prepare(json.loads((Path(__file__).resolve().parents[1] / "data/ref/zh-Hant.json").read_text(encoding="utf-8")))
+
+MS, RES = "pseudo.pseudo_increased_movement_speed", "pseudo.pseudo_total_elemental_resistance"
+
+
+def _step(filters, qf, qp, conf="A", verdict="值得", price=None):
+    return {"filters": filters, "qf_div": qf, "qp_div": qp, "confidence": conf, "ts": "2026-12-12T02:00:00Z",
+            "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/X/abc",
+            "verdict": {"verdict": verdict, "price": price or f"{qf} Div"}}
+
+
+BOOTS = {"gate": "active", "kind": "rare", "category": "armour.boots", "rarity": "rare", "exclude_corrupted": True,
+         "steps": {"base": _step([{"stat": MS, "min": 25}, {"stat": RES, "min": 60}], 0.3, 0.4, "B"),
+                   f"{MS}>=30": _step([{"stat": MS, "min": 30}, {"stat": RES, "min": 60}], 0.8, 1.0),
+                   f"{MS}>=35": _step([{"stat": MS, "min": 35}, {"stat": RES, "min": 60}], 2.0, 2.5),
+                   "pseudo.pseudo_total_life>=70": _step([{"stat": MS, "min": 25}, {"stat": RES, "min": 60},
+                                                         {"stat": "pseudo.pseudo_total_life", "min": 70}], 0.5, 0.6)}}
+SPEAR = {"gate": "active", "kind": "base", "base_type": "Akoyan Spear", "ilvl_min": 82, "category": "weapon",
+         "rarity": "normal", "exclude_corrupted": True, "steps": {"base": _step([], 0.1, 0.12)}}
+RING = {"gate": "trial", "kind": "rare", "category": "accessory.ring", "rarity": "rare", "exclude_corrupted": True,
+        "steps": {"base": _step([{"stat": RES, "min": 60}], 0.2, 0.3, "C", "需人工")}}
+LATEST = {"league": "Test", "div_ex": 400, "min_list_div": 0.05, "updated": "2026-12-12T02:00:00Z",
+          "templates": {"boots-ms-res": BOOTS, "base-akoyan-spear": SPEAR, "ring-ele-res": RING}}
+
+RARE_BOOTS = """物品種類: 鞋子
+稀有度: 稀有
+災禍 追獵
+華麗脛甲
+--------
+護甲值: 256 (augmented)
+--------
+需求:
+等級: 46
+力量: 50
+--------
+物品等級: 79
+--------
+增加 30% 移動速度
++33% 冰冷抗性
++34% 閃電抗性
++20 點力量
+每秒再生 16.1 生命
+"""
+
+
+def test_parse_rare_boots():
+    item = ap.parse_text(RARE_BOOTS, ZH)
+    assert (item["rarity"], item["base_en"], item["category"], item["ilvl"]) == ("rare", "Ornate Greaves", "armour.boots", 79)
+    v = ap.stat_values(item, ZH)
+    assert v[MS] == 30 and v[RES] == 67
+    assert v["pseudo.pseudo_total_life"] == 40            # 2×力量
+    assert v["pseudo.pseudo_count_elemental_resistances"] == 2
+    assert v["explicit.stat_2250533757"] == 30
+
+
+def test_appraise_takes_highest_priced_step():
+    res = ap.appraise(ap.parse_text(RARE_BOOTS, ZH), LATEST, ZH)
+    assert res["verdict"] == "值得卖" and res["step"] == f"{MS}>=30" and res["qf_div"] == 0.8
+    assert res["evidence_url"].startswith("https://")
+    tip = ap.format_tip(res, ZH, 400, now=datetime(2026, 12, 12, 5, tzinfo=timezone.utc))
+    assert "建议标价 0.8 Div" in tip[1] and "可信度 A" in tip[1]
+    assert "移速 ≥30" in tip[2] and "3 小时前抽样" in tip[2]
+
+
+def test_two_higher_rungs_flags_manual_check():
+    text = RARE_BOOTS.replace("增加 30% 移動速度", "增加 35% 移動速度").replace("+20 點力量", "+80 最大生命")
+    res = ap.appraise(ap.parse_text(text, ZH), LATEST, ZH)
+    assert res["qf_div"] == 2.0
+    assert any("2 个以上更高档" in n for n in res["notes"])
+
+
+def test_corrupted_excluded():
+    res = ap.appraise(ap.parse_text(RARE_BOOTS + "已汙染\n", ZH), LATEST, ZH)
+    assert res["verdict"] == "没有匹配的模板"
+
+
+def test_advanced_copy_ranges_and_headers():
+    text = RARE_BOOTS.replace("增加 30% 移動速度",
+                              '{ 前綴詞綴 "羚羊的" (階層：3) — 速度 }\n增加 25(25-25)% 移動速度').replace(
+        "+33% 冰冷抗性", '{ 後綴詞綴 "北極熊之" (階層：3) }\n+33(31-35)% 冰冷抗性')
+    v = ap.stat_values(ap.parse_text(text, ZH), ZH)
+    assert v[MS] == 25 and v[RES] == 67
+
+
+def test_implicit_counts_for_pseudo_not_explicit():
+    text = """物品種類: 戒指
+稀有度: 稀有
+厄運 圈
+紅玉戒指
+--------
+物品等級: 80
+--------
++25% 火焰抗性 (implicit)
+--------
++30% 冰冷抗性
+"""
+    item = ap.parse_text(text, ZH)
+    v = ap.stat_values(item, ZH)
+    assert v[RES] == 55 and v["implicit.stat_3372524247"] == 25
+    assert "explicit.stat_3372524247" not in v
+    res = ap.appraise(item, LATEST, ZH)                    # 戒指模板在试运行,不给价
+    assert res["verdict"] == "没有匹配的模板"            # 总抗 55 < 60
+
+
+def test_trial_template_gives_manual_with_link():
+    text = """物品種類: 戒指
+稀有度: 稀有
+厄運 圈
+藍玉戒指
+--------
+物品等級: 80
+--------
++30% 冰冷抗性
++35% 閃電抗性
+"""
+    res = ap.appraise(ap.parse_text(text, ZH), LATEST, ZH)
+    assert res["verdict"] == "需人工" and res["price"] is None and res["evidence_url"]
+    assert any("试运行" in n for n in res["notes"])
+
+
+def test_confidence_c_in_active_template_is_manual():
+    latest = json.loads(json.dumps(LATEST))
+    for k, s in latest["templates"]["boots-ms-res"]["steps"].items():
+        s.update(confidence="C", verdict={"verdict": "需人工", "price": None})
+    res = ap.appraise(ap.parse_text(RARE_BOOTS, ZH), latest, ZH)
+    assert res["verdict"] == "需人工" and res["qf_div"] is None
+    assert any("可信度" in n for n in res["notes"])
+
+
+def test_cheap_step_is_not_worth():
+    latest = json.loads(json.dumps(LATEST))
+    for s in latest["templates"]["boots-ms-res"]["steps"].values():
+        s["verdict"] = {"verdict": "不值得", "price": None}
+    res = ap.appraise(ap.parse_text(RARE_BOOTS, ZH), latest, ZH)
+    assert res["verdict"] == "不值得"
+
+
+def test_normal_base_with_price_label_suffix():
+    text = "物品種類: 長矛\n稀有度: 普通\n艾古亞長矛 2E\n--------\n物品等級: 82\n"
+    item = ap.parse_text(text, ZH)
+    assert item["base_en"] == "Akoyan Spear"
+    res = ap.appraise(item, LATEST, ZH)
+    assert res["verdict"] == "值得卖" and res["template"] == "base-akoyan-spear"
+    low = ap.appraise(ap.parse_text(text.replace("82", "81"), ZH), LATEST, ZH)
+    assert low["verdict"] == "没有匹配的模板"
+
+
+def test_magic_item_base_inside_name():
+    text = "物品種類: 鞋子\n稀有度: 魔法\n迅捷的華麗脛甲之北極熊\n--------\n物品等級: 70\n--------\n增加 20% 移動速度\n"
+    item = ap.parse_text(text, ZH)
+    assert item["base_en"] == "Ornate Greaves" and item["rarity"] == "magic"
+
+
+def test_weapon_local_attack_speed_id():
+    text = "物品種類: 弓\n稀有度: 稀有\n風暴 之弦\n雙子之弓\n--------\n物品等級: 81\n--------\n增加 12% 攻擊速度\n增加 150% 物理傷害\n"
+    v = ap.stat_values(ap.parse_text(text, ZH), ZH)
+    assert v["explicit.stat_210067635"] == 12 and v["explicit.stat_1509134228"] == 150
+
+
+def test_out_of_scope_and_unknown_base():
+    cur = ap.appraise(ap.parse_text("物品種類: 可堆疊通貨\n稀有度: 通貨\n神聖石 200E\n--------\n堆疊數量: 1/20\n", ZH), LATEST, ZH)
+    assert cur["verdict"] == "不在查价范围"
+    unk = ap.appraise(ap.parse_text("物品種類: 鞋子\n稀有度: 稀有\n某某\n不存在的鞋\n--------\n物品等級: 80\n", ZH), LATEST, ZH)
+    assert unk["verdict"] == "认不出底子"
+
+
+def test_old_latest_without_category_never_matches_rare():
+    latest = json.loads(json.dumps(LATEST))
+    del latest["templates"]["boots-ms-res"]["category"]
+    res = ap.appraise(ap.parse_text(RARE_BOOTS, ZH), latest, ZH)
+    assert res["verdict"] == "没有匹配的模板"
+
+
+def test_listing_row_uses_trade_ids():
+    row = {"rarity": "Rare", "base_type": "Ornate Greaves", "ilvl": 80, "corrupted": False,
+           "stats": [["explicit.stat_2250533757", 30], ["explicit.stat_4220027924", 33],
+                     ["implicit.stat_3372524247", 20], ["fractured.stat_1671376347", 10]]}
+    item = ap.item_from_listing(row, ZH)
+    assert item["category"] == "armour.boots" and item["fractured"]
+    v = ap.stat_values(item, ZH)
+    assert v[RES] == 63 and v["explicit.stat_1671376347"] == 10
+    assert ap.appraise(item, LATEST, ZH)["verdict"] == "值得卖"
+
+
+def test_craft_flags():
+    text = RARE_BOOTS.replace("物品等級: 79", "物品等級: 82")
+    flags = ap.appraise(ap.parse_text(text, ZH), LATEST, ZH)["flags"]
+    assert any("≥82" in f for f in flags) and any("空位" in f for f in flags)
+
+
+@pytest.mark.parametrize("text,ok", [(RARE_BOOTS, True), ("随便一段话", False), ("稀有度: 稀有", False)])
+def test_looks_like_item(text, ok):
+    assert ap.looks_like_item(text) is ok

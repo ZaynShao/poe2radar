@@ -1,4 +1,4 @@
-# 复制为 pc\config.ps1 后填写本机路径(config.ps1 不进 git)
+﻿# 复制为 pc\config.ps1 后填写本机路径(config.ps1 不进 git)
 $RepoDir  = 'C:\poe2radar\repo'                     # poe2radar 仓库
 $ToolDir  = 'C:\poe2radar\poe2_price'               # weixiao030/poe2_price 克隆目录
 $GameDir  = 'C:\Program Files (x86)\Grinding Gear Games\Path of Exile 2'   # 里面要有 Bundles2\_.index.bin

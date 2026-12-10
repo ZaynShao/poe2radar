@@ -49,7 +49,8 @@ def _money(x_div, div_ex):
     return f"{x_div:.3g} Div" if x_div >= 1 else f"{x_div * div_ex:.3g} Ex"
 
 
-def render_digest(date: str, latest: Dict, anchor: Dict, listings: Optional[Dict], stats: Dict[str, str]) -> str:
+def render_digest(date: str, latest: Dict, anchor: Dict, listings: Optional[Dict], stats: Dict[str, str],
+                  x6: Optional[Dict] = None) -> str:
     league = latest.get("league", "?")
     out = [f"# poe2radar 每日摘要 · {date} · {league}", "",
            f"> 抽样时间 {latest.get('updated', '-')}(UTC)。只列一口价;对你只给三种结论:值得卖(附建议标价)/ 不值得 / 需人工查价。", ""]
@@ -91,11 +92,32 @@ def render_digest(date: str, latest: Dict, anchor: Dict, listings: Optional[Dict
     else:
         items = listings.get("items", [])
         out += [f"共 {len(items)} 件(追踪时间 {listings.get('ts')})。与上次相比消失 {len(listings.get('gone_since_last', []))} 件,"
-                "消失的可能已卖出,请在游戏里 Earnings 页确认。调价建议在 P2 提供。", "",
-                "| 物品 | 标价 | ≈Divine | 最近刷新 |", "|---|---|---|---|"]
-        for i in items:
-            out.append(f"| {i.get('name')} | {i.get('price') or '-'} | {_num(i.get('price_div'))} | {i.get('indexed', '-')} |")
+                "消失的可能已卖出,请在游戏里 Earnings 页确认。", "",
+                "调价建议只按通过市场闸的模板给;“不在模板内”的不建议调。改价由你本人在游戏里操作。", "",
+                "| 物品 | 标价 | ≈Divine | 建议 | 改到 | 原因 | 依据 |", "|---|---|---|---|---|---|---|"]
+        order = {"降价": 0, "可涨价": 1, "不值得挂": 2, "需人工": 3, "保持": 4, "不在模板内": 5}
+        for i in sorted(items, key=lambda i: order.get((i.get("advice") or {}).get("advice"), 9)):
+            a = i.get("advice") or {}
+            link = f"[链接]({a['evidence_url']})" if a.get("evidence_url") else "-"
+            out.append(f"| {i.get('name')} | {i.get('price') or '-'} | {_num(i.get('price_div'))} | {a.get('advice') or '-'} | "
+                       f"{a.get('target') or '-'} | {a.get('reason') or ''} | {link} |")
         out.append("")
+    if x6:
+        out += ["## X6 定价验收", "",
+                "按首次看到的标价分组:≤1.1×快卖价算“按快卖价挂”,≤1.1×耐心价算“按耐心价挂”;中途改过价的不计。"
+                "“卖出”按挂单从搜索里消失算(也可能是你撤下了),追踪每天 3 次,时间偏晚、比例偏保守。", "",
+                "| 组 | 件数 | 24 小时内消失 | 72 小时内消失 |", "|---|---|---|---|"]
+        for g, label in (("QF", "按快卖价挂"), ("QP", "按耐心价挂"), ("更高", "高于耐心价")):
+            r = x6.get(g) or {}
+            cells = []
+            for h in ("24h", "72h"):
+                s_, n_ = r.get(h, [0, 0])
+                cells.append(f"{s_}/{n_}" + (f"({s_ / n_:.0%})" if n_ else ""))
+            out.append(f"| {label} | {r.get('n', 0)} | {cells[0]} | {cells[1]} |")
+        out += ["", f"验收线:按快卖价挂的 24 小时消失 ≥40%、72 小时 ≥60%。当前判定:**{x6.get('judgement', '-')}**", ""]
+    out += ["## 查价工具", "",
+            "- 包里/仓库里单件查价:游戏里悬停物品按 Ctrl+C,再按查价键(默认 F2),鼠标旁弹出建议价(PC 上的热键小工具,见 pc/README.md)。",
+            "- 仓库粗筛:reports/stash-regex.md 里按价位档的仓库搜索正则,粘进仓库搜索框,值钱的会发亮。", ""]
     return "\n".join(out)
 
 
@@ -114,7 +136,13 @@ def main(argv=None) -> int:
     latest = json.loads((Path("data/templates") / s / "latest.json").read_text(encoding="utf-8"))
     lf = Path("data/listings") / s / "latest.json"
     listings = json.loads(lf.read_text(encoding="utf-8")) if lf.exists() else None
-    md = render_digest(a.date, latest, anchor_for(league), listings, load_stat_texts(Path("data/ref/stats.json")))
+    x6 = None
+    ledger_file = Path("data/listings") / s / "ledger.json"
+    if ledger_file.exists():
+        from poe2radar.listings import x6_summary
+        x6 = x6_summary(json.loads(ledger_file.read_text(encoding="utf-8")),
+                        datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
+    md = render_digest(a.date, latest, anchor_for(league), listings, load_stat_texts(Path("data/ref/stats.json")), x6)
     ns = Path("reports/neversink.md")
     if ns.exists() and "待处理" in ns.read_text(encoding="utf-8"):
         md += "\n## 上游更新\n\n" + ns.read_text(encoding="utf-8").split("\n", 1)[1].strip() + "\n"

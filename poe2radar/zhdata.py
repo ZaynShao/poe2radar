@@ -1,0 +1,78 @@
+"""繁中识别对照表(P2-Task1):把游戏里 Ctrl+C 复制出的繁中词条、底子名,对到交易站的词条编号和英文底子名。
+
+数据来自开源查价器 Exiled Exchange 2(Kvan7/Exiled-Exchange-2,MIT 许可)固定提交的
+renderer/public/data/cmn-Hant/{stats,items}.ndjson。只保留查价要用的部分,写进 data/ref/zh-Hant.json(进 git,
+PC 端热键工具和 Dots 直接读)。1.0 开服后 EE2 更新了数据,改 EE2_COMMIT 重新生成即可。
+
+用法:python -m poe2radar.zhdata [--commit <sha>] [--out data/ref/zh-Hant.json]
+"""
+import argparse
+import json
+import sys
+import urllib.request
+from pathlib import Path
+from typing import Dict, Iterable
+
+EE2_REPO = "Kvan7/Exiled-Exchange-2"
+EE2_COMMIT = "cca30662bf31eaf38bd711e2ec1a6b899a06c40e"   # v0.16.3,2026-09-06
+DOMAINS = ("explicit", "implicit", "rune", "fractured", "desecrated", "crafted", "enchant")
+
+# EE2 的物品类别(英文 item class)→ 交易站 category
+CLASS_TO_CATEGORY = {
+    "Body Armour": "armour.chest", "Helmet": "armour.helmet", "Gloves": "armour.gloves", "Boots": "armour.boots",
+    "Shield": "armour.shield", "Buckler": "armour.buckler", "Focus": "armour.focus", "Quiver": "armour.quiver",
+    "Ring": "accessory.ring", "Amulet": "accessory.amulet", "Belt": "accessory.belt",
+    "One Hand Mace": "weapon.onemace", "Two Hand Mace": "weapon.twomace", "Warstaff": "weapon.warstaff",
+    "Spear": "weapon.spear", "Bow": "weapon.bow", "Crossbow": "weapon.crossbow", "Talisman": "weapon.talisman",
+    "Flail": "weapon.flail", "Wand": "weapon.wand", "Staff": "weapon.staff", "Sceptre": "weapon.sceptre",
+    "Dagger": "weapon.dagger", "Claw": "weapon.claw", "One Hand Sword": "weapon.onesword",
+    "Two Hand Sword": "weapon.twosword", "One Hand Axe": "weapon.oneaxe", "Two Hand Axe": "weapon.twoaxe",
+    "Jewel": "jewel",
+}
+
+
+def build(stats_lines: Iterable[str], items_lines: Iterable[str], commit: str) -> Dict:
+    stats: Dict[str, Dict] = {}
+    for line in stats_lines:
+        if not line.strip():
+            continue
+        e = json.loads(line)
+        ids = (e.get("trade") or {}).get("ids") or {}
+        keep = {d: sorted(ids[d]) for d in DOMAINS if ids.get(d)}
+        # 只收一个数值的写法(查价要的词条都是这种);固定值写法(如“無物理傷害”)不收
+        zh = [[m["string"], bool(m.get("negate"))] for m in e.get("matchers") or []
+              if m.get("string", "").count("#") == 1]
+        if keep and zh:
+            stats[e["ref"]] = {"zh": zh, "ids": keep}
+    bases: Dict[str, list] = {}
+    for line in items_lines:
+        if not line.strip():
+            continue
+        e = json.loads(line)
+        cat = CLASS_TO_CATEGORY.get((e.get("craftable") or {}).get("category"))
+        if e.get("namespace") == "ITEM" and cat and e.get("name") and e["name"] not in bases:
+            bases[e["name"]] = [e["refName"], cat]
+    return {"source": f"https://github.com/{EE2_REPO} @ {commit}(MIT)", "stats": stats, "bases": bases}
+
+
+def _fetch(commit: str, name: str) -> str:
+    url = f"https://raw.githubusercontent.com/{EE2_REPO}/{commit}/renderer/public/data/cmn-Hant/{name}"
+    with urllib.request.urlopen(url, timeout=60) as r:
+        return r.read().decode("utf-8")
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--commit", default=EE2_COMMIT)
+    ap.add_argument("--out", default="data/ref/zh-Hant.json")
+    a = ap.parse_args(argv)
+    doc = build(_fetch(a.commit, "stats.ndjson").splitlines(), _fetch(a.commit, "items.ndjson").splitlines(), a.commit)
+    out = Path(a.out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(doc, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8")
+    print(f"已写入 {out}:词条 {len(doc['stats'])} 条,装备底子 {len(doc['bases'])} 个")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

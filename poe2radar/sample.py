@@ -76,7 +76,9 @@ def _write_latest(league_dir: Path, league: str, templates: List[Dict], div_ex: 
                     steps[r["step"]] = dict(r, verdict=verdict(r, MIN_LIST_DIV))
         out["templates"][t["id"]] = {"gate": state, "gate_reason": reason, "note": t.get("note", ""),
                                      "kind": t.get("kind", "rare"), "base_type": t.get("base_type"),
-                                     "ilvl_min": t.get("ilvl_min"), "steps": steps}
+                                     "ilvl_min": t.get("ilvl_min"), "category": t.get("category"),
+                                     "rarity": t.get("rarity"), "exclude_corrupted": bool(t.get("exclude_corrupted")),
+                                     "steps": steps}
     (league_dir / "latest.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
                                             encoding="utf-8")
     return out

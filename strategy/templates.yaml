@@ -58,3 +58,187 @@ templates:
         date: 2026-12-10
         claim: "Standard 上该组合一口价地板高于最小计价单位,可用于验证窄模板"
     note: "高档门槛鞋;Standard 上用来演示窄模板能拿到真实价格"
+
+  # 1.0 首批试采样：数值门槛是待验证假设，不是 1.0 档位或市场结论。
+  - id: boots-campaign-ms20-res
+    status: trial
+    category: armour.boots
+    rarity: rare
+    exclude_corrupted: true
+    require:
+      - {stat: pseudo.pseudo_increased_movement_speed, min: 20}
+      - {stat: pseudo.pseudo_total_elemental_resistance, min: 32}
+    ladder: {}
+    evidence:
+      - source: "研究报告 Q-A 依据：剧情移速档位及开荒补抗（https://github.com/ZaynShao/poe2radar/blob/main/docs/research/2026-12-10-%E9%98%B6%E6%AE%B5%E6%80%A7%E4%BB%B7%E5%80%BC%E4%B8%8E%E7%9C%9F%E5%AE%9E%E6%88%90%E4%BA%A4-%E7%A0%94%E7%A9%B6.html）"
+        date: 2026-12-10
+        claim: "调研列出剧情 20% 移速档；加总抗是试采样条件。"
+    note: "剧情换装；与既有 25%/30% 进图鞋可能重叠，不合并计数。"
+
+  - id: ring-campaign-cold-res
+    status: trial
+    category: accessory.ring
+    rarity: rare
+    exclude_corrupted: true
+    require:
+      - {stat: pseudo.pseudo_total_cold_resistance, min: 25}
+      - {stat: pseudo.pseudo_total_elemental_resistance, min: 40}
+    ladder: {}
+    evidence:
+      - source: "研究报告 Q-A 表 · 开荒 · 补抗戒指（https://github.com/ZaynShao/poe2radar/blob/main/docs/research/2026-12-10-%E9%98%B6%E6%AE%B5%E6%80%A7%E4%BB%B7%E5%80%BC%E4%B8%8E%E7%9C%9F%E5%AE%9E%E6%88%90%E4%BA%A4-%E7%A0%94%E7%A9%B6.html）"
+        date: 2026-12-10
+        claim: "Act1 冰抗需求支持观察单抗定向戒指；25/40 是试验阈值。"
+    note: "以冰抗缺口为主，不把单条抗性等同于角色满抗。"
+
+  - id: ring-campaign-fire-res
+    status: trial
+    category: accessory.ring
+    rarity: rare
+    exclude_corrupted: true
+    require:
+      - {stat: pseudo.pseudo_total_fire_resistance, min: 25}
+      - {stat: pseudo.pseudo_total_elemental_resistance, min: 40}
+    ladder: {}
+    evidence:
+      - source: "研究报告 Q-A 表 · 开荒 · 补抗戒指（https://github.com/ZaynShao/poe2radar/blob/main/docs/research/2026-12-10-%E9%98%B6%E6%AE%B5%E6%80%A7%E4%BB%B7%E5%80%BC%E4%B8%8E%E7%9C%9F%E5%AE%9E%E6%88%90%E4%BA%A4-%E7%A0%94%E7%A9%B6.html）"
+        date: 2026-12-10
+        claim: "Act2 火抗需求支持观察单抗定向戒指；25/40 是试验阈值。"
+    note: "以火抗缺口为主；与其他戒指模板重叠时不重复统计。"
+
+  - id: belt-ele-res-life
+    status: trial
+    category: accessory.belt
+    rarity: rare
+    exclude_corrupted: true
+    require:
+      - {stat: pseudo.pseudo_total_elemental_resistance, min: 50}
+      - {stat: pseudo.pseudo_total_life, min: 45}
+    ladder:
+      pseudo.pseudo_total_elemental_resistance: [70]
+    evidence:
+      - source: "研究报告 Q-A 表 · 开荒 · 补抗腰带（https://github.com/ZaynShao/poe2radar/blob/main/docs/research/2026-12-10-%E9%98%B6%E6%AE%B5%E6%80%A7%E4%BB%B7%E5%80%BC%E4%B8%8E%E7%9C%9F%E5%AE%9E%E6%88%90%E4%BA%A4-%E7%A0%94%E7%A9%B6.html）"
+        date: 2026-12-10
+        claim: "腰带承担补抗；生命作为限定方案，50/45 为首轮试验值。"
+    note: "通用腰带，阶梯只抬总元素抗。"
+
+  - id: belt-campaign-cold-res
+    status: trial
+    category: accessory.belt
+    rarity: rare
+    exclude_corrupted: true
+    require:
+      - {stat: pseudo.pseudo_total_cold_resistance, min: 25}
+      - {stat: pseudo.pseudo_total_elemental_resistance, min: 40}
+    ladder: {}
+    evidence:
+      - source: "研究报告 Q-A 表 · 开荒 · 补抗腰带（https://github.com/ZaynShao/poe2radar/blob/main/docs/research/2026-12-10-%E9%98%B6%E6%AE%B5%E6%80%A7%E4%BB%B7%E5%80%BC%E4%B8%8E%E7%9C%9F%E5%AE%9E%E6%88%90%E4%BA%A4-%E7%A0%94%E7%A9%B6.html）"
+        date: 2026-12-10
+        claim: "早期冰抗缺口支持单独观察冰抗腰带；阈值待市场验证。"
+    note: "与通用腰带样本可能重叠。"
+
+  - id: belt-campaign-fire-res
+    status: trial
+    category: accessory.belt
+    rarity: rare
+    exclude_corrupted: true
+    require:
+      - {stat: pseudo.pseudo_total_fire_resistance, min: 25}
+      - {stat: pseudo.pseudo_total_elemental_resistance, min: 40}
+    ladder: {}
+    evidence:
+      - source: "研究报告 Q-A 表 · 开荒 · 补抗腰带（https://github.com/ZaynShao/poe2radar/blob/main/docs/research/2026-12-10-%E9%98%B6%E6%AE%B5%E6%80%A7%E4%BB%B7%E5%80%BC%E4%B8%8E%E7%9C%9F%E5%AE%9E%E6%88%90%E4%BA%A4-%E7%A0%94%E7%A9%B6.html）"
+        date: 2026-12-10
+        claim: "早期火抗缺口支持单独观察火抗腰带；阈值待市场验证。"
+    note: "与通用腰带样本可能重叠。"
+
+  - id: bow-campaign-local-phys
+    status: trial
+    category: weapon.bow
+    rarity: rare
+    exclude_corrupted: true
+    require:
+      - {stat: explicit.stat_1509134228, min: 60}
+      - {stat: explicit.stat_210067635, min: 8}
+    ladder: {}
+    evidence:
+      - source: "研究报告 Q-A 表 · 开荒 · 可用物理武器（https://github.com/ZaynShao/poe2radar/blob/main/docs/research/2026-12-10-%E9%98%B6%E6%AE%B5%E6%80%A7%E4%BB%B7%E5%80%BC%E4%B8%8E%E7%9C%9F%E5%AE%9E%E6%88%90%E4%BA%A4-%E7%A0%94%E7%A9%B6.html）"
+        date: 2026-12-10
+        claim: "开荒需要能用的物理武器；本地物伤与攻速只是可查询的试验代理。"
+    note: "P1b 不查询符文孔数、武器 DPS 或装备等级；不能据此认定是双孔或特定等级可用。"
+
+  - id: crossbow-campaign-local-phys
+    status: trial
+    category: weapon.crossbow
+    rarity: rare
+    exclude_corrupted: true
+    require:
+      - {stat: explicit.stat_1509134228, min: 60}
+      - {stat: explicit.stat_210067635, min: 8}
+    ladder: {}
+    evidence:
+      - source: "研究报告 Q-A 表 · 开荒 · 可用物理武器（https://github.com/ZaynShao/poe2radar/blob/main/docs/research/2026-12-10-%E9%98%B6%E6%AE%B5%E6%80%A7%E4%BB%B7%E5%80%BC%E4%B8%8E%E7%9C%9F%E5%AE%9E%E6%88%90%E4%BA%A4-%E7%A0%94%E7%A9%B6.html）"
+        date: 2026-12-10
+        claim: "按弩类单独采样本地物伤与攻速；不把报告的双孔案例当成已查询条件。"
+    note: "不筛符文孔、武器 DPS 或装备等级；数值只用于试采样。"
+
+  - id: twohand-mace-campaign-local-phys
+    status: trial
+    category: weapon.twomace
+    rarity: rare
+    exclude_corrupted: true
+    require:
+      - {stat: explicit.stat_1509134228, min: 75}
+      - {stat: explicit.stat_210067635, min: 8}
+    ladder: {}
+    evidence:
+      - source: "研究报告 Q-A 表 · 开荒 · 可用物理武器（https://github.com/ZaynShao/poe2radar/blob/main/docs/research/2026-12-10-%E9%98%B6%E6%AE%B5%E6%80%A7%E4%BB%B7%E5%80%BC%E4%B8%8E%E7%9C%9F%E5%AE%9E%E6%88%90%E4%BA%A4-%E7%A0%94%E7%A9%B6.html）"
+        date: 2026-12-10
+        claim: "按双手锤单独采样本地物伤与攻速；不外推成交价。"
+    note: "不筛符文孔、武器 DPS 或装备等级；数值只用于试采样。"
+
+  - id: amulet-plus2-spells-res
+    status: trial
+    category: accessory.amulet
+    rarity: rare
+    exclude_corrupted: true
+    require:
+      - {stat: explicit.stat_124131830, min: 2}
+      - {stat: pseudo.pseudo_total_elemental_resistance, min: 30}
+    ladder: {}
+    evidence:
+      - source: "研究报告 Q-A 表 · 早期图鉴 · +2 技能等级项链（https://github.com/ZaynShao/poe2radar/blob/main/docs/research/2026-12-10-%E9%98%B6%E6%AE%B5%E6%80%A7%E4%BB%B7%E5%80%BC%E4%B8%8E%E7%9C%9F%E5%AE%9E%E6%88%90%E4%BA%A4-%E7%A0%94%E7%A9%B6.html）"
+        date: 2026-12-10
+        claim: "调研支持观察 +2 技能等级项链；这里选全法术技能并加总抗，不代表所有 +2 项链。"
+    note: "第一周试验；不把特定元素法术技能等级当作全法术技能等级。"
+
+  - id: amulet-plus2-projectiles-res
+    status: trial
+    category: accessory.amulet
+    rarity: rare
+    exclude_corrupted: true
+    require:
+      - {stat: explicit.stat_1202301673, min: 2}
+      - {stat: pseudo.pseudo_total_elemental_resistance, min: 30}
+    ladder: {}
+    evidence:
+      - source: "研究报告 Q-A 表 · 早期图鉴 · +2 技能等级项链（https://github.com/ZaynShao/poe2radar/blob/main/docs/research/2026-12-10-%E9%98%B6%E6%AE%B5%E6%80%A7%E4%BB%B7%E5%80%BC%E4%B8%8E%E7%9C%9F%E5%AE%9E%E6%88%90%E4%BA%A4-%E7%A0%94%E7%A9%B6.html）"
+        date: 2026-12-10
+        claim: "调研支持观察 +2 技能等级项链；单独测试投射物技能项链加抗。"
+    note: "第一周试验；与法术项链分别采样。"
+
+  - id: chest-es-spirit-double-res
+    status: trial
+    category: armour.chest
+    rarity: rare
+    exclude_corrupted: true
+    require:
+      - {stat: pseudo.pseudo_total_energy_shield, min: 180}
+      - {stat: explicit.stat_3981240776, min: 30}
+      - {stat: pseudo.pseudo_count_elemental_resistances, min: 2}
+      - {stat: pseudo.pseudo_total_elemental_resistance, min: 55}
+    ladder: {}
+    evidence:
+      - source: "研究报告 Q-A 表 · 早期图鉴 · ES 胸甲带 Spirit 与双抗（https://github.com/ZaynShao/poe2radar/blob/main/docs/research/2026-12-10-%E9%98%B6%E6%AE%B5%E6%80%A7%E4%BB%B7%E5%80%BC%E4%B8%8E%E7%9C%9F%E5%AE%9E%E6%88%90%E4%BA%A4-%E7%A0%94%E7%A9%B6.html）"
+        date: 2026-12-10
+        claim: "调研列出 ES、Spirit、双抗的组合，但来源偏弱；只借组合，不用其价格或利润。"
+    note: "ES 与 Spirit 下限为试验值；抗性数量按 trade2 pseudo 统计，不保证两条天然抗性后缀。"

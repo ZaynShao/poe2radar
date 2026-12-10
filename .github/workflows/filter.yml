@@ -1,0 +1,58 @@
+# 策略或代码变更时:跑测试,校验并生成过滤器。
+# PR:只检查、不提交(Dots 的 PR 会在这里显示通过或失败)。
+# main 上 strategy/ 或 data/ref/items.json 变更:重新生成 filters/poe2radar.filter 并提交。
+# NeverSink 基础过滤器固定版本;换版本 = 改 NEVERSINK_REF 走一次 PR。
+name: filter
+
+on:
+  pull_request:
+    paths: ["strategy/**", "poe2radar/**", "tests/**", "data/ref/items.json", ".github/workflows/filter.yml"]
+  push:
+    branches: [main]
+    paths: ["strategy/**", "data/ref/items.json", ".github/workflows/filter.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: filter-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  NEVERSINK_REF: "0.10.4a"
+  NEVERSINK_FILE: "NeverSink%27s%20filter%202%20-%202-SEMI-STRICT.filter"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 安装依赖
+        run: pip install -r requirements.txt
+      - name: 测试
+        run: python -m pytest -q
+      - name: 下载 NeverSink 基础过滤器(固定版本)
+        run: |
+          mkdir -p vendor/neversink
+          curl -fsSL --retry 3 -o vendor/neversink/semi-strict.filter \
+            "https://raw.githubusercontent.com/NeverSinkDev/NeverSink-Filter-for-PoE2/${NEVERSINK_REF}/${NEVERSINK_FILE}"
+      - name: 校验并生成过滤器
+        run: python -m poe2radar.filtergen
+      - name: 提交过滤器(仅 main)
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add filters/
+          if git diff --cached --quiet; then
+            echo "过滤器没有变化,不提交"
+          else
+            git commit -m "filter: 按 strategy 重新生成 $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase --autostash
+            git push
+          fi

@@ -1,0 +1,49 @@
+# 每 3 小时拉一次 poe.ninja(PoE2)价格快照,有变化就提交到 data/prices/。
+# 只用公开数据,不需要任何凭据。也可以在 Actions 页面手动触发。
+name: collect-prices
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # 避开整点高峰
+  workflow_dispatch:
+    inputs:
+      league:
+        description: "联赛名(留空则自动选当前赛季)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-prices
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 采集价格快照
+        run: |
+          if [ -n "${{ github.event.inputs.league }}" ]; then
+            python -m poe2radar.collect --league "${{ github.event.inputs.league }}"
+          else
+            python -m poe2radar.collect
+          fi
+      - name: 提交数据(有变化才提交)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/prices
+          if git diff --cached --quiet; then
+            echo "价格没有变化,不提交"
+          else
+            git commit -m "data: 价格快照 $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase --autostash
+            git push
+          fi

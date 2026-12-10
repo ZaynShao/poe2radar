@@ -70,3 +70,22 @@ def build_price_rules(snapshot: Optional[Dict], known_bases: Set[str]) -> Tuple[
                           "action": "highlight", "match": match,
                           "note": f"按 poe.ninja 估价自动分档:{t} 档(≥{TIER_MIN_DIV[t]} Div)"})
     return rules, sorted(set(skipped))
+
+
+def build_base_rules(templates_latest: Optional[Dict]) -> List[Dict]:
+    """白装底子:只取通过市场闸(active)的底子模板,按 82 级(或 ilvl_min)白板的快速成交价分档。
+    规则 = 白板 + 物品等级达标 + 底子名;按(档位, 物品等级门槛)分组。"""
+    groups: Dict[Tuple[str, int], Set[str]] = defaultdict(set)
+    for tid, t in ((templates_latest or {}).get("templates") or {}).items():
+        if t.get("kind") != "base" or t.get("gate") != "active" or not t.get("base_type"):
+            continue
+        tier = tier_for(((t.get("steps") or {}).get("base") or {}).get("qf_div"))
+        if tier:
+            groups[(tier, int(t.get("ilvl_min") or 82))].add(t["base_type"])
+    rules = []
+    for (tier, ilvl) in sorted(groups, key=lambda k: ("SABC".index(k[0]), -k[1])):
+        rules.append({"id": f"price-base-{tier.lower()}-i{ilvl}", "tier": tier, "category": "rare",
+                      "confidence": "price", "action": "highlight",
+                      "match": {"rarity": ["Normal"], "item_level_min": ilvl, "base_type": sorted(groups[(tier, ilvl)])},
+                      "note": f"白装底子按一口价分档:{tier} 档,物品等级 ≥{ilvl}"})
+    return rules

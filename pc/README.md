@@ -4,7 +4,7 @@
 
 ## 0. 这是什么、谁决定的
 - 用户(2026-12-11)决定:在游戏 PC 上修改游戏的物品名字表,让通货等物品名后面显示价格,如“混沌石 170E”。**这会修改游戏文件,违反 GGG 使用条款,存在封号风险,用户已知悉并自己承担。**
-- 价格由 poe2radar 仓库生成:`data/labels/<联赛>/names.csv`,用官方 Currency Exchange 的真实成交量加权(每 3 小时更新,列:`metadata_path,price,price_div,volume`)。
+- 价格由 poe2radar 仓库生成:`data/labels/<联赛>/names.csv`(每 3 小时更新)。通货等按官方 Currency Exchange 真实成交量加权(带 metadata_path);白装好底子按“该底子 82 级白板”的一口价(只有英文名,由 `pc/merge_labels.py` 用游戏英文名字表换算)。
 - 改表和写回游戏用开源工具 **weixiao030/poe2_price**(作者“weixiao030”)的现成组件:`BundleExtractor.exe`(提取/写回,带游戏运行检查与事务备份)和 `poe2_name_price_patch.py`(按 metadata_path 给名字加价)。按其《使用许可》:仅个人自用、不分发、保留原作者署名与风险提示。
 
 ## 1. 红线
@@ -28,7 +28,8 @@
    & "C:\poe2radar\poe2_price\物价补丁\tools\BundleExtractor\BundleExtractor.exe" --list "<游戏目录>\Bundles2\_.index.bin" C:\poe2radar\files.tsv
    Select-String -Path C:\poe2radar\files.tsv -Pattern 'balance/.*/baseitemtypes.datc64'
    ```
-   用户用中文客户端:国际服一般是 `traditional chinese`。把实际看到的目录名填进 `config.ps1` 的 `$Language`。
+   用户用中文客户端:国际服一般是 `traditional chinese`。把实际看到的目录名填进 `config.ps1` 的 `$Language`;
+   英文表(没有语言子目录的那一个,一般是 `data/balance/baseitemtypes.datc64`)填进 `$EnglishGamePath`。
 6. 先演练(不写游戏):`powershell -ExecutionPolicy Bypass -File pc\update_price_labels.ps1 -DryRun`。看 `pc\work\report.json`:替换了多少行、有无警告。
 7. 关闭游戏,正式跑一次:`powershell -ExecutionPolicy Bypass -File pc\update_price_labels.ps1`。进游戏看混沌石、神圣石等通货名字后面是否带价。
 8. 装定时任务(登录时 + 每 3 小时,游戏开着时自动跳过):`powershell -ExecutionPolicy Bypass -File pc\install_task.ps1`。

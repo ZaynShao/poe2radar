@@ -34,7 +34,8 @@
 1. 读 `reports/digest/` 最新一份(程序每天 10:00、16:00、22:00 北京时间前后更新)。
 2. 写 `reports/brief/<日期>.md` 给用户:今天哪些东西值得卖、建议标多少(只照抄摘要里 active 模板的结论和建议标价,附依据链接);哪些模板还在试运行;用户挂单有没有消失(提醒去 Earnings 页确认)。不要自己估价,不要给摘要里没有的价格。
 3. 需要时提模板或规则的 PR(走 `dots/` 分支)。
-4. 用户说换了装备、或 `data/builds/latest.json` 太旧时:直接在 main 上提交一个文件 `requests/build_refresh`(内容为空,或写角色名)。用户的 Mac 在下一次定时运行时会用 PoB2 自动导入角色、更新 `data/builds/latest.json`(含 build code),然后删掉这个请求文件。这是唯一允许你直接提交到 main 的文件。
+4. 摘要里出现“上游更新”(NeverSink 发了新版)时:看 `bot/neversink-<版本>` 分支的 PR(没有就自己从该分支开),审核白装底子的增减是否合理,CI 通过后请用户合并;合并后把 `reports/neversink.md` 的状态改成“已处理”。
+5. 用户说换了装备、或 `data/builds/latest.json` 太旧时:直接在 main 上提交一个文件 `requests/build_refresh`(内容为空,或写角色名)。用户的 Mac 在下一次定时运行时会用 PoB2 自动导入角色、更新 `data/builds/latest.json`(含 build code),然后删掉这个请求文件。这是唯一允许你直接提交到 main 的文件。
 
 ## 模板维护规则(strategy/templates.yaml)
 - **不靠直觉**:每个模板必须带 `evidence`,写明出处(研究报告条目、公开攻略或补丁说明的链接、或程序给出的市场统计)、日期和结论。没有出处的模板校验不通过。

@@ -32,12 +32,10 @@ def build_query(t: Dict, step: Dict, status: str = "securable") -> Dict:
     filters = {"type_filters": {"filters": type_filters}}
     if t.get("exclude_corrupted"):
         filters["misc_filters"] = {"filters": {"corrupted": {"option": "false"}}}
-    q = {
-        "status": {"option": status},
-        "stats": [{"type": "and", "filters": [{"id": f["stat"], "value": {"min": f["min"]}}
-                                              for f in step["filters"]]}],
-        "filters": filters,
-    }
+    q = {"status": {"option": status}, "filters": filters}
+    if step["filters"]:
+        q["stats"] = [{"type": "and", "filters": [{"id": f["stat"], "value": {"min": f["min"]}}
+                                                 for f in step["filters"]]}]
     if t.get("base_type"):
         q["type"] = t["base_type"]
     return {"query": q, "sort": {"price": "asc"}}
@@ -77,27 +75,44 @@ def _write_latest(league_dir: Path, league: str, templates: List[Dict], div_ex: 
                 if r["template"] == t["id"]:
                     steps[r["step"]] = dict(r, verdict=verdict(r, MIN_LIST_DIV))
         out["templates"][t["id"]] = {"gate": state, "gate_reason": reason, "note": t.get("note", ""),
-                                     "steps": steps}
+                                     "kind": t.get("kind", "rare"), "base_type": t.get("base_type"),
+                                     "ilvl_min": t.get("ilvl_min"), "steps": steps}
     (league_dir / "latest.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
                                             encoding="utf-8")
     return out
 
 
-def order_by_staleness(templates: List[Dict], league_dir: Path) -> List[Dict]:
-    """最久没抽到的模板排前面(从没抽过的最先),这样某一轮被限速截断时,下一轮从被落下的模板接着抽。"""
+def _last_sampled(league_dir: Path) -> Dict[str, str]:
     last = {}
     for rd in _history(league_dir) if league_dir.exists() else []:
         for r in rd["results"]:
             last[r["template"]] = max(last.get(r["template"], ""), r["ts"])
+    return last
+
+
+def order_by_staleness(templates: List[Dict], league_dir: Path) -> List[Dict]:
+    """最久没抽到的模板排前面(从没抽过的最先),这样某一轮被限速截断时,下一轮从被落下的模板接着抽。"""
+    last = _last_sampled(league_dir)
     return sorted(templates, key=lambda t: last.get(t["id"], ""))
+
+
+def is_due(t: Dict, last_ts: Optional[str], now_ts: str) -> bool:
+    """every_hours>0 的模板(如白装底子)距上次抽样不足这么多小时就跳过,省额度。"""
+    eh = t.get("every_hours", 0)
+    if not eh or not last_ts:
+        return True
+    fmt = "%Y-%m-%dT%H:%M:%SZ"
+    gap = datetime.strptime(now_ts, fmt) - datetime.strptime(last_ts, fmt)
+    return gap.total_seconds() >= eh * 3600 - 600
 
 
 def run(league: str, templates: List[Dict], client, rates: Dict[str, float], div_ex: float,
         out_dir: Path, ts: Optional[str] = None) -> Dict:
     ts = ts or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     results, stopped, errors = [], None, []
+    last = _last_sampled(Path(out_dir) / slug(league))
     for t in order_by_staleness(templates, Path(out_dir) / slug(league)):
-        if t.get("status") == "retired":
+        if t.get("status") == "retired" or not is_due(t, last.get(t["id"]), ts):
             continue
         for step in expand_steps(t):
             try:
@@ -152,8 +167,10 @@ def main(argv=None) -> int:
     league = a.league
     if league == "auto":
         league = pick_trade_league(json.loads(Path("data/ref/leagues.json").read_text(encoding="utf-8")))
-    doc = yaml.safe_load(Path(a.templates).read_text(encoding="utf-8")) or {}
-    templates = doc.get("templates") or []
+    templates = []
+    for f in (Path(a.templates), Path("strategy/bases.yaml")):     # 稀有装模板 + 白装底子模板
+        if f.exists():
+            templates += (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).get("templates") or []
     if a.only:
         wanted = set(a.only.split(","))
         templates = [t for t in templates if t["id"] in wanted]

@@ -108,3 +108,17 @@ def test_gate_states():
     assert state == "trial" and "C" in reason
     state, reason = gate(GOOD, [_round("A"), _round("A", saturated=True)])
     assert state == "trial" and "最小计价单位" in reason
+
+
+BASE = {"id": "base-gold-ring", "kind": "base", "status": "trial", "category": "accessory.ring", "rarity": "normal",
+        "base_type": "Treerunner Shoes", "ilvl_min": 82, "every_hours": 24,
+        "evidence": [{"source": "NeverSink", "date": "2026-12-11", "claim": "经济档白底"}]}
+
+
+def test_base_template_rules():
+    assert validate_templates(doc(BASE), KNOWN) == []
+    errs = validate_templates(doc(dict(BASE, rarity="rare", ilvl_min=None, base_type=None)), KNOWN)
+    assert any("rarity" in e for e in errs) and any("ilvl_min" in e for e in errs) and any("base_type" in e for e in errs)
+    assert any("require" in e for e in errs_for(require=[]))           # 稀有装模板不能没有词条条件
+    assert any("every_hours" in e for e in validate_templates(doc(dict(BASE, every_hours=-1)), KNOWN))
+    assert expand_steps(BASE) == [{"key": "base", "filters": []}]

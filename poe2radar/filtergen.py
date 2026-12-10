@@ -20,7 +20,7 @@ import sys
 from pathlib import Path
 from typing import Dict, List, NamedTuple, Set
 
-from poe2radar.pricebands import build_price_rules
+from poe2radar.pricebands import build_base_rules, build_price_rules
 
 TIERS = ("T1", "T2", "T3", "S", "A", "B", "C")
 TIER_STRENGTH = {"T1": "S", "T2": "A", "T3": "B", "S": "S", "A": "A", "B": "B", "C": "C"}
@@ -225,6 +225,9 @@ def main(argv=None) -> int:
         snapshot = json.loads(Path(prices_file).read_text(encoding="utf-8"))
         prices_note = f"{snapshot.get('league', '?')} @ {snapshot.get('fetched_at', '?')}(poe.ninja)"
         price_rules, skipped = build_price_rules(snapshot, known.base_types)
+        tl = Path("data/templates") / Path(prices_file).parent.name / "latest.json"
+        if tl.exists():
+            price_rules += build_base_rules(json.loads(tl.read_text(encoding="utf-8")))
         perrs = validate(price_rules, known)
         if perrs:
             print("价位档规则校验失败,本次不加价位档:", file=sys.stderr)

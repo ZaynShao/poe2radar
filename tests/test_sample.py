@@ -129,3 +129,20 @@ def test_query_error_skips_template_and_continues(tmp_path):
     s = run("Standard", [bad, T], BadFirst(n=16), RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T02:00:00Z")
     assert s["stopped"] is None and s["errors"][0]["template"] == "bad-one"
     assert s["results"] == 2                                # T 的 2 步照常抽到
+
+
+def test_base_query_has_no_stats_and_daily_cadence(tmp_path):
+    from poe2radar.sample import is_due
+    base = {"id": "base-x", "kind": "base", "status": "trial", "category": "armour", "rarity": "normal",
+            "base_type": "Treerunner Shoes", "ilvl_min": 82, "every_hours": 24, "evidence": [{}]}
+    q = build_query(base, expand_steps(base)[0])["query"]
+    assert "stats" not in q and q["type"] == "Treerunner Shoes"
+    assert q["filters"]["type_filters"]["filters"]["rarity"] == {"option": "normal"}
+    assert is_due(base, None, "2026-12-11T02:00:00Z")
+    assert not is_due(base, "2026-12-11T02:00:00Z", "2026-12-11T20:00:00Z")
+    assert is_due(base, "2026-12-11T02:00:00Z", "2026-12-12T02:00:00Z")
+    c = FakeClient(n=16)
+    run("Standard", [base], c, RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T02:00:00Z")
+    c2 = FakeClient(n=16)
+    run("Standard", [base], c2, RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T08:00:00Z")
+    assert c2.calls == []                                   # 6 小时后不重复抽

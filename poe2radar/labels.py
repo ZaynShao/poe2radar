@@ -78,13 +78,25 @@ def build_label_rows(values: Dict[str, Dict], div_ex: float) -> List[Dict]:
     return rows
 
 
+def base_label_rows(templates_latest: Dict, div_ex: float) -> List[Dict]:
+    """白装底子标记:通过市场闸的底子模板,名字后面写“该底子 ilvl_min 级白板”的快速成交价。
+    只有英文名,metadata_path 由 PC 端用英文名字表换算(pc/merge_labels.py)。"""
+    rows = []
+    for t in ((templates_latest or {}).get("templates") or {}).values():
+        b = (t.get("steps") or {}).get("base") or {}
+        if t.get("kind") == "base" and t.get("gate") == "active" and t.get("base_type") and b.get("qf_div"):
+            rows.append({"metadata_path": "", "english_name": t["base_type"], "price": fmt_price(b["qf_div"], div_ex),
+                         "price_div": f"{b['qf_div']:.6g}", "volume": b.get("n_dedup", 0)})
+    return rows
+
+
 def write_csv(rows: List[Dict], out: Path) -> None:
     out.parent.mkdir(parents=True, exist_ok=True)
     with out.open("w", encoding="utf-8", newline="") as fh:
-        w = csv.DictWriter(fh, fieldnames=["metadata_path", "price", "price_div", "volume"])
+        w = csv.DictWriter(fh, fieldnames=["metadata_path", "english_name", "price", "price_div", "volume"])
         w.writeheader()
-        for r in sorted(rows, key=lambda r: r["metadata_path"]):
-            w.writerow(r)
+        for r in sorted(rows, key=lambda r: (r.get("metadata_path", ""), r.get("english_name", ""))):
+            w.writerow({"english_name": "", **r})
 
 
 def main(argv=None) -> int:
@@ -112,6 +124,9 @@ def main(argv=None) -> int:
     league_name = docs[-1].get("league", league_slug)
     div_ex = anchor_for(league_name)["div_ex"]
     rows = build_label_rows(item_values(docs, div_ex), div_ex)
+    tl = Path("data/templates") / league_slug / "latest.json"
+    if tl.exists():
+        rows += base_label_rows(json.loads(tl.read_text(encoding="utf-8")), div_ex)
     out = Path(a.out) / league_slug / "names.csv"
     write_csv(rows, out)
     print(f"{league_name}:{len(rows)} 种物品的名字标价 → {out}(最近 {len(docs)} 小时成交,1 Div = {div_ex:.0f} Ex)")

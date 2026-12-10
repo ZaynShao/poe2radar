@@ -53,3 +53,23 @@ def test_build_rules_groups_by_category_and_tier():
 
 def test_empty_snapshot():
     assert build_price_rules(None, BASES) == ([], [])
+
+
+def test_base_rules_only_active_and_grouped():
+    from poe2radar.pricebands import build_base_rules
+    latest = {"templates": {
+        "base-a": {"kind": "base", "gate": "active", "base_type": "Gold Ring", "ilvl_min": 82,
+                   "steps": {"base": {"qf_div": 1.5}}},
+        "base-b": {"kind": "base", "gate": "active", "base_type": "Sekhema Sandals", "ilvl_min": 82,
+                   "steps": {"base": {"qf_div": 2.0}}},
+        "base-c": {"kind": "base", "gate": "trial", "base_type": "Prismatic Ring", "ilvl_min": 82,
+                   "steps": {"base": {"qf_div": 9.0}}},
+        "base-d": {"kind": "base", "gate": "active", "base_type": "Sacred Focus", "ilvl_min": 79,
+                   "steps": {"base": {"qf_div": 0.01}}},
+        "boots": {"kind": "rare", "gate": "active", "steps": {"base": {"qf_div": 3.0}}},
+    }}
+    rules = build_base_rules(latest)
+    assert len(rules) == 1
+    r = rules[0]
+    assert r["id"] == "price-base-a-i82" and r["tier"] == "A" and r["category"] == "rare"
+    assert r["match"] == {"rarity": ["Normal"], "item_level_min": 82, "base_type": ["Gold Ring", "Sekhema Sandals"]}

@@ -115,6 +115,9 @@ def main(argv=None) -> int:
     lf = Path("data/listings") / s / "latest.json"
     listings = json.loads(lf.read_text(encoding="utf-8")) if lf.exists() else None
     md = render_digest(a.date, latest, anchor_for(league), listings, load_stat_texts(Path("data/ref/stats.json")))
+    ns = Path("reports/neversink.md")
+    if ns.exists() and "待处理" in ns.read_text(encoding="utf-8"):
+        md += "\n## 上游更新\n\n" + ns.read_text(encoding="utf-8").split("\n", 1)[1].strip() + "\n"
     out = Path(a.out) / f"{a.date}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(md + "\n", encoding="utf-8")

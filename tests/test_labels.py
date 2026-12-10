@@ -54,3 +54,13 @@ def test_build_rows_and_csv(tmp_path):
     got = list(csv.DictReader(out.open(encoding="utf-8")))
     assert {"metadata_path", "price", "price_div", "volume"} <= set(got[0])
     assert [g["metadata_path"] for g in got] == sorted(g["metadata_path"] for g in got)
+
+
+def test_base_label_rows_use_english_name():
+    from poe2radar.labels import base_label_rows
+    latest = {"templates": {
+        "base-a": {"kind": "base", "gate": "active", "base_type": "Gold Ring", "steps": {"base": {"qf_div": 0.2, "n_dedup": 12}}},
+        "base-b": {"kind": "base", "gate": "trial", "base_type": "Prismatic Ring", "steps": {"base": {"qf_div": 3}}},
+    }}
+    rows = base_label_rows(latest, div_ex=200)
+    assert rows == [{"metadata_path": "", "english_name": "Gold Ring", "price": "40E", "price_div": "0.2", "volume": 12}]

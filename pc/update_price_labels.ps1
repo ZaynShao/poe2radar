@@ -29,7 +29,14 @@ try {
 
     & $exe $index $gamePath $dat
     if ($LASTEXITCODE) { throw "提取名字表失败(退出码 $LASTEXITCODE),核对语言目录 $Language" }
-    & $Python @PythonArgs $py build --source $dat --prices $csv.FullName --output-zip $zip --game-path $gamePath `
+    # 白装底子行只有英文名:提取英文名字表并导出,用 merge_labels.py 换成 metadata_path
+    $enDat = Join-Path $work 'baseitemtypes_en.datc64'; $enCsv = Join-Path $work 'names_en.csv'; $merged = Join-Path $work 'prices_merged.csv'
+    & $exe $index $EnglishGamePath $enDat
+    if ($LASTEXITCODE) { throw "提取英文名字表失败(退出码 $LASTEXITCODE),核对 config.ps1 的 EnglishGamePath" }
+    & $Python @PythonArgs $py export --source $enDat --output $enCsv
+    & $Python @PythonArgs (Join-Path $here 'merge_labels.py') $csv.FullName $enCsv $merged
+    if ($LASTEXITCODE) { throw "合成价格表失败(退出码 $LASTEXITCODE)" }
+    & $Python @PythonArgs $py build --source $dat --prices $merged --output-zip $zip --game-path $gamePath `
         --separator $Separator --keep-existing-price --report $rep
     if ($LASTEXITCODE) { throw "生成补丁包失败(退出码 $LASTEXITCODE),见上方输出" }
     if ($DryRun) { $status = '演练'; $detail = "补丁包 $zip 已生成,未写入游戏;价格清单 $($csv.FullName)"; return }

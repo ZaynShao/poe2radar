@@ -16,6 +16,7 @@ from pathlib import Path
 from typing import Dict, List, NamedTuple, Set, Tuple
 
 STATUSES = ("trial", "retired")
+KINDS = ("rare", "base")      # rare:稀有装词条组合;base:白装底子(只看底子 + 物品等级,不看词条)
 RARITIES = ("rare", "unique", "magic", "normal")
 MAX_LADDER_DIMS = 3
 MAX_STEPS = 6
@@ -69,6 +70,23 @@ def _check_one(t: Dict, known: Known) -> List[str]:
         errs.append(p + f"未知 category:{t.get('category')}")
     if t.get("base_type") and t["base_type"] not in known.bases:
         errs.append(p + f"未知 base_type:{t['base_type']}")
+    kind = t.get("kind", "rare")
+    if kind not in KINDS:
+        errs.append(p + f"kind 只能是 {'/'.join(KINDS)}")
+    if kind == "base":
+        if not t.get("base_type"):
+            errs.append(p + "底子模板必须写 base_type")
+        if t.get("rarity") != "normal":
+            errs.append(p + "底子模板的 rarity 必须是 normal(白板)")
+        if not isinstance(t.get("ilvl_min"), int):
+            errs.append(p + "底子模板必须写 ilvl_min(整数)")
+        if t.get("ladder"):
+            errs.append(p + "底子模板不用阶梯")
+    elif not t.get("require"):
+        errs.append(p + "稀有装模板至少要一条 require")
+    eh = t.get("every_hours", 0)
+    if not isinstance(eh, int) or eh < 0:
+        errs.append(p + "every_hours 必须是非负整数")
     require = t.get("require") or []
     for r in require:
         if r.get("stat") not in known.stats:
@@ -130,17 +148,20 @@ def main(argv=None) -> int:
     import yaml
 
     ap = argparse.ArgumentParser()
-    ap.add_argument("--templates", default="strategy/templates.yaml")
+    ap.add_argument("--templates", nargs="+", default=["strategy/templates.yaml", "strategy/bases.yaml"])
     ap.add_argument("--ref", default="data/ref")
     a = ap.parse_args(argv)
-    doc = yaml.safe_load(Path(a.templates).read_text(encoding="utf-8")) or {}
-    errs = validate_templates(doc, load_known(Path(a.ref)))
+    templates = []
+    for f in a.templates:
+        if Path(f).exists():
+            templates += (yaml.safe_load(Path(f).read_text(encoding="utf-8")) or {}).get("templates") or []
+    errs = validate_templates({"templates": templates}, load_known(Path(a.ref)))   # 合并校验,id 跨文件也不能重复
     if errs:
         print("模板校验失败:", file=sys.stderr)
         for e in errs:
             print("  - " + e, file=sys.stderr)
         return 1
-    print(f"模板校验通过:{len(doc.get('templates') or [])} 个")
+    print(f"模板校验通过:{len(templates)} 个")
     return 0
 
 

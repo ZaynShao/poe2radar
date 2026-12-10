@@ -1,0 +1,602 @@
+# 白装底子模板(kind: base)。由 python -m poe2radar.basecands 从 NeverSink 分档生成,Dots 可增删(要写 evidence)。
+# 每天抽一次“该底子、达到 ilvl_min 的白板”一口价;active 由市场闸判定。
+version: 1
+templates:
+- id: base-akoyan-spear
+  kind: base
+  status: trial
+  category: weapon
+  rarity: normal
+  base_type: Akoyan Spear
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-amber-amulet
+  kind: base
+  status: trial
+  category: accessory
+  rarity: normal
+  base_type: Amber Amulet
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt2ideallevel
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-amethyst-ring
+  kind: base
+  status: trial
+  category: accessory
+  rarity: normal
+  base_type: Amethyst Ring
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt1ideallevel
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-ancestral-tiara
+  kind: base
+  status: trial
+  category: armour
+  rarity: normal
+  base_type: Ancestral Tiara
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1;$type->endgame->normalcraft->economy $tier->group2t2
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-antidote-charm
+  kind: base
+  status: trial
+  category: flask
+  rarity: normal
+  base_type: Antidote Charm
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-azure-amulet
+  kind: base
+  status: trial
+  category: accessory
+  rarity: normal
+  base_type: Azure Amulet
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt2ideallevel
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-bloodstone-amulet
+  kind: base
+  status: trial
+  category: accessory
+  rarity: normal
+  base_type: Bloodstone Amulet
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt2ideallevel
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-breach-ring
+  kind: base
+  status: trial
+  category: accessory
+  rarity: normal
+  base_type: Breach Ring
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt1ideallevel
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-daggerfoot-shoes
+  kind: base
+  status: trial
+  category: armour
+  rarity: normal
+  base_type: Daggerfoot Shoes
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-dousing-charm
+  kind: base
+  status: trial
+  category: flask
+  rarity: normal
+  base_type: Dousing Charm
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-dueling-wand
+  kind: base
+  status: trial
+  category: weapon
+  rarity: normal
+  base_type: Dueling Wand
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-flowing-raiment
+  kind: base
+  status: trial
+  category: armour
+  rarity: normal
+  base_type: Flowing Raiment
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-flying-spear
+  kind: base
+  status: trial
+  category: weapon
+  rarity: normal
+  base_type: Flying Spear
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-gemini-crossbow
+  kind: base
+  status: trial
+  category: weapon
+  rarity: normal
+  base_type: Gemini Crossbow
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-gold-amulet
+  kind: base
+  status: trial
+  category: accessory
+  rarity: normal
+  base_type: Gold Amulet
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1;$type->endgame->normalcraft->economy $tier->group2t2;$type->endgame->jewellery $tier->jt2ideallevel
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-gold-ring
+  kind: base
+  status: trial
+  category: accessory
+  rarity: normal
+  base_type: Gold Ring
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1;$type->endgame->normalcraft->economy $tier->group2t2;$type->endgame->jewellery $tier->jt2ideallevel
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-golden-charm
+  kind: base
+  status: trial
+  category: flask
+  rarity: normal
+  base_type: Golden Charm
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2;$type->endgame->normalcraft->economy $tier->group2t2;$type->endgame->normalcraft->economy $tier->group3t2
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-jade-amulet
+  kind: base
+  status: trial
+  category: accessory
+  rarity: normal
+  base_type: Jade Amulet
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt2ideallevel
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-lapis-amulet
+  kind: base
+  status: trial
+  category: accessory
+  rarity: normal
+  base_type: Lapis Amulet
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2;$type->endgame->jewellery $tier->jt2ideallevel
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-lunar-amulet
+  kind: base
+  status: trial
+  category: accessory
+  rarity: normal
+  base_type: Lunar Amulet
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt2ideallevel
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-obliterator-bow
+  kind: base
+  status: trial
+  category: weapon
+  rarity: normal
+  base_type: Obliterator Bow
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-paralysing-staff
+  kind: base
+  status: trial
+  category: weapon
+  rarity: normal
+  base_type: Paralysing Staff
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-pearl-ring
+  kind: base
+  status: trial
+  category: accessory
+  rarity: normal
+  base_type: Pearl Ring
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt2ideallevel
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-plate-belt
+  kind: base
+  status: trial
+  category: accessory
+  rarity: normal
+  base_type: Plate Belt
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2;$type->endgame->jewellery $tier->jt2ideallevel
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-polished-bracers
+  kind: base
+  status: trial
+  category: armour
+  rarity: normal
+  base_type: Polished Bracers
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-prismatic-ring
+  kind: base
+  status: trial
+  category: accessory
+  rarity: normal
+  base_type: Prismatic Ring
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1;$type->endgame->jewellery $tier->jt1ideallevel
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-ruby-charm
+  kind: base
+  status: trial
+  category: flask
+  rarity: normal
+  base_type: Ruby Charm
+  ilvl_min: 81
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group2t2
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-ruby-ring
+  kind: base
+  status: trial
+  category: accessory
+  rarity: normal
+  base_type: Ruby Ring
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt2ideallevel
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-sacred-focus
+  kind: base
+  status: trial
+  category: armour
+  rarity: normal
+  base_type: Sacred Focus
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2;$type->endgame->normalcraft->economy $tier->group2t2;$type->endgame->normalcraft->economy $tier->group3t2
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-sapphire-ring
+  kind: base
+  status: trial
+  category: accessory
+  rarity: normal
+  base_type: Sapphire Ring
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt2ideallevel
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-sekhema-sandals
+  kind: base
+  status: trial
+  category: armour
+  rarity: normal
+  base_type: Sekhema Sandals
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-sinister-quarterstaff
+  kind: base
+  status: trial
+  category: weapon
+  rarity: normal
+  base_type: Sinister Quarterstaff
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1;$type->endgame->normalcraft->economy $tier->group2t2
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-sirenscale-gloves
+  kind: base
+  status: trial
+  category: armour
+  rarity: normal
+  base_type: Sirenscale Gloves
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-sleek-jacket
+  kind: base
+  status: trial
+  category: armour
+  rarity: normal
+  base_type: Sleek Jacket
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-soaring-spear
+  kind: base
+  status: trial
+  category: weapon
+  rarity: normal
+  base_type: Soaring Spear
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-solar-amulet
+  kind: base
+  status: trial
+  category: accessory
+  rarity: normal
+  base_type: Solar Amulet
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1;$type->endgame->normalcraft->economy $tier->group2t2;$type->endgame->jewellery $tier->jt1ideallevel
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-staunching-charm
+  kind: base
+  status: trial
+  category: flask
+  rarity: normal
+  base_type: Staunching Charm
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-stellar-amulet
+  kind: base
+  status: trial
+  category: accessory
+  rarity: normal
+  base_type: Stellar Amulet
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2;$type->endgame->jewellery $tier->jt2ideallevel
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-stone-charm
+  kind: base
+  status: trial
+  category: flask
+  rarity: normal
+  base_type: Stone Charm
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1;$type->endgame->normalcraft->economy $tier->group2t2
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-thawing-charm
+  kind: base
+  status: trial
+  category: flask
+  rarity: normal
+  base_type: Thawing Charm
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2;$type->endgame->normalcraft->economy $tier->group2t2
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-topaz-ring
+  kind: base
+  status: trial
+  category: accessory
+  rarity: normal
+  base_type: Topaz Ring
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2;$type->endgame->jewellery $tier->jt2ideallevel
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-unset-ring
+  kind: base
+  status: trial
+  category: accessory
+  rarity: normal
+  base_type: Unset Ring
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1;$type->endgame->jewellery $tier->jt2ideallevel
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-utility-belt
+  kind: base
+  status: trial
+  category: accessory
+  rarity: normal
+  base_type: Utility Belt
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt2ideallevel
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-vile-robe
+  kind: base
+  status: trial
+  category: armour
+  rarity: normal
+  base_type: Vile Robe
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1;$type->endgame->normalcraft->economy $tier->group2t2
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-visceral-quiver
+  kind: base
+  status: trial
+  category: armour
+  rarity: normal
+  base_type: Visceral Quiver
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价
+- id: base-warmonger-bow
+  kind: base
+  status: trial
+  category: weapon
+  rarity: normal
+  base_type: Warmonger Bow
+  ilvl_min: 82
+  every_hours: 24
+  evidence:
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
+    date: '2026-12-11'
+    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
+  note: 白装底子;每天抽一次一口价

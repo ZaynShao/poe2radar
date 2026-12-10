@@ -1,0 +1,105 @@
+import pytest
+
+from poe2radar.trade import (
+    EndpointNotAllowed,
+    RateLimitHit,
+    SessionInvalid,
+    TradeClient,
+    check_endpoint,
+    wait_seconds,
+)
+
+
+@pytest.mark.parametrize("method,path", [
+    ("POST", "/api/trade2/search/poe2/Standard"),
+    ("GET", "/api/trade2/fetch/abc,def?query=xyz&realm=poe2"),
+    ("GET", "/api/trade2/data/items"),
+    ("GET", "/api/trade2/data/stats"),
+    ("GET", "/api/trade2/data/leagues"),
+])
+def test_s3_allowed_readonly_endpoints(method, path):
+    check_endpoint(method, path)  # 不抛即通过
+
+
+@pytest.mark.parametrize("method,path", [
+    ("POST", "/api/trade2/whisper"),          # 私聊/传送:锁号先例
+    ("POST", "/api/trade/whisper"),
+    ("POST", "/api/trade2/exchange/poe2/Standard"),
+    ("GET", "/character-window/get-stash-items"),  # 读仓库不在乙方案范围
+    ("POST", "/my-account/item-filters"),     # 写过滤器需另行批准(F3b)
+    ("GET", "/api/trade2/fetch/../whisper"),
+    ("DELETE", "/api/trade2/search/poe2/Standard"),
+])
+def test_s3_everything_else_rejected(method, path):
+    with pytest.raises(EndpointNotAllowed):
+        check_endpoint(method, path)
+
+
+def test_s4_wait_zero_when_far_below_half():
+    h = {"x-rate-limit-ip": "5:10:60,600:21600:3600", "x-rate-limit-ip-state": "1:10:0,10:21600:0"}
+    assert wait_seconds(h) == 0
+
+
+def test_s4_wait_full_window_when_at_half():
+    h = {"x-rate-limit-ip": "6:10:60,600:21600:3600", "x-rate-limit-ip-state": "3:10:0,10:21600:0"}
+    assert wait_seconds(h) == 10
+
+
+def test_s4_restricted_state_raises():
+    h = {"x-rate-limit-ip": "5:10:60", "x-rate-limit-ip-state": "6:10:45"}
+    with pytest.raises(RateLimitHit):
+        wait_seconds(h)
+
+
+class FakeTransport:
+    def __init__(self, status, headers=None, body=b"{}"):
+        self.status, self.headers, self.body = status, headers or {}, body
+        self.calls = []
+
+    def __call__(self, method, url, headers, body):
+        self.calls.append((method, url, headers))
+        return self.status, self.headers, self.body
+
+
+def make_client(tmp_path, transport, secret="a" * 32):
+    f = tmp_path / "poesessid"
+    f.write_text(secret)
+    return TradeClient(secret_file=f, lock_file=tmp_path / "session.lock",
+                       transport=transport, sleep=lambda s: None)
+
+
+def test_s5_401_stops_and_locks(tmp_path):
+    t = FakeTransport(401)
+    c = make_client(tmp_path, t)
+    with pytest.raises(SessionInvalid):
+        c.search("Standard", {"query": {}})
+    assert (tmp_path / "session.lock").exists()
+    # 锁存在时不再发任何请求(不自动重试)
+    with pytest.raises(SessionInvalid):
+        c.search("Standard", {"query": {}})
+    assert len(t.calls) == 1
+
+
+def test_s6_honest_user_agent_and_cookie_only_in_header(tmp_path):
+    t = FakeTransport(200, body=b'{"id":"q","result":[]}')
+    c = make_client(tmp_path, t, secret="b" * 32)
+    c.search("Standard", {"query": {}})
+    method, url, headers = t.calls[0]
+    assert headers["User-Agent"].startswith("poe2radar/")
+    assert "Mozilla" not in headers["User-Agent"]
+    assert headers["Cookie"] == "POESESSID=" + "b" * 32
+    assert "b" * 32 not in url
+
+
+def test_secret_never_in_repr(tmp_path):
+    c = make_client(tmp_path, FakeTransport(200), secret="c" * 32)
+    assert "c" * 32 not in repr(c)
+    assert "c" * 32 not in str(vars(c))
+
+
+def test_429_raises_without_retry(tmp_path):
+    t = FakeTransport(429, headers={"Retry-After": "60"})
+    c = make_client(tmp_path, t)
+    with pytest.raises(RateLimitHit):
+        c.search("Standard", {"query": {}})
+    assert len(t.calls) == 1

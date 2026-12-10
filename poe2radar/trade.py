@@ -1,0 +1,125 @@
+"""NAS 上 poe-trade 容器用的交易网站客户端(乙方案)。凭据护栏在这里落地:
+
+S1 凭据只从挂载进来的文件读,每次请求现读现用,不存进对象、不写日志。
+S3 只允许 trade2 的只读接口(search / fetch / data),其余一律拒绝;私聊/传送等动作接口永远不放行。
+S4 读限速响应头,用到一半就等满整个窗口;处于受限状态直接报错,不硬冲。
+S5 401/403 立即写锁文件并停止;锁在时不再发请求,等用户重新录入凭据(录入脚本会清锁)。
+S6 User-Agent 如实标明工具名,不冒充浏览器。
+"""
+import json
+import re
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+BASE = "https://www.pathofexile.com"
+UA = "poe2radar/0.1 (personal research tool)"
+
+ALLOWED = (
+    ("POST", re.compile(r"^/api/trade2/search/poe2/[A-Za-z0-9%._-]+$")),
+    ("GET", re.compile(r"^/api/trade2/fetch/[A-Za-z0-9,]+\?query=[A-Za-z0-9_-]+&realm=poe2$")),
+    ("GET", re.compile(r"^/api/trade2/data/(items|stats|leagues|static|filters)$")),
+)
+
+
+class EndpointNotAllowed(Exception):
+    pass
+
+
+class SessionInvalid(Exception):
+    pass
+
+
+class RateLimitHit(Exception):
+    pass
+
+
+class TradeError(Exception):
+    pass
+
+
+def check_endpoint(method: str, path: str) -> None:
+    if not any(m == method and rx.match(path) for m, rx in ALLOWED):
+        raise EndpointNotAllowed(f"{method} {path} 不在只读白名单里(S3)")
+
+
+def wait_seconds(headers: dict) -> int:
+    """根据 X-Rate-Limit-<规则> 与 -State 头,算出下一次请求前要等多少秒。"""
+    h = {k.lower(): v for k, v in headers.items()}
+    need = 0
+    for key, limits in h.items():
+        if not key.startswith("x-rate-limit-") or key.endswith("-state"):
+            continue
+        if key in ("x-rate-limit-policy", "x-rate-limit-rules"):
+            continue
+        state = h.get(key + "-state")
+        if not state:
+            continue
+        for lim, st in zip(limits.split(","), state.split(",")):
+            max_hits, period, _ = (int(x) for x in lim.split(":"))
+            hits, _, restricted = (int(x) for x in st.split(":"))
+            if restricted > 0:
+                raise RateLimitHit(f"{key} 受限中,还需 {restricted} 秒")
+            if hits >= max_hits * 0.5:
+                need = max(need, period)
+    return need
+
+
+def _urllib_transport(method, url, headers, body):
+    req = urllib.request.Request(url, data=body, headers=headers, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            return resp.status, dict(resp.headers), resp.read()
+    except urllib.error.HTTPError as e:
+        return e.code, dict(e.headers), e.read()
+
+
+class TradeClient:
+    def __init__(self, secret_file, lock_file, transport=None, sleep=time.sleep):
+        self._secret_file = Path(secret_file)
+        self._lock_file = Path(lock_file)
+        self._transport = transport or _urllib_transport
+        self._sleep = sleep
+        self._wait = 0
+        self.last_rate = {}  # 最近一次响应的限速头(只含 x-rate-limit-*,不含任何凭据)
+
+    def __repr__(self):
+        return "TradeClient(secret=<hidden>)"
+
+    def _request(self, method, path, body=None):
+        if self._lock_file.exists():
+            raise SessionInvalid("会话已标记失效,等待重新录入凭据(S5)")
+        check_endpoint(method, path)
+        if self._wait:
+            self._sleep(self._wait)
+        headers = {
+            "User-Agent": UA,
+            "Accept": "application/json",
+            "Cookie": "POESESSID=" + self._secret_file.read_text().strip(),
+        }
+        data = None
+        if body is not None:
+            headers["Content-Type"] = "application/json"
+            data = json.dumps(body).encode()
+        status, hdrs, raw = self._transport(method, BASE + path, headers, data)
+        del headers  # 不让带凭据的头在对象里停留
+        lower = {k.lower(): v for k, v in hdrs.items()}
+        self.last_rate = {k: v for k, v in lower.items() if k.startswith("x-rate-limit")}
+        if status in (401, 403):
+            self._lock_file.write_text(
+                f"HTTP {status} at {time.strftime('%Y-%m-%d %H:%M:%S')}:凭据失效或被拦截,请重新录入\n")
+            raise SessionInvalid(f"HTTP {status}:已停用,等待重新录入凭据")
+        if status == 429:
+            raise RateLimitHit(f"HTTP 429,Retry-After={lower.get('retry-after')}")
+        self._wait = wait_seconds(lower)
+        if status != 200:
+            raise TradeError(f"HTTP {status}: {raw[:200]!r}")
+        return json.loads(raw)
+
+    def search(self, league: str, query: dict) -> dict:
+        return self._request("POST", "/api/trade2/search/poe2/" + urllib.parse.quote(league, safe=""), query)
+
+    def fetch(self, ids, query_id: str) -> dict:
+        return self._request("GET", f"/api/trade2/fetch/{','.join(ids)}?query={query_id}&realm=poe2")

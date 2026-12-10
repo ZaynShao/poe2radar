@@ -1,0 +1,94 @@
+import pytest
+
+from poe2radar.filtergen import Known, build_filter, render_rule, validate
+
+KNOWN = Known(base_types={"Gemini Bow", "Recurve Bow"}, classes={"Bows", "Boots", "Rings"})
+
+
+def rule(**over):
+    r = {
+        "id": "t2-rare-boots",
+        "tier": "T2",
+        "confidence": "medium",
+        "action": "highlight",
+        "match": {"class": ["Boots"], "rarity": ["Rare"]},
+    }
+    r.update(over)
+    return r
+
+
+def test_valid_rule_passes():
+    assert validate([rule()], KNOWN) == []
+
+
+def test_render_highlight_block_has_trace_comment_and_conditions():
+    text = render_rule(rule(match={"class": ["Bows"], "base_type": ["Gemini Bow"],
+                                   "rarity": ["Rare"], "item_level_min": 79}))
+    lines = text.splitlines()
+    assert lines[0] == "Show # poe2radar:t2-rare-boots tier=T2 conf=medium"
+    assert '\tClass == "Bows"' in lines
+    assert '\tBaseType == "Gemini Bow"' in lines
+    assert "\tRarity Rare" in lines
+    assert "\tItemLevel >= 79" in lines
+    assert any(l.startswith("\tMinimapIcon") for l in lines)
+
+
+def test_explicit_mod_condition():
+    text = render_rule(rule(match={"class": ["Boots"], "explicit_mod_any": ["Hellion's"]}))
+    assert '\tHasExplicitMod >=1 "Hellion\'s"' in text.splitlines()
+
+
+@pytest.mark.parametrize("conf,approved", [("low", True), ("medium", True), ("high", False)])
+def test_hide_requires_high_confidence_and_approval(conf, approved):
+    errs = validate([rule(action="hide", confidence=conf, approved=approved)], KNOWN)
+    assert any("G4" in e for e in errs)
+
+
+def test_hide_allowed_when_high_and_approved():
+    r = rule(action="hide", confidence="high", approved=True)
+    assert validate([r], KNOWN) == []
+    assert render_rule(r).startswith("Hide # poe2radar:")
+
+
+def test_unknown_base_type_rejected():
+    errs = validate([rule(match={"base_type": ["Expert Hunting Bow"]})], KNOWN)
+    assert any("Expert Hunting Bow" in e for e in errs)
+
+
+def test_unknown_class_rejected():
+    errs = validate([rule(match={"class": ["Boot"]})], KNOWN)
+    assert any("Boot" in e for e in errs)
+
+
+def test_unknown_match_key_rejected():
+    errs = validate([rule(match={"colour": ["red"]})], KNOWN)
+    assert any("colour" in e for e in errs)
+
+
+def test_empty_match_rejected():
+    assert validate([rule(match={})], KNOWN)
+
+
+def test_duplicate_id_rejected():
+    errs = validate([rule(), rule()], KNOWN)
+    assert any("重复" in e for e in errs)
+
+
+@pytest.mark.parametrize("bad", ['Gemini" Bow', "Gemini\nBow"])
+def test_quote_or_newline_injection_rejected(bad):
+    errs = validate([rule(match={"explicit_mod_any": [bad]})], KNOWN)
+    assert errs
+
+
+@pytest.mark.parametrize("field,value", [("tier", "T9"), ("confidence", "sure"), ("action", "delete")])
+def test_bad_enums_rejected(field, value):
+    assert validate([rule(**{field: value})], KNOWN)
+
+
+def test_build_prepends_rules_to_base_and_is_deterministic():
+    base = "Show\n\tBaseType == \"Gold\"\n"
+    out1 = build_filter([rule()], base, strategy_version="abc")
+    out2 = build_filter([rule()], base, strategy_version="abc")
+    assert out1 == out2
+    assert out1.index("poe2radar:t2-rare-boots") < out1.index('BaseType == "Gold"')
+    assert out1.rstrip().endswith('BaseType == "Gold"')

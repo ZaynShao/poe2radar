@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoE 交易 Agent 方案评估</title>
+<style>
+:root{
+  --bg:#f7f6f3; --surface:#ffffff; --ink:#1d1d1f; --muted:#5f6368; --line:#e3e1dc;
+  --accent:#8a4b12; --ok:#1e7a46; --mid:#9a6a00; --bad:#b3261e; --no:#5f6368;
+  --ok-bg:#e6f4ec; --mid-bg:#fbf1d9; --bad-bg:#fbe7e5; --no-bg:#eceae6; --code:#f0eee9;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#141414; --surface:#1d1d1d; --ink:#ececec; --muted:#a3a3a3; --line:#333;
+    --accent:#e0a060; --ok:#6fd39a; --mid:#e6c15c; --bad:#ff8a80; --no:#a3a3a3;
+    --ok-bg:#16301f; --mid-bg:#33290f; --bad-bg:#3a1a18; --no-bg:#2a2a2a; --code:#262626;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#141414; --surface:#1d1d1d; --ink:#ececec; --muted:#a3a3a3; --line:#333;
+  --accent:#e0a060; --ok:#6fd39a; --mid:#e6c15c; --bad:#ff8a80; --no:#a3a3a3;
+  --ok-bg:#16301f; --mid-bg:#33290f; --bad-bg:#3a1a18; --no-bg:#2a2a2a; --code:#262626;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif}
+main{max-width:980px;margin:0 auto;padding:32px 16px 80px}
+h1{font-size:26px;margin:0 0 4px}
+h2{font-size:19px;margin:40px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3{font-size:16px;margin:22px 0 8px}
+.sub{color:var(--muted);font-size:13px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:12px 0}
+.verdict{border-left:4px solid var(--accent)}
+.verdict p{margin:6px 0}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:9px 11px;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--muted);font-size:12.5px;background:var(--code)}
+tr:last-child td{border-bottom:none}
+tr.done td{color:var(--muted)}
+.tw{overflow-x:auto;margin:10px 0}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:999px;white-space:nowrap}
+.ok{color:var(--ok);background:var(--ok-bg)} .mid{color:var(--mid);background:var(--mid-bg)}
+.bad{color:var(--bad);background:var(--bad-bg)} .no{color:var(--no);background:var(--no-bg)}
+code{background:var(--code);padding:1px 5px;border-radius:4px;font-size:13px}
+.id{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;color:var(--accent);font-weight:600;white-space:nowrap}
+.arch{display:grid;gap:8px;margin:12px 0}
+.layer{display:grid;grid-template-columns:130px 1fr;gap:10px;align-items:stretch}
+.layer .lbl{font-size:12.5px;font-weight:600;color:var(--muted);padding-top:10px}
+.boxes{display:flex;flex-wrap:wrap;gap:8px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:13.5px;flex:1 1 160px}
+.box b{display:block;font-size:13.5px}
+.box span{color:var(--muted);font-size:12.5px}
+.box.main{border:2px solid var(--accent)}
+.box.core{border-color:var(--accent)}
+.box.opt{border-style:dashed}
+.box.red{border-style:dashed;border-color:var(--bad)}
+.down{text-align:center;color:var(--muted);font-size:12px;margin:-2px 0}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:10px 0}
+.opt{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:14px}
+.opt.pick{border:2px solid var(--ok)}
+.opt.never{border:2px dashed var(--bad)}
+.opt h4{margin:0 0 6px;font-size:15px}
+ul{padding-left:20px;margin:6px 0} li{margin:3px 0}
+.src{font-size:13px} .src li{word-break:break-all}
+a{color:var(--accent)}
+@media (max-width:640px){.layer{grid-template-columns:1fr}.layer .lbl{padding-top:0}}
+</style>
+</head>
+<body>
+<main>
+
+<h1>流放之路交易 Agent · 方案评估</h1>
+<div class="sub">2026-12-10 · 第四版(已并入 Q1–Q5 的回答、“厂商 agent 为主”的补充、参考稿,Q4 定为乙方案)· 状态:评估稿,还没进 spec · 编号见文末</div>
+
+<div class="card verdict">
+<p><b>结论:Dots 当主脑,用 GitHub 私有仓库做“契约层”,确定性程序在云端跑。本地只做非本地不可的那几件事。</b></p>
+<p>① <b>Dots 负责“想”</b>:研究 BD 和版本、解读行情、制定策略(产出结构化的 YAML)、写每日简报、陪你对话。<b>程序负责“算”</b>:采集、定价、生成过滤器、校验。两者只通过一个 GitHub 私有仓库交换数据,所有组件都只向外连接,不开任何入站端口。仓库里放一份 <code>AGENTS.md</code>,写明每日流程,Claude、Codex 等任何能读写 GitHub 的 agent 都能接手。</p>
+<p>② <b>本地只在 4 种情况下出场</b>:文件要落到游戏机上;凭据不能出门;云端 IP 被交易网站挡住、需要家用宽带 IP;只有你能做的游戏内动作。Q4 定为乙方案后,NAS 确定上场,但只做一件事:保管登录凭据,用它搜交易网站(包括权重升级搜索),再把结果推到 GitHub(<span class="id">D9</span>)。</p>
+<p>③ <b>红线不变</b>:程序只搜索、不动作;不让 Dots 的云浏览器登录你的 PoE 账号;不让 Dots 碰游戏 PC。</p>
+<p>④ <b>先做过滤器闭环</b>(这条吸收自参考稿):开服第一天还没有市场数据,但“策略 → 生成 → 校验 → 落到 PC → 游戏内生效”这条链现在就能跑通。行情、卖、买三块再逐步接上。</p>
+</div>
+
+<h2>0. 决策记录</h2>
+<div class="tw"><table>
+<tr><th>编号</th><th>决策</th><th>理由和影响</th></tr>
+<tr><td class="id">D1</td><td>只做 PoE2</td><td>1.0 和新赛季在北京时间 12-12 03:00 开服,经济从零开始。</td></tr>
+<tr><td class="id">D2</td><td>国际服(我的推荐)</td><td>价格源、查价工具和过滤器生态都只服务国际服,Awakened 系工具明确不支持腾讯服。代价是要用加速器,并且挂单需要买 Merchant's Tab(约 40 点)。</td></tr>
+<tr><td class="id">D3</td><td>游戏在 Windows PC 上跑</td><td>PC 只放被动组件:游戏本体、过滤器文件、Exiled Exchange 2(热键查价)、PoB2(OAuth 导入角色)。</td></tr>
+<tr><td class="id">D4</td><td>推送和交互走厂商 agent,不走飞书</td><td>已被 <span class="id">D7</span> 细化。</td></tr>
+<tr><td class="id">D5</td><td>程序只搜索、不动作</td><td>11-26 有开源工具从程序里调用“传送到卖家藏身处”接口,导致账号被 GGG 锁定,作者已撤回该功能。</td></tr>
+<tr><td class="id">D6</td><td><b>凭据走乙方案</b>:POESESSID 只放在 NAS 上,只用于搜索</td><td>解锁更高的搜索额度,以及 pob4agents 的权重升级搜索。护栏见第 2 节。<b>它解决不了“仓库里没挂卖的物品看不到”</b>,那是另一个更深的灰色接口,需要另行决定。</td></tr>
+<tr><td class="id">D7</td><td><b>Dots 为主脑,本地按需</b></td><td>你的补充,也和参考稿一致:研究和判断归 Dots,确定性计算归程序。本地只做上面结论 ② 里那 4 种事。Hermes 在出现明确的本地自治需求之前不部署。</td></tr>
+<tr><td class="id">D8</td><td><b>契约层用 GitHub 私有仓库,所有组件只向外连接</b></td><td>不把 NAS 暴露到公网,也不依赖 Dots 能不能连自定义 MCP(官方没写明)。git 历史本身就是过滤器的版本管理、差异对比和回滚。上一版里的“远程 MCP”降为可选。</td></tr>
+<tr><td class="id">D9</td><td><b>NAS 只跑一个 <code>poe-trade</code> 容器</b></td><td>它是唯一拿得到凭据的组件,负责交易网站搜索和权重升级搜索,结果只向外推送到 GitHub。公开价格源的采集和过滤器生成仍然放在 Actions 上,所以 NAS 停机时过滤器照样更新。阿管、Hermes 等 NAS 上的其他 agent 都读不到这份凭据。</td></tr>
+</table></div>
+
+<h2>1. 谁做什么</h2>
+<div class="arch">
+  <div class="layer"><div class="lbl">主脑</div><div class="boxes">
+    <div class="box main"><b>Dots(主)</b><span>研究 BD、版本和行情;写策略 YAML;每日简报;对话。定时检查,有重要变化时主动提醒你。</span></div>
+    <div class="box opt"><b>Claude Cowork、Duet、Code / Codex(备)</b><span>读同一个仓库、按同一份 AGENTS.md 接手;也负责写代码</span></div>
+  </div></div>
+  <div class="down">↕ 只通过 GitHub 交换数据(Dots 用 GitHub 插件读写;能否用,是 P0 探针 ①)</div>
+  <div class="layer"><div class="lbl">契约层</div><div class="boxes">
+    <div class="box core"><b>GitHub 私有仓库</b><span><code>data/</code> 每日快照 · <code>reports/</code> 简报 · <code>strategy/*.yaml</code> Dots 的策略 · <code>filters/</code> 过滤器版本 · <code>AGENTS.md</code> 每日流程和红线</span></div>
+  </div></div>
+  <div class="down">↕</div>
+  <div class="layer"><div class="lbl">确定性执行</div><div class="boxes">
+    <div class="box core"><b>GitHub Actions(默认)</b><span>定时拉取 poe.ninja、poe2scout、cxapi;策略一提交就自动校验并生成过滤器;所有动作都留痕</span></div>
+    <div class="box core"><b>NAS · <code>poe-trade</code> 容器(乙方案,确定上场)</b><span>持有凭据;跑交易网站搜索和 pob4agents 的权重升级搜索;用家用宽带 IP;只向外推送到 GitHub</span></div>
+  </div></div>
+  <div class="down">↓ 过滤器</div>
+  <div class="layer"><div class="lbl">游戏 PC<br>(被动)</div><div class="boxes">
+    <div class="box"><b>过滤器进游戏</b><span>在线订阅或本地文件,按 F1–F3 之一(<span class="id">Q11</span>);重启游戏或点刷新按钮后生效</span></div>
+    <div class="box"><b>EE2 和 PoB2</b><span>手动热键查价;导出 build code 给 Dots</span></div>
+    <div class="box red"><b>只有你能做</b><span>重载过滤器、改价、Travel to Hideout、购买</span></div>
+  </div></div>
+</div>
+
+<h3>每日循环</h3>
+<ol>
+<li><b>Actions</b>(每天若干次):采集公开价格源 → 写入 <code>data/</code> → 生成数据摘要。</li>
+<li><b>NAS</b>(每天若干次,受每日预算约束):用登录态搜交易网站,内容包括你的挂单、稀有装词条抽样,以及 Dots 写进 <code>requests/</code> 的升级搜索请求 → 结果推到 <code>data/</code>。</li>
+<li><b>Dots</b>(每天 1–2 次,外加按需):读摘要,研究 BD 和公告 → 更新 <code>strategy/*.yaml</code> → 写当天简报并推送给你。</li>
+<li><b>Actions</b>(策略提交后触发):校验结构 → 应用保守规则 → 生成过滤器 → 和上一版做差异对比 → 发布新版本。<b>只加高亮的变更自动发布;涉及隐藏的变更开成 PR,等你批准。</b></li>
+<li>新版本按 F1–F3 之一进到游戏 → 重启游戏或点过滤器旁的刷新按钮生效。你看简报,自己决定卖、改价还是买。</li>
+</ol>
+
+<h3>过滤器怎么进游戏(订阅机制)</h3>
+<div class="card">
+<b>已确认:PoE2 支持在线过滤器,也就是“订阅”。</b>有两种来源:一是在官网的过滤器排行榜上关注(follow)别人公开的过滤器,作者更新后会自动跟着更新;二是在 FilterBlade 或 poe2filter.com 上配置好,一键同步到你的账号。这两条路在游戏里都会出现在过滤器下拉框中。<b>更新不是实时的</b>:游戏重启时会拉取最新版,也可以点下拉框旁边的刷新按钮手动拉取。本地文件同样不会热加载。NeverSink 的经济版在排行榜上每 4 小时更新一次。<br>
+<b>卡点</b>:订阅别人的过滤器很容易,但要把<b>我们自己生成的</b>过滤器写进你的账号,必须走官方的过滤器写入授权。这条授权目前不受理新应用;FilterBlade 和 poe2filter 能做,是因为它们有自己的授权。
+</div>
+<div class="tw"><table>
+<tr><th>编号</th><th>落地方式</th><th>自动程度</th><th>本地组件</th><th>风险</th></tr>
+<tr><td class="id">F1</td><td>PC 上一个定时任务从仓库拉文件,写进游戏目录</td><td>全自动</td><td>PC 上一个小脚本</td><td>无</td></tr>
+<tr><td class="id">F2</td><td>只订阅 NeverSink 经济版,不做定制过滤器;我们的建议改用仓库正则和简报来呈现</td><td>全自动,零开发</td><td>无</td><td>无。但 <span class="id">R6</span> 的“留/卖标注”和热门词条高亮就没有了</td></tr>
+<tr><td class="id">F3a</td><td>Dots 产出 <code>.filter</code> 文件,你在 poe2filter.com 导入后点 Sync</td><td>每次更新需要你手动点几下</td><td>无</td><td>无</td></tr>
+<tr><td class="id">F3b</td><td>NAS 用登录态调官网的过滤器编辑入口,直接写进你的在线过滤器</td><td>全自动,任何设备都能用</td><td>无(复用 <code>poe-trade</code> 容器)</td><td>灰色:要把 <span class="id">S3</span> 白名单从“只读”扩到这一个写接口。官网有没有可用的 PoE2 编辑入口还需要验证</td></tr>
+</table></div>
+<p class="sub">我的建议:P0 先用 F3a 跑通,零新增风险,顺便看看官网有没有 PoE2 的过滤器编辑入口。赛季中再从 F1(稳)和 F3b(省事但要扩大凭据用途)里选一个,作为长期方案(<span class="id">Q11</span>)。另外,规则变更本来就不必每天发布,一周一两次的话,F3a 手动同步也能接受。</p>
+
+<h2>2. <span class="id">Q4</span> 详解:要不要把官网登录凭据交给程序(已选乙)</h2>
+<div class="card">
+<b>POESESSID 是什么</b>:你在浏览器里登录 pathofexile.com 后,网站发给浏览器的一个 cookie,也就是“已登录门票”。<b>谁拿着它,谁在官网上就等于是你本人</b>:能用登录态搜交易网站,能看你的账号页面,能点 Travel to Hideout。它不是游戏密码,但效力接近“官网免密登录”。你在官网退出后它就会失效。GGG 明确要求不要把它分享给别人(服务条款第 16 条)。
+</div>
+<div class="tw"><table>
+<tr><th>要碰你账号的事</th><th>不登录能做吗</th><th>影响</th></tr>
+<tr><td>搜交易网站(估价、找升级)</td><td><span class="tag mid">部分</span> 匿名可以搜,但额度更低。权重搜索需要登录。</td><td><span class="id">R1</span> <span class="id">R2</span> <span class="id">R4</span></td></tr>
+<tr><td>看你在 Ange 那里挂的单</td><td><span class="tag ok">大概率可以</span> 挂单是公开的,按账号名搜就能看到。</td><td><span class="id">R3</span></td></tr>
+<tr><td>看你仓库里没挂卖的东西</td><td><span class="tag bad">没有正规途径</span> PoE2 没有官方仓库接口。PoeStash 也许能补上,但这次网站返回 429,没能核实。</td><td><span class="id">R2</span></td></tr>
+<tr><td>导入角色</td><td><span class="tag ok">可以</span> 用 PoB2 自带的官方 OAuth 导入。</td><td><span class="id">R4</span></td></tr>
+</table></div>
+<div class="opts">
+  <div class="opt"><h4>甲 · 任何地方都不放凭据</h4>
+  <p>匿名搜交易网站;按账号名搜你的挂单;没挂卖的物品用 EE2 热键查价。数据全在云端,本地什么都不用放。<br><b>风险最低。</b>代价是搜索额度小,也用不了权重搜索。</p></div>
+  <div class="opt pick"><h4>乙 · 凭据只放在 NAS 上,只用于搜索(已选)</h4>
+  <p>这是让 NAS 上场的正当理由之一。凭据只给 NAS 上的采集程序用,永远不进 Dots、不进 GitHub、不进日志。<br>属于灰色地带(第 7i 条)。如果泄露,在官网退出就能让它失效。等甲的额度明显不够时再考虑。</p></div>
+  <div class="opt never"><h4>丙 · 让程序或 Dots 用你的登录态“动手”</h4>
+  <p>包括让 <b>Dots 的云浏览器登录你的 PoE 账号</b>。这等于把凭据交给第三方(违反第 16 条),而且第三方操作交易网站已经有锁号先例。<b>不做。</b></p></div>
+</div>
+
+<h3>乙方案的护栏</h3>
+<div class="tw"><table>
+<tr><th>编号</th><th>护栏</th><th>具体做法</th></tr>
+<tr><td class="id">S1</td><td>存放隔离</td><td>凭据存成 NAS 主机上一个只有 root 可读的文件(权限 0600),位置在阿管等 agent 挂载的目录之外。它只挂进 <code>poe-trade</code> 这一个容器。Dots、Claude、Codex、阿管、Hermes、GitHub 和日志都碰不到它。<span class="id">P0</span> 里实测:从其他容器读不到这个文件。</td></tr>
+<tr><td class="id">S2</td><td>由你本人录入</td><td>你在终端运行一条命令,输入时不回显,值直接写进 S1 的文件。<b>我和任何 agent 都不经手,也不要把它贴进任何对话。</b>获取方法:开一个单独的浏览器窗口登录 pathofexile.com,在开发者工具的 Cookies 里复制 <code>POESESSID</code>,然后直接关掉窗口。不要点“退出”,点了它就作废了。</td></tr>
+<tr><td class="id">S3</td><td>接口白名单</td><td>代码只允许调用 trade2 的 <code>search</code> 和 <code>fetch</code> 这类只读接口。私聊、传送等“动作”接口在代码里硬编码拒绝,并用单元测试守住。</td></tr>
+<tr><td class="id">S4</td><td>限速</td><td>严格读取 <code>X-Rate-Limit-*</code> 响应头,只用到上限的一半左右;设每日搜索预算;遇到 429 就停到 <code>Retry-After</code> 之后再说。</td></tr>
+<tr><td class="id">S5</td><td>失效就停</td><td>遇到 401 或 403 立即停用,不自动重试。通过简报告诉你“需要换凭据”,你再按 S2 重新录入。</td></tr>
+<tr><td class="id">S6</td><td>不伪装</td><td>不冒充浏览器,不绕限速,不轮换 IP。User-Agent 如实写工具名。</td></tr>
+<tr><td class="id">S7</td><td>泄露应急</td><td>在官网退出登录,凭据立即作废;如有必要再改密码。之后按 S2 重新录入。</td></tr>
+</table></div>
+<p class="sub">剩余风险需要你知情:乙方案仍然调用了官方文档之外的接口(服务条款第 7i 条)。社区工具普遍这样做,目前没查到因为“只搜索”被封号的公开案例,但这不等于没有风险。护栏能做的是降低被注意到和被滥用的概率。</p>
+
+<h2>3. 从参考稿吸收的设计原则</h2>
+<div class="tw"><table>
+<tr><th>编号</th><th>原则</th><th>落地方式</th></tr>
+<tr><td class="id">G1</td><td><b>用户画像</b>:赛季型个人玩家,每个赛季投入 1–2 个月,要求低维护、一站式,不做高频交易。</td><td>采集频率按天或小时计,不做秒级盯盘;“主动提醒”只在触发重要条件时发。</td></tr>
+<tr><td class="id">G2</td><td><b>三类价值分开算</b>:市场价值、自用价值(是否适合你的 BD)、潜在价值。</td><td>策略 YAML 里三项分别打分,不能只看价格。</td></tr>
+<tr><td class="id">G3</td><td><b>挂单不等于成交</b></td><td>物品价格一律标注为“挂单观察”。只有通货例外:官方 cxapi 提供真实的成交量(<code>volume_traded</code>)。</td></tr>
+<tr><td class="id">G4</td><td><b>保守过滤</b>:漏掉好东西的代价远高于多看几件</td><td>分级为 T0–T3,置信度单独计算。<b>低置信度的规则永远不能触发隐藏</b>,由校验器强制执行。</td></tr>
+<tr><td class="id">G5</td><td><b>可追踪、可解释、可回滚</b></td><td>每条规则都带证据和置信度;git 历史提供版本管理;生成失败时保留上一个可用版本。</td></tr>
+<tr><td class="id">G6</td><td><b>赛季阶段</b>(开荒、成长、中期、后期)</td><td>由 Dots 结合角色进度和市场情况判断,不按日历划分。</td></tr>
+</table></div>
+<p class="sub"><b>参考稿里我建议改掉的几处:</b>①“账号同步发布”:GGG 不受理新的 OAuth 应用;poe2filter.com 用的是它自己的 OAuth,也没有公开 API。订阅机制本身可用,但我们的过滤器要写进你的账号,得从第 1 节的 F1–F3 里选一条路。②“截图识别装备”:自动读屏违反开发者政策,改用手动触发的 Ctrl+C 文本(EE2 就是这么做的)。③“自建物品知识库”:直接复用 poe2db 和 RePoE 的数据导出。</p>
+
+<h2>4. 你的 8 个诉求(按新架构)</h2>
+<div class="tw"><table>
+<tr><th>编号</th><th>诉求</th><th>可行性</th><th>谁来做</th><th>卡点</th></tr>
+<tr><td class="id">R1</td><td>每日识别热门物品和词条</td><td><span class="tag ok">通货/传奇 高</span><br><span class="tag mid">稀有词条 中</span></td><td>Actions 采集,Dots 结合 BD 研究做解读</td><td>稀有词条需要在交易网站抽样,取决于云端 IP 能否访问。</td></tr>
+<tr><td class="id">R2</td><td>该卖什么、标多少</td><td><span class="tag mid">中</span></td><td>程序估价,Dots 解释并排序</td><td>没挂卖的物品看不到(<span class="id">Q4</span>)。</td></tr>
+<tr><td class="id">R3</td><td>调价建议</td><td><span class="tag ok">算:高</span> <span class="tag bad">改:不可</span></td><td>程序比对挂单和市场价,Dots 出清单</td><td>改价只能你在游戏里改。</td></tr>
+<tr><td class="id">R4</td><td>按阶段推荐买什么</td><td><span class="tag ok">高(复用)</span></td><td>Dots 往 <code>requests/</code> 写一个请求文件 → NAS 用登录态跑 pob4agents 的 <code>trade recommend</code>(权重搜索) → 结果回到仓库,由 Dots 解释</td><td>需要你提供 PoB2 build code。</td></tr>
+<tr><td class="id">R5</td><td>锁单</td><td><span class="tag bad">不可</span></td><td>给你 Instant Buyout 链接,由你点</td><td><span class="id">D5</span></td></tr>
+<tr><td class="id">R6</td><td>过滤器动态维护</td><td><span class="tag ok">高</span></td><td>Dots 写策略,Actions 生成和校验,再按 F1–F3 之一进游戏</td><td>过滤器只管地上的掉落,仓库里改用正则高亮。</td></tr>
+<tr><td class="id">R7</td><td>Mac 和 NAS 常驻</td><td><span class="tag ok">高</span></td><td>NAS 只跑一个 <code>poe-trade</code> 容器(<span class="id">D9</span>);Mac 不需要常驻</td><td>阿管项目里已有 Docker 和定时任务的运维经验,可以直接沿用。</td></tr>
+<tr><td class="id">R8</td><td>能被厂商 agent 接管</td><td><span class="tag ok">高</span></td><td>任何 agent 只要能读写 GitHub、读懂 AGENTS.md,就能接手</td><td>前提是 Dots 的 GitHub 插件可用(P0 探针 ①)。</td></tr>
+</table></div>
+
+<h2>5. 风险</h2>
+<div class="tw"><table>
+<tr><th>编号</th><th>风险</th><th>应对</th></tr>
+<tr><td class="id">RK1</td><td>读仓库没有正规途径</td><td>挂单靠搜索(乙方案下更稳);没挂卖的物品靠手动查价;PoeStash 在 P0 里实测。乙方案<b>不包括</b>读仓库。</td></tr>
+<tr><td class="id">RK9</td><td>凭据泄露或会话失效</td><td>护栏 <span class="id">S1</span>–<span class="id">S7</span>。会话失效属于正常现象,系统会停下来提醒你重新录入,不会悄悄降级成匿名继续跑。</td></tr>
+<tr><td class="id">RK2</td><td>封号</td><td><span class="id">D5</span> 加两条:不给 Dots 登录态;不让 Dots 连接游戏 PC(它的本地电脑功能只连 Mac)。</td></tr>
+<tr><td class="id">RK3</td><td>交易网站限速,而且可能拦截数据中心 IP</td><td>令牌桶限速、每日预算、缓存(护栏 <span class="id">S4</span>)。交易网站搜索只从 NAS 的家用宽带发出,公开价格源走 Actions。</td></tr>
+<tr><td class="id">RK4</td><td>稀有装估价不准</td><td>只认 Instant Buyout 挂单,给出价格区间和置信度。</td></tr>
+<tr><td class="id">RK5</td><td>1.0 刚上线,接口和语法都可能变</td><td>做成适配层;赛季初标注“数据稀疏”。</td></tr>
+<tr><td class="id">RK6</td><td>数据放在 GitHub 上</td><td>私有仓库;只存价格、策略和你的公开挂单,不存任何凭据。PC 用只读 token,权限只限这一个仓库。</td></tr>
+<tr class="done"><td class="id">RK7</td><td>国服数据层要重做</td><td>已因 <span class="id">D2</span> 消解。</td></tr>
+<tr><td class="id">RK8</td><td>Dots 的能力边界还不清楚:官方没写清云电脑能否持久保存文件、能否用 GitHub;Plus 计划有每日工作量上限</td><td>状态全部放在 git 里,不依赖 Dots 的记忆;每天固定跑 1–2 次,其余按需触发;如果 Dots 接不上,Claude Cowork 用同一份 AGENTS.md 顶上。</td></tr>
+</table></div>
+
+<h2>6. 分期</h2>
+<div class="tw"><table>
+<tr><th>编号</th><th>阶段</th><th>内容</th><th>验收</th></tr>
+<tr><td class="id">P0</td><td><b>开服验证</b>(开服前后 1–2 天)</td><td><b>a. 过滤器闭环</b>:手写种子策略 → 生成器 → 校验器(含 <span class="id">G4</span> 保守规则)→ 按 F3a 导入 poe2filter.com 并同步 → 游戏内生效。不需要市场数据。顺带确认官网有没有 PoE2 的过滤器编辑入口,这决定 F3b 是否可行。<br><b>b. 探针</b>:①Dots 能否读写私有仓库、能否按计划运行 ②在 NAS 上用登录态调 trade2 搜索,记下额度;同时在 Actions 上试匿名搜索作对照 ③poe.ninja、poe2scout、cxapi 对新赛季的覆盖情况 ④pob4agents 的权重升级搜索能否在 NAS 上跑通 ⑤按账号名能否搜到自己的挂单 ⑥PoeStash 的接入方式 ⑦凭据隔离:从其他容器读不到凭据,日志里也查不到它</td><td>样例物品在游戏里按预期显示;7 个探针的通过/失败报告</td></tr>
+<tr><td class="id">P1</td><td>行情和简报</td><td>Actions 采集 → Dots 每日简报和策略 → 过滤器自动更新</td><td>每条分级都说得出依据;低置信度的规则没有隐藏任何东西</td></tr>
+<tr><td class="id">P2</td><td>卖侧</td><td>挂单调价清单、卖单、仓库正则</td><td>用 20 件你查过价的物品做对照</td></tr>
+<tr><td class="id">P3</td><td>买侧</td><td>PoB2 build code → pob4agents → 升级链接</td><td>5 个升级,每个都有提升数值和链接</td></tr>
+<tr><td class="id">P4</td><td>稀有装估价和词条指数</td><td>模板抽样、区间估价、回测</td><td>与快速成交的价格对比</td></tr>
+</table></div>
+
+<h2>7. 问题清单</h2>
+<div class="tw"><table>
+<tr><th>编号</th><th>问题</th><th>状态</th></tr>
+<tr class="done"><td class="id">Q1–Q3, Q5</td><td>游戏版本、服务器、游戏机器、推送渠道</td><td>已定(<span class="id">D1</span>–<span class="id">D4</span>)</td></tr>
+<tr class="done"><td class="id">Q4</td><td>凭据方案选甲、乙还是丙</td><td>乙(<span class="id">D6</span>)</td></tr>
+<tr><td class="id">Q6</td><td>Dots 你现在已经能用了吗?是哪个计划(Plus 还是 Pro)?插件里有 GitHub 吗?</td><td>决定主脑能不能今天就接上</td></tr>
+<tr class="done"><td class="id">Q7</td><td>有没有自己的域名(用于隧道)</td><td>作废:<span class="id">D8</span> 只向外连接,不需要隧道</td></tr>
+<tr><td class="id">Q8</td><td>新赛季玩什么 BD</td><td>开服后再定也可以</td></tr>
+<tr><td class="id">Q9</td><td>能否接受用 GitHub 私有仓库做中转?有没有现成的 GitHub 账号?</td><td>决定 <span class="id">D8</span> 能否成立</td></tr>
+<tr class="done"><td class="id">Q10</td><td>NAS 跑的是什么系统,有没有 Docker?</td><td>已从阿管项目查到:极空间 NAS,有 Docker 和 compose,主机定时任务可用,SSH 免密(信息截至 6 月,P0 时复核)</td></tr>
+<tr><td class="id">Q11</td><td>过滤器长期落地方式选 F1 还是 F3b?</td><td>P0 先用 F3a;等 P0 确认 F3b 是否可行后再定</td></tr>
+</table></div>
+
+<h2>编号说明</h2>
+<p class="sub"><span class="id">D#</span> 决策 · <span class="id">G#</span> 设计原则 · <span class="id">S#</span> 凭据护栏 · <span class="id">F#</span> 过滤器落地方式 · <span class="id">R#</span> 需求 · <span class="id">RK#</span> 风险 · <span class="id">P#</span> 分期 · <span class="id">Q#</span> 问题。编号不复用,作废的标灰。</p>
+
+<h2>来源</h2>
+<ul class="src">
+<li><a href="https://openai.com/index/introducing-dots/">OpenAI · Introducing Dots</a> · <a href="https://help.openai.com/articles/20001530">Getting started with your dot</a> · <a href="https://help.openai.com/articles/20001529">Dots 隐私与安全 FAQ</a></li>
+<li><a href="https://smartscope.blog/en/blog/openai-dots-vm-specs-sudo-access-grok-bot-2026/">SmartScope · Dots 云电脑规格(社区实测)</a> · <a href="https://www.eesel.ai/blog/openai-dots-review">eesel · Dots 评测</a></li>
+<li><a href="https://www.pathofexile.com/developer/docs/authorization">GGG 开发者文档 · 授权</a> · <a href="https://www.pathofexile.com/developer/docs/reference">接口参考</a> · <a href="https://www.pathofexile.com/developer/docs">第三方政策</a></li>
+<li><a href="https://www.pathofexile.com/legal/terms-of-use-and-privacy-policy">服务条款</a> · <a href="https://webcdn.pathofexile.com/forum/view-thread/3328601">不要分享 POESESSID</a></li>
+<li><a href="https://github.com/Maselkov/poe-waytrade/pull/69">poe-waytrade #69(后被撤回,注明锁号)</a> · <a href="https://github.com/coreydeli/path-of-upgrading/issues/330">path-of-upgrading #330</a></li>
+<li><a href="https://github.com/exilemoulei/pob4agents">pob4agents</a> · <a href="https://github.com/exilemoulei/pob4agents/pull/172">#172 pob2 trade recommend</a></li>
+<li><a href="https://www.filterblade.xyz/FAQ">FilterBlade FAQ(排行榜关注的过滤器在重启游戏时自动更新)</a> · <a href="https://x.com/NeverSinkDev/status/1911406046297366580">NeverSink:PoE2 经济版每 4 小时更新</a> · <a href="https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2">NeverSink PoE2 过滤器</a></li>
+<li><a href="https://poe2filter.com/">poe2filter.com(自有 OAuth 同步,无公开 API)</a> · <a href="https://www.poestash.com/">PoeStash(本次 429,未核实)</a></li>
+<li><a href="https://pathofexile.gg/path-of-exile-2-patch-1-0-0-guide-summary">PoE2 1.0.0 总结</a> · <a href="https://www.poe2wiki.net/wiki/Asynchronous_trading">poe2wiki · 异步交易</a></li>
+<li><a href="https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork">Claude Cowork 定时任务</a> · <a href="https://zapier.com/blog/claude-duet/">Claude Duet 介绍</a></li>
+<li><a href="https://poedb.tw/cn/Third_Party_Tools">poedb · 第三方工具</a></li>
+</ul>
+
+</main>
+</body>
+</html>

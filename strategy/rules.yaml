@@ -1,0 +1,23 @@
+# poe2radar 策略文件:由 Dots 维护,每条规则都要写依据(note)。
+# 分级:T1 强高亮 / T2 次级 / T3 提示。G4:隐藏规则必须 confidence=high 且 approved=true。
+# 改完后由生成器校验并生成 filters/poe2radar.filter;校验不过不会发布。
+version: 1
+rules:
+  - id: p0-verify-rare-boots
+    tier: T2
+    confidence: high
+    action: highlight
+    match: {rarity: [Rare], class: [Boots]}
+    note: P0 闭环验证用。开荒期常见掉落,用来确认紫色样式在游戏里生效。验证后删除或改成真实规则。
+  - id: p0-verify-rare-jewellery
+    tier: T3
+    confidence: high
+    action: highlight
+    match: {rarity: [Rare], class: [Rings, Amulets]}
+    note: P0 闭环验证用。
+  - id: p0-example-endgame-bow
+    tier: T1
+    confidence: low
+    action: highlight
+    match: {rarity: [Rare], base_type: [Gemini Bow], item_level_min: 79}
+    note: 示例。高物品等级的顶级弓基底。置信度低,所以只能高亮、不能隐藏(G4)。

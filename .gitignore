@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+state/
+vendor/
+.claude/settings.local.json
+.DS_Store
+# 任何凭据文件绝不进库
+*.secret
+*.cookie
+.env

@@ -19,8 +19,8 @@ NAS 在本项目里只做一件事:**保管官网会话凭据(POESESSID),用它�
 | 脚本 | 在哪运行 | 作用 |
 |---|---|---|
 | `set_poesessid.sh` | NAS,**由用户本人**用 `sudo` 运行 | 隐藏输入录入凭据(S2),写入 `secret/poesessid`,同时清除失效锁 |
-| `run.sh` | NAS,sudo | 一次性 `python:3.12-slim` 容器,运行 `poe2radar` 的交易任务和探针。凭据只读挂载,代理变量清空、直连 |
-| `run_pob2.sh [--auth] '<命令>'` | NAS,sudo | 一次性 `poe2radar/pob2-runtime:1` 容器,运行 pob2。不带 `--auth` 是访客模式;带 `--auth` 时在容器内把凭据读进 pob2 进程的环境变量(pob2 读取后自己清除),不写进 Docker 配置 |
+| `run.sh [--anon] <命令>` | NAS,sudo | 一次性 `python:3.12-slim` 容器,运行 `poe2radar` 的交易任务和探针,代理变量清空、直连。默认是 `poe-trade` 容器,凭据只读挂载;`--anon` 起 `poe-trade-anon` 容器,**不挂凭据**(P1 起日常抽样都用它) |
+| `run_pob2.sh '<命令>'` | NAS,sudo | 一次性 `poe2radar/pob2-runtime:1` 容器,运行 pob2,只有访客模式。`--auth` 已于 12-11 停用(S1 补漏:第三方代码不持有凭据) |
 | `pob2.Dockerfile` | NAS 构建一次 | 运行时镜像:ubuntu 24.04 + `libatomic1`。pob2 本体以只读方式挂载,不打进镜像 |
 | `fetch_pob2.sh <版本>` | NAS,登录用户 | 下载 pob4agents 发布包。先做 openssl 自检,再验 Ed25519 签名和 SHA256,全部通过才解压;宿主上不执行它 |
 | `fetch_pob2.sh selftest <版本>` | NAS | 签名反向测试:真签名必须通过,篡改副本必须被拒绝 |
@@ -50,8 +50,9 @@ ssh nas-remote "sudo bash $P/app/nas/check_isolation.sh"
 ssh nas-remote "sudo bash $P/app/nas/run.sh python -m poe2radar.probes.session_probe --league Standard"
 # pob2 访客模式。pob2 有 daemon,多条命令要放在同一个容器里顺序执行
 ssh nas-remote "sudo bash $P/app/nas/run_pob2.sh 'pob2 bootstrap; pob2 load <build 链接>; pob2 summary'"
-# pob2 登录态升级推荐(权重搜索)
-ssh nas-remote "sudo bash $P/app/nas/run_pob2.sh --auth 'pob2 load <build 链接>; pob2 trade recommend --slot Boots --league Standard --ehp-weight 0.5 --fetch 20 --limit 5'"
+# 匿名任务(不挂凭据),例如拉 trade2 元数据
+ssh nas-remote "sudo bash $P/app/nas/run.sh --anon python -m poe2radar.refdata --out /state/ref --lock /state/anon.lock"
+# pob2 登录态权重搜索已停用;接法见 P3 计划(pob4agents 只生成查询,由 poe-trade 白名单客户端执行)
 ```
 
 ## 凭据:录入、失效与泄露

@@ -103,3 +103,50 @@ def test_429_raises_without_retry(tmp_path):
     with pytest.raises(RateLimitHit):
         c.search("Standard", {"query": {}})
     assert len(t.calls) == 1
+
+
+from poe2radar.trade import client_from_env
+
+
+def make_anon(tmp_path, transport):
+    return TradeClient(None, tmp_path / "anon.lock", transport=transport, sleep=lambda s: None)
+
+
+def test_anonymous_client_sends_no_cookie(tmp_path):
+    t = FakeTransport(200, body=b'{"id":"q","result":[]}')
+    c = make_anon(tmp_path, t)
+    c.search("Standard", {"query": {}})
+    _, _, headers = t.calls[0]
+    assert "Cookie" not in headers
+    assert headers["User-Agent"].startswith("poe2radar/")
+    assert repr(c) == "TradeClient(anonymous)"
+
+
+def test_anonymous_client_stops_and_locks_on_403(tmp_path):
+    t = FakeTransport(403)
+    c = make_anon(tmp_path, t)
+    with pytest.raises(SessionInvalid):
+        c.search("Standard", {"query": {}})
+    assert (tmp_path / "anon.lock").exists()
+    with pytest.raises(SessionInvalid):
+        c.search("Standard", {"query": {}})
+    assert len(t.calls) == 1
+
+
+def test_data_endpoint_goes_through_whitelist(tmp_path):
+    t = FakeTransport(200, body=b'{"result":[]}')
+    c = make_anon(tmp_path, t)
+    assert c.data("stats") == {"result": []}
+    method, url, _ = t.calls[0]
+    assert method == "GET" and url.endswith("/api/trade2/data/stats")
+    with pytest.raises(EndpointNotAllowed):
+        c.data("../whisper")
+
+
+def test_client_from_env(tmp_path):
+    anon = client_from_env(str(tmp_path), env={"POE2RADAR_ANON": "1"})
+    assert repr(anon) == "TradeClient(anonymous)"
+    assert anon._lock_file == tmp_path / "anon.lock"
+    auth = client_from_env(str(tmp_path), env={})
+    assert repr(auth) == "TradeClient(secret=<hidden>)"
+    assert auth._lock_file == tmp_path / "session.lock"

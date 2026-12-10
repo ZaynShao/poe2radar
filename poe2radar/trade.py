@@ -5,8 +5,12 @@ S3 只允许 trade2 的只读接口(search / fetch / data),其余一律拒绝;�
 S4 读限速响应头,用到一半就等满整个窗口;处于受限状态直接报错,不硬冲。
 S5 401/403 立即写锁文件并停止;锁在时不再发请求,等用户重新录入凭据(录入脚本会清锁)。
 S6 User-Agent 如实标明工具名,不冒充浏览器。
+
+匿名模式:secret_file=None 时不带任何 Cookie,其余护栏(S3/S4/S5/S6)照旧。NAS 上匿名任务用
+`nas/run.sh --anon` 起一个不挂凭据文件的容器(方案重评对 D9 的修订),物理上拿不到凭据。
 """
 import json
+import os
 import re
 import time
 import urllib.error
@@ -16,6 +20,7 @@ from pathlib import Path
 
 BASE = "https://www.pathofexile.com"
 UA = "poe2radar/0.1 (personal research tool)"
+SECRET_PATH = "/run/secrets/poesessid"
 
 ALLOWED = (
     ("POST", re.compile(r"^/api/trade2/search/poe2/[A-Za-z0-9%._-]+$")),
@@ -78,7 +83,7 @@ def _urllib_transport(method, url, headers, body):
 
 class TradeClient:
     def __init__(self, secret_file, lock_file, transport=None, sleep=time.sleep):
-        self._secret_file = Path(secret_file)
+        self._secret_file = Path(secret_file) if secret_file else None
         self._lock_file = Path(lock_file)
         self._transport = transport or _urllib_transport
         self._sleep = sleep
@@ -86,7 +91,7 @@ class TradeClient:
         self.last_rate = {}  # 最近一次响应的限速头(只含 x-rate-limit-*,不含任何凭据)
 
     def __repr__(self):
-        return "TradeClient(secret=<hidden>)"
+        return "TradeClient(anonymous)" if self._secret_file is None else "TradeClient(secret=<hidden>)"
 
     def _request(self, method, path, body=None):
         if self._lock_file.exists():
@@ -94,11 +99,9 @@ class TradeClient:
         check_endpoint(method, path)
         if self._wait:
             self._sleep(self._wait)
-        headers = {
-            "User-Agent": UA,
-            "Accept": "application/json",
-            "Cookie": "POESESSID=" + self._secret_file.read_text().strip(),
-        }
+        headers = {"User-Agent": UA, "Accept": "application/json"}
+        if self._secret_file is not None:
+            headers["Cookie"] = "POESESSID=" + self._secret_file.read_text().strip()
         data = None
         if body is not None:
             headers["Content-Type"] = "application/json"
@@ -123,3 +126,13 @@ class TradeClient:
 
     def fetch(self, ids, query_id: str) -> dict:
         return self._request("GET", f"/api/trade2/fetch/{','.join(ids)}?query={query_id}&realm=poe2")
+
+    def data(self, name: str) -> dict:
+        return self._request("GET", "/api/trade2/data/" + name)
+
+
+def client_from_env(state_dir: str = "/state", env=None) -> "TradeClient":
+    env = os.environ if env is None else env
+    if env.get("POE2RADAR_ANON") == "1":
+        return TradeClient(None, Path(state_dir) / "anon.lock")
+    return TradeClient(SECRET_PATH, Path(state_dir) / "session.lock")

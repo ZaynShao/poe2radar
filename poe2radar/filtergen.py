@@ -5,7 +5,7 @@
 
 用法:
   python -m poe2radar.filtergen --strategy strategy/rules.yaml \
-      --base vendor/neversink/semi-strict.filter --items vendor/trade2_items.json \
+      --base vendor/neversink/semi-strict.filter --items data/ref/items.json \
       --out filters/poe2radar.filter
 """
 import argparse
@@ -145,7 +145,7 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--strategy", default="strategy/rules.yaml")
     ap.add_argument("--base", default="vendor/neversink/semi-strict.filter")
-    ap.add_argument("--items", default="vendor/trade2_items.json")
+    ap.add_argument("--items", default="data/ref/items.json")
     ap.add_argument("--out", default="filters/poe2radar.filter")
     a = ap.parse_args(argv)
 

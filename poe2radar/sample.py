@@ -95,15 +95,18 @@ def order_by_staleness(templates: List[Dict], league_dir: Path) -> List[Dict]:
 def run(league: str, templates: List[Dict], client, rates: Dict[str, float], div_ex: float,
         out_dir: Path, ts: Optional[str] = None) -> Dict:
     ts = ts or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    results, stopped = [], None
+    results, stopped, errors = [], None, []
     for t in order_by_staleness(templates, Path(out_dir) / slug(league)):
         if t.get("status") == "retired":
             continue
         for step in expand_steps(t):
             try:
                 results.append(sample_step(client, league, t, step, rates, div_ex, ts))
-            except (RateLimitHit, SessionInvalid, TradeError) as e:
+            except (RateLimitHit, SessionInvalid) as e:
                 stopped = f"{type(e).__name__}: {e}"
+                break
+            except TradeError as e:          # 查询本身有问题(如开服后 stat id 变了):跳过这个模板,继续下一个
+                errors.append({"template": t["id"], "step": step["key"], "error": str(e)[:300]})
                 break
         if stopped:
             break
@@ -111,10 +114,10 @@ def run(league: str, templates: List[Dict], client, rates: Dict[str, float], div
     league_dir.mkdir(parents=True, exist_ok=True)
     day_file = league_dir / f"{ts[:10]}.json"
     day = json.loads(day_file.read_text(encoding="utf-8")) if day_file.exists() else {"league": league, "rounds": []}
-    day["rounds"].append({"ts": ts, "div_ex": div_ex, "stopped": stopped, "results": results})
+    day["rounds"].append({"ts": ts, "div_ex": div_ex, "stopped": stopped, "errors": errors, "results": results})
     day_file.write_text(json.dumps(day, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     _write_latest(league_dir, league, templates, div_ex, ts)
-    return {"results": len(results), "stopped": stopped, "day_file": str(day_file)}
+    return {"results": len(results), "stopped": stopped, "errors": errors, "day_file": str(day_file)}
 
 
 def pick_trade_league(leagues_doc: Dict) -> str:
@@ -163,7 +166,10 @@ def main(argv=None) -> int:
     t0 = time.time()
     s = run(league, templates, client, rates, anc["div_ex"], Path(a.out))
     print(f"{league}:{s['results']} 步完成,用时 {time.time() - t0:.0f} 秒;1 Div = {anc['div_ex']:.0f} Ex"
-          f"({anc['source']});{'中途停止:' + s['stopped'] if s['stopped'] else '无限速'} → {s['day_file']}")
+          f"({anc['source']});{'中途停止:' + s['stopped'] if s['stopped'] else '无限速'};"
+          f"查询出错跳过 {len(s['errors'])} 个模板 → {s['day_file']}")
+    for e in s["errors"]:
+        print(f"  跳过 {e['template']}({e['step']}):{e['error']}")
     return 0 if not s["stopped"] else 2
 
 

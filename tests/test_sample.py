@@ -113,3 +113,19 @@ def test_stale_templates_go_first(tmp_path):
     run("Standard", [T, t2], c, RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T08:00:00Z")
     day = json.loads((tmp_path / "standard" / "2026-12-11.json").read_text())
     assert day["rounds"][-1]["results"][0]["template"] == "ring-x"   # 从没抽过的先抽
+
+
+def test_query_error_skips_template_and_continues(tmp_path):
+    from poe2radar.trade import TradeError
+
+    class BadFirst(FakeClient):
+        def search(self, league, query):
+            if query["query"]["stats"][0]["filters"][0]["id"] == "explicit.gone":
+                self.calls.append(("search", league))
+                raise TradeError("HTTP 400: Unknown stat")
+            return super().search(league, query)
+
+    bad = dict(T, id="bad-one", require=[{"stat": "explicit.gone", "min": 1}], ladder={})
+    s = run("Standard", [bad, T], BadFirst(n=16), RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T02:00:00Z")
+    assert s["stopped"] is None and s["errors"][0]["template"] == "bad-one"
+    assert s["results"] == 2                                # T 的 2 步照常抽到

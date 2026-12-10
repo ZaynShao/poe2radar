@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 from typing import Dict
 
-from poe2radar.trade import TradeClient
+from poe2radar.trade import TradeClient, direct_transport
 
 NAMES = ("items", "stats", "filters", "leagues", "static")
 
@@ -34,7 +34,8 @@ def main(argv=None) -> int:
     ap.add_argument("--lock", default="state/anon.lock")
     a = ap.parse_args(argv)
     Path(a.lock).parent.mkdir(parents=True, exist_ok=True)
-    counts = save_all(TradeClient(None, Path(a.lock)), Path(a.out))
+    counts = save_all(TradeClient(None, Path(a.lock), transport=direct_transport,
+                                  rate_state_file="state/rate_state.json", min_interval=10.0), Path(a.out))
     print("已写入 " + a.out + ":" + ",".join(f"{k} {v}" for k, v in counts.items()))
     return 0
 

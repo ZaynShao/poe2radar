@@ -191,3 +191,20 @@ def test_429_is_remembered_and_next_client_does_not_hit_server(tmp_path):
     with pytest.raises(RateLimitHit):
         c2.search("Standard", {"query": {}})
     assert len(t.calls) == 1                                     # 受限期内不再请求
+
+
+def test_min_interval_spaces_requests(tmp_path):
+    t = FakeTransport(200, body=b'{"id":"q","result":[]}')
+    clock = [1000.0]
+    slept = []
+
+    def fake_sleep(s):
+        slept.append(s)
+        clock[0] += s
+
+    c = TradeClient(None, tmp_path / "anon.lock", transport=t, sleep=fake_sleep, min_interval=4.0,
+                    clock=lambda: clock[0])
+    c.search("Standard", {"query": {}})
+    clock[0] += 1.0
+    c.search("Standard", {"query": {}})
+    assert slept == [pytest.approx(3.0)]

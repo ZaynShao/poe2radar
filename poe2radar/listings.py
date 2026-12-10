@@ -95,7 +95,7 @@ def main(argv=None) -> int:
     ninja_file = Path("data/prices") / slug(league) / "latest.json"
     rates = rates_from_ninja(json.loads(ninja_file.read_text(encoding="utf-8")) if ninja_file.exists() else None,
                              anc["div_ex"])
-    client = TradeClient(None, Path(a.lock), transport=direct_transport, rate_state_file="state/rate_state.json")
+    client = TradeClient(None, Path(a.lock), transport=direct_transport, rate_state_file="state/rate_state.json", min_interval=4.0)
     s = track(client, league, account, rates, Path(a.out))
     print(f"{league}:你的挂单 {s['items']} 件;与上次相比消失 {len(s['gone'])} 件")
     return 0

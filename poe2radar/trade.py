@@ -114,7 +114,8 @@ def direct_transport(method, url, headers, body):
 
 
 class TradeClient:
-    def __init__(self, secret_file, lock_file, transport=None, sleep=time.sleep, rate_state_file=None):
+    def __init__(self, secret_file, lock_file, transport=None, sleep=time.sleep, rate_state_file=None,
+                 min_interval=0.0, clock=time.time):
         self._secret_file = Path(secret_file) if secret_file else None
         self._lock_file = Path(lock_file)
         self._transport = transport or _urllib_transport
@@ -123,6 +124,9 @@ class TradeClient:
         self.last_rate = {}  # 最近一次响应的限速头(只含 x-rate-limit-*,不含任何凭据)
         self._rate_file = Path(rate_state_file) if rate_state_file else None
         self._carry_checked = False
+        self._min_interval = min_interval   # 两次请求的最小间隔(秒);家宽 IP 与用户手动搜索共用额度,避免短窗口扎堆
+        self._clock = clock
+        self._last_sent = None
 
     def __repr__(self):
         return "TradeClient(anonymous)" if self._secret_file is None else "TradeClient(secret=<hidden>)"
@@ -136,6 +140,11 @@ class TradeClient:
             self._carry_over()
         if self._wait:
             self._sleep(self._wait)
+        if self._min_interval and self._last_sent is not None:
+            gap = self._min_interval - (self._clock() - self._last_sent)
+            if gap > 0:
+                self._sleep(gap)
+        self._last_sent = self._clock()
         headers = {"User-Agent": UA, "Accept": "application/json"}
         if self._secret_file is not None:
             headers["Cookie"] = "POESESSID=" + self._secret_file.read_text().strip()

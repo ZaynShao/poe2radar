@@ -12,7 +12,12 @@ git pull --rebase --autostash -q || echo "git pull 失败,继续用本地数据"
 "$PY" -m poe2radar.sample --league auto || echo "抽样中途停止(见上方原因)"
 "$PY" -m poe2radar.listings --league auto || echo "挂单追踪失败"
 "$PY" -m poe2radar.digest --league auto || echo "摘要生成失败"
-git add data/templates data/listings reports/digest
+# Dots 想刷新用户的 build 时,在 main 上提交 requests/build_refresh(内容可为空或写角色名);这里执行后删除请求
+if [ -f requests/build_refresh ]; then
+  CHAR_REQ="$(tr -d '\n' < requests/build_refresh)"
+  if bash mac/pob2/refresh_build.sh ${CHAR_REQ:+"$CHAR_REQ"}; then git rm -q requests/build_refresh; fi
+fi
+git add data/templates data/listings reports/digest data/builds requests 2>/dev/null
 if git diff --cached --quiet; then
   echo "没有新数据"
 else

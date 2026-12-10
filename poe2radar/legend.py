@@ -6,7 +6,6 @@ import argparse
 import html
 import re
 import sys
-from datetime import datetime, timezone
 from pathlib import Path
 from typing import Dict, List
 
@@ -87,7 +86,7 @@ th{{background:#1b1b1b;text-align:left;font-weight:600}}
 ul{{font-size:13px;color:#bbb;line-height:1.7}}
 </style></head><body>
 <h1>poe2radar 过滤器图例</h1>
-<div class="meta">生成于 {generated}(UTC)。样式 = 类别主色 × 价位档。参考“黑武僧过滤器”的“档位 × 类别”思路,配色为本项目自定。</div>
+<div class="meta">价格数据:{generated}。样式 = 类别主色 × 价位档。参考“黑武僧过滤器”的“档位 × 类别”思路,配色为本项目自定。</div>
 <table><tr><th>类别</th>{head}</tr>{''.join(rows)}</table>
 <ul>
 <li>通货、碎片、镶嵌物、宝石:按 poe.ninja 当前估价定档;暗金:按同底子里最贵的那件定档(挂单少于 5 条的不算),所以“亮了不一定是贵的那件”。</li>
@@ -105,7 +104,8 @@ def main(argv=None) -> int:
     text = Path(a.filter).read_text(encoding="utf-8")
     out = Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(render(text, datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")), encoding="utf-8")
+    m = re.search(r"^# prices: (.+)$", text, re.M)
+    out.write_text(render(text, m.group(1) if m else "无"), encoding="utf-8")   # 同样的输入 → 同样的字节,避免工作流互相冲突
     print(f"已写入 {out}")
     return 0
 

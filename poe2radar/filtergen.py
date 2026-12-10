@@ -173,11 +173,12 @@ def render_rule(r: Dict) -> str:
     return "\n".join(lines) + "\n"
 
 
-def build_filter(rules: List[Dict], base_text: str, strategy_version: str) -> str:
+def build_filter(rules: List[Dict], base_text: str, strategy_version: str, prices_note: str = "") -> str:
     header = [
         "#" + "=" * 78,
         "# poe2radar 规则层(自动生成,勿手改;改 strategy/ 下的 YAML)",
         f"# strategy-version: {strategy_version}  rules: {len(rules)}",
+        f"# prices: {prices_note or '无'}",
         "# 样式 = 类别主色 × 价位档(S/A/B/C,T1/T2/T3 同 S/A/B);图例 reports/filter-legend.html;其余样式来自下方 NeverSink",
         "#" + "=" * 78,
         "",
@@ -218,10 +219,11 @@ def main(argv=None) -> int:
         for e in errs:
             print("  - " + e, file=sys.stderr)
         return 1
-    price_rules, skipped = [], []
+    price_rules, skipped, prices_note = [], [], ""
     prices_file = _pick_prices(a.prices)
     if prices_file:
         snapshot = json.loads(Path(prices_file).read_text(encoding="utf-8"))
+        prices_note = f"{snapshot.get('league', '?')} @ {snapshot.get('fetched_at', '?')}(poe.ninja)"
         price_rules, skipped = build_price_rules(snapshot, known.base_types)
         perrs = validate(price_rules, known)
         if perrs:
@@ -230,7 +232,7 @@ def main(argv=None) -> int:
                 print("  - " + e, file=sys.stderr)
             price_rules = []
     version = hashlib.sha256(strategy_raw + json.dumps(price_rules, sort_keys=True).encode()).hexdigest()[:12]
-    out = build_filter(rules + price_rules, base_text, strategy_version=version)
+    out = build_filter(rules + price_rules, base_text, strategy_version=version, prices_note=prices_note)
     Path(a.out).parent.mkdir(parents=True, exist_ok=True)
     Path(a.out).write_text(out, encoding="utf-8")
     print(f"已生成 {a.out}:{len(rules)} 条策略规则 + {len(price_rules)} 条价位档规则"

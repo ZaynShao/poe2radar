@@ -25,6 +25,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main            # 从最新 main 开始(手动触发时默认停在触发那一刻的提交)
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

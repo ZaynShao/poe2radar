@@ -76,7 +76,7 @@ def track(client, league: str, account: str, rates: Dict[str, float], out_dir: P
 def main(argv=None) -> int:
     from poe2radar.anchor import anchor_for
     from poe2radar.sample import pick_trade_league, rates_from_ninja
-    from poe2radar.trade import TradeClient, direct_transport
+    from poe2radar.trade import RateLimitHit, TradeClient, direct_transport
 
     ap = argparse.ArgumentParser()
     ap.add_argument("--league", default="auto")
@@ -95,8 +95,12 @@ def main(argv=None) -> int:
     ninja_file = Path("data/prices") / slug(league) / "latest.json"
     rates = rates_from_ninja(json.loads(ninja_file.read_text(encoding="utf-8")) if ninja_file.exists() else None,
                              anc["div_ex"])
-    client = TradeClient(None, Path(a.lock), transport=direct_transport, rate_state_file="state/rate_state.json", min_interval=4.0)
-    s = track(client, league, account, rates, Path(a.out))
+    client = TradeClient(None, Path(a.lock), transport=direct_transport, rate_state_file="state/rate_state.json", min_interval=10.0)
+    try:
+        s = track(client, league, account, rates, Path(a.out))
+    except RateLimitHit as e:
+        print(f"挂单追踪跳过(受限):{e}")
+        return 0
     print(f"{league}:你的挂单 {s['items']} 件;与上次相比消失 {len(s['gone'])} 件")
     return 0
 

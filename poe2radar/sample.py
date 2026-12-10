@@ -83,11 +83,20 @@ def _write_latest(league_dir: Path, league: str, templates: List[Dict], div_ex: 
     return out
 
 
+def order_by_staleness(templates: List[Dict], league_dir: Path) -> List[Dict]:
+    """最久没抽到的模板排前面(从没抽过的最先),这样某一轮被限速截断时,下一轮从被落下的模板接着抽。"""
+    last = {}
+    for rd in _history(league_dir) if league_dir.exists() else []:
+        for r in rd["results"]:
+            last[r["template"]] = max(last.get(r["template"], ""), r["ts"])
+    return sorted(templates, key=lambda t: last.get(t["id"], ""))
+
+
 def run(league: str, templates: List[Dict], client, rates: Dict[str, float], div_ex: float,
         out_dir: Path, ts: Optional[str] = None) -> Dict:
     ts = ts or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     results, stopped = [], None
-    for t in templates:
+    for t in order_by_staleness(templates, Path(out_dir) / slug(league)):
         if t.get("status") == "retired":
             continue
         for step in expand_steps(t):
@@ -150,7 +159,7 @@ def main(argv=None) -> int:
     snapshot = json.loads(ninja_file.read_text(encoding="utf-8")) if ninja_file.exists() else None
     rates = rates_from_ninja(snapshot, anc["div_ex"])
     Path(a.lock).parent.mkdir(parents=True, exist_ok=True)
-    client = TradeClient(None, Path(a.lock), transport=direct_transport, rate_state_file="state/rate_state.json", min_interval=4.0)
+    client = TradeClient(None, Path(a.lock), transport=direct_transport, rate_state_file="state/rate_state.json", min_interval=10.0)
     t0 = time.time()
     s = run(league, templates, client, rates, anc["div_ex"], Path(a.out))
     print(f"{league}:{s['results']} 步完成,用时 {time.time() - t0:.0f} 秒;1 Div = {anc['div_ex']:.0f} Ex"

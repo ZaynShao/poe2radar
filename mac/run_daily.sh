@@ -17,7 +17,7 @@ if [ -f requests/build_refresh ]; then
   CHAR_REQ="$(tr -d '\n' < requests/build_refresh)"
   if bash mac/pob2/refresh_build.sh ${CHAR_REQ:+"$CHAR_REQ"}; then git rm -q requests/build_refresh; fi
 fi
-git add data/templates data/listings reports/digest data/builds requests 2>/dev/null
+for path in data/templates data/listings reports/digest data/builds requests; do [ -e "$path" ] && git add -A -- "$path"; done
 if git diff --cached --quiet; then
   echo "没有新数据"
 else

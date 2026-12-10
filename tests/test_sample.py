@@ -104,3 +104,12 @@ def test_pick_trade_league_and_rates():
     assert r["divine"] == 1 and r["chaos"] == 0.2 and "x" not in r
     assert r["exalted"] == 1 / 1000                          # Divine 锚优先
     assert rates_from_ninja(None, div_ex=50) == {"divine": 1.0, "exalted": 1 / 50}
+
+
+def test_stale_templates_go_first(tmp_path):
+    t2 = dict(T, id="ring-x")
+    run("Standard", [T], FakeClient(n=16), RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T02:00:00Z")
+    c = FakeClient(n=16, fail_after=1)                     # 只够抽 1 步
+    run("Standard", [T, t2], c, RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T08:00:00Z")
+    day = json.loads((tmp_path / "standard" / "2026-12-11.json").read_text())
+    assert day["rounds"][-1]["results"][0]["template"] == "ring-x"   # 从没抽过的先抽

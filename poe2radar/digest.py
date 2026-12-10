@@ -42,6 +42,13 @@ def _num(x, nd=3):
     return "-" if x is None else f"{x:.{nd}g}"
 
 
+def _money(x_div, div_ex):
+    """Divine 值转成好读的写法:≥1 Div 写 Divine,否则写 Exalted。"""
+    if x_div is None:
+        return "-"
+    return f"{x_div:.3g} Div" if x_div >= 1 else f"{x_div * div_ex:.3g} Ex"
+
+
 def render_digest(date: str, latest: Dict, anchor: Dict, listings: Optional[Dict], stats: Dict[str, str]) -> str:
     league = latest.get("league", "?")
     out = [f"# poe2radar 每日摘要 · {date} · {league}", "",
@@ -69,13 +76,13 @@ def render_digest(date: str, latest: Dict, anchor: Dict, listings: Optional[Dict
         out.append("| (暂无通过市场闸的模板) | | | | | | |")
     out.append("")
 
-    out += ["## 试运行中", "", "| 模板 | 还差什么 | 最近一轮基础条件:可信度 / 去重样本 / 地板价(Div) |", "|---|---|---|"]
+    out += ["## 试运行中", "", "| 模板 | 还差什么 | 最近一轮基础条件:可信度 / 去重样本 / 一口价地板 |", "|---|---|---|"]
     for tid, t in sorted(latest.get("templates", {}).items()):
         if t.get("gate") == "active":
             continue
         b = t["steps"].get("base") or {}
         out.append(f"| {tid} | {t.get('gate_reason', '')} | {b.get('confidence', '-')} / {b.get('n_dedup', '-')} / "
-                   f"{_num(b.get('ask1'))} |")
+                   f"{_money(b.get('ask1'), latest.get('div_ex') or anchor['div_ex'])} |")
     out.append("")
 
     out += ["## 你的挂单", ""]

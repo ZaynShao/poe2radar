@@ -158,7 +158,7 @@ templates:
     exclude_corrupted: true
     require:
       - {stat: explicit.stat_1509134228, min: 60}
-      - {stat: explicit.stat_681332047, min: 8}
+      - {stat: explicit.stat_210067635, min: 8}
     ladder: {}
     evidence:
       - source: "研究报告 Q-A 表 · 开荒 · 可用物理武器（https://github.com/ZaynShao/poe2radar/blob/main/docs/research/2026-12-10-%E9%98%B6%E6%AE%B5%E6%80%A7%E4%BB%B7%E5%80%BC%E4%B8%8E%E7%9C%9F%E5%AE%9E%E6%88%90%E4%BA%A4-%E7%A0%94%E7%A9%B6.html）"
@@ -173,7 +173,7 @@ templates:
     exclude_corrupted: true
     require:
       - {stat: explicit.stat_1509134228, min: 60}
-      - {stat: explicit.stat_681332047, min: 8}
+      - {stat: explicit.stat_210067635, min: 8}
     ladder: {}
     evidence:
       - source: "研究报告 Q-A 表 · 开荒 · 可用物理武器（https://github.com/ZaynShao/poe2radar/blob/main/docs/research/2026-12-10-%E9%98%B6%E6%AE%B5%E6%80%A7%E4%BB%B7%E5%80%BC%E4%B8%8E%E7%9C%9F%E5%AE%9E%E6%88%90%E4%BA%A4-%E7%A0%94%E7%A9%B6.html）"
@@ -188,7 +188,7 @@ templates:
     exclude_corrupted: true
     require:
       - {stat: explicit.stat_1509134228, min: 75}
-      - {stat: explicit.stat_681332047, min: 8}
+      - {stat: explicit.stat_210067635, min: 8}
     ladder: {}
     evidence:
       - source: "研究报告 Q-A 表 · 开荒 · 可用物理武器（https://github.com/ZaynShao/poe2radar/blob/main/docs/research/2026-12-10-%E9%98%B6%E6%AE%B5%E6%80%A7%E4%BB%B7%E5%80%BC%E4%B8%8E%E7%9C%9F%E5%AE%9E%E6%88%90%E4%BA%A4-%E7%A0%94%E7%A9%B6.html）"

@@ -1,0 +1,106 @@
+import json
+
+from poe2radar.sample import build_query, pick_trade_league, rates_from_ninja, run, sample_step
+from poe2radar.templates import expand_steps
+from poe2radar.trade import RateLimitHit
+
+T = {
+    "id": "boots-ms-res", "status": "trial", "category": "armour.boots", "rarity": "rare",
+    "exclude_corrupted": True, "ilvl_min": 82, "base_type": "Treerunner Shoes",
+    "require": [{"stat": "pseudo.pseudo_increased_movement_speed", "min": 25}],
+    "ladder": {"pseudo.pseudo_increased_movement_speed": [30]},
+    "evidence": [{"source": "s", "date": "2026-12-10", "claim": "c"}],
+}
+RATES = {"divine": 1.0, "exalted": 1 / 200}
+
+
+def test_build_query_structure():
+    q = build_query(T, expand_steps(T)[1])
+    assert q["sort"] == {"price": "asc"}
+    qq = q["query"]
+    assert qq["status"] == {"option": "securable"}
+    assert qq["type"] == "Treerunner Shoes"
+    assert qq["stats"] == [{"type": "and", "filters": [
+        {"id": "pseudo.pseudo_increased_movement_speed", "value": {"min": 30}}]}]
+    tf = qq["filters"]["type_filters"]["filters"]
+    assert tf == {"category": {"option": "armour.boots"}, "rarity": {"option": "rare"}, "ilvl": {"min": 82}}
+    assert qq["filters"]["misc_filters"] == {"filters": {"corrupted": {"option": "false"}}}
+
+
+def test_build_query_minimal_has_no_optional_parts():
+    t = {k: v for k, v in T.items() if k not in ("ilvl_min", "base_type", "exclude_corrupted")}
+    qq = build_query(t, expand_steps(t)[0], status="any")["query"]
+    assert "type" not in qq and "misc_filters" not in qq["filters"]
+    assert "ilvl" not in qq["filters"]["type_filters"]["filters"]
+    assert qq["status"] == {"option": "any"}
+
+
+class FakeClient:
+    def __init__(self, n=16, fail_after=None):
+        self.n, self.fail_after, self.calls = n, fail_after, []
+
+    def search(self, league, query):
+        self.calls.append(("search", league))
+        if self.fail_after is not None and len([c for c in self.calls if c[0] == "search"]) > self.fail_after:
+            raise RateLimitHit("测试:受限")
+        return {"id": f"Q{len(self.calls)}", "total": self.n, "result": [f"id{i}" for i in range(self.n)]}
+
+    def fetch(self, ids, query_id):
+        self.calls.append(("fetch", len(ids)))
+        return {"result": [{"id": i, "listing": {
+            "price": {"amount": 10 + int(i[2:]), "currency": "exalted"},
+            "account": {"name": f"a{i}"}, "indexed": "2026-12-10T00:00:00Z", "fee": 50}} for i in ids]}
+
+
+def test_sample_step_does_one_search_two_fetches():
+    c = FakeClient(n=25)
+    r = sample_step(c, "Standard", T, expand_steps(T)[0], RATES, div_ex=200, ts="2026-12-11T00:00:00Z")
+    assert [x[0] for x in c.calls] == ["search", "fetch", "fetch"]
+    assert [x[1] for x in c.calls if x[0] == "fetch"] == [10, 10]
+    assert r["template"] == "boots-ms-res" and r["step"] == "base" and r["total"] == 25
+    assert r["n_dedup"] == 20 and r["confidence"] in ("A", "B")
+    assert r["evidence_url"].endswith("/Standard/Q1")
+    assert r["fees"] == [50] * 20
+
+
+def test_run_writes_round_and_latest_and_stops_on_rate_limit(tmp_path):
+    c = FakeClient(n=16, fail_after=1)                     # 第 2 次 search 受限
+    s = run("Standard", [T], c, RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T02:00:00Z")
+    assert s["stopped"].startswith("RateLimitHit") and s["results"] == 1
+    day = json.loads((tmp_path / "standard" / "2026-12-11.json").read_text())
+    assert len(day["rounds"]) == 1 and day["rounds"][0]["stopped"].startswith("RateLimitHit")
+    latest = json.loads((tmp_path / "standard" / "latest.json").read_text())
+    t = latest["templates"]["boots-ms-res"]
+    assert t["gate"] == "trial" and "base" in t["steps"]
+    assert t["steps"]["base"]["verdict"]["verdict"] in ("值得", "不值得", "需人工")
+
+
+def test_gate_becomes_active_after_two_good_rounds(tmp_path):
+    for hour in ("02", "08"):
+        run("Standard", [T], FakeClient(n=16), RATES, div_ex=200, out_dir=tmp_path,
+            ts=f"2026-12-11T{hour}:00:00Z")
+    latest = json.loads((tmp_path / "standard" / "latest.json").read_text())
+    assert latest["templates"]["boots-ms-res"]["gate"] == "active"
+    day = json.loads((tmp_path / "standard" / "2026-12-11.json").read_text())
+    assert len(day["rounds"]) == 2
+
+
+def test_retired_templates_are_skipped(tmp_path):
+    c = FakeClient()
+    run("Standard", [dict(T, status="retired")], c, RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T02:00:00Z")
+    assert c.calls == []
+
+
+def test_pick_trade_league_and_rates():
+    leagues = {"result": [{"id": "Standard", "realm": "poe2"}, {"id": "Hardcore", "realm": "poe2"},
+                          {"id": "Conquerors of Wraeclast", "realm": "poe2"}]}
+    assert pick_trade_league(leagues) == "Conquerors of Wraeclast"
+    assert pick_trade_league({"result": leagues["result"][:2]}) == "Standard"
+    snap = {"rates": {"exalted": 1213}, "rows": [
+        {"category": "Currency", "id": "chaos", "divine": 0.2},
+        {"category": "Currency", "id": "divine", "divine": 1},
+        {"category": "Essences", "id": "x", "divine": 3}]}
+    r = rates_from_ninja(snap, div_ex=1000)
+    assert r["divine"] == 1 and r["chaos"] == 0.2 and "x" not in r
+    assert r["exalted"] == 1 / 1000                          # Divine 锚优先
+    assert rates_from_ninja(None, div_ex=50) == {"divine": 1.0, "exalted": 1 / 50}

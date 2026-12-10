@@ -72,13 +72,25 @@ def wait_seconds(headers: dict) -> int:
     return need
 
 
-def _urllib_transport(method, url, headers, body):
+def _open_with(opener, method, url, headers, body):
     req = urllib.request.Request(url, data=body, headers=headers, method=method)
     try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
+        with opener.open(req, timeout=30) as resp:
             return resp.status, dict(resp.headers), resp.read()
     except urllib.error.HTTPError as e:
         return e.code, dict(e.headers), e.read()
+
+
+def _urllib_transport(method, url, headers, body):
+    return _open_with(urllib.request.build_opener(), method, url, headers, body)
+
+
+_DIRECT_OPENER = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+
+
+def direct_transport(method, url, headers, body):
+    """不走任何代理,直连(Mac 上本机代理出口是日本,直连用家宽 IP)。"""
+    return _open_with(_DIRECT_OPENER, method, url, headers, body)
 
 
 class TradeClient:

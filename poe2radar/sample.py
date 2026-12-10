@@ -1,0 +1,162 @@
+"""模板抽样:模板的每一步 → trade2 一口价搜索(匿名)→ 汇总定价 → 写 data/templates/<联赛>/。
+
+每一步 1 次 search + 最多 2 次 fetch(前 20 条);限速由 TradeClient 按一半余量自动等待,
+受限(RateLimitHit)或被拒(SessionInvalid/TradeError)立即停止本轮,已得结果照常落盘。
+输出:
+  data/templates/<联赛 slug>/<日期>.json   当天每一轮的全部结果(rounds 列表,追加)
+  data/templates/<联赛 slug>/latest.json  每个模板每一步的最新汇总 + 值不值得 + 市场闸状态
+
+用法(Mac,匿名直连):python -m poe2radar.sample [--league auto] [--only boots-ms-res,...]
+"""
+import argparse
+import json
+import sys
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Dict, List, Optional
+
+from poe2radar.cxarchive import is_trade_league, slug
+from poe2radar.pricing import evidence_url, listing_to_row, summarize, verdict
+from poe2radar.templates import expand_steps, gate
+from poe2radar.trade import RateLimitHit, SessionInvalid, TradeClient, TradeError, direct_transport
+
+FETCH_TOP = 20
+MIN_LIST_DIV = 0.05      # 低于这个价不值得挂单(用户可改)
+
+
+def build_query(t: Dict, step: Dict, status: str = "securable") -> Dict:
+    type_filters = {"category": {"option": t["category"]}, "rarity": {"option": t["rarity"]}}
+    if t.get("ilvl_min"):
+        type_filters["ilvl"] = {"min": t["ilvl_min"]}
+    filters = {"type_filters": {"filters": type_filters}}
+    if t.get("exclude_corrupted"):
+        filters["misc_filters"] = {"filters": {"corrupted": {"option": "false"}}}
+    q = {
+        "status": {"option": status},
+        "stats": [{"type": "and", "filters": [{"id": f["stat"], "value": {"min": f["min"]}}
+                                              for f in step["filters"]]}],
+        "filters": filters,
+    }
+    if t.get("base_type"):
+        q["type"] = t["base_type"]
+    return {"query": q, "sort": {"price": "asc"}}
+
+
+def sample_step(client, league: str, t: Dict, step: Dict, rates: Dict[str, float],
+                div_ex: float, ts: str) -> Dict:
+    sr = client.search(league, build_query(t, step))
+    ids = (sr.get("result") or [])[:FETCH_TOP]
+    fetched = []
+    for i in range(0, len(ids), 10):
+        fetched += (client.fetch(ids[i:i + 10], sr["id"]).get("result") or [])
+    rows = [listing_to_row(r, rates) for r in fetched if r]
+    s = summarize(rows, min_unit_div=1 / div_ex, div_ex=div_ex)
+    return dict(s, template=t["id"], step=step["key"], filters=step["filters"], ts=ts,
+                query_id=sr["id"], total=sr.get("total"), evidence_url=evidence_url(league, sr["id"]),
+                fees=[r["fee"] for r in rows if r])
+
+
+def _history(league_dir: Path) -> List[Dict]:
+    rounds = []
+    for f in sorted(league_dir.glob("20*.json")):
+        rounds += json.loads(f.read_text(encoding="utf-8")).get("rounds", [])
+    rounds.sort(key=lambda r: r["ts"])
+    return rounds
+
+
+def _write_latest(league_dir: Path, league: str, templates: List[Dict], div_ex: float, ts: str) -> Dict:
+    rounds = _history(league_dir)
+    out = {"league": league, "updated": ts, "div_ex": div_ex, "min_list_div": MIN_LIST_DIV, "templates": {}}
+    for t in templates:
+        base_hist = [r for rd in rounds for r in rd["results"] if r["template"] == t["id"] and r["step"] == "base"]
+        state, reason = gate(t, base_hist)
+        steps = {}
+        for rd in rounds:                       # 新的覆盖旧的
+            for r in rd["results"]:
+                if r["template"] == t["id"]:
+                    steps[r["step"]] = dict(r, verdict=verdict(r, MIN_LIST_DIV))
+        out["templates"][t["id"]] = {"gate": state, "gate_reason": reason, "note": t.get("note", ""),
+                                     "steps": steps}
+    (league_dir / "latest.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
+                                            encoding="utf-8")
+    return out
+
+
+def run(league: str, templates: List[Dict], client, rates: Dict[str, float], div_ex: float,
+        out_dir: Path, ts: Optional[str] = None) -> Dict:
+    ts = ts or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    results, stopped = [], None
+    for t in templates:
+        if t.get("status") == "retired":
+            continue
+        for step in expand_steps(t):
+            try:
+                results.append(sample_step(client, league, t, step, rates, div_ex, ts))
+            except (RateLimitHit, SessionInvalid, TradeError) as e:
+                stopped = f"{type(e).__name__}: {e}"
+                break
+        if stopped:
+            break
+    league_dir = Path(out_dir) / slug(league)
+    league_dir.mkdir(parents=True, exist_ok=True)
+    day_file = league_dir / f"{ts[:10]}.json"
+    day = json.loads(day_file.read_text(encoding="utf-8")) if day_file.exists() else {"league": league, "rounds": []}
+    day["rounds"].append({"ts": ts, "div_ex": div_ex, "stopped": stopped, "results": results})
+    day_file.write_text(json.dumps(day, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    _write_latest(league_dir, league, templates, div_ex, ts)
+    return {"results": len(results), "stopped": stopped, "day_file": str(day_file)}
+
+
+def pick_trade_league(leagues_doc: Dict) -> str:
+    for lg in leagues_doc.get("result", []):
+        if lg.get("realm", "poe2") == "poe2" and is_trade_league(lg["id"]):
+            return lg["id"]
+    return "Standard"
+
+
+def rates_from_ninja(snapshot: Optional[Dict], div_ex: float) -> Dict[str, float]:
+    rates = {"divine": 1.0}
+    for r in (snapshot or {}).get("rows", []):
+        if r.get("category") == "Currency" and isinstance(r.get("divine"), (int, float)) and r["divine"] > 0:
+            rates[r["id"]] = r["divine"]
+    rates["divine"] = 1.0
+    rates["exalted"] = 1 / div_ex
+    return rates
+
+
+def main(argv=None) -> int:
+    import yaml
+
+    from poe2radar.anchor import anchor_for
+
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--league", default="auto")
+    ap.add_argument("--templates", default="strategy/templates.yaml")
+    ap.add_argument("--out", default="data/templates")
+    ap.add_argument("--only", default="", help="只抽这些模板 id,逗号分隔")
+    ap.add_argument("--lock", default="state/anon.lock")
+    a = ap.parse_args(argv)
+    league = a.league
+    if league == "auto":
+        league = pick_trade_league(json.loads(Path("data/ref/leagues.json").read_text(encoding="utf-8")))
+    doc = yaml.safe_load(Path(a.templates).read_text(encoding="utf-8")) or {}
+    templates = doc.get("templates") or []
+    if a.only:
+        wanted = set(a.only.split(","))
+        templates = [t for t in templates if t["id"] in wanted]
+    anc = anchor_for(league)
+    ninja_file = Path("data/prices") / slug(league) / "latest.json"
+    snapshot = json.loads(ninja_file.read_text(encoding="utf-8")) if ninja_file.exists() else None
+    rates = rates_from_ninja(snapshot, anc["div_ex"])
+    Path(a.lock).parent.mkdir(parents=True, exist_ok=True)
+    client = TradeClient(None, Path(a.lock), transport=direct_transport)
+    t0 = time.time()
+    s = run(league, templates, client, rates, anc["div_ex"], Path(a.out))
+    print(f"{league}:{s['results']} 步完成,用时 {time.time() - t0:.0f} 秒;1 Div = {anc['div_ex']:.0f} Ex"
+          f"({anc['source']});{'中途停止:' + s['stopped'] if s['stopped'] else '无限速'} → {s['day_file']}")
+    return 0 if not s["stopped"] else 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())

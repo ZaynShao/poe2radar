@@ -1,10 +1,13 @@
-<#
+﻿<#
 poe2radar 名字标价补丁(PC 端)。说明见 pc\README.md。
 流程:游戏没开才继续 → git pull 本仓库 → 取最新 names.csv → 从游戏提取当前名字表
       → 用 weixiao030/poe2_price 的脚本按 metadata_path 加价(先去掉旧价)→ 写回游戏。
+支持两种安装:Steam 版(Bundles2\_.index.bin)和官方独立客户端(Content.ggpk),自动识别。
 -DryRun:只生成补丁包和报告,不写游戏。
+-Prices <csv>:用指定价格清单代替仓库里最新的 names.csv(测试用,不写 reports/pc/latest.md、不提交)。
+注意:本文件必须保存为 UTF-8 带 BOM,否则中文 Windows 的 PowerShell 5.1 会按 GBK 读成乱码而无法运行。
 #>
-param([switch]$DryRun)
+param([switch]$DryRun, [string]$Prices)
 $ErrorActionPreference = 'Stop'
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 . (Join-Path $here 'config.ps1')
@@ -12,50 +15,117 @@ $logDir = Join-Path $here 'logs'; New-Item -ItemType Directory -Force $logDir | 
 $stamp = Get-Date -Format 'yyyyMMdd-HHmm'
 Start-Transcript -Path (Join-Path $logDir "labels-$stamp.log") | Out-Null
 $status = '失败'; $detail = ''
-try {
-    if (Get-Process -ErrorAction SilentlyContinue | Where-Object { $_.ProcessName -like 'PathOfExile*' }) {
-        $status = '跳过'; $detail = '游戏正在运行'; return
+$work = Join-Path $here 'work'; New-Item -ItemType Directory -Force $work | Out-Null
+$rep = Join-Path $work 'report.json'
+Remove-Item -LiteralPath $rep -Force -ErrorAction SilentlyContinue   # 不让上一次的报告混进本次状态
+
+function Test-GameRunning {
+    [bool](Get-Process -ErrorAction SilentlyContinue | Where-Object { $_.ProcessName -like 'PathOfExile*' })
+}
+
+# git 会往 stderr 写普通提示(如换行符警告);PowerShell 5.1 在 Stop 模式下会把它当成致命错误,所以单独放宽
+function Invoke-Git {
+    $ErrorActionPreference = 'Continue'
+    & git -c core.safecrlf=false -C $RepoDir @args 2>&1 | ForEach-Object { "$_" } |
+        Where-Object { $_.Trim() -and $_ -ne 'System.Management.Automation.RemoteException' }
+    $global:LASTEXITCODE = $LASTEXITCODE
+}
+
+function New-SingleEntryZip([string]$Source, [string]$EntryPath, [string]$ZipPath) {
+    Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem
+    Remove-Item -LiteralPath $ZipPath -Force -ErrorAction SilentlyContinue
+    $zipArchive = [System.IO.Compression.ZipFile]::Open($ZipPath, [System.IO.Compression.ZipArchiveMode]::Create)
+    try {
+        [System.IO.Compression.ZipFileExtensions]::CreateEntryFromFile(
+            $zipArchive, $Source, $EntryPath, [System.IO.Compression.CompressionLevel]::Optimal) | Out-Null
     }
-    git -C $RepoDir pull --rebase --autostash -q
-    $csv = Get-ChildItem (Join-Path $RepoDir 'data\labels') -Recurse -Filter names.csv -ErrorAction SilentlyContinue |
-           Sort-Object LastWriteTime -Descending | Select-Object -First 1
+    finally { $zipArchive.Dispose() }
+}
+
+try {
+    if (Test-GameRunning) { $status = '跳过'; $detail = '游戏正在运行'; return }
+    Invoke-Git pull --rebase --autostash -q
+    if ($LASTEXITCODE) { Write-Warning "git pull 失败(退出码 $LASTEXITCODE),用本地已有数据继续" }
+    if ($Prices) {
+        $csv = Get-Item -LiteralPath $Prices
+    }
+    else {
+        $csv = Get-ChildItem (Join-Path $RepoDir 'data\labels') -Recurse -Filter names.csv -ErrorAction SilentlyContinue |
+               Sort-Object LastWriteTime -Descending | Select-Object -First 1
+    }
     if (-not $csv) { $status = '跳过'; $detail = '仓库里还没有 data/labels/*/names.csv(开服后成交数据积累几小时才会有)'; return }
+
     $index = Join-Path $GameDir 'Bundles2\_.index.bin'
+    $ggpk  = Join-Path $GameDir 'Content.ggpk'
+    if (Test-Path -LiteralPath $index -PathType Leaf) { $mode = 'Bundles2' }
+    elseif (Test-Path -LiteralPath $ggpk -PathType Leaf) { $mode = 'GGPK' }
+    else { throw "游戏目录里既没有 Bundles2\_.index.bin 也没有 Content.ggpk:$GameDir" }
+    Write-Host "安装类型:$mode"
+
     $exe = Join-Path $ToolDir '物价补丁\tools\BundleExtractor\BundleExtractor.exe'
     $py  = Join-Path $ToolDir '物价补丁\tools\poe2_name_price_patch.py'
     $gamePath = "data/balance/$Language/baseitemtypes.datc64"
-    $work = Join-Path $here 'work'; New-Item -ItemType Directory -Force $work | Out-Null
-    $dat = Join-Path $work 'baseitemtypes.datc64'; $zip = Join-Path $work 'poe2radar-names.zip'; $rep = Join-Path $work 'report.json'
-
-    & $exe $index $gamePath $dat
-    if ($LASTEXITCODE) { throw "提取名字表失败(退出码 $LASTEXITCODE),核对语言目录 $Language" }
-    # 白装底子行只有英文名:提取英文名字表并导出,用 merge_labels.py 换成 metadata_path
+    $dat = Join-Path $work 'baseitemtypes.datc64'; $zip = Join-Path $work 'poe2radar-names.zip'
     $enDat = Join-Path $work 'baseitemtypes_en.datc64'; $enCsv = Join-Path $work 'names_en.csv'; $merged = Join-Path $work 'prices_merged.csv'
-    & $exe $index $EnglishGamePath $enDat
-    if ($LASTEXITCODE) { throw "提取英文名字表失败(退出码 $LASTEXITCODE),核对 config.ps1 的 EnglishGamePath" }
+    Remove-Item -LiteralPath $dat, $zip, $enDat, $enCsv, $merged -Force -ErrorAction SilentlyContinue
+
+    # 从游戏提取一个文件(两种安装用不同的命令)
+    function Export-GameFile([string]$GamePath, [string]$Out) {
+        if ($mode -eq 'GGPK') { & $exe --extract-ggpk $ggpk $GamePath $Out | Out-Host } else { & $exe $index $GamePath $Out | Out-Host }
+        ($LASTEXITCODE -eq 0) -and (Test-Path -LiteralPath $Out)
+    }
+
+    if (-not (Export-GameFile $gamePath $dat)) { throw "提取名字表失败(退出码 $LASTEXITCODE),核对语言目录 $Language" }
+    # 白装底子行只有英文名:提取英文名字表并导出,用 merge_labels.py 换成 metadata_path
+    if (-not (Export-GameFile $EnglishGamePath $enDat)) { throw "提取英文名字表失败(退出码 $LASTEXITCODE),核对 config.ps1 的 EnglishGamePath" }
     & $Python @PythonArgs $py export --source $enDat --output $enCsv
+    if ($LASTEXITCODE) { throw "导出英文名字表失败(退出码 $LASTEXITCODE)" }
     & $Python @PythonArgs (Join-Path $here 'merge_labels.py') $csv.FullName $enCsv $merged
     if ($LASTEXITCODE) { throw "合成价格表失败(退出码 $LASTEXITCODE)" }
     & $Python @PythonArgs $py build --source $dat --prices $merged --output-zip $zip --game-path $gamePath `
         --separator $Separator --keep-existing-price --report $rep
     if ($LASTEXITCODE) { throw "生成补丁包失败(退出码 $LASTEXITCODE),见上方输出" }
-    if ($DryRun) { $status = '演练'; $detail = "补丁包 $zip 已生成,未写入游戏;价格清单 $($csv.FullName)"; return }
-    & $exe --patch-bundles $index $zip
-    if ($LASTEXITCODE) { throw "写入游戏失败(退出码 $LASTEXITCODE)" }
-    $status = '完成'; $detail = "价格清单 $($csv.FullName)"
+    if ($DryRun) { $status = '演练'; $detail = "补丁包 $zip 已生成,未写入游戏;安装类型 $mode;价格清单 $($csv.FullName)"; return }
+
+    if ($mode -eq 'GGPK') {
+        # 写前再确认:游戏没开,且 Content.ggpk 没被任何程序(游戏、启动器、更新)占用
+        if (Test-GameRunning) { $status = '跳过'; $detail = '写入前发现游戏已启动'; return }
+        try { $fs = [System.IO.File]::Open($ggpk, 'Open', 'ReadWrite', 'None'); $fs.Close() }
+        catch { $status = '跳过'; $detail = 'Content.ggpk 正被占用(游戏/启动器/更新中),本次不写'; return }
+        # 还原包 = 写入前游戏里的那份名字表;写入或读回校验失败时写回它
+        $restore = Join-Path $work 'restore-before-write.zip'
+        New-SingleEntryZip $dat $gamePath $restore
+        & $exe --patch-ggpk $ggpk $zip
+        $ok = ($LASTEXITCODE -eq 0)
+        if ($ok) { & $exe --verify-ggpk-zip $ggpk $zip; $ok = ($LASTEXITCODE -eq 0) }
+        if (-not $ok) {
+            Write-Warning '写入或读回校验失败,正在写回写入前的名字表'
+            & $exe --patch-ggpk $ggpk $restore
+            & $exe --verify-ggpk-zip $ggpk $restore
+            if ($LASTEXITCODE) { throw '写入 Content.ggpk 失败,且写回原表也没通过校验:请在启动器里检查/修复游戏文件' }
+            throw '写入 Content.ggpk 失败,已写回写入前的名字表并校验通过'
+        }
+    }
+    else {
+        & $exe --patch-bundles $index $zip
+        if ($LASTEXITCODE) { throw "写入游戏失败(退出码 $LASTEXITCODE)" }
+    }
+    $status = '完成'; $detail = "安装类型 $mode;价格清单 $($csv.FullName)"
 }
 catch { $detail = $_.Exception.Message }
 finally {
-    Write-Host "$status:$detail"
-    $rp = Join-Path $RepoDir 'reports\pc'; New-Item -ItemType Directory -Force $rp | Out-Null
-    $md = "# PC 端名字标价补丁状态`n`n- 时间:$(Get-Date -Format 'yyyy-MM-dd HH:mm') (本机)`n- 结果:$status`n- 说明:$detail`n"
-    if (Test-Path (Join-Path $here 'work\report.json')) {
-        try { $r = Get-Content (Join-Path $here 'work\report.json') -Raw | ConvertFrom-Json
-              $md += "- 报告:改名 $($r.patched_names) 个;警告 $($r.warnings.Count) 条`n" } catch {}
+    Write-Host "${status}:$detail"
+    if (-not $Prices) {   # 测试用价格清单:不写状态、不提交
+        $rp = Join-Path $RepoDir 'reports\pc'; New-Item -ItemType Directory -Force $rp | Out-Null
+        $md = "# PC 端名字标价补丁状态`n`n- 时间:$(Get-Date -Format 'yyyy-MM-dd HH:mm') (本机)`n- 结果:$status`n- 说明:$detail`n"
+        if (Test-Path $rep) {
+            try { $r = Get-Content $rep -Raw -Encoding UTF8 | ConvertFrom-Json
+                  $md += "- 报告:改名 $($r.patched_names) 个;警告 $($r.warnings.Count) 条`n" } catch {}
+        }
+        Set-Content -Path (Join-Path $rp 'latest.md') -Value $md -Encoding UTF8
+        Invoke-Git add reports/pc/latest.md
+        Invoke-Git commit -q -m "pc: 名字标价补丁 $status $(Get-Date -Format 'yyyy-MM-dd HH:mm')" -- reports/pc/latest.md
+        Invoke-Git push -q   # 没有推送权限就留在本地
     }
-    Set-Content -Path (Join-Path $rp 'latest.md') -Value $md -Encoding UTF8
-    git -C $RepoDir add reports/pc/latest.md 2>$null
-    git -C $RepoDir commit -q -m "pc: 名字标价补丁 $status $(Get-Date -Format 'yyyy-MM-dd HH:mm')" 2>$null
-    git -C $RepoDir push -q 2>$null   # 没有推送权限就留在本地
     Stop-Transcript | Out-Null
 }

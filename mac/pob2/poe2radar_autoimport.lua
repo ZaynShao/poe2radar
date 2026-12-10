@@ -42,7 +42,12 @@ local function step()
 	local build = main.modes and main.modes["BUILD"]
 	local tab = build and build.importTab
 	if stage == "start" then
-		if main.mode ~= "BUILD" or not tab then return end
+		if main.mode ~= "BUILD" then return end
+		main:SetMode("BUILD", false, "poe2radar-auto")   -- 新建空 build,不动用户上次打开的 build
+		stage = "newbuild"
+	elseif stage == "newbuild" then
+		-- 新建的 build 还没有文件名(dbFileName 为 false);上次打开的 build 有文件名,借此确认已切到新 build
+		if main.mode ~= "BUILD" or not build or build.dbFileName or not tab then return end
 		tab:DownloadCharacterList()
 		stage = "list"
 	elseif stage == "list" then

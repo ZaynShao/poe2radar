@@ -4,11 +4,24 @@
 用法:python -m poe2radar.builds [--pob2-out state/pob2] [--out data/builds]
 """
 import argparse
+import base64
 import json
+import re
 import sys
+import zlib
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Dict
+from typing import Dict, Optional
+
+
+def _classes_from_code(code: str) -> Optional[Dict]:
+    """解开 build code(base64url + zlib 的 PoB2 XML),读职业与升华;解不开返回 None。"""
+    try:
+        xml = zlib.decompress(base64.urlsafe_b64decode(code + "=" * (-len(code) % 4))).decode("utf-8")
+    except (ValueError, zlib.error):
+        return None
+    m = re.search(r'<Build [^>]*className="([^"]*)"[^>]*ascendClassName="([^"]*)"', xml)
+    return {"class": m.group(1), "ascendancy": m.group(2)} if m else None
 
 
 def collect(pob2_out: Path, out_dir: Path) -> Dict:
@@ -19,9 +32,11 @@ def collect(pob2_out: Path, out_dir: Path) -> Dict:
     if st.get("state") != "ok":
         return st
     code = (Path(pob2_out) / "code.txt").read_text(encoding="utf-8").strip()
+    cls = _classes_from_code(code) or {}
     doc = {
         "character": st.get("character"), "league": st.get("league"), "level": st.get("level"),
-        "class": st.get("class"), "pob_code": code, "source": "pob2",
+        "class": cls.get("class") or st.get("class"), "ascendancy": cls.get("ascendancy"),
+        "pob_code": code, "source": "pob2",
         "fetched_at": datetime.fromtimestamp(st.get("time", 0), timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     }
     Path(out_dir).mkdir(parents=True, exist_ok=True)

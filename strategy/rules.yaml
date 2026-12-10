@@ -21,3 +21,9 @@ rules:
     action: highlight
     match: {rarity: [Rare], base_type: [Gemini Bow], item_level_min: 79}
     note: 示例。高物品等级的顶级弓基底。置信度低,所以只能高亮、不能隐藏(G4)。
+  - id: p0-verify-rare-gloves
+    tier: T3
+    confidence: high
+    action: highlight
+    match: {rarity: [Rare], class: [Gloves]}
+    note: "P0 测试：验证 Dots 能读写仓库"

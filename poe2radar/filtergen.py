@@ -1,7 +1,11 @@
 """过滤器生成与校验:策略 YAML → 过滤器规则块 → 拼在 NeverSink 基础过滤器前面。
 
 我们的规则块放在最前面、不带 Continue,所以命中时以我们的样式为准。
-统一用紫/粉色系,和 NeverSink 的配色区分开,游戏里一眼能认出“这是 poe2radar 标的”。
+样式 = 类别主色 × 价位档强度(参考“黑武僧过滤器”的“档位 × 类别”思路,配色为本项目自定):
+- 类别决定主色、光柱/图标颜色和小地图图标形状(通货金、碎片紫、镶嵌物蓝、暗金橙、稀有装黄、宝石青、地图粉)。
+- 档位决定醒目程度:S 整块填色 + 光柱 + 响亮提示音;A 深底类别色字粗框 + 光柱 + 提示音;B 深底类别色字带框;C 暗一号。
+- Dots 写的规则用 T1/T2/T3(分别按 S/A/B 的强度显示);按实时价格生成的规则用 S/A/B/C。
+图例见 reports/filter-legend.html。
 
 用法:
   python -m poe2radar.filtergen --strategy strategy/rules.yaml \
@@ -16,22 +20,71 @@ import sys
 from pathlib import Path
 from typing import Dict, List, NamedTuple, Set
 
-TIERS = ("T1", "T2", "T3")
+from poe2radar.pricebands import build_price_rules
+
+TIERS = ("T1", "T2", "T3", "S", "A", "B", "C")
+TIER_STRENGTH = {"T1": "S", "T2": "A", "T3": "B", "S": "S", "A": "A", "B": "B", "C": "C"}
 CONFIDENCE = ("low", "medium", "high")
 ACTIONS = ("highlight", "hide")
 RARITIES = ("Normal", "Magic", "Rare", "Unique")
 MATCH_KEYS = ("class", "base_type", "rarity", "item_level_min", "explicit_mod_any", "identified")
+CONFIDENCE_ALL = CONFIDENCE + ("price",)
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{1,63}$")
 
-STYLES = {
-    "T1": ["SetFontSize 45", "SetTextColor 255 255 255 255", "SetBorderColor 255 0 255 255",
-           "SetBackgroundColor 140 0 140 255", "PlayAlertSound 6 300", "PlayEffect Purple",
-           "MinimapIcon 0 Purple Star"],
-    "T2": ["SetFontSize 42", "SetTextColor 255 0 255 255", "SetBorderColor 255 0 255 255",
-           "SetBackgroundColor 40 0 40 255", "PlayEffect Purple Temp", "MinimapIcon 1 Purple Diamond"],
-    "T3": ["SetFontSize 38", "SetTextColor 255 150 255 255", "SetBorderColor 255 150 255 200",
-           "MinimapIcon 2 Purple Circle"],
+# 类别:主色(字/框 RGB)、光柱与图标颜色(游戏内置色名)、小地图图标形状、中文名
+CATEGORIES = {
+    "currency":   {"rgb": (240, 186, 82),  "fx": "Yellow", "shape": "Circle",   "label": "通货"},
+    "fragment":   {"rgb": (196, 160, 240), "fx": "Purple", "shape": "Hexagon",  "label": "碎片/钥匙"},
+    "socketable": {"rgb": (120, 180, 245), "fx": "Blue",   "shape": "Kite",     "label": "镶嵌物(符文/灵核/偶像)"},
+    "unique":     {"rgb": (226, 128, 52),  "fx": "Orange", "shape": "Star",     "label": "暗金"},
+    "rare":       {"rgb": (240, 228, 110), "fx": "White",  "shape": "Diamond",  "label": "稀有装/底子"},
+    "gem":        {"rgb": (96, 206, 190),  "fx": "Cyan",   "shape": "Triangle", "label": "宝石"},
+    "map":        {"rgb": (236, 140, 186), "fx": "Pink",   "shape": "Square",   "label": "地图/石板"},
 }
+DARK_BG = (24, 20, 17)
+
+
+def _rgb(c, a=255):
+    return f"{c[0]} {c[1]} {c[2]} {a}"
+
+
+def _dim(c, k=0.7):
+    return tuple(int(x * k) for x in c)
+
+
+def style_lines(category: str, tier: str) -> List[str]:
+    cat = CATEGORIES[category]
+    c, fx, shape = cat["rgb"], cat["fx"], cat["shape"]
+    t = TIER_STRENGTH[tier]
+    if t == "S":
+        return [f"SetFontSize 45", f"SetTextColor {_rgb((20, 16, 10))}", f"SetBackgroundColor {_rgb(c)}",
+                "SetBorderColor 255 255 255 255", f"PlayEffect {fx}", f"MinimapIcon 0 {fx} {shape}",
+                "PlayAlertSound 6 300"]
+    if t == "A":
+        return [f"SetFontSize 42", f"SetTextColor {_rgb(c)}", f"SetBackgroundColor {_rgb(DARK_BG, 245)}",
+                f"SetBorderColor {_rgb(c)}", f"PlayEffect {fx} Temp", f"MinimapIcon 1 {fx} {shape}",
+                "PlayAlertSound 1 200"]
+    if t == "B":
+        return [f"SetFontSize 38", f"SetTextColor {_rgb(c)}", f"SetBackgroundColor {_rgb(DARK_BG, 230)}",
+                f"SetBorderColor {_rgb(_dim(c), 220)}", f"MinimapIcon 2 {fx} {shape}"]
+    return [f"SetFontSize 34", f"SetTextColor {_rgb(_dim(c, 0.8), 230)}",
+            f"SetBackgroundColor {_rgb(DARK_BG, 200)}", f"SetBorderColor {_rgb(DARK_BG, 200)}"]
+
+
+def infer_category(r: Dict) -> str:
+    if r.get("category"):
+        return r["category"]
+    m = r.get("match") or {}
+    classes = " ".join(m.get("class") or [])
+    if "Unique" in (m.get("rarity") or []):
+        return "unique"
+    if "Gem" in classes:
+        return "gem"
+    if "Waystone" in classes or "Tablet" in classes:
+        return "map"
+    if "Currency" in classes:
+        return "currency"
+    return "rare"
 
 
 class Known(NamedTuple):
@@ -57,8 +110,10 @@ def validate(rules: List[Dict], known: Known) -> List[str]:
         seen.add(rid)
         if r.get("tier") not in TIERS:
             errs.append(f"{where}: tier 必须是 {TIERS}")
-        if r.get("confidence") not in CONFIDENCE:
+        if r.get("confidence") not in CONFIDENCE_ALL:
             errs.append(f"{where}: confidence 必须是 {CONFIDENCE}")
+        if r.get("category") is not None and r["category"] not in CATEGORIES:
+            errs.append(f"{where}: category 必须是 {tuple(CATEGORIES)}")
         if r.get("action") not in ACTIONS:
             errs.append(f"{where}: action 必须是 {ACTIONS}")
         if r.get("action") == "hide" and not (r.get("confidence") == "high" and r.get("approved") is True):
@@ -98,7 +153,8 @@ def _quoted(values) -> str:
 
 def render_rule(r: Dict) -> str:
     head = "Hide" if r["action"] == "hide" else "Show"
-    lines = [f"{head} # poe2radar:{r['id']} tier={r['tier']} conf={r['confidence']}"]
+    cat = infer_category(r)
+    lines = [f"{head} # poe2radar:{r['id']} tier={r['tier']} cat={cat} conf={r['confidence']}"]
     m = r["match"]
     if "identified" in m:
         lines.append(f"\tIdentified {'True' if m['identified'] else 'False'}")
@@ -113,7 +169,7 @@ def render_rule(r: Dict) -> str:
     if "explicit_mod_any" in m:
         lines.append(f"\tHasExplicitMod >=1 {_quoted(m['explicit_mod_any'])}")
     if head == "Show":
-        lines += ["\t" + s for s in STYLES[r["tier"]]]
+        lines += ["\t" + s for s in style_lines(cat, r["tier"])]
     return "\n".join(lines) + "\n"
 
 
@@ -122,7 +178,7 @@ def build_filter(rules: List[Dict], base_text: str, strategy_version: str) -> st
         "#" + "=" * 78,
         "# poe2radar 规则层(自动生成,勿手改;改 strategy/ 下的 YAML)",
         f"# strategy-version: {strategy_version}  rules: {len(rules)}",
-        "# 紫/粉色样式 = poe2radar 标注;其余样式来自下方 NeverSink 基础过滤器",
+        "# 样式 = 类别主色 × 价位档(S/A/B/C,T1/T2/T3 同 S/A/B);图例 reports/filter-legend.html;其余样式来自下方 NeverSink",
         "#" + "=" * 78,
         "",
     ]
@@ -147,6 +203,8 @@ def main(argv=None) -> int:
     ap.add_argument("--base", default="vendor/neversink/semi-strict.filter")
     ap.add_argument("--items", default="data/ref/items.json")
     ap.add_argument("--out", default="filters/poe2radar.filter")
+    ap.add_argument("--prices", default="auto",
+                    help="poe.ninja 快照 latest.json 路径;auto=取最近更新的赛季联赛(没有则 Standard);none=不生成价位档规则")
     a = ap.parse_args(argv)
 
     strategy_raw = Path(a.strategy).read_bytes()
@@ -160,12 +218,39 @@ def main(argv=None) -> int:
         for e in errs:
             print("  - " + e, file=sys.stderr)
         return 1
-    version = hashlib.sha256(strategy_raw).hexdigest()[:12]
-    out = build_filter(rules, base_text, strategy_version=version)
+    price_rules, skipped = [], []
+    prices_file = _pick_prices(a.prices)
+    if prices_file:
+        snapshot = json.loads(Path(prices_file).read_text(encoding="utf-8"))
+        price_rules, skipped = build_price_rules(snapshot, known.base_types)
+        perrs = validate(price_rules, known)
+        if perrs:
+            print("价位档规则校验失败,本次不加价位档:", file=sys.stderr)
+            for e in perrs:
+                print("  - " + e, file=sys.stderr)
+            price_rules = []
+    version = hashlib.sha256(strategy_raw + json.dumps(price_rules, sort_keys=True).encode()).hexdigest()[:12]
+    out = build_filter(rules + price_rules, base_text, strategy_version=version)
     Path(a.out).parent.mkdir(parents=True, exist_ok=True)
     Path(a.out).write_text(out, encoding="utf-8")
-    print(f"已生成 {a.out}:{len(rules)} 条规则,strategy-version={version}")
+    print(f"已生成 {a.out}:{len(rules)} 条策略规则 + {len(price_rules)} 条价位档规则"
+          f"({prices_file or '无价格数据'};跳过 {len(skipped)} 个非基底名),strategy-version={version}")
     return 0
+
+
+def _pick_prices(arg: str):
+    if arg == "none":
+        return None
+    if arg != "auto":
+        return arg
+    cands = []
+    for f in Path("data/prices").glob("*/latest.json"):
+        try:
+            fetched = json.loads(f.read_text(encoding="utf-8")).get("fetched_at", "")
+        except ValueError:
+            continue
+        cands.append((f.parent.name not in ("standard", "hardcore"), fetched, str(f)))
+    return max(cands)[2] if cands else None
 
 
 if __name__ == "__main__":

@@ -16,7 +16,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: filter-${{ github.ref }}
+  group: ${{ github.event_name == 'pull_request' && format('filter-pr-{0}', github.ref) || 'repo-write' }}
   cancel-in-progress: false
 
 env:
@@ -43,14 +43,16 @@ jobs:
           mkdir -p vendor/neversink
           curl -fsSL --retry 3 -o vendor/neversink/semi-strict.filter \
             "https://raw.githubusercontent.com/NeverSinkDev/NeverSink-Filter-for-PoE2/${NEVERSINK_REF}/${NEVERSINK_FILE}"
-      - name: 校验并生成过滤器
-        run: python -m poe2radar.filtergen
+      - name: 校验并生成过滤器(含按价格自动分档)与图例
+        run: |
+          python -m poe2radar.filtergen
+          python -m poe2radar.legend
       - name: 提交过滤器(仅 main)
         if: github.event_name != 'pull_request'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add filters/
+          git add filters/ reports/filter-legend.html
           if git diff --cached --quiet; then
             echo "过滤器没有变化,不提交"
           else

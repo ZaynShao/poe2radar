@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoE2 价签 / 物价补丁：普及度与封号风险调研（2026-12-11）</title>
+<style>
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; max-width: 860px; margin: 32px auto; padding: 0 20px; line-height: 1.7; color: #222; }
+  h1 { font-size: 22px; margin-bottom: 4px; }
+  h2 { font-size: 18px; margin-top: 32px; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
+  .meta { color: #666; font-size: 13px; }
+  .tldr { background: #f5f7fa; border-left: 4px solid #3b6fb6; padding: 12px 16px; }
+  .tldr li { margin: 6px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; margin: 10px 0; }
+  th, td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: #f0f0f0; }
+  .tag { display: inline-block; font-size: 12px; padding: 0 6px; border-radius: 3px; background: #eee; color: #555; }
+  .note { color: #666; font-size: 13px; }
+  ol.src li { font-size: 13px; word-break: break-all; margin: 3px 0; }
+</style>
+</head>
+<body>
+<h1>PoE2 价签 / 物价补丁：普及度与封号风险调研</h1>
+<p class="meta">2026-12-11 · 只读调研（网页 + GitHub 公开元数据；未下载、安装或运行任何工具或补丁，未登录任何账号）· 按协调方追加要求做了精简版，只回答两点</p>
+
+<h2>结论先行</h2>
+<div class="tldr">
+<ol>
+  <li><b>算不上主流，谈不上"GGG 默许"。</b>物价补丁是<b>中文圈一个小而活跃的工具门类</b>：头部开源项目 weixiao030/poe2_price 有 184 star，半年发了 121 个版本，安装包累计约 1.1 万次下载；此外至少还有 2–3 家同类工具。英文圈没找到同类工具，原因是结构性的：英文客户端一改物品名，过滤器的 BaseType 匹配和查价器的解析就会失效，作者本人也因此放弃了英文版。</li>
+  <li><b>没找到因价签/物价补丁被封号的可核实案例。</b>中英文都没有找到。已知的 PoE2"检测到作弊软件"警告，都跟改 exe 或注入 DLL 的工具有关（超宽屏补丁、OptiScaler），而且是警告，不是封号。没看到有人报告"改数据表"触发过警告。但"找不到案例"不等于"安全"：GGG 发警告、封号都不公开理由，样本也很可能被低报。</li>
+  <li><b>规则上是明确禁止，不是灰色地带。</b>使用条款 §7 禁止修改 "the game client or its data"。官方第三方政策写明，凡是动游戏或游戏文件的程序，"使用即立即终止账号"。员工在 2016 年（PoE1，改文件去特效）、2025 年（PoE2 比赛，改文件绕画幅）都公开说过会封号。<b>我的判断：国际服 = 中风险</b>（执法证据缺失，但规则明确，一旦执行就是永久封号）；<b>国服 = 高风险</b>（腾讯条款明令禁止，反外挂程序会检查文件，工具作者自己也劝国服别开）。</li>
+</ol>
+</div>
+
+<h2>一、普及度：有代表性的信号</h2>
+<table>
+<tr><th>信号</th><th>数据（取数日 2026-12-11）</th><th>说明</th></tr>
+<tr><td><b>weixiao030/poe2_price</b>（"POE1/2 物价补丁"，开源）</td>
+<td>★184 · fork 25 · 2026-06-18 建库 · 121 个 release（最新 v1.0.24，11-28）· 各版 Setup.exe 累计下载约 11,100 次；自动更新元文件 latest.yml 累计被拉取约 34,000 次（是更新检查次数，不等于用户数）</td>
+<td>改 <code>data/balance/&lt;语言&gt;/baseitemtypes.datc64</code>（物品名字表），把价格拼进名字。支持官服、Steam、国服 WeGame。README 首屏写着"存在封号风险"。社区帖在踩蘑菇，帖子本身只有 1 条回复。</td></tr>
+<tr><td><b>john-worker/Poe2PriceGui</b>（另附 Poe1PriceGui）</td>
+<td>PoE2 版 ★64，最新版安装包约 290 次下载；PoE1 版 ★19，安装包累计约 950 次下载</td>
+<td>价签部分沿用 weixiao030 的代码，还集成了"泥人补丁"（去特效）和查价器。同样声明"存在封号风险"。</td></tr>
+<tr><td><b>叛逃的黑武僧「POE2 正则搜索」</b>（闭源）</td>
+<td>公开数据仓库 heiwuseng/poe2-filter：★3，2026-12-07 才建库；工具本体通过 QQ 群、抖音粉丝群分发，下载量拿不到</td>
+<td>它的界面翻译里有这样两句："游戏里的物品名已经带了价钱，像是装了别家的物价补丁"；"价签只做了简体、繁体、日文、韩文"。说明作者默认市面上已经有多家同类补丁，而且只面向东亚语言客户端。</td></tr>
+<tr><td><b>英文圈</b></td>
+<td>GitHub 搜 "poe2 price patch"、"ggpk price" 等关键词，没有找到英文价签补丁；只有一个 0 star 的同名小仓库</td>
+<td>weixiao030 在 issue #3（2026-06-19）和 #32（2026-09-20）里解释过：主流过滤器按英文名匹配，英文客户端改名后过滤器和查价器都会坏，只能放弃英文版。英文圈的"去特效 / 改文件"工具倒有不少（如 tiny-poe2smoother ★42、GGPK-Modding-Tool ★62），但都不是价签类。</td></tr>
+<tr><td><b>中文攻略口径</b></td>
+<td>17173《国际服新人必备工具》（2025-10-31）</td>
+<td>这篇攻略推荐用 VisualGGPK3 打汉化补丁（A大补丁），同时把"打补丁=修改游戏文件=有被封号的风险"重复了三遍。说明在中文圈，"改文件补丁"本身很常见，但默认的认知是有封号风险。</td></tr>
+</table>
+<p class="note">没覆盖到的：Reddit 在本环境里无法访问（检索和浏览器都被拦截），B 站、抖音、小红书、NGA、贴吧的播放量和帖子热度也没取到。所以"英文圈几乎没有"这个结论，依据的是 GitHub 检索和上面的结构性原因，没有 Reddit 帖子作证。</p>
+
+<h2>二、有没有人因此被封号</h2>
+<p><b>结论：没找到可核实的封号案例</b>（价签 / 物价补丁，或更广义的"只改数据表"，国际服和国服都没有）。相关证据按性质分三类：</p>
+<table>
+<tr><th>类别</th><th>内容</th><th>日期</th></tr>
+<tr><td><span class="tag">条款 / 政策（明确禁止）</span></td>
+<td>使用条款 §7(2)：未经许可不得修改 "the game client or its data"。开发者文档中的第三方政策，在 "Executable apps that interact with the game or game files" 一项下写明会立即终止账号。</td><td>条款页无日期；开发者文档无日期（2026-12 取）</td></tr>
+<tr><td><span class="tag">员工表态（明确禁止）</span></td>
+<td>Tom_GGG 回答"用 VisualGGPK 去特效是否违规"：违反条款，账号会被 "permanently closed (Banned)"（PoE1）。<br>PoE2 第三幕竞速活动公告（Community_Team）：比赛强制 16:9 画幅，靠 "modifying their game files" 绕过的人取消资格并封号。</td><td>2016-01-13<br>2025-03-10</td></tr>
+<tr><td><span class="tag">实际执法（仅有警告，未见封号）</span></td>
+<td>PoE2 从 2025 年起有"检测到作弊软件"弹窗：<br>· 超宽屏补丁用户集体收到警告（论坛帖 34 页）；<br>· OptiScaler（DLL 注入）用户收到"再犯就封 PoE1+2 账号"的警告；<br>· 也有大量疑似误报（Sportskeeda 报道 0.1.1f 版本后误报）。<br>以上都不是改数据表，也都没确认真的封了号。GGG 员工在论坛一律回答"账号问题请发邮件"，不公开具体判定。</td><td>2025-03 至 2025-12</td></tr>
+<tr><td><span class="tag">国服</span></td>
+<td>黑武僧工具弹窗说："腾讯游戏的条款明确禁止修改游戏文件和游戏数据"，而且"国服还装着反外挂程序，会检查游戏文件"。weixiao030 的帖子也说国服风险可能更高。但没找到国服因物价补丁被封的公开案例。</td><td>2026（工具文案）</td></tr>
+</table>
+<p class="note">怎么理解"找不到案例"：这类补丁开始流行才半年（2026-06 起），用户主要是中文玩家，集中在国服和国际服的东亚语言客户端。GGG 封号不公开理由，被封的人也未必会把原因归到补丁上。所以"没人报告"只能说明目前没有已知的大规模封号潮，不能证明 GGG 默许，更不能证明检测不到。</p>
+
+<h2>来源</h2>
+<ol class="src">
+  <li>GGG 使用条款与隐私政策 §6/§7/§17（取于 2026-12-11）：https://www.pathofexile.com/legal/terms-of-use-and-privacy-policy</li>
+  <li>GGG 开发者文档 · API 政策与第三方要求（取于 2026-12-11）：https://www.pathofexile.com/developer/docs</li>
+  <li>官方论坛 · Tom_GGG 回复改文件去特效（2016-01-13）：https://pathofexile.com/forum/view-thread/1562306</li>
+  <li>官方论坛 · PoE2 第三幕竞速公告，Community_Team（2025-03-10）：https://www.pathofexile.com/forum/view-thread/3732799</li>
+  <li>官方论坛 · 超宽屏补丁被警告（2025-03-06 起）：https://www.pathofexile.com/forum/view-thread/3732584</li>
+  <li>官方论坛 · OptiScaler 封号警告（2025-06-05）：https://www.pathofexile.com/forum/view-thread/3786781</li>
+  <li>官方论坛 · 无故收到作弊警告（2025-05-03 起，Cameron_GGG 回复转邮件）：https://www.pathofexile.com/forum/view-thread/3776258</li>
+  <li>Sportskeeda · PoE2 作弊检测误报（二手）：https://sportskeeda.com/mmo/path-exile-2-cheat-detection-system-flagging-players-randomly-new-patch</li>
+  <li>GitHub · weixiao030/poe2_price（README、release 下载数、issue #3 #32）：https://github.com/weixiao030/poe2_price</li>
+  <li>GitHub · john-worker/Poe2PriceGui、Poe1PriceGui：https://github.com/john-worker/Poe2PriceGui · https://github.com/john-worker/Poe1PriceGui</li>
+  <li>GitHub · heiwuseng/poe2-filter（界面翻译 data/i18n 里的物价补丁提示文案）：https://github.com/heiwuseng/poe2-filter</li>
+  <li>踩蘑菇 · 物价补丁发布帖（更新于 2026-10-26）：https://www.caimogu.cc/post/2403703.html</li>
+  <li>17173 · 国际服新人必备工具攻略（2025-10-31，二手）：https://news.17173.com/content/10312025/155812952.shtml</li>
+  <li>GitHub · tiny-poe2smoother、GGPK-Modding-Tool（英文圈改文件工具参照）：https://github.com/kengzzzz/tiny-poe2smoother · https://github.com/talagio90/GGPK-Modding-Tool</li>
+</ol>
+</body>
+</html>

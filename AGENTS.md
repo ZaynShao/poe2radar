@@ -14,7 +14,8 @@
 ## 策略文件规则
 每条规则必须包含以下字段:
 - `id`:小写字母、数字和连字符,不能重复
-- `tier`:T1(强高亮)、T2 或 T3(提示)
+- `tier`:T1(强高亮)、T2 或 T3(提示);分别按 S/A/B 档的强度显示
+- `category`(可选):currency / fragment / socketable / unique / rare / gem / map,决定主色和小地图图标形状;不写时按稀有度和类别自动推断(暗金→unique,宝石→gem,其余→rare)。图例见 `reports/filter-legend.html`
 - `confidence`:low、medium 或 high
 - `action`:highlight 或 hide
 - `match`:可用字段有 `class`、`base_type`、`rarity`、`item_level_min`、`explicit_mod_any`、`identified`
@@ -49,7 +50,8 @@
 3. 然后告诉用户:回到游戏,在过滤器下拉框旁点刷新。用户确认生效前,不要说“已生效”。
 4. 遇到登录页或会话失效:停下,请用户自己登录;**不要替用户输入账号、密码或验证码**,也不要完成人机验证。
 5. 在这个浏览器里**只允许**做上面这件事。不打开交易网站(/trade2)页面、不点私聊/传送/购买、不改账号设置或其他过滤器、不下载或上传别的文件。
-6. 备用:用户也可以在 Mac 上运行 `bash mac/publish_filter.sh`(或 `pr <编号>`),它把过滤器放进剪贴板并打开官网页面,由用户粘贴保存。
+6. 价位档规则(通货、碎片、镶嵌物、宝石、暗金按 poe.ninja 估价自动分 S/A/B/C 档)每 3 小时随价格自动重新生成,不用你写。不必每次都发布:每天看摘要时,如果 `filters/poe2radar.filter` 自上次发布后有变化,发布一次即可;用户要求时随时发布。
+7. 备用:用户也可以在 Mac 上运行 `bash mac/publish_filter.sh`(或 `pr <编号>`),它把过滤器放进剪贴板并打开官网页面,由用户粘贴保存。
 
 ## 红线
 - 不索要、不接触用户的任何凭据,包括 POESESSID 和账号密码;不替用户登录(登录由用户本人完成)。在用户已登录官网的浏览器里,只做“更新 poe2radar 在线过滤器”这一件事(见上一节)。

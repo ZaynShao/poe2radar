@@ -16,7 +16,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: collect-prices
+  group: repo-write          # 与 filter.yml 共用,避免两个工作流同时改 filters/ 冲突
   cancel-in-progress: false
 
 jobs:
@@ -37,11 +37,22 @@ jobs:
           else
             python -m poe2radar.collect
           fi
+      - name: 按新价格重新生成过滤器价位档与图例
+        env:
+          NEVERSINK_REF: "0.10.4a"
+          NEVERSINK_FILE: "NeverSink%27s%20filter%202%20-%202-SEMI-STRICT.filter"
+        run: |
+          pip install -q -r requirements.txt
+          mkdir -p vendor/neversink
+          curl -fsSL --retry 3 -o vendor/neversink/semi-strict.filter \
+            "https://raw.githubusercontent.com/NeverSinkDev/NeverSink-Filter-for-PoE2/${NEVERSINK_REF}/${NEVERSINK_FILE}"
+          python -m poe2radar.filtergen
+          python -m poe2radar.legend
       - name: 提交数据(有变化才提交)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/prices data/cx
+          git add data/prices data/cx filters reports/filter-legend.html
           if git diff --cached --quiet; then
             echo "价格没有变化,不提交"
           else

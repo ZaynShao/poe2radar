@@ -1,6 +1,6 @@
 import pytest
 
-from poe2radar.filtergen import Known, build_filter, render_rule, validate
+from poe2radar.filtergen import Known, build_filter, infer_category, render_rule, style_lines, validate
 
 KNOWN = Known(base_types={"Gemini Bow", "Recurve Bow"}, classes={"Bows", "Boots", "Rings"})
 
@@ -25,7 +25,7 @@ def test_render_highlight_block_has_trace_comment_and_conditions():
     text = render_rule(rule(match={"class": ["Bows"], "base_type": ["Gemini Bow"],
                                    "rarity": ["Rare"], "item_level_min": 79}))
     lines = text.splitlines()
-    assert lines[0] == "Show # poe2radar:t2-rare-boots tier=T2 conf=medium"
+    assert lines[0] == "Show # poe2radar:t2-rare-boots tier=T2 cat=rare conf=medium"
     assert '\tClass == "Bows"' in lines
     assert '\tBaseType == "Gemini Bow"' in lines
     assert "\tRarity Rare" in lines
@@ -92,3 +92,26 @@ def test_build_prepends_rules_to_base_and_is_deterministic():
     assert out1 == out2
     assert out1.index("poe2radar:t2-rare-boots") < out1.index('BaseType == "Gold"')
     assert out1.rstrip().endswith('BaseType == "Gold"')
+
+
+def test_category_inferred_and_styles_differ_by_category():
+    assert infer_category(rule(match={"rarity": ["Unique"]})) == "unique"
+    assert infer_category(rule()) == "rare"
+    assert infer_category(rule(category="currency")) == "currency"
+    uniq = render_rule(rule(tier="T1", match={"rarity": ["Unique"], "base_type": ["Gemini Bow"]}))
+    assert "\tPlayEffect Orange" in uniq and "\tMinimapIcon 0 Orange Star" in uniq
+    rare = render_rule(rule(tier="T1"))
+    assert "\tPlayEffect White" in rare and "\tMinimapIcon 0 White Diamond" in rare
+
+
+def test_tier_strength_ladder():
+    s, a, b, c = (style_lines("currency", t) for t in ("S", "A", "B", "C"))
+    assert "SetFontSize 45" in s and any(x.startswith("PlayAlertSound") for x in s)
+    assert any(x.startswith("PlayEffect") and x.endswith("Temp") for x in a)
+    assert not any(x.startswith("PlayEffect") for x in b) and any(x.startswith("MinimapIcon 2") for x in b)
+    assert not any(x.startswith("MinimapIcon") for x in c) and "SetFontSize 34" in c
+    assert style_lines("rare", "T2") == style_lines("rare", "A")
+
+
+def test_unknown_category_rejected():
+    assert any("category" in e for e in validate([rule(category="weapon")], KNOWN))

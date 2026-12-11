@@ -21,7 +21,6 @@ concurrency:
 
 env:
   NEVERSINK_REF: "0.10.4a"
-  NEVERSINK_FILE: "NeverSink%27s%20filter%202%20-%202-SEMI-STRICT.filter"
 
 jobs:
   build:
@@ -42,9 +41,7 @@ jobs:
         run: python -m poe2radar.templates
       - name: 下载 NeverSink 基础过滤器(固定版本)
         run: |
-          mkdir -p vendor/neversink
-          curl -fsSL --retry 3 -o vendor/neversink/semi-strict.filter \
-            "https://raw.githubusercontent.com/NeverSinkDev/NeverSink-Filter-for-PoE2/${NEVERSINK_REF}/${NEVERSINK_FILE}"
+          bash scripts/fetch_neversink.sh "$NEVERSINK_REF"
       - name: 校验并生成过滤器(含按价格自动分档)与图例
         run: |
           python -m poe2radar.gear || { if [ "${{ github.event_name }}" = "pull_request" ]; then exit 1; else echo "::warning::装备门槛生成失败,沿用上一版"; fi; }

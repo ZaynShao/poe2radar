@@ -140,3 +140,33 @@ def test_gear_alert_sound_distinct():
     assert "PlayAlertSound 12 300" in style_lines("gear", "S")
     assert "PlayAlertSound 6 300" not in style_lines("gear", "S")
     assert "PlayAlertSound 6 300" in style_lines("currency", "S")
+
+
+def test_multi_tier_outputs(tmp_path, monkeypatch):
+    import json
+    from poe2radar import filtergen
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / "strategy").mkdir()
+    (tmp_path / "strategy/rules.yaml").write_text(
+        "rules:\n  - id: bow\n    tier: T2\n    confidence: high\n    action: highlight\n"
+        "    match: {base_type: [Gemini Bow]}\n    note: n\n", encoding="utf-8")
+    (tmp_path / "items.json").write_text(json.dumps({"result": [{"id": "weapon", "entries": [{"type": "Gemini Bow"}]}]}),
+                                         encoding="utf-8")
+    tiers = tmp_path / "tiers"
+    tiers.mkdir()
+    (tiers / "1-regular.filter").write_text('Show\n\tClass == "Bows"\n# REGULAR\n', encoding="utf-8")
+    (tiers / "2-semi-strict.filter").write_text('Show\n\tClass == "Bows"\n# SEMI\n', encoding="utf-8")
+    base = tmp_path / "base.filter"
+    base.write_text((tiers / "2-semi-strict.filter").read_text(encoding="utf-8"), encoding="utf-8")
+    args = ["--strategy", "strategy/rules.yaml", "--base", str(base), "--items", "items.json",
+            "--out", "out/poe2radar.filter", "--prices", "none", "--gear", "none", "--tiers-dir", str(tiers)]
+    assert filtergen.main(args) == 0
+    main = (tmp_path / "out/poe2radar.filter").read_text(encoding="utf-8")
+    t1 = (tmp_path / "out/poe2radar-1-regular.filter").read_text(encoding="utf-8")
+    t2 = (tmp_path / "out/poe2radar-2-semi-strict.filter").read_text(encoding="utf-8")
+    assert t2 == main
+    assert t1.endswith("# REGULAR\n") and t2.endswith("# SEMI\n")
+    assert t1.split('Show\n\tClass == "Bows"')[0] == t2.split('Show\n\tClass == "Bows"')[0]   # 规则块与头部相同
+    assert filtergen.main(args) == 0
+    assert (tmp_path / "out/poe2radar-1-regular.filter").read_text(encoding="utf-8") == t1
+    assert filtergen.main(args[:-2] + ["--tiers-dir", "none"]) == 0

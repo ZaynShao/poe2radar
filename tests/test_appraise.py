@@ -199,3 +199,22 @@ def test_craft_flags():
 @pytest.mark.parametrize("text,ok", [(RARE_BOOTS, True), ("随便一段话", False), ("稀有度: 稀有", False)])
 def test_looks_like_item(text, ok):
     assert ap.looks_like_item(text) is ok
+
+
+def test_gear_notes():
+    from poe2radar.appraise import format_tip, gear_notes
+    gear = {"targets": [{"slot": "Body Armour", "bases": [{"base": "Rusted Cuirass", "ilvl_min": 80, "mods": [
+        {"stat": "explicit.stat_3299347043", "zh": "+# 最大生命", "trade_text": "# to maximum Life", "need": "T1",
+         "need_level": 80, "tiers": [{"tier": 1, "level": 80, "min": 200, "max": 214},
+                                     {"tier": 2, "level": 75, "min": 190, "max": 199}]}]}]}]}
+    item = {"base_en": "Rusted Cuirass", "ilvl": 76, "mods": [{"id": "explicit.stat_3299347043", "value": 195,
+                                                               "source": "explicit"}], "rarity": "rare"}
+    notes = gear_notes(item, gear, {"stats": {}, "bases": {}})
+    assert notes[0] == "后续有用:Body Armour · +# 最大生命 T2(195),目标 T1;物品等级 76 不够(要 ≥80)"
+    assert gear_notes({**item, "base_en": "Gold Ring"}, gear, {"stats": {}, "bases": {}}) == []
+    assert gear_notes(item, None, {"stats": {}, "bases": {}}) == []
+    item2 = {**item, "ilvl": 82, "mods": []}
+    assert gear_notes(item2, gear, {"stats": {}, "bases": {}})[0].endswith("+# 最大生命 没有,目标 T1;物品等级 82 够")
+    tip = format_tip({"base": "x", "ilvl": 82, "verdict": "不在查价范围", "notes": [], "flags": [],
+                      "gear": ["后续有用:A"]}, {"stats": {}, "bases": {}})
+    assert "后续有用:A" in tip

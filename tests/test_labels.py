@@ -64,3 +64,14 @@ def test_base_label_rows_use_english_name():
     }}
     rows = base_label_rows(latest, div_ex=200)
     assert rows == [{"metadata_path": "", "english_name": "Gold Ring", "price": "40E", "price_div": "0.2", "volume": 12}]
+
+
+def test_star_gear_rows():
+    from poe2radar.labels import star_gear_rows
+    rows = [{"metadata_path": "", "english_name": "Rusted Cuirass", "price": "3E", "price_div": "0.01", "volume": 5},
+            {"metadata_path": "Metadata/X", "price": "170E", "price_div": "1", "volume": 9}]
+    latest = {"targets": [{"bases": [{"base": "Rusted Cuirass"}, {"base": "Gold Ring"}]}]}
+    out = star_gear_rows(rows, latest)
+    by = {r.get("english_name") or r["metadata_path"]: r["price"] for r in out}
+    assert by == {"Rusted Cuirass": "★3E", "Gold Ring": "★", "Metadata/X": "170E"}
+    assert star_gear_rows(rows, None) == rows

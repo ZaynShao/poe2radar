@@ -355,6 +355,7 @@ def format_tip(res: Dict, zh: Dict, div_ex: Optional[float] = None, now: Optiona
         out.append(f"依据:{res['template']} · {step_label(res['step'], zh)}"
                    + (f" · {_ago(res.get('sampled'), now)}" if res.get("sampled") else ""))
     out += res.get("notes") or []
+    out += res.get("gear") or []
     if res.get("flags"):
         out.append("做装潜力:" + ";".join(res["flags"]))
     if res.get("evidence_url"):
@@ -373,11 +374,42 @@ def load_context(repo: Path) -> Dict:
         d = json.loads(f.read_text(encoding="utf-8"))
         if latest is None or (d.get("updated") or "") > (latest.get("updated") or ""):
             latest = d
-    return {"zh": zh, "latest": latest}
+    gp = repo / "data/gear/latest.json"
+    gear = json.loads(gp.read_text(encoding="utf-8")) if gp.exists() else None
+    return {"zh": zh, "latest": latest, "gear": gear}
+
+
+def gear_notes(item: Dict, gear: Optional[Dict], zh: Dict) -> List[str]:
+    """装备门槛:物品底子是目标底子时,说明哪些词缀后续有用、到第几档、物品等级够不够。"""
+    out = []
+    if not gear or not item.get("base_en"):
+        return out
+    vals = stat_values(item, zh)
+    for t in gear.get("targets") or []:
+        for b in t.get("bases") or []:
+            if b["base"] != item["base_en"]:
+                continue
+            parts = []
+            for m in b["mods"]:
+                v = vals.get(m["stat"])
+                if v is None:
+                    parts.append(f"{m.get('zh') or m['trade_text']} 没有")
+                    continue
+                tier = next((x["tier"] for x in m["tiers"] if min(x["min"], x["max"]) <= abs(v) <= max(x["min"], x["max"])), None)
+                parts.append(f"{m.get('zh') or m['trade_text']} " + (f"T{tier}" if tier else "档外") + f"({v:g})")
+            need = "、".join(m["need"] for m in b["mods"])
+            il = item.get("ilvl")
+            lv = (f"物品等级 {il} 够" if il is not None and il >= b["ilvl_min"]
+                  else f"物品等级 {il if il is not None else '?'} 不够(要 ≥{b['ilvl_min']})")
+            out.append(f"后续有用:{t['slot']} · {';'.join(parts)},目标 {need};{lv}")
+    return out
 
 
 def appraise_text(text: str, ctx: Dict) -> Dict:
-    return appraise(parse_text(text, ctx["zh"]), ctx["latest"], ctx["zh"])
+    item = parse_text(text, ctx["zh"])
+    res = appraise(item, ctx["latest"], ctx["zh"])
+    res["gear"] = gear_notes(item, ctx.get("gear"), ctx["zh"])
+    return res
 
 
 def looks_like_item(text: str) -> bool:

@@ -15,7 +15,7 @@ import json
 import sys
 from math import floor
 from pathlib import Path
-from typing import Dict, List
+from typing import Dict, List, Optional
 
 from poe2radar.anchor import DIV, EX, _recent_cx, anchor_for
 from poe2radar.cxarchive import slug
@@ -90,6 +90,22 @@ def base_label_rows(templates_latest: Dict, div_ex: float) -> List[Dict]:
     return rows
 
 
+def star_gear_rows(rows: List[Dict], latest: Optional[Dict]) -> List[Dict]:
+    """装备门槛的目标底子:价签前加 ★(上游工具把价签加在名字后面,名字槽位定长,底子名可能被截短)。"""
+    if not latest:
+        return rows
+    bases = {b["base"] for t in latest.get("targets") or [] for b in t.get("bases") or []}
+    out, seen = [], set()
+    for r in rows:
+        if r.get("english_name") in bases:
+            r = {**r, "price": "★" + (r.get("price") or "")}
+            seen.add(r["english_name"])
+        out.append(r)
+    for b in sorted(bases - seen):
+        out.append({"metadata_path": "", "english_name": b, "price": "★", "price_div": "", "volume": 0})
+    return out
+
+
 def write_csv(rows: List[Dict], out: Path) -> None:
     out.parent.mkdir(parents=True, exist_ok=True)
     with out.open("w", encoding="utf-8", newline="") as fh:
@@ -127,6 +143,8 @@ def main(argv=None) -> int:
     tl = Path("data/templates") / league_slug / "latest.json"
     if tl.exists():
         rows += base_label_rows(json.loads(tl.read_text(encoding="utf-8")), div_ex)
+    gp = Path("data/gear/latest.json")
+    rows = star_gear_rows(rows, json.loads(gp.read_text(encoding="utf-8")) if gp.exists() else None)
     out = Path(a.out) / league_slug / "names.csv"
     write_csv(rows, out)
     print(f"{league_name}:{len(rows)} 种物品的名字标价 → {out}(最近 {len(docs)} 小时成交,1 Div = {div_ex:.0f} Ex)")

@@ -1,0 +1,228 @@
+# poe2radar/ask.py
+"""说明书查询工具(命令行与本机 MCP 共用)。只查不算:不估价、不算概率。
+
+  python -m poe2radar.ask lookup 混沌石
+  python -m poe2radar.ask tier "maximum Life" 150 --base "Rusted Cuirass"
+  python -m poe2radar.ask base_mods 鏽蝕胸甲
+  python -m poe2radar.ask which_bases "movement Speed"
+  python -m poe2radar.ask diff [日期前缀]
+  python -m poe2radar.ask appraise --text-file item.txt
+  python -m poe2radar.ask digest
+"""
+import argparse
+import difflib
+import json
+import sys
+from pathlib import Path
+from typing import Dict, List, Optional
+
+from poe2radar.book_db import find_base, group_tiers, load_db, stat_match
+
+KINDS = (("bases", "base"), ("items", "item"), ("uniques", "unique"), ("gems", "gem"))
+LIMIT = 10
+
+
+class Book:
+    def __init__(self, repo: Path = Path(".")):
+        self.repo = Path(repo)
+        self.db = load_db(self.repo / "data/ref/book")
+        if self.db is None:
+            raise RuntimeError("还没有说明书资料库(data/ref/book/),先运行 python -m poe2radar.book refresh")
+
+    def _out(self, summary: str, **kw) -> Dict:
+        kw.update({"summary": summary, "source": self.db.get("sources") or {}})
+        return kw
+
+    # a 这是什么
+    def lookup(self, q: str) -> Dict:
+        ql = q.strip().lower()
+        exact, part, names = [], [], {}
+        for sec, kind in KINDS:
+            for name, rec in self.db[sec].items():
+                zh = rec.get("zh") or ""
+                names[name.lower()] = (kind, name)
+                if zh:
+                    names[zh.lower()] = (kind, name)
+                if ql in (name.lower(), zh.lower()):
+                    exact.append((kind, name))
+                elif ql and (ql in name.lower() or ql in zh.lower()):
+                    part.append((kind, name))
+        hits = exact or part
+        if not hits:
+            hits = [names[n] for n in difflib.get_close_matches(ql, list(names), n=5, cutoff=0.6)]
+        seen, matches = set(), []
+        for kind, name in hits:
+            if (kind, name) in seen:
+                continue
+            seen.add((kind, name))
+            sec = dict((k, s) for s, k in KINDS)[kind]
+            matches.append({"kind": kind, "name": name, **self.db[sec][name]})
+            if len(matches) >= LIMIT:
+                break
+        if not matches:
+            return self._out(f"查不到“{q}”", query=q, matches=[])
+        m = matches[0]
+        return self._out(f"{m['name']}({m.get('zh') or '无繁中'}),类别 {m['kind']};共 {len(matches)} 个匹配",
+                         query=q, matches=matches)
+
+    def _pools_for(self, base: Optional[str]) -> List[str]:
+        if base:
+            name = find_base(self.db, base)
+            return [self.db["bases"][name]["pool"]] if name else []
+        return sorted(self.db["pools"])
+
+    # b 这条词缀几档
+    def tier(self, stat: str, value: float, base: Optional[str] = None) -> Dict:
+        cands = []
+        for pid in self._pools_for(base):
+            p = self.db["pools"][pid]
+            for affix in ("prefix", "suffix"):
+                for group, ids in sorted(p[affix].items()):
+                    if not any(stat_match(self.db["mods"][i], stat) for i in ids):
+                        continue
+                    tiers = group_tiers(self.db, pid, affix, group)
+                    hit = None
+                    for t in tiers:
+                        st = next((s for s in t["stats"] if stat_match({"trade_text": s["trade_text"], "text": s["id"]}, stat)),
+                                  t["stats"][0])
+                        if st["min"] <= value <= st["max"]:
+                            hit = (t, st)
+                            break
+                    top = tiers[0]
+                    c = {"pool": pid, "class": p["class"], "bases": p["bases"][:5], "affix": affix, "group": group,
+                         "hybrid": len(self.db["mods"][top["mod"]]["trade"]) > 1,
+                         "top": {"text": top["text"], "level": top["level"]}}
+                    if hit:
+                        t, st = hit
+                        c.update({"tier": t["tier"], "of": t["of"], "mod": t["mod"], "name": t["name"],
+                                  "level": t["level"], "text": t["text"], "range": [st["min"], st["max"]],
+                                  "weight": t["weight"]})
+                    else:
+                        c.update({"tier": None, "of": len(tiers),
+                                  "note": "不在任何档的范围内(可能是品质/符文/腐化加成、混合词缀或底子不对)"})
+                    cands.append(c)
+        if not cands:
+            return self._out(f"查不到能出“{stat}”的词缀" + (f"(底子 {base})" if base else ""), candidates=[])
+        cands.sort(key=lambda c: (c["tier"] is None, c["hybrid"]))   # 命中档位的、单一词条的排前面
+        c = cands[0]
+        if c["tier"]:
+            s = (f"{value} 在 {c['pool']}({'、'.join(c['bases'][:3])} 等)属于 T{c['tier']}/{c['of']}"
+                 f"(物品等级 {c['level']}),最高 T1 {c['top']['text']}")
+        else:
+            s = f"{value} {c['note']};最高 T1 {c['top']['text']}"
+        return self._out(s + f";共 {len(cands)} 个候选", candidates=cands)
+
+    # c 这个底子能出什么
+    def base_mods(self, base: str) -> Dict:
+        name = find_base(self.db, base)
+        if not name:
+            return self._out(f"查不到底子“{base}”(用 lookup 试试模糊查)", base=None)
+        b = self.db["bases"][name]
+        pid = b["pool"]
+        out = {}
+        for affix in ("prefix", "suffix"):
+            out[affix] = []
+            for group in sorted(self.db["pools"][pid][affix]):
+                tiers = group_tiers(self.db, pid, affix, group)
+                top = self.db["mods"][tiers[0]["mod"]]
+                out[affix].append({"group": group, "trade_text": top["trade_text"], "trade": top["trade"], "zh": top["zh"],
+                                   "tiers": [{k: t[k] for k in ("tier", "of", "name", "level", "text", "weight")} for t in tiers]})
+        return self._out(f"{name}({b['zh'] or '无繁中'})属于 {pid}:前缀 {len(out['prefix'])} 组、后缀 {len(out['suffix'])} 组",
+                         base=name, info=b, pool=pid, **out)
+
+    # d 哪些底子能出这条词缀
+    def which_bases(self, stat: str) -> Dict:
+        pools = []
+        for pid in sorted(self.db["pools"]):
+            p = self.db["pools"][pid]
+            for affix in ("prefix", "suffix"):
+                for group, ids in sorted(p[affix].items()):
+                    if any(stat_match(self.db["mods"][i], stat) for i in ids):
+                        top = self.db["mods"][ids[0]]
+                        pools.append({"pool": pid, "class": p["class"], "bases": p["bases"], "affix": affix,
+                                      "group": group, "top_text": top["text"], "top_level": top["level"]})
+        classes = sorted({x["class"] for x in pools})
+        s = f"“{stat}”可出现在 {len(pools)} 个词缀池(类别:{'、'.join(classes)})" if pools else f"查不到能出“{stat}”的底子"
+        return self._out(s, pools=pools)
+
+    # e 补丁改了什么
+    def diff(self, version: Optional[str] = None) -> Dict:
+        d = self.repo / "docs/book/变更"
+        files = sorted(d.glob("*.md")) if d.exists() else []
+        if version:
+            files = [f for f in files if f.name.startswith(version) or version in f.name]
+        if not files:
+            return self._out("还没有变更记录" + (f"(匹配 {version})" if version else ""), text=None)
+        f = files[-1]
+        return self._out(f"变更页 {f.name}", file=str(f.relative_to(self.repo)), text=f.read_text(encoding="utf-8"))
+
+    def appraise(self, text: str) -> Dict:
+        from poe2radar.appraise import appraise_text, format_tip, load_context, looks_like_item
+        if not looks_like_item(text):
+            return self._out("这不像游戏里复制出的物品文字(悬停物品按 Ctrl+C)", result=None)
+        ctx = load_context(self.repo)
+        res = appraise_text(text, ctx)
+        return self._out(" ".join(format_tip(res, ctx["zh"])), result=res)
+
+    def digest(self) -> Dict:
+        files = sorted((self.repo / "reports/digest").glob("*.md"))
+        if not files:
+            return self._out("还没有每日摘要", text=None)
+        return self._out(f"每日摘要 {files[-1].name}", file=files[-1].name, text=files[-1].read_text(encoding="utf-8"))
+
+
+TOOLS: List[Dict] = [
+    {"name": "lookup", "method": "lookup", "description": "这是什么:按英文或繁中名查底子、通货道具、传奇装备、技能宝石(支持模糊)",
+     "params": [("q", "string", True, "名字,英文或繁中")]},
+    {"name": "tier", "method": "tier", "description": "这条词缀几档:给词条(英文/繁中/交易网站编号片段)和数值,可选底子",
+     "params": [("stat", "string", True, "词条,如 maximum Life 或 最大生命"), ("value", "number", True, "数值"),
+                ("base", "string", False, "底子名,英文或繁中")]},
+    {"name": "base_mods", "method": "base_mods", "description": "这个底子能出什么:列出全部前缀/后缀与分档",
+     "params": [("base", "string", True, "底子名,英文或繁中")]},
+    {"name": "which_bases", "method": "which_bases", "description": "哪些底子能出这条词缀",
+     "params": [("stat", "string", True, "词条,英文/繁中")]},
+    {"name": "diff", "method": "diff", "description": "补丁改了什么:最新一份(或按日期/版本匹配的)变更页",
+     "params": [("version", "string", False, "日期前缀或版本号片段")]},
+    {"name": "appraise", "method": "appraise", "description": "单件查价:游戏里 Ctrl+C 复制的物品文字(只给 active 模板结论)",
+     "params": [("text", "string", True, "物品文字")]},
+    {"name": "digest", "method": "digest", "description": "读最新一份每日摘要", "params": []},
+]
+
+
+def call(book: Book, name: str, args: Dict) -> Dict:
+    tool = next((t for t in TOOLS if t["name"] == name), None)
+    if tool is None:
+        raise ValueError(f"没有这个工具:{name}")
+    kw = {}
+    for pname, ptype, required, _ in tool["params"]:
+        if pname in args and args[pname] is not None:
+            kw[pname] = float(args[pname]) if ptype == "number" else str(args[pname])
+        elif required:
+            raise ValueError(f"缺少参数 {pname}")
+    return getattr(book, tool["method"])(**kw)
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(prog="python -m poe2radar.ask")
+    ap.add_argument("--repo", default=".")
+    sub = ap.add_subparsers(dest="tool", required=True)
+    for t in TOOLS:
+        sp = sub.add_parser(t["name"], help=t["description"])
+        for pname, ptype, required, desc in t["params"]:
+            if t["name"] == "appraise":
+                sp.add_argument("--text-file", required=True, help="物品文字文件")
+            elif required:
+                sp.add_argument(pname, help=desc)
+            else:
+                sp.add_argument(f"--{pname}", help=desc)
+    a = ap.parse_args(argv)
+    args = {k: v for k, v in vars(a).items() if k not in ("repo", "tool")}
+    if a.tool == "appraise":
+        args = {"text": Path(args.pop("text_file")).read_text(encoding="utf-8-sig")}
+    res = call(Book(Path(a.repo)), a.tool, args)
+    print(json.dumps(res, ensure_ascii=False, indent=1))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

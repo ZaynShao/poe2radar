@@ -393,10 +393,13 @@ def gear_notes(item: Dict, gear: Optional[Dict], zh: Dict) -> List[str]:
             for m in b["mods"]:
                 v = vals.get(m["stat"])
                 if v is None:
-                    parts.append(f"{m.get('zh') or m['trade_text']} 没有")
+                    parts.append(f"{m.get('zh') or m['trade_text']} 没有✗")
                     continue
                 tier = next((x["tier"] for x in m["tiers"] if min(x["min"], x["max"]) <= abs(v) <= max(x["min"], x["max"])), None)
-                parts.append(f"{m.get('zh') or m['trade_text']} " + (f"T{tier}" if tier else "档外") + f"({v:g})")
+                n = m["need"]
+                ok = (tier is not None and tier <= int(n[1:])) if n.startswith("T") else abs(v) >= float(n[1:])
+                parts.append(f"{m.get('zh') or m['trade_text']} " + (f"T{tier}" if tier else "档外") + f"({v:g})"
+                             + ("✓" if ok else "✗"))
             need = "、".join(m["need"] for m in b["mods"])
             il = item.get("ilvl")
             lv = (f"物品等级 {il} 够" if il is not None and il >= b["ilvl_min"]

@@ -134,3 +134,9 @@ def test_gear_rules_and_order():
     out = build_filter(rules + [other], "BASE\n", strategy_version="v")
     assert out.index("gear-rusted-cuirass") < out.index("poe2radar:x ") and out.endswith("BASE\n")
     assert gear_rules({}) == [] and gear_rules({"filter": []}) == []
+
+
+def test_gear_alert_sound_distinct():
+    assert "PlayAlertSound 12 300" in style_lines("gear", "S")
+    assert "PlayAlertSound 6 300" not in style_lines("gear", "S")
+    assert "PlayAlertSound 6 300" in style_lines("currency", "S")

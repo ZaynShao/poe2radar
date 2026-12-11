@@ -39,3 +39,10 @@ def test_write_page_overwrites_single_file(tmp_path):
     write_page(LATEST, p)
     assert [x.name for x in p.parent.iterdir()] == ["index.html"]
     assert p.read_text(encoding="utf-8") == render(LATEST)
+
+
+def test_trade_link_plain():
+    h = render({**LATEST, "build": {**(LATEST.get("build") or {}), "league": "Fate of the Vaal"}})
+    assert 'href="https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal"' in h and "打开交易网站" in h
+    h = render({**LATEST, "build": {}})
+    assert 'href="https://www.pathofexile.com/trade2/search/poe2"' in h and "需人工查价" in h

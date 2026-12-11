@@ -56,7 +56,8 @@
 - 什么时候更新:`data/builds/latest.json` 更新后(用户换了装备)、每周一次、用户要求时。
 - 怎么研究:读 `data/builds/latest.json` 的当前装备(`python -m poe2radar.gear` 会解析进 `data/gear/latest.json` 的 `current`)、说明书(`python -m poe2radar.ask base_mods / tier / which_bases`)、公开攻略和 poe.ninja 同类 BD。
 - 怎么写:每个槽位写 `bases`(说明书里存在的英文底子名)、`mods`(交易网站编号 + `min_tier` 或 `min_value`;混合词缀暂不支持)、`acquire`(`buy`/`craft`/`drop` + note + evidence)、`note`、`evidence`。**不写价格**。
-- 提交:`dots/gear-<日期>` 分支 + PR,描述写依据;CI(filter / build)会跑 `python -m poe2radar.gear` 校验,失败按报错修;通过后请用户合并。
+- 字段规则:顶层 `updated`(日期)+ `slots` 列表;`slot` 必须是 PoB 英文槽位名,与 `data/gear/latest.json` 的 `current` 键一致,只能是 Weapon 1、Weapon 2、Weapon 1 Swap、Weapon 2 Swap、Helmet、Body Armour、Gloves、Boots、Amulet、Ring 1、Ring 2、Belt、Flask 1、Flask 2、Charm 1、Charm 2、Charm 3;`priority` 整数,1 = 最先换;`min_tier: 2` 表示“T2 或更好”(T1 最好);`min_value` 会换算成能 roll 出该值的最低档;`mods` 至少一条。
+- 提交:`dots/gear-<日期>` 分支 + PR,描述写依据;CI(filter 工作流)会跑 `python -m poe2radar.gear` 校验,失败按报错修;通过后请用户合并。
 - 每日简报里提一句装备页是否有新目标;用户说“给我看装备页”时:本机 `bash mac/open_gear.sh`;在线页面请用户找 Claude 更新(你发布不了)。
 
 ## 过滤器怎么进游戏(你来发布,用户 2026-12-11 决定)

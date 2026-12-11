@@ -3,9 +3,10 @@
 from html import escape
 from pathlib import Path
 from typing import Dict, List
+from urllib.parse import quote
 
-SLOTS = ("Weapon 1", "Weapon 2", "Helmet", "Body Armour", "Gloves", "Boots", "Amulet", "Ring 1", "Ring 2",
-         "Belt", "Flask 1", "Flask 2", "Charm 1", "Charm 2", "Charm 3")
+from poe2radar.gear import SLOTS
+
 AREA = {"Weapon 1": "w1", "Weapon 2": "w2", "Helmet": "hel", "Body Armour": "body", "Gloves": "glo",
         "Boots": "boo", "Amulet": "amu", "Ring 1": "r1", "Ring 2": "r2", "Belt": "belt",
         "Flask 1": "f1", "Flask 2": "f2", "Charm 1": "c1", "Charm 2": "c2", "Charm 3": "c3"}
@@ -32,12 +33,13 @@ def _slot_cell(slot: str, it: Dict, targeted: bool) -> str:
     return f'<div class="{cls}" style="grid-area:{AREA[slot]}"><b>{_e(slot)}</b>{body}</div>'
 
 
-def _target(t: Dict) -> str:
+def _target(t: Dict, trade_url: str = "") -> str:
     out = [f'<div class="card"><h3>{_e(t["slot"])} · 优先级 {_e(t["priority"])}</h3>',
            f'<p>{_e(t.get("note"))} <span class="muted">(依据:{_e(t.get("evidence"))})</span></p>']
     for b in t["bases"]:
         price = (f'参考价:白板快卖 {b["price"]["white_qf_div"]:.2f} Div({_e(b["price"]["source"])})'
-                 if b.get("price") else "参考价:需人工查价(交易网站按下面条件搜)")
+                 if b.get("price") else "参考价:需人工查价(交易网站按下面条件搜)"
+                 + (f' <a href="{_e(trade_url)}">打开交易网站</a>' if trade_url else ""))
         out.append(f'<p><b>{_e(b["base"])}</b>({_e(b.get("zh"))}) · <b>物品等级 ≥ {b["ilvl_min"]}</b> · {price}</p>')
         out.append("<table><tr><th>指标</th><th>繁中</th><th>要求</th><th>该档范围</th><th>要求物品等级</th><th>当前</th></tr>")
         for m in b["mods"]:
@@ -58,7 +60,9 @@ def render(latest: Dict) -> str:
     cur = latest.get("current") or {}
     targeted = {t["slot"] for t in latest.get("targets") or []}
     cells = "".join(_slot_cell(s, cur.get(s), s in targeted) for s in SLOTS)
-    targets = "".join(_target(t) for t in latest.get("targets") or []) or '<p class="muted">还没有目标(等 Dots 写 strategy/gear_targets.yaml)</p>'
+    lg = b.get("league")
+    trade_url = "https://www.pathofexile.com/trade2/search/poe2" + (f"/{quote(str(lg), safe='')}" if lg else "")
+    targets = "".join(_target(t, trade_url) for t in latest.get("targets") or []) or '<p class="muted">还没有目标(等 Dots 写 strategy/gear_targets.yaml)</p>'
     book = ";".join(f"{k} {v}" for k, v in sorted((latest.get("book") or {}).items()))
     return (f'<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8"><title>我的装备</title><style>{CSS}</style></head><body>'
             f'<h1>{_e(b.get("character"))} · {_e(b.get("class"))}/{_e(b.get("ascendancy"))} · 等级 {_e(b.get("level"))}</h1>'

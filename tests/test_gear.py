@@ -132,3 +132,35 @@ def test_parse_pob_magic_base_and_entities():
     assert items["Body Armour"]["name"] == "Hale Rusted Cuirass of the Whelpling"
     assert items["Charm 1"]["name"] == "Raindancer's Charm"
     assert gear.parse_pob(code)["Body Armour"]["base"] == "Hale Rusted Cuirass of the Whelpling"
+
+
+def test_validate_structure_errors():
+    db = _db()
+    for bad in ([], "x", 5):
+        assert gear.validate_targets(bad, db), bad
+    assert gear.validate_targets({"slots": "x"}, db)
+    assert any("slots" in e for e in gear.validate_targets({"slots": {"a": 1}}, db))
+    assert any("对象" in e for e in gear.validate_targets({"slots": ["x"]}, db))
+    assert any("slot" in e for e in gear.validate_targets(_doc(slot="Chest"), db))
+    assert gear.validate_targets(_doc(slot="Weapon 1 Swap"), db) == []
+    for bad in ("1", 1.5, True):
+        assert any("priority" in e for e in gear.validate_targets(_doc(priority=bad), db)), bad
+    assert any("mods" in e for e in gear.validate_targets(_doc(mods=[]), db))
+    d = _doc()
+    del d["slots"][0]["mods"]
+    assert any("mods" in e for e in gear.validate_targets(d, db))
+
+
+def test_parse_pob_uses_active_item_set():
+    import base64
+    import zlib
+    xml = ('<PathOfBuilding2><Items activeItemSet="2">'
+           '<Item id="1">Rarity: RARE\nA\nCap\nItem Level: 1\nImplicits: 0\n</Item>'
+           '<Item id="2">Rarity: RARE\nB\nCap\nItem Level: 2\nImplicits: 0\n</Item>'
+           '<ItemSet id="1" title="x"><Slot name="Helmet" itemId="1"/></ItemSet>'
+           '<ItemSet id="2" title="y"><Slot name="Helmet" itemId="2"/></ItemSet></Items></PathOfBuilding2>')
+    code = base64.urlsafe_b64encode(zlib.compress(xml.encode())).decode()
+    assert gear.parse_pob(code)["Helmet"]["name"] == "B"
+    xml2 = xml.replace('activeItemSet="2"', 'activeItemSet="1"')
+    code = base64.urlsafe_b64encode(zlib.compress(xml2.encode())).decode()
+    assert gear.parse_pob(code)["Helmet"]["name"] == "A"

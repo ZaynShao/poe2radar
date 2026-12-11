@@ -19,6 +19,9 @@ from typing import Dict, Iterable, List, Optional, Tuple
 from poe2radar.book_db import find_base, group_tiers, load_db
 
 WAYS = ("buy", "craft", "drop")
+SLOTS = ("Weapon 1", "Weapon 2", "Helmet", "Body Armour", "Gloves", "Boots", "Amulet", "Ring 1", "Ring 2",
+         "Belt", "Flask 1", "Flask 2", "Charm 1", "Charm 2", "Charm 3")
+SLOT_NAMES = SLOTS + ("Weapon 1 Swap", "Weapon 2 Swap")
 NUM = re.compile(r"[+-]?\d+(?:\.\d+)?")
 KV = re.compile(r"^[A-Za-z][A-Za-z ]*: ")
 
@@ -62,7 +65,13 @@ def parse_pob(code: str, known_bases: Optional[Iterable[str]] = None) -> Dict[st
                 it["base"] = max(hit, key=len)
         items[m.group(1)] = it
     out: Dict[str, Dict] = {}
-    for m in re.finditer(r'<Slot name="([^"]+)"[^>]*itemId="(\d+)"', xml):
+    scope = xml
+    act = re.search(r'<Items\b[^>]*\bactiveItemSet="(\d+)"', xml)
+    if act and re.search(r'<ItemSet\b', xml):
+        blk = re.search(r'<ItemSet\b[^>]*\bid="%s"[^>]*>(.*?)</ItemSet>' % act.group(1), xml, re.S)
+        if blk:
+            scope = blk.group(1)
+    for m in re.finditer(r'<Slot name="([^"]+)"[^>]*itemId="(\d+)"', scope):
         name, iid = m.group(1), m.group(2)
         if iid != "0" and iid in items and name not in out:
             out[name] = items[iid]
@@ -118,11 +127,30 @@ def _need(req: Dict, tiers: List[Dict]) -> Tuple[Optional[str], Optional[int], O
 
 
 def validate_targets(doc: Dict, db: Dict) -> List[str]:
+    if doc is None:
+        doc = {}
+    if not isinstance(doc, dict):
+        return ["目标清单顶层必须是对象(含 updated、slots)"]
+    slots = doc.get("slots")
+    if slots is None:
+        slots = []
+    if not isinstance(slots, list):
+        return ["slots 必须是列表"]
     errs = []
-    for i, t in enumerate((doc or {}).get("slots") or []):
+    for i, t in enumerate(slots):
+        if not isinstance(t, dict):
+            errs.append(f"slots[{i}]: 条目必须是对象")
+            continue
         where = f"slots[{i}]({t.get('slot')})"
         if not t.get("slot"):
             errs.append(f"{where}: 缺 slot")
+        elif t["slot"] not in SLOT_NAMES:
+            errs.append(f"{where}: slot 必须是 PoB 英文槽位名之一 {SLOT_NAMES}")
+        p = t.get("priority")
+        if p is not None and (not isinstance(p, int) or isinstance(p, bool)):
+            errs.append(f"{where}: priority 必须是整数(1 = 最先换)")
+        if not t.get("mods"):
+            errs.append(f"{where}: mods 至少一条")
         if not str(t.get("evidence") or "").strip():
             errs.append(f"{where}: 缺 evidence(出处 + 日期)")
         acq = t.get("acquire") or []

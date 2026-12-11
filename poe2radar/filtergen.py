@@ -58,9 +58,9 @@ def style_lines(category: str, tier: str) -> List[str]:
     c, fx, shape = cat["rgb"], cat["fx"], cat["shape"]
     t = TIER_STRENGTH[tier]
     if t == "S":
-        return [f"SetFontSize 45", f"SetTextColor {_rgb((20, 16, 10))}", f"SetBackgroundColor {_rgb(c)}",
+        return [l.replace("PlayAlertSound 6 300", "PlayAlertSound 12 300") if category == "gear" else l for l in [f"SetFontSize 45", f"SetTextColor {_rgb((20, 16, 10))}", f"SetBackgroundColor {_rgb(c)}",
                 "SetBorderColor 255 255 255 255", f"PlayEffect {fx}", f"MinimapIcon 0 {fx} {shape}",
-                "PlayAlertSound 6 300"]
+                "PlayAlertSound 6 300"]]
     if t == "A":
         return [f"SetFontSize 42", f"SetTextColor {_rgb(c)}", f"SetBackgroundColor {_rgb(DARK_BG, 245)}",
                 f"SetBorderColor {_rgb(c)}", f"PlayEffect {fx} Temp", f"MinimapIcon 1 {fx} {shape}",

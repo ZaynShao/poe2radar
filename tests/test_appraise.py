@@ -210,11 +210,13 @@ def test_gear_notes():
     item = {"base_en": "Rusted Cuirass", "ilvl": 76, "mods": [{"id": "explicit.stat_3299347043", "value": 195,
                                                                "source": "explicit"}], "rarity": "rare"}
     notes = gear_notes(item, gear, {"stats": {}, "bases": {}})
-    assert notes[0] == "后续有用:Body Armour · +# 最大生命 T2(195),目标 T1;物品等级 76 不够(要 ≥80)"
+    assert notes[0] == "后续有用:Body Armour · +# 最大生命 T2(195)✗,目标 T1;物品等级 76 不够(要 ≥80)"
     assert gear_notes({**item, "base_en": "Gold Ring"}, gear, {"stats": {}, "bases": {}}) == []
     assert gear_notes(item, None, {"stats": {}, "bases": {}}) == []
     item2 = {**item, "ilvl": 82, "mods": []}
-    assert gear_notes(item2, gear, {"stats": {}, "bases": {}})[0].endswith("+# 最大生命 没有,目标 T1;物品等级 82 够")
+    assert gear_notes(item2, gear, {"stats": {}, "bases": {}})[0].endswith("+# 最大生命 没有✗,目标 T1;物品等级 82 够")
+    item3 = {**item, "mods": [{"id": "explicit.stat_3299347043", "value": 205, "source": "explicit"}]}
+    assert "+# 最大生命 T1(205)✓" in gear_notes(item3, gear, {"stats": {}, "bases": {}})[0]
     tip = format_tip({"base": "x", "ilvl": 82, "verdict": "不在查价范围", "notes": [], "flags": [],
                       "gear": ["后续有用:A"]}, {"stats": {}, "bases": {}})
     assert "后续有用:A" in tip

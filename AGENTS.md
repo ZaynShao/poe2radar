@@ -51,6 +51,14 @@
 - 模板太宽(摘要里“地板价等于最小计价单位”)就收窄条件;连续多轮 C 或没人挂单就改成 retired,并在 note 里写理由。
 - 阶梯一维:每次只抬一个维度;每个模板最多 3 个阶梯维度、展开后最多 6 步。
 
+## 装备门槛(strategy/gear_targets.yaml,你维护)
+目标:分析用户接下来要用的装备应满足什么条件,程序据此算物品等级门槛,并体现在过滤器(“我的装备”绿色高亮)、名字补丁(★)、热键查价(“后续有用”)和装备页 `reports/gear/index.html`。
+- 什么时候更新:`data/builds/latest.json` 更新后(用户换了装备)、每周一次、用户要求时。
+- 怎么研究:读 `data/builds/latest.json` 的当前装备(`python -m poe2radar.gear` 会解析进 `data/gear/latest.json` 的 `current`)、说明书(`python -m poe2radar.ask base_mods / tier / which_bases`)、公开攻略和 poe.ninja 同类 BD。
+- 怎么写:每个槽位写 `bases`(说明书里存在的英文底子名)、`mods`(交易网站编号 + `min_tier` 或 `min_value`;混合词缀暂不支持)、`acquire`(`buy`/`craft`/`drop` + note + evidence)、`note`、`evidence`。**不写价格**。
+- 提交:`dots/gear-<日期>` 分支 + PR,描述写依据;CI(filter / build)会跑 `python -m poe2radar.gear` 校验,失败按报错修;通过后请用户合并。
+- 每日简报里提一句装备页是否有新目标;用户说“给我看装备页”时:本机 `bash mac/open_gear.sh`;在线页面请用户找 Claude 更新(你发布不了)。
+
 ## 过滤器怎么进游戏(你来发布,用户 2026-12-11 决定)
 游戏用的是用户账号下的官网在线过滤器 “poe2radar”。用户已决定:由你在**用户已登录官网的浏览器**里更新它。
 1. 规则改动走 `dots/` 分支 + PR;CI(filter / build)通过。正式版:用户同意后合并,main 上的 `filters/poe2radar.filter` 自动重新生成,发布它。试用/演示未合并的 PR:用仓库的生成器(`python -m poe2radar.filtergen --strategy <该分支的 rules.yaml> --out <临时文件>`)生成后发布。

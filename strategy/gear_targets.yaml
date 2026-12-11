@@ -1,0 +1,15 @@
+# 装备门槛目标清单。由 Dots 维护(规则见 AGENTS.md「装备门槛」),走 dots/gear-<日期> PR,用户合并后生效。
+# 每个槽位与每条获取途径都要写 evidence(出处 + 日期);mods 只写单一词条的交易网站编号,用 min_tier 或 min_value。
+# 示例(取消注释后按实际填写):
+# slots:
+#   - slot: Body Armour
+#     priority: 1
+#     bases: [Rusted Cuirass]
+#     mods:
+#       - {stat: explicit.stat_3299347043, min_tier: 2}
+#     acquire:
+#       - {way: craft, note: "精华 + 崇高石", evidence: "docs/book/机制.md 2026-12-11"}
+#     note: "胸甲生命太低"
+#     evidence: "poe.ninja 同类 BD 统计 2026-12-11"
+updated: null
+slots: []

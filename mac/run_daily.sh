@@ -20,7 +20,8 @@ if [ -f requests/build_refresh ]; then
   CHAR_REQ="$(tr -d '\n' < requests/build_refresh)"
   if bash mac/pob2/refresh_build.sh ${CHAR_REQ:+"$CHAR_REQ"}; then git rm -q requests/build_refresh; fi
 fi
-for path in data/ref data/templates data/listings reports/digest reports/stash-regex.md data/builds requests; do [ -e "$path" ] && git add -A -- "$path"; done
+"$PY" -m poe2radar.gear || echo "装备门槛生成失败(目标清单校验没过?见上方原因,请让 Dots 修)"
+for path in data/ref data/templates data/listings reports/digest reports/stash-regex.md data/builds data/gear reports/gear requests; do [ -e "$path" ] && git add -A -- "$path"; done
 if git diff --cached --quiet; then
   echo "没有新数据"
 else

@@ -1,0 +1,278 @@
+{
+ "book": {
+  "coe": "1781640702",
+  "ee2": "v0.16.3",
+  "repoe": "0.5.5.10",
+  "trade2": "3300625a1f3f"
+ },
+ "build": {
+  "ascendancy": null,
+  "character": "Ciri_Zayn",
+  "class": "Ranger1",
+  "league": "Standard",
+  "level": 90
+ },
+ "current": {
+  "Amulet": {
+   "base": "Gold Amulet",
+   "explicits": [
+    "+170 to maximum Life",
+    "+46 to Spirit",
+    "19% increased Rarity of Items found",
+    "+9 to Intelligence",
+    "+35% to Cold Resistance",
+    "18% of Damage taken Recouped as Life"
+   ],
+   "ilvl": 80,
+   "implicits": [
+    "{enchant}Allocates Essence of the Mountain",
+    "16% increased Rarity of Items found"
+   ],
+   "name": "Golem Scarab",
+   "rarity": "RARE"
+  },
+  "Belt": {
+   "base": "Utility Belt",
+   "explicits": [
+    "+40 to Armour",
+    "+171 to maximum Life",
+    "+10 to Strength",
+    "+9% to Cold Resistance",
+    "+23% to Chaos Resistance",
+    "15 to 22 Physical Thorns damage"
+   ],
+   "ilvl": 81,
+   "implicits": [
+    "20% of Flask Recovery applied Instantly"
+   ],
+   "name": "Ghoul Cord",
+   "rarity": "RARE"
+  },
+  "Body Armour": {
+   "base": "Wyrmscale Coat",
+   "explicits": [
+    "+190 to Evasion Rating",
+    "92% increased Evasion Rating",
+    "+43 to Spirit",
+    "+24 to Dexterity",
+    "+34% to Fire Resistance",
+    "49% reduced Poison Duration on you",
+    "Corrupted"
+   ],
+   "ilvl": 81,
+   "implicits": [
+    "{enchant}{rune}48% increased Armour, Evasion and Energy Shield",
+    "{enchant}{rune}Bonded: +60 to maximum Life",
+    "{enchant}{rune}Bonded: +60 to maximum Mana",
+    "32% increased Elemental Ailment Threshold"
+   ],
+   "name": "Rune Cloak",
+   "rarity": "RARE"
+  },
+  "Boots": {
+   "base": "Cinched Boots",
+   "explicits": [
+    "35% increased Movement Speed",
+    "+110 to maximum Life",
+    "+37 to maximum Mana",
+    "28% increased Rarity of Items found",
+    "+25 to Dexterity",
+    "+18% to Lightning Resistance"
+   ],
+   "ilvl": 83,
+   "implicits": [
+    "{enchant}{rune}Bonded: +20 to maximum Life",
+    "{enchant}{rune}Bonded: +20 to maximum Mana",
+    "{enchant}{rune}+14% to Cold Resistance"
+   ],
+   "name": "Doom Sole",
+   "rarity": "RARE"
+  },
+  "Charm 1": {
+   "base": "Golden Charm",
+   "explicits": [
+    "Gains 0.15 Charges per Second",
+    "Recover 43 Mana when Used"
+   ],
+   "ilvl": 79,
+   "implicits": [
+    "Used when you kill a Rare or Unique enemy"
+   ],
+   "name": "Raindancer's Golden Charm of the Foliage",
+   "rarity": "MAGIC"
+  },
+  "Flask 1": {
+   "base": "Ultimate Life Flask",
+   "explicits": [
+    "62% increased Amount Recovered",
+    "18% reduced Charges per use"
+   ],
+   "ilvl": 74,
+   "implicits": [],
+   "name": "Substantial Ultimate Life Flask of the Practitioner",
+   "rarity": "MAGIC"
+  },
+  "Flask 2": {
+   "base": "Ultimate Mana Flask",
+   "explicits": [
+    "76% increased Mana Recovered",
+    "Removes 15% of Mana Recovered from Life when used",
+    "70% increased Charges"
+   ],
+   "ilvl": 84,
+   "implicits": [],
+   "name": "Fermented Ultimate Mana Flask of the Ample",
+   "rarity": "MAGIC"
+  },
+  "Gloves": {
+   "base": "Furtive Wraps",
+   "explicits": [
+    "+23 to Dexterity",
+    "+16 to Intelligence",
+    "3% increased Attack Speed per 20 Dexterity",
+    "Adds 1 to 10 Lightning Damage to Attacks per 20 Intelligence",
+    "Corrupted"
+   ],
+   "ilvl": 84,
+   "implicits": [
+    "{enchant}{rune}Bonded: +20 to maximum Life",
+    "{enchant}{rune}Bonded: +20 to maximum Mana",
+    "{enchant}{rune}+14% to Cold Resistance",
+    "{enchant}20% reduced Attribute Requirements"
+   ],
+   "name": "Hand of Wisdom and Action",
+   "rarity": "UNIQUE"
+  },
+  "Helmet": {
+   "base": "Soaring Mask",
+   "explicits": [
+    "41% increased Evasion and Energy Shield",
+    "+48 to maximum Life",
+    "+113 to maximum Mana",
+    "25% increased Rarity of Items found",
+    "+38% to Fire Resistance",
+    "+36% to Cold Resistance",
+    "+34% to Lightning Resistance"
+   ],
+   "ilvl": 82,
+   "implicits": [
+    "{enchant}{rune}Bonded: +20 to maximum Life",
+    "{enchant}{rune}Bonded: +20 to maximum Mana",
+    "{enchant}{rune}+14% to Lightning Resistance"
+   ],
+   "name": "Gloom Horn",
+   "rarity": "RARE"
+  },
+  "Ring 1": {
+   "base": "Breach Ring",
+   "explicits": [
+    "Adds 4 to 11 Physical Damage to Attacks",
+    "Adds 2 to 49 Lightning damage to Attacks",
+    "17% increased Lightning Damage",
+    "9% increased Rarity of Items found",
+    "+28% to Fire Resistance",
+    "+28% to Lightning Resistance"
+   ],
+   "ilvl": 80,
+   "implicits": [
+    "Maximum Quality is 50%"
+   ],
+   "name": "Sorrow Coil",
+   "rarity": "RARE"
+  },
+  "Ring 2": {
+   "base": "Prismatic Ring",
+   "explicits": [
+    "Adds 12 to 21 Cold damage to Attacks",
+    "+80 to Evasion Rating",
+    "18% increased Rarity of Items found",
+    "+8% to all Elemental Resistances",
+    "+23% to Lightning Resistance",
+    "Gain 21 Mana per enemy killed"
+   ],
+   "ilvl": 77,
+   "implicits": [
+    "+7% to all Elemental Resistances"
+   ],
+   "name": "Brimstone Eye",
+   "rarity": "RARE"
+  },
+  "Weapon 1": {
+   "base": "Gemini Bow",
+   "explicits": [
+    "108% increased Physical Damage",
+    "Adds 21 to 37 Physical Damage",
+    "Adds 13 to 19 Cold Damage",
+    "5% increased Attack Speed",
+    "+4 to Level of all Projectile Skills",
+    "Leeches 6.53% of Physical Damage as Mana"
+   ],
+   "ilvl": 80,
+   "implicits": [
+    "{enchant}{rune}32% increased Physical Damage",
+    "{enchant}{rune}Bonded: 40% increased effect of Fully Broken Armour",
+    "+1% Surpassing chance to fire an additional Arrow"
+   ],
+   "name": "Tempest Blast",
+   "rarity": "RARE"
+  },
+  "Weapon 1 Swap": {
+   "base": "Gemini Bow",
+   "explicits": [
+    "122% increased Physical Damage",
+    "Adds 28 to 44 Physical Damage",
+    "Adds 5 to 88 Lightning Damage",
+    "+2.7% to Critical Hit Chance",
+    "+10 to Dexterity",
+    "Leeches 8.37% of Physical Damage as Life"
+   ],
+   "ilvl": 80,
+   "implicits": [
+    "{enchant}{rune}32% increased Physical Damage",
+    "{enchant}{rune}Bonded: 40% increased effect of Fully Broken Armour",
+    "+1% Surpassing chance to fire an additional Arrow"
+   ],
+   "name": "Bramble Arch",
+   "rarity": "RARE"
+  },
+  "Weapon 2": {
+   "base": "Blunt Quiver",
+   "explicits": [
+    "Adds 9 to 14 Physical Damage to Attacks",
+    "59% increased Damage with Bow Skills",
+    "27% increased Projectile Speed",
+    "+1 to Level of all Projectile Skills",
+    "7% increased Attack Speed",
+    "Gain 9 Mana per enemy killed",
+    "Corrupted"
+   ],
+   "ilvl": 81,
+   "implicits": [
+    "28% increased Stun Buildup"
+   ],
+   "name": "Corpse Nails",
+   "rarity": "RARE"
+  },
+  "Weapon 2 Swap": {
+   "base": "Volant Quiver",
+   "explicits": [
+    "Adds 17 to 33 Cold damage to Attacks",
+    "34% increased Damage with Bow Skills",
+    "21% increased Projectile Speed",
+    "+1 to Level of all Projectile Skills",
+    "15% increased Critical Hit Chance for Attacks",
+    "Gain 16 Life per enemy killed",
+    "Corrupted"
+   ],
+   "ilvl": 79,
+   "implicits": [
+    "23% increased Arrow Speed"
+   ],
+   "name": "Dire Dart",
+   "rarity": "RARE"
+  }
+ },
+ "filter": [],
+ "targets": [],
+ "updated": null
+}

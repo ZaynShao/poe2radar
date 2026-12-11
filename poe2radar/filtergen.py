@@ -221,6 +221,8 @@ def main(argv=None) -> int:
                     help="装备门槛 data/gear/latest.json;auto=存在就用;none=不加“我的装备”规则")
     ap.add_argument("--prices", default="auto",
                     help="poe.ninja 快照 latest.json 路径;auto=取最近更新的赛季联赛(没有则 Standard);none=不生成价位档规则")
+    ap.add_argument("--tiers-dir", default="vendor/neversink/tiers",
+                    help="NeverSink 各档基底所在目录(<n>-<名字>.filter);每份输出 poe2radar-<n>-<名字>.filter;none=不出多档")
     a = ap.parse_args(argv)
 
     strategy_raw = Path(a.strategy).read_bytes()
@@ -265,6 +267,14 @@ def main(argv=None) -> int:
     Path(a.out).write_text(out, encoding="utf-8")
     print(f"已生成 {a.out}:{len(g_rules)} 条“我的装备”规则 + {len(rules)} 条策略规则 + {len(price_rules)} 条价位档规则"
           f"({prices_file or '无价格数据'};跳过 {len(skipped)} 个非基底名),strategy-version={version}")
+    tiers_dir = None if a.tiers_dir == "none" else Path(a.tiers_dir)
+    if tiers_dir and tiers_dir.is_dir():
+        all_rules = g_rules + rules + price_rules
+        for tf in sorted(tiers_dir.glob("*.filter")):
+            tier_out = Path(a.out).parent / f"poe2radar-{tf.stem}.filter"
+            tier_out.write_text(build_filter(all_rules, tf.read_text(encoding="utf-8"), strategy_version=version,
+                                             prices_note=prices_note), encoding="utf-8")
+        print(f"多档:{len(list(tiers_dir.glob('*.filter')))} 份 → {Path(a.out).parent}/poe2radar-<档>.filter")
     return 0
 
 

@@ -19,7 +19,7 @@ if [ "${1:-}" = "pr" ]; then
 else
   git pull -q --rebase --autostash || echo "git pull 失败,用本地版本"
   if [ -n "${1:-}" ] && [ "$1" != "pr" ]; then
-    SRCF="$(ls filters/poe2radar-"$1"-*.filter 2>/dev/null | head -1)"
+    SRCF="$(ls filters/poe2radar-"$1"-*.filter 2>/dev/null | head -1 || true)"
     [ -n "$SRCF" ] || { echo "没有第 $1 档(可选 1–6)"; exit 1; }
     cp "$SRCF" "$OUT"; SRC="主分支第 $1 档($(basename "$SRCF"))"
   else

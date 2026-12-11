@@ -21,7 +21,6 @@ concurrency:
 
 env:
   NEVERSINK_REF: "0.10.4a"
-  NEVERSINK_FILE: "NeverSink%27s%20filter%202%20-%202-SEMI-STRICT.filter"
 
 jobs:
   build:

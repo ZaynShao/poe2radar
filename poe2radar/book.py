@@ -6,6 +6,7 @@
 refresh 返回 1 表示覆盖率超门槛(资料已写出,但不要合并,交 Claude 排查)。
 """
 import argparse
+import re
 import shutil
 import sys
 from datetime import datetime, timezone
@@ -14,7 +15,7 @@ from typing import Dict, Optional
 
 from poe2radar.book_build import build, over_threshold
 from poe2radar.book_db import load_db, save_db
-from poe2radar.book_diff import diff_db, render_diff
+from poe2radar.book_diff import diff_db, is_empty, render_diff
 from poe2radar.book_fetch import changed, fetch_all, http_get, latest_versions, load_sources, trade2_version
 from poe2radar.book_render import MANUAL_PAGES, render_all
 
@@ -24,10 +25,20 @@ VENDOR = Path("vendor/book")
 REPORT = Path("reports/book-watch.md")
 
 
-def _latest(repo: Path, get) -> Dict[str, str]:
+def _latest(repo: Path, get) -> Dict[str, Optional[str]]:
     v = latest_versions(get)
     v["trade2"] = trade2_version(repo / "data/ref")
     return v
+
+
+def _label(old_src: Dict, versions: Dict) -> str:
+    parts = [f"{k} {old_src.get(k, '?')}→{v}" for k, v in sorted(versions.items())
+             if v is not None and old_src.get(k) != v]
+    return " ".join(parts) or "无版本变化"
+
+
+def _safe(s: str) -> str:
+    return re.sub(r'[\\/:*?"<>|\s]+', "-", s).strip("-")
 
 
 def watch_report(changes: Dict, latest: Dict) -> str:
@@ -44,7 +55,11 @@ def cmd_check(repo: Path, report: Path, get=http_get) -> Dict:
     repo = Path(repo)
     db = load_db(repo / DB)
     latest = _latest(repo, get)
-    changes = changed((db or {}).get("sources") or {}, latest)
+    pinned = (db or {}).get("sources") or {}
+    for k, v in sorted(latest.items()):
+        if v is None:
+            print(f"⚠ {k} 读取失败,沿用 {pinned.get(k) or '无'}")
+    changes = changed(pinned, latest)
     report = Path(report)
     if changes or report.exists():
         text = watch_report(changes, latest)
@@ -61,6 +76,10 @@ def cmd_refresh(repo: Path, get=http_get, fetch: bool = True, today: Optional[st
     repo = Path(repo)
     today = today or datetime.now(timezone.utc).strftime("%Y-%m-%d")
     versions = _latest(repo, get)
+    bad_src = sorted(k for k, v in versions.items() if v is None)
+    if bad_src:
+        print("有数据源版本读取失败,不能更新:", "、".join(bad_src))
+        return 2
     if fetch:
         fetch_all(repo / VENDOR, versions, get)
     old = load_db(repo / DB)
@@ -83,10 +102,20 @@ def cmd_refresh(repo: Path, get=http_get, fetch: bool = True, today: Optional[st
         changes_dir.mkdir(parents=True, exist_ok=True)
         (changes_dir / name).write_text(text, encoding="utf-8")
     if old is not None:
-        ov, nv = (old.get("sources") or {}).get("repoe", "?"), versions["repoe"]
         d = diff_db(old, new)
-        changes_dir.mkdir(parents=True, exist_ok=True)
-        (changes_dir / f"{today}_{ov}_to_{nv}.md").write_text(render_diff(d, old, new, ov, nv), encoding="utf-8")
+        if not is_empty(d):
+            old_src = old.get("sources") or {}
+            label = _label(old_src, versions)
+            changed_keys = [k for k, v in sorted(versions.items()) if old_src.get(k) != v]
+            ov = " ".join(f"{k} {old_src.get(k, '?')}" for k in changed_keys) or "?"
+            nv = " ".join(f"{k} {versions[k]}" for k in changed_keys) or "?"
+            changes_dir.mkdir(parents=True, exist_ok=True)
+            base = f"{today}_{_safe(label)}"
+            path, n = changes_dir / f"{base}.md", 1
+            while path.exists():
+                n += 1
+                path = changes_dir / f"{base}_{n}.md"
+            path.write_text(render_diff(d, old, new, ov, nv), encoding="utf-8")
     bad = over_threshold(new["coverage"])
     print("覆盖率:", {k: v for k, v in new["coverage"].items() if k != "counts"}, new["coverage"]["counts"])
     if bad:

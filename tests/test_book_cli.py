@@ -27,6 +27,72 @@ def test_changed():
         {"repoe": ("a", "b"), "ee2": (None, "v1")}
 
 
+def _boom_coe(url):
+    if "craftofexile" in url:
+        raise OSError("down")
+    return fake_get({"version.txt": b"0.5.5.10", "releases/latest": b'{"tag_name": "v0.16.3"}'})(url)
+
+
+def test_trade2_version_canonical(tmp_path):
+    ref = tmp_path
+    a = {"result": [{"id": "x", "entries": [{"t": 1}, {"t": 2}]}, {"id": "a", "entries": []}]}
+    b = {"result": [{"id": "a", "entries": []}, {"id": "x", "entries": [{"t": 2}, {"t": 1}]}]}
+    (ref / "stats.json").write_text("{}", encoding="utf-8")
+    (ref / "items.json").write_text(json.dumps(a), encoding="utf-8")
+    v1 = book_fetch.trade2_version(ref)
+    (ref / "items.json").write_text(json.dumps(b), encoding="utf-8")
+    assert book_fetch.trade2_version(ref) == v1
+    b["result"][0]["entries"].append({"t": 3})
+    (ref / "items.json").write_text(json.dumps(b), encoding="utf-8")
+    assert book_fetch.trade2_version(ref) != v1
+
+
+def test_latest_versions_tolerates_failures():
+    v = book_fetch.latest_versions(_boom_coe)
+    assert v["coe"] is None and v["repoe"] == "0.5.5.10" and v["ee2"] == "v0.16.3"
+
+
+def test_check_unreadable_source_is_unchanged(tmp_path, capsys):
+    repo = _repo(tmp_path)
+    get = fake_get({"version.txt": b"0.5.5.10", "?game=poe2": PAGE, "releases/latest": b'{"tag_name": "v0.16.3"}'})
+    book.cmd_refresh(repo, get, fetch=False, today="2026-12-11")
+    assert book.cmd_check(repo, repo / "reports/r.md", _boom_coe) == {}
+    assert "coe 读取失败" in capsys.readouterr().out
+    assert book.cmd_refresh(repo, _boom_coe, fetch=False, today="2026-12-12") == 2
+
+
+def test_refresh_no_change_writes_no_page_and_keeps_existing(tmp_path):
+    repo = _repo(tmp_path)
+    get = fake_get({"version.txt": b"0.5.5.10", "?game=poe2": PAGE, "releases/latest": b'{"tag_name": "v0.16.3"}'})
+    book.cmd_refresh(repo, get, fetch=False, today="2026-12-11")
+    book.cmd_refresh(repo, get, fetch=False, today="2026-12-11")
+    assert not (repo / "docs/book/变更").exists() or not list((repo / "docs/book/变更").glob("*"))
+    d = repo / "docs/book/变更"
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "real.md").write_text("真", encoding="utf-8")
+    book.cmd_refresh(repo, get, fetch=False, today="2026-12-11")
+    assert (d / "real.md").read_text(encoding="utf-8") == "真" and len(list(d.glob("*"))) == 1
+
+
+def test_refresh_coe_only_change_names_page_after_coe(tmp_path):
+    repo = _repo(tmp_path)
+    get = fake_get({"version.txt": b"0.5.5.10", "?game=poe2": PAGE, "releases/latest": b'{"tag_name": "v0.16.3"}'})
+    book.cmd_refresh(repo, get, fetch=False, today="2026-12-11")
+    _tweak_mods(repo)
+    get2 = fake_get({"version.txt": b"0.5.5.10", "?game=poe2": PAGE.replace(b"1781640702", b"1790000000"),
+                     "releases/latest": b'{"tag_name": "v0.16.3"}'})
+    book.cmd_refresh(repo, get2, fetch=False, today="2026-12-12")
+    names = [x.name for x in (repo / "docs/book/变更").glob("*.md")]
+    assert any(n.startswith("2026-12-12_coe") for n in names), names
+
+
+def _tweak_mods(repo):
+    p = repo / "vendor/book/repoe/mods.json"
+    m = json.loads(p.read_text(encoding="utf-8"))
+    m["IncreasedLife1"]["stats"][0]["max"] = 18
+    p.write_text(json.dumps(m, ensure_ascii=False), encoding="utf-8")
+
+
 def _repo(tmp_path: Path) -> Path:
     src = tiny_src()
     ref = tmp_path / "data/ref"
@@ -64,9 +130,10 @@ def test_refresh_no_fetch_writes_db_pages_and_diff(tmp_path):
     assert (repo / "docs/book/装备/Body Armour.md").exists()
     assert (repo / "docs/book/机制.md").read_text(encoding="utf-8") == "人工"
     assert not (repo / "docs/book/变更").exists()             # 第一次没有旧版,不写变更页
+    _tweak_mods(repo)
     get2 = fake_get({"version.txt": b"0.5.5.11", "?game=poe2": PAGE, "releases/latest": b'{"tag_name": "v0.16.3"}'})
     book.cmd_refresh(repo, get2, fetch=False, today="2026-12-12")
-    assert (repo / "docs/book/变更/2026-12-12_0.5.5.10_to_0.5.5.11.md").exists()
+    assert (repo / "docs/book/变更/2026-12-12_repoe-0.5.5.10→0.5.5.11.md").exists()
 
 
 def test_check_and_report(tmp_path):

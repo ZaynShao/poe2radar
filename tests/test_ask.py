@@ -73,3 +73,15 @@ def test_tools_registry_matches_methods():
     assert names == ["lookup", "tier", "base_mods", "which_bases", "diff", "appraise", "digest"]
     for t in ask.TOOLS:
         assert callable(getattr(ask.Book, t["method"]))
+
+
+def test_tier_negative_range(tmp_path):
+    db = build(tiny_src())
+    db["mods"]["Reduced1"] = {"name": "Slow", "affix": "suffix", "group": "ReducedBleed", "level": 10,
+                              "text": "(56-60)% reduced Bleeding Duration",
+                              "stats": [{"id": "bleed_dur", "min": -60, "max": -56, "trade_text": "#% reduced Bleeding Duration"}],
+                              "trade": ["explicit.stat_1"], "trade_text": "#% reduced Bleeding Duration", "zh": "", "weight": 100}
+    db["pools"]["Body Armour#1"]["suffix"]["ReducedBleed"] = ["Reduced1"]
+    save_db(db, {"repoe": "0.5.5.10"}, tmp_path / "data/ref/book")
+    c = ask.Book(tmp_path).tier("Bleeding Duration", 58, "Rusted Cuirass")["candidates"][0]
+    assert c["tier"] == 1 and c["range"] == [-60, -56]

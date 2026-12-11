@@ -34,3 +34,10 @@ def test_stat_match():
     m = db["mods"]["IncreasedLife1"]
     assert stat_match(m, "maximum life") and stat_match(m, "最大生命") and stat_match(m, "IncreasedLife")
     assert not stat_match(m, "Fire Resistance")
+
+
+def test_find_base_fuzzy_fallback():
+    db = build(tiny_src())
+    assert find_base(db, "Rusted Cuiras") == "Rusted Cuirass"
+    assert find_base(db, "鏽蝕胸") == "Rusted Cuirass"
+    assert find_base(db, "zzzzzz") is None

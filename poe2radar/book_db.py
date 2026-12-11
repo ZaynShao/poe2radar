@@ -1,4 +1,5 @@
 """说明书资料库的读写与查询小工具(ask / render / 测试共用)。"""
+import difflib
 import json
 from pathlib import Path
 from typing import Dict, List, Optional
@@ -34,7 +35,14 @@ def find_base(db: Dict, q: str) -> Optional[str]:
     for name, b in db["bases"].items():
         if name.lower() == ql or (b.get("zh") or "") == q.strip():
             return name
-    return None
+    names: Dict[str, str] = {}
+    for name, b in db["bases"].items():
+        names[name.lower()] = name
+        if b.get("zh"):
+            names[b["zh"]] = name
+    hits = {names[m] for m in difflib.get_close_matches(ql, list(names), n=5, cutoff=0.75)}
+    hits |= {names[m] for m in difflib.get_close_matches(q.strip(), list(names), n=5, cutoff=0.75)}
+    return next(iter(hits)) if len(hits) == 1 else None
 
 
 def group_tiers(db: Dict, pid: str, affix: str, group: str) -> List[Dict]:

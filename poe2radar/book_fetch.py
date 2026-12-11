@@ -1,6 +1,7 @@
 """说明书数据源:地址、下载到 vendor/book/、读取各源最新版本。只访问公开静态文件与 GitHub API。"""
 import hashlib
 import json
+import os
 import re
 import urllib.request
 from pathlib import Path
@@ -19,27 +20,63 @@ Getter = Callable[[str], bytes]
 
 
 def http_get(url: str) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    headers = {"User-Agent": UA}
+    token = os.environ.get("GITHUB_TOKEN")
+    if token and url.startswith("https://api.github.com/"):
+        headers["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=120) as r:
         return r.read()
 
 
-def latest_versions(get: Getter = http_get) -> Dict[str, str]:
-    repoe = get(REPOE + "version.txt").decode("utf-8").strip()
+def _repoe(get: Getter) -> str:
+    return get(REPOE + "version.txt").decode("utf-8").strip()
+
+
+def _coe(get: Getter) -> str:
     m = re.search(r"poec_data\.json\?v=(\d+)", get(COE_PAGE).decode("utf-8", "replace"))
-    ee2 = json.loads(get(f"https://api.github.com/repos/{EE2_REPO}/releases/latest"))["tag_name"]
-    return {"repoe": repoe, "coe": m.group(1) if m else "unknown", "ee2": ee2}
+    if not m:
+        raise ValueError("no poec_data version")
+    return m.group(1)
+
+
+def _ee2(get: Getter) -> str:
+    return json.loads(get(f"https://api.github.com/repos/{EE2_REPO}/releases/latest"))["tag_name"]
+
+
+def latest_versions(get: Getter = http_get) -> Dict[str, Optional[str]]:
+    """每个源单独容错:读取失败的源返回 None(调用方沿用已记录的版本)。"""
+    out: Dict[str, Optional[str]] = {}
+    for k, fn in (("repoe", _repoe), ("coe", _coe), ("ee2", _ee2)):
+        try:
+            out[k] = fn(get)
+        except Exception:
+            out[k] = None
+    return out
+
+
+def _canon(p: Path):
+    doc = json.loads(Path(p).read_text(encoding="utf-8"))
+    res = doc.get("result") if isinstance(doc, dict) else None
+    if isinstance(res, list):
+        groups = [g for g in res if isinstance(g, dict)]
+        for g in groups:
+            if isinstance(g.get("entries"), list):
+                g["entries"] = sorted(g["entries"], key=lambda e: json.dumps(e, sort_keys=True, ensure_ascii=False))
+        doc["result"] = sorted(groups, key=lambda g: str(g.get("id")))
+    return doc
 
 
 def trade2_version(ref_dir: Path) -> str:
+    """规范化后再哈希:采样任务每次重写这两个文件的顺序不同,不能按原始字节算。"""
     h = hashlib.sha256()
     for n in ("items.json", "stats.json"):
-        h.update((Path(ref_dir) / n).read_bytes())
+        h.update(json.dumps(_canon(Path(ref_dir) / n), sort_keys=True, ensure_ascii=False).encode("utf-8"))
     return h.hexdigest()[:12]
 
 
 def changed(pinned: Dict, latest: Dict) -> Dict[str, Tuple[Optional[str], str]]:
-    return {k: (pinned.get(k), v) for k, v in sorted(latest.items()) if pinned.get(k) != v}
+    return {k: (pinned.get(k), v) for k, v in sorted(latest.items()) if v is not None and pinned.get(k) != v}
 
 
 def fetch_all(vendor: Path, versions: Dict[str, str], get: Getter = http_get) -> None:

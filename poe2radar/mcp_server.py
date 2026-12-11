@@ -67,7 +67,7 @@ def serve(book: Book, stdin=sys.stdin, stdout=sys.stdout) -> None:
             stdout.write(json.dumps(_err(None, -32700, "JSON 解析失败"), ensure_ascii=False) + "\n")
             stdout.flush()
             continue
-        resp = handle(book, msg)
+        resp = handle(book, msg) if isinstance(msg, dict) else _err(None, -32600, "无效请求")
         if resp is not None:
             stdout.write(json.dumps(resp, ensure_ascii=False) + "\n")
             stdout.flush()

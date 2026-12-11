@@ -3,7 +3,7 @@
 
   python -m poe2radar.ask lookup 混沌石
   python -m poe2radar.ask tier "maximum Life" 150 --base "Rusted Cuirass"
-  python -m poe2radar.ask base_mods 鏽蝕胸甲
+  python -m poe2radar.ask base_mods 生鏽胸甲
   python -m poe2radar.ask which_bases "movement Speed"
   python -m poe2radar.ask diff [日期前缀]
   python -m poe2radar.ask appraise --text-file item.txt
@@ -85,7 +85,7 @@ class Book:
                     for t in tiers:
                         st = next((s for s in t["stats"] if stat_match({"trade_text": s["trade_text"], "text": s["id"]}, stat)),
                                   t["stats"][0])
-                        if st["min"] <= value <= st["max"]:
+                        if st["min"] <= value <= st["max"] or st["min"] <= -value <= st["max"]:
                             hit = (t, st)
                             break
                     top = tiers[0]

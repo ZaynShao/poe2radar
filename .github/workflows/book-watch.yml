@@ -27,6 +27,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: 比对版本
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: python -m poe2radar.book check --report reports/book-watch.md
       - name: 记录到 main
         run: |

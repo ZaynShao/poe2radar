@@ -1,0 +1,58 @@
+import json
+
+from poe2radar.book_build import build, over_threshold, strip_markup
+from tests.book_fixtures import tiny_src
+
+
+def test_strip_markup():
+    assert strip_markup("augments a [ItemRarity|Rare] item") == "augments a Rare item"
+    assert strip_markup("click a [Rare] item") == "click a Rare item"
+    assert strip_markup(None) is None
+
+
+def test_pools_and_bases():
+    db = build(tiny_src())
+    assert list(db["pools"]) == ["Body Armour#1"]
+    p = db["pools"]["Body Armour#1"]
+    assert p["bases"] == ["Rusted Cuirass"]          # unique_only 的 Hidden Vest 被排除
+    assert p["prefix"] == {"IncreasedLife": ["IncreasedLife2", "IncreasedLife1"]}   # T1 在前
+    assert p["suffix"] == {"FireResistance": ["FireResist1"]}
+    b = db["bases"]["Rusted Cuirass"]
+    assert b["zh"] == "鏽蝕胸甲" and b["pool"] == "Body Armour#1"
+    assert b["props"] == {"armour": {"min": 45, "max": 45}} and b["req"] == {"level": 1, "strength": 10}
+
+
+def test_mods_trade_zh_weight():
+    db = build(tiny_src())
+    life = db["mods"]["IncreasedLife2"]
+    assert life["trade"] == ["explicit.stat_3299347043"]
+    assert life["trade_text"] == "# to maximum Life"
+    assert life["stats"] == [{"id": "base_maximum_life", "min": 20, "max": 29, "trade_text": "# to maximum Life"}]
+    assert life["zh"] == "+# 最大生命" and life["weight"] == 1000 and life["level"] == 6
+    fire = db["mods"]["FireResist1"]
+    assert fire["text"] == "+(6-10)% to Fire Resistance"
+    assert fire["zh"] is None and fire["weight"] is None     # CoE 权重为 1 视为占位 → 未知
+    assert "UniqueX" not in db["mods"]
+
+
+def test_items_uniques_gems():
+    db = build(tiny_src())
+    c = db["items"]["Chaos Orb"]
+    assert c["zh"] == "混沌石" and c["class"] == "StackableCurrency" and c["stack"] == 20
+    assert c["description"] == "Removes a random modifier and augments a Rare item"
+    assert db["uniques"]["Kaom's Heart"] == {"zh": "卡蘭之心", "base": "Rusted Cuirass", "base_zh": "鏽蝕胸甲",
+                                            "category": "armour"}
+    assert list(db["gems"]) == ["Fireball"] and db["gems"]["Fireball"]["zh"] == "火球"
+
+
+def test_coverage_and_threshold():
+    db = build(tiny_src())
+    cov = db["coverage"]
+    assert cov["counts"]["mods"] == 3 and cov["mods_no_zh"] == round(1 / 3, 4) and cov["mods_no_trade"] == 0.0
+    assert "mods_no_zh" in over_threshold(cov)
+
+
+def test_deterministic():
+    a = json.dumps(build(tiny_src()), ensure_ascii=False, sort_keys=True)
+    b = json.dumps(build(tiny_src()), ensure_ascii=False, sort_keys=True)
+    assert a == b

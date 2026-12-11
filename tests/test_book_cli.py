@@ -153,3 +153,23 @@ def test_check_without_report_file_stays_silent(tmp_path):
     book.cmd_refresh(repo, get, fetch=False, today="2026-12-11")
     report = repo / "reports/book-watch.md"
     assert book.cmd_check(repo, report, get) == {} and not report.exists()
+
+
+def test_refresh_writes_full_change_keys_json_and_keeps_it(tmp_path, monkeypatch):
+    from poe2radar import book_diff
+    monkeypatch.setattr(book_diff, "LIST_MAX", 0)     # md 一条都不列,只能靠 JSON 拿全清单
+    repo = _repo(tmp_path)
+    get = fake_get({"version.txt": b"0.5.5.10", "?game=poe2": PAGE, "releases/latest": b'{"tag_name": "v0.16.3"}'})
+    book.cmd_refresh(repo, get, fetch=False, today="2026-12-11")
+    _tweak_mods(repo)
+    get2 = fake_get({"version.txt": b"0.5.5.11", "?game=poe2": PAGE, "releases/latest": b'{"tag_name": "v0.16.3"}'})
+    book.cmd_refresh(repo, get2, fetch=False, today="2026-12-12")
+    d = repo / "docs/book/变更"
+    side = d / "2026-12-12_repoe-0.5.5.10→0.5.5.11.json"
+    keys = json.loads(side.read_text(encoding="utf-8"))
+    assert "IncreasedLife1" in keys and keys == sorted(keys)
+    md = (d / "2026-12-12_repoe-0.5.5.10→0.5.5.11.md").read_text(encoding="utf-8")
+    assert "IncreasedLife1" not in md
+    # 无变化的再刷新不能把 JSON 清掉
+    book.cmd_refresh(repo, get2, fetch=False, today="2026-12-13")
+    assert side.exists()

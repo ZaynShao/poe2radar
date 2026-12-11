@@ -64,3 +64,53 @@ def test_load_and_cli(tmp_path, monkeypatch, capsys):
     assert kb.main(["stats"]) == 0 and "可能过期 1" in capsys.readouterr().out
     (tmp_path / "docs/kb/entries.yaml").write_text(yaml.safe_dump({"entries": [E(id="bad")]}), encoding="utf-8")
     assert kb.main(["check"]) == 1
+
+
+def test_refs_required_unless_legend(tmp_path):
+    assert any("缺 refs" in x for x in kb.check([E(refs=[])], tmp_path))
+    assert any("缺 refs" in x for x in kb.check([E(refs=None)], tmp_path))
+    assert any("refs" in x for x in kb.check([E(refs="Wyrmscale Coat")], tmp_path))
+    assert kb.check([E(confidence="传说", refs=[], evidence=[{"type": "user", "ref": "我的体感"}])], tmp_path) == []
+
+
+def test_user_only_inference_must_be_legend(tmp_path):
+    errs = kb.check([E(evidence=[{"type": "user", "ref": "我的体感"}])], tmp_path)
+    assert any("只有用户说法" in x for x in errs)
+    assert kb.check([E(confidence="传说", evidence=[{"type": "user", "ref": "我的体感"}])], tmp_path) == []
+
+
+def test_malformed_entries_report_not_crash(tmp_path):
+    errs = kb.check(["junk", E(evidence=["x"]), E(id="KN-0003", evidence="str"),
+                     E(id="KN-0004", status="已推翻", replaced_by="KN-0004")], tmp_path)
+    assert any("不是映射" in x for x in errs)
+    assert any("evidence 每项" in x for x in errs)
+    assert any("evidence 必须是列表" in x for x in errs)
+    assert any("不能指向自己" in x for x in errs)
+
+
+def test_save_keeps_header(tmp_path, monkeypatch):
+    header = "# 知识库条目(头注释)\n# 第二行\n"
+    (tmp_path / "docs/kb").mkdir(parents=True)
+    (tmp_path / "docs/kb/entries.yaml").write_text(header + yaml.safe_dump({"entries": [E()]}, allow_unicode=True),
+                                                   encoding="utf-8")
+    (tmp_path / "docs/book/变更").mkdir(parents=True)
+    (tmp_path / "docs/book/变更/2026-12-12_x.md").write_text("- 删除 Wyrmscale Coat:\n", encoding="utf-8")
+    monkeypatch.chdir(tmp_path)
+    assert kb.main(["mark-stale"]) == 0
+    text = (tmp_path / "docs/kb/entries.yaml").read_text(encoding="utf-8")
+    assert text.startswith(header)
+    assert kb.load_entries(tmp_path / "docs/kb")[0]["status"] == "可能过期"
+
+
+def test_mark_stale_prefers_json_sibling(tmp_path, monkeypatch):
+    import json
+    (tmp_path / "docs/kb").mkdir(parents=True)
+    (tmp_path / "docs/kb/entries.yaml").write_text(yaml.safe_dump({"entries": [E()]}, allow_unicode=True),
+                                                   encoding="utf-8")
+    d = tmp_path / "docs/book/变更"
+    d.mkdir(parents=True)
+    (d / "2026-12-12_x.md").write_text("- 删除 Wyrmscale Coat:\n", encoding="utf-8")   # md 里有
+    (d / "2026-12-12_x.json").write_text(json.dumps(["Other"]), encoding="utf-8")       # JSON 里没有
+    monkeypatch.chdir(tmp_path)
+    assert kb.main(["mark-stale"]) == 0
+    assert kb.load_entries(tmp_path / "docs/kb")[0]["status"] == "有效"

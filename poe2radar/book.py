@@ -6,6 +6,7 @@
 refresh 返回 1 表示覆盖率超门槛(资料已写出,但不要合并,交 Claude 排查)。
 """
 import argparse
+import json
 import re
 import shutil
 import sys
@@ -89,7 +90,8 @@ def cmd_refresh(repo: Path, get=http_get, fetch: bool = True, today: Optional[st
     pages_dir = repo / PAGES
     keep = {p: (pages_dir / p).read_text(encoding="utf-8") for p in MANUAL_PAGES if (pages_dir / p).exists()}
     changes_dir = pages_dir / "变更"
-    kept_changes = {p.name: p.read_text(encoding="utf-8") for p in changes_dir.glob("*.md")} if changes_dir.exists() else {}
+    kept_changes = {p.name: p.read_text(encoding="utf-8") for p in changes_dir.glob("*")
+                    if p.suffix in (".md", ".json")} if changes_dir.exists() else {}
     if pages_dir.exists():
         shutil.rmtree(pages_dir)
     for rel, text in render_all(new).items():
@@ -116,6 +118,9 @@ def cmd_refresh(repo: Path, get=http_get, fetch: bool = True, today: Optional[st
                 n += 1
                 path = changes_dir / f"{base}_{n}.md"
             path.write_text(render_diff(d, old, new, ov, nv), encoding="utf-8")
+            # 完整清单:md 最多列 200 条/节,知识库过期标记读这个 JSON(同名 .json)
+            all_keys = sorted({k for sec in d.values() for lst in sec.values() for k in lst})
+            path.with_suffix(".json").write_text(json.dumps(all_keys, ensure_ascii=False), encoding="utf-8")
     bad = over_threshold(new["coverage"])
     print("覆盖率:", {k: v for k, v in new["coverage"].items() if k != "counts"}, new["coverage"]["counts"])
     if bad:

@@ -43,19 +43,18 @@ def zh_names(lines: List[Dict], namespace: str) -> Dict[str, str]:
 
 
 def coe_weights(coe: Dict) -> Dict[str, Optional[int]]:
-    """(词缀组|物品等级) → 权重;多个底子给的值不一致、或为 0/1 占位时为 None。"""
+    """(词缀组|物品等级) → 权重;忽略 0/1 占位后,多个底子给的值不一致、或没有有效值时为 None。"""
     groups = {m["id_modifier"]: json.loads(m.get("modgroups") or "[]") for m in coe["modifiers"]["seq"]}
     seen: Dict[str, set] = {}
     for mid, per_base in coe.get("tiers", {}).items():
         for tiers in per_base.values():
             for t in tiers:
                 for g in groups.get(mid, []):
-                    seen.setdefault(f"{g}|{int(t['ilvl'])}", set()).add(int(t["weighting"]))
-    out: Dict[str, Optional[int]] = {}
-    for k, ws in seen.items():
-        w = next(iter(ws)) if len(ws) == 1 else None
-        out[k] = w if w is not None and w > 1 else None
-    return out
+                    w = int(t["weighting"])
+                    seen.setdefault(f"{g}|{int(t['ilvl'])}", set())
+                    if w > 1:                       # 0/1 是别的底子上的占位,不参与比较
+                        seen[f"{g}|{int(t['ilvl'])}"].add(w)
+    return {k: (next(iter(ws)) if len(ws) == 1 else None) for k, ws in seen.items()}
 
 
 def _trade_types(trade_items: Dict, groups, unique: bool) -> Dict[str, Dict]:
@@ -119,7 +118,8 @@ def _equipment(src, tidx, zh_item, weights):
                 "zh": zh_item.get(name), "class": v["item_class"], "tags": v.get("tags") or [],
                 "drop_level": v.get("drop_level"), "req": v.get("requirements") or {},
                 "props": {k: props[k] for k in PROP_KEYS if props.get(k) is not None},
-                "implicits": [strip_markup(raw_mods[i].get("text")) for i in v.get("implicits") or [] if i in raw_mods],
+                "implicits": [strip_markup(raw_mods[i]["text"]) for i in v.get("implicits") or []
+                              if i in raw_mods and raw_mods[i].get("text")],   # 隐藏的固有词条(text 为空)不收
                 "pool": pid})
         for a in ("prefix", "suffix"):
             for ids in p[a].values():

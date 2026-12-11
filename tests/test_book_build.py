@@ -56,3 +56,21 @@ def test_deterministic():
     a = json.dumps(build(tiny_src()), ensure_ascii=False, sort_keys=True)
     b = json.dumps(build(tiny_src()), ensure_ascii=False, sort_keys=True)
     assert a == b
+
+
+def test_implicit_without_text_is_skipped():
+    src = tiny_src()
+    src["mods"]["HiddenImp"] = {"text": None, "stats": [], "generation_type": "unique", "domain": "item"}
+    src["base_items"]["B1"]["implicits"] = ["HiddenImp"]
+    assert build(src)["bases"]["Rusted Cuirass"]["implicits"] == []
+
+
+def test_coe_weights_ignore_placeholders():
+    from poe2radar.book_build import coe_weights
+    coe = {"modifiers": {"seq": [{"id_modifier": "1", "modgroups": "[\"G\"]"}, {"id_modifier": "2", "modgroups": "[\"G\"]"},
+                                 {"id_modifier": "3", "modgroups": "[\"H\"]"}]},
+           "tiers": {"1": {"10": [{"ilvl": "1", "weighting": "1000"}], "11": [{"ilvl": "1", "weighting": "1"}]},
+                     "2": {"10": [{"ilvl": "1", "weighting": "0"}]},
+                     "3": {"10": [{"ilvl": "1", "weighting": "1000"}], "11": [{"ilvl": "1", "weighting": "500"}]}}}
+    w = coe_weights(coe)
+    assert w["G|1"] == 1000 and w["H|1"] is None

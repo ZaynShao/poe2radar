@@ -1,0 +1,4321 @@
+{
+ "Adaptive Alloy": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "適應合金"
+ },
+ "Adaptive Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Attribute modifiers on a ring or amulet\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a ring or amulet to apply it.",
+  "stack": 20,
+  "zh": "適性催化劑"
+ },
+ "Adept Rune": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in any Equipment to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "嫻熟符文"
+ },
+ "Albino Rhoa Feather": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "A discarded Avian feather with an unknown purpose",
+  "stack": 10,
+  "zh": "白化的羽毛"
+ },
+ "Aldur's Legacy": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in any non-Corrupted Kalguuran or Ezomyte Unique to destroy that Unique and create a new Rune.",
+  "directions": "",
+  "stack": 10,
+  "zh": "阿德爾的傳承"
+ },
+ "Aldur's Saga": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next Logbook\nadds special modifiers to revealed Grand Expedition areas",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "阿德爾的傳奇"
+ },
+ "Altered Collarbone": {
+  "class": "StackableCurrency",
+  "description": "Desecrates a Rare Amulet, Ring or Belt with a\nchance for otherworldly modifiers",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 20,
+  "zh": "畸變的鎖骨"
+ },
+ "Amanamu's Gaze": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "阿姆那姆的邪眼"
+ },
+ "Ancient Collarbone": {
+  "class": "StackableCurrency",
+  "description": "Desecrates a Rare Amulet, Ring or Belt",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 20,
+  "zh": "古老的鎖骨"
+ },
+ "Ancient Concentrated Liquid Fear": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Right click this item then left click a Rare Time-Lost Jewel to apply it.",
+  "stack": 10,
+  "zh": "遠古濃縮液態恐懼"
+ },
+ "Ancient Concentrated Liquid Isolation": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Right click this item then left click a Rare Time-Lost Jewel to apply it.",
+  "stack": 10,
+  "zh": "遠古濃縮液態孤立"
+ },
+ "Ancient Concentrated Liquid Suffering": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Right click this item then left click a Rare Time-Lost Jewel to apply it.",
+  "stack": 10,
+  "zh": "遠古濃縮液態苦難"
+ },
+ "Ancient Diluted Liquid Greed": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Right click this item then left click a Rare Time-Lost Jewel to apply it.",
+  "stack": 10,
+  "zh": "遠古稀釋的液態貪婪"
+ },
+ "Ancient Diluted Liquid Guilt": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Right click this item then left click a Rare Time-Lost Jewel to apply it.",
+  "stack": 10,
+  "zh": "遠古稀釋的液態罪惡"
+ },
+ "Ancient Diluted Liquid Ire": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Right click this item then left click a Rare Time-Lost Jewel to apply it.",
+  "stack": 10,
+  "zh": "遠古稀釋的液態憤怒"
+ },
+ "Ancient Infuser": {
+  "class": "StackableCurrency",
+  "description": "Modifies a Tablet unpredictably and Corrupts it",
+  "directions": "Right click this item then left click on a Tablet to apply it.",
+  "stack": 10,
+  "zh": "遠古灌注器"
+ },
+ "Ancient Jawbone": {
+  "class": "StackableCurrency",
+  "description": "Desecrates a Rare Weapon or Quiver",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 20,
+  "zh": "古老的顎骨"
+ },
+ "Ancient Liquid Despair": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Right click this item then left click a Rare Time-Lost Jewel to apply it.",
+  "stack": 10,
+  "zh": "遠古液態絕望"
+ },
+ "Ancient Liquid Disgust": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Right click this item then left click a Rare Time-Lost Jewel to apply it.",
+  "stack": 10,
+  "zh": "遠古液態厭惡"
+ },
+ "Ancient Liquid Envy": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Right click this item then left click a Rare Time-Lost Jewel to apply it.",
+  "stack": 10,
+  "zh": "遠古液態忌妒"
+ },
+ "Ancient Liquid Paranoia": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Right click this item then left click a Rare Time-Lost Jewel to apply it.",
+  "stack": 10,
+  "zh": "遠古液態偏執"
+ },
+ "Ancient Potent Liquid Contempt": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Right click this item then left click a Rare Time-Lost Jewel to apply it.",
+  "stack": 10,
+  "zh": "遠古增幅液態怨恨"
+ },
+ "Ancient Potent Liquid Ferocity": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Right click this item then left click a Rare Time-Lost Jewel to apply it.",
+  "stack": 10,
+  "zh": "遠古增幅液態蔑視"
+ },
+ "Ancient Potent Liquid Melancholy": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Right click this item then left click a Rare Time-Lost Jewel to apply it.",
+  "stack": 10,
+  "zh": "遠古增幅液態憂鬱"
+ },
+ "Ancient Rib": {
+  "class": "StackableCurrency",
+  "description": "Desecrates a Rare Armour",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 20,
+  "zh": "古老的肋骨"
+ },
+ "Ancient Rune of Animosity": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Talisman to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "遠古敵意符文"
+ },
+ "Ancient Rune of Control": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a  Quarterstaff to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "遠古控制符文"
+ },
+ "Ancient Rune of Decay": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Wand to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "遠古腐朽符文"
+ },
+ "Ancient Rune of Detonation": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Crossbow to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "遠古引爆符文"
+ },
+ "Ancient Rune of Discovery": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Staff to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "遠古探索符文"
+ },
+ "Ancient Rune of Dueling": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Buckler to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "遠古決鬥符文"
+ },
+ "Ancient Rune of Prowess": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Spear to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "遠古卓越符文"
+ },
+ "Ancient Rune of Retaliation": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "遠古復仇符文"
+ },
+ "Ancient Rune of Shattering": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a One Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "遠古粉碎符文"
+ },
+ "Ancient Rune of Splinters": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Bow to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "遠古分裂符文"
+ },
+ "Ancient Rune of Witchcraft": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Focus to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "遠古巫術符文"
+ },
+ "Ancient Rune of the Horde": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "遠古部族符文"
+ },
+ "Ancient Rune of the Titan": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Two Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "遠古泰坦符文"
+ },
+ "Arcanist's Etcher": {
+  "class": "StackableCurrency",
+  "description": "Improves the quality of a wand, staff or sceptre",
+  "directions": "Right click this item then left click a wand, staff or sceptre to apply it.",
+  "stack": 20,
+  "zh": "奧術蝕刻師"
+ },
+ "Architect's Orb": {
+  "class": "StackableCurrency",
+  "description": "Modifies a Corrupted Equipment or Jewel item unpredictably or destroys it",
+  "directions": "Right click this item then left click on a corrupted item to apply it.",
+  "stack": 10,
+  "zh": "策匠石"
+ },
+ "Armourer's Scrap": {
+  "class": "StackableCurrency",
+  "description": "Improves the quality of an armour",
+  "directions": "Right click this item then left click an armour to apply it.",
+  "stack": 20,
+  "zh": "護甲片"
+ },
+ "Artificer's Orb": {
+  "class": "StackableCurrency",
+  "description": "Adds an Augment Socket to a Martial Weapon, wand, staff or Armour",
+  "directions": "Right click this item then left click a Martial Weapon, wand, staff or Armour to apply it.",
+  "stack": 20,
+  "zh": "巧匠石"
+ },
+ "Artificer's Shard": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "A stack of 10 shards becomes an Artificer's Orb.",
+  "stack": 10,
+  "zh": "工匠碎片"
+ },
+ "Astrid's Creativity": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in any Equipment to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "阿斯垂德的創造"
+ },
+ "Atmohua's Soul Core of Retreat": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour or a Focus to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "艾特瑪哈的撤退靈魂核心"
+ },
+ "Atziri's Soul Core of Alacrity": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 10,
+  "zh": "阿茲里的敏捷靈魂核心"
+ },
+ "Atziri's Soul Core of Devotion": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 10,
+  "zh": "阿茲里的奉獻靈魂核心"
+ },
+ "Atziri's Soul Core of Inoculation": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 10,
+  "zh": "阿茲里的免疫靈魂核心"
+ },
+ "Atziri's Soul Core of Vitality": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 10,
+  "zh": "阿茲里的活力靈魂核心"
+ },
+ "Azmeri Reliquary Key": {
+  "class": "VaultKey",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "阿茲莫里的寶庫鑰匙"
+ },
+ "Bear Idol": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet or Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "巨熊魔偶"
+ },
+ "Betrayal of Aldur": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Rare Weapon to apply its effect to that item. Transforms modifiers upon socketing, further added modifiers will not be transformed. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 10,
+  "zh": "阿德爾的背叛"
+ },
+ "Black Scythe Artifact": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "This item is no longer usable.",
+  "stack": 20,
+  "zh": "黑暗血鐮文物"
+ },
+ "Blacksmith's Whetstone": {
+  "class": "StackableCurrency",
+  "description": "Improves the quality of a martial weapon",
+  "directions": "Right click this item then left click a martial weapon to apply it.",
+  "stack": 20,
+  "zh": "磨刀石"
+ },
+ "Blazing Flux": {
+  "class": "StackableCurrency",
+  "description": "Transforms all Cold and Lightning Resistance modifiers on an item to equivalent Fire Resistance modifiers",
+  "directions": "Right click this item then left click on a magic or rare item to apply it.",
+  "stack": 10,
+  "zh": "烈火熔劑"
+ },
+ "Boar Idol": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in Gloves or a Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "野豬魔偶"
+ },
+ "Body Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "肉體符文"
+ },
+ "Breach Splinter": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "Combine 300 Splinters to create a Revelatory Wombgift.",
+  "stack": 300,
+  "zh": "裂痕斷片"
+ },
+ "Breath of Aldur": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Rare Weapon to apply its effect to that item. Transforms modifiers upon socketing, further added modifiers will not be transformed. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 10,
+  "zh": "阿德爾的吐息"
+ },
+ "Broken Circle Artifact": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "This item is no longer usable.",
+  "stack": 20,
+  "zh": "破碎之環文物"
+ },
+ "Cadigan's Epiphany": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved or replaced. ",
+  "directions": "",
+  "stack": 10,
+  "zh": "卡迪根的頓悟"
+ },
+ "Carapace Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Armour, Evasion and Energy Shield modifiers on a ring or amulet\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a ring or amulet to apply it.",
+  "stack": 20,
+  "zh": "甲殼催化劑"
+ },
+ "Carved Cunning": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "雕紋狡詰"
+ },
+ "Carved Majesty": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "雕紋威嚴"
+ },
+ "Carved Mischief": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "雕紋惡戲"
+ },
+ "Carved Tenacity": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "雕紋堅韌"
+ },
+ "Cat Idol": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in Gloves or a Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "靈貓魔偶"
+ },
+ "Celestial Alloy": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "星界合金"
+ },
+ "Chance Shard": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "A stack of 10 shards becomes an Orb of Chance.",
+  "stack": 10,
+  "zh": "機率碎片"
+ },
+ "Chaos Orb": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new random modifier",
+  "directions": "Right click this item then left click a rare item to apply it.",
+  "stack": 20,
+  "zh": "混沌石"
+ },
+ "Charging Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "充能符文"
+ },
+ "Chayula's Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Chaos modifiers on a ring or amulet\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a ring or amulet to apply it.",
+  "stack": 20,
+  "zh": "夏烏拉的催化劑"
+ },
+ "Chilling Flux": {
+  "class": "StackableCurrency",
+  "description": "Transforms all Fire and Lightning Resistance modifiers on an item to equivalent Cold Resistance modifiers",
+  "directions": "Right click this item then left click on a magic or rare item to apply it.",
+  "stack": 10,
+  "zh": "冰寒熔劑"
+ },
+ "Cholotl's Soul Core of War": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Bow to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "斯拉托的戰爭靈魂核心"
+ },
+ "Citaqualotl's Soul Core of Foulness": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Martial Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "希特克拉多的腐壞靈魂核心"
+ },
+ "Citaqualotl's Thesis": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "希特克拉多的假說"
+ },
+ "Concentrated Liquid Fear": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Basic Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+  "stack": 10,
+  "zh": "濃縮液態恐懼"
+ },
+ "Concentrated Liquid Isolation": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Basic Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+  "stack": 10,
+  "zh": "濃縮液態孤立"
+ },
+ "Concentrated Liquid Suffering": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Basic Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+  "stack": 10,
+  "zh": "濃縮液態苦難"
+ },
+ "Core Destabiliser": {
+  "class": "StackableCurrency",
+  "description": "Modifies a Soul Core unpredictably, with a chance to destroy it",
+  "directions": "Right click this item then left click on a soul core to apply it.",
+  "stack": 10,
+  "zh": "核心擾亂器"
+ },
+ "Countess Seske's Rune of Archery": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Bow to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "伯爵夫人瑟絲可的箭術符文"
+ },
+ "Courtesan Mannan's Rune of Cruelty": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "花魁蔓南的殘酷符文"
+ },
+ "Crackling Flux": {
+  "class": "StackableCurrency",
+  "description": "Transforms all Fire and Cold Resistance modifiers on an item to equivalent Lightning Resistance modifiers",
+  "directions": "Right click this item then left click on a magic or rare item to apply it.",
+  "stack": 10,
+  "zh": "碎雷熔劑"
+ },
+ "Craiceann's Rune of Recovery": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "奎爾珊的恢復符文"
+ },
+ "Craiceann's Rune of Warding": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "奎爾珊的守護符文"
+ },
+ "Cryptic Key": {
+  "class": "StackableCurrency",
+  "description": "Opens an unopened Strongbox allowing it to be opened an additional time",
+  "directions": "Right click this item then left click a Strongbox to open it. May only be used once per Strongbox.",
+  "stack": 1,
+  "zh": "晦澀之鑰"
+ },
+ "Crystallised Corruption": {
+  "class": "StackableCurrency",
+  "description": "Modifies a Corrupted Skill Gem unpredictably or destroys it",
+  "directions": "Right click this item then left click on a corrupted gem to apply it.",
+  "stack": 10,
+  "zh": "結晶腐化"
+ },
+ "Cyclonic Alloy": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "氣旋合金"
+ },
+ "Desert Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "沙漠符文"
+ },
+ "Diluted Liquid Greed": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Basic Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+  "stack": 10,
+  "zh": "稀釋的液態貪婪"
+ },
+ "Diluted Liquid Guilt": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Basic Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+  "stack": 10,
+  "zh": "稀釋的液態罪惡"
+ },
+ "Diluted Liquid Ire": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Basic Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+  "stack": 10,
+  "zh": "稀釋的液態憤怒"
+ },
+ "Divine Orb": {
+  "class": "StackableCurrency",
+  "description": "Randomises the numeric values of modifiers on an item",
+  "directions": "Right click this item then left click an item to apply it.",
+  "stack": 10,
+  "zh": "神聖石"
+ },
+ "Emergent Instinct": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "直覺湧現"
+ },
+ "Emergent Possibility": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "潛能湧現"
+ },
+ "Emergent Protection": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "護佑湧現"
+ },
+ "Emergent Vigour": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "活力湧現"
+ },
+ "Esh's Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Lightning modifiers on a ring or amulet\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a ring or amulet to apply it.",
+  "stack": 20,
+  "zh": "艾許的催化劑"
+ },
+ "Essence of Abrasion": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "磨礪精髓"
+ },
+ "Essence of Alacrity": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "輕快精髓"
+ },
+ "Essence of Battle": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "戰鬥精髓"
+ },
+ "Essence of Command": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "命令精髓"
+ },
+ "Essence of Delirium": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "譫妄精髓"
+ },
+ "Essence of Electricity": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "電能精髓"
+ },
+ "Essence of Enhancement": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "強化精髓"
+ },
+ "Essence of Flames": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "烈焰精髓"
+ },
+ "Essence of Grounding": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "接地精髓"
+ },
+ "Essence of Haste": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "迅捷精髓"
+ },
+ "Essence of Horror": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "極恐精髓"
+ },
+ "Essence of Hysteria": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "浮誇精髓"
+ },
+ "Essence of Ice": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "寒冰精髓"
+ },
+ "Essence of Insanity": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "錯亂精髓"
+ },
+ "Essence of Insulation": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "隔絕精髓"
+ },
+ "Essence of Opulence": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "豐裕精髓"
+ },
+ "Essence of Ruin": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "毀滅精髓"
+ },
+ "Essence of Seeking": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "探尋精髓"
+ },
+ "Essence of Sorcery": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "巫術精髓"
+ },
+ "Essence of Thawing": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "解凍精髓"
+ },
+ "Essence of the Abyss": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "深淵精髓"
+ },
+ "Essence of the Body": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "肉體精髓"
+ },
+ "Essence of the Breach": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "裂痕精髓"
+ },
+ "Essence of the Infinite": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "無限精髓"
+ },
+ "Essence of the Mind": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "心智精髓"
+ },
+ "Estazunti's Soul Core of Convalescence": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Boots or a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "艾斯祖太的康復靈魂核心"
+ },
+ "Exalted Orb": {
+  "class": "StackableCurrency",
+  "description": "Augments a Rare item with a new random modifier",
+  "directions": "Right click this item then left click a rare item to apply it. Rare items can have up to six random modifiers.",
+  "stack": 20,
+  "zh": "崇高石"
+ },
+ "Exceptional Verisium": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "Can be used at the Verisium Anvil to transform Equipment.",
+  "stack": 50,
+  "zh": "卓越維里西姆"
+ },
+ "Exotic Coinage": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "This item is no longer usable.",
+  "stack": 20,
+  "zh": "異域幣鑄"
+ },
+ "Expansive Alloy": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "延展合金"
+ },
+ "Farrul's Rune of Grace": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "費爾羅的優雅符文"
+ },
+ "Farrul's Rune of the Chase": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "費爾羅的追擊符文"
+ },
+ "Farrul's Rune of the Hunt": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Martial Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "費爾羅的狩獵符文"
+ },
+ "Fenumus' Rune of Agony": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "菲恩絲的苦痛符文"
+ },
+ "Fenumus' Rune of Draining": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "菲恩絲的流失符文"
+ },
+ "Fenumus' Rune of Spinning": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "菲恩絲的轉動符文"
+ },
+ "Flesh Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Life modifiers on a ring or amulet\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a ring or amulet to apply it.",
+  "stack": 20,
+  "zh": "血肉催化劑"
+ },
+ "Fox Idol": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour or Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "狐狸魔偶"
+ },
+ "Fracturing Orb": {
+  "class": "StackableCurrency",
+  "description": "Fracture a random modifier on a rare item with at least 4 modifiers, locking it in place.",
+  "directions": "Right click this item then left click a rare item to apply it. Cannot be used on Fractured items.",
+  "stack": 20,
+  "zh": "破裂石"
+ },
+ "Gemcutter's Prism": {
+  "class": "StackableCurrency",
+  "description": "Improves the quality of a Skill Gem",
+  "directions": "Right click this item then left click a skill gem to apply it.",
+  "stack": 20,
+  "zh": "寶石匠的稜鏡"
+ },
+ "Glacial Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "冰川符文"
+ },
+ "Glassblower's Bauble": {
+  "class": "StackableCurrency",
+  "description": "Improves the quality of a flask",
+  "directions": "Right click this item then left click a flask to apply it.",
+  "stack": 20,
+  "zh": "玻璃彈珠"
+ },
+ "Gnawed Collarbone": {
+  "class": "StackableCurrency",
+  "description": "Desecrates a Rare Amulet, Ring or Belt",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 20,
+  "zh": "破碎的鎖骨"
+ },
+ "Gnawed Jawbone": {
+  "class": "StackableCurrency",
+  "description": "Desecrates a Rare Weapon or Quiver",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 20,
+  "zh": "破碎的顎骨"
+ },
+ "Gnawed Rib": {
+  "class": "StackableCurrency",
+  "description": "Desecrates a Rare Armour",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 20,
+  "zh": "破碎的肋骨"
+ },
+ "Greater Adept Rune": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in any Equipment to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "高階嫻熟符文"
+ },
+ "Greater Body Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "高階肉體符文"
+ },
+ "Greater Chaos Orb": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new random modifier",
+  "directions": "Right click this item then left click a rare item to apply it.",
+  "stack": 20,
+  "zh": "高階混沌石"
+ },
+ "Greater Charging Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "高階充能符文"
+ },
+ "Greater Desert Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "高階沙漠符文"
+ },
+ "Greater Essence of Abrasion": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "高階磨礪精髓"
+ },
+ "Greater Essence of Alacrity": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "高階輕快精髓"
+ },
+ "Greater Essence of Battle": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "高階戰鬥精髓"
+ },
+ "Greater Essence of Command": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "高階命令精髓"
+ },
+ "Greater Essence of Electricity": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "高階電能精髓"
+ },
+ "Greater Essence of Enhancement": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "高階強化精髓"
+ },
+ "Greater Essence of Flames": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "高階烈焰精髓"
+ },
+ "Greater Essence of Grounding": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "高階接地精髓"
+ },
+ "Greater Essence of Haste": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "高階迅捷精髓"
+ },
+ "Greater Essence of Ice": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "高階寒冰精髓"
+ },
+ "Greater Essence of Insulation": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "高階隔絕精髓"
+ },
+ "Greater Essence of Opulence": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "高階豐裕精髓"
+ },
+ "Greater Essence of Ruin": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "高階毀滅精髓"
+ },
+ "Greater Essence of Seeking": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "高階探尋精髓"
+ },
+ "Greater Essence of Sorcery": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "高階巫術精髓"
+ },
+ "Greater Essence of Thawing": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "高階解凍精髓"
+ },
+ "Greater Essence of the Body": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "高階肉體精髓"
+ },
+ "Greater Essence of the Infinite": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "高階無限精髓"
+ },
+ "Greater Essence of the Mind": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "高階心智精髓"
+ },
+ "Greater Exalted Orb": {
+  "class": "StackableCurrency",
+  "description": "Augments a Rare item with a new random modifier",
+  "directions": "Right click this item then left click a rare item to apply it. Rare items can have up to six random modifiers.",
+  "stack": 20,
+  "zh": "高階崇高石"
+ },
+ "Greater Glacial Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "高階冰川符文"
+ },
+ "Greater Inspiration Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "高階啟發符文"
+ },
+ "Greater Iron Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "高階鍛鐵符文"
+ },
+ "Greater Jeweller's Orb": {
+  "class": "StackableCurrency",
+  "description": "Sets a Skill Gem to have 4 Support Gem Sockets",
+  "directions": "Right click this item then left click a Skill Gem to apply it. Can only apply to Skill Gems with fewer than 4 Support Gem Sockets.",
+  "stack": 20,
+  "zh": "高階工匠石"
+ },
+ "Greater Mind Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "高階心靈符文"
+ },
+ "Greater Orb of Augmentation": {
+  "class": "StackableCurrency",
+  "description": "Augments a Magic item with a new random modifier",
+  "directions": "Right click this item then left click a magic item to apply it. Magic items can have up to two random modifiers.",
+  "stack": 30,
+  "zh": "高階增幅石"
+ },
+ "Greater Orb of Transmutation": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Normal item to a Magic item with 1 modifier",
+  "directions": "Right click this item then left click a normal item to apply it.",
+  "stack": 40,
+  "zh": "高階蛻變石"
+ },
+ "Greater Rebirth Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "高階重生符文"
+ },
+ "Greater Regal Orb": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding 1 modifier",
+  "directions": "Right click this item then left click a magic item to apply it. Current modifiers are retained and a new one is added.",
+  "stack": 20,
+  "zh": "高階富豪石"
+ },
+ "Greater Resolve Rune": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in any Equipment to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "高階決心符文"
+ },
+ "Greater Robust Rune": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in any Equipment to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "高階堅實符文"
+ },
+ "Greater Rune of Alacrity": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "高階迅捷符文"
+ },
+ "Greater Rune of Leadership": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "高階領導符文"
+ },
+ "Greater Rune of Nobility": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "高階崇高符文"
+ },
+ "Greater Rune of Tithing": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "高階奉獻符文"
+ },
+ "Greater Stone Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "高階岩石符文"
+ },
+ "Greater Storm Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "高階暴風符文"
+ },
+ "Greater Vision Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "高階遠見符文"
+ },
+ "Greater Ward Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "高階保護符文"
+ },
+ "Guatelitzi's Soul Core of Endurance": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "瓜特利斯的的耐久靈魂核心"
+ },
+ "Guatelitzi's Thesis": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "瓜特利斯的假說"
+ },
+ "Hawk Idol": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour or Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "翔鷹魔偶"
+ },
+ "Hayoxi's Soul Core of Heatproofing": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet or Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "荷霖蔡的隔熱靈魂核心"
+ },
+ "Hedgewitch Assandra's Rune of Wisdom": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Wand or a Staff to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "流浪女巫艾珊德菈的智慧符文"
+ },
+ "Hinekora's Lock": {
+  "class": "StackableCurrency",
+  "description": "Allows an item to foresee the result of the next Currency item used on it\nModifying the item in any way removes the ability to foresee",
+  "directions": "Right click this item then left click an item to apply it.",
+  "stack": 10,
+  "zh": "悉妮蔻拉的髮絲"
+ },
+ "Idol of Alira": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet or Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "阿莉亞魔偶"
+ },
+ "Idol of Eeshta": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet or Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "義許塔魔偶"
+ },
+ "Idol of Egrin": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet or Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "埃格林魔偶"
+ },
+ "Idol of Eramir": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour or Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "艾米爾魔偶"
+ },
+ "Idol of Greust": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Shield, a Buckler or a Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "古斯特魔偶"
+ },
+ "Idol of Grold": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in Gloves or a Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "格羅德魔偶"
+ },
+ "Idol of Kraityn": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in Gloves or a Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "克雷頓魔偶"
+ },
+ "Idol of Maxarius": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour or Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "瑪薩里歐斯魔偶"
+ },
+ "Idol of Oak": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in Boots or a Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "歐克魔偶"
+ },
+ "Idol of Ralakesh": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet or Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "芮勒蓋許魔偶"
+ },
+ "Idol of Silk": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Shield, Buckler or a Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "斯克魔偶"
+ },
+ "Idol of Sirrius": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in Gloves or a Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "席里斯魔偶"
+ },
+ "Idol of Thruldana": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Martial Weapon or a Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "特盧達納魔偶"
+ },
+ "Idol of Yeena": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in Boots or a Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "伊娜魔偶"
+ },
+ "Idol of the Martyr": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "烈士魔偶"
+ },
+ "Idol of the Pharisee": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "偽善魔偶"
+ },
+ "Idol of the Sycophant": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "奉承魔偶"
+ },
+ "Inspiration Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "啟發符文"
+ },
+ "Ire of Aldur": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Rare Weapon to apply its effect to that item. Transforms modifiers upon socketing, further added modifiers will not be transformed. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 10,
+  "zh": "阿德爾的聖怒"
+ },
+ "Iron Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "鍛鐵符文"
+ },
+ "Jiquani's Soul Core of Abundance": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "吉卡尼的豐饒靈魂核心"
+ },
+ "Jiquani's Soul Core of Automation": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "吉卡尼的自動化靈魂核心"
+ },
+ "Jiquani's Soul Core of Malediction": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "吉卡尼的惡語靈魂核心"
+ },
+ "Jiquani's Soul Core of Munitions": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "吉卡尼的彈藥靈魂核心"
+ },
+ "Jiquani's Soul Core of Quaking": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "吉卡尼的震顫靈魂核心"
+ },
+ "Jiquani's Soul Core of Radiance": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "吉卡尼的輝耀靈魂核心"
+ },
+ "Jiquani's Soul Core of Rallying": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "吉卡尼的號召靈魂核心"
+ },
+ "Jiquani's Soul Core of Rippling": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "吉卡尼的漣漪靈魂核心"
+ },
+ "Jiquani's Soul Core of Severing": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "吉卡尼的斷切靈魂核心"
+ },
+ "Jiquani's Soul Core of Snares": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "吉卡尼的陷阱靈魂核心"
+ },
+ "Jiquani's Soul Core of Squalls": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "吉卡尼的狂風靈魂核心"
+ },
+ "Jiquani's Soul Core of Targeting": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "吉卡尼的索敵靈魂核心"
+ },
+ "Jiquani's Soul Core of Thundering": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "吉卡尼的雷鳴靈魂核心"
+ },
+ "Jiquani's Thesis": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "吉卡尼的假說"
+ },
+ "Kamasa's Orb of Sacrifice": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Corruption Enchantment on a Rare Amulet, Ring or Belt\r\nand removes a random Modifier",
+  "directions": "Right click this item then left click on a corrupted item to apply it.",
+  "stack": 10,
+  "zh": "卡瑪薩奉獻寶珠"
+ },
+ "Katla's Gloom": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 10,
+  "zh": "卡特拉的愁悵"
+ },
+ "Kolr's Hunt": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 10,
+  "zh": "克洛爾的狩獵"
+ },
+ "Kopec's Orb of Sacrifice": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Corruption Enchantment on a Rare Armour\r\nand removes a random Modifier",
+  "directions": "Right click this item then left click on a corrupted item to apply it.",
+  "stack": 10,
+  "zh": "科佩克奉獻寶珠"
+ },
+ "Kurgal's Gaze": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "柯戈的邪眼"
+ },
+ "Lady Hestra's Rune of Winter": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Martial Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "赫絲緹菈女士的寒冬符文"
+ },
+ "Legacy of A Worthy Foe": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．崇敬之敵"
+ },
+ "Legacy of Adonia's Ego": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Wand to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．艾多尼亞的自負"
+ },
+ "Legacy of Alkem Eira": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．神諭"
+ },
+ "Legacy of Amor Mandragora": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "傳承．阿莫爾．曼德拉戈拉"
+ },
+ "Legacy of Ashrend": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．拂燼"
+ },
+ "Legacy of Blackbraid": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．黑辮"
+ },
+ "Legacy of Brain Rattler": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Two Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．腦亂者"
+ },
+ "Legacy of Bramblejack": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．刺棘寶甲"
+ },
+ "Legacy of Briarpatch": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "傳承．薔薇眼罩"
+ },
+ "Legacy of Briskwrap": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "傳承．荒途"
+ },
+ "Legacy of Bristleboar": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．鬃豬"
+ },
+ "Legacy of Brynhand's Mark": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a One Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．布林漢的印記"
+ },
+ "Legacy of Bushwhack": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．突襲"
+ },
+ "Legacy of Candlemaker": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．製燭者"
+ },
+ "Legacy of Chernobog's Pillar": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．五芒屏障"
+ },
+ "Legacy of Crown of Thorns": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "傳承．刺棘之冠"
+ },
+ "Legacy of Cursecarver": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Wand to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．咒刻者"
+ },
+ "Legacy of Deathblow": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．致命一擊"
+ },
+ "Legacy of Deidbell": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．喪鐘"
+ },
+ "Legacy of Dionadair": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．捍衛者"
+ },
+ "Legacy of Duality": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "傳承．二元性"
+ },
+ "Legacy of Dunkelhalt": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Buckler to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．唐克哈特"
+ },
+ "Legacy of Dusk Vigil": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Staff to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．暗暮守夜"
+ },
+ "Legacy of Edyrn's Tusks": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．埃狄恩的曲牙"
+ },
+ "Legacy of Elevore": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．愛勒弗"
+ },
+ "Legacy of Erian's Cobble": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．埃里安的鵝卵石"
+ },
+ "Legacy of Ezomyte Peak": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．艾茲麥的榮光"
+ },
+ "Legacy of Facebreaker": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "傳承．毀面者"
+ },
+ "Legacy of Foxshade": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．狐毛鎧"
+ },
+ "Legacy of Greymake": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．灰製"
+ },
+ "Legacy of Hoghunt": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Two Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．獵豬"
+ },
+ "Legacy of Horns of Bynden": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．賓登之角"
+ },
+ "Legacy of Hrimnor's Hymn": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Two Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．雷姆諾的奪命樂具"
+ },
+ "Legacy of Ironbound": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "傳承．鐵縛者"
+ },
+ "Legacy of Keeper of the Arc": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．電弧守護者"
+ },
+ "Legacy of Kingsguard": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "傳承．皇家衛甲"
+ },
+ "Legacy of Legionstride": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．帝國之靴"
+ },
+ "Legacy of Lifesprig": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "傳承．生機之記"
+ },
+ "Legacy of Mjölner": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "傳承．沉默之雷"
+ },
+ "Legacy of Northpaw": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．北方之爪"
+ },
+ "Legacy of Oaksworn": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "傳承．橡誓者"
+ },
+ "Legacy of Obern's Bastion": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．歐伯恩的壁壘"
+ },
+ "Legacy of Olrovasara": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a One Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．歐洛瓦沙拉"
+ },
+ "Legacy of Quill Rain": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Bow to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．驟雨之弦"
+ },
+ "Legacy of Rondel de Ezo": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "傳承．隆德爾．德．艾佐"
+ },
+ "Legacy of Runeseeker's Call": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "傳承．符文探求者之喚"
+ },
+ "Legacy of Serle's Grit": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a One Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．瑟雷之握"
+ },
+ "Legacy of Spiteful Floret": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "傳承．怨毒花蕊"
+ },
+ "Legacy of Starkonja's Head": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "傳承．斯塔空加之首"
+ },
+ "Legacy of Svalinn": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．史瓦林"
+ },
+ "Legacy of The Blood Thorn": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "傳承．血棘"
+ },
+ "Legacy of The Knight-errant": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．漂泊騎士"
+ },
+ "Legacy of The Sentry": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a  Quarterstaff to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．哨兵"
+ },
+ "Legacy of The Smiling Knight": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．微笑騎士"
+ },
+ "Legacy of The Unleashed": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "傳承．束縛"
+ },
+ "Legacy of The Vile Knight": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．惡劣騎士"
+ },
+ "Legacy of Trampletoe": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．踐踏之鞋"
+ },
+ "Legacy of Trenchtimbre": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a One Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．壕溝之音"
+ },
+ "Legacy of Twisted Empyrean": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "傳承．畸變星穹"
+ },
+ "Legacy of Tyranny's Grip": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "傳承．暴政之握"
+ },
+ "Legacy of Wanderlust": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．苦行之履"
+ },
+ "Legacy of Wings of Caelyn": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．凱林之翼"
+ },
+ "Legacy of Wulfsbane": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．狼之禍"
+ },
+ "Lesser Adept Rune": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in any Equipment to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "低階嫻熟符文"
+ },
+ "Lesser Body Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "低階肉體符文"
+ },
+ "Lesser Desert Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "低階沙漠符文"
+ },
+ "Lesser Essence of Abrasion": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "低階磨礪精髓"
+ },
+ "Lesser Essence of Alacrity": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "低階輕快精髓"
+ },
+ "Lesser Essence of Battle": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "低階戰鬥精髓"
+ },
+ "Lesser Essence of Command": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "低階命令精髓"
+ },
+ "Lesser Essence of Electricity": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "低階電能精髓"
+ },
+ "Lesser Essence of Enhancement": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "低階強化精髓"
+ },
+ "Lesser Essence of Flames": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "低階烈焰精髓"
+ },
+ "Lesser Essence of Grounding": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "低階接地精髓"
+ },
+ "Lesser Essence of Haste": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "低階迅捷精髓"
+ },
+ "Lesser Essence of Ice": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "低階寒冰精髓"
+ },
+ "Lesser Essence of Insulation": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "低階隔絕精髓"
+ },
+ "Lesser Essence of Opulence": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "低階豐裕精髓"
+ },
+ "Lesser Essence of Ruin": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "低階毀滅精髓"
+ },
+ "Lesser Essence of Seeking": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "低階探尋精髓"
+ },
+ "Lesser Essence of Sorcery": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "低階巫術精髓"
+ },
+ "Lesser Essence of Thawing": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "低階解凍精髓"
+ },
+ "Lesser Essence of the Body": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "低階肉體精髓"
+ },
+ "Lesser Essence of the Infinite": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "低階無限精髓"
+ },
+ "Lesser Essence of the Mind": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+  "directions": "Right click this item then left click a Magic item to apply it.",
+  "stack": 10,
+  "zh": "低階心智精髓"
+ },
+ "Lesser Glacial Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "低階冰川符文"
+ },
+ "Lesser Inspiration Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "低階啟發符文"
+ },
+ "Lesser Iron Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "低階鍛鐵符文"
+ },
+ "Lesser Jeweller's Orb": {
+  "class": "StackableCurrency",
+  "description": "Sets a Skill Gem to have 3 Support Gem Sockets",
+  "directions": "Right click this item then left click a Skill Gem to apply it. Can only apply to Skill Gems with fewer than 3 Support Gem Sockets.",
+  "stack": 20,
+  "zh": "低階工匠石"
+ },
+ "Lesser Mind Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "低階心靈符文"
+ },
+ "Lesser Rebirth Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "低階重生符文"
+ },
+ "Lesser Resolve Rune": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in any Equipment to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "低階決心符文"
+ },
+ "Lesser Robust Rune": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in any Equipment to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "低階堅實符文"
+ },
+ "Lesser Stone Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "低階岩石符文"
+ },
+ "Lesser Storm Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "低階暴風符文"
+ },
+ "Lesser Vision Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "低階遠見符文"
+ },
+ "Lesser Ward Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "低階保護符文"
+ },
+ "Liquid Despair": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Basic Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+  "stack": 10,
+  "zh": "液態絕望"
+ },
+ "Liquid Disgust": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Basic Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+  "stack": 10,
+  "zh": "液態厭惡"
+ },
+ "Liquid Envy": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Basic Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+  "stack": 10,
+  "zh": "液態忌妒"
+ },
+ "Liquid Paranoia": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Basic Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+  "stack": 10,
+  "zh": "液態偏執"
+ },
+ "Liquid Verisium": {
+  "class": "StackableCurrency",
+  "description": "Immediately start a Runic Remnant Encounter with a random Runic Inscription",
+  "directions": "Right click this item then left click a Runic Remnant to apply it.",
+  "stack": 20,
+  "zh": "液態維里西姆"
+ },
+ "Masterwork Rune": {
+  "class": "SoulCore",
+  "description": "Place into an Augment Socket containing any tiered Rune to upgrade that Rune.",
+  "directions": "",
+  "stack": 10,
+  "zh": "匠鍛符文"
+ },
+ "Medved's Crest of the Circle": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "Can be used at the Verisium Anvil to transform Unique items.",
+  "stack": 10,
+  "zh": "梅德偉的圓環之徽"
+ },
+ "Medved's Saga": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next Logbook\nguarantees a Medved encounter in the revealed Biome",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "梅德偉的傳奇"
+ },
+ "Medved's Tending": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 10,
+  "zh": "梅德偉的照料"
+ },
+ "Mind Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "心靈符文"
+ },
+ "Mirror of Kalandra": {
+  "class": "StackableCurrency",
+  "description": "Creates a Mirrored copy of an item",
+  "directions": "Right click this item then left click an equipable non-unique item to apply it. Mirrored copies cannot be modified.",
+  "stack": 10,
+  "zh": "卡蘭德的魔鏡"
+ },
+ "Mystic Alloy": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "秘能合金"
+ },
+ "Necrotic Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Minion modifiers on a ring or amulet\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a ring or amulet to apply it.",
+  "stack": 20,
+  "zh": "死靈催化劑"
+ },
+ "Neural Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Mana modifiers on a ring or amulet\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a ring or amulet to apply it.",
+  "stack": 20,
+  "zh": "神經催化劑"
+ },
+ "Olroth's Crest of the Sun": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "Can be used at the Verisium Anvil to transform Unique items.",
+  "stack": 10,
+  "zh": "奧爾羅斯的烈陽之徽"
+ },
+ "Olroth's Reliquary Key": {
+  "class": "VaultKey",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "奧爾羅斯的寶庫鑰匙"
+ },
+ "Olroth's Saga": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next Logbook\nguarantees an Olroth encounter in the revealed Biome",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "奧爾羅斯的傳奇"
+ },
+ "Omen of Abyssal Echoes": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory the next time you\nreveal Desecrated modifiers you can reroll the options once",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "深淵迴響之兆"
+ },
+ "Omen of Amelioration": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory will\nprevent 75% of Experience loss when you die",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered. Only one Omen can be triggered from combat in each instance.",
+  "stack": 10,
+  "zh": "改善之兆"
+ },
+ "Omen of Answered Prayers": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory the next\nShrine you click on will grant an additional Effect",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered. Only one Omen can be triggered from combat in each instance.",
+  "stack": 10,
+  "zh": "回應祈禱之兆"
+ },
+ "Omen of Bartering": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nsold item's Gold value will be incorrectly assessed by the Vendor",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "還價之兆"
+ },
+ "Omen of Catalysing Exaltation": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nExalted Orb will consume all Catalyst Quality to increase\nthe chance of the corresponding type of Modifier",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "催化喜悅之兆"
+ },
+ "Omen of Chance": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nOrb of Chance will not destroy the Item",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "機會之兆"
+ },
+ "Omen of Chaotic Effectiveness": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nChaos Orb will replace all Modifiers on a Waystone\nwith Modifiers that do not grant Monster Effectiveness",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "混沌效用之兆"
+ },
+ "Omen of Chaotic Monsters": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nChaos Orb will replace all Modifiers on a Waystone\nwith Modifiers that do not grant Monster Rarity",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "混沌怪物之兆"
+ },
+ "Omen of Chaotic Quantity": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nChaos Orb will replace all Modifiers on a Waystone\nwith Modifiers that do not grant Pack Size",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "混沌數量之兆"
+ },
+ "Omen of Chaotic Rarity": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nChaos Orb will replace all Modifiers on a Waystone\nwith Modifiers that do not grant Item Rarity",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "混沌稀有度之兆"
+ },
+ "Omen of Corruption": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nVaal Orb will always result in change",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "腐化之兆"
+ },
+ "Omen of Dextral Alchemy": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nOrb of Alchemy will result in the maximum number of suffix modifiers",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "右旋煉金之兆"
+ },
+ "Omen of Dextral Annulment": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nOrb of Annulment will remove only suffix modifiers",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "右旋廢止之兆"
+ },
+ "Omen of Dextral Coronation": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nRegal Orb will add only suffix modifiers",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "右旋加冕之兆"
+ },
+ "Omen of Dextral Crystallisation": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nPerfect or Corrupted Essence will remove only Suffix modifiers",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "右旋結晶之兆"
+ },
+ "Omen of Dextral Erasure": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nChaos Orb will remove only suffix modifiers",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "右旋抺除之兆"
+ },
+ "Omen of Dextral Exaltation": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nExalted Orb will add only suffix modifiers",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "右旋提升之兆"
+ },
+ "Omen of Dextral Necromancy": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nDesecration attempt will add only suffix modifiers",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "右旋死靈術之兆"
+ },
+ "Omen of Gambling": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nGamble purchase will have a 50% chance of costing no Gold\nand not consuming this Omen",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "博弈之兆"
+ },
+ "Omen of Greater Annulment": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nOrb of Annulment will remove two modifiers",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "大幅廢止之兆"
+ },
+ "Omen of Greater Exaltation": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nExalted Orb will add two random modifiers",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "大幅提升之兆"
+ },
+ "Omen of Homogenising Coronation": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nRegal Orb will add a Modifier of the same\ntype as an existing Modifier on the Item",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "均勻加冕之兆"
+ },
+ "Omen of Homogenising Exaltation": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nExalted Orb will add a Modifier of the same\ntype as an existing Modifier on the Item",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "均勻喜悅之兆"
+ },
+ "Omen of Light": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nOrb of Annulment will remove only Desecrated modifiers",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "光明之兆"
+ },
+ "Omen of Putrefaction": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nDesecration attempt will replace all modifiers on the item\ncreating an item with up to 6 Unrevealed modifiers and Corrupting the item",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "腐敗之兆"
+ },
+ "Omen of Recombination": {
+  "class": "Omen",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "重組之兆"
+ },
+ "Omen of Refreshment": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory will\nfully recover your flask and charm charges when you reach Low Life",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered. Only one Omen can be triggered from combat in each instance.",
+  "stack": 10,
+  "zh": "刷新之兆"
+ },
+ "Omen of Reinforcements": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory the next\nRogue Exile you encounter will summon an ally",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered. Only one Omen can be triggered from combat in each instance.",
+  "stack": 10,
+  "zh": "增援之兆"
+ },
+ "Omen of Resurgence": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory\nfully recover your Life, Mana and Energy Shield when you reach Low Life",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered. Only one Omen can be triggered from combat in each instance.",
+  "stack": 10,
+  "zh": "復興之兆"
+ },
+ "Omen of Sanctification": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nDivine Orb used on a Rare item will Sanctify it",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "聖化之兆"
+ },
+ "Omen of Secret Compartments": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory the next\nStrongbox you click on will be reopenable",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered. Only one Omen can be triggered from combat in each instance.",
+  "stack": 10,
+  "zh": "密室之兆"
+ },
+ "Omen of Sinistral Alchemy": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nOrb of Alchemy will result in the maximum number of prefix modifiers",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "左旋煉金之兆"
+ },
+ "Omen of Sinistral Annulment": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nOrb of Annulment will remove only prefix modifiers",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "左旋廢止之兆"
+ },
+ "Omen of Sinistral Coronation": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nRegal Orb will add only prefix modifiers",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "左旋加冕之兆"
+ },
+ "Omen of Sinistral Crystallisation": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nPerfect or Corrupted Essence will remove only Prefix modifiers",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "左旋結晶之兆"
+ },
+ "Omen of Sinistral Erasure": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nChaos Orb will remove only prefix modifiers",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "左旋抺除之兆"
+ },
+ "Omen of Sinistral Exaltation": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nExalted Orb will add only prefix modifiers",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "左旋提升之兆"
+ },
+ "Omen of Sinistral Necromancy": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nDesecration attempt will add only prefix modifiers",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "左旋死靈術之兆"
+ },
+ "Omen of Whittling": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nChaos Orb will remove the lowest level modifier",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "削切之兆"
+ },
+ "Omen of the Ancients": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nOrb of Chance will upgrade the Item to a random\nUnique of the same Item Class",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "遠古之兆"
+ },
+ "Omen of the Blackblooded": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nWeapon or Jewellery Desecration attempt will guarantee a random Kurgal modifier",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "黑血者之兆"
+ },
+ "Omen of the Blessed": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nDivine Orb will only reroll Implicit Modifiers",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "祝福之兆"
+ },
+ "Omen of the Hunt": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory the next\nPossessed monster you kill will Release and manifest all Azmeri Spirits",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered. Only one Omen can be triggered from combat in each instance.",
+  "stack": 10,
+  "zh": "狩獵之兆"
+ },
+ "Omen of the Liege": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nWeapon or Jewellery Desecration attempt will guarantee a random Amanamu modifier",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "諸侯之兆"
+ },
+ "Omen of the Sovereign": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next\nWeapon or Jewellery Desecration attempt will guarantee a random Ulaman modifier",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "領主之兆"
+ },
+ "Opiloti's Soul Core of Assault": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "歐派理堤的攻擊靈魂核心"
+ },
+ "Orb of Alchemy": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Normal or Magic item to a Rare item with 4 random modifiers",
+  "directions": "Right click this item then left click a normal or magic item to apply it. Current modifiers are not retained.",
+  "stack": 20,
+  "zh": "點金石"
+ },
+ "Orb of Annulment": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier from an item",
+  "directions": "Right click this item then left click on a magic or rare item to apply it.",
+  "stack": 20,
+  "zh": "無效石"
+ },
+ "Orb of Augmentation": {
+  "class": "StackableCurrency",
+  "description": "Augments a Magic item with a new random modifier",
+  "directions": "Right click this item then left click a magic item to apply it. Magic items can have up to two random modifiers.",
+  "stack": 30,
+  "zh": "增幅石"
+ },
+ "Orb of Chance": {
+  "class": "StackableCurrency",
+  "description": "Unpredictably either upgrades a Normal item to Unique rarity or destroys it",
+  "directions": "Right click this item then left click a normal item to apply it.",
+  "stack": 10,
+  "zh": "機會石"
+ },
+ "Orb of Extraction": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "萃取石"
+ },
+ "Orb of Transmutation": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Normal item to a Magic item with 1 modifier",
+  "directions": "Right click this item then left click a normal item to apply it.",
+  "stack": 40,
+  "zh": "蛻變石"
+ },
+ "Order Artifact": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "This item is no longer usable.",
+  "stack": 20,
+  "zh": "秩序文物"
+ },
+ "Owl Idol": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Focus or a Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "夜梟魔偶"
+ },
+ "Ox Idol": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Shield, a Buckler or a Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "公牛魔偶"
+ },
+ "Panther Idol": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour or Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "花豹魔偶"
+ },
+ "Passion of Aldur": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Rare Weapon to apply its effect to that item. Transforms modifiers upon socketing, further added modifiers will not be transformed. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 10,
+  "zh": "阿德爾的熱情"
+ },
+ "Perfect Adept Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "完美嫻熟符文"
+ },
+ "Perfect Body Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "完美肉體符文"
+ },
+ "Perfect Chaos Orb": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new random modifier",
+  "directions": "Right click this item then left click a rare item to apply it.",
+  "stack": 20,
+  "zh": "完美混沌石"
+ },
+ "Perfect Charging Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "完美充能符文"
+ },
+ "Perfect Desert Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "完美沙漠符文"
+ },
+ "Perfect Essence of Abrasion": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "完美磨礪精髓"
+ },
+ "Perfect Essence of Alacrity": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "完美輕快精髓"
+ },
+ "Perfect Essence of Battle": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "完美戰鬥精髓"
+ },
+ "Perfect Essence of Command": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "完美命令精髓"
+ },
+ "Perfect Essence of Electricity": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "完美電能精髓"
+ },
+ "Perfect Essence of Enhancement": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "完美強化精髓"
+ },
+ "Perfect Essence of Flames": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "完美烈焰精髓"
+ },
+ "Perfect Essence of Grounding": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "完美接地精髓"
+ },
+ "Perfect Essence of Haste": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "完美迅捷精髓"
+ },
+ "Perfect Essence of Ice": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "完美寒冰精髓"
+ },
+ "Perfect Essence of Insulation": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "完美隔絕精髓"
+ },
+ "Perfect Essence of Opulence": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "完美豐裕精髓"
+ },
+ "Perfect Essence of Ruin": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "完美毀滅精髓"
+ },
+ "Perfect Essence of Seeking": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "完美探尋精髓"
+ },
+ "Perfect Essence of Sorcery": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "完美巫術精髓"
+ },
+ "Perfect Essence of Thawing": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "完美解凍精髓"
+ },
+ "Perfect Essence of the Body": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "完美肉體精髓"
+ },
+ "Perfect Essence of the Infinite": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "完美無限精髓"
+ },
+ "Perfect Essence of the Mind": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "完美心智精髓"
+ },
+ "Perfect Exalted Orb": {
+  "class": "StackableCurrency",
+  "description": "Augments a Rare item with a new random modifier",
+  "directions": "Right click this item then left click a rare item to apply it. Rare items can have up to six random modifiers.",
+  "stack": 20,
+  "zh": "完美崇高石"
+ },
+ "Perfect Flux": {
+  "class": "StackableCurrency",
+  "description": "Upgrades the Skills on an item to Level 20",
+  "directions": "Right click this item then left click an item to apply it.",
+  "stack": 10,
+  "zh": "完美熔劑"
+ },
+ "Perfect Glacial Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "完美冰川符文"
+ },
+ "Perfect Inspiration Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "完美啟發符文"
+ },
+ "Perfect Iron Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "完美鍛鐵符文"
+ },
+ "Perfect Jeweller's Orb": {
+  "class": "StackableCurrency",
+  "description": "Sets a Skill Gem to have 5 Support Gem Sockets",
+  "directions": "Right click this item then left click a Skill Gem to apply it. Can only apply to Skill Gems with fewer than 5 Support Gem Sockets.",
+  "stack": 20,
+  "zh": "完美工匠石"
+ },
+ "Perfect Mind Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "完美心靈符文"
+ },
+ "Perfect Orb of Augmentation": {
+  "class": "StackableCurrency",
+  "description": "Augments a Magic item with a new random modifier",
+  "directions": "Right click this item then left click a magic item to apply it. Magic items can have up to two random modifiers.",
+  "stack": 30,
+  "zh": "完美增幅石"
+ },
+ "Perfect Orb of Transmutation": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Normal item to a Magic item with 1 modifier",
+  "directions": "Right click this item then left click a normal item to apply it.",
+  "stack": 40,
+  "zh": "完美蛻變石"
+ },
+ "Perfect Rebirth Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "完美重生符文"
+ },
+ "Perfect Regal Orb": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding 1 modifier",
+  "directions": "Right click this item then left click a magic item to apply it. Current modifiers are retained and a new one is added.",
+  "stack": 20,
+  "zh": "完美富豪石"
+ },
+ "Perfect Resolve Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "完美決心符文"
+ },
+ "Perfect Robust Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "完美堅實符文"
+ },
+ "Perfect Stone Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "完美岩石符文"
+ },
+ "Perfect Storm Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "完美暴風符文"
+ },
+ "Perfect Vision Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "完美遠見符文"
+ },
+ "Perfect Ward Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "完美保護符文"
+ },
+ "Petition Splinter": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "This item is no longer usable.",
+  "stack": 300,
+  "zh": "願力斷片"
+ },
+ "Potent Liquid Contempt": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Basic Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+  "stack": 10,
+  "zh": "增幅液態怨恨"
+ },
+ "Potent Liquid Ferocity": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Basic Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+  "stack": 10,
+  "zh": "增幅液態蔑視"
+ },
+ "Potent Liquid Melancholy": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifer and Augments a Rare Basic Jewel with a\nnew guaranteed Crafted modifier",
+  "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
+  "stack": 10,
+  "zh": "增幅液態憂鬱"
+ },
+ "Preserved Collarbone": {
+  "class": "StackableCurrency",
+  "description": "Desecrates a Rare Amulet, Ring or Belt",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 20,
+  "zh": "保存良好的鎖骨"
+ },
+ "Preserved Cranium": {
+  "class": "StackableCurrency",
+  "description": "Desecrates a Rare Jewel",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 20,
+  "zh": "保存良好的顱骨"
+ },
+ "Preserved Jawbone": {
+  "class": "StackableCurrency",
+  "description": "Desecrates a Rare Weapon or Quiver",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 20,
+  "zh": "保存良好的顎骨"
+ },
+ "Preserved Rib": {
+  "class": "StackableCurrency",
+  "description": "Desecrates a Rare Armour",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 20,
+  "zh": "保存良好的肋骨"
+ },
+ "Preserved Vertebrae": {
+  "class": "StackableCurrency",
+  "description": "Desecrates a Rare Waystone",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 20,
+  "zh": "保存良好的脊椎"
+ },
+ "Primate Idol": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet or Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "靈長魔偶"
+ },
+ "Prismatic Alloy": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "煥彩合金"
+ },
+ "Protective Alloy": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "防護合金"
+ },
+ "Quipolatl's Soul Core of Flow": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "克特帕托的流動靈魂核心"
+ },
+ "Quipolatl's Thesis": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "克特帕托的假說"
+ },
+ "Rabbit Idol": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour or Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "狡兔魔偶"
+ },
+ "Raven-Touched Shard": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 10,
+  "zh": "渡鴉碎片"
+ },
+ "Reaver Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Attack modifiers on a ring or amulet\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a ring or amulet to apply it.",
+  "stack": 20,
+  "zh": "掠奪催化劑"
+ },
+ "Rebirth Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "重生符文"
+ },
+ "Refined Adaptive Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Attribute modifiers on a jewel\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a jewel to apply it.",
+  "stack": 20,
+  "zh": "精製適性催化劑"
+ },
+ "Refined Carapace Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Armour, Evasion and Energy Shield modifiers on a jewel\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a jewel to apply it.",
+  "stack": 20,
+  "zh": "精製甲殼催化劑"
+ },
+ "Refined Chayula's Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Chaos modifiers on a jewel\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a jewel to apply it.",
+  "stack": 20,
+  "zh": "精製夏烏拉的催化劑"
+ },
+ "Refined Esh's Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Lightning modifiers on a jewel\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a jewel to apply it.",
+  "stack": 20,
+  "zh": "精製艾許的催化劑"
+ },
+ "Refined Flesh Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Life modifiers on a jewel\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a jewel to apply it.",
+  "stack": 20,
+  "zh": "精製血肉催化劑"
+ },
+ "Refined Necrotic Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Minion modifiers on a jewel\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a jewel to apply it.",
+  "stack": 20,
+  "zh": "精製死靈催化劑"
+ },
+ "Refined Neural Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Mana modifiers on a jewel\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a jewel to apply it.",
+  "stack": 20,
+  "zh": "精製神經催化劑"
+ },
+ "Refined Reaver Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Attack modifiers on a jewel\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a jewel to apply it.",
+  "stack": 20,
+  "zh": "精製掠奪催化劑"
+ },
+ "Refined Sibilant Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Caster modifiers on a jewel\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a jewel to apply it.",
+  "stack": 20,
+  "zh": "精製嘶鳴催化劑"
+ },
+ "Refined Skittering Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Speed modifiers on a jewel\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a jewel to apply it.",
+  "stack": 20,
+  "zh": "精製飛掠催化劑"
+ },
+ "Refined Tul's Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Cold modifiers on a jewel\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a jewel to apply it.",
+  "stack": 20,
+  "zh": "精製托沃的催化劑"
+ },
+ "Refined Uul-Netol's Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Physical modifiers on a jewel\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a jewel to apply it.",
+  "stack": 20,
+  "zh": "精製烏爾尼多的催化劑"
+ },
+ "Refined Xoph's Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Fire modifiers on a jewel\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a jewel to apply it.",
+  "stack": 20,
+  "zh": "精製索伏的催化劑"
+ },
+ "Regal Orb": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Magic item to a Rare item, adding 1 modifier",
+  "directions": "Right click this item then left click a magic item to apply it. Current modifiers are retained and a new one is added.",
+  "stack": 20,
+  "zh": "富豪石"
+ },
+ "Regal Shard": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "A stack of 10 shards becomes a Regal Orb.",
+  "stack": 10,
+  "zh": "富豪石碎片"
+ },
+ "Resolve Rune": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in any Equipment to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "決心符文"
+ },
+ "Revered Starlit Ore": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "Can be used at the Verisium Anvil to forge a new Unique item.",
+  "stack": 1,
+  "zh": "崇敬星耀礦石"
+ },
+ "Ritualistic Reliquary Key": {
+  "class": "VaultKey",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "儀式寶庫鑰匙"
+ },
+ "Robust Rune": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in any Equipment to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "堅實符文"
+ },
+ "Rogue's Marker": {
+  "class": "StackableCurrency",
+  "description": "Creates a portal to the Rogue Harbour from a Town or Hideout\nUsed as Currency for services in the Rogue Harbour",
+  "directions": "Right click on this item while in a Town or Hideout to use it.",
+  "stack": 50000,
+  "zh": "盜賊之印"
+ },
+ "Rune of Accumulation": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Ranged Weapon or pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "崇敬積累符文"
+ },
+ "Rune of Acrobatics": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a weapon or pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "崇敬巧技符文"
+ },
+ "Rune of Confrontation": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Quarterstaff or Spear to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "崇敬對峙符文"
+ },
+ "Rune of Consistency": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Wand, Staff or Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "崇敬連貫符文"
+ },
+ "Rune of Culmination": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a One Hand Mace, Quarterstaff, or pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "崇敬終點符文"
+ },
+ "Rune of Foundations": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "崇敬基準符文"
+ },
+ "Rune of Reach": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Wand, Staff or Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "崇敬觸及符文"
+ },
+ "Rune of Renown": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Caster Weapon or pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "崇敬聲望符文"
+ },
+ "Rune of Vital Flame": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Mace or Talisman to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "崇敬生命火焰符文"
+ },
+ "Rune of Vitality": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon, Shield or Buckler to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "崇敬活力符文"
+ },
+ "Rune of the Blossom": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "崇敬精通符文"
+ },
+ "Rune of the Hunt": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Sceptre or pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "崇敬狩獵符文"
+ },
+ "Rune of the Prism": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "崇敬稜鏡符文"
+ },
+ "Runic Alloy": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "符文合金"
+ },
+ "Runic Splinter": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "This item is no longer usable.",
+  "stack": 300,
+  "zh": "符文斷片"
+ },
+ "Sacred Bloom": {
+  "class": "AtlasCurrency",
+  "description": "Adds a Viridian Wildwood to a Map and all Maps connected to it",
+  "directions": "Right click this item then left click an Endgame World Area to apply it.",
+  "stack": 1,
+  "zh": "聖綻之花"
+ },
+ "Saqawal's Rune of Erosion": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "斯卡沃的侵蝕符文"
+ },
+ "Saqawal's Rune of Memory": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "斯卡沃的記憶符文"
+ },
+ "Saqawal's Rune of the Sky": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "斯卡沃的天空符文"
+ },
+ "Scroll of Wisdom": {
+  "class": "StackableCurrency",
+  "description": "Identifies an item",
+  "directions": "Right click this item then left click an unidentified item to apply it.",
+  "stack": 40,
+  "zh": "知識卷軸"
+ },
+ "Serle's Triumph": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in any Equipment to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 10,
+  "zh": "瑟雷的凱旋"
+ },
+ "Shattered Triskelion": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "Can be repaired at the Verisium Anvil.",
+  "stack": 1,
+  "zh": "破碎三曲"
+ },
+ "Sibilant Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Caster modifiers on a ring or amulet\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a ring or amulet to apply it.",
+  "stack": 20,
+  "zh": "嘶鳴催化劑"
+ },
+ "Simulacrum Splinter": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "Combine 300 Splinters to create a Simulacrum.",
+  "stack": 300,
+  "zh": "幻像斷片"
+ },
+ "Skittering Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Speed modifiers on a ring or amulet\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a ring or amulet to apply it.",
+  "stack": 20,
+  "zh": "飛掠催化劑"
+ },
+ "Snake Idol": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in Gloves or a Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "蝮蛇魔偶"
+ },
+ "Soul Core of Atmohua": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "艾特瑪哈靈魂核心"
+ },
+ "Soul Core of Azcapa": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon or a pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "艾斯卡巴靈魂核心"
+ },
+ "Soul Core of Cholotl": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "斯拉托靈魂核心"
+ },
+ "Soul Core of Citaqualotl": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "希特克拉多靈魂核心"
+ },
+ "Soul Core of Jiquani": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon or a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "吉卡尼靈魂核心"
+ },
+ "Soul Core of Opiloti": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon or a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "歐派理堤靈魂核心"
+ },
+ "Soul Core of Puhuarte": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon or a pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "普希瓦爾靈魂核心"
+ },
+ "Soul Core of Quipolatl": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon or a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "克特帕托靈魂核心"
+ },
+ "Soul Core of Tacati": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "特卡蒂靈魂核心"
+ },
+ "Soul Core of Ticaba": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon, a Body Armour or a Shield to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "堤卡巴靈魂核心"
+ },
+ "Soul Core of Topotante": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon or a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "塔普塔特靈魂核心"
+ },
+ "Soul Core of Tzamoto": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon or a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "薩摩特靈魂核心"
+ },
+ "Soul Core of Vizoma": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": null
+ },
+ "Soul Core of Xopec": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon or a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "柔派克靈魂核心"
+ },
+ "Soul Core of Zalatl": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon or a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "札爾特靈魂核心"
+ },
+ "Soul Core of Zantipi": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "善堤比靈魂核心"
+ },
+ "Sovereign Alloy": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "君主合金"
+ },
+ "Stag Idol": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet or Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "雄鹿魔偶"
+ },
+ "Stoat Idol": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour or Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "白鼬魔偶"
+ },
+ "Stone Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "岩石符文"
+ },
+ "Storm Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "暴風符文"
+ },
+ "Sun Artifact": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "This item is no longer usable.",
+  "stack": 20,
+  "zh": "豔陽文物"
+ },
+ "Swift Alloy": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "迅捷合金"
+ },
+ "Tacati's Soul Core of Affliction": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "特卡蒂的苦痛靈魂核心"
+ },
+ "Tangmazu's Reliquary Key": {
+  "class": "VaultKey",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "湯馬祖的寶庫鑰匙"
+ },
+ "Tecrod's Gaze": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "特克羅德的邪眼"
+ },
+ "Thane Girt's Rune of Wildness": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Wand or a Staff to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "爵士格特的野性符文"
+ },
+ "Thane Grannell's Rune of Mastery": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "爵士格蘭內爾的專精符文"
+ },
+ "Thane Leld's Rune of Spring": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Martial Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "爵士勒爾德的暖春符文"
+ },
+ "Thane Myrk's Rune of Summer": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Martial Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "爵士邁爾克的盛夏符文"
+ },
+ "Thaumaturgic Flux (Level 10)": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Kalguuran Skill Gem to level 10",
+  "directions": "Right click this item then left click a Kalguuran Skill gem to apply it.",
+  "stack": 20,
+  "zh": "奇術熔劑（等級10）"
+ },
+ "Thaumaturgic Flux (Level 11)": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Kalguuran Skill Gem to level 11",
+  "directions": "Right click this item then left click a Kalguuran Skill gem to apply it.",
+  "stack": 20,
+  "zh": "奇術熔劑（等級11）"
+ },
+ "Thaumaturgic Flux (Level 12)": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Kalguuran Skill Gem to level 12",
+  "directions": "Right click this item then left click a Kalguuran Skill gem to apply it.",
+  "stack": 20,
+  "zh": "奇術熔劑（等級12）"
+ },
+ "Thaumaturgic Flux (Level 13)": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Kalguuran Skill Gem to level 13",
+  "directions": "Right click this item then left click a Kalguuran Skill gem to apply it.",
+  "stack": 20,
+  "zh": "奇術熔劑（等級13）"
+ },
+ "Thaumaturgic Flux (Level 14)": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Kalguuran Skill Gem to level 14",
+  "directions": "Right click this item then left click a Kalguuran Skill gem to apply it.",
+  "stack": 20,
+  "zh": "奇術熔劑（等級14）"
+ },
+ "Thaumaturgic Flux (Level 15)": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Kalguuran Skill Gem to level 15",
+  "directions": "Right click this item then left click a Kalguuran Skill gem to apply it.",
+  "stack": 20,
+  "zh": "奇術熔劑（等級15）"
+ },
+ "Thaumaturgic Flux (Level 16)": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Kalguuran Skill Gem to level 16",
+  "directions": "Right click this item then left click a Kalguuran Skill gem to apply it.",
+  "stack": 20,
+  "zh": "奇術熔劑（等級16）"
+ },
+ "Thaumaturgic Flux (Level 17)": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Kalguuran Skill Gem to level 17",
+  "directions": "Right click this item then left click a Kalguuran Skill gem to apply it.",
+  "stack": 20,
+  "zh": "奇術熔劑（等級17）"
+ },
+ "Thaumaturgic Flux (Level 18)": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Kalguuran Skill Gem to level 18",
+  "directions": "Right click this item then left click a Kalguuran Skill gem to apply it.",
+  "stack": 20,
+  "zh": "奇術熔劑（等級18）"
+ },
+ "Thaumaturgic Flux (Level 19)": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Kalguuran Skill Gem to level 19",
+  "directions": "Right click this item then left click a Kalguuran Skill gem to apply it.",
+  "stack": 20,
+  "zh": "奇術熔劑（等級19）"
+ },
+ "Thaumaturgic Flux (Level 20)": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Kalguuran Skill Gem to level 20",
+  "directions": "Right click this item then left click a Kalguuran Skill gem to apply it.",
+  "stack": 20,
+  "zh": "奇術熔劑（等級20）"
+ },
+ "Thaumaturgic Flux (Level 8)": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Kalguuran Skill Gem to level 8",
+  "directions": "Right click this item then left click a Kalguuran Skill gem to apply it.",
+  "stack": 20,
+  "zh": "奇術熔劑（等級8）"
+ },
+ "Thaumaturgic Flux (Level 9)": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Kalguuran Skill Gem to level 9",
+  "directions": "Right click this item then left click a Kalguuran Skill gem to apply it.",
+  "stack": 20,
+  "zh": "奇術熔劑（等級9）"
+ },
+ "The Arbiter's Reliquary Key": {
+  "class": "VaultKey",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "仲裁者的寶庫鑰匙"
+ },
+ "The Greatwolf's Rune of Claws": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "巨狼之爪符文"
+ },
+ "The Greatwolf's Rune of Willpower": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "巨狼意志符文"
+ },
+ "The Runebinder's Alloy": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "符文縛者的合金"
+ },
+ "The Runefather's Alloy": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "符文之父的合金"
+ },
+ "The Trialmaster's Reliquary Key": {
+  "class": "VaultKey",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "試煉大師的寶庫鑰匙"
+ },
+ "Thrud's Might": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 10,
+  "zh": "索魯德的強權"
+ },
+ "Topotante's Soul Core of Dampening": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "托波譚提的阻挫靈魂核心"
+ },
+ "Transcendent Alloy": {
+  "class": "StackableCurrency",
+  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "directions": "Right click this item then left click a Rare item to apply it.",
+  "stack": 10,
+  "zh": "超凡合金"
+ },
+ "Transmutation Shard": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "A stack of 10 shards becomes an Orb of Transmutation",
+  "stack": 10,
+  "zh": "蛻變石碎片"
+ },
+ "Tul's Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Cold modifiers on a ring or amulet\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a ring or amulet to apply it.",
+  "stack": 20,
+  "zh": "托沃的催化劑"
+ },
+ "Twilight Reliquary Key": {
+  "class": "VaultKey",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "黎明寶庫鑰匙"
+ },
+ "Tzamoto's Soul Core of Ferocity": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "薩摩特的狂暴靈魂核心"
+ },
+ "Uhtred's Crest of the Chalice": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "Can be used at the Verisium Anvil to transform Unique items.",
+  "stack": 10,
+  "zh": "烏特雷的聖杯之徽"
+ },
+ "Uhtred's Saga": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next Logbook\nguarantees an Uhtred encounter in the revealed Biome",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "烏特雷的傳奇"
+ },
+ "Uhtred's Sidereus": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved or replaced. ",
+  "directions": "",
+  "stack": 10,
+  "zh": "烏特雷的星空"
+ },
+ "Ulaman's Gaze": {
+  "class": "SoulCore",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "烏拉曼的邪眼"
+ },
+ "Uromoti's Soul Core of Attenuation": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "烏爾摩堤的消減靈魂核心"
+ },
+ "Uul-Netol's Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Physical modifiers on a ring or amulet\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a ring or amulet to apply it.",
+  "stack": 20,
+  "zh": "烏爾尼多的催化劑"
+ },
+ "Vaal Arcanist's Infuser": {
+  "class": "StackableCurrency",
+  "description": "Improves the quality of a wand, staff or sceptre,\nexceeding maximum quality by up to 10% with a chance of Corrupting it",
+  "directions": "Right click this item then left click a wand, staff or sceptre to apply it. Can only be used on items at or above maximum quality.",
+  "stack": 10,
+  "zh": "瓦爾奧術師的灌注器"
+ },
+ "Vaal Armourer's Infuser": {
+  "class": "StackableCurrency",
+  "description": "Improves the quality of an Armour,\nexceeding maximum quality by up to 10% with a chance of Corrupting it",
+  "directions": "Right click this item then left click an armour to apply it. Can only be used on items at or above maximum quality.",
+  "stack": 10,
+  "zh": "瓦爾護甲鍛造師的灌注器"
+ },
+ "Vaal Blacksmith's Infuser": {
+  "class": "StackableCurrency",
+  "description": "Improves the quality of a Martial Weapon,\nexceeding maximum quality by up to 10% with a chance of Corrupting it",
+  "directions": "Right click this item then left click a martial weapon to apply it. Can only be used on items at or above maximum quality.",
+  "stack": 10,
+  "zh": "瓦爾鐵匠的灌注器"
+ },
+ "Vaal Catalysing Infuser": {
+  "class": "StackableCurrency",
+  "description": "Improves the quality of a ring or amulet,\nexceeding maximum quality by up to 10% with a chance of Corrupting it",
+  "directions": "Right click this item then left click a ring or amulet to apply it. Can only be used on items at or above maximum quality.",
+  "stack": 10,
+  "zh": "瓦爾催化灌注器"
+ },
+ "Vaal Cultivation Orb": {
+  "class": "StackableCurrency",
+  "description": "Replaces up to 2 modifiers on a Corrupted Vaal Unique\nReplaces other Uniques with a Corrupted Unique of the same Item Class",
+  "directions": "Right click this item then left click on a unique item to apply it.",
+  "stack": 10,
+  "zh": "瓦爾栽培寶珠"
+ },
+ "Vaal Orb": {
+  "class": "StackableCurrency",
+  "description": "Modifies an item unpredictably and Corrupts it",
+  "directions": "Right click this item then left click an item to corrupt it. Corrupted items cannot be modified again.",
+  "stack": 20,
+  "zh": "瓦爾寶珠"
+ },
+ "Vaal Siphoner": {
+  "class": "IncubatorStackable",
+  "description": "Adds a kill threshold to a Corrupted Rare Jewellery item, when threshold is met\nSiphons a random modifier and improves the numeric values of other modifiers",
+  "directions": "Right click this item then left click on a corrupted rare jewellery item to apply it.",
+  "stack": 10,
+  "zh": "瓦爾虹吸器"
+ },
+ "Venerable Starlit Ore": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "Can be used at the Verisium Anvil to forge a new Unique item.",
+  "stack": 1,
+  "zh": "古老星耀礦石"
+ },
+ "Veridical Starlit Ore": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "Can be used at the Verisium Anvil to forge a new Unique item.",
+  "stack": 1,
+  "zh": "真切星耀礦石"
+ },
+ "Verisium": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "Can be used at the Verisium Anvil to transform Equipment.",
+  "stack": 1000,
+  "zh": "維里西姆"
+ },
+ "Vision Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "遠見符文"
+ },
+ "Void Flux": {
+  "class": "StackableCurrency",
+  "description": "Transforms all Fire, Cold and Lightning Resistance modifiers on an item to equivalent Chaos resistance modifiers",
+  "directions": "Right click this item then left click on a magic or rare item to apply it.",
+  "stack": 10,
+  "zh": "虛空熔劑"
+ },
+ "Vorana's Carnage": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 10,
+  "zh": "沃拉娜的殘殺"
+ },
+ "Vorana's Crest of the Scythe": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "Can be used at the Verisium Anvil to transform Unique items.",
+  "stack": 10,
+  "zh": "沃拉娜的鐮刀之徽"
+ },
+ "Vorana's Saga": {
+  "class": "Omen",
+  "description": "While this item is active in your inventory your next Logbook\nguarantees a Vorana encounter in the revealed Biome",
+  "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
+  "stack": 10,
+  "zh": "沃拉娜的傳奇"
+ },
+ "Ward Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "保護符文"
+ },
+ "Warding Rune of Annihilation": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "殲滅保護符文"
+ },
+ "Warding Rune of Armature": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "鎧甲保護符文"
+ },
+ "Warding Rune of Bodyguards": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "護衛保護符文"
+ },
+ "Warding Rune of Courage": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "勇氣保護符文"
+ },
+ "Warding Rune of Desperation": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "絕望保護符文"
+ },
+ "Warding Rune of Disintegration": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "崩解保護符文"
+ },
+ "Warding Rune of Equinox": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "均衡保護符文"
+ },
+ "Warding Rune of Glancing": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "斜擦保護符文"
+ },
+ "Warding Rune of Heart": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "心源保護符文"
+ },
+ "Warding Rune of Hollowing": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "空蝕保護符文"
+ },
+ "Warding Rune of Nourishment": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "滋養保護符文"
+ },
+ "Warding Rune of Obsession": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "執念保護符文"
+ },
+ "Warding Rune of Protection": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "護佑保護符文"
+ },
+ "Warding Rune of Reinforcement": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "增援保護符文"
+ },
+ "Warding Rune of Salvaging": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "救援保護符文"
+ },
+ "Warding Rune of Stability": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "穩定保護符文"
+ },
+ "Warding Rune of Symbiosis": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": "共生保護符文"
+ },
+ "Warding Starlit Ore": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "Can be used at the Verisium Anvil to forge a new Unique item.",
+  "stack": 1,
+  "zh": "庇護星耀礦石"
+ },
+ "Wolf Idol": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in Gloves or a Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "野狼魔偶"
+ },
+ "Xesht's Reliquary Key": {
+  "class": "VaultKey",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "烈許的寶庫鑰匙"
+ },
+ "Xipocado's Soul Core of Dominion": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Wand, a Staff or a Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "賽匹卡托的支配靈魂核心"
+ },
+ "Xopec's Soul Core of Power": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "柔派克的力量靈魂核心"
+ },
+ "Xoph's Catalyst": {
+  "class": "StackableCurrency",
+  "description": "Adds quality that enhances Fire modifiers on a ring or amulet\r\nReplaces other quality types",
+  "directions": "Right click this item then left click a ring or amulet to apply it.",
+  "stack": 20,
+  "zh": "索伏的催化劑"
+ },
+ "Yaomac's Orb of Sacrifice": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Corruption Enchantment on a Rare Weapon or Quiver\r\nand removes a random Modifier",
+  "directions": "Right click this item then left click on a corrupted item to apply it.",
+  "stack": 10,
+  "zh": "堯馬克奉獻寶珠"
+ },
+ "Yugul's Orb of Sacrifice": {
+  "class": "StackableCurrency",
+  "description": "Upgrades a Corruption Enchantment on a Rare Jewel\r\nand removes a random Modifier",
+  "directions": "Right click this item then left click on a corrupted item to apply it.",
+  "stack": 10,
+  "zh": "伊果奉獻寶珠"
+ },
+ "Zalatl's Soul Core of Insulation": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": "札爾特的絕緣靈魂核心"
+ },
+ "Zarokh's Reliquary Key: Against the Darkness": {
+  "class": "VaultKey",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "澤洛克的寶庫鑰匙：力抗黑暗"
+ },
+ "Zarokh's Reliquary Key: Temporalis": {
+  "class": "VaultKey",
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "澤洛克的寶庫鑰匙：時空之物"
+ },
+ "[DNT] Incursion Gemcutter's Prism (not visible to players)": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "",
+  "stack": 20,
+  "zh": "[DNT] Incursion Gemcutter's Prism (not visible to players)"
+ },
+ "[DNT] Not Shown To Players": {
+  "class": "StackableCurrency",
+  "description": "",
+  "directions": "",
+  "stack": 20,
+  "zh": "[DNT] Not Shown To Players"
+ }
+}

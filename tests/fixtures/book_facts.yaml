@@ -1,0 +1,51 @@
+# 说明书关键事实。每条写出处与核对日期;改动必须附依据(补丁说明链接等),见 docs/book/维护.md。不得为让测试通过而删除。
+facts:
+  - id: F1
+    kind: tiers
+    base: Rusted Cuirass
+    affix: prefix
+    trade: explicit.stat_3299347043
+    count: 13
+    top: [200, 214]
+    top_level: 80
+    source: RePoE 0.5.5.10 mods_by_base 与 Craft of Exile「Body Armour (STR)」两源一致
+    checked: 2026-12-11
+  - id: F2
+    kind: tiers
+    base: Rusted Cuirass
+    affix: prefix
+    trade: explicit.stat_3299347043
+    tier: 13
+    range: [10, 19]
+    level: 1
+    source: RePoE 0.5.5.10(IncreasedLife1 "Hale")与 Craft of Exile 一致
+    checked: 2026-12-11
+  - id: F3
+    kind: trade_id
+    stat: base_maximum_life
+    trade: explicit.stat_3299347043
+    source: RePoE stat_descriptions.json trade_stats 与 data/ref/stats.json 一致
+    checked: 2026-12-11
+  - id: F4
+    kind: pool_size
+    base: Rusted Cuirass
+    prefix: 7
+    suffix: 12
+    source: RePoE 0.5.5.10 mods_by_base(str_armour,ezomyte_basetype)
+    checked: 2026-12-11
+  - id: F5
+    kind: item
+    name: Chaos Orb
+    zh: 混沌石
+    description_contains: Removes a random modifier
+    source: RePoE base_items + EE2 v0.16.3 cmn-Hant
+    checked: 2026-12-11
+  - id: F6
+    kind: weight
+    base: Rusted Cuirass
+    affix: prefix
+    trade: explicit.stat_3299347043
+    tier: 1
+    weight: 1000
+    source: Craft of Exile poec_data.json(v=1781640702)力量胸甲生命 13 档权重均为 1000
+    checked: 2026-12-11

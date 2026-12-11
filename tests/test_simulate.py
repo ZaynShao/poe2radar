@@ -58,11 +58,69 @@ def test_simulate_equip_writes_record(tmp_path):
     assert rec2["id"] == "2026-12-12-002"
 
 
+def test_id_uses_max_suffix_not_count(tmp_path):
+    code = tmp_path / "b.txt"
+    code.write_text("C", encoding="utf-8")
+    kw = dict(runner=fake_runner([]), out_dir=tmp_path / "sims", today="2026-12-12")
+    simulate.simulate_equip(code, "Body Armour", "x", "n", **kw)
+    simulate.simulate_equip(code, "Body Armour", "x", "n", **kw)
+    (tmp_path / "sims/2026-12-12-001.json").unlink()
+    assert simulate.simulate_equip(code, "Body Armour", "x", "n", **kw)["id"] == "2026-12-12-003"
+
+
+def test_id_retries_on_collision(tmp_path, monkeypatch):
+    code = tmp_path / "b.txt"
+    code.write_text("C", encoding="utf-8")
+    out = tmp_path / "sims"
+    out.mkdir()
+    (out / "2026-12-12-001.json").write_text("{}", encoding="utf-8")
+    ids = iter(["2026-12-12-001", "2026-12-12-002"])
+    monkeypatch.setattr(simulate, "_next_id", lambda d, tday: next(ids))
+    rec = simulate.simulate_equip(code, "Body Armour", "x", "n", runner=fake_runner([]), out_dir=out, today="2026-12-12")
+    assert rec["id"] == "2026-12-12-002"
+    assert json.loads((out / "2026-12-12-001.json").read_text()) == {}
+
+
+def test_non_json_output_raises_with_subcommand():
+    with pytest.raises(RuntimeError) as e:
+        simulate.run(["summary"], runner=lambda c: "boom" * 100)
+    assert "summary" in str(e.value) and "boom" in str(e.value)
+    assert "boom" * 51 not in str(e.value)
+
+
+def test_default_runner_blank_stdout_raises(monkeypatch):
+    class P:
+        stdout = ""
+        stderr = "bad things"
+        returncode = 3
+    monkeypatch.setattr(simulate.subprocess, "run", lambda *a, **k: P())
+    with pytest.raises(RuntimeError) as e:
+        simulate._default_runner(["x"])
+    assert "3" in str(e.value) and "bad things" in str(e.value)
+
+
+@pytest.mark.parametrize("args", [["what-if", "equip", "--item-file", "http://x"],
+                                  ["export", "HTTPS://x"], ["summary", "--Market"],
+                                  ["what-if", "price-market"]])
+def test_run_rejects_network_args(args):
+    with pytest.raises(ValueError):
+        simulate.run(args, runner=lambda c: "{}")
+
+
+@pytest.mark.parametrize("args", [["load"], ["load", "--url", "u"], ["load", "--file"],
+                                  ["load", "--file", "a", "b"], ["load", "code123"]])
+def test_run_load_only_file_form(args):
+    with pytest.raises(ValueError):
+        simulate.run(args, runner=lambda c: '{"ok": true}')
+
+
 @pytest.mark.skipif(not shutil.which(str(simulate.POB2_BIN)) and not simulate.POB2_BIN.exists(),
                     reason="本机没有 pob4agents")
 def test_smoke_real_tool(tmp_path):
     from pathlib import Path
     repo = Path(__file__).resolve().parents[1]
+    if not (repo / "data/builds/latest.json").exists():
+        pytest.skip("没有 data/builds/latest.json")
     code = tmp_path / "b.txt"
     code.write_text(json.loads((repo / "data/builds/latest.json").read_text(encoding="utf-8"))["pob_code"],
                     encoding="utf-8")

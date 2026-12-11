@@ -25,21 +25,35 @@ Runner = Callable[[List[str]], str]
 
 
 def _default_runner(cmd: List[str]) -> str:
-    return subprocess.run(cmd, capture_output=True, text=True, timeout=600).stdout
+    p = subprocess.run(cmd, capture_output=True, text=True, timeout=600)
+    if not (p.stdout or "").strip():
+        raise RuntimeError(f"pob2 退出码 {p.returncode}: {(p.stderr or '')[:300]}")
+    return p.stdout
 
 
 def run(args: List[str], runner: Optional[Runner] = None) -> Dict:
     if not args or args[0] not in ALLOWED:
         raise ValueError(f"不允许的 pob4agents 命令:{args[:1]}(只许 {ALLOWED})")
+    for a in args:
+        low = str(a).lower()
+        if "http://" in low or "https://" in low or "market" in low:
+            raise ValueError(f"拒绝联网/市场相关参数:{a}")
+    if args[0] == "load" and not (len(args) == 3 and args[1] == "--file"):
+        raise ValueError("load 只许 load --file <path>")
     out = (runner or _default_runner)([str(POB2_BIN), "--json", "--offline", *args])
-    doc = json.loads(out)
+    try:
+        doc = json.loads(out)
+    except ValueError:
+        raise RuntimeError(f"pob2 {args[0]} 输出不是 JSON:{out[:200]}")
     if not doc.get("ok"):
         raise RuntimeError(f"{doc.get('code')}: {doc.get('error')}")
     return doc
 
 
 def _next_id(out_dir: Path, today: str) -> str:
-    n = len(list(out_dir.glob(f"{today}-*.json"))) + 1 if out_dir.exists() else 1
+    nums = [int(p.stem.rsplit("-", 1)[1]) for p in out_dir.glob(f"{today}-*.json")
+            if p.stem.rsplit("-", 1)[1].isdigit()] if out_dir.exists() else []
+    n = max(nums, default=0) + 1
     return f"{today}-{n:03d}"
 
 
@@ -57,7 +71,7 @@ def simulate_equip(build_code_file: Path, slot: str, item_text: str, note: str, 
         os.unlink(item_file)
     delta = res.get("delta") or {}
     out_dir = Path(out_dir)
-    rec = {"id": _next_id(out_dir, today), "date": today, "kind": "equip", "slot": slot, "item_text": item_text,
+    rec = {"id": "", "date": today, "kind": "equip", "slot": slot, "item_text": item_text,
            "note": note, "build": {"sha": hashlib.sha256(code.encode()).hexdigest()[:12],
                                    "source": Path(build_code_file).name},
            "metrics": {k: {f: delta[k][f] for f in ("before", "after", "delta", "deltaPct")}
@@ -65,8 +79,14 @@ def simulate_equip(build_code_file: Path, slot: str, item_text: str, note: str, 
            "warnings": res.get("warnings") or [], "pob2Version": res.get("pob2Version"),
            "gamePatch": res.get("gamePatch"), "tool": "pob4agents"}
     out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / f"{rec['id']}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
-                                               encoding="utf-8")
+    while True:
+        rec["id"] = _next_id(out_dir, today)
+        try:
+            with open(out_dir / f"{rec['id']}.json", "x", encoding="utf-8") as fh:
+                fh.write(json.dumps(rec, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+            break
+        except FileExistsError:
+            continue
     return rec
 
 

@@ -1,0 +1,71 @@
+import json
+import shutil
+
+import pytest
+
+from poe2radar import simulate
+
+WHATIF = {"ok": True, "game": "poe2", "applied": False,
+          "delta": {"CombinedDPS": {"before": 100.0, "after": 90.0, "delta": -10.0, "deltaPct": -10.0},
+                    "TotalEHP": {"before": 1000.0, "after": 1200.0, "delta": 200.0, "deltaPct": 20.0},
+                    "Life": {"before": 1600, "after": 1790, "delta": 190, "deltaPct": 11.9}},
+          "warnings": ["[RED-TEXT-GATE] 2 lines"], "pob2Version": "0.25.0", "gamePatch": "0.5.5"}
+
+
+def fake_runner(calls):
+    def r(cmd):
+        calls.append(cmd)
+        sub = cmd[3]
+        if sub == "load":
+            return json.dumps({"ok": True, "loaded": True})
+        if sub == "what-if":
+            return json.dumps(WHATIF)
+        return json.dumps({"ok": False, "code": "X", "error": "nope"})
+    return r
+
+
+def test_run_rejects_disallowed():
+    with pytest.raises(ValueError):
+        simulate.run(["trade", "search"], runner=lambda c: "{}")
+    with pytest.raises(ValueError):
+        simulate.run(["craft", "plan"], runner=lambda c: "{}")
+
+
+def test_run_adds_offline_and_raises_on_error():
+    calls = []
+    assert simulate.run(["load", "--file", "x"], runner=fake_runner(calls))["loaded"]
+    assert calls[0][1:3] == ["--json", "--offline"]
+    with pytest.raises(RuntimeError):
+        simulate.run(["summary"], runner=fake_runner(calls))
+
+
+def test_simulate_equip_writes_record(tmp_path):
+    code = tmp_path / "b.txt"
+    code.write_text("CODE123", encoding="utf-8")
+    calls = []
+    rec = simulate.simulate_equip(code, "Body Armour", "Rarity: RARE\nX\nWyrmscale Coat", "试胸甲",
+                                  runner=fake_runner(calls), out_dir=tmp_path / "sims", today="2026-12-12")
+    assert rec["id"] == "2026-12-12-001" and rec["kind"] == "equip" and rec["slot"] == "Body Armour"
+    assert rec["metrics"]["TotalEHP"] == {"before": 1000.0, "after": 1200.0, "delta": 200.0, "deltaPct": 20.0}
+    assert "FireResist" not in rec["metrics"]
+    assert rec["warnings"] == ["[RED-TEXT-GATE] 2 lines"] and rec["pob2Version"] == "0.25.0"
+    saved = json.loads((tmp_path / "sims/2026-12-12-001.json").read_text(encoding="utf-8"))
+    assert saved == rec
+    whatif = next(c for c in calls if c[3] == "what-if")
+    assert whatif[4:7] == ["equip", "--slot", "Body Armour"] and "--item-file" in whatif
+    rec2 = simulate.simulate_equip(code, "Body Armour", "x", "n", runner=fake_runner([]),
+                                   out_dir=tmp_path / "sims", today="2026-12-12")
+    assert rec2["id"] == "2026-12-12-002"
+
+
+@pytest.mark.skipif(not shutil.which(str(simulate.POB2_BIN)) and not simulate.POB2_BIN.exists(),
+                    reason="本机没有 pob4agents")
+def test_smoke_real_tool(tmp_path):
+    from pathlib import Path
+    repo = Path(__file__).resolve().parents[1]
+    code = tmp_path / "b.txt"
+    code.write_text(json.loads((repo / "data/builds/latest.json").read_text(encoding="utf-8"))["pob_code"],
+                    encoding="utf-8")
+    item = "Rarity: RARE\nTest Shell\nWyrmscale Coat\nItem Level: 82\nImplicits: 0\n+190 to maximum Life\n"
+    rec = simulate.simulate_equip(code, "Body Armour", item, "冒烟", out_dir=tmp_path / "sims", today="2026-12-12")
+    assert "TotalEHP" in rec["metrics"] and "CombinedDPS" in rec["metrics"]

@@ -121,6 +121,16 @@ def render_digest(date: str, latest: Dict, anchor: Dict, listings: Optional[Dict
     return "\n".join(out)
 
 
+def book_watch_section(path: Path) -> str:
+    """说明书数据源有新版本(reports/book-watch.md 状态为待处理)时,摘要里加一节提醒 Dots。"""
+    if not path.exists():
+        return ""
+    text = path.read_text(encoding="utf-8")
+    if "待处理" not in text:
+        return ""
+    return "\n## 说明书数据源有更新\n\n" + text.split("\n", 1)[1].strip() + "\n"
+
+
 def main(argv=None) -> int:
     from poe2radar.anchor import anchor_for
     from poe2radar.sample import pick_trade_league
@@ -146,6 +156,7 @@ def main(argv=None) -> int:
     ns = Path("reports/neversink.md")
     if ns.exists() and "待处理" in ns.read_text(encoding="utf-8"):
         md += "\n## 上游更新\n\n" + ns.read_text(encoding="utf-8").split("\n", 1)[1].strip() + "\n"
+    md += book_watch_section(Path("reports/book-watch.md"))
     out = Path(a.out) / f"{a.date}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(md + "\n", encoding="utf-8")

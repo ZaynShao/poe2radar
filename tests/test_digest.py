@@ -66,3 +66,15 @@ def test_digest_shows_reprice_advice_and_x6():
     x = md.split("## X6 定价验收")[1]
     assert "6/12(50%)" in x and "8/12(67%)" in x and "通过:定价可信" in x
     assert "## 查价工具" in md
+
+
+def test_book_watch_section(tmp_path):
+    from poe2radar.digest import book_watch_section
+    p = tmp_path / "book-watch.md"
+    assert book_watch_section(p) == ""
+    p.write_text("# 说明书数据源更新\n\n- 状态:**待处理**(Dots 按 docs/book/维护.md 更新说明书)\n\n- repoe:0.5.5.10 → 0.5.6.0\n",
+                 encoding="utf-8")
+    s = book_watch_section(p)
+    assert s.startswith("\n## 说明书数据源有更新") and "0.5.6.0" in s and "维护.md" in s
+    p.write_text("# 说明书数据源更新\n\n- 状态:已处理\n", encoding="utf-8")
+    assert book_watch_section(p) == ""

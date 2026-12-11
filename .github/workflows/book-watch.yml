@@ -1,0 +1,36 @@
+# 每天比对一次说明书各数据源(RePoE / Craft of Exile / EE2 / 交易网站元数据)有没有新版本。
+# 只读版本号,不下载大文件;有更新时在 main 上写 reports/book-watch.md(状态“待处理”),
+# 每日摘要会出现“说明书数据源有更新”,由 Dots 按 docs/book/维护.md 更新。Dots 更新合并后,下次检查自动改为“已处理”。
+name: book-watch
+
+on:
+  schedule:
+    - cron: "41 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 比对版本
+        run: python -m poe2radar.book check --report reports/book-watch.md
+      - name: 记录到 main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/book-watch.md 2>/dev/null || true
+          git diff --cached --quiet || { git commit -q -m "reports: 说明书数据源版本变化"; git pull -q --rebase; git push -q; }

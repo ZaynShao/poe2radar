@@ -11,7 +11,7 @@
   evidence:
     - {type: sim, ref: 2026-12-12-001}          # data/research/sims/<ref>.json
     - {type: data, ref: data/research/deadeye/latest.json, n: 120}
-  game_version: 0.5.5
+  game_version: 0.5.5          # 写三段(如 0.5.5);比较时只取前三段,0.5.5.10 视同 0.5.5
   checked: 2026-12-12
   status: 有效                 # 有效 / 可能过期 / 已推翻
   refs: [Wyrmscale Coat]       # 必填(传说除外);写法见下“refs 怎么写”,补丁变化时据此标过期

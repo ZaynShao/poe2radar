@@ -204,3 +204,13 @@ def test_yaml_error_is_readable(tmp_path, monkeypatch, capsys):
     assert kb.main(["check"]) == 1
     err = capsys.readouterr().err
     assert "entries.yaml: YAML 格式错(第" in err and "Traceback" not in err
+
+
+def test_norm_version_used_for_lag_and_sim(tmp_path):
+    assert kb.norm_version("0.5.5.10") == "0.5.5" and kb.norm_version("0.5.5") == "0.5.5"
+    assert kb.version_lag([E(game_version="0.5.5")], "0.5.5.10") == []
+    assert kb.version_lag([E(game_version="0.5.4")], "0.5.5.10") == ["KN-0001"]
+    _sim(tmp_path, "2026-12-12-001", gamePatch="0.5.5.10")
+    assert kb.check([SIM()], tmp_path) == []
+    _sim(tmp_path, "2026-12-12-002", gamePatch="0.5.6.1")
+    assert kb.check([SIM("2026-12-12-002")], tmp_path)

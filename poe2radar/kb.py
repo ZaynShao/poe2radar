@@ -113,6 +113,11 @@ def check(entries: List[Dict], repo: Path) -> List[str]:
     return errs
 
 
+def norm_version(v) -> str:
+    """游戏版本只比前三段:0.5.5.10 -> 0.5.5。"""
+    return ".".join(str(v).split(".")[:3])
+
+
 def _sim_problem(path: Path, stem: str, game_version):
     """返回 (问题描述 或 None, 存档内容)。"""
     try:
@@ -131,7 +136,7 @@ def _sim_problem(path: Path, stem: str, game_version):
         return "缺 build.sha", rec
     if not rec.get("pob2Version"):
         return "缺 pob2Version", rec
-    if str(rec.get("gamePatch")) != str(game_version):
+    if norm_version(rec.get("gamePatch")) != norm_version(game_version):
         return f"gamePatch {rec.get('gamePatch')} 与条目 game_version {game_version} 不一致", rec
     return None, rec
 
@@ -139,7 +144,7 @@ def _sim_problem(path: Path, stem: str, game_version):
 def version_lag(entries: List[Dict], current_version) -> List[str]:
     """游戏版本与说明书当前版本不同的“有效”条目编号。"""
     return [e["id"] for e in entries if isinstance(e, dict) and e.get("status") == "有效"
-            and str(e.get("game_version")) != str(current_version)]
+            and norm_version(e.get("game_version")) != norm_version(current_version)]
 
 
 def changed_keys(change_md: str) -> Set[str]:

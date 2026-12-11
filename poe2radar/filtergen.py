@@ -40,6 +40,7 @@ CATEGORIES = {
     "rare":       {"rgb": (240, 228, 110), "fx": "White",  "shape": "Diamond",  "label": "稀有装/底子"},
     "gem":        {"rgb": (96, 206, 190),  "fx": "Cyan",   "shape": "Triangle", "label": "宝石"},
     "map":        {"rgb": (236, 140, 186), "fx": "Pink",   "shape": "Square",   "label": "地图/石板"},
+    "gear":       {"rgb": (94, 240, 138),  "fx": "Green",  "shape": "Cross",    "label": "我的装备(下一步要换的底子)"},
 }
 DARK_BG = (24, 20, 17)
 
@@ -173,6 +174,18 @@ def render_rule(r: Dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def gear_rules(latest: Dict) -> List[Dict]:
+    """装备门槛(data/gear/latest.json 的 filter 段)→ 规则:目标底子且物品等级 ≥ 门槛,只高亮(G4)。"""
+    out = []
+    for f in sorted((latest or {}).get("filter") or [], key=lambda x: x["base"]):
+        rid = "gear-" + re.sub(r"[^a-z0-9]+", "-", f["base"].lower()).strip("-")
+        out.append({"id": rid[:64], "tier": "S", "category": "gear", "confidence": "high", "action": "highlight",
+                    "match": {"base_type": [f["base"]], "item_level_min": int(f["ilvl_min"]),
+                              "rarity": ["Normal", "Magic", "Rare"]},
+                    "note": f"我的装备:{f['base']} 物品等级 ≥ {f['ilvl_min']}(strategy/gear_targets.yaml)"})
+    return out
+
+
 def build_filter(rules: List[Dict], base_text: str, strategy_version: str, prices_note: str = "") -> str:
     header = [
         "#" + "=" * 78,
@@ -204,6 +217,8 @@ def main(argv=None) -> int:
     ap.add_argument("--base", default="vendor/neversink/semi-strict.filter")
     ap.add_argument("--items", default="data/ref/items.json")
     ap.add_argument("--out", default="filters/poe2radar.filter")
+    ap.add_argument("--gear", default="auto",
+                    help="装备门槛 data/gear/latest.json;auto=存在就用;none=不加“我的装备”规则")
     ap.add_argument("--prices", default="auto",
                     help="poe.ninja 快照 latest.json 路径;auto=取最近更新的赛季联赛(没有则 Standard);none=不生成价位档规则")
     a = ap.parse_args(argv)
@@ -234,11 +249,21 @@ def main(argv=None) -> int:
             for e in perrs:
                 print("  - " + e, file=sys.stderr)
             price_rules = []
-    version = hashlib.sha256(strategy_raw + json.dumps(price_rules, sort_keys=True).encode()).hexdigest()[:12]
-    out = build_filter(rules + price_rules, base_text, strategy_version=version, prices_note=prices_note)
+    gear_path = Path("data/gear/latest.json") if a.gear == "auto" else (None if a.gear == "none" else Path(a.gear))
+    g_rules = []
+    if gear_path and gear_path.exists():
+        g_rules = gear_rules(json.loads(gear_path.read_text(encoding="utf-8")))
+        gerrs = validate(g_rules, known)
+        if gerrs:
+            print("“我的装备”规则校验失败,本次不加:", file=sys.stderr)
+            for e in gerrs:
+                print("  - " + e, file=sys.stderr)
+            g_rules = []
+    version = hashlib.sha256(strategy_raw + json.dumps(g_rules + price_rules, sort_keys=True).encode()).hexdigest()[:12]
+    out = build_filter(g_rules + rules + price_rules, base_text, strategy_version=version, prices_note=prices_note)
     Path(a.out).parent.mkdir(parents=True, exist_ok=True)
     Path(a.out).write_text(out, encoding="utf-8")
-    print(f"已生成 {a.out}:{len(rules)} 条策略规则 + {len(price_rules)} 条价位档规则"
+    print(f"已生成 {a.out}:{len(g_rules)} 条“我的装备”规则 + {len(rules)} 条策略规则 + {len(price_rules)} 条价位档规则"
           f"({prices_file or '无价格数据'};跳过 {len(skipped)} 个非基底名),strategy-version={version}")
     return 0
 

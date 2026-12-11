@@ -115,3 +115,22 @@ def test_tier_strength_ladder():
 
 def test_unknown_category_rejected():
     assert any("category" in e for e in validate([rule(category="weapon")], KNOWN))
+
+
+def test_gear_rules_and_order():
+    from poe2radar.filtergen import CATEGORIES, build_filter, gear_rules, render_rule
+    latest = {"filter": [{"base": "Rusted Cuirass", "ilvl_min": 80}, {"base": "Gold Ring", "ilvl_min": 75}]}
+    rules = gear_rules(latest)
+    assert [r["id"] for r in rules] == ["gear-gold-ring", "gear-rusted-cuirass"]
+    r = next(x for x in rules if x["id"] == "gear-rusted-cuirass")
+    assert r["category"] == "gear" and r["action"] == "highlight" and r["tier"] == "S"
+    assert r["match"] == {"base_type": ["Rusted Cuirass"], "item_level_min": 80, "rarity": ["Normal", "Magic", "Rare"]}
+    assert "gear" in CATEGORIES and CATEGORIES["gear"]["rgb"] not in [c["rgb"] for k, c in CATEGORIES.items() if k != "gear"]
+    text = render_rule(r)
+    assert text.startswith("Show # poe2radar:gear-rusted-cuirass") and "Continue" not in text
+    assert "ItemLevel >= 80" in text
+    other = {"id": "x", "tier": "T2", "confidence": "high", "action": "highlight", "match": {"base_type": ["Gemini Bow"]},
+             "note": "n"}
+    out = build_filter(rules + [other], "BASE\n", strategy_version="v")
+    assert out.index("gear-rusted-cuirass") < out.index("poe2radar:x ") and out.endswith("BASE\n")
+    assert gear_rules({}) == [] and gear_rules({"filter": []}) == []

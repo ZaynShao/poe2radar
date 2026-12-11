@@ -1,0 +1,232 @@
+# poe2radar/gear.py
+"""装备门槛:目标清单(strategy/gear_targets.yaml,Dots 维护)+ 当前装备(PoB)+ 说明书 → data/gear/latest.json。
+
+只算不想:门槛 = 所需各词缀达到要求档位的物品等级要求的最大值;价格只引用 active 白装底子模板(G3),
+没有就留空,由页面写“需人工查价”。不调用交易网站任何接口。
+用法:python -m poe2radar.gear [--targets strategy/gear_targets.yaml] [--out data/gear/latest.json]
+                              [--page reports/gear/index.html|none]
+"""
+import argparse
+import base64
+import json
+import re
+import sys
+import zlib
+from pathlib import Path
+from typing import Dict, List, Optional, Tuple
+
+from poe2radar.book_db import find_base, group_tiers, load_db
+
+WAYS = ("buy", "craft", "drop")
+NUM = re.compile(r"[+-]?\d+(?:\.\d+)?")
+KV = re.compile(r"^[A-Za-z][A-Za-z ]*: ")
+
+
+def _xml(code: str) -> str:
+    return zlib.decompress(base64.urlsafe_b64decode(code + "=" * (-len(code) % 4))).decode("utf-8")
+
+
+def _parse_item(text: str) -> Dict:
+    lines = [l.strip() for l in text.strip().splitlines() if l.strip()]
+    rarity = lines[0].split(":", 1)[1].strip() if lines and lines[0].startswith("Rarity:") else None
+    names, i = [], 1
+    while i < len(lines) and not KV.match(lines[i]):
+        names.append(lines[i])
+        i += 1
+    item = {"rarity": rarity, "name": names[0] if names else None, "base": names[-1] if names else None,
+            "ilvl": None, "implicits": [], "explicits": []}
+    n_impl = 0
+    while i < len(lines) and KV.match(lines[i]):
+        k, v = lines[i].split(":", 1)
+        if k == "Item Level":
+            item["ilvl"] = int(v.strip()) if v.strip().isdigit() else None
+        if k == "Implicits":
+            n_impl = int(v.strip()) if v.strip().isdigit() else 0
+            i += 1
+            break
+        i += 1
+    item["implicits"] = lines[i:i + n_impl]
+    item["explicits"] = lines[i + n_impl:]
+    return item
+
+
+def parse_pob(code: str) -> Dict[str, Dict]:
+    xml = _xml(code)
+    items = {}
+    for m in re.finditer(r'<Item id="(\d+)"[^>]*>(.*?)</Item>', xml, re.S):
+        items[m.group(1)] = _parse_item(re.sub(r"<[^>]+>", "", m.group(2)))
+    out: Dict[str, Dict] = {}
+    for m in re.finditer(r'<Slot name="([^"]+)"[^>]*itemId="(\d+)"', xml):
+        name, iid = m.group(1), m.group(2)
+        if iid != "0" and iid in items and name not in out:
+            out[name] = items[iid]
+    return out
+
+
+def stat_texts(stats_json: Dict) -> Dict[str, str]:
+    return {e["id"]: e["text"] for g in stats_json.get("result", []) for e in g.get("entries", [])
+            if e.get("type") == "explicit"}
+
+
+def line_value(line: str, trade_text: str) -> Optional[float]:
+    clean = re.sub(r"^\{[^}]*\}", "", line).strip()
+    if NUM.sub("#", clean).replace("+#", "#") != trade_text.replace("+#", "#"):
+        return None
+    m = NUM.search(clean)
+    return abs(float(m.group())) if m else None
+
+
+def _group_for(db: Dict, pid: str, stat: str) -> Optional[Tuple[str, str]]:
+    for affix in ("prefix", "suffix"):
+        for group, ids in sorted(db["pools"][pid][affix].items()):
+            if ids and db["mods"][ids[0]]["trade"] == [stat]:
+                return affix, group
+    return None
+
+
+def _tiers(db: Dict, pid: str, stat: str):
+    hit = _group_for(db, pid, stat)
+    if not hit:
+        return None
+    return [{"tier": t["tier"], "level": t["level"], "min": abs(t["stats"][0]["min"]), "max": abs(t["stats"][0]["max"])}
+            for t in group_tiers(db, pid, hit[0], hit[1])]
+
+
+def _need(req: Dict, tiers: List[Dict]) -> Tuple[Optional[str], Optional[int], Optional[str]]:
+    """→ (显示, 物品等级要求, 错误)"""
+    if "min_tier" in req:
+        k = req["min_tier"]
+        if not isinstance(k, int) or k < 1 or k > len(tiers):
+            return None, None, f"min_tier {k} 超出 1–{len(tiers)}"
+        return f"T{k}", tiers[k - 1]["level"], None
+    if "min_value" in req:
+        v = abs(float(req["min_value"]))
+        for t in reversed(tiers):
+            if max(t["min"], t["max"]) >= v:
+                return f"≥{req['min_value']}", t["level"], None
+        return None, None, f"min_value {req['min_value']} 超过最高档"
+    return None, None, "要写 min_tier 或 min_value"
+
+
+def validate_targets(doc: Dict, db: Dict) -> List[str]:
+    errs = []
+    for i, t in enumerate((doc or {}).get("slots") or []):
+        where = f"slots[{i}]({t.get('slot')})"
+        if not t.get("slot"):
+            errs.append(f"{where}: 缺 slot")
+        if not str(t.get("evidence") or "").strip():
+            errs.append(f"{where}: 缺 evidence(出处 + 日期)")
+        acq = t.get("acquire") or []
+        if not acq:
+            errs.append(f"{where}: acquire 至少一条")
+        for a in acq:
+            if a.get("way") not in WAYS:
+                errs.append(f"{where}: acquire.way 只能是 {WAYS}")
+            if not str(a.get("evidence") or "").strip():
+                errs.append(f"{where}: acquire 缺 evidence")
+        if not t.get("bases"):
+            errs.append(f"{where}: bases 至少一个")
+        for b in t.get("bases") or []:
+            name = find_base(db, b)
+            if not name:
+                errs.append(f"{where}: 说明书里没有底子 {b}")
+                continue
+            pid = db["bases"][name]["pool"]
+            for req in t.get("mods") or []:
+                tiers = _tiers(db, pid, req.get("stat", ""))
+                if tiers is None:
+                    errs.append(f"{where}: {name} 出不了 {req.get('stat')}(或它只在混合词缀里,暂不支持)")
+                    continue
+                _, _, e = _need(req, tiers)
+                if e:
+                    errs.append(f"{where}: {name} {req.get('stat')}: {e}")
+    return errs
+
+
+def _price(templates_latest: Optional[Dict], base: str) -> Optional[Dict]:
+    for tid, t in sorted(((templates_latest or {}).get("templates") or {}).items()):
+        q = ((t.get("steps") or {}).get("base") or {}).get("qf_div")
+        if t.get("kind") == "base" and t.get("gate") == "active" and t.get("base_type") == base and q:
+            return {"white_qf_div": q, "source": f"模板 {tid}(白板快卖价)"}
+    return None
+
+
+def compute(doc: Dict, db: Dict, build: Dict, stats_json: Dict, templates_latest: Optional[Dict]) -> Dict:
+    current = parse_pob(build["pob_code"]) if build.get("pob_code") else {}
+    texts = stat_texts(stats_json)
+    targets, flt = [], {}
+    for t in sorted((doc or {}).get("slots") or [], key=lambda x: (x.get("priority", 99), x.get("slot", ""))):
+        cur = current.get(t["slot"]) or {}
+        bases = []
+        for b in t["bases"]:
+            name = find_base(db, b)
+            pid = db["bases"][name]["pool"]
+            mods, lvl = [], 1
+            for req in t.get("mods") or []:
+                tiers = _tiers(db, pid, req["stat"])
+                need, need_level, _ = _need(req, tiers)
+                top = db["mods"][db["pools"][pid][_group_for(db, pid, req["stat"])[0]]
+                                [_group_for(db, pid, req["stat"])[1]][0]]
+                tt = texts.get(req["stat"]) or top["trade_text"]
+                cv = next((v for v in (line_value(l, tt) for l in cur.get("explicits") or []) if v is not None), None)
+                mods.append({"stat": req["stat"], "trade_text": tt, "zh": top["zh"], "need": need,
+                             "need_level": need_level, "tiers": tiers, "current": cv})
+                lvl = max(lvl, need_level)
+            bases.append({"base": name, "zh": db["bases"][name]["zh"], "ilvl_min": lvl, "mods": mods,
+                          "price": _price(templates_latest, name)})
+            flt[name] = max(flt.get(name, 0), lvl)
+        targets.append({"slot": t["slot"], "priority": t.get("priority", 99), "note": t.get("note"),
+                        "evidence": t.get("evidence"), "acquire": t.get("acquire") or [], "bases": bases})
+    return {"updated": (doc or {}).get("updated"), "build": {k: build.get(k) for k in
+                                                           ("character", "class", "ascendancy", "level", "league")},
+            "book": db.get("sources") or {}, "current": current, "targets": targets,
+            "filter": [{"base": b, "ilvl_min": lv} for b, lv in sorted(flt.items())]}
+
+
+def _dump(obj) -> str:
+    return json.dumps(obj, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
+
+
+def _templates_latest() -> Optional[Dict]:
+    best = None
+    for f in sorted(Path("data/templates").glob("*/latest.json")):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        if best is None or (d.get("updated") or "") > (best.get("updated") or ""):
+            best = d
+    return best
+
+
+def main(argv=None) -> int:
+    import yaml
+    ap = argparse.ArgumentParser(prog="python -m poe2radar.gear")
+    ap.add_argument("--targets", default="strategy/gear_targets.yaml")
+    ap.add_argument("--out", default="data/gear/latest.json")
+    ap.add_argument("--page", default="reports/gear/index.html")
+    a = ap.parse_args(argv)
+    db = load_db(Path("data/ref/book"))
+    if db is None:
+        print("还没有说明书资料库(data/ref/book/)", file=sys.stderr)
+        return 1
+    doc = yaml.safe_load(Path(a.targets).read_text(encoding="utf-8")) if Path(a.targets).exists() else {}
+    errs = validate_targets(doc or {}, db)
+    if errs:
+        print("目标清单校验失败(未生成):", file=sys.stderr)
+        for e in errs:
+            print("  - " + e, file=sys.stderr)
+        return 1
+    bf = Path("data/builds/latest.json")
+    build = json.loads(bf.read_text(encoding="utf-8")) if bf.exists() else {}
+    stats = json.loads(Path("data/ref/stats.json").read_text(encoding="utf-8"))
+    out = compute(doc or {}, db, build, stats, _templates_latest())
+    p = Path(a.out)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(_dump(out), encoding="utf-8")
+    if a.page != "none":
+        from poe2radar.gear_page import write_page
+        write_page(out, Path(a.page))
+    print(f"已生成 {p}:{len(out['targets'])} 个目标槽位,过滤器规则 {len(out['filter'])} 条")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

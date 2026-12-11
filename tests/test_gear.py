@@ -1,0 +1,110 @@
+# tests/test_gear.py
+import json
+from pathlib import Path
+
+import pytest
+
+from poe2radar import gear
+from poe2radar.book_build import build
+from tests.book_fixtures import tiny_src
+
+REPO = Path(__file__).resolve().parents[1]
+CODE = (REPO / "tests/fixtures/pob_sample.txt").read_text().strip()
+
+
+def _db():
+    db = build(tiny_src())
+    db["sources"] = {"repoe": "t"}
+    return db
+
+
+STATS = {"result": [{"id": "explicit", "entries": [
+    {"id": "explicit.stat_3299347043", "text": "# to maximum Life", "type": "explicit"},
+    {"id": "explicit.stat_3372524247", "text": "#% to Fire Resistance", "type": "explicit"}]}]}
+
+
+def _doc(**over):
+    t = {"slot": "Body Armour", "priority": 1, "bases": ["Rusted Cuirass"],
+         "mods": [{"stat": "explicit.stat_3299347043", "min_tier": 1}],
+         "acquire": [{"way": "craft", "note": "精华 + 崇高石", "evidence": "机制.md 2026-12-11"}],
+         "note": "要更多生命", "evidence": "poe.ninja 同类 BD 2026-12-11"}
+    t.update(over)
+    return {"updated": "2026-12-12", "slots": [t]}
+
+
+def test_parse_pob_real_sample():
+    items = gear.parse_pob(CODE)
+    assert "Body Armour" in items and "Helmet" in items
+    for it in items.values():
+        assert it["rarity"] in ("NORMAL", "MAGIC", "RARE", "UNIQUE")
+        assert it["base"] and isinstance(it["explicits"], list)
+    assert all(isinstance(it["ilvl"], int) for it in items.values() if it["ilvl"] is not None)
+
+
+def test_line_value():
+    assert gear.line_value("+45 to maximum Life", "# to maximum Life") == 45
+    assert gear.line_value("{crafted}+12% to Fire Resistance", "#% to Fire Resistance") == 12
+    assert gear.line_value("+45 to maximum Mana", "# to maximum Life") is None
+
+
+def test_validate_ok_and_errors():
+    db = _db()
+    assert gear.validate_targets(_doc(), db) == []
+    errs = gear.validate_targets(_doc(bases=["Nope Vest"]), db)
+    assert any("Nope Vest" in e for e in errs)
+    errs = gear.validate_targets(_doc(mods=[{"stat": "explicit.stat_3299347043", "min_tier": 5}]), db)
+    assert any("min_tier" in e for e in errs)
+    errs = gear.validate_targets(_doc(mods=[{"stat": "explicit.stat_999", "min_tier": 1}]), db)
+    assert any("stat_999" in e for e in errs)
+    errs = gear.validate_targets(_doc(evidence=""), db)
+    assert any("evidence" in e for e in errs)
+    errs = gear.validate_targets(_doc(acquire=[{"way": "steal", "evidence": "x"}]), db)
+    assert any("way" in e for e in errs)
+
+
+def test_compute_thresholds():
+    db = _db()
+    out = gear.compute(_doc(mods=[{"stat": "explicit.stat_3299347043", "min_tier": 1},
+                                  {"stat": "explicit.stat_3372524247", "min_value": 7}]),
+                       db, {"pob_code": CODE, "character": "c"}, STATS, None)
+    b = out["targets"][0]["bases"][0]
+    assert b["base"] == "Rusted Cuirass" and b["zh"] == "鏽蝕胸甲"
+    life, fire = b["mods"]
+    assert (life["need"], life["need_level"]) == ("T1", 6)            # tiny 数据里 T1 生命要物品等级 6
+    assert (fire["need"], fire["need_level"]) == ("≥7", 1)
+    assert b["ilvl_min"] == 6
+    assert life["tiers"][0] == {"tier": 1, "level": 6, "min": 20, "max": 29}
+    assert b["price"] is None
+    assert out["filter"] == [{"base": "Rusted Cuirass", "ilvl_min": 6}]
+    assert "Body Armour" in out["current"]
+
+
+def test_compute_price_from_active_base_template():
+    tl = {"templates": {"b1": {"kind": "base", "gate": "active", "base_type": "Rusted Cuirass",
+                               "steps": {"base": {"qf_div": 0.5}}}}}
+    out = gear.compute(_doc(), _db(), {"pob_code": CODE}, STATS, tl)
+    assert out["targets"][0]["bases"][0]["price"] == {"white_qf_div": 0.5, "source": "模板 b1(白板快卖价)"}
+
+
+def test_compute_current_value():
+    out = gear.compute(_doc(), _db(), {"pob_code": CODE}, STATS, None)
+    m = out["targets"][0]["bases"][0]["mods"][0]
+    assert "current" in m          # 当前装备上没有就是 None
+
+
+def test_cli_rejects_invalid(tmp_path, monkeypatch):
+    import yaml
+    from poe2radar.book_db import save_db
+    monkeypatch.chdir(tmp_path)
+    save_db(build(tiny_src()), {"repoe": "t"}, tmp_path / "data/ref/book")
+    (tmp_path / "data/builds").mkdir(parents=True)
+    (tmp_path / "data/builds/latest.json").write_text(json.dumps({"pob_code": CODE}), encoding="utf-8")
+    (tmp_path / "data/ref/stats.json").write_text(json.dumps(STATS), encoding="utf-8")
+    (tmp_path / "strategy").mkdir()
+    (tmp_path / "strategy/gear_targets.yaml").write_text(yaml.safe_dump(_doc(bases=["Nope"]), allow_unicode=True),
+                                                        encoding="utf-8")
+    assert gear.main(["--page", "none"]) == 1 and not (tmp_path / "data/gear/latest.json").exists()
+    (tmp_path / "strategy/gear_targets.yaml").write_text(yaml.safe_dump(_doc(), allow_unicode=True), encoding="utf-8")
+    assert gear.main(["--page", "none"]) == 0
+    a = (tmp_path / "data/gear/latest.json").read_bytes()
+    assert gear.main(["--page", "none"]) == 0 and (tmp_path / "data/gear/latest.json").read_bytes() == a

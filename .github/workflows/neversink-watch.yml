@@ -45,8 +45,7 @@ jobs:
           L="${{ steps.v.outputs.latest }}"; P="${{ steps.v.outputs.pinned }}"; BR="bot/neversink-$L"
           pip install -q -r requirements.txt
           cp strategy/bases.yaml /tmp/bases_old.yaml
-          mkdir -p vendor/neversink
-          curl -fsSL --retry 3 -o vendor/neversink/semi-strict.filter "https://raw.githubusercontent.com/$NS_REPO/$L/$NS_FILE"
+          bash scripts/fetch_neversink.sh "$L"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B "$BR"

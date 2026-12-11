@@ -89,3 +89,17 @@ def test_kb_section(tmp_path):
         allow_unicode=True), encoding="utf-8")
     s = kb_section(tmp_path)
     assert "知识库有 1 条可能过期" in s and "KN-0001" in s and "KN-0002" not in s
+
+
+def test_main_without_samples_writes_placeholder(tmp_path, monkeypatch):
+    import json
+    from poe2radar import digest
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / "data/ref").mkdir(parents=True)
+    (tmp_path / "data/ref/leagues.json").write_text(json.dumps({"result": [
+        {"id": "Conquerors of Wraeclast", "realm": "poe2", "text": "Conquerors of Wraeclast"}]}), encoding="utf-8")
+    (tmp_path / "reports").mkdir()
+    (tmp_path / "reports/book-watch.md").write_text("# 说明书数据源更新\n\n- 状态:**待处理**\n", encoding="utf-8")
+    assert digest.main(["--date", "2026-12-12", "--out", "out"]) == 0
+    md = (tmp_path / "out/2026-12-12.md").read_text(encoding="utf-8")
+    assert "Conquerors of Wraeclast" in md and "还没有抽样数据" in md and "说明书数据源有更新" in md

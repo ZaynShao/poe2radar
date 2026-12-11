@@ -153,7 +153,17 @@ def main(argv=None) -> int:
     league = a.league if a.league != "auto" else pick_trade_league(
         json.loads(Path("data/ref/leagues.json").read_text(encoding="utf-8")))
     s = slug(league)
-    latest = json.loads((Path("data/templates") / s / "latest.json").read_text(encoding="utf-8"))
+    tl = Path("data/templates") / s / "latest.json"
+    if not tl.exists():   # 新赛季刚出现(补丁/开服中),还没有抽样:照样写摘要,只带提醒
+        md = (f"# poe2radar 每日摘要 · {a.date} · {league}\n\n> 新赛季 {league} 还没有抽样数据"
+              "(补丁或开服中);定价、挂单与 X6 等有数据后自动恢复。\n")
+        md += book_watch_section(Path("reports/book-watch.md")) + kb_section(Path("docs/kb"))
+        out = Path(a.out) / f"{a.date}.md"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(md + "\n", encoding="utf-8")
+        print(f"已写入 {out}(新赛季还没有抽样数据)")
+        return 0
+    latest = json.loads(tl.read_text(encoding="utf-8"))
     lf = Path("data/listings") / s / "latest.json"
     listings = json.loads(lf.read_text(encoding="utf-8")) if lf.exists() else None
     x6 = None

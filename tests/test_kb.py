@@ -214,3 +214,11 @@ def test_norm_version_used_for_lag_and_sim(tmp_path):
     assert kb.check([SIM()], tmp_path) == []
     _sim(tmp_path, "2026-12-12-002", gamePatch="0.5.6.1")
     assert kb.check([SIM("2026-12-12-002")], tmp_path)
+
+
+def test_measured_n_must_be_on_non_user_evidence(tmp_path):
+    from poe2radar import kb
+    e = E(confidence="实测", evidence=[{"type": "user", "ref": "我说的", "n": 5}, {"type": "doc", "ref": "x"}])
+    assert any("样本量" in x for x in kb.check([e], tmp_path))
+    ok = E(confidence="实测", evidence=[{"type": "url", "ref": "https://x", "n": 30}])
+    assert kb.check([ok], tmp_path) == []

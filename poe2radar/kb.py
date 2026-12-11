@@ -102,8 +102,8 @@ def check(entries: List[Dict], repo: Path) -> List[str]:
                     errs.append(f"{w}: 统计文件 {x.get('ref')} 不存在")
             if data and not any(x.get("n") for x in data):
                 errs.append(f"{w}: 可信度“数据”的统计文件依据必须写样本量 n")
-        if c == "实测" and not any(isinstance(x, dict) and x.get("n") for x in ev):
-            errs.append(f"{w}: 可信度“实测”必须写样本量 n")
+        if c == "实测" and not any(isinstance(x, dict) and x.get("n") and x.get("type") != "user" for x in ev):
+            errs.append(f"{w}: 可信度“实测”必须在非用户说法的依据上写样本量 n")
         if c == "官方" and "url" not in types:
             errs.append(f"{w}: 可信度“官方”必须有 type: url 的出处")
         if s == "已推翻" and e.get("replaced_by") == e.get("id"):

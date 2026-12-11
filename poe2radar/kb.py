@@ -1,7 +1,7 @@
 """知识库校验与过期标记(KB-C3)。条目在 docs/kb/*.yaml 的 entries 列表里,规则见 docs/kb/README.md。
 
   python -m poe2radar.kb check                 校验(CI 跑)
-  python -m poe2radar.kb mark-stale [--change P] 按说明书变更页把相关结论标“可能过期”(默认最新一页)
+  python -m poe2radar.kb mark-stale [--change P] 按说明书变更页把相关结论标“可能过期”(默认处理所有未处理页)
   python -m poe2radar.kb stats                 各状态条数
 """
 import argparse
@@ -21,10 +21,19 @@ CHANGE_RE = re.compile(r"^- (?:新增|删除|改动) (.+?):", re.M)
 KB_DIR = Path("docs/kb")
 
 
+class KbError(ValueError):
+    pass
+
+
 def load_entries(kb_dir: Path = KB_DIR) -> List[Dict]:
     out = []
     for f in sorted(Path(kb_dir).glob("*.yaml")):
-        doc = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
+        try:
+            doc = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
+        except yaml.YAMLError as ex:
+            mark = getattr(ex, "problem_mark", None)
+            where = f"第 {mark.line + 1} 行" if mark else "位置不明"
+            raise KbError(f"{f.name}: YAML 格式错({where})")
         if not isinstance(doc, dict):
             out.append(doc)     # 留给 check 报错
             continue
@@ -68,15 +77,22 @@ def check(entries: List[Dict], repo: Path) -> List[str]:
         if any(not isinstance(x, dict) for x in ev):
             errs.append(f"{w}: evidence 每项必须是映射(type/ref)")
         types = [x.get("type") for x in ev if isinstance(x, dict)]
-        if c == "推算" and types and all(t == "user" for t in types):
+        if c != "传说" and types and all(t == "user" for t in types):
             errs.append(f"{w}: 只有用户说法的依据只能标“传说”")
         if c == "模拟":
             sims = [x for x in ev if isinstance(x, dict) and x.get("type") == "sim"]
             if not sims:
                 errs.append(f"{w}: 可信度“模拟”必须引用模拟存档(type: sim)")
             for x in sims:
-                if not (Path(repo) / "data/research/sims" / f"{x.get('ref')}.json").exists():
+                f = Path(repo) / "data/research/sims" / f"{x.get('ref')}.json"
+                if not f.exists():
                     errs.append(f"{w}: 模拟存档 {x.get('ref')} 不存在")
+                    continue
+                why_bad, rec = _sim_problem(f, str(x.get("ref")), e.get("game_version"))
+                if why_bad:
+                    errs.append(f"{w}: {x.get('ref')} 不是有效的模拟存档({why_bad})")
+                elif any("RED-TEXT" in str(t) for t in (rec.get("warnings") or [])) and "红字" not in str(e.get("why") or ""):
+                    errs.append(f"{w}: 引用的模拟有红字警告(PoB 未算的词条),why 里要说明影响")
         if c == "数据":
             data = [x for x in ev if isinstance(x, dict) and x.get("type") == "data"]
             if not data:
@@ -84,6 +100,8 @@ def check(entries: List[Dict], repo: Path) -> List[str]:
             for x in data:
                 if not (Path(repo) / str(x.get("ref"))).exists():
                     errs.append(f"{w}: 统计文件 {x.get('ref')} 不存在")
+            if data and not any(x.get("n") for x in data):
+                errs.append(f"{w}: 可信度“数据”的统计文件依据必须写样本量 n")
         if c == "实测" and not any(isinstance(x, dict) and x.get("n") for x in ev):
             errs.append(f"{w}: 可信度“实测”必须写样本量 n")
         if c == "官方" and "url" not in types:
@@ -93,6 +111,35 @@ def check(entries: List[Dict], repo: Path) -> List[str]:
         elif s == "已推翻" and e.get("replaced_by") not in ids:
             errs.append(f"{w}: 已推翻必须写存在的 replaced_by")
     return errs
+
+
+def _sim_problem(path: Path, stem: str, game_version):
+    """返回 (问题描述 或 None, 存档内容)。"""
+    try:
+        rec = json.loads(path.read_text(encoding="utf-8"))
+    except ValueError:
+        return "不是合法 JSON", {}
+    if not isinstance(rec, dict):
+        return "顶层不是对象", {}
+    if rec.get("tool") != "pob4agents":
+        return "tool 不是 pob4agents", rec
+    if rec.get("id") != stem:
+        return "id 与文件名不符", rec
+    if not rec.get("metrics"):
+        return "metrics 为空", rec
+    if not (rec.get("build") or {}).get("sha"):
+        return "缺 build.sha", rec
+    if not rec.get("pob2Version"):
+        return "缺 pob2Version", rec
+    if str(rec.get("gamePatch")) != str(game_version):
+        return f"gamePatch {rec.get('gamePatch')} 与条目 game_version {game_version} 不一致", rec
+    return None, rec
+
+
+def version_lag(entries: List[Dict], current_version) -> List[str]:
+    """游戏版本与说明书当前版本不同的“有效”条目编号。"""
+    return [e["id"] for e in entries if isinstance(e, dict) and e.get("status") == "有效"
+            and str(e.get("game_version")) != str(current_version)]
 
 
 def changed_keys(change_md: str) -> Set[str]:
@@ -148,7 +195,11 @@ def main(argv=None) -> int:
     m.add_argument("--change")
     sub.add_parser("stats")
     a = ap.parse_args(argv)
-    entries = load_entries(KB_DIR)
+    try:
+        entries = load_entries(KB_DIR)
+    except KbError as ex:
+        print("  - " + str(ex), file=sys.stderr)
+        return 1
     if a.cmd == "check":
         errs = check(entries, Path("."))
         for x in errs:
@@ -162,15 +213,23 @@ def main(argv=None) -> int:
                 print("  - " + x, file=sys.stderr)
             print("知识库校验未过,不改写(先修好再标过期)")
             return 1
-        pages = sorted(Path("docs/book/变更").glob("*.md"))
-        page = Path(a.change) if a.change else (pages[-1] if pages else None)
-        if not page:
-            print("没有变更页")
+        marked_file = KB_DIR / ".stale_marked"
+        done = set(marked_file.read_text(encoding="utf-8").split("\n")) if marked_file.exists() else set()
+        if a.change:
+            pages = [Path(a.change)]
+        else:
+            pages = [p for p in sorted(Path("docs/book/变更").glob("*.md")) if p.name not in done]
+        if not pages:
+            print("没有未处理的变更页")
             return 0
-        hit = mark_stale(entries, page_keys(page))
+        hit = []
+        for page in pages:
+            hit += mark_stale(entries, page_keys(page))
+            done.add(page.name)
         if hit:
             _save(entries, KB_DIR)
-        print(f"按 {page.name} 标记可能过期:{'、'.join(hit) or '无'}")
+        marked_file.write_text("".join(n + "\n" for n in sorted(x for x in done if x)), encoding="utf-8")
+        print(f"按 {'、'.join(p.name for p in pages)} 标记可能过期:{'、'.join(hit) or '无'}")
         return 0
     counts = {s: sum(1 for e in entries if e.get("status") == s) for s in STATUS}
     print("知识库:" + ",".join(f"{s} {n}" for s, n in counts.items()))

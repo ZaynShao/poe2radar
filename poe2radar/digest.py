@@ -131,14 +131,31 @@ def book_watch_section(path: Path) -> str:
     return "\n## 说明书数据源有更新\n\n" + text.split("\n", 1)[1].strip() + "\n"
 
 
-def kb_section(kb_dir: Path) -> str:
-    """知识库里“可能过期”的条目,提醒 Dots 复核(docs/kb/README.md)。"""
-    from poe2radar.kb import load_entries
-    stale = [e for e in load_entries(kb_dir) if e.get("status") == "可能过期"]
-    if not stale:
-        return ""
-    lines = [f"- {e['id']}:{e.get('claim', '')}" for e in stale[:20]]
-    return f"\n## 知识库有 {len(stale)} 条可能过期\n\n" + "\n".join(lines) + "\n\n按 docs/kb/README.md 复核。\n"
+def neversink_section(path: Path) -> str:
+    if path.exists() and "待处理" in path.read_text(encoding="utf-8"):
+        return "\n## 上游更新\n\n" + path.read_text(encoding="utf-8").split("\n", 1)[1].strip() + "\n"
+    return ""
+
+
+def kb_section(kb_dir: Path, sources: Path = Path("data/ref/book/sources.json")) -> str:
+    """知识库里“可能过期”的条目与游戏版本落后的结论,提醒 Dots 复核(docs/kb/README.md)。"""
+    from poe2radar.kb import KbError, load_entries, version_lag
+    try:
+        entries = load_entries(kb_dir)
+    except KbError as ex:
+        return f"\n## 知识库读取失败\n\n{ex}\n"
+    out = ""
+    stale = [e for e in entries if e.get("status") == "可能过期"]
+    if stale:
+        lines = [f"- {e['id']}:{e.get('claim', '')}" for e in stale[:20]]
+        out += f"\n## 知识库有 {len(stale)} 条可能过期\n\n" + "\n".join(lines) + "\n\n按 docs/kb/README.md 复核。\n"
+    if sources.exists():
+        cur = json.loads(sources.read_text(encoding="utf-8")).get("repoe")
+        lag = version_lag(entries, cur) if cur else []
+        if lag:
+            out += (f"\n## 知识库有 {len(lag)} 条结论的游戏版本与说明书当前版本({cur})不同,需复核\n\n"
+                    + "、".join(lag[:50]) + "\n")
+    return out
 
 
 def main(argv=None) -> int:
@@ -157,7 +174,8 @@ def main(argv=None) -> int:
     if not tl.exists():   # 新赛季刚出现(补丁/开服中),还没有抽样:照样写摘要,只带提醒
         md = (f"# poe2radar 每日摘要 · {a.date} · {league}\n\n> 新赛季 {league} 还没有抽样数据"
               "(补丁或开服中);定价、挂单与 X6 等有数据后自动恢复。\n")
-        md += book_watch_section(Path("reports/book-watch.md")) + kb_section(Path("docs/kb"))
+        md += (neversink_section(Path("reports/neversink.md")) + book_watch_section(Path("reports/book-watch.md"))
+               + kb_section(Path("docs/kb")))
         out = Path(a.out) / f"{a.date}.md"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(md + "\n", encoding="utf-8")
@@ -173,9 +191,7 @@ def main(argv=None) -> int:
         x6 = x6_summary(json.loads(ledger_file.read_text(encoding="utf-8")),
                         datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
     md = render_digest(a.date, latest, anchor_for(league), listings, load_stat_texts(Path("data/ref/stats.json")), x6)
-    ns = Path("reports/neversink.md")
-    if ns.exists() and "待处理" in ns.read_text(encoding="utf-8"):
-        md += "\n## 上游更新\n\n" + ns.read_text(encoding="utf-8").split("\n", 1)[1].strip() + "\n"
+    md += neversink_section(Path("reports/neversink.md"))
     md += book_watch_section(Path("reports/book-watch.md"))
     md += kb_section(Path("docs/kb"))
     out = Path(a.out) / f"{a.date}.md"

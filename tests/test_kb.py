@@ -1,4 +1,6 @@
 # tests/test_kb.py
+import json
+
 import yaml
 
 from poe2radar import kb
@@ -10,6 +12,19 @@ def E(**over):
          "checked": "2026-12-12", "status": "有效", "refs": ["Wyrmscale Coat"]}
     e.update(over)
     return e
+
+
+def _sim(root, sid, **over):
+    rec = {"id": sid, "tool": "pob4agents", "metrics": {"Life": {"before": 1, "after": 2, "delta": 1, "deltaPct": 100}},
+           "build": {"sha": "abc"}, "pob2Version": "0.25.0", "gamePatch": "0.5.5", "warnings": []}
+    rec.update(over)
+    d = root / "data/research/sims"
+    d.mkdir(parents=True, exist_ok=True)
+    (d / f"{sid}.json").write_text(json.dumps(rec), encoding="utf-8")
+
+
+def SIM(sid="2026-12-12-001", **over):
+    return E(confidence="模拟", evidence=[{"type": "sim", "ref": sid}], **over)
 
 
 def test_check_ok_and_field_errors(tmp_path):
@@ -25,7 +40,7 @@ def test_check_ok_and_field_errors(tmp_path):
 
 def test_confidence_requires_matching_evidence(tmp_path):
     (tmp_path / "data/research/sims").mkdir(parents=True)
-    (tmp_path / "data/research/sims/2026-12-12-001.json").write_text("{}", encoding="utf-8")
+    _sim(tmp_path, "2026-12-12-001")
     ok = E(confidence="模拟", evidence=[{"type": "sim", "ref": "2026-12-12-001"}])
     assert kb.check([ok], tmp_path) == []
     assert kb.check([E(confidence="模拟", evidence=[{"type": "sim", "ref": "nope"}])], tmp_path)
@@ -114,3 +129,78 @@ def test_mark_stale_prefers_json_sibling(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)
     assert kb.main(["mark-stale"]) == 0
     assert kb.load_entries(tmp_path / "docs/kb")[0]["status"] == "有效"
+
+
+def test_user_only_evidence_only_legend_for_every_confidence(tmp_path):
+    errs = kb.check([E(confidence="实测", evidence=[{"type": "user", "ref": "x", "n": 5}])], tmp_path)
+    assert any("只有用户说法" in x for x in errs)
+
+
+def test_sim_archive_must_be_valid(tmp_path):
+    _sim(tmp_path, "2026-12-12-001")
+    assert kb.check([SIM()], tmp_path) == []
+    cases = {"x1": {"tool": "other"}, "x2": {"id": "zzz"}, "x3": {"metrics": {}}, "x4": {"build": {}},
+             "x5": {"pob2Version": None}, "x6": {"gamePatch": "0.5.4"}}
+    for sid, over in cases.items():
+        _sim(tmp_path, sid, **over)
+        errs = kb.check([SIM(sid)], tmp_path)
+        assert any("不是有效的模拟存档" in x and sid in x for x in errs), (sid, errs)
+    d = tmp_path / "data/research/sims"
+    (d / "bad.json").write_text("{not json", encoding="utf-8")
+    (d / "lst.json").write_text("[]", encoding="utf-8")
+    assert any("不是有效的模拟存档" in x for x in kb.check([SIM("bad")], tmp_path))
+    assert any("不是有效的模拟存档" in x for x in kb.check([SIM("lst")], tmp_path))
+
+
+def test_sim_red_text_needs_why(tmp_path):
+    _sim(tmp_path, "2026-12-12-001", warnings=["[RED-TEXT-GATE] 2 lines"])
+    errs = kb.check([SIM()], tmp_path)
+    assert any("红字" in x for x in errs)
+    assert kb.check([SIM(why="PoB 没算 2 条红字词条,实际略高")], tmp_path) == []
+
+
+def test_data_needs_n(tmp_path):
+    (tmp_path / "data").mkdir()
+    (tmp_path / "data/x.json").write_text("{}", encoding="utf-8")
+    assert any("n" in x for x in kb.check([E(confidence="数据", evidence=[{"type": "data", "ref": "data/x.json"}])], tmp_path))
+    assert kb.check([E(confidence="数据", evidence=[{"type": "data", "ref": "data/x.json", "n": 9}])], tmp_path) == []
+
+
+def test_version_lag():
+    es = [E(), E(id="KN-0002", game_version="0.5.6"), E(id="KN-0003", game_version="0.4", status="已推翻"),
+          E(id="KN-0004", game_version=0.5)]
+    assert kb.version_lag(es, "0.5.6") == ["KN-0001", "KN-0004"]
+
+
+def test_mark_stale_processes_all_unprocessed_pages(tmp_path, monkeypatch):
+    (tmp_path / "docs/kb").mkdir(parents=True)
+    (tmp_path / "docs/kb/entries.yaml").write_text(yaml.safe_dump({"entries": [
+        E(), E(id="KN-0002", refs=["Other"])]}, allow_unicode=True), encoding="utf-8")
+    d = tmp_path / "docs/book/变更"
+    d.mkdir(parents=True)
+    (d / "2026-12-10_a.md").write_text("- 删除 Wyrmscale Coat:\n", encoding="utf-8")
+    (d / "2026-12-11_b.md").write_text("- 改动 Other:x\n", encoding="utf-8")
+    monkeypatch.chdir(tmp_path)
+    assert kb.main(["mark-stale"]) == 0
+    es = {e["id"]: e["status"] for e in kb.load_entries(tmp_path / "docs/kb")}
+    assert es == {"KN-0001": "可能过期", "KN-0002": "可能过期"}
+    assert set((tmp_path / "docs/kb/.stale_marked").read_text(encoding="utf-8").split()) == \
+        {"2026-12-10_a.md", "2026-12-11_b.md"}
+    # 复核回有效后重跑:不再对已处理页动作
+    p = tmp_path / "docs/kb/entries.yaml"
+    p.write_text(p.read_text(encoding="utf-8").replace("可能过期", "有效"), encoding="utf-8")
+    assert kb.main(["mark-stale"]) == 0
+    assert {e["status"] for e in kb.load_entries(tmp_path / "docs/kb")} == {"有效"}
+    # --change 只处理指定页
+    assert kb.main(["mark-stale", "--change", str(d / "2026-12-10_a.md")]) == 0
+    es = {e["id"]: e["status"] for e in kb.load_entries(tmp_path / "docs/kb")}
+    assert es == {"KN-0001": "可能过期", "KN-0002": "有效"}
+
+
+def test_yaml_error_is_readable(tmp_path, monkeypatch, capsys):
+    (tmp_path / "docs/kb").mkdir(parents=True)
+    (tmp_path / "docs/kb/entries.yaml").write_text("entries:\n  - id: [unclosed\n    x: 1\n", encoding="utf-8")
+    monkeypatch.chdir(tmp_path)
+    assert kb.main(["check"]) == 1
+    err = capsys.readouterr().err
+    assert "entries.yaml: YAML 格式错(第" in err and "Traceback" not in err

@@ -83,11 +83,12 @@ def test_book_watch_section(tmp_path):
 def test_kb_section(tmp_path):
     import yaml
     from poe2radar.digest import kb_section
-    assert kb_section(tmp_path) == ""
+    nosrc = tmp_path / "none.json"
+    assert kb_section(tmp_path, nosrc) == ""
     (tmp_path / "e.yaml").write_text(yaml.safe_dump({"entries": [
         {"id": "KN-0001", "status": "可能过期", "claim": "A"}, {"id": "KN-0002", "status": "有效", "claim": "B"}]},
         allow_unicode=True), encoding="utf-8")
-    s = kb_section(tmp_path)
+    s = kb_section(tmp_path, nosrc)
     assert "知识库有 1 条可能过期" in s and "KN-0001" in s and "KN-0002" not in s
 
 
@@ -103,3 +104,31 @@ def test_main_without_samples_writes_placeholder(tmp_path, monkeypatch):
     assert digest.main(["--date", "2026-12-12", "--out", "out"]) == 0
     md = (tmp_path / "out/2026-12-12.md").read_text(encoding="utf-8")
     assert "Conquerors of Wraeclast" in md and "还没有抽样数据" in md and "说明书数据源有更新" in md
+
+
+def test_kb_section_lists_version_lag(tmp_path):
+    import json
+    import yaml
+    from poe2radar.digest import kb_section
+    (tmp_path / "e.yaml").write_text(yaml.safe_dump({"entries": [
+        {"id": "KN-0001", "status": "有效", "claim": "A", "game_version": "0.5.5"},
+        {"id": "KN-0002", "status": "有效", "claim": "B", "game_version": "0.5.6"}]}, allow_unicode=True), encoding="utf-8")
+    src = tmp_path / "sources.json"
+    assert kb_section(tmp_path, src) == ""                   # 没有 sources.json:跳过
+    src.write_text(json.dumps({"repoe": "0.5.6"}), encoding="utf-8")
+    s = kb_section(tmp_path, src)
+    assert "1 条结论的游戏版本与说明书当前版本(0.5.6)不同,需复核" in s and "KN-0001" in s and "KN-0002" not in s
+
+
+def test_placeholder_includes_neversink_section(tmp_path, monkeypatch):
+    import json
+    from poe2radar import digest
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / "data/ref").mkdir(parents=True)
+    (tmp_path / "data/ref/leagues.json").write_text(json.dumps({"result": [
+        {"id": "Conquerors of Wraeclast", "realm": "poe2", "text": "Conquerors of Wraeclast"}]}), encoding="utf-8")
+    (tmp_path / "reports").mkdir()
+    (tmp_path / "reports/neversink.md").write_text("# 上游\n\n- 状态:**待处理** 新版本 9.9\n", encoding="utf-8")
+    assert digest.main(["--date", "2026-12-12", "--out", "out"]) == 0
+    md = (tmp_path / "out/2026-12-12.md").read_text(encoding="utf-8")
+    assert "还没有抽样数据" in md and "## 上游更新" in md and "新版本 9.9" in md

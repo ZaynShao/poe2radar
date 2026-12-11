@@ -127,3 +127,44 @@ def test_smoke_real_tool(tmp_path):
     item = "Rarity: RARE\nTest Shell\nWyrmscale Coat\nItem Level: 82\nImplicits: 0\n+190 to maximum Life\n"
     rec = simulate.simulate_equip(code, "Body Armour", item, "冒烟", out_dir=tmp_path / "sims", today="2026-12-12")
     assert "TotalEHP" in rec["metrics"] and "CombinedDPS" in rec["metrics"]
+
+
+def test_record_build_traceability(tmp_path):
+    code = tmp_path / "b.txt"
+    code.write_text("CODE123", encoding="utf-8")
+    kw = dict(runner=fake_runner([]), out_dir=tmp_path / "sims", today="2026-12-12")
+    rec = simulate.simulate_equip(code, "Body Armour", "x", "n", **kw)
+    assert rec["build"]["source"] == str(code) and len(rec["build"]["sha"]) == 12
+    rec = simulate.simulate_equip(code, "Body Armour", "x", "n", build_meta={
+        "source": "data/builds/latest.json", "fetched_at": "2026-12-11T00:00:00Z", "character": "Foo"}, **kw)
+    assert rec["build"]["source"] == "data/builds/latest.json" and rec["build"]["fetched_at"] == "2026-12-11T00:00:00Z"
+    assert rec["build"]["character"] == "Foo" and rec["build"]["sha"]
+    assert json.loads((tmp_path / "sims" / f"{rec['id']}.json").read_text())["build"] == rec["build"]
+
+
+def test_default_date_is_local(tmp_path, monkeypatch):
+    class FakeDT:
+        @staticmethod
+        def now(tz=None):
+            assert tz is None
+            import datetime as d
+            return d.datetime(2027, 1, 2, 3, 4)
+    monkeypatch.setattr(simulate, "datetime", FakeDT)
+    code = tmp_path / "b.txt"
+    code.write_text("C", encoding="utf-8")
+    rec = simulate.simulate_equip(code, "Body Armour", "x", "n", runner=fake_runner([]), out_dir=tmp_path / "sims")
+    assert rec["id"] == "2027-01-02-001"
+
+
+@pytest.mark.parametrize("args", [["load", "--file", "a", "--share"], ["what-if", "--share", "equip"],
+                                  ["compare"], ["compare", "--share"], ["compare", "--file"],
+                                  ["compare", "--file", "a", "b"], ["compare", "code"]])
+def test_run_rejects_share_and_bare_compare(args):
+    with pytest.raises(ValueError):
+        simulate.run(args, runner=lambda c: '{"ok": true}')
+
+
+def test_run_allows_compare_file():
+    calls = []
+    simulate.run(["compare", "--file", "x.txt"], runner=lambda c: (calls.append(c), '{"ok": true}')[1])
+    assert calls[0][-3:] == ["compare", "--file", "x.txt"]

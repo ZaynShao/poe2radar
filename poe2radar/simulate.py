@@ -12,7 +12,7 @@ import os
 import subprocess
 import sys
 import tempfile
-from datetime import datetime, timezone
+from datetime import datetime
 from pathlib import Path
 from typing import Callable, Dict, List, Optional
 
@@ -36,10 +36,14 @@ def run(args: List[str], runner: Optional[Runner] = None) -> Dict:
         raise ValueError(f"不允许的 pob4agents 命令:{args[:1]}(只许 {ALLOWED})")
     for a in args:
         low = str(a).lower()
+        if low == "--share":
+            raise ValueError("拒绝 --share(会把存档发到外部)")
         if "http://" in low or "https://" in low or "market" in low:
             raise ValueError(f"拒绝联网/市场相关参数:{a}")
     if args[0] == "load" and not (len(args) == 3 and args[1] == "--file"):
         raise ValueError("load 只许 load --file <path>")
+    if args[0] == "compare" and not (len(args) == 3 and args[1] == "--file"):
+        raise ValueError("compare 只许 compare --file <path>")
     out = (runner or _default_runner)([str(POB2_BIN), "--json", "--offline", *args])
     try:
         doc = json.loads(out)
@@ -58,8 +62,9 @@ def _next_id(out_dir: Path, today: str) -> str:
 
 
 def simulate_equip(build_code_file: Path, slot: str, item_text: str, note: str, runner: Optional[Runner] = None,
-                   out_dir: Path = SIMS, today: Optional[str] = None) -> Dict:
-    today = today or datetime.now(timezone.utc).strftime("%Y-%m-%d")
+                   out_dir: Path = SIMS, today: Optional[str] = None,
+                   build_meta: Optional[Dict] = None) -> Dict:
+    today = today or datetime.now().strftime("%Y-%m-%d")
     code = Path(build_code_file).read_text(encoding="utf-8").strip()
     run(["load", "--file", str(build_code_file)], runner)
     with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False, encoding="utf-8") as fh:
@@ -73,11 +78,12 @@ def simulate_equip(build_code_file: Path, slot: str, item_text: str, note: str, 
     out_dir = Path(out_dir)
     rec = {"id": "", "date": today, "kind": "equip", "slot": slot, "item_text": item_text,
            "note": note, "build": {"sha": hashlib.sha256(code.encode()).hexdigest()[:12],
-                                   "source": Path(build_code_file).name},
+                                   "source": str(build_code_file)},
            "metrics": {k: {f: delta[k][f] for f in ("before", "after", "delta", "deltaPct")}
                        for k in METRICS if k in delta},
            "warnings": res.get("warnings") or [], "pob2Version": res.get("pob2Version"),
            "gamePatch": res.get("gamePatch"), "tool": "pob4agents"}
+    rec["build"].update({k: v for k, v in (build_meta or {}).items() if v is not None})
     out_dir.mkdir(parents=True, exist_ok=True)
     while True:
         rec["id"] = _next_id(out_dir, today)
@@ -104,12 +110,15 @@ def main(argv=None) -> int:
     e.add_argument("--note", default="")
     e.add_argument("--build", default="data/builds/latest.json")
     a = ap.parse_args(argv)
-    code = json.loads(Path(a.build).read_text(encoding="utf-8"))["pob_code"]
+    build_json = json.loads(Path(a.build).read_text(encoding="utf-8"))
+    code = build_json["pob_code"]
     with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False, encoding="utf-8") as fh:
         fh.write(code)
         code_file = Path(fh.name)
     try:
-        rec = simulate_equip(code_file, a.slot, Path(a.item_file).read_text(encoding="utf-8"), a.note)
+        rec = simulate_equip(code_file, a.slot, Path(a.item_file).read_text(encoding="utf-8"), a.note,
+                             build_meta={"source": a.build, "fetched_at": build_json.get("fetched_at"),
+                                         "character": build_json.get("character")})
     finally:
         code_file.unlink()
     print(_summary(rec))

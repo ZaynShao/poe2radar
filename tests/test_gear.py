@@ -60,6 +60,15 @@ def test_validate_ok_and_errors():
     assert any("evidence" in e for e in errs)
     errs = gear.validate_targets(_doc(acquire=[{"way": "steal", "evidence": "x"}]), db)
     assert any("way" in e for e in errs)
+    for bad in ("1", 1.5, True):
+        errs = gear.validate_targets(_doc(mods=[{"stat": "explicit.stat_3299347043", "min_tier": bad}]), db)
+        assert any("min_tier" in e for e in errs)
+    errs = gear.validate_targets(_doc(mods=[{"stat": "explicit.stat_3299347043", "min_value": "abc"}]), db)
+    assert any("min_value" in e for e in errs)
+    errs = gear.validate_targets(_doc(acquire=["buy"]), db)
+    assert any("acquire" in e for e in errs)
+    errs = gear.validate_targets(_doc(mods=["x"]), db)
+    assert any("mods" in e for e in errs)
 
 
 def test_compute_thresholds():
@@ -108,3 +117,18 @@ def test_cli_rejects_invalid(tmp_path, monkeypatch):
     assert gear.main(["--page", "none"]) == 0
     a = (tmp_path / "data/gear/latest.json").read_bytes()
     assert gear.main(["--page", "none"]) == 0 and (tmp_path / "data/gear/latest.json").read_bytes() == a
+
+
+def test_parse_pob_magic_base_and_entities():
+    import base64
+    import zlib
+    xml = ('<PathOfBuilding2><Items>'
+           '<Item id="1">Rarity: MAGIC\nHale Rusted Cuirass of the Whelpling\nItem Level: 10\nImplicits: 0\n+5 to Spirit</Item>'
+           '<Item id="2">Rarity: UNIQUE\nRaindancer&apos;s Charm\nGolden Charm\nImplicits: 0</Item>'
+           '</Items><Slot name="Body Armour" itemId="1"/><Slot name="Charm 1" itemId="2"/></PathOfBuilding2>')
+    code = base64.urlsafe_b64encode(zlib.compress(xml.encode())).decode()
+    items = gear.parse_pob(code, {"Rusted Cuirass", "Cuirass"})
+    assert items["Body Armour"]["base"] == "Rusted Cuirass"
+    assert items["Body Armour"]["name"] == "Hale Rusted Cuirass of the Whelpling"
+    assert items["Charm 1"]["name"] == "Raindancer's Charm"
+    assert gear.parse_pob(code)["Body Armour"]["base"] == "Hale Rusted Cuirass of the Whelpling"

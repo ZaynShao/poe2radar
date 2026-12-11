@@ -8,12 +8,13 @@
 """
 import argparse
 import base64
+import html
 import json
 import re
 import sys
 import zlib
 from pathlib import Path
-from typing import Dict, List, Optional, Tuple
+from typing import Dict, Iterable, List, Optional, Tuple
 
 from poe2radar.book_db import find_base, group_tiers, load_db
 
@@ -50,11 +51,16 @@ def _parse_item(text: str) -> Dict:
     return item
 
 
-def parse_pob(code: str) -> Dict[str, Dict]:
+def parse_pob(code: str, known_bases: Optional[Iterable[str]] = None) -> Dict[str, Dict]:
     xml = _xml(code)
     items = {}
     for m in re.finditer(r'<Item id="(\d+)"[^>]*>(.*?)</Item>', xml, re.S):
-        items[m.group(1)] = _parse_item(re.sub(r"<[^>]+>", "", m.group(2)))
+        it = _parse_item(html.unescape(re.sub(r"<[^>]+>", "", m.group(2))))
+        if it["rarity"] == "MAGIC" and known_bases and it["name"]:
+            hit = [b for b in known_bases if b in it["name"]]
+            if hit:
+                it["base"] = max(hit, key=len)
+        items[m.group(1)] = it
     out: Dict[str, Dict] = {}
     for m in re.finditer(r'<Slot name="([^"]+)"[^>]*itemId="(\d+)"', xml):
         name, iid = m.group(1), m.group(2)
@@ -96,11 +102,14 @@ def _need(req: Dict, tiers: List[Dict]) -> Tuple[Optional[str], Optional[int], O
     """→ (显示, 物品等级要求, 错误)"""
     if "min_tier" in req:
         k = req["min_tier"]
-        if not isinstance(k, int) or k < 1 or k > len(tiers):
+        if not isinstance(k, int) or isinstance(k, bool) or k < 1 or k > len(tiers):
             return None, None, f"min_tier {k} 超出 1–{len(tiers)}"
         return f"T{k}", tiers[k - 1]["level"], None
     if "min_value" in req:
-        v = abs(float(req["min_value"]))
+        mv = req["min_value"]
+        if isinstance(mv, bool) or not isinstance(mv, (int, float)):
+            return None, None, f"min_value {mv!r} 不是数字"
+        v = abs(float(mv))
         for t in reversed(tiers):
             if max(t["min"], t["max"]) >= v:
                 return f"≥{req['min_value']}", t["level"], None
@@ -120,6 +129,9 @@ def validate_targets(doc: Dict, db: Dict) -> List[str]:
         if not acq:
             errs.append(f"{where}: acquire 至少一条")
         for a in acq:
+            if not isinstance(a, dict):
+                errs.append(f"{where}: acquire 条目必须是对象")
+                continue
             if a.get("way") not in WAYS:
                 errs.append(f"{where}: acquire.way 只能是 {WAYS}")
             if not str(a.get("evidence") or "").strip():
@@ -133,6 +145,9 @@ def validate_targets(doc: Dict, db: Dict) -> List[str]:
                 continue
             pid = db["bases"][name]["pool"]
             for req in t.get("mods") or []:
+                if not isinstance(req, dict):
+                    errs.append(f"{where}: mods 条目必须是对象")
+                    continue
                 tiers = _tiers(db, pid, req.get("stat", ""))
                 if tiers is None:
                     errs.append(f"{where}: {name} 出不了 {req.get('stat')}(或它只在混合词缀里,暂不支持)")
@@ -152,7 +167,8 @@ def _price(templates_latest: Optional[Dict], base: str) -> Optional[Dict]:
 
 
 def compute(doc: Dict, db: Dict, build: Dict, stats_json: Dict, templates_latest: Optional[Dict]) -> Dict:
-    current = parse_pob(build["pob_code"]) if build.get("pob_code") else {}
+    known = set(db["bases"]) | set(db.get("items", {}))
+    current = parse_pob(build["pob_code"], known) if build.get("pob_code") else {}
     texts = stat_texts(stats_json)
     targets, flt = [], {}
     for t in sorted((doc or {}).get("slots") or [], key=lambda x: (x.get("priority", 99), x.get("slot", ""))):

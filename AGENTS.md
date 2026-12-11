@@ -61,6 +61,13 @@
 - 提交:`dots/gear-<日期>` 分支 + PR,描述写依据;CI(filter 工作流)会跑 `python -m poe2radar.gear` 校验,失败按报错修;通过后请用户合并。
 - 每日简报里提一句装备页是否有新目标;用户说“给我看装备页”时:本机 `bash mac/open_gear.sh`;在线页面请用户找 Claude 更新(你发布不了)。
 
+## 知识库与模拟(docs/kb/,你维护)
+- 研究 BD 时的结论都写进 `docs/kb/entries.yaml`,格式与可信度规则见 `docs/kb/README.md`;CI 会校验,不合规不能合并。refs 必填(传说除外);只有用户说法的依据只能标“传说”。
+- **先模拟、再建议**:任何装备/天赋/技能建议,先用 `python -m poe2radar.simulate equip --slot <槽位> --item-file <物品文字> --note <说明>` 在用户 build 上算前后差值(本机 pob4agents 离线运行),存档编号写进知识库 evidence;算不出提升的不写成建议。模拟结论可信度最高“模拟”,有红字警告要在 why 里说明。
+- 不要用 pob4agents 的交易/价格/推荐命令(程序也会拒绝);交易搜索只走仓库自己的流程。
+- 写进目标清单(strategy/gear_targets.yaml)的每条目标,evidence 里引用知识库编号。
+- 摘要出现「知识库有 N 条可能过期」时逐条复核。
+
 ## 过滤器怎么进游戏(你来发布,用户 2026-12-11 决定)
 游戏用的是用户账号下的官网在线过滤器,共 7 个:`poe2radar`(= 第 2 档 SEMI-STRICT)和 `poe2radar-1-regular`、`poe2radar-2-semi-strict`、`poe2radar-3-strict`、`poe2radar-4-very-strict`、`poe2radar-5-uber-strict`、`poe2radar-6-uber-plus-strict`(NeverSink 1–6 档,越往后藏得越多,用户随进度在游戏里切换)。对应文件在 `filters/` 下同名。用户已决定(D10,12-11 放宽):由你在**用户已登录官网的浏览器**里更新这 7 个;首次新建由 Claude 完成。
 1. 规则改动走 `dots/` 分支 + PR;CI(filter / build)通过。正式版:用户同意后合并,main 上的 `filters/poe2radar.filter` 自动重新生成,发布它。试用/演示未合并的 PR:用仓库的生成器(`python -m poe2radar.filtergen --strategy <该分支的 rules.yaml> --out <临时文件>`)生成后发布。

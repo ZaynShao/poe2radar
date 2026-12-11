@@ -6,10 +6,10 @@ name: filter
 
 on:
   pull_request:
-    paths: ["strategy/**", "poe2radar/**", "tests/**", "data/ref/**", ".github/workflows/filter.yml"]
+    paths: ["strategy/**", "poe2radar/**", "tests/**", "data/ref/**", "docs/kb/**", "data/research/**", ".github/workflows/filter.yml"]
   push:
     branches: [main]
-    paths: ["strategy/**", "data/ref/items.json", "data/builds/**", ".github/workflows/filter.yml"]
+    paths: ["strategy/**", "data/ref/items.json", "data/builds/**", "docs/kb/**", "data/research/**", ".github/workflows/filter.yml"]
   workflow_dispatch:
 
 permissions:
@@ -39,6 +39,8 @@ jobs:
         run: python -m pytest -q
       - name: 模板校验(出处必填、只许 trial/retired、stat id 存在)
         run: python -m poe2radar.templates
+      - name: 知识库校验(可信度与依据匹配)
+        run: python -m poe2radar.kb check
       - name: 下载 NeverSink 基础过滤器(固定版本)
         run: |
           bash scripts/fetch_neversink.sh "$NEVERSINK_REF"

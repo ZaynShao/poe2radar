@@ -78,3 +78,14 @@ def test_book_watch_section(tmp_path):
     assert s.startswith("\n## 说明书数据源有更新") and "0.5.6.0" in s and "维护.md" in s
     p.write_text("# 说明书数据源更新\n\n- 状态:已处理\n", encoding="utf-8")
     assert book_watch_section(p) == ""
+
+
+def test_kb_section(tmp_path):
+    import yaml
+    from poe2radar.digest import kb_section
+    assert kb_section(tmp_path) == ""
+    (tmp_path / "e.yaml").write_text(yaml.safe_dump({"entries": [
+        {"id": "KN-0001", "status": "可能过期", "claim": "A"}, {"id": "KN-0002", "status": "有效", "claim": "B"}]},
+        allow_unicode=True), encoding="utf-8")
+    s = kb_section(tmp_path)
+    assert "知识库有 1 条可能过期" in s and "KN-0001" in s and "KN-0002" not in s

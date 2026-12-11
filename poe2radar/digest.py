@@ -131,6 +131,16 @@ def book_watch_section(path: Path) -> str:
     return "\n## 说明书数据源有更新\n\n" + text.split("\n", 1)[1].strip() + "\n"
 
 
+def kb_section(kb_dir: Path) -> str:
+    """知识库里“可能过期”的条目,提醒 Dots 复核(docs/kb/README.md)。"""
+    from poe2radar.kb import load_entries
+    stale = [e for e in load_entries(kb_dir) if e.get("status") == "可能过期"]
+    if not stale:
+        return ""
+    lines = [f"- {e['id']}:{e.get('claim', '')}" for e in stale[:20]]
+    return f"\n## 知识库有 {len(stale)} 条可能过期\n\n" + "\n".join(lines) + "\n\n按 docs/kb/README.md 复核。\n"
+
+
 def main(argv=None) -> int:
     from poe2radar.anchor import anchor_for
     from poe2radar.sample import pick_trade_league
@@ -157,6 +167,7 @@ def main(argv=None) -> int:
     if ns.exists() and "待处理" in ns.read_text(encoding="utf-8"):
         md += "\n## 上游更新\n\n" + ns.read_text(encoding="utf-8").split("\n", 1)[1].strip() + "\n"
     md += book_watch_section(Path("reports/book-watch.md"))
+    md += kb_section(Path("docs/kb"))
     out = Path(a.out) / f"{a.date}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(md + "\n", encoding="utf-8")

@@ -529,8 +529,8 @@
      "flags": {
       "unique": true
      },
-     "name": "Infernoclasp",
-     "text": "Infernoclasp Plate Belt",
+     "name": "Molten Tenet",
+     "text": "Molten Tenet Plate Belt",
      "type": "Plate Belt"
     },
     {
@@ -590,11 +590,12 @@
      "type": "Rawhide Belt"
     },
     {
+     "disc": "legacy",
      "flags": {
       "unique": true
      },
      "name": "Midnight Braid",
-     "text": "Midnight Braid Rawhide Belt",
+     "text": "Midnight Braid Rawhide Belt (Legacy)",
      "type": "Rawhide Belt"
     },
     {
@@ -806,11 +807,12 @@
      "type": "Emerald Ring"
     },
     {
+     "disc": "legacy",
      "flags": {
       "unique": true
      },
      "name": "Umbilicus Immortalis",
-     "text": "Umbilicus Immortalis Linen Belt",
+     "text": "Umbilicus Immortalis Linen Belt (Legacy)",
      "type": "Linen Belt"
     },
     {
@@ -4227,16 +4229,16 @@
      "flags": {
       "unique": true
      },
-     "name": "Aerisvane's Wings",
-     "text": "Aerisvane's Wings Burnished Gauntlets",
+     "name": "Pledge of Absolution",
+     "text": "Pledge of Absolution Burnished Gauntlets",
      "type": "Burnished Gauntlets"
     },
     {
      "flags": {
       "unique": true
      },
-     "name": "Aerisvane's Wings",
-     "text": "Aerisvane's Wings Runemastered Burnished Gauntlets",
+     "name": "Pledge of Absolution",
+     "text": "Pledge of Absolution Runemastered Burnished Gauntlets",
      "type": "Runemastered Burnished Gauntlets"
     },
     {
@@ -4448,19 +4450,21 @@
      "type": "Runemastered Layered Gauntlets"
     },
     {
+     "disc": "legacy",
      "flags": {
       "unique": true
      },
      "name": "Beetlebite",
-     "text": "Beetlebite Velour Shoes",
+     "text": "Beetlebite Velour Shoes (Legacy)",
      "type": "Velour Shoes"
     },
     {
+     "disc": "legacy",
      "flags": {
       "unique": true
      },
      "name": "Beetlebite",
-     "text": "Beetlebite Runemastered Velour Shoes",
+     "text": "Beetlebite Runemastered Velour Shoes (Legacy)",
      "type": "Runemastered Velour Shoes"
     },
     {
@@ -5748,16 +5752,16 @@
      "flags": {
       "unique": true
      },
-     "name": "Horns of Bynden",
-     "text": "Horns of Bynden Rusted Greathelm",
+     "name": "Horns of Brynden",
+     "text": "Horns of Brynden Rusted Greathelm",
      "type": "Rusted Greathelm"
     },
     {
      "flags": {
       "unique": true
      },
-     "name": "Horns of Bynden",
-     "text": "Horns of Bynden Runemastered Rusted Greathelm",
+     "name": "Horns of Brynden",
+     "text": "Horns of Brynden Runemastered Rusted Greathelm",
      "type": "Runemastered Rusted Greathelm"
     },
     {
@@ -5865,19 +5869,21 @@
      "type": "Runemastered Shabby Hood"
     },
     {
+     "disc": "legacy",
      "flags": {
       "unique": true
      },
      "name": "Irongrasp",
-     "text": "Irongrasp Vagabond Armour",
+     "text": "Irongrasp Vagabond Armour (Legacy)",
      "type": "Vagabond Armour"
     },
     {
+     "disc": "legacy",
      "flags": {
       "unique": true
      },
      "name": "Irongrasp",
-     "text": "Irongrasp Runemastered Vagabond Armour",
+     "text": "Irongrasp Runemastered Vagabond Armour (Legacy)",
      "type": "Runemastered Vagabond Armour"
     },
     {
@@ -5961,35 +5967,37 @@
      "type": "Runemastered Spiritbone Crown"
     },
     {
+     "disc": "legacy",
      "flags": {
       "unique": true
      },
      "name": "Killjoy",
-     "text": "Killjoy Linen Wraps",
+     "text": "Killjoy Linen Wraps (Legacy)",
      "type": "Linen Wraps"
     },
     {
+     "disc": "legacy",
      "flags": {
       "unique": true
      },
      "name": "Killjoy",
-     "text": "Killjoy Runemastered Linen Wraps",
+     "text": "Killjoy Runemastered Linen Wraps (Legacy)",
      "type": "Runemastered Linen Wraps"
     },
     {
      "flags": {
       "unique": true
      },
-     "name": "Kingsguard",
-     "text": "Kingsguard Full Plate",
+     "name": "The Biting Gale",
+     "text": "The Biting Gale Full Plate",
      "type": "Full Plate"
     },
     {
      "flags": {
       "unique": true
      },
-     "name": "Kingsguard",
-     "text": "Kingsguard Runemastered Full Plate",
+     "name": "The Biting Gale",
+     "text": "The Biting Gale Runemastered Full Plate",
      "type": "Runemastered Full Plate"
     },
     {
@@ -6453,16 +6461,17 @@
       "unique": true
      },
      "name": "Pragmatism",
-     "text": "Pragmatism Explorer Armour",
-     "type": "Explorer Armour"
+     "text": "Pragmatism Runemastered Explorer Armour",
+     "type": "Runemastered Explorer Armour"
     },
     {
+     "disc": "legacy",
      "flags": {
       "unique": true
      },
      "name": "Pragmatism",
-     "text": "Pragmatism Runemastered Explorer Armour",
-     "type": "Runemastered Explorer Armour"
+     "text": "Pragmatism Explorer Armour (Legacy)",
+     "type": "Explorer Armour"
     },
     {
      "flags": {
@@ -7116,16 +7125,16 @@
      "flags": {
       "unique": true
      },
-     "name": "The Dancing Mirage",
-     "text": "The Dancing Mirage Wayfarer Jacket",
+     "name": "Vow of Naoma",
+     "text": "Vow of Naoma Wayfarer Jacket",
      "type": "Wayfarer Jacket"
     },
     {
      "flags": {
       "unique": true
      },
-     "name": "The Dancing Mirage",
-     "text": "The Dancing Mirage Runemastered Wayfarer Jacket",
+     "name": "Vow of Naoma",
+     "text": "Vow of Naoma Runemastered Wayfarer Jacket",
      "type": "Runemastered Wayfarer Jacket"
     },
     {
@@ -7811,19 +7820,21 @@
      "type": "Runemastered Strider Vest"
     },
     {
+     "disc": "legacy",
      "flags": {
       "unique": true
      },
      "name": "Zerphi's Serape",
-     "text": "Zerphi's Serape Scalper's Jacket",
+     "text": "Zerphi's Serape Scalper's Jacket (Legacy)",
      "type": "Scalper's Jacket"
     },
     {
+     "disc": "legacy",
      "flags": {
       "unique": true
      },
      "name": "Zerphi's Serape",
-     "text": "Zerphi's Serape Runemastered Scalper's Jacket",
+     "text": "Zerphi's Serape Runemastered Scalper's Jacket (Legacy)",
      "type": "Runemastered Scalper's Jacket"
     }
    ],
@@ -14126,16 +14137,16 @@
       "unique": true
      },
      "name": "Brain Rattler",
-     "text": "Brain Rattler Runemastered Studded Greatclub",
-     "type": "Runemastered Studded Greatclub"
+     "text": "Brain Rattler Runeforged Studded Greatclub",
+     "type": "Runeforged Studded Greatclub"
     },
     {
      "flags": {
       "unique": true
      },
      "name": "Brain Rattler",
-     "text": "Brain Rattler Runeforged Studded Greatclub",
-     "type": "Runeforged Studded Greatclub"
+     "text": "Brain Rattler Runemastered Studded Greatclub",
+     "type": "Runemastered Studded Greatclub"
     },
     {
      "flags": {
@@ -14487,14 +14498,6 @@
       "unique": true
      },
      "name": "INCOMPLETE",
-     "text": "INCOMPLETE Crone Knife",
-     "type": "Crone Knife"
-    },
-    {
-     "flags": {
-      "unique": true
-     },
-     "name": "INCOMPLETE",
      "text": "INCOMPLETE Charred Shortsword",
      "type": "Charred Shortsword"
     },
@@ -14705,6 +14708,15 @@
      "name": "INCOMPLETE",
      "text": "INCOMPLETE Extended Cleaver",
      "type": "Extended Cleaver"
+    },
+    {
+     "disc": "legacy",
+     "flags": {
+      "unique": true
+     },
+     "name": "INCOMPLETE",
+     "text": "INCOMPLETE Crone Knife (Legacy)",
+     "type": "Crone Knife"
     },
     {
      "disc": "legacy",

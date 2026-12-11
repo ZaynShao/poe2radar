@@ -1,12 +1,1073 @@
 {
- "div_ex": 1213,
+ "div_ex": 1197,
  "league": "Standard",
  "min_list_div": 0.05,
  "templates": {
+  "amulet-plus2-projectiles-res": {
+   "base_type": null,
+   "category": "accessory.amulet",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "第一周试验；与法术项链分别采样。",
+   "rarity": "rare",
+   "steps": {}
+  },
+  "amulet-plus2-spells-res": {
+   "base_type": null,
+   "category": "accessory.amulet",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 1 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "第一周试验；不把特定元素法术技能等级当作全法术技能等级。",
+   "rarity": "rare",
+   "steps": {
+    "base": {
+     "acct_top_share": 0.15,
+     "ask1": 0.000835421888053467,
+     "ask3": 0.002506265664160401,
+     "ask5": 0.002506265664160401,
+     "confidence": "C",
+     "disp": 3.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Standard/H4sIAAAAAAAAA3WP0QrCMAxF_yXPMpzzQfYrIiN2UQLdWppUHLJ_N3U-bIj0oWly77npC0RRs0D7ghCVwwgtCLmc8OoJ5h3c2Culj0CnSN3qvSodKt1DmjYcdI5ErFvhkD1pwSVMrFuZtSxptuHA4v4FhJRyVOo31ht6-XjNXD5i0vOyZ4kfe1jtbwM2N9AzenasVTF09eFYN_Wp2Zv0gT5T4Q9s8INBv5YolPtQLVenQdF35GmgsVSJhI01OvphNPt5vth5A7nBLkpnAQAA",
+     "fees": [
+      14454,
+      18392,
+      32259,
+      12814,
+      18080,
+      13492,
+      19773,
+      16426,
+      14499,
+      16628,
+      13261,
+      14236,
+      16471,
+      24642,
+      22569,
+      12279,
+      27632,
+      10455,
+      12265,
+      24665
+     ],
+     "filters": [
+      {
+       "min": 2,
+       "stat": "explicit.stat_124131830"
+      },
+      {
+       "min": 30,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      }
+     ],
+     "floor_ids": [
+      "052434362e572713251dbeb8d2a1cf21a8b8d855874cefcd892181f4a54dac3c",
+      "b61157281ed71857afeec9d0af98050f994ade9fab626a2ea036373f19c955e2",
+      "7a9484d30c389d0576e9f1d025c6f20b8177b7c152e11b9b39a558ddc998e852",
+      "5556849b34824e88750638fa671feb140036b2efde723769f8d936b45192b207",
+      "7ddaf35a595174b20554dde5fb5ee68da43476a63f732e45356fdb7f051ebf28",
+      "f33992884413bd6956d1822698b9e5f5fb8da2a795539312a8d65952a127a3d4",
+      "a3797fbd01617fa8aa876e8dfdfe408fe6ee6e9c7702a9c66db4917777f02c2e",
+      "b42effa27b3fdaedae161b5fb6f3a71a77ef2fed541ed9c4b99b9ea4c62dbe8d",
+      "93a0b47e65b4751112d6a37f11c8f2c04929f04c4bae055234b7842992998e4c",
+      "f1215dc17069703c4fb1526adc81205f58fcfaadeef2064afcafc55dafdf07f4"
+     ],
+     "n_dedup": 18,
+     "qf": [
+      2,
+      "exalted"
+     ],
+     "qf_div": 0.001670843776106934,
+     "qp_div": 0.002506265664160401,
+     "query_id": "H4sIAAAAAAAAA3WP0QrCMAxF_yXPMpzzQfYrIiN2UQLdWppUHLJ_N3U-bIj0oWly77npC0RRs0D7ghCVwwgtCLmc8OoJ5h3c2Culj0CnSN3qvSodKt1DmjYcdI5ErFvhkD1pwSVMrFuZtSxptuHA4v4FhJRyVOo31ht6-XjNXD5i0vOyZ4kfe1jtbwM2N9AzenasVTF09eFYN_Wp2Zv0gT5T4Q9s8INBv5YolPtQLVenQdF35GmgsVSJhI01OvphNPt5vth5A7nBLkpnAQAA",
+     "saturated": true,
+     "step": "base",
+     "template": "amulet-plus2-spells-res",
+     "total": 10000,
+     "ts": "2026-12-11T02:05:46Z",
+     "verdict": {
+      "price": null,
+      "price_div": null,
+      "reason": "可信度 C,样本不足或价格太分散",
+      "verdict": "需人工"
+     },
+     "wall": 0.002506265664160401
+    }
+   }
+  },
+  "base-akoyan-spear": {
+   "base_type": "Akoyan Spear",
+   "category": "weapon",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-amber-amulet": {
+   "base_type": "Amber Amulet",
+   "category": "accessory",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-amethyst-ring": {
+   "base_type": "Amethyst Ring",
+   "category": "accessory",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-ancestral-tiara": {
+   "base_type": "Ancestral Tiara",
+   "category": "armour",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-antidote-charm": {
+   "base_type": "Antidote Charm",
+   "category": "flask",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-azure-amulet": {
+   "base_type": "Azure Amulet",
+   "category": "accessory",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-bloodstone-amulet": {
+   "base_type": "Bloodstone Amulet",
+   "category": "accessory",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-breach-ring": {
+   "base_type": "Breach Ring",
+   "category": "accessory",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-daggerfoot-shoes": {
+   "base_type": "Daggerfoot Shoes",
+   "category": "armour",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-dousing-charm": {
+   "base_type": "Dousing Charm",
+   "category": "flask",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-dueling-wand": {
+   "base_type": "Dueling Wand",
+   "category": "weapon",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-flowing-raiment": {
+   "base_type": "Flowing Raiment",
+   "category": "armour",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-flying-spear": {
+   "base_type": "Flying Spear",
+   "category": "weapon",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-gemini-crossbow": {
+   "base_type": "Gemini Crossbow",
+   "category": "weapon",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-gold-amulet": {
+   "base_type": "Gold Amulet",
+   "category": "accessory",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-gold-ring": {
+   "base_type": "Gold Ring",
+   "category": "accessory",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-golden-charm": {
+   "base_type": "Golden Charm",
+   "category": "flask",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-jade-amulet": {
+   "base_type": "Jade Amulet",
+   "category": "accessory",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-lapis-amulet": {
+   "base_type": "Lapis Amulet",
+   "category": "accessory",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-lunar-amulet": {
+   "base_type": "Lunar Amulet",
+   "category": "accessory",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-obliterator-bow": {
+   "base_type": "Obliterator Bow",
+   "category": "weapon",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-paralysing-staff": {
+   "base_type": "Paralysing Staff",
+   "category": "weapon",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-pearl-ring": {
+   "base_type": "Pearl Ring",
+   "category": "accessory",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-plate-belt": {
+   "base_type": "Plate Belt",
+   "category": "accessory",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-polished-bracers": {
+   "base_type": "Polished Bracers",
+   "category": "armour",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-prismatic-ring": {
+   "base_type": "Prismatic Ring",
+   "category": "accessory",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-ruby-charm": {
+   "base_type": "Ruby Charm",
+   "category": "flask",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 81,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-ruby-ring": {
+   "base_type": "Ruby Ring",
+   "category": "accessory",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-sacred-focus": {
+   "base_type": "Sacred Focus",
+   "category": "armour",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-sapphire-ring": {
+   "base_type": "Sapphire Ring",
+   "category": "accessory",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-sekhema-sandals": {
+   "base_type": "Sekhema Sandals",
+   "category": "armour",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-sinister-quarterstaff": {
+   "base_type": "Sinister Quarterstaff",
+   "category": "weapon",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-sirenscale-gloves": {
+   "base_type": "Sirenscale Gloves",
+   "category": "armour",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-sleek-jacket": {
+   "base_type": "Sleek Jacket",
+   "category": "armour",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-soaring-spear": {
+   "base_type": "Soaring Spear",
+   "category": "weapon",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-solar-amulet": {
+   "base_type": "Solar Amulet",
+   "category": "accessory",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-staunching-charm": {
+   "base_type": "Staunching Charm",
+   "category": "flask",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-stellar-amulet": {
+   "base_type": "Stellar Amulet",
+   "category": "accessory",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-stone-charm": {
+   "base_type": "Stone Charm",
+   "category": "flask",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-thawing-charm": {
+   "base_type": "Thawing Charm",
+   "category": "flask",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-topaz-ring": {
+   "base_type": "Topaz Ring",
+   "category": "accessory",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-unset-ring": {
+   "base_type": "Unset Ring",
+   "category": "accessory",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-utility-belt": {
+   "base_type": "Utility Belt",
+   "category": "accessory",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-vile-robe": {
+   "base_type": "Vile Robe",
+   "category": "armour",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-visceral-quiver": {
+   "base_type": "Visceral Quiver",
+   "category": "armour",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "base-warmonger-bow": {
+   "base_type": "Warmonger Bow",
+   "category": "weapon",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {}
+  },
+  "belt-campaign-cold-res": {
+   "base_type": null,
+   "category": "accessory.belt",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 1 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "与通用腰带样本可能重叠。",
+   "rarity": "rare",
+   "steps": {
+    "base": {
+     "acct_top_share": 0.1,
+     "ask1": 0.000835421888053467,
+     "ask3": 0.000835421888053467,
+     "ask5": 0.000835421888053467,
+     "confidence": "C",
+     "disp": 1.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Standard/H4sIAAAAAAAAA32PwQrDIAyG3yXnUcbYLn2VMSS16RCsiomDMnz3xfbSHlY8GJP_-__4BRaUwtB_ISZxMUAPTLZkHDxBvcDkvFBeBbIkMrv3rrQo9I55OfigtcSs3W4gL80sY3ZyFGlLc6oOZ8f2n33MuSSh8YBO6HllFW7fUOlz27KFhxF22-vAKQ2JqYyx2y4jUdAbG_1oMrFTk2BJsQ_6Qi1rdhp0e2jCCU-eZgqtOjG5X2t96fkBSoeFRHIBAAA",
+     "fees": [
+      9849,
+      19016,
+      10250,
+      12315,
+      8449,
+      6366,
+      8980,
+      9730,
+      14048,
+      6540,
+      16716,
+      11412,
+      9463,
+      9167,
+      10171,
+      12508,
+      12479,
+      8440,
+      8935,
+      9018
+     ],
+     "filters": [
+      {
+       "min": 25,
+       "stat": "pseudo.pseudo_total_cold_resistance"
+      },
+      {
+       "min": 40,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      }
+     ],
+     "floor_ids": [
+      "0030f2e2b3f0d8e30ee30c71654b77587aac471609ed5ba532caa83937827d76",
+      "a98a9a954cf80f56e862c697ea3c44edc484fbfdcec7c7a18659355dc31eaf00",
+      "a695305cd6b6466cb3af984227893c3e23906f65d5d37f8872eaa50a7989dc01",
+      "337602fe4c372947b63e685c23e7c3a50b9795b04d3788412a19fda15ae39113",
+      "4df178fb0aab8db1c771d5303938c263c9eef3a0f8016b4e0773f61d43ba7573",
+      "f06cb3d19402f0506a09d320fcd0078fb274b7ad5ebdbca1b6ac69f7a4df7b0a",
+      "6faaf6ea4aff986d681cae89e6d1eceffb4d51bdc71056a74cea9cc9b8c3fec3",
+      "325f5acddaa133a1f042ff3b9b87e70348b7e31cba48ab2c49d793877b1f4a79",
+      "1c395f96e72a4d3b0308f0983a10ed68c9eaed31a6fbfc05a2c131869dc2b0ec",
+      "963e6a641fd68e9c66880518614f7fc849ea5859950987f1f872451fc773148b"
+     ],
+     "n_dedup": 19,
+     "qf": null,
+     "qf_div": null,
+     "qp_div": 0.000835421888053467,
+     "query_id": "H4sIAAAAAAAAA32PwQrDIAyG3yXnUcbYLn2VMSS16RCsiomDMnz3xfbSHlY8GJP_-__4BRaUwtB_ISZxMUAPTLZkHDxBvcDkvFBeBbIkMrv3rrQo9I55OfigtcSs3W4gL80sY3ZyFGlLc6oOZ8f2n33MuSSh8YBO6HllFW7fUOlz27KFhxF22-vAKQ2JqYyx2y4jUdAbG_1oMrFTk2BJsQ_6Qi1rdhp0e2jCCU-eZgqtOjG5X2t96fkBSoeFRHIBAAA",
+     "saturated": true,
+     "step": "base",
+     "template": "belt-campaign-cold-res",
+     "total": 10000,
+     "ts": "2026-12-11T02:05:46Z",
+     "verdict": {
+      "price": null,
+      "price_div": null,
+      "reason": "可信度 C,样本不足或价格太分散",
+      "verdict": "需人工"
+     },
+     "wall": 0.000835421888053467
+    }
+   }
+  },
+  "belt-campaign-fire-res": {
+   "base_type": null,
+   "category": "accessory.belt",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 1 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "与通用腰带样本可能重叠。",
+   "rarity": "rare",
+   "steps": {
+    "base": {
+     "acct_top_share": 0.05,
+     "ask1": 0.000835421888053467,
+     "ask3": 0.000835421888053467,
+     "ask5": 0.000835421888053467,
+     "confidence": "C",
+     "disp": 1.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Standard/H4sIAAAAAAAAA32PwQqDMAyG3yXnIWNsF19lDIk1jkJtJUkHMvruS_Wih0kPTZP_-__0C6KoWaD9QprVpwgtCLnM2AeCcoHRByVeBbrM1O3eu9Kh0jvxcvBB50jEuk1PQasZI3s9iqxlOcWGkxf3zz4x51lpOKAjBllZg-s3TPrctqzhcYDd9jbwRsMslIfUbFenSTFYJlPHJN5MoiPDPhgy1azJW9DtYQknPAWaKNbqxOR-LeVl5wdaIrkCcgEAAA",
+     "fees": [
+      12335,
+      8194,
+      11718,
+      11378,
+      29569,
+      8975,
+      7032,
+      12670,
+      7478,
+      7309,
+      20362,
+      13324,
+      11614,
+      13559,
+      15016,
+      7369,
+      8066,
+      9218,
+      5927,
+      7713
+     ],
+     "filters": [
+      {
+       "min": 25,
+       "stat": "pseudo.pseudo_total_fire_resistance"
+      },
+      {
+       "min": 40,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      }
+     ],
+     "floor_ids": [
+      "24e4606653bfc0c7f7c7417b08e09c9a2c1761b8f044f16842779e39372d0cd1",
+      "d1a64796d099f45969acaf76577c17ec24bbee50adc3f42529dcef33a01fce08",
+      "095b82ae26e96c846d82551fe14591b6ef5816c604f2be7d7f955d4ef7c50ac6",
+      "c3fe902030a5afdb4f328af41a14ad87d5a615ff773393a437fd4697f370c59e",
+      "3efb9537b8268d3db813d2f99a87de73e2757a6996dfd1c2dce10d93ce57dcbd",
+      "2aa0c350ef458cb17b44f742c1be393f6c8d1cc29dee3d37284c5326048ba0c9",
+      "bc1a08b243dd995a8bd9ec6d0d3bb8c7919ac84988fea171171fbd4763d336c6",
+      "11e797ee602c4efbfdb6a36ef5e2ede7e2c7439d47a26d0c5a5804c44b9d2a6c",
+      "9320da81cdc9b09239a554e287bbec3217a9afd01813bf5dc57cd0138d4ee186",
+      "c455839f999869e582beeeb3a0e214eb5b56622d7ab98b203cad0daede3d7cd4"
+     ],
+     "n_dedup": 20,
+     "qf": null,
+     "qf_div": null,
+     "qp_div": 0.000835421888053467,
+     "query_id": "H4sIAAAAAAAAA32PwQqDMAyG3yXnIWNsF19lDIk1jkJtJUkHMvruS_Wih0kPTZP_-__0C6KoWaD9QprVpwgtCLnM2AeCcoHRByVeBbrM1O3eu9Kh0jvxcvBB50jEuk1PQasZI3s9iqxlOcWGkxf3zz4x51lpOKAjBllZg-s3TPrctqzhcYDd9jbwRsMslIfUbFenSTFYJlPHJN5MoiPDPhgy1azJW9DtYQknPAWaKNbqxOR-LeVl5wdaIrkCcgEAAA",
+     "saturated": true,
+     "step": "base",
+     "template": "belt-campaign-fire-res",
+     "total": 10000,
+     "ts": "2026-12-11T02:05:46Z",
+     "verdict": {
+      "price": null,
+      "price_div": null,
+      "reason": "可信度 C,样本不足或价格太分散",
+      "verdict": "需人工"
+     },
+     "wall": 0.000835421888053467
+    }
+   }
+  },
+  "belt-ele-res-life": {
+   "base_type": null,
+   "category": "accessory.belt",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 1 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "通用腰带，阶梯只抬总元素抗。",
+   "rarity": "rare",
+   "steps": {
+    "base": {
+     "acct_top_share": 0.05,
+     "ask1": 0.000835421888053467,
+     "ask3": 0.000835421888053467,
+     "ask5": 0.000835421888053467,
+     "confidence": "C",
+     "disp": 1.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Standard/H4sIAAAAAAAAA32PwQqDMAyG3yXnMXaYF19lDKk1jkBtS5IORHz3pXpRxkYPTZP_-_90AVGnRaBdIGWlFKEFQV_Y9QFhvcBIQZE3gc4Zu8P7UHqn-Eo8n3yc9yhi3WuPQasZOyY9i6xlOasNJxL_yz4xl6w4nNDRBdlYg-s3TPrYt6zhcYDD9jYgoyELliFd96vTpC50GHDCWCtGIXOKHo19u1CwBk5kac3NYv6YBBq_oXuzrk87H9OsU7hnAQAA",
+     "fees": [
+      9254,
+      12000,
+      14071,
+      15954,
+      12233,
+      10940,
+      19979,
+      7914,
+      9218,
+      8331,
+      17918,
+      9498,
+      10873,
+      8662,
+      12645,
+      12020,
+      8679,
+      14237,
+      13125,
+      6325
+     ],
+     "filters": [
+      {
+       "min": 50,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      },
+      {
+       "min": 45,
+       "stat": "pseudo.pseudo_total_life"
+      }
+     ],
+     "floor_ids": [
+      "0c7c55583ca5ca58c9584ee2bad628452706f31335ef4a2ecbba3d39f9c64973",
+      "34fa20280c791a6701cfa96037819b5aa648ba989014a2d295ef94974e34fc5a",
+      "849d76378ca8aa4e6b8996e8ff761572c4c9eee35392325909032495701c405b",
+      "bc3df2dd9db40463b8ff14d00abccad10f9526076977845da5e56c4ae68e6910",
+      "12541c8fe6e5965e102d07d508dbaa99558eb2849d8d90f54b65105b6dfbf4ed",
+      "5afe18c370eb25a9127a211ff01a0d95d7431a5979f65931963ae5cf3f6e6d34",
+      "2921fa9b60b68d0a2e486d935db9497b7269f5f68756332aa688d174011291f5",
+      "b14cc94505ad8c8abae11bb3d2584b3f7dc8f1568d3be0be20cce32818091ea4",
+      "08037cd903996d693a88a2d520ab6b0ee575dbaf11ea247d3c5c7db1e2c5b1f3",
+      "b9b37e77f81a6a0690c0413a127f1d574d35c3fffe1d4bc79660f11c9eaff78f"
+     ],
+     "n_dedup": 20,
+     "qf": null,
+     "qf_div": null,
+     "qp_div": 0.000835421888053467,
+     "query_id": "H4sIAAAAAAAAA32PwQqDMAyG3yXnMXaYF19lDKk1jkBtS5IORHz3pXpRxkYPTZP_-_90AVGnRaBdIGWlFKEFQV_Y9QFhvcBIQZE3gc4Zu8P7UHqn-Eo8n3yc9yhi3WuPQasZOyY9i6xlOasNJxL_yz4xl6w4nNDRBdlYg-s3TPrYt6zhcYDD9jYgoyELliFd96vTpC50GHDCWCtGIXOKHo19u1CwBk5kac3NYv6YBBq_oXuzrk87H9OsU7hnAQAA",
+     "saturated": true,
+     "step": "base",
+     "template": "belt-ele-res-life",
+     "total": 10000,
+     "ts": "2026-12-11T02:05:46Z",
+     "verdict": {
+      "price": null,
+      "price_div": null,
+      "reason": "可信度 C,样本不足或价格太分散",
+      "verdict": "需人工"
+     },
+     "wall": 0.000835421888053467
+    },
+    "pseudo.pseudo_total_elemental_resistance>=70": {
+     "acct_top_share": 0.05,
+     "ask1": 0.001670843776106934,
+     "ask3": 0.002506265664160401,
+     "ask5": 0.002506265664160401,
+     "confidence": "A",
+     "disp": 1.5,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Standard/H4sIAAAAAAAAA32P0QrCMAxF_yXPMnxQhP2KyOi6TAJZO5pUGNJ_N91eNkTpQ9PknnvTN4g6zQLtG-KsFAO0IOhzcj0jlBOMxIppFegyY7d770rvFJ8xLQcf5z2KWLfpkbWaJZdIjyJrWU6x4UTif9nHlPKsOBzQ0bGsrMH1Gya9b1vW8DDAbnsbkNEwC-YhNtvVaVTHHTJOGGqVUMicgkdjX44z1sCJLO12tpg_JkzjN3S5lvKw8wGtNslDZwEAAA",
+     "fees": [
+      23224,
+      12106,
+      14299,
+      14276,
+      17060,
+      16464,
+      13455,
+      14931,
+      19358,
+      23337,
+      14298,
+      13669,
+      16572,
+      15752,
+      19509,
+      13669,
+      11001,
+      12017,
+      18669,
+      13156
+     ],
+     "filters": [
+      {
+       "min": 70,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      },
+      {
+       "min": 45,
+       "stat": "pseudo.pseudo_total_life"
+      }
+     ],
+     "floor_ids": [
+      "b373bad47a49927733734c7c9e87590aeb5b6836e4eaf3754fdec9e79289d536",
+      "1981dcc32bdca2e84b274d7fa5c2e2883b02d779c405fe5f52436974083a47a5",
+      "909aa208d5a22f335f1b724c68b66d841b5a19afa9395b7f0fdfb3a12db812b5",
+      "d8a16b0caa1b1b17b3aca0e482438d6e851802becdfa195a145855013ba4659d",
+      "5558d29c6faf7c879cbd006065f2d04381eafb38dc2a9c543aaf94d2e8dd605d",
+      "fa26f06d0ba87b6a56372c0bb18b92b8ec0a5500399884829ab049d509b65a97",
+      "511363a6dfe83572a0933f23476e8d4a83d4591fee5d84a86d67301d53dd3c0f",
+      "906a3b7153e64a0d880da184c2e87e36647b956a0d9aa9405105e78156d455b2",
+      "3f84bc8bdd0571231bc32b1edc9809682e43f08371cc7f743d9134a71f16afc4",
+      "cc41c27d0ac430944b0615d2fcff9ea31bb8b1ff7a292b36085f88554143d2bd"
+     ],
+     "n_dedup": 20,
+     "qf": [
+      2,
+      "exalted"
+     ],
+     "qf_div": 0.001670843776106934,
+     "qp_div": 0.002506265664160401,
+     "query_id": "H4sIAAAAAAAAA32P0QrCMAxF_yXPMnxQhP2KyOi6TAJZO5pUGNJ_N91eNkTpQ9PknnvTN4g6zQLtG-KsFAO0IOhzcj0jlBOMxIppFegyY7d770rvFJ8xLQcf5z2KWLfpkbWaJZdIjyJrWU6x4UTif9nHlPKsOBzQ0bGsrMH1Gya9b1vW8DDAbnsbkNEwC-YhNtvVaVTHHTJOGGqVUMicgkdjX44z1sCJLO12tpg_JkzjN3S5lvKw8wGtNslDZwEAAA",
+     "saturated": false,
+     "step": "pseudo.pseudo_total_elemental_resistance>=70",
+     "template": "belt-ele-res-life",
+     "total": 10000,
+     "ts": "2026-12-11T02:05:46Z",
+     "verdict": {
+      "price": null,
+      "price_div": 0.001670843776106934,
+      "reason": "快速成交价低于最低挂单价 0.05 Div",
+      "verdict": "不值得"
+     },
+     "wall": 0.002506265664160401
+    }
+   }
+  },
+  "boots-campaign-ms20-res": {
+   "base_type": null,
+   "category": "armour.boots",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 1 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "剧情换装；与既有 25%/30% 进图鞋可能重叠，不合并计数。",
+   "rarity": "rare",
+   "steps": {
+    "base": {
+     "acct_top_share": 0.05,
+     "ask1": 0.000835421888053467,
+     "ask3": 0.000835421888053467,
+     "ask5": 0.000835421888053467,
+     "confidence": "C",
+     "disp": 1.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Standard/H4sIAAAAAAAAA3WPQYrDMAxF76J1CUO761XKYBRHHQy2ZSS5UEruPnK6SegMXliy9P7_foEaWle4voCbJa5wBaXYBedMsJ7gnrKRbAv2bBR2_a6MaPTD8jzooBTuMs3MpkNKUJIdV_zJXVYflqTxP3EW6c1oOaB3zLqxDo9P-OrtnXFY1wV22X2QnIam1Bee3ldINQqh0hIKP6hQtaCNaJAPzJ2GXUnudf5ykz8ljA1zoLzRXglp8jA10ofI5byu335-AUYLVEtzAQAA",
+     "fees": [
+      23230,
+      7555,
+      21829,
+      14381,
+      30528,
+      22193,
+      16781,
+      22229,
+      16245,
+      24755,
+      17748,
+      24546,
+      26235,
+      22973,
+      20009,
+      12464,
+      25882,
+      28872,
+      13502,
+      10550
+     ],
+     "filters": [
+      {
+       "min": 20,
+       "stat": "pseudo.pseudo_increased_movement_speed"
+      },
+      {
+       "min": 32,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      }
+     ],
+     "floor_ids": [
+      "b429c05f82cffc02f3521781ab03a2b4c6310403666101c70131b2b69d333efc",
+      "a14e75c0056f17c246b227f1fd00cb74908b840c59b3334252771e3f83ac211d",
+      "ca8766309651f8c8aa481404bede91cf5cc433770c430d874107f3246e55783f",
+      "7472f7f9a579f528167bbd1ffb589513b35daa1da69cbfce6c7064769f608f7d",
+      "d723450857672ac74c5227e23ae928c945ce49f6a6ab09cc0727a427fdfca222",
+      "64ad479f4d57f976c72d7d8ed5a9fcd0f3ddf15a398f388141409f49d9a445ab",
+      "150f5a052b62f9e06d47d6fc9b3dda356d7d0f6f321e842330f82a5c1dd1bd8d",
+      "0cb525df0a838c1bd9cbe4bd726ad6e32a70ef6dbd1242b64a8c4f8681c159e7",
+      "0daa94bc41e996697649baed2ddb644b7b298c9d2b5c203b6281dbfb5475177c",
+      "dc2e0c40ad0434821fbfe24dfcbedf0914a9fd1f33101ee1e39f7c456d2ff8a4"
+     ],
+     "n_dedup": 20,
+     "qf": null,
+     "qf_div": null,
+     "qp_div": 0.000835421888053467,
+     "query_id": "H4sIAAAAAAAAA3WPQYrDMAxF76J1CUO761XKYBRHHQy2ZSS5UEruPnK6SegMXliy9P7_foEaWle4voCbJa5wBaXYBedMsJ7gnrKRbAv2bBR2_a6MaPTD8jzooBTuMs3MpkNKUJIdV_zJXVYflqTxP3EW6c1oOaB3zLqxDo9P-OrtnXFY1wV22X2QnIam1Bee3ldINQqh0hIKP6hQtaCNaJAPzJ2GXUnudf5ykz8ljA1zoLzRXglp8jA10ofI5byu335-AUYLVEtzAQAA",
+     "saturated": true,
+     "step": "base",
+     "template": "boots-campaign-ms20-res",
+     "total": 10000,
+     "ts": "2026-12-11T02:05:46Z",
+     "verdict": {
+      "price": null,
+      "price_div": null,
+      "reason": "可信度 C,样本不足或价格太分散",
+      "verdict": "需人工"
+     },
+     "wall": 0.000835421888053467
+    }
+   }
+  },
   "boots-ms-res": {
+   "base_type": null,
+   "category": "armour.boots",
+   "exclude_corrupted": true,
    "gate": "trial",
    "gate_reason": "地板价等于最小计价单位(模板太宽,需收窄)",
+   "ilvl_min": null,
+   "kind": "rare",
    "note": "门槛装,开荒到第 1 周需求最强",
+   "rarity": "rare",
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -298,9 +1359,15 @@
    }
   },
   "boots-ms35-life-res": {
+   "base_type": null,
+   "category": "armour.boots",
+   "exclude_corrupted": true,
    "gate": "trial",
    "gate_reason": "样本不足 2 轮(现有 1 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
    "note": "高档门槛鞋;Standard 上用来演示窄模板能拿到真实价格",
+   "rarity": "rare",
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -381,10 +1448,360 @@
     }
    }
   },
+  "bow-campaign-local-phys": {
+   "base_type": null,
+   "category": "weapon.bow",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 1 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "P1b 不查询符文孔数、武器 DPS 或装备等级；不能据此认定是双孔或特定等级可用。",
+   "rarity": "rare",
+   "steps": {
+    "base": {
+     "acct_top_share": 0.05,
+     "ask1": 0.000835421888053467,
+     "ask3": 0.000835421888053467,
+     "ask5": 0.000835421888053467,
+     "confidence": "C",
+     "disp": 1.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Standard/H4sIAAAAAAAAA3WP3Q6CMAyF36XXhvAjiLyKMWSMYpYMtmxFJGTvbsEbiJrerD3nO-0W8CRo9FAtYCwpM0AFHuXoRKMRwgk6pQndZqDZYr3rd08pCB_GzYecCYU1Q9SYaQ1ywik6GnjEOwKLvfLyX7RxbrSE7QHthPYby_D6BbbePheyKIYWdpezoJgGfFmtpKJoBeokj69Jdk7Tkr1PoUdcF_SK04uYY39CaRLHxaXI8i-mDOHO9QZrigoIUQEAAA",
+     "fees": [
+      11061,
+      20700,
+      23382,
+      19053,
+      23718,
+      47009,
+      26075,
+      24420,
+      38562,
+      40889,
+      20225,
+      15533,
+      24777,
+      50390,
+      27081,
+      25112,
+      23612,
+      10455,
+      23345,
+      35694
+     ],
+     "filters": [
+      {
+       "min": 60,
+       "stat": "explicit.stat_1509134228"
+      },
+      {
+       "min": 8,
+       "stat": "explicit.stat_210067635"
+      }
+     ],
+     "floor_ids": [
+      "0980242fbbb00054535f8576f1fe7f8021dc843b01e33935dab2de9bff9006ee",
+      "acc17dd9490f808eeacb1eac92273926b318df7fa8d46ae5e2d145b4464606fb",
+      "86420bca6b5f7075ba862adee141594b512cbe9e4228e6d1bcd295b287fed465",
+      "8015928098f232a8ff4d452f79bd30f92f3e47ab613f53943319dd3f6ac1f204",
+      "2f77a990bdaf15f27046debfe54f3ad3a3b9e4e9354918711bf1b4be8ef64a6a",
+      "f67a065892bc756aa4c73875ec0ccc9501b49d81f3677498e586edcde5826c64",
+      "1ba75ea10ae8a8eb64f2662f517e952b8522f02c8acec129826c49161636613b",
+      "5214da7f5059d87f52851be5ef6327a6834e0e9f5aeef9c4c7bf792f1340d23d",
+      "0300181f931e3d2906c23f155a083cdfe5d6dccfc0739eb1d8f62ac32d0147ea",
+      "2fa261df4531aaed0f3e22041ac1c8ca00d95c63cd41c29b6bc1c7e348b29860"
+     ],
+     "n_dedup": 20,
+     "qf": null,
+     "qf_div": null,
+     "qp_div": 0.000835421888053467,
+     "query_id": "H4sIAAAAAAAAA3WP3Q6CMAyF36XXhvAjiLyKMWSMYpYMtmxFJGTvbsEbiJrerD3nO-0W8CRo9FAtYCwpM0AFHuXoRKMRwgk6pQndZqDZYr3rd08pCB_GzYecCYU1Q9SYaQ1ywik6GnjEOwKLvfLyX7RxbrSE7QHthPYby_D6BbbePheyKIYWdpezoJgGfFmtpKJoBeokj69Jdk7Tkr1PoUdcF_SK04uYY39CaRLHxaXI8i-mDOHO9QZrigoIUQEAAA",
+     "saturated": true,
+     "step": "base",
+     "template": "bow-campaign-local-phys",
+     "total": 10000,
+     "ts": "2026-12-11T02:05:46Z",
+     "verdict": {
+      "price": null,
+      "price_div": null,
+      "reason": "可信度 C,样本不足或价格太分散",
+      "verdict": "需人工"
+     },
+     "wall": 0.000835421888053467
+    }
+   }
+  },
+  "chest-es-spirit-double-res": {
+   "base_type": null,
+   "category": "armour.chest",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "ES 与 Spirit 下限为试验值；抗性数量按 trade2 pseudo 统计，不保证两条天然抗性后缀。",
+   "rarity": "rare",
+   "steps": {}
+  },
+  "crossbow-campaign-local-phys": {
+   "base_type": null,
+   "category": "weapon.crossbow",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 1 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "不筛符文孔、武器 DPS 或装备等级；数值只用于试采样。",
+   "rarity": "rare",
+   "steps": {
+    "base": {
+     "acct_top_share": 0.05,
+     "ask1": 0.000835421888053467,
+     "ask3": 0.000835421888053467,
+     "ask5": 0.000835421888053467,
+     "confidence": "C",
+     "disp": 1.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Standard/H4sIAAAAAAAAA3WP3Q6CMAyF36XXhvAjiLyKMWSMYpYMtmydSAjvbsEbiJrerD3nO-1m8CQoeKhmMJaUGaACjzI40WiE5QSd0oRuM9Bksd71u6cUhA_jpkPOiMKaIZLOeN-YcU1zwik6unjEixYWe-Xlv3zjXLCE7QHthPYby_D6D7bePmeyKIYWduezoJgGfFmtpKJoBeokj69Jdk7Tkr1PoQOuC3rF6UXMsT-hNInj4lJk-RdTLsud6w23k6j3VgEAAA",
+     "fees": [
+      17460,
+      35240,
+      65804,
+      44303,
+      16670,
+      36038,
+      25145,
+      22239,
+      32171,
+      31116,
+      24098,
+      72183,
+      35304,
+      32714,
+      72465,
+      59478,
+      36966,
+      21068,
+      46868,
+      26510
+     ],
+     "filters": [
+      {
+       "min": 60,
+       "stat": "explicit.stat_1509134228"
+      },
+      {
+       "min": 8,
+       "stat": "explicit.stat_210067635"
+      }
+     ],
+     "floor_ids": [
+      "de0ddec24e5e863e069d59531dc18fe8957345cc356c0d0b75c76bc10ea03431",
+      "9929b0d580599d856f9d62175bda972bf318135184a18373d2a591190414dcfa",
+      "acd2c7a751a7131701d5b87ebac7030dfc3f5d9f18b0f5e53063d3747acf85fd",
+      "5dc8d4732b0d05dbb87ae195aafc52b8c5525c8024b66371ca8a965d33f30854",
+      "3cf599e5a187efb300037e0378b15a57230c55304b00c90e510812d7267e93ad",
+      "31fb6d948efcbbae508e74cd12db156c1a9d1c5c46d98e6d34c2b08cd2509b41",
+      "331d11c03cc145aac84568ddf019cf4a8a28408f90606e50a1fdd5a3fed9eadc",
+      "935bd1727747bce3aa398aad3c4778a0f48b010e0e5333e1c53e2e42b0d771fc",
+      "66b8badc3ab4022a3e83270f065f23d82d4bc27016fbfdd42d47c94a603cd84f",
+      "133a7fb2d899d94f7a1e4ca57732388beafebf550cea2be966d6a28b1f809393"
+     ],
+     "n_dedup": 20,
+     "qf": null,
+     "qf_div": null,
+     "qp_div": 0.000835421888053467,
+     "query_id": "H4sIAAAAAAAAA3WP3Q6CMAyF36XXhvAjiLyKMWSMYpYMtmydSAjvbsEbiJrerD3nO-1m8CQoeKhmMJaUGaACjzI40WiE5QSd0oRuM9Bksd71u6cUhA_jpkPOiMKaIZLOeN-YcU1zwik6unjEixYWe-Xlv3zjXLCE7QHthPYby_D6D7bePmeyKIYWduezoJgGfFmtpKJoBeokj69Jdk7Tkr1PoQOuC3rF6UXMsT-hNInj4lJk-RdTLsud6w23k6j3VgEAAA",
+     "saturated": true,
+     "step": "base",
+     "template": "crossbow-campaign-local-phys",
+     "total": 4933,
+     "ts": "2026-12-11T02:05:46Z",
+     "verdict": {
+      "price": null,
+      "price_div": null,
+      "reason": "可信度 C,样本不足或价格太分散",
+      "verdict": "需人工"
+     },
+     "wall": 0.000835421888053467
+    }
+   }
+  },
+  "ring-campaign-cold-res": {
+   "base_type": null,
+   "category": "accessory.ring",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 1 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "以冰抗缺口为主，不把单条抗性等同于角色满抗。",
+   "rarity": "rare",
+   "steps": {
+    "base": {
+     "acct_top_share": 0.05,
+     "ask1": 0.000835421888053467,
+     "ask3": 0.000835421888053467,
+     "ask5": 0.000835421888053467,
+     "confidence": "C",
+     "disp": 1.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Standard/H4sIAAAAAAAAA32PwQrDIAyG3yXnUcbYLn2VMcTZtAhWJYmDMnz3xfbSHlY8GJP_-__4BRYrhaH_QsriU4QeGF0h-w4I9QKjD4K0CmTJaHbvXems4JRoOfhY55BZux35ODUzsuTlKNKW5lQdzp7dP_tEVLLgcEBHG3hlFW7fUOlz27KFxwF22-vAKw2ZsQyp2y4jSWwwLoXBELJXk-hQsY8NBVvW7DXo9tCEEx4DzhhbdWJyv9b60vMD8t_IaHIBAAA",
+     "fees": [
+      5538,
+      10965,
+      6819,
+      5523,
+      7684,
+      6394,
+      12922,
+      15816,
+      12583,
+      17402,
+      11540,
+      9098,
+      7785,
+      12432,
+      7990,
+      11212,
+      6999,
+      10630,
+      7906,
+      6540
+     ],
+     "filters": [
+      {
+       "min": 25,
+       "stat": "pseudo.pseudo_total_cold_resistance"
+      },
+      {
+       "min": 40,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      }
+     ],
+     "floor_ids": [
+      "ffffaad30155c7746864664a7260491e898f15b6e3dae2fb1c22f75b9f70ff0b",
+      "a0498f25024be7dcbca1e1d8af75c19d1ece423174844514abb20e1a2825bf95",
+      "6bbac98119e1e99e8d2f5fb05fd139edf99f19959f4872d4b7f5ab5088f099e6",
+      "86f9ae8ae647f76683b0053a265ebcae3c16286626dcc64eede0dadf8c3fd187",
+      "078cac877471fb5a6ff2a54507f81629a012a7bb4a844c9082e6b2a58885b269",
+      "6e543a6ebbfb9d2b04e40db889fded551ef78c441dc9ae2c95c2090230e7eea0",
+      "28d635b0215e41cd096f0b412e5416ce14185842e414e6f51fec27f2a4c10b03",
+      "bd4eab7b440ee721e9af5d6e4341582b3ef4bca02df30e81c6e1ecccb6f9aee0",
+      "a0f966340ff20d26d1cee99fb75f43543c4c6d29f91c5d68c4f5c9f249b06a29",
+      "7e2774f1819c1595dc509dba0234ea9b921be491d57bdca111f4a343aa104823"
+     ],
+     "n_dedup": 20,
+     "qf": null,
+     "qf_div": null,
+     "qp_div": 0.000835421888053467,
+     "query_id": "H4sIAAAAAAAAA32PwQrDIAyG3yXnUcbYLn2VMcTZtAhWJYmDMnz3xfbSHlY8GJP_-__4BRYrhaH_QsriU4QeGF0h-w4I9QKjD4K0CmTJaHbvXems4JRoOfhY55BZux35ODUzsuTlKNKW5lQdzp7dP_tEVLLgcEBHG3hlFW7fUOlz27KFxwF22-vAKw2ZsQyp2y4jSWwwLoXBELJXk-hQsY8NBVvW7DXo9tCEEx4DzhhbdWJyv9b60vMD8t_IaHIBAAA",
+     "saturated": true,
+     "step": "base",
+     "template": "ring-campaign-cold-res",
+     "total": 10000,
+     "ts": "2026-12-11T02:05:46Z",
+     "verdict": {
+      "price": null,
+      "price_div": null,
+      "reason": "可信度 C,样本不足或价格太分散",
+      "verdict": "需人工"
+     },
+     "wall": 0.000835421888053467
+    }
+   }
+  },
+  "ring-campaign-fire-res": {
+   "base_type": null,
+   "category": "accessory.ring",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 1 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "以火抗缺口为主；与其他戒指模板重叠时不重复统计。",
+   "rarity": "rare",
+   "steps": {
+    "base": {
+     "acct_top_share": 0.05,
+     "ask1": 0.000835421888053467,
+     "ask3": 0.000835421888053467,
+     "ask5": 0.000835421888053467,
+     "confidence": "C",
+     "disp": 1.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Standard/H4sIAAAAAAAAA32PwQqDMAyG3yXnIWNsF19lDMlqlEJtJUkHMvruS_Wih0kPTZP_-__0C6KoWaD9QprVpwgtCLnM-A4E5QKDD0q8CnSZqdu9d6VDpTHxcvBB50jEug37OFYzRvZ6FFnLcooNJy_un31izrNSf0AHDLKyBtdvmPS5bVnDYw-77W3gjYZZKPep2a5Ok2KwTKaOSbyZREeGfTBkqlmTt6DbwxJOeAo0UazVicn9WsrLzg_ievQucgEAAA",
+     "fees": [
+      8650,
+      13175,
+      3761,
+      7840,
+      16957,
+      12735,
+      13546,
+      8481,
+      3540,
+      4812,
+      9577,
+      15906,
+      6459,
+      8630,
+      4780,
+      10719,
+      7846,
+      12544,
+      11740,
+      8003
+     ],
+     "filters": [
+      {
+       "min": 25,
+       "stat": "pseudo.pseudo_total_fire_resistance"
+      },
+      {
+       "min": 40,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      }
+     ],
+     "floor_ids": [
+      "a2cbce40bd28a243ee60f1bd53c176ab8d91e1bf2da6eb6fbc29e1083df9c5e8",
+      "4d40c25b7fcfec1481bdc9ffabcb80289393ecf4e45b2bd67cc0b69643a6711d",
+      "77070fac57388ab5b41b0cc914bbf45f7ec33e564a8581dd69ea2de55c290c51",
+      "60b4ff5b300fa3fdd12789d1b8074de2ea279195a2c613563fffb96060dd9fad",
+      "ff2074e403633d140a1f38cd058d668036c7174026790f01c499fe64ec6788b0",
+      "e0b8c56e761fe6bf108c610aee810eeb8de72d844bf899dc55f695fd91a8eafe",
+      "a65607f7eb5866fd67028e513e4ac83354840527ee452d48471f3ac1c8d09431",
+      "a65032ed187c467c9605a6794c68d54b6938e258a4c16a0bbc9a11129ae9367d",
+      "2998e634463b8d2b06f959824b19da8e441558b9558641c6d9c9354ee0a3d747",
+      "e88eeff24d4990d9caa077c342fb4ce1b02647cba1e4a57f3c0cdb52f9ddb22b"
+     ],
+     "n_dedup": 20,
+     "qf": null,
+     "qf_div": null,
+     "qp_div": 0.000835421888053467,
+     "query_id": "H4sIAAAAAAAAA32PwQqDMAyG3yXnIWNsF19lDMlqlEJtJUkHMvruS_Wih0kPTZP_-__0C6KoWaD9QprVpwgtCLnM-A4E5QKDD0q8CnSZqdu9d6VDpTHxcvBB50jEug37OFYzRvZ6FFnLcooNJy_un31izrNSf0AHDLKyBtdvmPS5bVnDYw-77W3gjYZZKPep2a5Ok2KwTKaOSbyZREeGfTBkqlmTt6DbwxJOeAo0UazVicn9WsrLzg_ievQucgEAAA",
+     "saturated": true,
+     "step": "base",
+     "template": "ring-campaign-fire-res",
+     "total": 10000,
+     "ts": "2026-12-11T02:05:46Z",
+     "verdict": {
+      "price": null,
+      "price_div": null,
+      "reason": "可信度 C,样本不足或价格太分散",
+      "verdict": "需人工"
+     },
+     "wall": 0.000835421888053467
+    }
+   }
+  },
   "ring-ele-res": {
+   "base_type": null,
+   "category": "accessory.ring",
+   "exclude_corrupted": true,
    "gate": "trial",
    "gate_reason": "地板价等于最小计价单位(模板太宽,需收窄)",
+   "ilvl_min": null,
+   "kind": "rare",
    "note": "补抗戒指,开荒期门槛装",
+   "rarity": "rare",
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -655,7 +2072,90 @@
      "wall": 0.0008244023083264633
     }
    }
+  },
+  "twohand-mace-campaign-local-phys": {
+   "base_type": null,
+   "category": "weapon.twomace",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 1 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "不筛符文孔、武器 DPS 或装备等级；数值只用于试采样。",
+   "rarity": "rare",
+   "steps": {
+    "base": {
+     "acct_top_share": 0.05,
+     "ask1": 0.000835421888053467,
+     "ask3": 0.000835421888053467,
+     "ask5": 0.000835421888053467,
+     "confidence": "C",
+     "disp": 1.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Standard/H4sIAAAAAAAAA3WP0Q6CMAxF_6XPxgCKIr9iDKmzmiaDLVsnGsO_W_AFomYv2-49Z90LoqCkCPULnBd2HdQQyaSAZ0swrODKVihMBXl6ambn2dag0M2F58LTE3rXraV3LZpJFjCwLEt6pdGgYcvR_NO7EJIXuizQK9o4sQqP39Dq8TOlhthdYDa9Bqw00MNbNizrEWjyMjvkm21RVNq9o000PtCy2velan9CRZ5lu_1uU34x1TCcdL0BOhtYBVUBAAA",
+     "fees": [
+      26417,
+      25776,
+      25811,
+      71082,
+      30831,
+      31182,
+      30965,
+      34131,
+      21626,
+      18579,
+      41790,
+      33843,
+      50450,
+      17015,
+      16776,
+      22691,
+      52056,
+      36197,
+      28812,
+      19877
+     ],
+     "filters": [
+      {
+       "min": 75,
+       "stat": "explicit.stat_1509134228"
+      },
+      {
+       "min": 8,
+       "stat": "explicit.stat_210067635"
+      }
+     ],
+     "floor_ids": [
+      "911dae8d65cd1dabfd1f09390538b3aa652bbd9295afd642d09f12cb9322d8ca",
+      "ec6659d9ffd9c91ccaa1d608494d4d1c7fb4f59fd6229763e237bbc6cfa75dbd",
+      "e2d49084f26af6ed3788c06d6b43cc9141d3df5c1891e465c9cd66b6bea01dbc",
+      "7c6ca4b94f3bd95e2db555e24c07f5826cbd8a238b9d14e057cb54e3a65812cf",
+      "09e0d335bbb452790e3583f1a697a97398a8a6c3cd7644299c9bc08976f20b66",
+      "30693bd22dcf768c731eb7db13e62bdccc99622f5194bd70e25f08e7737002db",
+      "796a72775961d636b8e77f09ccf0d68239cadd14e3cda4af437320bd150de181",
+      "e7b0e7ac3e289b57b56a1d4b9551d271409b25ba696bd5acc2d2b52f18950e57",
+      "e642a1bc561d029c38b85f03606a910c9f3c1f5422952357031f288713d3ac09",
+      "009631954cda66235d6e5b185b596c91da2fdb8e112ffd14e2df758f83a697f5"
+     ],
+     "n_dedup": 20,
+     "qf": null,
+     "qf_div": null,
+     "qp_div": 0.000835421888053467,
+     "query_id": "H4sIAAAAAAAAA3WP0Q6CMAxF_6XPxgCKIr9iDKmzmiaDLVsnGsO_W_AFomYv2-49Z90LoqCkCPULnBd2HdQQyaSAZ0swrODKVihMBXl6ambn2dag0M2F58LTE3rXraV3LZpJFjCwLEt6pdGgYcvR_NO7EJIXuizQK9o4sQqP39Dq8TOlhthdYDa9Bqw00MNbNizrEWjyMjvkm21RVNq9o000PtCy2velan9CRZ5lu_1uU34x1TCcdL0BOhtYBVUBAAA",
+     "saturated": true,
+     "step": "base",
+     "template": "twohand-mace-campaign-local-phys",
+     "total": 2422,
+     "ts": "2026-12-11T02:05:46Z",
+     "verdict": {
+      "price": null,
+      "price_div": null,
+      "reason": "可信度 C,样本不足或价格太分散",
+      "verdict": "需人工"
+     },
+     "wall": 0.000835421888053467
+    }
+   }
   }
  },
- "updated": "2026-12-10T17:45:58Z"
+ "updated": "2026-12-11T02:05:46Z"
 }

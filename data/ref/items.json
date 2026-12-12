@@ -1006,10 +1006,16 @@
      "type": "Strider Vest"
     },
     {
+     "type": "Runeforged Strider Vest"
+    },
+    {
      "type": "Runemastered Strider Vest"
     },
     {
      "type": "Hardleather Coat"
+    },
+    {
+     "type": "Runeforged Hardleather Coat"
     },
     {
      "type": "Exquisite Vest"
@@ -1019,6 +1025,9 @@
     },
     {
      "type": "Belted Coat"
+    },
+    {
+     "type": "Runeforged Belted Coat"
     },
     {
      "type": "Adorned Coat"
@@ -1627,6 +1636,9 @@
      "type": "Tournament Mail"
     },
     {
+     "type": "Runeforged Tournament Mail"
+    },
+    {
      "type": "Overclad Armour"
     },
     {
@@ -1808,6 +1820,9 @@
     },
     {
      "type": "Zenith Vestments"
+    },
+    {
+     "type": "Runeforged Zenith Vestments"
     },
     {
      "type": "Templar Vestments"
@@ -2218,6 +2233,9 @@
      "type": "Studded Sandals"
     },
     {
+     "type": "Runeforged Studded Sandals"
+    },
+    {
      "type": "Elaborate Sandals"
     },
     {
@@ -2317,6 +2335,9 @@
      "type": "Monument Greaves"
     },
     {
+     "type": "Runeforged Monument Greaves"
+    },
+    {
      "type": "Totemic Greaves"
     },
     {
@@ -2395,7 +2416,13 @@
      "type": "Flexile Sabatons"
     },
     {
+     "type": "Runeforged Flexile Sabatons"
+    },
+    {
      "type": "Bold Sabatons"
+    },
+    {
+     "type": "Runeforged Bold Sabatons"
     },
     {
      "type": "Grand Cuisses"
@@ -2470,7 +2497,13 @@
      "type": "Gilt Leggings"
     },
     {
+     "type": "Runeforged Gilt Leggings"
+    },
+    {
      "type": "Pious Leggings"
+    },
+    {
+     "type": "Runeforged Pious Leggings"
     },
     {
      "type": "Ancient Leggings"
@@ -2495,6 +2528,9 @@
     },
     {
      "type": "Attuned Focus"
+    },
+    {
+     "type": "Runeforged Elegant Focus"
     },
     {
      "type": "Radiant Focus"
@@ -2911,10 +2947,16 @@
      "type": "Embroidered Gloves"
     },
     {
+     "type": "Runeforged Embroidered Gloves"
+    },
+    {
      "type": "Runemastered Embroidered Gloves"
     },
     {
      "type": "Adorned Gloves"
+    },
+    {
+     "type": "Runeforged Adorned Gloves"
     },
     {
      "type": "Stocky Mitts"
@@ -3013,6 +3055,9 @@
      "type": "Titan Mitts"
     },
     {
+     "type": "Runeforged Titan Mitts"
+    },
+    {
      "type": "Runemastered Titan Mitts"
     },
     {
@@ -3101,6 +3146,9 @@
     },
     {
      "type": "Ornate Gauntlets"
+    },
+    {
+     "type": "Runeforged Ornate Gauntlets"
     },
     {
      "type": "Grand Manchettes"
@@ -3206,6 +3254,9 @@
     },
     {
      "type": "Plumed Cap"
+    },
+    {
+     "type": "Runeforged Plumed Cap"
     },
     {
      "type": "Runemastered Plumed Cap"
@@ -3433,6 +3484,9 @@
      "type": "Death Mask"
     },
     {
+     "type": "Runeforged Death Mask"
+    },
+    {
      "type": "Runemastered Death Mask"
     },
     {
@@ -3443,6 +3497,9 @@
     },
     {
      "type": "Magus Tiara"
+    },
+    {
+     "type": "Runeforged Magus Tiara"
     },
     {
      "type": "Runemastered Magus Tiara"
@@ -3574,6 +3631,9 @@
      "type": "Goliath Greathelm"
     },
     {
+     "type": "Runeforged Goliath Greathelm"
+    },
+    {
      "type": "Guardian Greathelm"
     },
     {
@@ -3689,6 +3749,9 @@
     },
     {
      "type": "Sentinel Greathelm"
+    },
+    {
+     "type": "Runeforged Sentinel Greathelm"
     },
     {
      "type": "Brimmed Helm"
@@ -6231,6 +6294,14 @@
      "type": "Knight Armour"
     },
     {
+     "flags": {
+      "unique": true
+     },
+     "name": "Irongrasp",
+     "text": "Irongrasp Runemastered Knight Armour",
+     "type": "Runemastered Knight Armour"
+    },
+    {
      "disc": "legacy",
      "flags": {
       "unique": true
@@ -8379,6 +8450,9 @@
      "type": "Crimson Leather"
     },
     {
+     "type": "Bloodvial of Eldra"
+    },
+    {
      "type": "Raw Bloodstone"
     },
     {
@@ -8391,7 +8465,16 @@
      "type": "Crimson Silver"
     },
     {
+     "type": "Bloodvial of Komaki"
+    },
+    {
+     "type": "Bloodvial of Rithva"
+    },
+    {
      "type": "Sanguine Iron"
+    },
+    {
+     "type": "Sovereign Iron"
     },
     {
      "type": "Crimson Iron"
@@ -9588,6 +9671,9 @@
      "type": "Ancient Rune of Extraction"
     },
     {
+     "type": "Ancient Rune of Blades"
+    },
+    {
      "type": "Ancient Rune of the Titan"
     },
     {
@@ -9748,6 +9834,9 @@
     },
     {
      "type": "Legacy of Serle's Grit"
+    },
+    {
+     "type": "Legacy of Shiversting"
     },
     {
      "type": "Legacy of Spiteful Floret"
@@ -11238,6 +11327,9 @@
      "type": "Mana Tempest"
     },
     {
+     "type": "Nightmare"
+    },
+    {
      "type": "Null Trap"
     },
     {
@@ -11266,6 +11358,9 @@
     },
     {
      "type": "Rain of Blades"
+    },
+    {
+     "type": "Rain of Steel"
     },
     {
      "type": "Raise Zombie"
@@ -11727,6 +11822,9 @@
      "type": "Combo Finisher II"
     },
     {
+     "type": "Combustion"
+    },
+    {
      "type": "Escalating Poison"
     },
     {
@@ -11883,6 +11981,9 @@
      "type": "Eonyr's Thunder"
     },
     {
+     "type": "Eroding Sands"
+    },
+    {
      "type": "Essence Harvest"
     },
     {
@@ -11973,6 +12074,9 @@
      "type": "Fist of War II"
     },
     {
+     "type": "Font of Anger"
+    },
+    {
      "type": "Font of Blood"
     },
     {
@@ -12000,7 +12104,13 @@
      "type": "Galvanising Blades I"
     },
     {
+     "type": "Galvanising Blades II"
+    },
+    {
      "type": "Freeze"
+    },
+    {
+     "type": "Glorious Carnage"
     },
     {
      "type": "Gorge"
@@ -12054,6 +12164,9 @@
      "type": "Impaling Blade I"
     },
     {
+     "type": "Impaling Blade II"
+    },
+    {
      "type": "Impending Doom"
     },
     {
@@ -12079,6 +12192,9 @@
     },
     {
      "type": "Cooldown Recovery II"
+    },
+    {
+     "type": "Inner Rage"
     },
     {
      "type": "Efficiency I"
@@ -12142,6 +12258,9 @@
     },
     {
      "type": "Longshot II"
+    },
+    {
+     "type": "Lunar Bombardment"
     },
     {
      "type": "Magnified Area I"
@@ -12237,6 +12356,9 @@
      "type": "Stun I"
     },
     {
+     "type": "Overpowering Fury"
+    },
+    {
      "type": "Relentless Stun"
     },
     {
@@ -12318,6 +12440,9 @@
      "type": "Puppet Master II"
     },
     {
+     "type": "Quench"
+    },
+    {
      "type": "Rage I"
     },
     {
@@ -12391,6 +12516,9 @@
     },
     {
      "type": "Sitting Duck"
+    },
+    {
+     "type": "Skitterbots"
     },
     {
      "type": "Tectonic Slams"
@@ -12915,6 +13043,9 @@
      "type": "Greatwood II"
     },
     {
+     "type": "Grounding Rod"
+    },
+    {
      "type": "Guatelitzi's Ablation"
     },
     {
@@ -12964,6 +13095,9 @@
     },
     {
      "type": "Incision"
+    },
+    {
+     "type": "Infusion Inhibitor"
     },
     {
      "type": "Charge Inhibitor"
@@ -13423,6 +13557,9 @@
     },
     {
      "type": "Warm Blooded"
+    },
+    {
+     "type": "Wasting Hex"
     },
     {
      "type": "Wildshards I"
@@ -14717,6 +14854,9 @@
      "type": "Perching Staff"
     },
     {
+     "type": "Rotwood Oar"
+    },
+    {
      "type": "Changeling Talisman"
     },
     {
@@ -15110,6 +15250,12 @@
      "type": "Arming Longsword"
     },
     {
+     "type": "Runeforged Bastard Sword"
+    },
+    {
+     "type": "Runemastered Vampiric Longsword"
+    },
+    {
      "type": "Runeforged Arced Blade"
     },
     {
@@ -15127,6 +15273,14 @@
      "name": "Agnar",
      "text": "Agnar Vampiric Longsword",
      "type": "Vampiric Longsword"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
+     "name": "Agnar",
+     "text": "Agnar Runemastered Vampiric Longsword",
+     "type": "Runemastered Vampiric Longsword"
     },
     {
      "flags": {
@@ -15151,6 +15305,14 @@
      "name": "Amor Mandragora",
      "text": "Amor Mandragora Runeforged Changeling Talisman",
      "type": "Runeforged Changeling Talisman"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
+     "name": "Ancestral Arbalest",
+     "text": "Ancestral Arbalest Piercing Crossbow",
+     "type": "Piercing Crossbow"
     },
     {
      "flags": {
@@ -16280,6 +16442,14 @@
      "flags": {
       "unique": true
      },
+     "name": "Shiversting",
+     "text": "Shiversting Runeforged Bastard Sword",
+     "type": "Runeforged Bastard Sword"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
      "name": "Shyaba",
      "text": "Shyaba Temple Maul",
      "type": "Temple Maul"
@@ -16587,6 +16757,14 @@
      "name": "The Unborn Lich",
      "text": "The Unborn Lich Ravenous Staff",
      "type": "Ravenous Staff"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
+     "name": "The Watcher in the Dark",
+     "text": "The Watcher in the Dark Rotwood Oar",
+     "type": "Rotwood Oar"
     },
     {
      "flags": {

@@ -17,33 +17,28 @@ CH = "Metadata/Items/Currency/CurrencyRerollRare"    # Chaos Orb
 DEV_ALERT = 0.10
 
 
-def div_ex_vwap(hour_docs: List[Dict], window: int = 6, min_div_volume: int = 5) -> Optional[float]:
-    ex_sum = div_sum = 0
+def _pair_vwap(hour_docs: List[Dict], window: int, num: str, den: str, min_den_volume: int) -> Optional[float]:
+    """最近 window 小时 num↔den 成交量加权(返回 num/den);den 成交量低于门槛的小时不计。"""
+    num_sum = den_sum = 0
     for d in hour_docs[-window:]:
         for m in d.get("markets", []):
-            if set(m.get("market_id", "").split("|")) != {EX, DIV}:
+            if set(m.get("market_id", "").split("|")) != {num, den}:
                 continue
             v = m.get("volume_traded") or {}
-            if v.get(DIV, 0) < min_div_volume:
+            if v.get(den, 0) < min_den_volume:
                 continue
-            ex_sum += v.get(EX, 0)
-            div_sum += v.get(DIV, 0)
-    return ex_sum / div_sum if div_sum else None
+            num_sum += v.get(num, 0)
+            den_sum += v.get(den, 0)
+    return num_sum / den_sum if den_sum else None
+
+
+def div_ex_vwap(hour_docs: List[Dict], window: int = 6, min_div_volume: int = 5) -> Optional[float]:
+    return _pair_vwap(hour_docs, window, EX, DIV, min_div_volume)
 
 
 def ex_chaos_vwap(hour_docs: List[Dict], window: int = 6, min_ch_volume: int = 5) -> Optional[float]:
     """最近 window 小时 Exalted↔Chaos 成交量加权:1 Chaos 值多少 Exalted(PU-C2)。"""
-    ex_sum = ch_sum = 0
-    for d in hour_docs[-window:]:
-        for m in d.get("markets", []):
-            if set(m.get("market_id", "").split("|")) != {EX, CH}:
-                continue
-            v = m.get("volume_traded") or {}
-            if v.get(CH, 0) < min_ch_volume:
-                continue
-            ex_sum += v.get(EX, 0)
-            ch_sum += v.get(CH, 0)
-    return ex_sum / ch_sum if ch_sum else None
+    return _pair_vwap(hour_docs, window, EX, CH, min_ch_volume)
 
 
 def _recent_cx(cx_dir: Path, league_slug: str, hours: int) -> List[Dict]:

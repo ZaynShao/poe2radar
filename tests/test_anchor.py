@@ -96,3 +96,11 @@ def test_currency_trend_not_enough_data():
     t = currency_trend([_h(i, 30, 2.0) for i in range(0, 6)])
     assert t["24h"] == {"exalted": None, "chaos": None} and t["3d"] == {"exalted": None, "chaos": None}
     assert currency_trend([]) == {}
+
+
+def test_currency_trend_div_only_gives_none_chaos():
+    docs = [{"hour": 1797000000 + i * 3600, "markets": hour(300, 10)["markets"]} for i in range(0, 6)]
+    docs += [{"hour": 1797000000 + i * 3600, "markets": hour(300, 10)["markets"]} for i in range(48, 54)]
+    docs += [{"hour": 1797000000 + i * 3600, "markets": hour(400, 10)["markets"]} for i in range(72, 78)]
+    t = currency_trend(docs)
+    assert t["24h"] == {"exalted": pytest.approx(30 / 40 - 1), "chaos": None}

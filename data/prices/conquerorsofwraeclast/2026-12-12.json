@@ -2,17 +2,17 @@
  "coverage": {
   "Abyss": 3,
   "Breach": 0,
-  "Currency": 20,
+  "Currency": 22,
   "Delirium": 0,
-  "Essences": 34,
+  "Essences": 48,
   "Expedition": 0,
   "Fragments": 0,
   "Idols": 1,
-  "LineageSupportGems": 0,
+  "LineageSupportGems": 2,
   "Ritual": 0,
-  "Runes": 24,
-  "SoulCores": 3,
-  "UncutGems": 27,
+  "Runes": 31,
+  "SoulCores": 4,
+  "UncutGems": 29,
   "UniqueAccessories": 0,
   "UniqueArmours": 0,
   "UniqueCharms": 0,
@@ -20,1151 +20,1441 @@
   "UniqueJewels": 0,
   "UniqueTablets": 0,
   "UniqueWeapons": 2,
-  "Verisium": 1
+  "Verisium": 2
  },
- "fetched_at": "2026-12-12T02:26:58Z",
+ "fetched_at": "2026-12-12T03:04:04Z",
  "league": "Conquerors of Wraeclast",
  "rates": {
-  "chaos": 0.561,
-  "divine": 0.03414
+  "chaos": 17.323538805493452,
+  "exalted": 31.938677738741617
  },
  "rows": [
   {
    "category": "Abyss",
    "change_7d": 0,
-   "divine": 1.28,
-   "exalted": null,
+   "divine": 0.033815,
+   "exalted": 1.080006,
    "id": "gnawed-collarbone",
    "name": "Gnawed Collarbone",
    "source": "ninja-exchange",
-   "volume_divine": 6.17
+   "volume_divine": 0.46965
   },
   {
    "category": "Abyss",
    "change_7d": 0,
-   "divine": 3.04,
-   "exalted": null,
+   "divine": 0.102697,
+   "exalted": 3.280006,
    "id": "gnawed-jawbone",
    "name": "Gnawed Jawbone",
    "source": "ninja-exchange",
-   "volume_divine": 137.3
+   "volume_divine": 11.543997
   },
   {
    "category": "Abyss",
    "change_7d": 0,
-   "divine": 1.06,
-   "exalted": null,
+   "divine": 0.028768,
+   "exalted": 0.918812,
    "id": "gnawed-rib",
    "name": "Gnawed Rib",
    "source": "ninja-exchange",
-   "volume_divine": 6.33
+   "volume_divine": 0.767095
   },
   {
    "category": "Currency",
    "change_7d": 0,
-   "divine": 0.5206,
-   "exalted": null,
+   "divine": 0.014243,
+   "exalted": 0.454903,
    "id": "alch",
    "name": "Orb of Alchemy",
    "source": "ninja-exchange",
-   "volume_divine": 54.83
+   "volume_divine": 3.766593
   },
   {
    "category": "Currency",
    "change_7d": 0,
-   "divine": 8.5,
-   "exalted": null,
+   "divine": 0.165943,
+   "exalted": 5.3,
    "id": "annul",
    "name": "Orb of Annulment",
    "source": "ninja-exchange",
-   "volume_divine": 2.83
+   "volume_divine": 0.746117
   },
   {
    "category": "Currency",
    "change_7d": 0,
-   "divine": 0.3639,
-   "exalted": null,
+   "divine": 0.010526,
+   "exalted": 0.336187,
    "id": "artificers",
    "name": "Artificer's Orb",
    "source": "ninja-exchange",
-   "volume_divine": 18.5
+   "volume_divine": 1.429928
   },
   {
    "category": "Currency",
    "change_7d": 0,
-   "divine": 0.04037,
-   "exalted": null,
+   "divine": 0.000982,
+   "exalted": 0.031364,
    "id": "aug",
    "name": "Orb of Augmentation",
    "source": "ninja-exchange",
-   "volume_divine": 2.17
+   "volume_divine": 0.12524
   },
   {
    "category": "Currency",
    "change_7d": 0,
-   "divine": 0.5,
-   "exalted": null,
+   "divine": 0.009715,
+   "exalted": 0.310284,
    "id": "bauble",
    "name": "Glassblower's Bauble",
    "source": "ninja-exchange",
-   "volume_divine": 0.1667
+   "volume_divine": 0.046965
   },
   {
    "category": "Currency",
    "change_7d": 0,
-   "divine": 1.74,
-   "exalted": null,
+   "divine": 0.05354,
+   "exalted": 1.709997,
    "id": "chance",
    "name": "Orb of Chance",
    "source": "ninja-exchange",
-   "volume_divine": 13.67
+   "volume_divine": 1.043562
   },
   {
    "category": "Currency",
    "change_7d": 0,
-   "divine": 1.78,
-   "exalted": null,
+   "divine": 0.05761,
+   "exalted": 1.839987,
    "id": "chaos",
    "name": "Chaos Orb",
    "source": "ninja-exchange",
-   "volume_divine": 572.8
+   "volume_divine": 51.72412
   },
   {
    "category": "Currency",
    "change_7d": 0,
-   "divine": 29.29,
-   "exalted": null,
+   "divine": 1.000041,
+   "exalted": 31.939987,
    "id": "divine",
    "name": "Divine Orb",
    "source": "ninja-exchange",
-   "volume_divine": 1279
+   "volume_divine": 112.99779
   },
   {
    "category": "Currency",
    "change_7d": 0,
-   "divine": 0.3333,
-   "exalted": null,
+   "divine": 0.006127,
+   "exalted": 0.195688,
    "id": "etcher",
    "name": "Arcanist's Etcher",
    "source": "ninja-exchange",
-   "volume_divine": 0.3333
+   "volume_divine": 0.046965
   },
   {
    "category": "Currency",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
    "id": "exalted",
    "name": "Exalted Orb",
    "source": "ninja-exchange",
-   "volume_divine": 1279
+   "volume_divine": 112.99779
   },
   {
    "category": "Currency",
    "change_7d": 0,
-   "divine": 1.19,
-   "exalted": null,
+   "divine": 0.035067,
+   "exalted": 1.119994,
    "id": "gcp",
    "name": "Gemcutter's Prism",
    "source": "ninja-exchange",
-   "volume_divine": 125.2
+   "volume_divine": 8.303412
   },
   {
    "category": "Currency",
    "change_7d": 0,
-   "divine": 6.76,
-   "exalted": null,
+   "divine": 0.213847,
+   "exalted": 6.82999,
    "id": "greater-jewellers-orb",
    "name": "Greater Jeweller's Orb",
    "source": "ninja-exchange",
-   "volume_divine": 161.2
+   "volume_divine": 16.102733
   },
   {
    "category": "Currency",
    "change_7d": 0,
-   "divine": 1.76,
-   "exalted": null,
+   "divine": 0.037259,
+   "exalted": 1.190003,
    "id": "greater-orb-of-augmentation",
    "name": "Greater Orb of Augmentation",
    "source": "ninja-exchange",
-   "volume_divine": 6.17
+   "volume_divine": 0.354742
   },
   {
    "category": "Currency",
    "change_7d": 0,
-   "divine": 0.7291,
-   "exalted": null,
+   "divine": 0.024353,
+   "exalted": 0.777803,
+   "id": "greater-orb-of-transmutation",
+   "name": "Greater Orb of Transmutation",
+   "source": "ninja-exchange",
+   "volume_divine": 0.036633
+  },
+  {
+   "category": "Currency",
+   "change_7d": 0,
+   "divine": 0.03131,
+   "exalted": 1.0,
+   "id": "greater-regal-orb",
+   "name": "Greater Regal Orb",
+   "source": "ninja-exchange",
+   "volume_divine": 0.005219
+  },
+  {
+   "category": "Currency",
+   "change_7d": 0,
+   "divine": 0.022477,
+   "exalted": 0.717886,
    "id": "lesser-jewellers-orb",
    "name": "Lesser Jeweller's Orb",
    "source": "ninja-exchange",
-   "volume_divine": 152.5
+   "volume_divine": 10.48885
   },
   {
    "category": "Currency",
    "change_7d": 0,
-   "divine": 0.4599,
-   "exalted": null,
+   "divine": 0.013989,
+   "exalted": 0.44679,
    "id": "regal",
    "name": "Regal Orb",
    "source": "ninja-exchange",
-   "volume_divine": 79.33
+   "volume_divine": 6.334013
   },
   {
    "category": "Currency",
    "change_7d": 0,
-   "divine": 0.147,
-   "exalted": null,
+   "divine": 0.004205,
+   "exalted": 0.134302,
    "id": "scrap",
    "name": "Armourer's Scrap",
    "source": "ninja-exchange",
-   "volume_divine": 31.83
+   "volume_divine": 2.275298
   },
   {
    "category": "Currency",
    "change_7d": 0,
-   "divine": 0.05495,
-   "exalted": null,
+   "divine": 0.001716,
+   "exalted": 0.054807,
    "id": "transmute",
    "name": "Orb of Transmutation",
    "source": "ninja-exchange",
-   "volume_divine": 0.8333
+   "volume_divine": 0.151227
   },
   {
    "category": "Currency",
    "change_7d": 0,
-   "divine": 0.35,
-   "exalted": null,
+   "divine": 0.011682,
+   "exalted": 0.373108,
    "id": "vaal",
    "name": "Vaal Orb",
    "source": "ninja-exchange",
-   "volume_divine": 1.17
+   "volume_divine": 0.130563
   },
   {
    "category": "Currency",
    "change_7d": 0,
-   "divine": 0.2466,
-   "exalted": null,
+   "divine": 0.008263,
+   "exalted": 0.263909,
    "id": "whetstone",
    "name": "Blacksmith's Whetstone",
    "source": "ninja-exchange",
-   "volume_divine": 78.17
+   "volume_divine": 6.881938
   },
   {
    "category": "Currency",
    "change_7d": 0,
-   "divine": 0.01453,
-   "exalted": null,
+   "divine": 0.000378,
+   "exalted": 0.012073,
    "id": "wisdom",
    "name": "Scroll of Wisdom",
    "source": "ninja-exchange",
-   "volume_divine": 3.0
+   "volume_divine": 0.135572
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 9.54,
-   "exalted": null,
+   "divine": 0.345349,
+   "exalted": 11.02999,
    "id": "essence-of-abrasion",
    "name": "Essence of Abrasion",
    "source": "ninja-exchange",
-   "volume_divine": 124.0
+   "volume_divine": 9.089293
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
    "id": "essence-of-alacrity",
    "name": "Essence of Alacrity",
    "source": "ninja-exchange",
-   "volume_divine": 0.8333
+   "volume_divine": 0.046965
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
    "id": "essence-of-battle",
    "name": "Essence of Battle",
    "source": "ninja-exchange",
-   "volume_divine": 0.1667
+   "volume_divine": 0.010436
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 1.56,
-   "exalted": null,
+   "divine": 0.048844,
+   "exalted": 1.560013,
    "id": "essence-of-command",
    "name": "Essence of Command",
    "source": "ninja-exchange",
-   "volume_divine": 2.33
+   "volume_divine": 0.334078
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 2.32,
-   "exalted": null,
+   "divine": 0.078275,
+   "exalted": 2.5,
    "id": "essence-of-electricity",
    "name": "Essence of Electricity",
    "source": "ninja-exchange",
-   "volume_divine": 18.17
+   "volume_divine": 1.09585
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 4.4,
-   "exalted": null,
+   "divine": 0.12023,
+   "exalted": 3.839987,
    "id": "essence-of-enhancement",
    "name": "Essence of Enhancement",
    "source": "ninja-exchange",
-   "volume_divine": 31.5
+   "volume_divine": 2.44218
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 2.21,
-   "exalted": null,
+   "divine": 0.059802,
+   "exalted": 1.909997,
    "id": "essence-of-flames",
    "name": "Essence of Flames",
    "source": "ninja-exchange",
-   "volume_divine": 8.83
+   "volume_divine": 0.459318
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 1.89,
-   "exalted": null,
+   "divine": 0.055419,
+   "exalted": 1.77001,
    "id": "essence-of-grounding",
    "name": "Essence of Grounding",
    "source": "ninja-exchange",
-   "volume_divine": 2.83
+   "volume_divine": 0.360065
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 1.69,
-   "exalted": null,
+   "divine": 0.047591,
+   "exalted": 1.519994,
    "id": "essence-of-haste",
    "name": "Essence of Haste",
    "source": "ninja-exchange",
-   "volume_divine": 3.67
+   "volume_divine": 0.334078
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 3.38,
-   "exalted": null,
+   "divine": 0.093617,
+   "exalted": 2.990003,
    "id": "essence-of-ice",
    "name": "Essence of Ice",
    "source": "ninja-exchange",
-   "volume_divine": 18.0
+   "volume_divine": 1.325352
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 2.27,
-   "exalted": null,
+   "divine": 0.050096,
+   "exalted": 1.6,
    "id": "essence-of-insulation",
    "name": "Essence of Insulation",
    "source": "ninja-exchange",
-   "volume_divine": 4.17
+   "volume_divine": 0.292122
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 1.75,
-   "exalted": null,
+   "divine": 0.056045,
+   "exalted": 1.790003,
    "id": "essence-of-opulence",
    "name": "Essence of Opulence",
    "source": "ninja-exchange",
-   "volume_divine": 1.17
+   "volume_divine": 0.177528
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
+   "id": "essence-of-ruin",
+   "name": "Essence of Ruin",
+   "source": "ninja-exchange",
+   "volume_divine": 0.005219
+  },
+  {
+   "category": "Essences",
+   "change_7d": 0,
+   "divine": 0.035693,
+   "exalted": 1.139987,
    "id": "essence-of-seeking",
    "name": "Essence of Seeking",
    "source": "ninja-exchange",
-   "volume_divine": 0.5
+   "volume_divine": 0.041642
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 2.61,
-   "exalted": null,
+   "divine": 0.089547,
+   "exalted": 2.860013,
    "id": "essence-of-sorcery",
    "name": "Essence of Sorcery",
    "source": "ninja-exchange",
-   "volume_divine": 21.33
+   "volume_divine": 1.748037
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 1.86,
-   "exalted": null,
+   "divine": 0.059489,
+   "exalted": 1.9,
    "id": "essence-of-thawing",
    "name": "Essence of Thawing",
    "source": "ninja-exchange",
-   "volume_divine": 2.17
+   "volume_divine": 0.297445
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 1.5,
-   "exalted": null,
+   "divine": 0.046339,
+   "exalted": 1.480006,
    "id": "essence-of-the-body",
    "name": "Essence of the Body",
    "source": "ninja-exchange",
-   "volume_divine": 2.0
+   "volume_divine": 0.208838
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.035067,
+   "exalted": 1.119994,
    "id": "essence-of-the-infinite",
    "name": "Essence of the Infinite",
    "source": "ninja-exchange",
-   "volume_divine": 0.1667
+   "volume_divine": 0.046965
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 8,
-   "exalted": null,
+   "divine": 0.480608,
+   "exalted": 15.349984,
    "id": "greater-essence-of-abrasion",
    "name": "Greater Essence of Abrasion",
    "source": "ninja-exchange",
-   "volume_divine": 1.33
+   "volume_divine": 1.361985
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.140895,
+   "exalted": 4.5,
+   "id": "greater-essence-of-alacrity",
+   "name": "Greater Essence of Alacrity",
+   "source": "ninja-exchange",
+   "volume_divine": 0.046965
+  },
+  {
+   "category": "Essences",
+   "change_7d": 0,
+   "divine": 0.041642,
+   "exalted": 1.32999,
    "id": "greater-essence-of-command",
    "name": "Greater Essence of Command",
    "source": "ninja-exchange",
-   "volume_divine": 0.1667
+   "volume_divine": 0.020874
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 5,
-   "exalted": null,
+   "divine": 0.111777,
+   "exalted": 3.57001,
+   "id": "greater-essence-of-electricity",
+   "name": "Greater Essence of Electricity",
+   "source": "ninja-exchange",
+   "volume_divine": 0.130563
+  },
+  {
+   "category": "Essences",
+   "change_7d": 0,
+   "divine": 0.271458,
+   "exalted": 8.67001,
    "id": "greater-essence-of-enhancement",
    "name": "Greater Essence of Enhancement",
    "source": "ninja-exchange",
-   "volume_divine": 0.8333
+   "volume_divine": 0.135572
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 2,
-   "exalted": null,
+   "divine": 0.080467,
+   "exalted": 2.57001,
+   "id": "greater-essence-of-flames",
+   "name": "Greater Essence of Flames",
+   "source": "ninja-exchange",
+   "volume_divine": 0.09393
+  },
+  {
+   "category": "Essences",
+   "change_7d": 0,
+   "divine": 0.09393,
+   "exalted": 3.0,
+   "id": "greater-essence-of-grounding",
+   "name": "Greater Essence of Grounding",
+   "source": "ninja-exchange",
+   "volume_divine": 0.015655
+  },
+  {
+   "category": "Essences",
+   "change_7d": 0,
+   "divine": 0.09393,
+   "exalted": 3.0,
    "id": "greater-essence-of-haste",
    "name": "Greater Essence of Haste",
    "source": "ninja-exchange",
-   "volume_divine": 0.3333
+   "volume_divine": 0.03131
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 3,
-   "exalted": null,
+   "divine": 0.104262,
+   "exalted": 3.32999,
+   "id": "greater-essence-of-ice",
+   "name": "Greater Essence of Ice",
+   "source": "ninja-exchange",
+   "volume_divine": 0.104262
+  },
+  {
+   "category": "Essences",
+   "change_7d": 0,
+   "divine": 0.104262,
+   "exalted": 3.32999,
+   "id": "greater-essence-of-insulation",
+   "name": "Greater Essence of Insulation",
+   "source": "ninja-exchange",
+   "volume_divine": 0.052288
+  },
+  {
+   "category": "Essences",
+   "change_7d": 0,
+   "divine": 0.078275,
+   "exalted": 2.5,
    "id": "greater-essence-of-opulence",
    "name": "Greater Essence of Opulence",
    "source": "ninja-exchange",
-   "volume_divine": 0.5
+   "volume_divine": 0.026091
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 5,
-   "exalted": null,
+   "divine": 0.3131,
+   "exalted": 10.0,
+   "id": "greater-essence-of-seeking",
+   "name": "Greater Essence of Seeking",
+   "source": "ninja-exchange",
+   "volume_divine": 0.052288
+  },
+  {
+   "category": "Essences",
+   "change_7d": 0,
+   "divine": 0.222301,
+   "exalted": 7.1,
    "id": "greater-essence-of-sorcery",
    "name": "Greater Essence of Sorcery",
    "source": "ninja-exchange",
-   "volume_divine": 0.8333
+   "volume_divine": 0.370397
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 5,
-   "exalted": null,
+   "divine": 0.117412,
+   "exalted": 3.749984,
    "id": "greater-essence-of-thawing",
    "name": "Greater Essence of Thawing",
    "source": "ninja-exchange",
-   "volume_divine": 0.8333
+   "volume_divine": 0.078275
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 5.04,
-   "exalted": null,
+   "divine": 0.06262,
+   "exalted": 2.0,
+   "id": "greater-essence-of-the-body",
+   "name": "Greater Essence of the Body",
+   "source": "ninja-exchange",
+   "volume_divine": 0.020874
+  },
+  {
+   "category": "Essences",
+   "change_7d": 0,
+   "divine": 0.150914,
+   "exalted": 4.819994,
    "id": "lesser-essence-of-abrasion",
    "name": "Lesser Essence of Abrasion",
    "source": "ninja-exchange",
-   "volume_divine": 21.0
+   "volume_divine": 1.78467
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.12524,
+   "exalted": 4.0,
+   "id": "lesser-essence-of-alacrity",
+   "name": "Lesser Essence of Alacrity",
+   "source": "ninja-exchange",
+   "volume_divine": 0.020874
+  },
+  {
+   "category": "Essences",
+   "change_7d": 0,
+   "divine": 0.03131,
+   "exalted": 1.0,
+   "id": "lesser-essence-of-battle",
+   "name": "Lesser Essence of Battle",
+   "source": "ninja-exchange",
+   "volume_divine": 0.005219
+  },
+  {
+   "category": "Essences",
+   "change_7d": 0,
+   "divine": 0.03131,
+   "exalted": 1.0,
    "id": "lesser-essence-of-command",
    "name": "Lesser Essence of Command",
    "source": "ninja-exchange",
-   "volume_divine": 0.3333
+   "volume_divine": 0.052288
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.043521,
+   "exalted": 1.390003,
    "id": "lesser-essence-of-electricity",
    "name": "Lesser Essence of Electricity",
    "source": "ninja-exchange",
-   "volume_divine": 1.17
+   "volume_divine": 0.130563
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 1.04,
-   "exalted": null,
+   "divine": 0.032249,
+   "exalted": 1.02999,
    "id": "lesser-essence-of-enhancement",
    "name": "Lesser Essence of Enhancement",
    "source": "ninja-exchange",
-   "volume_divine": 8.17
+   "volume_divine": 0.474973
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 1.5,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
+   "id": "lesser-essence-of-grounding",
+   "name": "Lesser Essence of Grounding",
+   "source": "ninja-exchange",
+   "volume_divine": 0.005219
+  },
+  {
+   "category": "Essences",
+   "change_7d": 0,
+   "divine": 0.052288,
+   "exalted": 1.67001,
    "id": "lesser-essence-of-haste",
    "name": "Lesser Essence of Haste",
    "source": "ninja-exchange",
-   "volume_divine": 0.5
+   "volume_divine": 0.052288
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
    "id": "lesser-essence-of-ice",
    "name": "Lesser Essence of Ice",
    "source": "ninja-exchange",
-   "volume_divine": 1.17
+   "volume_divine": 0.09393
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
    "id": "lesser-essence-of-insulation",
    "name": "Lesser Essence of Insulation",
    "source": "ninja-exchange",
-   "volume_divine": 0.5
+   "volume_divine": 0.036633
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 1.6,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
+   "id": "lesser-essence-of-seeking",
+   "name": "Lesser Essence of Seeking",
+   "source": "ninja-exchange",
+   "volume_divine": 0.010436
+  },
+  {
+   "category": "Essences",
+   "change_7d": 0,
+   "divine": 0.052601,
+   "exalted": 1.680006,
    "id": "lesser-essence-of-sorcery",
    "name": "Lesser Essence of Sorcery",
    "source": "ninja-exchange",
-   "volume_divine": 2.67
+   "volume_divine": 0.245157
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
    "id": "lesser-essence-of-thawing",
    "name": "Lesser Essence of Thawing",
    "source": "ninja-exchange",
-   "volume_divine": 0.5
+   "volume_divine": 0.041642
   },
   {
    "category": "Essences",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.020874,
+   "exalted": 0.666688,
+   "id": "lesser-essence-of-the-body",
+   "name": "Lesser Essence of the Body",
+   "source": "ninja-exchange",
+   "volume_divine": 0.010436
+  },
+  {
+   "category": "Essences",
+   "change_7d": 0,
+   "divine": 0.03131,
+   "exalted": 1.0,
    "id": "lesser-essence-of-the-infinite",
    "name": "Lesser Essence of the Infinite",
    "source": "ninja-exchange",
-   "volume_divine": 0.3333
+   "volume_divine": 0.015655
   },
   {
    "category": "Idols",
    "change_7d": 0,
-   "divine": 5,
-   "exalted": null,
+   "divine": 0.121483,
+   "exalted": 3.880006,
    "id": "primate-idol",
    "name": "Primate Idol",
    "source": "ninja-exchange",
-   "volume_divine": 0.8333
+   "volume_divine": 0.161873
+  },
+  {
+   "category": "LineageSupportGems",
+   "change_7d": 0,
+   "divine": 0.43834,
+   "exalted": 14.0,
+   "id": "kurgals-leash",
+   "name": "Kurgal's Leash",
+   "source": "ninja-exchange",
+   "volume_divine": 0.146218
+  },
+  {
+   "category": "LineageSupportGems",
+   "change_7d": 0,
+   "divine": 0.046965,
+   "exalted": 1.5,
+   "id": "rathas-assault",
+   "name": "Ratha's Assault",
+   "source": "ninja-exchange",
+   "volume_divine": 0.015655
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 1.67,
-   "exalted": null,
+   "divine": 0.039137,
+   "exalted": 1.249984,
    "id": "adept-rune",
    "name": "Adept Rune",
    "source": "ninja-exchange",
-   "volume_divine": 0.8333
+   "volume_divine": 0.052288
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
    "id": "body-rune",
    "name": "Body Rune",
    "source": "ninja-exchange",
-   "volume_divine": 0.1667
+   "volume_divine": 0.041642
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.030267,
+   "exalted": 0.966688,
    "id": "desert-rune",
    "name": "Desert Rune",
    "source": "ninja-exchange",
-   "volume_divine": 0.3333
+   "volume_divine": 0.151227
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 1.26,
-   "exalted": null,
+   "divine": 0.034128,
+   "exalted": 1.090003,
    "id": "glacial-rune",
    "name": "Glacial Rune",
    "source": "ninja-exchange",
-   "volume_divine": 4.83
+   "volume_divine": 0.307777
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 1.29,
-   "exalted": null,
+   "divine": 0.072952,
+   "exalted": 2.32999,
+   "id": "greater-adept-rune",
+   "name": "Greater Adept Rune",
+   "source": "ninja-exchange",
+   "volume_divine": 0.036633
+  },
+  {
+   "category": "Runes",
+   "change_7d": 0,
+   "divine": 0.055419,
+   "exalted": 1.77001,
    "id": "greater-desert-rune",
    "name": "Greater Desert Rune",
    "source": "ninja-exchange",
-   "volume_divine": 1.5
+   "volume_divine": 0.203515
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 3.1,
-   "exalted": null,
+   "divine": 0.085476,
+   "exalted": 2.72999,
    "id": "greater-glacial-rune",
    "name": "Greater Glacial Rune",
    "source": "ninja-exchange",
-   "volume_divine": 5.17
+   "volume_divine": 0.6262
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 2.59,
-   "exalted": null,
+   "divine": 0.085163,
+   "exalted": 2.719994,
    "id": "greater-iron-rune",
    "name": "Greater Iron Rune",
    "source": "ninja-exchange",
-   "volume_divine": 36.67
+   "volume_divine": 4.204933
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
    "id": "greater-mind-rune",
    "name": "Greater Mind Rune",
    "source": "ninja-exchange",
-   "volume_divine": 0.1667
+   "volume_divine": 0.005219
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 2.52,
-   "exalted": null,
+   "divine": 0.09393,
+   "exalted": 3.0,
+   "id": "greater-resolve-rune",
+   "name": "Greater Resolve Rune",
+   "source": "ninja-exchange",
+   "volume_divine": 0.015655
+  },
+  {
+   "category": "Runes",
+   "change_7d": 0,
+   "divine": 0.041642,
+   "exalted": 1.32999,
+   "id": "greater-robust-rune",
+   "name": "Greater Robust Rune",
+   "source": "ninja-exchange",
+   "volume_divine": 0.020874
+  },
+  {
+   "category": "Runes",
+   "change_7d": 0,
+   "divine": 0.086102,
+   "exalted": 2.749984,
    "id": "greater-storm-rune",
    "name": "Greater Storm Rune",
    "source": "ninja-exchange",
-   "volume_divine": 9.67
+   "volume_divine": 0.960278
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 1.51,
-   "exalted": null,
+   "divine": 0.050409,
+   "exalted": 1.609997,
    "id": "iron-rune",
    "name": "Iron Rune",
    "source": "ninja-exchange",
-   "volume_divine": 23.83
+   "volume_divine": 2.457835
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
    "id": "lesser-adept-rune",
    "name": "Lesser Adept Rune",
    "source": "ninja-exchange",
-   "volume_divine": 0.8333
+   "volume_divine": 0.041642
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
    "id": "lesser-body-rune",
    "name": "Lesser Body Rune",
    "source": "ninja-exchange",
-   "volume_divine": 0.3333
+   "volume_divine": 0.010436
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 0.6,
-   "exalted": null,
+   "divine": 0.015655,
+   "exalted": 0.5,
    "id": "lesser-desert-rune",
    "name": "Lesser Desert Rune",
    "source": "ninja-exchange",
-   "volume_divine": 0.5
+   "volume_divine": 0.020874
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 0.5714,
-   "exalted": null,
+   "divine": 0.014537,
+   "exalted": 0.464293,
    "id": "lesser-glacial-rune",
    "name": "Lesser Glacial Rune",
    "source": "ninja-exchange",
-   "volume_divine": 0.6667
+   "volume_divine": 0.067943
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 0.9238,
-   "exalted": null,
+   "divine": 0.024907,
+   "exalted": 0.795497,
    "id": "lesser-iron-rune",
    "name": "Lesser Iron Rune",
    "source": "ninja-exchange",
-   "volume_divine": 16.17
+   "volume_divine": 1.299365
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.020874,
+   "exalted": 0.666688,
+   "id": "lesser-mind-rune",
+   "name": "Lesser Mind Rune",
+   "source": "ninja-exchange",
+   "volume_divine": 0.010436
+  },
+  {
+   "category": "Runes",
+   "change_7d": 0,
+   "divine": 0.03131,
+   "exalted": 1.0,
    "id": "lesser-rebirth-rune",
    "name": "Lesser Rebirth Rune",
    "source": "ninja-exchange",
-   "volume_divine": 0.1667
+   "volume_divine": 0.026091
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
    "id": "lesser-resolve-rune",
    "name": "Lesser Resolve Rune",
    "source": "ninja-exchange",
-   "volume_divine": 0.5
+   "volume_divine": 0.03131
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.028702,
+   "exalted": 0.916704,
    "id": "lesser-storm-rune",
    "name": "Lesser Storm Rune",
    "source": "ninja-exchange",
-   "volume_divine": 0.5
+   "volume_divine": 0.114908
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
    "id": "mind-rune",
    "name": "Mind Rune",
    "source": "ninja-exchange",
-   "volume_divine": 0.1667
+   "volume_divine": 0.010436
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
    "id": "rebirth-rune",
    "name": "Rebirth Rune",
    "source": "ninja-exchange",
-   "volume_divine": 0.1667
+   "volume_divine": 0.005219
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 1.67,
-   "exalted": null,
+   "divine": 0.046965,
+   "exalted": 1.5,
    "id": "resolve-rune",
    "name": "Resolve Rune",
    "source": "ninja-exchange",
-   "volume_divine": 0.8333
+   "volume_divine": 0.12524
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.036633,
+   "exalted": 1.17001,
    "id": "robust-rune",
    "name": "Robust Rune",
    "source": "ninja-exchange",
-   "volume_divine": 0.3333
+   "volume_divine": 0.036633
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 3,
-   "exalted": null,
+   "divine": 0.09393,
+   "exalted": 3.0,
    "id": "rune-of-acrobatics",
    "name": "Rune of Liberation",
    "source": "ninja-exchange",
-   "volume_divine": 0.5
+   "volume_divine": 0.015655
   },
   {
    "category": "Runes",
    "change_7d": 0,
-   "divine": 1.44,
-   "exalted": null,
+   "divine": 0.046965,
+   "exalted": 1.5,
+   "id": "rune-of-the-blossom",
+   "name": "Rune of the Blossom",
+   "source": "ninja-exchange",
+   "volume_divine": 0.015655
+  },
+  {
+   "category": "Runes",
+   "change_7d": 0,
+   "divine": 0.12524,
+   "exalted": 4.0,
+   "id": "rune-of-the-prism",
+   "name": "Rune of the Prism",
+   "source": "ninja-exchange",
+   "volume_divine": 0.020874
+  },
+  {
+   "category": "Runes",
+   "change_7d": 0,
+   "divine": 0.03131,
+   "exalted": 1.0,
+   "id": "stone-rune",
+   "name": "Stone Rune",
+   "source": "ninja-exchange",
+   "volume_divine": 0.005219
+  },
+  {
+   "category": "Runes",
+   "change_7d": 0,
+   "divine": 0.038511,
+   "exalted": 1.22999,
    "id": "storm-rune",
    "name": "Storm Rune",
    "source": "ninja-exchange",
-   "volume_divine": 7.67
+   "volume_divine": 0.589567
   },
   {
    "category": "SoulCores",
    "change_7d": 0,
-   "divine": 1.25,
-   "exalted": null,
+   "divine": 0.050096,
+   "exalted": 1.6,
    "id": "soul-core-of-citaqualotl",
    "name": "Soul Core of Citaqualotl",
    "source": "ninja-exchange",
-   "volume_divine": 0.8333
+   "volume_divine": 0.083598
   },
   {
    "category": "SoulCores",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
+   "id": "soul-core-of-opiloti",
+   "name": "Soul Core of Opiloti",
+   "source": "ninja-exchange",
+   "volume_divine": 0.010436
+  },
+  {
+   "category": "SoulCores",
+   "change_7d": 0,
+   "divine": 0.03131,
+   "exalted": 1.0,
    "id": "soul-core-of-tacati",
    "name": "Soul Core of Tacati",
    "source": "ninja-exchange",
-   "volume_divine": 5.33
+   "volume_divine": 0.307777
   },
   {
    "category": "SoulCores",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.027831,
+   "exalted": 0.888885,
    "id": "soul-core-of-topotante",
    "name": "Soul Core of Topotante",
    "source": "ninja-exchange",
-   "volume_divine": 0.1667
+   "volume_divine": 0.041642
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
    "id": "uncut-skill-gem-1",
    "name": "Uncut Skill Gem (Level 1)",
    "source": "ninja-exchange",
-   "volume_divine": 0.6667
+   "volume_divine": 0.026091
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 0.6522,
-   "exalted": null,
+   "divine": 0.025183,
+   "exalted": 0.804312,
    "id": "uncut-skill-gem-10",
    "name": "Uncut Skill Gem (Level 10)",
    "source": "ninja-exchange",
-   "volume_divine": 2.5
+   "volume_divine": 0.193183
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 0.6667,
-   "exalted": null,
+   "divine": 0.024801,
+   "exalted": 0.792111,
    "id": "uncut-skill-gem-11",
    "name": "Uncut Skill Gem (Level 11)",
    "source": "ninja-exchange",
-   "volume_divine": 4.67
+   "volume_divine": 0.417362
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.0246,
+   "exalted": 0.785691,
    "id": "uncut-skill-gem-12",
    "name": "Uncut Skill Gem (Level 12)",
    "source": "ninja-exchange",
-   "volume_divine": 1.5
+   "volume_divine": 0.114908
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
    "id": "uncut-skill-gem-13",
    "name": "Uncut Skill Gem (Level 13)",
    "source": "ninja-exchange",
-   "volume_divine": 0.3333
+   "volume_divine": 0.046965
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 2,
-   "exalted": null,
+   "divine": 0.023482,
+   "exalted": 0.749984,
    "id": "uncut-skill-gem-2",
    "name": "Uncut Skill Gem (Level 2)",
    "source": "ninja-exchange",
-   "volume_divine": 0.3333
+   "volume_divine": 0.015655
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 0.6667,
-   "exalted": null,
+   "divine": 0.020874,
+   "exalted": 0.666688,
    "id": "uncut-skill-gem-3",
    "name": "Uncut Skill Gem (Level 3)",
    "source": "ninja-exchange",
-   "volume_divine": 0.3333
+   "volume_divine": 0.010436
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
    "id": "uncut-skill-gem-4",
    "name": "Uncut Skill Gem (Level 4)",
    "source": "ninja-exchange",
-   "volume_divine": 0.1667
+   "volume_divine": 0.005219
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
    "id": "uncut-skill-gem-5",
    "name": "Uncut Skill Gem (Level 5)",
    "source": "ninja-exchange",
-   "volume_divine": 1.17
+   "volume_divine": 0.057297
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 0.8,
-   "exalted": null,
+   "divine": 0.027396,
+   "exalted": 0.874992,
    "id": "uncut-skill-gem-6",
    "name": "Uncut Skill Gem (Level 6)",
    "source": "ninja-exchange",
-   "volume_divine": 0.6667
+   "volume_divine": 0.036633
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 1.4,
-   "exalted": null,
+   "divine": 0.046339,
+   "exalted": 1.480006,
    "id": "uncut-skill-gem-7",
    "name": "Uncut Skill Gem (Level 7)",
    "source": "ninja-exchange",
-   "volume_divine": 4.67
+   "volume_divine": 0.224493
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 2,
-   "exalted": null,
+   "divine": 0.046965,
+   "exalted": 1.5,
    "id": "uncut-skill-gem-8",
    "name": "Uncut Skill Gem (Level 8)",
    "source": "ninja-exchange",
-   "volume_divine": 0.3333
+   "volume_divine": 0.06262
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 0.9091,
-   "exalted": null,
+   "divine": 0.024084,
+   "exalted": 0.769211,
    "id": "uncut-skill-gem-9",
    "name": "Uncut Skill Gem (Level 9)",
    "source": "ninja-exchange",
-   "volume_divine": 3.33
+   "volume_divine": 0.208838
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.03023,
+   "exalted": 0.965506,
    "id": "uncut-spirit-gem-10",
    "name": "Uncut Spirit Gem (Level 10)",
    "source": "ninja-exchange",
-   "volume_divine": 1.83
+   "volume_divine": 0.146218
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 1.1,
-   "exalted": null,
+   "divine": 0.032876,
+   "exalted": 1.050016,
    "id": "uncut-spirit-gem-11",
    "name": "Uncut Spirit Gem (Level 11)",
    "source": "ninja-exchange",
-   "volume_divine": 1.83
+   "volume_divine": 0.119917
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.020874,
+   "exalted": 0.666688,
    "id": "uncut-spirit-gem-12",
    "name": "Uncut Spirit Gem (Level 12)",
    "source": "ninja-exchange",
-   "volume_divine": 0.3333
+   "volume_divine": 0.020874
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 2,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
+   "id": "uncut-spirit-gem-13",
+   "name": "Uncut Spirit Gem (Level 13)",
+   "source": "ninja-exchange",
+   "volume_divine": 0.015655
+  },
+  {
+   "category": "UncutGems",
+   "change_7d": 0,
+   "divine": 0.06262,
+   "exalted": 2.0,
+   "id": "uncut-spirit-gem-14",
+   "name": "Uncut Spirit Gem (Level 14)",
+   "source": "ninja-exchange",
+   "volume_divine": 0.020874
+  },
+  {
+   "category": "UncutGems",
+   "change_7d": 0,
+   "divine": 0.067943,
+   "exalted": 2.17001,
    "id": "uncut-spirit-gem-4",
    "name": "Uncut Spirit Gem (Level 4)",
    "source": "ninja-exchange",
-   "volume_divine": 2.67
+   "volume_divine": 0.135572
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 1.33,
-   "exalted": null,
+   "divine": 0.046026,
+   "exalted": 1.47001,
    "id": "uncut-spirit-gem-5",
    "name": "Uncut Spirit Gem (Level 5)",
    "source": "ninja-exchange",
-   "volume_divine": 2.67
+   "volume_divine": 0.114908
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 1,
-   "exalted": null,
+   "divine": 0.03131,
+   "exalted": 1.0,
    "id": "uncut-spirit-gem-6",
    "name": "Uncut Spirit Gem (Level 6)",
    "source": "ninja-exchange",
-   "volume_divine": 0.8333
+   "volume_divine": 0.046965
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 2,
-   "exalted": null,
+   "divine": 0.06262,
+   "exalted": 2.0,
    "id": "uncut-spirit-gem-7",
    "name": "Uncut Spirit Gem (Level 7)",
    "source": "ninja-exchange",
-   "volume_divine": 1.33
+   "volume_divine": 0.06262
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 1.8,
-   "exalted": null,
+   "divine": 0.072013,
+   "exalted": 2.3,
    "id": "uncut-spirit-gem-8",
    "name": "Uncut Spirit Gem (Level 8)",
    "source": "ninja-exchange",
-   "volume_divine": 1.5
+   "volume_divine": 0.119917
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 1.75,
-   "exalted": null,
+   "divine": 0.052288,
+   "exalted": 1.67001,
    "id": "uncut-spirit-gem-9",
    "name": "Uncut Spirit Gem (Level 9)",
    "source": "ninja-exchange",
-   "volume_divine": 1.17
+   "volume_divine": 0.078275
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 0.55,
-   "exalted": null,
+   "divine": 0.017051,
+   "exalted": 0.544586,
    "id": "uncut-support-gem-1",
    "name": "Uncut Support Gem (Level 1)",
    "source": "ninja-exchange",
-   "volume_divine": 7.33
+   "volume_divine": 0.318423
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 0.8451,
-   "exalted": null,
+   "divine": 0.024178,
+   "exalted": 0.772213,
    "id": "uncut-support-gem-2",
    "name": "Uncut Support Gem (Level 2)",
    "source": "ninja-exchange",
-   "volume_divine": 10.0
+   "volume_divine": 0.636532
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 0.9571,
-   "exalted": null,
+   "divine": 0.030252,
+   "exalted": 0.966209,
    "id": "uncut-support-gem-3",
    "name": "Uncut Support Gem (Level 3)",
    "source": "ninja-exchange",
-   "volume_divine": 33.5
+   "volume_divine": 2.384883
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 0.9683,
-   "exalted": null,
+   "divine": 0.030026,
+   "exalted": 0.958991,
    "id": "uncut-support-gem-4",
    "name": "Uncut Support Gem (Level 4)",
    "source": "ninja-exchange",
-   "volume_divine": 50.83
+   "volume_divine": 4.154837
   },
   {
    "category": "UncutGems",
    "change_7d": 0,
-   "divine": 8.75,
-   "exalted": null,
+   "divine": 0.21917,
+   "exalted": 7.0,
    "id": "uncut-support-gem-5",
    "name": "Uncut Support Gem (Level 5)",
    "source": "ninja-exchange",
-   "volume_divine": 75.83
+   "volume_divine": 7.123025
   },
   {
    "category": "Verisium",
    "change_7d": 0,
-   "divine": 2.33,
-   "exalted": null,
+   "divine": 0.14747,
+   "exalted": 4.709997,
    "id": "medveds-crest-of-the-circle",
    "name": "Medved's Crest of the Circle",
    "source": "ninja-exchange",
-   "volume_divine": 1.17
+   "volume_divine": 0.172205
+  },
+  {
+   "category": "Verisium",
+   "change_7d": 0,
+   "divine": 0.000266,
+   "exalted": 0.008496,
+   "id": "verisium",
+   "name": "Verisium",
+   "source": "ninja-exchange",
+   "volume_divine": 0.046965
   },
   {
    "base_type": "Winged Spear",
    "category": "UniqueWeapons",
    "change_7d": 0,
-   "divine": 30.0,
-   "exalted": null,
+   "divine": 0.9393,
+   "exalted": 30.0,
    "id": "skysliver-winged-spear",
    "listings": 1,
    "name": "Skysliver",
@@ -1174,13 +1464,13 @@
    "base_type": "Wrapped Quarterstaff",
    "category": "UniqueWeapons",
    "change_7d": 0,
-   "divine": 15.0,
-   "exalted": null,
+   "divine": 0.46965,
+   "exalted": 15.0,
    "id": "the-blood-thorn-wrapped-quarterstaff",
    "listings": 1,
    "name": "The Blood Thorn",
    "source": "ninja-unique"
   }
  ],
- "unit": "divine(exalted 由 rates 换算)"
+ "unit": "divine(已从 poe.ninja 计价基准折算;rates = 每 1 Divine 换多少 X)"
 }

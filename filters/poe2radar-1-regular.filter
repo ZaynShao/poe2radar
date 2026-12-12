@@ -1,7 +1,7 @@
 #==============================================================================
 # poe2radar 规则层(自动生成,勿手改;改 strategy/ 下的 YAML)
-# strategy-version: b9dad8c7a689  rules: 13
-# prices: Conquerors of Wraeclast @ 2026-12-12T02:26:58Z(poe.ninja)
+# strategy-version: 1cb6faf3aec1  rules: 10
+# prices: Conquerors of Wraeclast @ 2026-12-12T03:04:04Z(poe.ninja)
 # 样式 = 类别主色 × 价位档(S/A/B/C,T1/T2/T3 同 S/A/B);图例 reports/filter-legend.html;其余样式来自下方 NeverSink
 #==============================================================================
 Show # poe2radar:p0-verify-rare-boots tier=T2 cat=rare conf=high
@@ -36,38 +36,8 @@ Show # poe2radar:p0-example-endgame-bow tier=T1 cat=rare conf=low
 	MinimapIcon 0 White Diamond
 	PlayAlertSound 6 300
 
-Show # poe2radar:price-currency-s tier=S cat=currency conf=price
-	BaseType == "Divine Orb" "Essence of Abrasion" "Greater Essence of Abrasion" "Greater Essence of Enhancement" "Greater Essence of Sorcery" "Greater Essence of Thawing" "Greater Jeweller's Orb" "Lesser Essence of Abrasion" "Orb of Annulment"
-	SetFontSize 45
-	SetTextColor 20 16 10 255
-	SetBackgroundColor 240 186 82 255
-	SetBorderColor 255 255 255 255
-	PlayEffect Yellow
-	MinimapIcon 0 Yellow Circle
-	PlayAlertSound 6 300
-
-Show # poe2radar:price-socketable-s tier=S cat=socketable conf=price
-	BaseType == "Primate Idol"
-	SetFontSize 45
-	SetTextColor 20 16 10 255
-	SetBackgroundColor 120 180 245 255
-	SetBorderColor 255 255 255 255
-	PlayEffect Blue
-	MinimapIcon 0 Blue Kite
-	PlayAlertSound 6 300
-
-Show # poe2radar:price-gem-s tier=S cat=gem conf=price
-	BaseType == "Uncut Support Gem (Level 5)"
-	SetFontSize 45
-	SetTextColor 20 16 10 255
-	SetBackgroundColor 96 206 190 255
-	SetBorderColor 255 255 255 255
-	PlayEffect Cyan
-	MinimapIcon 0 Cyan Triangle
-	PlayAlertSound 6 300
-
 Show # poe2radar:price-currency-a tier=A cat=currency conf=price
-	BaseType == "Chaos Orb" "Essence of Alacrity" "Essence of Battle" "Essence of Command" "Essence of Electricity" "Essence of Enhancement" "Essence of Flames" "Essence of Grounding" "Essence of Haste" "Essence of Ice" "Essence of Insulation" "Essence of Opulence" "Essence of Seeking" "Essence of Sorcery" "Essence of Thawing" "Essence of the Body" "Essence of the Infinite" "Exalted Orb" "Gemcutter's Prism" "Gnawed Collarbone" "Gnawed Jawbone" "Gnawed Rib" "Greater Essence of Command" "Greater Essence of Haste" "Greater Essence of Opulence" "Greater Orb of Augmentation" "Lesser Essence of Command" "Lesser Essence of Electricity" "Lesser Essence of Enhancement" "Lesser Essence of Haste" "Lesser Essence of Ice" "Lesser Essence of Insulation" "Lesser Essence of Sorcery" "Lesser Essence of Thawing" "Lesser Essence of the Infinite" "Medved's Crest of the Circle" "Orb of Chance"
+	BaseType == "Divine Orb"
 	SetFontSize 42
 	SetTextColor 240 186 82 255
 	SetBackgroundColor 24 20 17 245
@@ -76,28 +46,8 @@ Show # poe2radar:price-currency-a tier=A cat=currency conf=price
 	MinimapIcon 1 Yellow Circle
 	PlayAlertSound 1 200
 
-Show # poe2radar:price-socketable-a tier=A cat=socketable conf=price
-	BaseType == "Adept Rune" "Body Rune" "Desert Rune" "Glacial Rune" "Greater Desert Rune" "Greater Glacial Rune" "Greater Iron Rune" "Greater Mind Rune" "Greater Storm Rune" "Iron Rune" "Lesser Adept Rune" "Lesser Body Rune" "Lesser Rebirth Rune" "Lesser Resolve Rune" "Lesser Storm Rune" "Mind Rune" "Rebirth Rune" "Resolve Rune" "Robust Rune" "Rune of Liberation" "Soul Core of Citaqualotl" "Soul Core of Tacati" "Soul Core of Topotante" "Storm Rune"
-	SetFontSize 42
-	SetTextColor 120 180 245 255
-	SetBackgroundColor 24 20 17 245
-	SetBorderColor 120 180 245 255
-	PlayEffect Blue Temp
-	MinimapIcon 1 Blue Kite
-	PlayAlertSound 1 200
-
-Show # poe2radar:price-gem-a tier=A cat=gem conf=price
-	BaseType == "Uncut Skill Gem (Level 1)" "Uncut Skill Gem (Level 12)" "Uncut Skill Gem (Level 13)" "Uncut Skill Gem (Level 2)" "Uncut Skill Gem (Level 4)" "Uncut Skill Gem (Level 5)" "Uncut Skill Gem (Level 7)" "Uncut Skill Gem (Level 8)" "Uncut Spirit Gem (Level 10)" "Uncut Spirit Gem (Level 11)" "Uncut Spirit Gem (Level 12)" "Uncut Spirit Gem (Level 4)" "Uncut Spirit Gem (Level 5)" "Uncut Spirit Gem (Level 6)" "Uncut Spirit Gem (Level 7)" "Uncut Spirit Gem (Level 8)" "Uncut Spirit Gem (Level 9)"
-	SetFontSize 42
-	SetTextColor 96 206 190 255
-	SetBackgroundColor 24 20 17 245
-	SetBorderColor 96 206 190 255
-	PlayEffect Cyan Temp
-	MinimapIcon 1 Cyan Triangle
-	PlayAlertSound 1 200
-
 Show # poe2radar:price-currency-b tier=B cat=currency conf=price
-	BaseType == "Arcanist's Etcher" "Armourer's Scrap" "Artificer's Orb" "Blacksmith's Whetstone" "Glassblower's Bauble" "Lesser Jeweller's Orb" "Orb of Alchemy" "Regal Orb" "Vaal Orb"
+	BaseType == "Essence of Abrasion" "Essence of Enhancement" "Gnawed Jawbone" "Greater Essence of Abrasion" "Greater Essence of Alacrity" "Greater Essence of Electricity" "Greater Essence of Enhancement" "Greater Essence of Ice" "Greater Essence of Insulation" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of Thawing" "Greater Jeweller's Orb" "Lesser Essence of Abrasion" "Lesser Essence of Alacrity" "Medved's Crest of the Circle" "Orb of Annulment"
 	SetFontSize 38
 	SetTextColor 240 186 82 255
 	SetBackgroundColor 24 20 17 230
@@ -105,7 +55,7 @@ Show # poe2radar:price-currency-b tier=B cat=currency conf=price
 	MinimapIcon 2 Yellow Circle
 
 Show # poe2radar:price-socketable-b tier=B cat=socketable conf=price
-	BaseType == "Lesser Desert Rune" "Lesser Glacial Rune" "Lesser Iron Rune"
+	BaseType == "Primate Idol" "Rune of the Prism"
 	SetFontSize 38
 	SetTextColor 120 180 245 255
 	SetBackgroundColor 24 20 17 230
@@ -113,7 +63,7 @@ Show # poe2radar:price-socketable-b tier=B cat=socketable conf=price
 	MinimapIcon 2 Blue Kite
 
 Show # poe2radar:price-gem-b tier=B cat=gem conf=price
-	BaseType == "Uncut Skill Gem (Level 10)" "Uncut Skill Gem (Level 11)" "Uncut Skill Gem (Level 3)" "Uncut Skill Gem (Level 6)" "Uncut Skill Gem (Level 9)" "Uncut Support Gem (Level 1)" "Uncut Support Gem (Level 2)" "Uncut Support Gem (Level 3)" "Uncut Support Gem (Level 4)"
+	BaseType == "Kurgal's Leash" "Uncut Support Gem (Level 5)"
 	SetFontSize 38
 	SetTextColor 96 206 190 255
 	SetBackgroundColor 24 20 17 230
@@ -121,9 +71,23 @@ Show # poe2radar:price-gem-b tier=B cat=gem conf=price
 	MinimapIcon 2 Cyan Triangle
 
 Show # poe2radar:price-currency-c tier=C cat=currency conf=price
-	BaseType == "Orb of Augmentation" "Orb of Transmutation"
+	BaseType == "Chaos Orb" "Essence of Alacrity" "Essence of Battle" "Essence of Command" "Essence of Electricity" "Essence of Flames" "Essence of Grounding" "Essence of Haste" "Essence of Ice" "Essence of Insulation" "Essence of Opulence" "Essence of Ruin" "Essence of Seeking" "Essence of Sorcery" "Essence of Thawing" "Essence of the Body" "Essence of the Infinite" "Exalted Orb" "Gemcutter's Prism" "Gnawed Collarbone" "Gnawed Rib" "Greater Essence of Command" "Greater Essence of Flames" "Greater Essence of Grounding" "Greater Essence of Haste" "Greater Essence of Opulence" "Greater Essence of the Body" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Greater Regal Orb" "Lesser Essence of Battle" "Lesser Essence of Command" "Lesser Essence of Electricity" "Lesser Essence of Enhancement" "Lesser Essence of Grounding" "Lesser Essence of Haste" "Lesser Essence of Ice" "Lesser Essence of Insulation" "Lesser Essence of Seeking" "Lesser Essence of Sorcery" "Lesser Essence of Thawing" "Lesser Essence of the Body" "Lesser Essence of the Infinite" "Lesser Jeweller's Orb" "Orb of Chance"
 	SetFontSize 34
 	SetTextColor 192 148 65 230
+	SetBackgroundColor 24 20 17 200
+	SetBorderColor 24 20 17 200
+
+Show # poe2radar:price-socketable-c tier=C cat=socketable conf=price
+	BaseType == "Adept Rune" "Body Rune" "Desert Rune" "Glacial Rune" "Greater Adept Rune" "Greater Desert Rune" "Greater Glacial Rune" "Greater Iron Rune" "Greater Mind Rune" "Greater Resolve Rune" "Greater Robust Rune" "Greater Storm Rune" "Iron Rune" "Lesser Adept Rune" "Lesser Body Rune" "Lesser Iron Rune" "Lesser Mind Rune" "Lesser Rebirth Rune" "Lesser Resolve Rune" "Lesser Storm Rune" "Mind Rune" "Rebirth Rune" "Resolve Rune" "Robust Rune" "Rune of Liberation" "Rune of the Blossom" "Soul Core of Citaqualotl" "Soul Core of Opiloti" "Soul Core of Tacati" "Soul Core of Topotante" "Stone Rune" "Storm Rune"
+	SetFontSize 34
+	SetTextColor 96 144 196 230
+	SetBackgroundColor 24 20 17 200
+	SetBorderColor 24 20 17 200
+
+Show # poe2radar:price-gem-c tier=C cat=gem conf=price
+	BaseType == "Ratha's Assault" "Uncut Skill Gem (Level 1)" "Uncut Skill Gem (Level 10)" "Uncut Skill Gem (Level 11)" "Uncut Skill Gem (Level 12)" "Uncut Skill Gem (Level 13)" "Uncut Skill Gem (Level 2)" "Uncut Skill Gem (Level 3)" "Uncut Skill Gem (Level 4)" "Uncut Skill Gem (Level 5)" "Uncut Skill Gem (Level 6)" "Uncut Skill Gem (Level 7)" "Uncut Skill Gem (Level 8)" "Uncut Skill Gem (Level 9)" "Uncut Spirit Gem (Level 10)" "Uncut Spirit Gem (Level 11)" "Uncut Spirit Gem (Level 12)" "Uncut Spirit Gem (Level 13)" "Uncut Spirit Gem (Level 14)" "Uncut Spirit Gem (Level 4)" "Uncut Spirit Gem (Level 5)" "Uncut Spirit Gem (Level 6)" "Uncut Spirit Gem (Level 7)" "Uncut Spirit Gem (Level 8)" "Uncut Spirit Gem (Level 9)" "Uncut Support Gem (Level 2)" "Uncut Support Gem (Level 3)" "Uncut Support Gem (Level 4)"
+	SetFontSize 34
+	SetTextColor 76 164 152 230
 	SetBackgroundColor 24 20 17 200
 	SetBorderColor 24 20 17 200
 

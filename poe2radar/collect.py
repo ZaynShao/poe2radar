@@ -1,6 +1,7 @@
 """每日价格快照:从 poe.ninja(PoE2)拉通货类兑换价和传奇物品价,统一成一张表。
 
-单位:poe.ninja 的 primaryValue 以 Divine 计;用同一响应里的 rates 换算成 Exalted。
+单位:一律折算成 Divine。poe.ninja 的 primaryValue 以 core.primary 计——0.x 时是 divine;1.0 赛季联赛改成 exalted
+(rates 变成“每 1 Exalted 换多少 X”,传奇接口 rates 为空)。换算系数取自通货接口,见 primary_to_divine。
 注意(G3):传奇价格是 poe.ninja 根据交易网站挂单估出来的,不是成交价;赛季末或冷门物品
 可能被挂假价拉高(如过期赛季里个别传奇报价上千 Divine),下游使用时要看 listings 数和离群情况。
 通货类的真实成交量另由官方 currency-exchange 数据提供(后续接入)。
@@ -27,37 +28,62 @@ UNIQUE_TYPES = ["UniqueWeapons", "UniqueArmours", "UniqueAccessories", "UniqueFl
                 "UniqueCharms", "UniqueJewels", "UniqueTablets"]
 
 
-def _exalted_rate(resp: Dict) -> Optional[float]:
-    return ((resp.get("core") or {}).get("rates") or {}).get("exalted")
+def primary_to_divine(core: Optional[Dict]) -> Optional[float]:
+    """1 个计价基准货币值多少 Divine;基准是 divine(或没写)时为 1,换算不了返回 None。"""
+    core = core or {}
+    primary = core.get("primary") or "divine"
+    if primary == "divine":
+        return 1.0
+    return (core.get("rates") or {}).get("divine")
 
 
-def _ex(divine, rate):
-    return round(divine * rate, 4) if divine is not None and rate else None
+def divine_based_rates(core: Optional[Dict]) -> Optional[Dict[str, float]]:
+    """把 rates 统一成“每 1 Divine 换多少 X”(下游只认这个口径,含 exalted)。"""
+    core = core or {}
+    to_div = primary_to_divine(core)
+    if not to_div:
+        return None
+    out = {k: v / to_div for k, v in (core.get("rates") or {}).items() if k != "divine" and v}
+    primary = core.get("primary") or "divine"
+    if primary != "divine":
+        out[primary] = 1 / to_div
+    return out
 
 
-def normalize_exchange(category: str, resp: Dict) -> List[Dict]:
+def _mul(x, f):
+    return round(x * f, 6) if x is not None and f else None
+
+
+def normalize_exchange(category: str, resp: Dict, to_div: Optional[float] = None) -> List[Dict]:
     names = {i["id"]: i.get("name") for i in resp.get("items", [])}
-    rate = _exalted_rate(resp)
+    f = primary_to_divine(resp.get("core")) or to_div
+    ex_per_div = (divine_based_rates(resp.get("core")) or {}).get("exalted")
     rows = []
     for l in resp.get("lines", []):
+        div = _mul(l.get("primaryValue"), f)
         rows.append({
             "source": "ninja-exchange", "category": category, "id": l["id"],
             "name": names.get(l["id"], l["id"]),
-            "divine": l.get("primaryValue"), "exalted": _ex(l.get("primaryValue"), rate),
-            "volume_divine": l.get("volumePrimaryValue"),
+            "divine": div, "exalted": _mul(div, ex_per_div),
+            "volume_divine": _mul(l.get("volumePrimaryValue"), f),
             "change_7d": (l.get("sparkline") or {}).get("totalChange"),
         })
     return rows
 
 
-def normalize_uniques(category: str, resp: Dict) -> List[Dict]:
-    rate = _exalted_rate(resp)
+def normalize_uniques(category: str, resp: Dict, to_div: Optional[float] = None,
+                      ex_per_div: Optional[float] = None) -> List[Dict]:
+    f = primary_to_divine(resp.get("core")) or to_div
+    ex_per_div = (divine_based_rates(resp.get("core")) or {}).get("exalted") or ex_per_div
+    if f and not ex_per_div and (resp.get("core") or {}).get("primary") == "exalted":
+        ex_per_div = 1 / f
     rows = []
     for l in resp.get("lines", []):
+        div = _mul(l.get("primaryValue"), f)
         rows.append({
             "source": "ninja-unique", "category": category, "id": l.get("detailsId"),
             "name": l.get("name"), "base_type": l.get("baseType"),
-            "divine": l.get("primaryValue"), "exalted": _ex(l.get("primaryValue"), rate),
+            "divine": div, "exalted": _mul(div, ex_per_div),
             "listings": l.get("listingCount"),
             "change_7d": (l.get("sparkLine") or {}).get("totalChange"),
         })
@@ -86,17 +112,18 @@ def _get(path: str) -> Dict:
 
 def collect(league: str, delay: float = 0.5) -> Dict:
     lg = urllib.parse.quote(league)
-    rows, coverage, rates = [], {}, None
+    rows, coverage, rates, to_div = [], {}, None, None
     for t in EXCHANGE_TYPES:
         resp = _get(f"/poe2/api/economy/exchange/current/overview?league={lg}&type={t}")
-        rates = rates or (resp.get("core") or {}).get("rates")
-        got = normalize_exchange(t, resp)
+        rates = rates or divine_based_rates(resp.get("core"))
+        to_div = to_div or primary_to_divine(resp.get("core"))
+        got = normalize_exchange(t, resp, to_div)
         coverage[t] = len(got)
         rows += got
         time.sleep(delay)
     for t in UNIQUE_TYPES:
         resp = _get(f"/poe2/api/economy/stash/current/item/overview?league={lg}&type={t}")
-        got = normalize_uniques(t, resp)
+        got = normalize_uniques(t, resp, to_div, (rates or {}).get("exalted"))
         coverage[t] = len(got)
         rows += got
         time.sleep(delay)
@@ -104,7 +131,7 @@ def collect(league: str, delay: float = 0.5) -> Dict:
     return {
         "league": league,
         "fetched_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "unit": "divine(exalted 由 rates 换算)",
+        "unit": "divine(已从 poe.ninja 计价基准折算;rates = 每 1 Divine 换多少 X)",
         "rates": rates,
         "coverage": coverage,
         "rows": rows,

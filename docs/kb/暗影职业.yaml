@@ -1,0 +1,638 @@
+# 知识库条目:暗影刺客(Shadow)职业 1.0 开荒调研,两个升华(刺客 Assassin / 潛伏者 Infiltrator)都覆盖。2026-12-12 读。
+# 来源:Mobalytics 的 GuyThatDies、SiahZ、Peuget2 攻略和梯度榜,poe.ninja,poe2db,补丁说明镜像(exilesbase),官方论坛,poe-vault,中文社区。全部可信度“传说”。
+# 陷阱潜伏者的 Fubgun 攻略已在 暗影陷阱.yaml(KN-0026..0059),这里只引用不重复。完整中文笔记在频道文件 2026-12-12-暗影刺客职业调研.md。
+# 没读到的:YouTube 视频内容、Maxroll、Fubgun 终局装备、Eclipse 被削的具体数值、任何价格。规则见 docs/kb/README.md。
+entries:
+- id: KN-0060
+  claim: 国际服繁中客户端里"暗影刺客"是职业 Shadow 的名字,两个升华是 刺客(Assassin)和 潛伏者(Infiltrator);国服简中叫
+    暗影 / 刺客 / 潜行者。说"暗影刺客"不等于选刺客升华;台服攻略标题里的"刺客"也常指职业(DevilCat 的"純匕首刺客""純陷阱刺客"都是潜伏者)。
+  why: poe2db.tw/tw 联赛页写"新職業:暗影刺客""昇華:刺客""昇華:潛伏者";腾讯 1.0 热点 Q&A(2026-12-11)写"全新职业「暗影」…「刺客」与「潜行者」"。查攻略、和用户对话时按这个对照;B站翻译
+    Fubgun 的标题也用"暗影刺客"指陷阱潜伏者。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://poe2db.tw/tw/Conquerors_of_Wraeclast_league
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe2.qq.com/webplat/info/news_version3/61550/61917/61918/m22869/202612/994372.shtml
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  applies_to:
+  - qa
+- id: KN-0061
+  claim: 开服约 15 小时(2026-12-12 18:00 北京时间前读)poe.ninja 软核联赛 78,938 个角色里,潜伏者占 8.7%(升华第
+    2),刺客不到 4.2%;潜伏者(10,458 个)92% 带稀有陷阱武器、78% 带稀有匕首,武器配置陷阱 55% / 双匕 40%,主技能冰冻陷阱 63%、震荡陷阱
+    48%、飞镖陷阱 25%,Herald of Ice 77%、Elemental Armament II 81%、Rearm I 75%;刺客(6,319
+    个)89% 双持匕首,主技能夜刃 35%、毒蛇打击 34%、暗影突袭 20%。
+  why: poe.ninja builds 首页和两个升华页原样记录;首页百分比和升华页人数对不上,两组都照记。说明暗影的交易需求以陷阱武器为主:潜伏者带的匕首多半只是为了放
+    Shroud(KN-0047),刺客才要两把好匕首。官方天梯前 1000 名(Raiddex,2026-12-12)里潜伏者 3%、刺客 0.3%。开服初期分布变化快,一周后要重看。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://poe.ninja/poe2/builds
+    date: '2026-12-12'
+  - type: url
+    ref: https://raiddex.com/en/path-of-exile-2/meta
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Herald of Ice
+  - Elemental Armament II
+  - Rearm I
+  applies_to:
+  - templates
+- id: KN-0062
+  claim: 各家开荒梯度榜:Metaroad 汇总的五家榜单(含 Mobalytics 团队 Fubgun / Jungroan / Ruetoo 和 Maxroll)都给陷阱潜伏者
+    S;Mobalytics 给刺客 B,说潜伏者"没有废点",刺客"方向很散",并预计飞镖陷阱(Dart Traps)下个补丁会被削。两位陷阱作者(Ventrua、XTheFarmerX)开服前改在
+    Acolyte of Chayula 上玩同一套陷阱技能。
+  why: Mobalytics 1.0 League Starter Tier List 原文;Metaroad 汇总五家(2026-12-12 05:48 UTC
+    更新);Maxroll 原页读不了,它的评级是 Metaroad 转述,刺客在 Maxroll 的 B 是 Metaroad 排除法推的;两位作者转武僧见
+    poebuilds.cc 的视频标题。陷阱的强很大部分在陷阱技能本身,武僧也能用,所以陷阱武器需求不只来自暗影。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/tier-list
+    date: '2026-12-12'
+  - type: url
+    ref: https://metaroad.gg/poe2/meta/poe2-1-0-league-starter-tier-list
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.poebuilds.cc/poe2/leveling
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Dart Traps
+  applies_to:
+  - qa
+- id: KN-0063
+  claim: 匕首刺客的匕首词缀优先级:物理伤害提高 % 和附加物理伤害 > 附加闪电伤害 > +近战技能等级(GuyThatDies 练级篇);SiahZ 进图篇把附加闪电和物理并列第一,其后
+    +近战技能等级 > 附加火焰 > 附加冰霜。
+  why: 两份 Mobalytics 攻略(2026-12-12 页面)装备栏原文;闪电排前是因为两份都给夜刃配 Lightning Attunement +
+    Innervate。作者经验,没有模拟。陷阱武器的优先级是另一回事(KN-0026)。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-daggers-league-starter
+    date: '2026-12-12'
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/siahz-s-perma-eclipse-shadow-league-starter
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Blade of Night
+  - Lightning Attunement
+  - Innervate
+  applies_to:
+  - gear_targets
+  - templates
+- id: KN-0064
+  claim: 匕首刺客其他部位(SiahZ):手套 附加闪电/物理 > +近战技能等级 > 附加火焰 > 附加冰霜 > 攻速;戒指 附加闪电 > 火焰 > 冰霜
+    > 物理;项链 +近战技能等级;鞋 移速 > 抗性 > 生命;腰带 抗性/生命/力量;头和胸甲 抗性/生命/护甲/能量护盾。
+  why: SiahZ 攻略装备栏原文(2026-12-12)。GuyThatDies、ksc小波 的优先级大体一致(戒指手套附加伤害第一、鞋移速第一)。和陷阱流
+    KN-0028、KN-0030、KN-0031 对照:饰品都看附加伤害;项链陷阱要技能等级,匕首要 +近战技能等级。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/siahz-s-perma-eclipse-shadow-league-starter
+    date: '2026-12-12'
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-daggers-league-starter
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.bilibili.com/opus/1280254039317020672
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  applies_to:
+  - gear_targets
+  - templates
+- id: KN-0065
+  claim: 1.0 起双持时,两把武器同时命中的攻击用两把武器的平均攻速(交替出手的技能仍用当次那把的攻速);所以匕首刺客的副手匕首攻速不能明显慢于主手。poe.ninja
+    上 89% 的刺客双持匕首。
+  why: 补丁说明原文"While dual wielding, attacks that hit with both weapons in a single
+    use will always use the average attack speed of both weapons"。"副手攻速不能太慢"是按这条推的,攻略没写。夜刃普通攻击双持时两把都命中。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://exilesbase.com/poe2/patch-notes/1.0.0
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe.ninja/poe2/builds
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Blade of Night
+  applies_to:
+  - gear_targets
+- id: KN-0066
+  claim: 匕首底子的需求等级和伏击相关的隐性词缀:Crone Knife 5、Simple Dagger 10、Skinning Knife 16、Moon
+    Dagger 20、Engraved Knife 27(伏击伤害幸运)、Obsidian Dagger 33、Mail Breaker 45、Phantom
+    Kris 49(Darkness 上限 +5–7)、Cinquedea 61(命中额外抽取 1 层穿刺)、Winged Dagger 61(投射物多连锁 1
+    次);终局 Spectral Kris 76(Darkness 上限 +5–7)、Ornate Knife 77(伏击伤害幸运)。匕首基础暴击约 15%。
+  why: poe2db 匕首页(存档 2026-12-11 13:13 UTC)。Lazy Exile 攻略摘要写 Simple Dagger 12 级,以数据为准。Darkness
+    上限直接放大伏击伤害(KN-0076);Master T 计划的终局武器就是 Phantom Kris。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://poe2db.tw/Daggers
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Crone Knife
+  - Simple Dagger
+  - Skinning Knife
+  - Moon Dagger
+  - Engraved Knife
+  - Obsidian Dagger
+  - Mail Breaker
+  - Phantom Kris
+  - Cinquedea
+  - Winged Dagger
+  - Spectral Kris
+  - Ornate Knife
+  applies_to:
+  - templates
+  - gear_targets
+- id: KN-0067
+  claim: 匕首流开荒把通货留给 16、28、33 级换武器(Peuget2);Lazy Exile 在 16 级武器上用崇高石和巧匠石。
+  why: Peuget2 攻略原文(2026-12-12)和 Lazy Exile 攻略的第三方摘要(poebuilds.app,存档 2026-12-11)。陷阱流的换武器等级见
+    KN-0035、KN-0036。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/pueget2-shadow-league-starter
+    date: '2026-12-12'
+  - type: url
+    ref: https://poebuilds.app/builds/eclipse-assassin/
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Exalted Orb
+  - Artificer's Orb
+  applies_to:
+  - gear_targets
+- id: KN-0068
+  claim: 第一章海滩可以白拿第二把匕首:捡起起始匕首先不装备,回检查点复活后会再刷出一把。
+  why: GuyThatDies 攻略原文和 Lazy Exile 攻略摘要都这么写;没在游戏里试。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-daggers-league-starter
+    date: '2026-12-12'
+  - type: url
+    ref: https://poebuilds.app/builds/eclipse-assassin/
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  applies_to:
+  - qa
+- id: KN-0069
+  claim: 开荒防具底子两派相反:SiahZ(匕首刺客)练级穿护甲或护甲/能量护盾,说纯闪避前期太弱;陷阱流 Fubgun(KN-0034)和 Greek 一律选闪避或闪避/能量护盾。
+  why: 两边都是作者经验,没有数据。Master T 的匕首终局计划也是闪避/能量护盾。按实际手感选,写门槛前先问用户。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/siahz-s-perma-eclipse-shadow-league-starter
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.poe-vault.com/poe2/shadow/infiltrator/concussive-trap-leveling-build
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  applies_to:
+  - gear_targets
+- id: KN-0070
+  claim: 匕首刺客第一章宝石(GuyThatDies、SiahZ 一致):Shroud + Conceal;Jagged Edge(精魂);Viper Strike
+    + Escalating Poison + Concentrated Area;Ethereal Knives + Brutality I + Retreat
+    I;Blade of Night + Lightning Attunement + Innervate;Pestilent Volley + Rapid Attacks
+    I;SiahZ 多一个 Shadow Assault + Crescendo I 打 BOSS。来源顺序:海滩 Shroud → Renly 毒蛇打击 →
+    Clearfell 废弃箱子 虚空匕首 → Rust King 夜刃 → Leitis 暗影突袭;第二章 Zarka 给暗影抽取。
+  why: 两份 Mobalytics 攻略第一章分页(2026-12-12)和 SiahZ 的分区路线。陷阱流的对应条目是 KN-0043。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-daggers-league-starter
+    date: '2026-12-12'
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/siahz-s-perma-eclipse-shadow-league-starter
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Shroud
+  - Viper Strike
+  - Ethereal Knives
+  - Blade of Night
+  - Pestilent Volley
+  - Shadow Assault
+  - Shadow Extraction
+  - Jagged Edge
+  applies_to:
+  - qa
+- id: KN-0071
+  claim: SiahZ 早期进图配置:Shroud + Conceal + Second Wind I;Blade of Night + Lightning
+    Attunement + Innervate + Blazing Critical;Shadow Assault + Crescendo II + Concentrated
+    Area + Rapid Attacks II;Ethereal Knives + Retreat II + Brutality II + Stoicism
+    II;Shadow Extraction + Vampirism;Grim Bargain(60 精魂)、Duplicity、Eclipse。辅助宝石属性需求合计
+    力 10 / 敏 35 / 智 15;天赋主树 123 点、两套武器各 20 点。
+  why: SiahZ Mobalytics 攻略 Early Endgame 分页(2026-12-12)。属性需求可对照陷阱流 KN-0058。Eclipse
+    开服前被削(KN-0078),这套的强度要等实测。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/siahz-s-perma-eclipse-shadow-league-starter
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Grim Bargain
+  - Duplicity
+  - Eclipse
+  - Blade of Night
+  - Shadow Assault
+  applies_to:
+  - gear_targets
+  - qa
+- id: KN-0072
+  claim: 刺客升华顺序没有共识:GuyThatDies Prospero's Blade → Reaper's Touch + Soul Collector
+    → Elusive Shade;SiahZ 先点 Prospero's Blade(第三方摘要);Lazy Exile First Blood → Dark
+    Fortune → Reaper's Touch;Pohx First Blood(Bloodstalker)、Dark Fortune、Prospero's
+    Blade;Lolcohol Lethal Venom → Prospero's Blade。poe.ninja 刺客页:Prospero's Blade
+    56%、First Blood 33%、Reaper's Touch 20%、Lethal Venom 9%、Into the Shadows 7%、Dark
+    Fortune 6%。
+  why: GuyThatDies 原文;SiahZ、Lazy Exile、Pohx、Lolcohol 来自视频的一句话摘要和第三方摘要,SiahZ 的 Mobalytics
+    页面没有升华章节。poe.ninja 2026-12-12 18:00 北京时间前读,多数人还没点满。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-daggers-league-starter
+    date: '2026-12-12'
+  - type: url
+    ref: https://poebuilds.app/builds/eclipse-assassin/
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe.ninja/poe2/builds
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  applies_to:
+  - qa
+- id: KN-0073
+  claim: 刺客升华节点数据:Reaper's Touch 对稀有和传奇敌人伤害总增 15%(按击杀的稀有/传奇威力叠层);Lethal Venom 中毒伤害快
+    30%,非坏死中毒失效后有 50% 几率重新施加为坏死中毒、持续 16 秒且不可增幅;Dark Fortune 每秒回 3 点 Darkness;Prospero's
+    Blade 解锁灵魂契约,传奇 BOSS 掉普洛斯彼罗硬币,最多装 2 枚。Mobalytics 评价坏死中毒要约 20 秒才叠起来,BOSS 死得快时吃亏。
+  why: poe2db 刺客页(繁中、简中两页一致)。有攻略写 Reaper's Touch 只对传奇,另有来源写 Lethal Venom 20% 几率 /
+    20 秒,较旧,以数据为准。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://poe2db.tw/tw/Assassin
+    date: '2026-12-12'
+  - type: url
+    ref: https://mobalytics.gg/poe-2/tier-list
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  applies_to:
+  - qa
+- id: KN-0074
+  claim: 潜伏者升华节点数据:Expert Planning 有冷却的非瞬发技能冷却次数 +1、冷却回复速度提高 30%;Stolen Sight 被你致盲的敌人暴击率降低
+    30%,身边有被致盲的敌人时你获得偷取视觉;Perfect Crime 给 Scapegoat,受到的击中伤害有 20% 先由最近的幽影承受;Cadigan's
+    Masterwork 每进一个区域随机给符文词缀(1/2/3 条的几率 52%/35%/13%)。首点有三种说法:Expert Planning(Fubgun,poe.ninja
+    上 83% 的潜伏者点了)、The Lord's Labyrinth(Palsteron、Greek)、Stolen Sight(Peuget2 匕首潜伏者)。
+  why: poe2db 潜伏者页和技能页;poe.ninja 潜伏者页(The Lord's Labyrinth 52%)。Greek 的攻略把冷却那个点误写成
+    Perfect Crime。Cadigan's Masterwork 的几率来自开服前存档(2026-12-09)。陷阱流升华见 KN-0054。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://poe2db.tw/us/Infiltrator
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe2db.tw/us/Cadigans_Masterwork
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe.ninja/poe2/builds
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Scapegoat
+  applies_to:
+  - qa
+- id: KN-0075
+  claim: 飞镖陷阱(Dart Traps,The Lord's Labyrinth 给的技能)数据:你的危险(陷阱)触发时触发,攻击伤害 40–116%(随等级),冷却
+    0.30 秒、可用 6 次,额外 4 发投射物,命中中毒并致残。官方公布时写的是 18 级 120%、0.40 秒、5 次,数据站更新。Mobalytics
+    预计下个补丁会削它。
+  why: poe2db Dart_Traps 页(存档 2026-12-12 03:27 UTC);公布时的数值来自 Mobalytics 梯度榜和第三方转述。它被削会影响陷阱潜伏者强度和陷阱武器需求。配合见
+    KN-0055。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://poe2db.tw/us/Dart_Traps
+    date: '2026-12-12'
+  - type: url
+    ref: https://mobalytics.gg/poe-2/tier-list
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Dart Traps
+  applies_to:
+  - qa
+- id: KN-0076
+  claim: 伏击(Ambush)会花光全部 Darkness,每花 1 点这一击伤害总增 2%,默认 Darkness 上限 30;Grim Bargain(60
+    精魂)让你近期暴击过时每秒回 3 点 Darkness;Phantom Kris / Spectral Kris 加 Darkness 上限。
+  why: poe2db 机制页原文"Ambushing Attacks expend all of your Darkness to deal 2% more
+    damage per Darkness expended";Peuget2 写每点 3%,以数据为准。这是匕首伏击流的伤害来源,也是 Kris 底子值得关注的原因(KN-0066)。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://poe2db.tw/us/Darkness
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe2db.tw/us/Grim_Bargain
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Grim Bargain
+  - Phantom Kris
+  - Spectral Kris
+  applies_to:
+  - qa
+- id: KN-0077
+  claim: 陷阱武器是双手武器,装了不能拿副手(所以"主手匕首、副手陷阱"的写法是错的);高等级陷阱底子的隐性词缀:Spike Trap(33 级)穿刺次数
+    +1;Lead Trap(48)/ Heavy Trap(77)重新布置时间 4 秒;Clockwork Trap(57)/ Mechanised Trap(79)投掷陷阱的技能冷却次数
+    +1;Refined Trap(61)/ Masterwork Trap(78)陷阱上限 +1;没有传奇陷阱武器。
+  why: poe2db 陷阱页原文"Traps are Two-Handed ranged weapons"和底子表(存档 2026-12-12 02:36 UTC)。冷却次数
+    +1 正对陷阱流最大的短板(冷却不够用,Expert Planning 也是为此,KN-0074),陷阱上限 +1 加 BOSS 爆发;做陷阱武器模板时这两类底子要单独看,不能只按面板
+    DPS。哪个更值钱没有价格数据。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://poe2db.tw/Traps
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe2db.tw/us/Traps
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Spike Trap
+  - Lead Trap
+  - Heavy Trap
+  - Clockwork Trap
+  - Mechanised Trap
+  - Refined Trap
+  - Masterwork Trap
+  applies_to:
+  - templates
+  - gear_targets
+- id: KN-0078
+  claim: Eclipse 在开服前被削过,削的是能维持多久:SiahZ(2026-12-12 评论回复)说还能维持约 5–6 秒,Eclipse 品质有 40%
+    几率保留 Glory;Lazy Exile 视频标题说削完反而增强了刺客,Master T 视频标题说削完照样能玩 Eclipse 幽影。官方补丁说明里没有这条,具体数值没核到。
+  why: SiahZ Mobalytics 页评论区作者回复;两位作者的视频只看到标题(poebuilds.cc);exilesbase 补丁说明镜像(2026-12-11
+    18:00 UTC 存档)查过没有 Eclipse 改动。依赖 Eclipse 的打法(KN-0071)要等实测。待核:poe2db Eclipse 宝石页或视频里的数值。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/siahz-s-perma-eclipse-shadow-league-starter
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.poebuilds.cc/poe2/melee
+    date: '2026-12-12'
+  - type: url
+    ref: https://exilesbase.com/poe2/patch-notes/1.0.0
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Eclipse
+  - Grim Bargain
+  applies_to:
+  - qa
+- id: KN-0079
+  claim: 1.0 穿刺和中毒:穿刺上限 20 层;从中毒目标抽取穿刺会爆炸,造成不可增幅的物理伤害并施加 Festering Wounds(每层让目标身上的中毒效果
+    +2%,持续 4 秒,最多 20 层);中毒基础持续 4 秒;新增坏死中毒,不占中毒数量上限;毒云只给目标上一层坏死中毒。
+  why: 1.0.0 补丁说明(exilesbase 镜像;穿刺那条 2026-12-10 改写过)。虚空匕首两次正好叠满 20 层(Lazy Exile 攻略);陷阱流预埋
+    12 层再冻结(KN-0046)在上限内。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://exilesbase.com/poe2/patch-notes/1.0.0
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Ethereal Knives
+  - Viper Strike
+  applies_to:
+  - qa
+- id: KN-0080
+  claim: 1.0 其他影响暗影的改动:天赋树拿掉了几乎所有暴击率来源,拿掉了流血、中毒来源,拿掉了破甲、致盲、眩晕、穿刺来源;曝露改为 -30% 元素抗性;危险(陷阱)只有在布置完成后才会被触发,持续时间也只在布置完成后计时;Brutality
+    I/II 改为把 25%/30% 伤害作为额外物理伤害、元素伤害总降 50%。
+  why: 1.0.0 补丁说明(exilesbase 镜像)和 poe2db Brutality 版本历史。天赋树没了暴击率,匕首自带约 15% 基础暴击就更重要,这是
+    Peuget2 选匕首潜伏者的理由之一。Brutality 会减元素伤害,推断不该和 Lightning Attunement 配在同一个技能上;两份匕首攻略也只把
+    Brutality 配给虚空匕首。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://exilesbase.com/poe2/patch-notes/1.0.0
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe2db.tw/Brutality_I
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Brutality I
+  - Brutality II
+  - Frost Bomb
+  applies_to:
+  - qa
+- id: KN-0081
+  claim: 1.0 移除了间章(Interludes),内容挪到别处;部分攻略还列着间章奖励(如 Greek 攻略的 Qimah 奖励),那部分是旧内容。
+  why: 补丁说明原文"The Interludes were removed, and their content was moved elsewhere in
+    the game";Mobalytics 部分攻略的任务奖励表也还有间章栏。按旧表找间章奖励会白跑。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://exilesbase.com/poe2/patch-notes/1.0.0
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.poe-vault.com/poe2/shadow/infiltrator/concussive-trap-leveling-build
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  applies_to:
+  - qa
+- id: KN-0082
+  claim: 匕首刺客开荒容易在第二章中段掉队(武器和戒指运气差时),GuyThatDies 页面评论说第四章换一把约 10 崇高石的匕首后恢复。
+  why: GuyThatDies 攻略评论区前 12 条里多条这么说;是玩家反馈,没有数据。作者写明攻略是用 1.0 前的录像理论构筑的。开荒预算要给匕首留钱(KN-0067)。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-daggers-league-starter
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Exalted Orb
+  applies_to:
+  - gear_targets
+- id: KN-0083
+  claim: '匕首流商店/市集正则:GuyThatDies 练级 `"!(uiv)" "dagger|mov|[egdl] da.* to a"`(匕首、移速、附加伤害);SiahZ
+    终局 `"ts: S|\d+% i.+mov|\d [cfl].+da|^\+.*ee skills$|o sp|ck spe"`。按英文客户端写,繁中客户端要换成中文词。'
+  why: 两份 Mobalytics 攻略原文。"繁中要换词"同 KN-0041 的推法,没在游戏里试。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-daggers-league-starter
+    date: '2026-12-12'
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/siahz-s-perma-eclipse-shadow-league-starter
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  applies_to:
+  - qa
+- id: KN-0084
+  claim: Peuget2 的夜刃潜伏者(匕首走潜伏者):升华 Stolen Sight → Perfect Crime → Cadigan's Forge
+    / Masterwork;早期进图 Blade of Night + Innervate + Lightning Attunement + Rapid Attacks
+    I、Shroud + Conceal、Ethereal Knives + Brutality I + Retreat I + Deliberation、Herald
+    of Thunder + Concentrated Area + Elemental Armament I、Shadow Assault + Innervate
+    + Lightning Attunement + Deliberation、Shadow Extraction,早期进图加 Eclipse;精魂 90;辅助属性
+    力 10 / 敏 40 / 智 5;蓝耗用 Conservative Casting 解决。作者写明没实测、前期脆、可能贵。
+  why: Peuget2 Mobalytics 攻略(2026-12-12,Creator 标签、非 Verified)。天赋里写的 Dissimulation、Deceptive
+    Coin 在 1.0 数据里查不到,天赋部分可能是旧的。poe.ninja 上潜伏者只有约 1% 用夜刃当主技能。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/pueget2-shadow-league-starter
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe.ninja/poe2/builds
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Blade of Night
+  - Herald of Thunder
+  - Eclipse
+  applies_to:
+  - qa
+- id: KN-0085
+  claim: 开服当天论坛反馈的暗影手感问题:Shroud 朝鼠标方向冲刺,常冲进怪堆打断潜行,WASD 操作别扭;带常驻伤害(Ravenous Swarm、Jagged
+    Edge)时潜行约 90% 会被打断,伏击打不出来(bug 报告,GGG 未确认);也有人嫌每个技能都要配一堆别的技能才有用。
+  why: 官方论坛开服后约 1–6 小时的帖子(存档 2026-12-11 20:33 至 2026-12-12 01:31 UTC)。Jagged Edge
+    在两份匕首攻略里都是第一章精魂(KN-0070),要留意这个 bug。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://www.pathofexile.com/forum/view-thread/4023987
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.pathofexile.com/forum/view-thread/4024380
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.pathofexile.com/forum/view-thread/4024421
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Shroud
+  - Jagged Edge
+  applies_to:
+  - qa
+- id: KN-0086
+  claim: 暗影相关的 1.0 新传奇:Nightwalker(Frayed Shoes,5 级,10% 移速、伏击伤害提高 20–30%、潜行时再加 10%
+    移速、给 Shadowstep);Belmund's Bane(Winged Dagger,61 级,物理伤害提高 200–300%、暴击 +5–7%、命中穿刺
+    5 次);Sorrowshroud(Ascetic Garb 胸甲,51 级,幽影持续时间无限);Fidelio(Shaded Mask 头,54 级);匕首还有
+    Seske's Spoon、Viper's Pledge。没有传奇陷阱武器。
+  why: poe2db 联赛传奇页(2026-12-12 读)和补丁说明的新传奇名单。没有价格数据;SiahZ 把 Nightwalker 列为值得留意的传奇,GuyThatDies
+    把它和 Seske's Spoon 列为可选练级传奇。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://poe2db.tw/Conquerors_of_Wraeclast_uniques
+    date: '2026-12-12'
+  - type: url
+    ref: https://exilesbase.com/poe2/patch-notes/1.0.0
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Nightwalker
+  - Belmund's Bane
+  - Sorrowshroud
+  - Fidelio
+  - Seske's Spoon
+  - Viper's Pledge
+  applies_to:
+  - qa
+- id: KN-0087
+  claim: 暗影刺客 1.0 开荒首选陷阱潜伏者(Fubgun 路线);想玩匕首选双匕刺客(GuyThatDies 练级 + SiahZ 进图);匕首潜伏者(Peuget2)不作首发。
+  why: 陷阱潜伏者评级最高(KN-0062)、玩的人最多(KN-0061)、攻略最全(KN-0026..0059),升华的冷却节点直接补陷阱短板(KN-0074);匕首刺客机动好但评级
+    B、要两把好匕首(KN-0065)、第二章容易掉队(KN-0082)、Eclipse 被削(KN-0078)。这是整理攻略和统计后的判断,不是实测;用户 1.0
+    角色还没建。陷阱和匕首前期技能相同,Fubgun 和踩蘑菇作者都计划进图后转匕首,先走陷阱不锁死以后转匕首。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/tier-list
+    date: '2026-12-12'
+  - type: url
+    ref: https://metaroad.gg/poe2/meta/poe2-1-0-league-starter-tier-list
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe.ninja/poe2/builds
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  applies_to:
+  - qa
+  question: 暗影刺客 1.0 开荒走哪条路线?
+  candidates:
+  - option: 陷阱潜伏者(Fubgun)
+    verdict: 首选
+    reason: 五家榜单 S、人数最多、攻略最全;代价是连招多、第一章冷却紧、装备可能被炒贵、飞镖陷阱可能被削
+  - option: 双匕刺客(GuyThatDies + SiahZ)
+    verdict: 备选
+    reason: 想玩匕首时选;评级 B,要两把好匕首,第二章中段容易掉队,Eclipse 开服前被削
+  - option: 匕首潜伏者(Peuget2)
+    verdict: 不作首发
+    reason: 升华更强但潜伏者里只约 1% 用夜刃,作者没实测、前期脆

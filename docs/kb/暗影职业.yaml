@@ -2,6 +2,7 @@
 # 来源:Mobalytics 的 GuyThatDies、SiahZ、Peuget2 攻略和梯度榜,poe.ninja,poe2db,补丁说明镜像(exilesbase),官方论坛,poe-vault,中文社区。攻略和统计是“传说”,我自己的整理和取舍是“推算”。
 # 陷阱潜伏者的 Fubgun 攻略已在 暗影陷阱.yaml(KN-0026..0059),这里只引用不重复。完整中文笔记在频道文件 2026-12-12-暗影刺客职业调研.md。
 # KN-0088..0100 是只针对刺客升华(双匕)的补充:poe.ninja 分布、三位作者开服当天的角色、主技能数据、分阶段宝石和装备门槛、升华顺序、价格。
+# KN-0101..0106 是刺客各流派伤害对比:中毒公式、伤害模型(research/assassin_dmg_model.py,推算)、增伤层、poe.ninja 不算匕首技能伤害。
 # 没读到的:YouTube 视频内容、Maxroll、Fubgun 终局装备、稀有装备价格(官方交易站拒绝访问)、天赋树具体路线。规则见 docs/kb/README.md。
 entries:
 - id: KN-0060
@@ -812,9 +813,9 @@ entries:
     5、Simple Dagger 10、Skinning Knife 16 级),戒指和手套带攻击附加物理伤害,鞋移速 ≥10%;第 3–4 章换 Engraved
     Knife(27)/ Obsidian Dagger(33)/ Phantom Kris(49),每把物理伤害提高 ≥50%(约 T7)加附加物理伤害,副手攻速不明显慢于主手;进图前后(约
     54–65 级)换 Parrying Dagger(54)/ Charged Dirk(58)/ Phantom Kris,每把物理伤害提高 ≥75%(约
-    T6)加附加物理,或单把面板 DPS ≥160,戒指 攻击附加物理或闪电 + 生命 ≥50 + 抗性,手套 攻击附加物理 + 攻速或生命,鞋 移速 ≥20%,头、胸、腰带
-    生命 ≥60 + 抗性,目标把火冰电抗打满;属性要敏捷约 100、智力约 86。要买的东西按阶段:第 2–4 章买匕首(16、28、33 级时换,Peuget2
-    也建议在这三个等级的武器上花钱),进图前买两把 54–60 级匕首,进图后补抗性和生命。
+    T6)加附加物理,或单把面板 DPS ≥160,戒指 攻击附加物理(毒路线别把附加闪电当同等词条:闪电只加命中、不进中毒,见 KN-0102)+ 生命 ≥50
+    + 抗性,手套 攻击附加物理 + 攻速或生命,鞋 移速 ≥20%,头、胸、腰带 生命 ≥60 + 抗性,目标把火冰电抗打满;属性要敏捷约 100、智力约 86。要买的东西按阶段:第
+    2–4 章买匕首(16、28、33 级时换,Peuget2 也建议在这三个等级的武器上花钱),进图前买两把 54–60 级匕首,进图后补抗性和生命。
   why: 依据 KN-0063、KN-0064(词缀优先级)、KN-0093(作者 65–69 级装备档位,单把 162–226 DPS)、KN-0065(双持平均攻速)、poe2db
     匕首底子等级和宝石属性表(KN-0097)。具体数值是我倒推的,没有价格数据(KN-0099),市场松紧可能要调。词条编号:物理伤害提高 % explicit.stat_1509134228,武器附加物理伤害
     explicit.stat_1940865751,攻击附加物理 explicit.stat_3032590688,攻击附加闪电 explicit.stat_1754445556,武器攻速
@@ -1038,12 +1039,12 @@ entries:
   - pricing
 - id: KN-0100
   claim: 如果玩刺客(双匕),1.0 开荒主线选毒:毒蛇打击 + 毒蛇之咬 + 虚空匕首(GuyThatDies 本人角色的打法);备选夜刃 + 暗影突袭
-    + Eclipse(Lazy Exile、SiahZ)。
+    + Eclipse(Lazy Exile、SiahZ)。两条路打 BOSS 都带暗影突袭(伤害模型见 KN-0103、KN-0104)。
   why: 毒的理由:70 级以上 14 个刺客里毒蛇打击 71%、毒蛇之咬 57%、Herald of Plague 64%,夜刃 29%、Eclipse 7%(KN-0088);攻略作者里走毒的
     GuyThatDies 本人 69 级留在毒,没为 Eclipse 洗点(KN-0089);毒不靠暴击攒 Darkness,1.0 天赋树拿掉了暴击率来源(KN-0080);不受
     Eclipse 削弱影响(KN-0078)。夜刃的理由:全等级玩的人略多(39% 对 37%)、清图快、分章节攻略更全(KN-0095)。毒的风险:坏死中毒要约
     20 秒才叠起来(KN-0092),前期打 BOSS 慢;14 个是小样本;GuyThatDies 攻略文字只读到 1–5 级。共同风险:双持每把伤害降 30–35%,两把匕首都要好(KN-0065);第二章中段容易掉队(KN-0082);Shroud
-    手感问题(KN-0085)。这是整理统计和作者角色后的判断,不是实测。
+    手感问题(KN-0085)。这是整理统计和作者角色后的判断,不是实测。伤害模型(KN-0103)里毒蛇打击 + 毒蛇之咬单体只有暗影突袭的约一半到持平,毒没有伤害上的优势;毒仍作主线靠的是高等级玩家的选择和模型算不到的清图,这一点变弱了,上手后按清图手感再定。
   confidence: 推算
   evidence:
   - type: url
@@ -1077,7 +1078,221 @@ entries:
   candidates:
   - option: 毒:毒蛇打击 + 毒蛇之咬
     verdict: 首选
-    reason: 高等级角色多数走这条、作者本人在用、不靠暴击、不受 Eclipse 削弱;代价是坏死中毒叠得慢,前期打 BOSS 慢
+    reason: 高等级角色多数走这条、作者本人在用、不靠暴击、不受 Eclipse 削弱;代价是坏死中毒叠得慢,单体不如暗影突袭(KN-0103),打 BOSS
+      换暗影突袭
   - option: 夜刃 + 暗影突袭 + Eclipse
     verdict: 备选
     reason: 全等级最多、清图快、攻略最全;Eclipse 开服前被削,要管理 Darkness 和 Glory,按键多
+- id: KN-0101
+  claim: 1.0 中毒:每秒造成混沌伤害 = 造成它的那次命中的物理 + 混沌伤害(减伤前)× 20%,默认持续 4 秒,之后不再吃任何伤害加成;闪电、火、冰伤害不进中毒。坏死中毒和普通中毒一样掉血,但不占同时中毒层数上限,也不能被扩散。默认层数上限
+    poe2db 没写,EA 时期论坛玩家说默认只有 1 层、超出时只算最强的。加层数的有:双持毒蛇打击 +1、Escalating Poison +1(持续时间总降
+    20%)、Snakebite / Quatl's Molt / Idol of Thruldana 各 +1、Overwhelming Toxicity 翻倍。
+  why: poe2db Poison 页(存档 2026-12-12 02:53 UTC)和 poe2db Poison 引用页。默认上限只来自 EA 时期的论坛玩家帖,没有官方回复,待核:1.0
+    默认上限和超出时的规则。中毒按命中算,所以命中吃到的增伤、暴击、额外物理(Brutality)都进中毒,只加命中的元素伤害对毒路线价值低(KN-0102)。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://poe2db.tw/us/Poison
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe2db.tw/Poison
+    date: '2026-12-12'
+  - type: url
+    ref: https://pathofexile.com/forum/view-thread/3625863
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Viper Strike
+  - Escalating Poison
+  - Snakebite
+  - Quatl's Molt
+  - Overwhelming Toxicity
+  applies_to:
+  - gear_targets
+  - qa
+- id: KN-0102
+  claim: 毒路线(毒蛇打击 + 毒蛇之咬)装备上附加物理远比附加闪电值钱:按伤害模型,进图后命中只占毒路线单体伤害约 35%,附加闪电只加这一部分;技能挂
+    Brutality II 时元素伤害还总降 50%,同样数值的闪电只值物理的约 1/6 到 1/3。所以毒路线的匕首、戒指、手套找物理伤害提高和攻击附加物理,不把附加闪电当同等词条。夜刃
+    / 暗影突袭不挂 Brutality 时闪电和物理接近,挂了也减半。
+  why: 中毒公式见 KN-0101;命中占比来自 research/assassin_dmg_model.py 进图档(挑最好 4 个辅助时 35%,作者式辅助
+    38%)。这条修正 KN-0094 里"戒指攻击附加物理或闪电"对毒路线的写法,那是照 SiahZ 的夜刃 / Eclipse 路线抄的。没算护甲:BOSS
+    护甲减物理命中、不减中毒和闪电,护甲高的 BOSS 上差距会小一点。
+  confidence: 推算
+  evidence:
+  - &id001
+    type: script
+    ref: research/assassin_dmg_model.py
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe2db.tw/us/Poison
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe2db.tw/us/Brutality_II
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Viper Strike
+  - Viper's Bite
+  - Brutality II
+  applies_to:
+  - gear_targets
+- id: KN-0103
+  claim: 刺客各主技能单体伤害(伤害模型:同样两把匕首,进图、宝石 16 级、攻速提高 30%、各 4 个辅助):暗影突袭最高;毒蛇打击 + 毒蛇之咬轮换约为它的一半(Shade
+    活 3 个、其他 Shade 重复冲刺按全额算时),重复冲刺若按回响降半约为 3/5 到 3/4,BOSS 打死 Shade 只剩 1 个时两者持平;夜刃普通攻击和虚空匕首(不算穿刺)只有暗影突袭的约
+    1/5 到 1/4,不是单体技能。Eclipse 开着时暗影突袭约是毒的 3 倍。差距在技能不在流派:暗影突袭第二章就有,哪条路都能带,所以不存在"某流派缺一层增伤、追不上"的硬伤;毒路线打
+    BOSS 也该带暗影突袭。
+  why: research/assassin_dmg_model.py(poe2db 逐级数值和辅助数值;假设写在频道文件 assassin_dmg_model_假设.md)。合计(H/秒,H
+    = 一把匕首一次命中):暗影突袭 42.9(挑辅助后 48.8),回响降半 31.5,只活 1 个 Shade 20.2;毒蛇打击 + 毒蛇之咬 19.3(挑辅助后
+    25.8),毒蛇打击单用 9.1;虚空匕首 11.5;夜刃普通 7.9;Eclipse 开着 暗影突袭 116 / 夜刃伏击 44 / 毒 38。结论最依赖两条没核实的机制:暗影突袭其他
+    Shade 重复冲刺是否全额、BOSS 战里 Shade 能活几个。没算:减伤、Ancestral Call、Concentrated Area、穿刺、毒蛇之咬的蛇、Plague
+    Bearer;Eclipse 能开多久不知道;清图没法用这个模型比。和统计的张力:70 级以上 14 个刺客多数走毒,暗影突袭作主技能只占 21%(全部等级
+    22%,KN-0088),可能因为 Shade 在 BOSS 战里活不住、三连击要站桩,或模型漏了东西;poe.ninja 不算匕首技能的伤害(KN-0105),没法用真实角色核对。待核:用户上手后在同一个
+    BOSS 上比暗影突袭和毒的击杀时间。
+  confidence: 推算
+  evidence:
+  - *id001
+  - type: url
+    ref: https://poe2db.tw/us/Shadow_Assault
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe2db.tw/us/Viper_Strike
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe2db.tw/us/Vipers_Bite
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe2db.tw/us/Blade_of_Night
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe2db.tw/us/Ethereal_Knives
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe2db.tw/us/Poison
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe2db.tw/us/Shade
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Shadow Assault
+  - Viper Strike
+  - Viper's Bite
+  - Blade of Night
+  - Ethereal Knives
+  - Eclipse
+  - Crescendo II
+  - Deadly Poison II
+  - Swift Affliction II
+  - Brutality II
+  - Heavy Swing
+  applies_to:
+  - qa
+  question: 刺客各流派单体伤害有没有硬伤差距?
+  candidates:
+  - option: 暗影突袭(哪条路都能带)
+    verdict: 打 BOSS 首选
+    reason: 模型里最高;Shade 死光时也和毒持平,带上不吃亏
+  - option: 毒蛇打击 + 毒蛇之咬
+    verdict: 次之
+    reason: 约为暗影突袭的一半到持平;不靠 Shade、混沌伤害不吃护甲
+  - option: 夜刃普通攻击 / 虚空匕首
+    verdict: 不作单体
+    reason: 只有暗影突袭的 1/5 到 1/4,是清图和叠穿刺用的
+- id: KN-0104
+  claim: 开荒阶段(宝石 8 级、每个技能 2 个辅助、还没有毒蛇之咬和 Eclipse)毒蛇打击单用的单体伤害只有暗影突袭的约 1/4 到 1/2(看 Shade
+    活几个),和夜刃普通攻击差不多;所以 31 级拿到毒蛇之咬前,毒路线打 BOSS 也靠暗影突袭(14 级起可用,第二章 Leitis 给,KN-0095)。
+  why: research/assassin_dmg_model.py 开荒档:毒蛇打击(Deadly Poison I + Swift Affliction
+    I)3.1,夜刃 2.5,暗影突袭(Brutality I + Rapid Attacks I)6.1–11.8,虚空匕首 5.2(H/秒)。Crescendo
+    I 数值没读到,所以暗影突袭开荒档没算它。和 KN-0100 记的"前期打 BOSS 慢"一致。
+  confidence: 推算
+  evidence:
+  - *id001
+  - type: url
+    ref: https://poe2db.tw/us/Viper_Strike
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe2db.tw/us/Shadow_Assault
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Viper Strike
+  - Shadow Assault
+  - Blade of Night
+  - Deadly Poison I
+  - Swift Affliction I
+  applies_to:
+  - qa
+- id: KN-0105
+  claim: poe.ninja 的 PoE2 角色列表有 DPS 列,但以 1.0 新匕首技能(毒蛇打击、夜刃、暗影突袭、虚空匕首、Eclipse 等)为主技能的刺客一律显示"-",角色页也没有伤害数字;只有用别的武器技能的角色有数。所以现在没法用
+    poe.ninja 的伤害数字比较匕首流派。角色页有 Path of Building 导入码,可以先收集参考角色,等 PoB2 有 1.0 数据后再模拟。
+  why: 2026-12-12 20:0x 北京时间看了刺客列表(6,656 个)和 SnivyDaggers(76 级,夜刃 + 暗影突袭 + 虚空匕首 +
+    Eclipse,角色页没有 DPS)。刺客里不少高等级角色用的不是匕首技能(如 84 级 Storm Wave 53k、81 级 Flame Breath
+    60k)。我推断是 poe.ninja 的计算器还不支持这些新技能,它更新后要重看。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Assassin
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Pielord007-7956/SnivyDaggers
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Viper Strike
+  - Blade of Night
+  - Shadow Assault
+  - Ethereal Knives
+  - Eclipse
+  applies_to:
+  - qa
+- id: KN-0106
+  claim: 1.0 双匕刺客各流派还能吃到的增伤层:都能吃 武器物理、宝石等级、伤害提高、攻速、Brutality 额外物理、Darkness 伏击和 Eclipse、Reaper's
+    Touch;天赋树拿掉暴击率后暴击只剩匕首自带约 15%,对命中和中毒一样。毒路线独有:中毒强度(Deadly Poison 总增 75–100%、Swift
+    Affliction 30%、升华小点 12%)、层数(双持 +1、Escalating Poison +1、几件传奇 +1)、坏死中毒绕过上限(毒蛇之咬、Lethal
+    Venom),但闪电火冰不进中毒。命中路线独有:Shade(暗影突袭的冲刺次数随 Shade 数增加,"+1 Shade 上限""Shade 伤害提高"词条)、Eclipse
+    里 Shade 回响、附加闪电和 Lightning Attunement。虚空匕首的穿刺:1.0 上限降到 20 层,天赋树穿刺来源被拿掉,会上穿刺的命中不能引爆穿刺,要别的技能来引爆。没有哪条路缺一层让它追不上,差距来自暗影突袭的
+    Shade 冲刺(KN-0103)。
+  why: KN-0080(天赋树改动)、KN-0101(中毒公式)、poe2db Shade / Darkness / Impale / Assassin 页和辅助宝石页。是把读到的规则按流派归类,不是实测。
+  confidence: 推算
+  evidence:
+  - type: url
+    ref: https://poe2db.tw/us/Shade
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe2db.tw/us/Darkness
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe2db.tw/us/Impale
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe2db.tw/us/Assassin
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe2db.tw/us/Deadly_Poison_II
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe2db.tw/us/Escalating_Poison
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Deadly Poison II
+  - Swift Affliction II
+  - Escalating Poison
+  - Shadow Assault
+  - Ethereal Knives
+  - Brutality II
+  - Eclipse
+  applies_to:
+  - qa

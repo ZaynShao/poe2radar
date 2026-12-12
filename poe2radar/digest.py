@@ -57,7 +57,7 @@ def render_digest(date: str, latest: Dict, anchor: Dict, listings: Optional[Dict
             f"偏差 {'-' if dev is None else f'{dev:.0%}'}){warn}", ""]
     if anchor.get("ex_per_chaos"):
         out += [f"1 Chaos = {anchor['ex_per_chaos']:.3g} Exalted(来源 {anchor.get('chaos_source')})", ""]
-    else:
+    elif "chaos" not in values:
         out += ["缺 C 汇率:本轮价格只用 D / E。", ""]
 
     out += ["## 值得卖", "", "只列已通过市场闸(连续 2 轮可信度 A/B)的模板。", "",

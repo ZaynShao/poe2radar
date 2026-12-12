@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 from typing import Dict, List, Optional
 
-from poe2radar.anchor import DIV, EX, _recent_cx, anchor_for
+from poe2radar.anchor import CH, DIV, EX, _recent_cx, anchor_for
 from poe2radar.cxarchive import slug
 from poe2radar.units import _trunc, fmt_value, unit_values
 
@@ -61,7 +61,12 @@ def item_values(hour_docs: List[Dict], div_ex: float, min_volume: int = 3) -> Di
 def build_label_rows(values: Dict[str, Dict], div_ex: float, unit_div: Optional[Dict[str, float]] = None) -> List[Dict]:
     rows = []
     for path, v in sorted(values.items()):
-        price = _trunc(div_ex, 0) + "E" if path == DIV else fmt_value(v["div"], unit_div or unit_values(div_ex))   # Divine 本身标成多少 Ex
+        if path == DIV:
+            price = _trunc(div_ex, 0) + "E"                       # Divine 本身标成多少 Ex
+        elif path == CH:
+            price = fmt_value(v["div"], unit_values(div_ex))      # Chaos 本身不用 C 标,免得在 1C / 1.7E 间跳
+        else:
+            price = fmt_value(v["div"], unit_div or unit_values(div_ex))
         rows.append({"metadata_path": path, "price": price,
                      "price_div": f"{v['div']:.6g}", "volume": int(v["volume"])})
     return rows
@@ -114,12 +119,9 @@ def main(argv=None) -> int:
     a = ap.parse_args(argv)
     league = a.league
     if league == "auto":
-        dirs = sorted((p for p in Path("data/cx").iterdir() if p.is_dir()), key=lambda p: p.name) \
-            if Path("data/cx").exists() else []
-        if not dirs:
-            print("data/cx 里还没有赛季联赛的成交存档,先不生成名字标价清单")
-            return 0
-        league_slug = max(dirs, key=lambda p: max((f.stat().st_mtime for f in p.rglob("*.json.gz")), default=0)).name
+        from poe2radar.sample import pick_trade_league
+        league = pick_trade_league(json.loads(Path("data/ref/leagues.json").read_text(encoding="utf-8")))
+        league_slug = slug(league)
     else:
         league_slug = slug(league)
     docs = _recent_cx(Path("data/cx"), league_slug, a.hours)

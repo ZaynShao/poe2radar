@@ -72,7 +72,7 @@ def appraise_lines(text: str, data: Data, hotkey: str):
     ctx = data.get()
     res = ap.appraise_text(text, ctx)
     latest = ctx["latest"] or {}
-    lines = ap.format_tip(res, ctx["zh"], latest.get("div_ex"))
+    lines = ap.format_tip(res, ctx["zh"], latest.get("div_ex"), values=latest.get("unit_div"))
     lines.append(f"[{latest.get('league', '?')} · 价格 {latest.get('updated', '-')}]")
     return lines, res.get("evidence_url"), res["verdict"]
 

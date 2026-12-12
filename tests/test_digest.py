@@ -158,3 +158,11 @@ def test_trend_section_alerts_on_15_percent_drop():
 def test_trend_section_without_data():
     md = trend_section({})
     assert "| E(崇高石) | 数据不足 | 数据不足 |" in md and "⚠️" not in md
+
+
+def test_digest_missing_chaos_line_follows_values():
+    md = render_digest("2026-12-11", LATEST, ANCHOR, listings=None, stats=STATS)
+    assert "缺 C 汇率" in md
+    latest = dict(LATEST, unit_div={"divine": 1.0, "exalted": 1 / 200, "chaos": 1 / 20})
+    md = render_digest("2026-12-11", latest, ANCHOR, listings=None, stats=STATS)
+    assert "缺 C 汇率" not in md

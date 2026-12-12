@@ -80,3 +80,32 @@ def test_star_gear_rows():
 def test_fmt_price_uses_chaos_when_rate_known():
     assert fmt_price(0.2, 200, ex_per_chaos=10) == "4C"      # C = 0.05 D,比 E 值钱
     assert fmt_price(0.2, 200) == "40E"                       # 没有 C 汇率照旧
+
+
+def test_chaos_orb_own_label_stays_in_exalted():
+    from poe2radar.anchor import CH
+    assert CH == CHAOS
+    unit_div = {"divine": 1.0, "exalted": 1 / 200, "chaos": 1 / 20}
+    rows = build_label_rows(item_values(HOURS, div_ex=200, min_volume=3), 200, unit_div)
+    by = {r["metadata_path"]: r for r in rows}
+    assert by[CHAOS]["price"].endswith("E")
+
+
+def test_main_auto_league_uses_leagues_json_not_mtime(tmp_path, monkeypatch):
+    import os
+    from poe2radar import labels
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / "data/ref").mkdir(parents=True)
+    (tmp_path / "data/ref/leagues.json").write_text(
+        json.dumps({"result": [{"id": "Conquerors of Wraeclast", "realm": "poe2"}]}), encoding="utf-8")
+    (tmp_path / "data/prices/conquerorsofwraeclast").mkdir(parents=True)
+    (tmp_path / "data/prices/conquerorsofwraeclast/latest.json").write_text(json.dumps({"rates": {"exalted": 30}}))
+    for lg, t in (("conquerorsofwraeclast", 1000), ("earlyaccess", 2000)):
+        p = tmp_path / "data/cx" / lg / "2026-12-12" / "01.json.gz"
+        p.parent.mkdir(parents=True)
+        doc = {"league": lg, "markets": [market(EX, DIV, 3000, 100), market(OMEN, DIV, 5, 10)]}
+        p.write_bytes(gzip.compress(json.dumps(doc).encode(), mtime=0))
+        os.utime(p, (t, t))
+    assert labels.main(["--out", "out"]) == 0
+    assert (tmp_path / "out/conquerorsofwraeclast/names.csv").exists()
+    assert not (tmp_path / "out/earlyaccess").exists()

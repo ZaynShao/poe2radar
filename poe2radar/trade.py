@@ -9,6 +9,7 @@ S6 User-Agent 如实标明工具名,不冒充浏览器。
 匿名模式:secret_file=None 时不带任何 Cookie,其余护栏(S3/S4/S5/S6)照旧。NAS 上匿名任务用
 `nas/run.sh --anon` 起一个不挂凭据文件的容器(方案重评对 D9 的修订),物理上拿不到凭据。
 """
+import http.client
 import json
 import os
 import re
@@ -43,6 +44,10 @@ class RateLimitHit(Exception):
 
 class TradeError(Exception):
     pass
+
+
+class NetworkError(Exception):
+    """连不上 / 超时 / TLS 被断开 / 响应读到一半断了:请求没拿到 HTTP 响应。调用方应停下本轮,不重试。"""
 
 
 def check_endpoint(method: str, path: str) -> None:
@@ -99,6 +104,8 @@ def _open_with(opener, method, url, headers, body):
             return resp.status, dict(resp.headers), resp.read()
     except urllib.error.HTTPError as e:
         return e.code, dict(e.headers), e.read()
+    except (urllib.error.URLError, http.client.HTTPException, OSError) as e:
+        raise NetworkError(f"{type(e).__name__}: {e}") from e
 
 
 def _urllib_transport(method, url, headers, body):
@@ -167,7 +174,10 @@ class TradeClient:
         self._wait = wait_seconds(lower)
         if status != 200:
             raise TradeError(f"HTTP {status}: {raw[:200]!r}")
-        return json.loads(raw)
+        try:
+            return json.loads(raw)
+        except ValueError:
+            raise TradeError(f"HTTP 200 但响应不是 JSON: {raw[:200]!r}") from None
 
     def _save_rate(self, retry_after: int = 0):
         if self._rate_file:

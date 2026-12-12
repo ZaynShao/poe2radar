@@ -188,3 +188,33 @@ def test_digest_missing_chaos_line_follows_values():
     latest = dict(LATEST, unit_div={"divine": 1.0, "exalted": 1 / 200, "chaos": 1 / 20})
     md = render_digest("2026-12-11", latest, ANCHOR, listings=None, stats=STATS)
     assert "缺 C 汇率" not in md
+
+
+def test_digest_shows_failed_last_round():
+    lr = {"ts": "2026-12-12T08:05:00Z", "results": 3, "errors": [{"template": "bad", "step": "base", "error": "HTTP 400"}],
+          "stopped": "NetworkError: URLError: EOF occurred in violation of protocol"}
+    md = render_digest("2026-12-12", dict(LATEST, last_round=lr), ANCHOR, listings=None, stats=STATS)
+    sec = md.split("## 本轮抽样")[1].split("## ")[0]
+    assert "⚠️" in sec and "失败" in sec and "NetworkError" in sec and "2026-12-12T08:05:00Z" in sec
+    assert "完成 3 步" in sec and "bad" in sec
+
+
+def test_digest_shows_ok_last_round_and_tolerates_missing():
+    ok = {"ts": "2026-12-12T02:05:00Z", "results": 68, "errors": [], "stopped": None}
+    sec = render_digest("2026-12-12", dict(LATEST, last_round=ok), ANCHOR, None, STATS).split("## 本轮抽样")[1].split("## ")[0]
+    assert "完成 68 步" in sec and "⚠️" not in sec
+    assert "## 本轮抽样" not in render_digest("2026-12-12", LATEST, ANCHOR, None, STATS)
+
+
+def test_placeholder_shows_failed_round_for_new_league(tmp_path, monkeypatch):
+    import json as _json
+    from poe2radar.digest import main
+    from poe2radar.sample import record_failed_round
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / "data" / "ref").mkdir(parents=True)
+    (tmp_path / "data" / "ref" / "leagues.json").write_text(_json.dumps({"result": [{"id": "Standard"}]}))
+    record_failed_round("Standard", tmp_path / "data" / "templates", "准备阶段失败 RuntimeError: 没有 Div:Ex",
+                        ts="2026-12-11T14:05:00Z")
+    assert main(["--date", "2026-12-11"]) == 0
+    md = (tmp_path / "reports" / "digest" / "2026-12-11.md").read_text()
+    assert "还没有抽样数据" in md and "⚠️" in md and "没有 Div:Ex" in md

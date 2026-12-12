@@ -86,7 +86,7 @@ def amount_div(p: Sequence, values: Dict[str, float]) -> float:
 
 
 def _trunc(x: float, nd: int) -> str:
-    v = floor(x * 10 ** nd) / 10 ** nd
+    v = floor(x * 10 ** nd + EPS) / 10 ** nd
     if nd == 0:
         return str(int(v))
     return f"{v:.{nd}f}".rstrip("0").rstrip(".")

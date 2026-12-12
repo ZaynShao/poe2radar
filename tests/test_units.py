@@ -74,3 +74,10 @@ def test_mix_note():
     assert mix_note({"exalted": 8, "divine": 2, "mirror": 5}, "exalted") == "同档 8/10 标 E"
     assert mix_note({"divine": 2}, "exalted") == ""
     assert mix_note(None, "exalted") == ""
+
+
+def test_fmt_value_no_float_floor_error():
+    assert fmt_value(0.011, V) == "2.2E"
+    assert fmt_value(0.013, V) == "2.6E"
+    assert fmt_value(0.145, V) == "29E"
+    assert fmt_value(0.235, V) == "47E"

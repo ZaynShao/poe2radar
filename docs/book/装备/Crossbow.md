@@ -1,6 +1,6 @@
 # Crossbow(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.3;repoe 0.5.5.10;trade2 546ebdeb83e2
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
 
 ## 底子
 
@@ -12,10 +12,13 @@
 | Bombard Crossbow | 轟擊十字弓 | 33 | dexterity 34 intelligence 0 level 33 strength 34 | attack_time 606 critical_strike_chance 500 physical_damage_max 56 physical_damage_min 14 range 120 | Grenade Skills Fire an additional Projectile | Crossbow#1 |
 | Cannonade Crossbow | 砲擊十字弓 | 59 | dexterity 58 intelligence 0 level 59 strength 58 | attack_time 606 critical_strike_chance 500 physical_damage_max 90 physical_damage_min 23 range 120 | Grenade Skills Fire an additional Projectile | Crossbow#1 |
 | Construct Crossbow | 絕命十字弓 | 38 | dexterity 39 intelligence 0 level 38 strength 39 | attack_time 625 critical_strike_chance 500 physical_damage_max 72 physical_damage_min 18 range 120 | — | Crossbow#1 |
+| Cumbrous Crossbow | — | 52 | dexterity 51 intelligence 0 level 52 strength 51 | attack_time 625 critical_strike_chance 500 physical_damage_max 76 physical_damage_min 19 range 120 | +1 to maximum number of Summoned Ballista Totems | Crossbow#1 |
+| Dedalian Crossbow | — | 56 | dexterity 55 intelligence 0 level 56 strength 55 | attack_time 645 critical_strike_chance 700 physical_damage_max 99 physical_damage_min 25 range 120 | — | Crossbow#1 |
 | Desolate Crossbow | 蒼涼十字弓 | 77 | dexterity 89 intelligence 0 level 77 strength 89 | attack_time 625 critical_strike_chance 500 physical_damage_max 132 physical_damage_min 33 range 120 | — | Crossbow#1 |
 | Dyad Crossbow | 雙生十字弓 | 20 | dexterity 22 intelligence 0 level 20 strength 22 | attack_time 625 critical_strike_chance 500 physical_damage_max 37 physical_damage_min 9 range 120 | Loads an additional bolt | Crossbow#1 |
 | Elegant Crossbow | 優雅十字弓 | 78 | dexterity 89 intelligence 0 level 78 strength 89 | attack_time 606 critical_strike_chance 500 physical_damage_max 123 physical_damage_min 31 range 120 | (20-30)% chance to Pierce an Enemy | Crossbow#1 |
 | Engraved Crossbow | 紋刻十字弓 | 72 | dexterity 82 intelligence 0 level 72 strength 82 | attack_time 625 critical_strike_chance 500 physical_damage_max 124 physical_damage_min 31 range 120 | — | Crossbow#1 |
+| Esoteric Crossbow | — | 65 | dexterity 63 intelligence 0 level 65 strength 63 | attack_time 625 critical_strike_chance 500 physical_damage_max 113 physical_damage_min 28 range 120 | — | Crossbow#1 |
 | Flexed Crossbow | 屈曲十字弓 | 77 | dexterity 89 intelligence 0 level 77 strength 89 | attack_time 625 critical_strike_chance 500 physical_damage_max 127 physical_damage_min 32 range 120 | (20-30)% increased Bolt Speed | Crossbow#1 |
 | Gemini Crossbow | 雙子十字弓 | 78 | dexterity 89 intelligence 0 level 78 strength 89 | attack_time 625 critical_strike_chance 500 physical_damage_max 112 physical_damage_min 28 range 120 | Loads an additional bolt | Crossbow#1 |
 | Makeshift Crossbow | 臨時十字弓 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | attack_time 625 critical_strike_chance 500 physical_damage_max 12 physical_damage_min 7 range 120 | — | Crossbow#1 |
@@ -38,7 +41,7 @@
 
 ## 词缀池 Crossbow#1
 
-适用底子:Alloy Crossbow、Blackfire Crossbow、Bleak Crossbow、Bombard Crossbow、Cannonade Crossbow、Construct Crossbow、Desolate Crossbow、Dyad Crossbow、Elegant Crossbow、Engraved Crossbow、Flexed Crossbow、Gemini Crossbow、Makeshift Crossbow、Painted Crossbow、Piercing Crossbow、Robust Crossbow、Runeforged Dyad Crossbow、Runeforged Makeshift Crossbow、Runeforged Tense Crossbow、Runemastered Dyad Crossbow、Runemastered Tense Crossbow、Siege Crossbow、Stout Crossbow、Sturdy Crossbow、Taut Crossbow、Tense Crossbow、Twin Crossbow、Varnished Crossbow
+适用底子:Alloy Crossbow、Blackfire Crossbow、Bleak Crossbow、Bombard Crossbow、Cannonade Crossbow、Construct Crossbow、Cumbrous Crossbow、Dedalian Crossbow、Desolate Crossbow、Dyad Crossbow、Elegant Crossbow、Engraved Crossbow、Esoteric Crossbow、Flexed Crossbow、Gemini Crossbow、Makeshift Crossbow、Painted Crossbow、Piercing Crossbow、Robust Crossbow、Runeforged Dyad Crossbow、Runeforged Makeshift Crossbow、Runeforged Tense Crossbow、Runemastered Dyad Crossbow、Runemastered Tense Crossbow、Siege Crossbow、Stout Crossbow、Sturdy Crossbow、Taut Crossbow、Tense Crossbow、Twin Crossbow、Varnished Crossbow
 
 ### 前缀
 

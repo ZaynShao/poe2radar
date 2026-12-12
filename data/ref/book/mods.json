@@ -10080,6 +10080,101 @@
   "weight": null,
   "zh": "全部法術技能等級#"
  },
+ "GlobalTrapSkillGemLevelWeapon1": {
+  "affix": "suffix",
+  "group": "IncreaseSocketedGemLevel",
+  "level": 2,
+  "name": "of Explosives",
+  "stats": [
+   {
+    "id": "trap_skill_gem_level_+",
+    "max": 1,
+    "min": 1,
+    "trade_text": null
+   }
+  ],
+  "text": "+1 to Level of all Trap Skill Gems",
+  "trade": [],
+  "trade_text": null,
+  "weight": null,
+  "zh": null
+ },
+ "GlobalTrapSkillGemLevelWeapon2": {
+  "affix": "suffix",
+  "group": "IncreaseSocketedGemLevel",
+  "level": 18,
+  "name": "of Shrapnel",
+  "stats": [
+   {
+    "id": "trap_skill_gem_level_+",
+    "max": 2,
+    "min": 2,
+    "trade_text": null
+   }
+  ],
+  "text": "+2 to Level of all Trap Skill Gems",
+  "trade": [],
+  "trade_text": null,
+  "weight": null,
+  "zh": null
+ },
+ "GlobalTrapSkillGemLevelWeapon3": {
+  "affix": "suffix",
+  "group": "IncreaseSocketedGemLevel",
+  "level": 36,
+  "name": "of Sabotage",
+  "stats": [
+   {
+    "id": "trap_skill_gem_level_+",
+    "max": 3,
+    "min": 3,
+    "trade_text": null
+   }
+  ],
+  "text": "+3 to Level of all Trap Skill Gems",
+  "trade": [],
+  "trade_text": null,
+  "weight": null,
+  "zh": null
+ },
+ "GlobalTrapSkillGemLevelWeapon4": {
+  "affix": "suffix",
+  "group": "IncreaseSocketedGemLevel",
+  "level": 55,
+  "name": "of Detonation",
+  "stats": [
+   {
+    "id": "trap_skill_gem_level_+",
+    "max": 4,
+    "min": 4,
+    "trade_text": null
+   }
+  ],
+  "text": "+4 to Level of all Trap Skill Gems",
+  "trade": [],
+  "trade_text": null,
+  "weight": null,
+  "zh": null
+ },
+ "GlobalTrapSkillGemLevelWeapon5": {
+  "affix": "suffix",
+  "group": "IncreaseSocketedGemLevel",
+  "level": 81,
+  "name": "of Pyrotechnics",
+  "stats": [
+   {
+    "id": "trap_skill_gem_level_+",
+    "max": 5,
+    "min": 5,
+    "trade_text": null
+   }
+  ],
+  "text": "+5 to Level of all Trap Skill Gems",
+  "trade": [],
+  "trade_text": null,
+  "weight": null,
+  "zh": null
+ },
  "GrenadeSkillAdditionalCooldownUse1": {
   "affix": "suffix",
   "group": "GrenadeCooldownUse",
@@ -31904,6 +31999,139 @@
   "weight": 1000,
   "zh": "增加#%照亮範圍"
  },
+ "LocalTrapThrowSpeed1": {
+  "affix": "suffix",
+  "group": "TrapAndMineThrowSpeed",
+  "level": 1,
+  "name": "TBD",
+  "stats": [
+   {
+    "id": "trap_throwing_speed_+%",
+    "max": 0,
+    "min": 0,
+    "trade_text": null
+   }
+  ],
+  "text": null,
+  "trade": [],
+  "trade_text": null,
+  "weight": null,
+  "zh": null
+ },
+ "LocalTrapThrowSpeed2": {
+  "affix": "suffix",
+  "group": "TrapAndMineThrowSpeed",
+  "level": 15,
+  "name": "TBD",
+  "stats": [
+   {
+    "id": "trap_throwing_speed_+%",
+    "max": 0,
+    "min": 0,
+    "trade_text": null
+   }
+  ],
+  "text": null,
+  "trade": [],
+  "trade_text": null,
+  "weight": null,
+  "zh": null
+ },
+ "LocalTrapThrowSpeed3": {
+  "affix": "suffix",
+  "group": "TrapAndMineThrowSpeed",
+  "level": 30,
+  "name": "TBD",
+  "stats": [
+   {
+    "id": "trap_throwing_speed_+%",
+    "max": 0,
+    "min": 0,
+    "trade_text": null
+   }
+  ],
+  "text": null,
+  "trade": [],
+  "trade_text": null,
+  "weight": null,
+  "zh": null
+ },
+ "LocalTrapThrowSpeed4": {
+  "affix": "suffix",
+  "group": "TrapAndMineThrowSpeed",
+  "level": 45,
+  "name": "TBD",
+  "stats": [
+   {
+    "id": "trap_throwing_speed_+%",
+    "max": 0,
+    "min": 0,
+    "trade_text": null
+   }
+  ],
+  "text": null,
+  "trade": [],
+  "trade_text": null,
+  "weight": null,
+  "zh": null
+ },
+ "LocalTrapThrowSpeed5": {
+  "affix": "suffix",
+  "group": "TrapAndMineThrowSpeed",
+  "level": 60,
+  "name": "TBD",
+  "stats": [
+   {
+    "id": "trap_throwing_speed_+%",
+    "max": 0,
+    "min": 0,
+    "trade_text": null
+   }
+  ],
+  "text": null,
+  "trade": [],
+  "trade_text": null,
+  "weight": null,
+  "zh": null
+ },
+ "LocalTrapThrowSpeed6": {
+  "affix": "suffix",
+  "group": "TrapAndMineThrowSpeed",
+  "level": 70,
+  "name": "TBD",
+  "stats": [
+   {
+    "id": "trap_throwing_speed_+%",
+    "max": 0,
+    "min": 0,
+    "trade_text": null
+   }
+  ],
+  "text": null,
+  "trade": [],
+  "trade_text": null,
+  "weight": null,
+  "zh": null
+ },
+ "LocalTrapThrowSpeed7": {
+  "affix": "suffix",
+  "group": "TrapAndMineThrowSpeed",
+  "level": 80,
+  "name": "TBD",
+  "stats": [
+   {
+    "id": "trap_throwing_speed_+%",
+    "max": 0,
+    "min": 0,
+    "trade_text": null
+   }
+  ],
+  "text": null,
+  "trade": [],
+  "trade_text": null,
+  "weight": null,
+  "zh": null
+ },
  "ManaGainedFromEnemyDeath1": {
   "affix": "suffix",
   "group": "ManaGainedFromEnemyDeath",
@@ -39315,6 +39543,575 @@
   "trade_text": "# to Stun Threshold",
   "weight": 800,
   "zh": "暈眩門檻#"
+ },
+ "TrapCriticalStrikeChance1": {
+  "affix": "suffix",
+  "group": "CriticalStrikeChanceIncrease",
+  "level": 11,
+  "name": "of Menace",
+  "stats": [
+   {
+    "id": "trap_critical_strike_chance_+%",
+    "max": 19,
+    "min": 10,
+    "trade_text": null
+   }
+  ],
+  "text": "(10-19)% increased Critical Hit Chance with Traps",
+  "trade": [],
+  "trade_text": null,
+  "weight": 1000,
+  "zh": null
+ },
+ "TrapCriticalStrikeChance2": {
+  "affix": "suffix",
+  "group": "CriticalStrikeChanceIncrease",
+  "level": 21,
+  "name": "of Havoc",
+  "stats": [
+   {
+    "id": "trap_critical_strike_chance_+%",
+    "max": 39,
+    "min": 20,
+    "trade_text": null
+   }
+  ],
+  "text": "(20-39)% increased Critical Hit Chance with Traps",
+  "trade": [],
+  "trade_text": null,
+  "weight": 1000,
+  "zh": null
+ },
+ "TrapCriticalStrikeChance3": {
+  "affix": "suffix",
+  "group": "CriticalStrikeChanceIncrease",
+  "level": 28,
+  "name": "of Disaster",
+  "stats": [
+   {
+    "id": "trap_critical_strike_chance_+%",
+    "max": 59,
+    "min": 40,
+    "trade_text": null
+   }
+  ],
+  "text": "(40-59)% increased Critical Hit Chance with Traps",
+  "trade": [],
+  "trade_text": null,
+  "weight": 1000,
+  "zh": null
+ },
+ "TrapCriticalStrikeChance4": {
+  "affix": "suffix",
+  "group": "CriticalStrikeChanceIncrease",
+  "level": 41,
+  "name": "of Calamity",
+  "stats": [
+   {
+    "id": "trap_critical_strike_chance_+%",
+    "max": 79,
+    "min": 60,
+    "trade_text": null
+   }
+  ],
+  "text": "(60-79)% increased Critical Hit Chance with Traps",
+  "trade": [],
+  "trade_text": null,
+  "weight": 500,
+  "zh": null
+ },
+ "TrapCriticalStrikeChance5": {
+  "affix": "suffix",
+  "group": "CriticalStrikeChanceIncrease",
+  "level": 59,
+  "name": "of Ruin",
+  "stats": [
+   {
+    "id": "trap_critical_strike_chance_+%",
+    "max": 99,
+    "min": 80,
+    "trade_text": null
+   }
+  ],
+  "text": "(80-99)% increased Critical Hit Chance with Traps",
+  "trade": [],
+  "trade_text": null,
+  "weight": 250,
+  "zh": null
+ },
+ "TrapCriticalStrikeChance6": {
+  "affix": "suffix",
+  "group": "CriticalStrikeChanceIncrease",
+  "level": 76,
+  "name": "of Unmaking",
+  "stats": [
+   {
+    "id": "trap_critical_strike_chance_+%",
+    "max": 109,
+    "min": 100,
+    "trade_text": null
+   }
+  ],
+  "text": "(100-109)% increased Critical Hit Chance with Traps",
+  "trade": [],
+  "trade_text": null,
+  "weight": 125,
+  "zh": null
+ },
+ "TrapCriticalStrikeMultiplier1": {
+  "affix": "suffix",
+  "group": "CriticalStrikeMultiplier",
+  "level": 8,
+  "name": "of Ire",
+  "stats": [
+   {
+    "id": "trap_critical_strike_multiplier_+",
+    "max": 14,
+    "min": 10,
+    "trade_text": null
+   }
+  ],
+  "text": "+(10-14)% to Critical Damage Bonus with Traps",
+  "trade": [],
+  "trade_text": null,
+  "weight": 1000,
+  "zh": null
+ },
+ "TrapCriticalStrikeMultiplier2": {
+  "affix": "suffix",
+  "group": "CriticalStrikeMultiplier",
+  "level": 21,
+  "name": "of Anger",
+  "stats": [
+   {
+    "id": "trap_critical_strike_multiplier_+",
+    "max": 19,
+    "min": 15,
+    "trade_text": null
+   }
+  ],
+  "text": "+(15-19)% to Critical Damage Bonus with Traps",
+  "trade": [],
+  "trade_text": null,
+  "weight": 1000,
+  "zh": null
+ },
+ "TrapCriticalStrikeMultiplier3": {
+  "affix": "suffix",
+  "group": "CriticalStrikeMultiplier",
+  "level": 30,
+  "name": "of Rage",
+  "stats": [
+   {
+    "id": "trap_critical_strike_multiplier_+",
+    "max": 24,
+    "min": 20,
+    "trade_text": null
+   }
+  ],
+  "text": "+(20-24)% to Critical Damage Bonus with Traps",
+  "trade": [],
+  "trade_text": null,
+  "weight": 1000,
+  "zh": null
+ },
+ "TrapCriticalStrikeMultiplier4": {
+  "affix": "suffix",
+  "group": "CriticalStrikeMultiplier",
+  "level": 44,
+  "name": "of Fury",
+  "stats": [
+   {
+    "id": "trap_critical_strike_multiplier_+",
+    "max": 29,
+    "min": 25,
+    "trade_text": null
+   }
+  ],
+  "text": "+(25-29)% to Critical Damage Bonus with Traps",
+  "trade": [],
+  "trade_text": null,
+  "weight": 500,
+  "zh": null
+ },
+ "TrapCriticalStrikeMultiplier5": {
+  "affix": "suffix",
+  "group": "CriticalStrikeMultiplier",
+  "level": 59,
+  "name": "of Ferocity",
+  "stats": [
+   {
+    "id": "trap_critical_strike_multiplier_+",
+    "max": 34,
+    "min": 30,
+    "trade_text": null
+   }
+  ],
+  "text": "+(30-34)% to Critical Damage Bonus with Traps",
+  "trade": [],
+  "trade_text": null,
+  "weight": 250,
+  "zh": null
+ },
+ "TrapCriticalStrikeMultiplier6": {
+  "affix": "suffix",
+  "group": "CriticalStrikeMultiplier",
+  "level": 73,
+  "name": "of Destruction",
+  "stats": [
+   {
+    "id": "trap_critical_strike_multiplier_+",
+    "max": 39,
+    "min": 35,
+    "trade_text": null
+   }
+  ],
+  "text": "+(35-39)% to Critical Damage Bonus with Traps",
+  "trade": [],
+  "trade_text": null,
+  "weight": 125,
+  "zh": null
+ },
+ "TrapDamageAndManaOnWeapon1": {
+  "affix": "prefix",
+  "group": "TrapDamageAndMana",
+  "level": 2,
+  "name": "Sapper's",
+  "stats": [
+   {
+    "id": "trap_damage_+%",
+    "max": 19,
+    "min": 15,
+    "trade_text": null
+   },
+   {
+    "id": "base_maximum_mana",
+    "max": 20,
+    "min": 17,
+    "trade_text": "# to maximum Mana"
+   }
+  ],
+  "text": "(15-19)% increased Trap Damage\n+(17-20) to maximum Mana",
+  "trade": [
+   "explicit.stat_1050105434"
+  ],
+  "trade_text": "# to maximum Mana",
+  "weight": null,
+  "zh": "#最大魔力"
+ },
+ "TrapDamageAndManaOnWeapon2": {
+  "affix": "prefix",
+  "group": "TrapDamageAndMana",
+  "level": 11,
+  "name": "Saboteur's",
+  "stats": [
+   {
+    "id": "trap_damage_+%",
+    "max": 24,
+    "min": 20,
+    "trade_text": null
+   },
+   {
+    "id": "base_maximum_mana",
+    "max": 24,
+    "min": 21,
+    "trade_text": "# to maximum Mana"
+   }
+  ],
+  "text": "(20-24)% increased Trap Damage\n+(21-24) to maximum Mana",
+  "trade": [
+   "explicit.stat_1050105434"
+  ],
+  "trade_text": "# to maximum Mana",
+  "weight": null,
+  "zh": "#最大魔力"
+ },
+ "TrapDamageAndManaOnWeapon3": {
+  "affix": "prefix",
+  "group": "TrapDamageAndMana",
+  "level": 23,
+  "name": "Tinkerer's",
+  "stats": [
+   {
+    "id": "trap_damage_+%",
+    "max": 29,
+    "min": 25,
+    "trade_text": null
+   },
+   {
+    "id": "base_maximum_mana",
+    "max": 28,
+    "min": 25,
+    "trade_text": "# to maximum Mana"
+   }
+  ],
+  "text": "(25-29)% increased Trap Damage\n+(25-28) to maximum Mana",
+  "trade": [
+   "explicit.stat_1050105434"
+  ],
+  "trade_text": "# to maximum Mana",
+  "weight": null,
+  "zh": "#最大魔力"
+ },
+ "TrapDamageAndManaOnWeapon4": {
+  "affix": "prefix",
+  "group": "TrapDamageAndMana",
+  "level": 35,
+  "name": "Mechanic's",
+  "stats": [
+   {
+    "id": "trap_damage_+%",
+    "max": 34,
+    "min": 30,
+    "trade_text": null
+   },
+   {
+    "id": "base_maximum_mana",
+    "max": 33,
+    "min": 29,
+    "trade_text": "# to maximum Mana"
+   }
+  ],
+  "text": "(30-34)% increased Trap Damage\n+(29-33) to maximum Mana",
+  "trade": [
+   "explicit.stat_1050105434"
+  ],
+  "trade_text": "# to maximum Mana",
+  "weight": null,
+  "zh": "#最大魔力"
+ },
+ "TrapDamageAndManaOnWeapon5": {
+  "affix": "prefix",
+  "group": "TrapDamageAndMana",
+  "level": 48,
+  "name": "Engineer's",
+  "stats": [
+   {
+    "id": "trap_damage_+%",
+    "max": 39,
+    "min": 35,
+    "trade_text": null
+   },
+   {
+    "id": "base_maximum_mana",
+    "max": 37,
+    "min": 34,
+    "trade_text": "# to maximum Mana"
+   }
+  ],
+  "text": "(35-39)% increased Trap Damage\n+(34-37) to maximum Mana",
+  "trade": [
+   "explicit.stat_1050105434"
+  ],
+  "trade_text": "# to maximum Mana",
+  "weight": null,
+  "zh": "#最大魔力"
+ },
+ "TrapDamageAndManaOnWeapon6": {
+  "affix": "prefix",
+  "group": "TrapDamageAndMana",
+  "level": 63,
+  "name": "Inventor's",
+  "stats": [
+   {
+    "id": "trap_damage_+%",
+    "max": 44,
+    "min": 40,
+    "trade_text": null
+   },
+   {
+    "id": "base_maximum_mana",
+    "max": 41,
+    "min": 38,
+    "trade_text": "# to maximum Mana"
+   }
+  ],
+  "text": "(40-44)% increased Trap Damage\n+(38-41) to maximum Mana",
+  "trade": [
+   "explicit.stat_1050105434"
+  ],
+  "trade_text": "# to maximum Mana",
+  "weight": null,
+  "zh": "#最大魔力"
+ },
+ "TrapDamageAndManaOnWeapon7": {
+  "affix": "prefix",
+  "group": "TrapDamageAndMana",
+  "level": 78,
+  "name": "Artificer's",
+  "stats": [
+   {
+    "id": "trap_damage_+%",
+    "max": 49,
+    "min": 45,
+    "trade_text": null
+   },
+   {
+    "id": "base_maximum_mana",
+    "max": 45,
+    "min": 42,
+    "trade_text": "# to maximum Mana"
+   }
+  ],
+  "text": "(45-49)% increased Trap Damage\n+(42-45) to maximum Mana",
+  "trade": [
+   "explicit.stat_1050105434"
+  ],
+  "trade_text": "# to maximum Mana",
+  "weight": null,
+  "zh": "#最大魔力"
+ },
+ "TrapDamageOnWeapon1": {
+  "affix": "prefix",
+  "group": "WeaponCasterDamagePrefix",
+  "level": 2,
+  "name": "Explosive",
+  "stats": [
+   {
+    "id": "trap_damage_+%",
+    "max": 34,
+    "min": 25,
+    "trade_text": null
+   }
+  ],
+  "text": "(25-34)% increased Trap Damage",
+  "trade": [],
+  "trade_text": null,
+  "weight": null,
+  "zh": null
+ },
+ "TrapDamageOnWeapon2": {
+  "affix": "prefix",
+  "group": "WeaponCasterDamagePrefix",
+  "level": 8,
+  "name": "Eviscerating",
+  "stats": [
+   {
+    "id": "trap_damage_+%",
+    "max": 44,
+    "min": 35,
+    "trade_text": null
+   }
+  ],
+  "text": "(35-44)% increased Trap Damage",
+  "trade": [],
+  "trade_text": null,
+  "weight": 1000,
+  "zh": null
+ },
+ "TrapDamageOnWeapon3": {
+  "affix": "prefix",
+  "group": "WeaponCasterDamagePrefix",
+  "level": 16,
+  "name": "Crippling",
+  "stats": [
+   {
+    "id": "trap_damage_+%",
+    "max": 54,
+    "min": 45,
+    "trade_text": null
+   }
+  ],
+  "text": "(45-54)% increased Trap Damage",
+  "trade": [],
+  "trade_text": null,
+  "weight": 1000,
+  "zh": null
+ },
+ "TrapDamageOnWeapon4": {
+  "affix": "prefix",
+  "group": "WeaponCasterDamagePrefix",
+  "level": 33,
+  "name": "Disabling",
+  "stats": [
+   {
+    "id": "trap_damage_+%",
+    "max": 64,
+    "min": 55,
+    "trade_text": null
+   }
+  ],
+  "text": "(55-64)% increased Trap Damage",
+  "trade": [],
+  "trade_text": null,
+  "weight": 600,
+  "zh": null
+ },
+ "TrapDamageOnWeapon5": {
+  "affix": "prefix",
+  "group": "WeaponCasterDamagePrefix",
+  "level": 46,
+  "name": "Decimating",
+  "stats": [
+   {
+    "id": "trap_damage_+%",
+    "max": 74,
+    "min": 65,
+    "trade_text": null
+   }
+  ],
+  "text": "(65-74)% increased Trap Damage",
+  "trade": [],
+  "trade_text": null,
+  "weight": 400,
+  "zh": null
+ },
+ "TrapDamageOnWeapon6": {
+  "affix": "prefix",
+  "group": "WeaponCasterDamagePrefix",
+  "level": 60,
+  "name": "Demolishing",
+  "stats": [
+   {
+    "id": "trap_damage_+%",
+    "max": 89,
+    "min": 75,
+    "trade_text": null
+   }
+  ],
+  "text": "(75-89)% increased Trap Damage",
+  "trade": [],
+  "trade_text": null,
+  "weight": 200,
+  "zh": null
+ },
+ "TrapDamageOnWeapon7": {
+  "affix": "prefix",
+  "group": "WeaponCasterDamagePrefix",
+  "level": 70,
+  "name": "Obliterating",
+  "stats": [
+   {
+    "id": "trap_damage_+%",
+    "max": 104,
+    "min": 90,
+    "trade_text": null
+   }
+  ],
+  "text": "(90-104)% increased Trap Damage",
+  "trade": [],
+  "trade_text": null,
+  "weight": 100,
+  "zh": null
+ },
+ "TrapDamageOnWeapon8": {
+  "affix": "prefix",
+  "group": "WeaponCasterDamagePrefix",
+  "level": 81,
+  "name": "Shattering",
+  "stats": [
+   {
+    "id": "trap_damage_+%",
+    "max": 119,
+    "min": 105,
+    "trade_text": null
+   }
+  ],
+  "text": "(105-119)% increased Trap Damage",
+  "trade": [],
+  "trade_text": null,
+  "weight": null,
+  "zh": null
  },
  "WeaponElementalDamage1": {
   "affix": "prefix",

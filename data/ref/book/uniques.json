@@ -17,6 +17,18 @@
   "category": "jewel",
   "zh": "力抗黑暗"
  },
+ "Agnar": {
+  "base": "Vampiric Longsword",
+  "base_zh": "吸血長劍",
+  "category": "weapon",
+  "zh": null
+ },
+ "Ako's Answer": {
+  "base": "Barrier Quarterstaff",
+  "base_zh": "屏障細杖",
+  "category": "weapon",
+  "zh": null
+ },
  "Alkem Eira": {
   "base": "Blazon Crest Shield",
   "base_zh": "家徽紋章盾",
@@ -24,8 +36,8 @@
   "zh": "神諭"
  },
  "Alpha's Howl": {
-  "base": "Armoured Cap",
-  "base_zh": "裝甲便帽",
+  "base": "Plumed Cap",
+  "base_zh": "羽毛便帽",
   "category": "armour",
   "zh": "極地之嗥"
  },
@@ -64,6 +76,12 @@
   "base_zh": "硬木圓盾",
   "category": "armour",
   "zh": "阿瓦爾之輪"
+ },
+ "Ashcaller": {
+  "base": "Searing Wand",
+  "base_zh": null,
+  "category": "weapon",
+  "zh": null
  },
  "Ashrend": {
   "base": "Pathfinder Coat",
@@ -144,8 +162,8 @@
   "zh": "阿基斯的信標"
  },
  "Beetlebite": {
-  "base": "Velour Shoes",
-  "base_zh": "絲絨輕鞋",
+  "base": "Threaded Shoes",
+  "base_zh": "縫紉輕鞋",
   "category": "armour",
   "zh": "甲蟲噬咬"
  },
@@ -255,7 +273,7 @@
   "base": "Fierce Greathelm",
   "base_zh": "兇猛巨盔",
   "category": "armour",
-  "zh": "血償"
+  "zh": "血之代價"
  },
  "Blood of the Warrior": {
   "base": "Gargantuan Life Flask",
@@ -280,6 +298,12 @@
   "base_zh": "短劍",
   "category": "weapon",
   "zh": "藍舌"
+ },
+ "Bonemeld": {
+  "base": "Gold Amulet",
+  "base_zh": "帝金護身符",
+  "category": "accessory",
+  "zh": null
  },
  "Bones of Ullr": {
   "base": "Lattice Sandals",
@@ -365,6 +389,12 @@
   "category": "armour",
   "zh": "卡迪羅的詭計"
  },
+ "Caged Mammoth": {
+  "base": "Titan Mitts",
+  "base_zh": "泰坦長手套",
+  "category": "armour",
+  "zh": null
+ },
  "Calgyra's Arc": {
   "base": "Ornate Buckler",
   "base_zh": "華麗輕盾",
@@ -444,8 +474,8 @@
   "zh": "腥紅外衣"
  },
  "Collapsing Horizon": {
-  "base": "Wyrm Quarterstaff",
-  "base_zh": "蠕蟲細杖",
+  "base": "Aeonic Quarterstaff",
+  "base_zh": "亙古細杖",
   "category": "weapon",
   "zh": "崩塌的地平線"
  },
@@ -545,6 +575,12 @@
   "category": "weapon",
   "zh": "德瓦塔之風"
  },
+ "Daresso's Defiance": {
+  "base": "Gladiator Armour",
+  "base_zh": null,
+  "category": "armour",
+  "zh": null
+ },
  "Darkness Enthroned": {
   "base": "Fine Belt",
   "base_zh": "精良腰帶",
@@ -568,6 +604,12 @@
   "base_zh": "綠寶石戒指",
   "category": "accessory",
   "zh": "亡者呼喚"
+ },
+ "Death's Hand": {
+  "base": "Clasped Sceptre",
+  "base_zh": null,
+  "category": "weapon",
+  "zh": null
  },
  "Death's Harp": {
   "base": "Dualstring Bow",
@@ -677,11 +719,23 @@
   "category": "armour",
   "zh": "驚懼之拳"
  },
+ "Dreadroar": {
+  "base": "Bloodstone Amulet",
+  "base_zh": "血石項鍊",
+  "category": "accessory",
+  "zh": null
+ },
  "Dream Fragments": {
   "base": "Sapphire Ring",
   "base_zh": "藍玉戒指",
   "category": "accessory",
   "zh": "夢語之痕"
+ },
+ "Dreamer's Benediction": {
+  "base": "Spiral Wraps",
+  "base_zh": "盤繞裹手",
+  "category": "armour",
+  "zh": null
  },
  "Drillneck": {
   "base": "Penetrating Quiver",
@@ -719,6 +773,12 @@
   "category": "weapon",
   "zh": "地縛者"
  },
+ "Edge of Confluence": {
+  "base": "Arced Blade",
+  "base_zh": "弧形彎刀",
+  "category": "weapon",
+  "zh": null
+ },
  "Edyrn's Tusks": {
   "base": "Iron Cuirass",
   "base_zh": "鍛鐵胸甲",
@@ -736,6 +796,12 @@
   "base_zh": "獵者之兜",
   "category": "armour",
   "zh": "愛勒弗"
+ },
+ "Elysium": {
+  "base": "Sickle Sword",
+  "base_zh": "鐮劍",
+  "category": "weapon",
+  "zh": null
  },
  "Empire's Grasp": {
   "base": "Titan Mitts",
@@ -760,6 +826,12 @@
   "base_zh": "警惕之盔",
   "category": "armour",
   "zh": "埃里安的鵝卵石"
+ },
+ "Ervig's Cane": {
+  "base": "Druidic Staff",
+  "base_zh": null,
+  "category": "weapon",
+  "zh": null
  },
  "Eshtera's Path": {
   "base": "Ring",
@@ -820,6 +892,12 @@
   "base_zh": "新月圓盾",
   "category": "armour",
   "zh": "羽毛堡壘"
+ },
+ "Fellflight": {
+  "base": "Stellar Amulet",
+  "base_zh": "恆星項鍊",
+  "category": "accessory",
+  "zh": null
  },
  "Fireflower": {
   "base": "Solar Amulet",
@@ -965,6 +1043,12 @@
   "category": "jewel",
   "zh": "巨光譜"
  },
+ "Grasp of Undeath": {
+  "base": "Galvanic Wand",
+  "base_zh": "電能法杖",
+  "category": "weapon",
+  "zh": null
+ },
  "Gravebind": {
   "base": "Rope Cuffs",
   "base_zh": "繩索腕帶",
@@ -976,6 +1060,12 @@
   "base_zh": "瓦爾胸甲",
   "category": "armour",
   "zh": "貪婪之擁"
+ },
+ "Greentusk": {
+  "base": "Sanctuary Sword",
+  "base_zh": "聖域之劍",
+  "category": "weapon",
+  "zh": null
  },
  "Greymake": {
   "base": "Brimmed Helm",
@@ -1019,6 +1109,12 @@
   "category": "weapon",
   "zh": "引導之掌：靈"
  },
+ "Hand of Weeping Black": {
+  "base": "Rattling Sceptre",
+  "base_zh": "雜響權杖",
+  "category": "weapon",
+  "zh": null
+ },
  "Hand of Wisdom and Action": {
   "base": "Spiral Wraps",
   "base_zh": "盤繞裹手",
@@ -1061,6 +1157,12 @@
   "category": "jewel",
   "zh": "英雄悲劇"
  },
+ "Hiltless": {
+  "base": "Arced Blade",
+  "base_zh": "弧形彎刀",
+  "category": "weapon",
+  "zh": null
+ },
  "Hinekora's Sight": {
   "base": "Stellar Amulet",
   "base_zh": "恆星項鍊",
@@ -1069,7 +1171,7 @@
  },
  "Hoghunt": {
   "base": "Felled Greatclub",
-  "base_zh": "墮落巨棍棒",
+  "base_zh": "伐倒巨棍棒",
   "category": "weapon",
   "zh": "獵豬"
  },
@@ -1092,8 +1194,8 @@
   "zh": "雷姆諾的奪命樂具"
  },
  "Hyrri's Ire": {
-  "base": "Armoured Vest",
-  "base_zh": "裝甲背心",
+  "base": "Adorned Coat",
+  "base_zh": "飾裝大衣",
   "category": "armour",
   "zh": "西里的戰衣"
  },
@@ -1170,8 +1272,8 @@
   "zh": "鐵縛者"
  },
  "Irongrasp": {
-  "base": "Vagabond Armour",
-  "base_zh": "流浪者護甲",
+  "base": "Knight Armour",
+  "base_zh": "騎士護甲",
   "category": "armour",
   "zh": "鐵握"
  },
@@ -1215,11 +1317,11 @@
   "base": "Spiritbone Crown",
   "base_zh": "魂骨之冠",
   "category": "armour",
-  "zh": "電弧守護者"
+  "zh": "弧之守護者"
  },
  "Killjoy": {
-  "base": "Linen Wraps",
-  "base_zh": "麻布裹手",
+  "base": "Buckled Wraps",
+  "base_zh": "帶扣裹手",
   "category": "armour",
   "zh": "掃興之人"
  },
@@ -1380,8 +1482,8 @@
   "zh": "服役功績"
  },
  "Midnight Braid": {
-  "base": "Rawhide Belt",
-  "base_zh": "生皮腰帶",
+  "base": "Linen Belt",
+  "base_zh": "麻布腰帶",
   "category": "accessory",
   "zh": "午夜護鏈"
  },
@@ -1469,11 +1571,23 @@
   "category": "armour",
   "zh": "夜墜"
  },
+ "Nighthowl": {
+  "base": "Lunar Amulet",
+  "base_zh": "月神項鍊",
+  "category": "accessory",
+  "zh": null
+ },
  "Nightscale": {
   "base": "Pauascale Gloves",
   "base_zh": "海靈鱗手套",
   "category": "armour",
   "zh": "夜鱗"
+ },
+ "Nightwalker": {
+  "base": "Frayed Shoes",
+  "base_zh": "磨損輕鞋",
+  "category": "armour",
+  "zh": null
  },
  "Nocturne": {
   "base": "Wooden Buckler",
@@ -1703,6 +1817,12 @@
   "category": "armour",
   "zh": null
  },
+ "Riptide": {
+  "base": "Seaglass Spear",
+  "base_zh": "海玻璃長矛",
+  "category": "weapon",
+  "zh": null
+ },
  "Rise of the Phoenix": {
   "base": "Omen Crest Shield",
   "base_zh": "預兆紋章盾",
@@ -1805,6 +1925,12 @@
   "category": "armour",
   "zh": "禁語"
  },
+ "Screamcatcher": {
+  "base": "Roaring Staff",
+  "base_zh": "咆哮長杖",
+  "category": "weapon",
+  "zh": null
+ },
  "Sculpted Suffering": {
   "base": "Warpick",
   "base_zh": "戰鎬",
@@ -1841,6 +1967,12 @@
   "category": "armour",
   "zh": "巨蛇教誨"
  },
+ "Seske's Spoon": {
+  "base": "Crone Knife",
+  "base_zh": "巫婆小刀",
+  "category": "weapon",
+  "zh": null
+ },
  "Shackles of the Wretched": {
   "base": "Aged Cuffs",
   "base_zh": "陳舊腕帶",
@@ -1859,11 +1991,23 @@
   "category": "accessory",
   "zh": "薛朗的背包"
  },
+ "Shiversting": {
+  "base": "Bastard Sword",
+  "base_zh": "半手劍",
+  "category": "weapon",
+  "zh": null
+ },
  "Shyaba": {
   "base": "Temple Maul",
   "base_zh": "神殿重錘",
   "category": "weapon",
   "zh": "沙阿巴"
+ },
+ "Siegebreaker": {
+  "base": "Ornate Belt",
+  "base_zh": "華麗腰帶",
+  "category": "accessory",
+  "zh": null
  },
  "Sierran Inheritance": {
   "base": "Marabout Garb",
@@ -1872,8 +2016,8 @@
   "zh": "錫耶拉的遺產"
  },
  "Silks of Veneration": {
-  "base": "Enlightened Robe",
-  "base_zh": "啟蒙長袍",
+  "base": "Arcane Raiment",
+  "base_zh": "奧術之衣",
   "category": "armour",
   "zh": "敬重絲綢"
  },
@@ -1925,11 +2069,23 @@
   "category": "accessory",
   "zh": "蛇巢"
  },
+ "Solerai's Radiance": {
+  "base": "Plate Belt",
+  "base_zh": "板甲腰帶",
+  "category": "accessory",
+  "zh": null
+ },
  "Solus Ipse": {
   "base": "Grand Visage",
   "base_zh": "宏偉面紗",
   "category": "armour",
   "zh": "唯我論"
+ },
+ "Sorrowshroud": {
+  "base": "Ascetic Garb",
+  "base_zh": "苦行者裝束",
+  "category": "armour",
+  "zh": null
  },
  "Soul Mantle": {
   "base": "Sacrificial Mantle",
@@ -1972,6 +2128,12 @@
   "base_zh": "紅寶石",
   "category": "jewel",
   "zh": "人格分裂"
+ },
+ "Stalwart Ode": {
+  "base": "Laminate Buckler",
+  "base_zh": "層壓輕盾",
+  "category": "armour",
+  "zh": null
  },
  "Starkonja's Head": {
   "base": "Leatherbound Hood",
@@ -2195,6 +2357,12 @@
   "category": "armour",
   "zh": "殞落之形"
  },
+ "The Flame of Hope": {
+  "base": "Tribal Bow",
+  "base_zh": "部落弓",
+  "category": "weapon",
+  "zh": null
+ },
  "The Flesh Poppet": {
   "base": "Vicious Talisman",
   "base_zh": "惡毒魔符",
@@ -2218,6 +2386,12 @@
   "base_zh": "粗製之面",
   "category": "armour",
   "zh": "聖潔面具"
+ },
+ "The Honoured Dead": {
+  "base": "Closed Helm",
+  "base_zh": "緊閉之盔",
+  "category": "armour",
+  "zh": null
  },
  "The Infinite Pursuit": {
   "base": "Bronze Greaves",
@@ -2400,8 +2574,8 @@
   "zh": "轟天雷"
  },
  "Thunderstep": {
-  "base": "Steeltoe Boots",
-  "base_zh": "鐵趾長靴",
+  "base": "Studded Boots",
+  "base_zh": "鉚釘長靴",
   "category": "armour",
   "zh": "雷霆步伐"
  },
@@ -2416,6 +2590,12 @@
   "base_zh": "馬拉克斯胸甲",
   "category": "armour",
   "zh": "泰坦腐化重騎兵"
+ },
+ "Torchoak Step": {
+  "base": "Reefsteel Greaves",
+  "base_zh": "礁鋼脛甲",
+  "category": "armour",
+  "zh": null
  },
  "Trampletoe": {
   "base": "Trimmed Greaves",
@@ -2460,8 +2640,8 @@
   "zh": "烏特雷的聖杯"
  },
  "Umbilicus Immortalis": {
-  "base": "Linen Belt",
-  "base_zh": "麻布腰帶",
+  "base": "Rawhide Belt",
+  "base_zh": "生皮腰帶",
   "category": "accessory",
   "zh": "不朽繫命"
  },
@@ -2525,9 +2705,15 @@
   "category": "accessory",
   "zh": "警戒之視"
  },
+ "Viper's Pledge": {
+  "base": "Bloodletting Dagger",
+  "base_zh": "出血匕首",
+  "category": "weapon",
+  "zh": null
+ },
  "Vis Mortis": {
-  "base": "Plated Raiment",
-  "base_zh": "鎧甲之衣",
+  "base": "Scholar's Raiment",
+  "base_zh": "學士法衣",
   "category": "armour",
   "zh": "兀鳴"
  },
@@ -2685,6 +2871,6 @@
   "base": "Scalper's Jacket",
   "base_zh": "投機者外衣",
   "category": "armour",
-  "zh": "澤菲披肩"
+  "zh": "澤佛伊披肩"
  }
 }

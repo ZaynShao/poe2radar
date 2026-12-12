@@ -1,6 +1,6 @@
 # Bow(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.3;repoe 0.5.5.10;trade2 546ebdeb83e2
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
 
 ## 底子
 
@@ -12,9 +12,11 @@
 | Composite Bow | 合成弓 | 22 | dexterity 41 intelligence 0 level 22 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 31 physical_damage_min 19 range 120 | — | Bow#1 |
 | Crude Bow | 粗製弓 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 9 physical_damage_min 6 range 120 | — | Bow#1 |
 | Cultist Bow | 教徒之弓 | 33 | dexterity 60 intelligence 0 level 33 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 36 physical_damage_min 22 range 120 | — | Bow#1 |
+| Double Limb Bow | — | 56 | dexterity 99 intelligence 0 level 56 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 63 physical_damage_min 42 range 120 | — | Bow#1 |
 | Dualstring Bow | 雙弦弓 | 28 | dexterity 52 intelligence 0 level 28 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 35 physical_damage_min 19 range 120 | +50% Surpassing chance to fire an additional Arrow | Bow#1 |
 | Fanatic Bow | 盲信之弓 | 79 | dexterity 163 intelligence 0 level 79 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 79 physical_damage_min 47 range 120 | — | Bow#1 |
 | Gemini Bow | 雙子之弓 | 78 | dexterity 163 intelligence 0 level 78 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 72 physical_damage_min 39 range 120 | +50% Surpassing chance to fire an additional Arrow | Bow#1 |
+| Greatbow | — | 52 | dexterity 92 intelligence 0 level 52 strength 92 | attack_time 870 critical_strike_chance 650 physical_damage_max 82 physical_damage_min 40 range 120 | — | Bow#1 |
 | Guardian Bow | 防衛者之弓 | 77 | dexterity 163 intelligence 0 level 77 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 88 physical_damage_min 53 range 120 | (25-35)% chance to Chain an additional time | Bow#1 |
 | Heartwood Shortbow | 赤木之弓 | 67 | dexterity 134 intelligence 0 level 67 strength 0 | attack_time 800 critical_strike_chance 500 physical_damage_max 76 physical_damage_min 41 range 120 | — | Bow#1 |
 | Heavy Bow | 重弓 | 65 | dexterity 114 intelligence 0 level 65 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 75 physical_damage_min 45 range 120 | — | Bow#1 |
@@ -41,7 +43,7 @@
 
 ## 词缀池 Bow#1
 
-适用底子:Adherent Bow、Artillery Bow、Cavalry Bow、Composite Bow、Crude Bow、Cultist Bow、Dualstring Bow、Fanatic Bow、Gemini Bow、Guardian Bow、Heartwood Shortbow、Heavy Bow、Ironwood Shortbow、Militant Bow、Obliterator Bow、Protector Bow、Recurve Bow、Rider Bow、Runeforged Composite Bow、Runeforged Crude Bow、Runeforged Dualstring Bow、Runeforged Recurve Bow、Runeforged Shortbow、Runeforged Warden Bow、Runeforged Zealot Bow、Shortbow、Snakewood Shortbow、Tribal Bow、Twin Bow、Warden Bow、Warmonger Bow、Zealot Bow
+适用底子:Adherent Bow、Artillery Bow、Cavalry Bow、Composite Bow、Crude Bow、Cultist Bow、Double Limb Bow、Dualstring Bow、Fanatic Bow、Gemini Bow、Greatbow、Guardian Bow、Heartwood Shortbow、Heavy Bow、Ironwood Shortbow、Militant Bow、Obliterator Bow、Protector Bow、Recurve Bow、Rider Bow、Runeforged Composite Bow、Runeforged Crude Bow、Runeforged Dualstring Bow、Runeforged Recurve Bow、Runeforged Shortbow、Runeforged Warden Bow、Runeforged Zealot Bow、Shortbow、Snakewood Shortbow、Tribal Bow、Twin Bow、Warden Bow、Warmonger Bow、Zealot Bow
 
 ### 前缀
 

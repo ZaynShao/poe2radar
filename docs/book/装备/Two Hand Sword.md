@@ -1,28 +1,17 @@
 # Two Hand Sword(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.3;repoe 0.5.5.10;trade2 546ebdeb83e2
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
 
 ## 底子
 
 | 底子 | 繁中 | 掉落等级 | 需求 | 基础属性 | 固有词条 | 词缀池 |
 |---|---|---|---|---|---|---|
-| Ancient Greatblade | 遠古巨刃 | 49 | dexterity 49 intelligence 0 level 49 strength 49 | attack_time 800 critical_strike_chance 500 physical_damage_max 103 physical_damage_min 55 range 16 | — | Two Hand Sword#1 |
-| Arced Longsword | 弧形長劍 | 28 | dexterity 29 intelligence 0 level 28 strength 29 | attack_time 741 critical_strike_chance 500 physical_damage_max 58 physical_damage_min 31 range 16 | — | Two Hand Sword#1 |
-| Blessed Claymore | 祝福大劍 | 11 | dexterity 14 intelligence 0 level 11 strength 14 | attack_time 769 critical_strike_chance 500 physical_damage_max 32 physical_damage_min 19 range 16 | — | Two Hand Sword#1 |
-| Broad Greatsword | 闊刃巨劍 | 16 | dexterity 19 intelligence 0 level 16 strength 19 | attack_time 800 critical_strike_chance 500 physical_damage_max 42 physical_damage_min 25 range 16 | — | Two Hand Sword#1 |
 | Corroded Longsword | 腐蝕長劍 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | attack_time 769 critical_strike_chance 500 physical_damage_max 16 physical_damage_min 9 range 16 | — | Two Hand Sword#1 |
-| Flanged Greatblade | 凸緣巨刃 | 52 | dexterity 51 intelligence 0 level 52 strength 51 | attack_time 769 critical_strike_chance 500 physical_damage_max 106 physical_damage_min 51 range 16 | — | Two Hand Sword#1 |
-| Iron Greatsword | 鍛鐵巨劍 | 6 | dexterity 9 intelligence 0 level 6 strength 9 | attack_time 741 critical_strike_chance 500 physical_damage_max 23 physical_damage_min 13 range 16 | — | Two Hand Sword#1 |
-| Keen Greatsword | 鋒利巨劍 | 45 | dexterity 45 intelligence 0 level 45 strength 45 | attack_time 769 critical_strike_chance 500 physical_damage_max 94 physical_damage_min 45 range 16 | — | Two Hand Sword#1 |
-| Obsidian Greatsword | 黑曜石巨劍 | 36 | dexterity 37 intelligence 0 level 36 strength 37 | attack_time 800 critical_strike_chance 500 physical_damage_max 73 physical_damage_min 49 range 16 | — | Two Hand Sword#1 |
-| Regalia Longsword | 王權長劍 | 54 | dexterity 53 intelligence 0 level 54 strength 53 | attack_time 741 critical_strike_chance 500 physical_damage_max 92 physical_damage_min 61 range 16 | — | Two Hand Sword#1 |
-| Rippled Greatsword | 波紋巨劍 | 22 | dexterity 24 intelligence 0 level 22 strength 24 | attack_time 769 critical_strike_chance 500 physical_damage_max 52 physical_damage_min 28 range 16 | — | Two Hand Sword#1 |
-| Stone Greatsword | 岩石巨劍 | 33 | dexterity 34 intelligence 0 level 33 strength 34 | attack_time 769 critical_strike_chance 500 physical_damage_max 67 physical_damage_min 40 range 16 | — | Two Hand Sword#1 |
-| Ultra Greatsword | 終極巨劍 | 65 | dexterity 63 intelligence 0 level 65 strength 63 | attack_time 769 critical_strike_chance 500 physical_damage_max 119 physical_damage_min 72 range 16 | — | Two Hand Sword#1 |
+| Regalia Longsword | — | 54 | dexterity 53 intelligence 0 level 54 strength 53 | attack_time 741 critical_strike_chance 500 physical_damage_max 92 physical_damage_min 61 range 16 | — | Two Hand Sword#1 |
 
 ## 词缀池 Two Hand Sword#1
 
-适用底子:Ancient Greatblade、Arced Longsword、Blessed Claymore、Broad Greatsword、Corroded Longsword、Flanged Greatblade、Iron Greatsword、Keen Greatsword、Obsidian Greatsword、Regalia Longsword、Rippled Greatsword、Stone Greatsword、Ultra Greatsword
+适用底子:Corroded Longsword、Regalia Longsword
 
 ### 前缀
 

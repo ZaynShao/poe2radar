@@ -1,13 +1,16 @@
 # 传奇装备:weapon
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.3;repoe 0.5.5.10;trade2 546ebdeb83e2
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
 
 注意:本期没有传奇词条文字的数据源(见数据说明卡),这里只有名字和底子。
 
 | 名称 | 繁中 | 底子 | 底子繁中 |
 |---|---|---|---|
 | Adonia's Ego | 艾多尼亞的自負 | Siphoning Wand | 虹吸法杖 |
+| Agnar | — | Vampiric Longsword | 吸血長劍 |
+| Ako's Answer | — | Barrier Quarterstaff | 屏障細杖 |
 | Amor Mandragora | 阿莫爾．曼德拉戈拉 | Changeling Talisman | 變形魔符 |
+| Ashcaller | — | Searing Wand | — |
 | Atziri's Contempt | 阿茲里的輕視 | Pronged Spear | 尖叉長矛 |
 | Atziri's Rule | 阿茲里的統御 | Reflecting Staff | 映像長杖 |
 | Bluetongue | 藍舌 | Shortsword | 短劍 |
@@ -16,25 +19,33 @@
 | Brynhand's Mark | 布林漢的印記 | Wooden Club | 木製棍棒 |
 | Chainsting | 鏈鎖之刺 | Hunting Spear | 狩獵長矛 |
 | Chober Chaber | 忠誠之錘 | Leaden Greathammer | 麻木巨錘 |
-| Collapsing Horizon | 崩塌的地平線 | Wyrm Quarterstaff | 蠕蟲細杖 |
+| Collapsing Horizon | 崩塌的地平線 | Aeonic Quarterstaff | 亙古細杖 |
 | Cursecarver | 咒刻者 | Acrid Wand | 刺鼻法杖 |
 | Daevata's Wind | 德瓦塔之風 | War Spear | 戰爭長矛 |
+| Death's Hand | — | Clasped Sceptre | — |
 | Death's Harp | 冥使之琴 | Dualstring Bow | 雙弦弓 |
 | Doomfletch | 滅世 | Composite Bow | 合成弓 |
 | Double Vision | 雙重視界 | Dyad Crossbow | 雙生十字弓 |
 | Duality | 二元性 | Warding Quarterstaff | 庇護細杖 |
 | Dusk Vigil | 暗暮守夜 | Ashen Staff | 灰燼長杖 |
 | Earthbound | 地縛者 | Voltaic Staff | 電流長杖 |
+| Edge of Confluence | — | Arced Blade | 弧形彎刀 |
+| Elysium | — | Sickle Sword | 鐮劍 |
 | Enezun's Charge | 艾尼尊的衝鋒 | Volatile Wand | 失衡法杖 |
+| Ervig's Cane | — | Druidic Staff | — |
 | Fairgraves' Curse | 費爾的詛咒 | Artillery Bow | 砲火弓 |
 | Font of Power | 力量水晶塔 | Omen Sceptre | 徵兆權杖 |
 | Frostbreath | 霜息 | Slim Mace | 纖細之錘 |
 | Fury of the King | 帝王之怒 | Ashbark Talisman | 燼木魔符 |
+| Grasp of Undeath | — | Galvanic Wand | 電能法杖 |
+| Greentusk | — | Sanctuary Sword | 聖域之劍 |
 | Guiding Palm | 引導之掌 | Shrine Sceptre | 神殿權杖 |
 | Guiding Palm of the Eye | 引導之掌：眼 | Shrine Sceptre | 神殿權杖 |
 | Guiding Palm of the Heart | 引導之掌：心 | Shrine Sceptre | 神殿權杖 |
 | Guiding Palm of the Mind | 引導之掌：靈 | Shrine Sceptre | 神殿權杖 |
-| Hoghunt | 獵豬 | Felled Greatclub | 墮落巨棍棒 |
+| Hand of Weeping Black | — | Rattling Sceptre | 雜響權杖 |
+| Hiltless | — | Arced Blade | 弧形彎刀 |
+| Hoghunt | 獵豬 | Felled Greatclub | 伐倒巨棍棒 |
 | Hrimnor's Hymn | 雷姆諾的奪命樂具 | Oak Greathammer | 橡木巨錘 |
 | Hysseg's Claw | 希塞格之爪 | Familial Talisman | 家族魔符 |
 | INCOMPLETE | 未完成 | Charred Shortsword | 焦黑短劍 |
@@ -57,14 +68,18 @@
 | Rampart Raptor | 壁壘猛禽 | Tense Crossbow | 緊繃十字弓 |
 | Redbeak | 赤紅短刃 | Shortsword | 短劍 |
 | Redemption | 救贖 | Trarthan Cannon | 特拉特斯巨砲 |
+| Riptide | — | Seaglass Spear | 海玻璃長矛 |
 | Runeseeker's Call | 符文探求者之喚 | Runemastered Runic Fork | 符煉符文尖叉 |
 | Sacred Flame | 神聖烈焰 | Shrine Sceptre | 神殿權杖 |
 | Sadist's Mercy | 殘虐者的慈悲 | Flanged Mace | 輪緣之錘 |
 | Saitha's Spear | 賽塔的長矛 | Barbed Spear | 鉤刺長矛 |
 | Sanguine Diviner | 血色聖者 | Bone Wand | 骸骨法杖 |
+| Screamcatcher | — | Roaring Staff | 咆哮長杖 |
 | Sculpted Suffering | 雕刻苦難 | Warpick | 戰鎬 |
 | Seeing Stars | 見證群星 | Marching Mace | 行軍之錘 |
 | Serle's Grit | 瑟雷的毅力 | Kalguuran Forgehammer | 卡爾葛鍛造錘 |
+| Seske's Spoon | — | Crone Knife | 巫婆小刀 |
+| Shiversting | — | Bastard Sword | 半手劍 |
 | Shyaba | 沙阿巴 | Temple Maul | 神殿重錘 |
 | Sire of Shards | 破碎傳承者 | Chiming Staff | 鳴響長杖 |
 | Skysliver | 天銀 | Winged Spear | 羽翅長矛 |
@@ -82,6 +97,7 @@
 | The Dancing Dervish | 狂舞德爾維希 | Scimitar | 短彎刀 |
 | The Dark Defiler | 黑暗玷汙者 | Rattling Sceptre | 雜響權杖 |
 | The Empty Roar | 空洞怒吼 | Cultist Greathammer | 教徒巨錘 |
+| The Flame of Hope | — | Tribal Bow | 部落弓 |
 | The Flesh Poppet | 血肉傀儡 | Vicious Talisman | 惡毒魔符 |
 | The Hammer of Faith | 信仰之錘 | Giant Maul | 巨型重錘 |
 | The Last Lament | 臨終悲歌 | Desolate Crossbow | 蒼涼十字弓 |
@@ -97,6 +113,7 @@
 | Trephina | 崔非那 | Forge Maul | 鍛造重錘 |
 | Twisted Empyrean | 畸變星穹 | Aberrant Sledge | 怪異攻城錘 |
 | Tyranny's Grip | 暴政之握 | Ironhead Spear | 鐵木長矛 |
+| Viper's Pledge | — | Bloodletting Dagger | 出血匕首 |
 | Voltaxic Rift | 魔暴之痕 | Fanatic Bow | 盲信之弓 |
 | Widowhail | 鰥寡之托 | Crude Bow | 粗製弓 |
 | Winter's Bite | 寒冬嚙蝕 | Glass Shank | 玻璃利片 |

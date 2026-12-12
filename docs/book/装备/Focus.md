@@ -1,6 +1,6 @@
 # Focus(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.3;repoe 0.5.5.10;trade2 546ebdeb83e2
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
 
 ## 底子
 
@@ -8,6 +8,7 @@
 |---|---|---|---|---|---|---|
 | Antler Focus | 靈鹿法器 | 10 | dexterity 0 intelligence 17 level 10 strength 0 | energy_shield 18-18 | — | Focus#1 |
 | Arrayed Focus | 陣列法器 | 54 | dexterity 0 intelligence 77 level 54 strength 0 | energy_shield 49-49 | — | Focus#1 |
+| Attuned Focus | — | 57 | dexterity 0 intelligence 81 level 57 strength 0 | energy_shield 51-51 | — | Focus#1 |
 | Crystal Focus | 水晶法器 | 26 | dexterity 0 intelligence 38 level 26 strength 0 | energy_shield 29-29 | — | Focus#1 |
 | Cultist Focus | 教徒法器 | 59 | dexterity 0 intelligence 83 level 59 strength 0 | energy_shield 52-52 | — | Focus#1 |
 | Druidic Focus | 德魯伊法器 | 65 | dexterity 0 intelligence 91 level 65 strength 0 | energy_shield 62-62 | — | Focus#1 |
@@ -54,7 +55,7 @@
 
 ## 词缀池 Focus#1
 
-适用底子:Antler Focus、Arrayed Focus、Crystal Focus、Cultist Focus、Druidic Focus、Engraved Focus、Hallowed Focus、Jingling Focus、Leyline Focus、Plumed Focus、Runed Focus、Runeforged Antler Focus、Runeforged Arrayed Focus、Runeforged Crystal Focus、Runeforged Cultist Focus、Runeforged Druidic Focus、Runeforged Engraved Focus、Runeforged Hallowed Focus、Runeforged Leyline Focus、Runeforged Plumed Focus、Runeforged Runed Focus、Runeforged Sacred Focus、Runeforged Tasalian Focus、Runeforged Tonal Focus、Runeforged Twig Focus、Runeforged Voodoo Focus、Runeforged Whorl Focus、Runeforged Woven Focus、Runemastered Antler Focus、Runemastered Crystal Focus、Runemastered Engraved Focus、Runemastered Plumed Focus、Runemastered Tonal Focus、Runemastered Twig Focus、Runemastered Voodoo Focus、Runemastered Woven Focus、Sacred Focus、Staghorn Focus、Tasalian Focus、Tonal Focus、Twig Focus、Voodoo Focus、Whorl Focus、Woven Focus、Wreath Focus
+适用底子:Antler Focus、Arrayed Focus、Attuned Focus、Crystal Focus、Cultist Focus、Druidic Focus、Engraved Focus、Hallowed Focus、Jingling Focus、Leyline Focus、Plumed Focus、Runed Focus、Runeforged Antler Focus、Runeforged Arrayed Focus、Runeforged Crystal Focus、Runeforged Cultist Focus、Runeforged Druidic Focus、Runeforged Engraved Focus、Runeforged Hallowed Focus、Runeforged Leyline Focus、Runeforged Plumed Focus、Runeforged Runed Focus、Runeforged Sacred Focus、Runeforged Tasalian Focus、Runeforged Tonal Focus、Runeforged Twig Focus、Runeforged Voodoo Focus、Runeforged Whorl Focus、Runeforged Woven Focus、Runemastered Antler Focus、Runemastered Crystal Focus、Runemastered Engraved Focus、Runemastered Plumed Focus、Runemastered Tonal Focus、Runemastered Twig Focus、Runemastered Voodoo Focus、Runemastered Woven Focus、Sacred Focus、Staghorn Focus、Tasalian Focus、Tonal Focus、Twig Focus、Voodoo Focus、Whorl Focus、Woven Focus、Wreath Focus
 
 ### 前缀
 

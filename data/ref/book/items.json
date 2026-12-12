@@ -594,6 +594,34 @@
   "stack": 10,
   "zh": "奎爾珊的守護符文"
  },
+ "Crimson Copper": {
+  "class": null,
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": null
+ },
+ "Crimson Iron": {
+  "class": null,
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": null
+ },
+ "Crimson Leather": {
+  "class": null,
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": null
+ },
+ "Crimson Silver": {
+  "class": null,
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": null
+ },
  "Cryptic Key": {
   "class": "StackableCurrency",
   "description": "Opens an unopened Strongbox allowing it to be opened an additional time",
@@ -1630,13 +1658,6 @@
   "stack": 10,
   "zh": "赫絲緹菈女士的寒冬符文"
  },
- "Legacy of A Worthy Foe": {
-  "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
-  "directions": "",
-  "stack": 1,
-  "zh": "傳承．崇敬之敵"
- },
  "Legacy of Adonia's Ego": {
   "class": "SoulCore",
   "description": "Place into an empty Augment Socket in a Wand to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
@@ -1812,6 +1833,13 @@
   "stack": 1,
   "zh": "傳承．埃里安的鵝卵石"
  },
+ "Legacy of Eyes of the Runefather": {
+  "class": null,
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "傳承．符文之父的視界"
+ },
  "Legacy of Ezomyte Peak": {
   "class": "SoulCore",
   "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
@@ -1847,11 +1875,11 @@
   "stack": 1,
   "zh": "傳承．獵豬"
  },
- "Legacy of Horns of Bynden": {
-  "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
-  "directions": "",
-  "stack": 1,
+ "Legacy of Horns of Brynden": {
+  "class": null,
+  "description": null,
+  "directions": null,
+  "stack": null,
   "zh": "傳承．賓登之角"
  },
  "Legacy of Hrimnor's Hymn": {
@@ -1873,7 +1901,7 @@
   "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
   "directions": "",
   "stack": 1,
-  "zh": "傳承．電弧守護者"
+  "zh": "傳承．弧之守護者"
  },
  "Legacy of Kingsguard": {
   "class": "SoulCore",
@@ -3387,13 +3415,6 @@
   "stack": 10,
   "zh": "崇敬積累符文"
  },
- "Rune of Acrobatics": {
-  "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a weapon or pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
-  "directions": "",
-  "stack": 10,
-  "zh": "崇敬巧技符文"
- },
  "Rune of Confrontation": {
   "class": "SoulCore",
   "description": "Place into an empty Augment Socket in a Quarterstaff or Spear to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
@@ -3421,6 +3442,13 @@
   "directions": "",
   "stack": 10,
   "zh": "崇敬基準符文"
+ },
+ "Rune of Liberation": {
+  "class": null,
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": "崇敬解放符文"
  },
  "Rune of Reach": {
   "class": "SoulCore",
@@ -3512,6 +3540,13 @@
   "directions": "",
   "stack": 10,
   "zh": "斯卡沃的天空符文"
+ },
+ "Scarlet Hide": {
+  "class": null,
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": null
  },
  "Scroll of Wisdom": {
   "class": "StackableCurrency",
@@ -3651,7 +3686,7 @@
   "description": "Place into an empty Augment Socket in a Weapon to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
   "directions": "",
   "stack": 10,
-  "zh": null
+  "zh": "威索瑪靈魂核心"
  },
  "Soul Core of Xopec": {
   "class": "SoulCore",
@@ -4065,6 +4100,13 @@
   "directions": "Can be used at the Verisium Anvil to transform Equipment.",
   "stack": 1000,
   "zh": "維里西姆"
+ },
+ "Vermilion Gold": {
+  "class": null,
+  "description": null,
+  "directions": null,
+  "stack": null,
+  "zh": null
  },
  "Vision Rune": {
   "class": "SoulCore",

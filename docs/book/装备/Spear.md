@@ -1,6 +1,6 @@
 # Spear(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.3;repoe 0.5.5.10;trade2 546ebdeb83e2
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
 
 ## 底子
 
@@ -39,13 +39,12 @@
 | Steelhead Spear | 鋼尖長矛 | 45 | dexterity 63 intelligence 0 level 45 strength 26 | attack_time 625 critical_strike_chance 500 physical_damage_max 44 physical_damage_min 33 range 15 | — | Spear#1 |
 | Striking Spear | 突擊長矛 | 55 | dexterity 76 intelligence 0 level 55 strength 31 | attack_time 625 critical_strike_chance 500 physical_damage_max 91 physical_damage_min 23 range 15 | — | Spear#1 |
 | Swift Spear | 迅疾長矛 | 51 | dexterity 71 intelligence 0 level 51 strength 29 | attack_time 625 critical_strike_chance 500 physical_damage_max 53 physical_damage_min 32 range 15 | (25-35)% increased Projectile Speed with this Weapon | Spear#1 |
-| Sword Spear | 劍刃長矛 | 52 | dexterity 72 intelligence 0 level 52 strength 29 | attack_time 625 critical_strike_chance 500 physical_damage_max 56 physical_damage_min 30 range 15 | — | Spear#1 |
 | War Spear | 戰爭長矛 | 21 | dexterity 31 intelligence 0 level 21 strength 14 | attack_time 625 critical_strike_chance 500 physical_damage_max 27 physical_damage_min 16 range 15 | (25-35)% increased Projectile Speed with this Weapon | Spear#1 |
 | Winged Spear | 羽翅長矛 | 16 | dexterity 25 intelligence 0 level 16 strength 12 | attack_time 588 critical_strike_chance 500 physical_damage_max 22 physical_damage_min 12 range 15 | — | Spear#1 |
 
 ## 词缀池 Spear#1
 
-适用底子:Akoyan Spear、Barbed Spear、Branched Spear、Broad Spear、Coursing Spear、Crossblade Spear、Flying Spear、Forked Spear、Grand Spear、Guardian Spear、Hardwood Spear、Helix Spear、Hunting Spear、Ironhead Spear、Jagged Spear、Massive Spear、Orichalcum Spear、Pronged Spear、Runeforged Barbed Spear、Runeforged Forked Spear、Runeforged Hardwood Spear、Runeforged Hunting Spear、Runeforged Ironhead Spear、Runeforged War Spear、Runeforged Winged Spear、Runemastered Ironhead Spear、Seaglass Spear、Soaring Spear、Spiked Spear、Stalking Spear、Steelhead Spear、Striking Spear、Swift Spear、Sword Spear、War Spear、Winged Spear
+适用底子:Akoyan Spear、Barbed Spear、Branched Spear、Broad Spear、Coursing Spear、Crossblade Spear、Flying Spear、Forked Spear、Grand Spear、Guardian Spear、Hardwood Spear、Helix Spear、Hunting Spear、Ironhead Spear、Jagged Spear、Massive Spear、Orichalcum Spear、Pronged Spear、Runeforged Barbed Spear、Runeforged Forked Spear、Runeforged Hardwood Spear、Runeforged Hunting Spear、Runeforged Ironhead Spear、Runeforged War Spear、Runeforged Winged Spear、Runemastered Ironhead Spear、Seaglass Spear、Soaring Spear、Spiked Spear、Stalking Spear、Steelhead Spear、Striking Spear、Swift Spear、War Spear、Winged Spear
 
 ### 前缀
 

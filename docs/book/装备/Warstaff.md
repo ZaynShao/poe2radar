@@ -1,12 +1,13 @@
 # Warstaff(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.3;repoe 0.5.5.10;trade2 546ebdeb83e2
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
 
 ## 底子
 
 | 底子 | 繁中 | 掉落等级 | 需求 | 基础属性 | 固有词条 | 词缀池 |
 |---|---|---|---|---|---|---|
 | Aegis Quarterstaff | 神禦細杖 | 79 | dexterity 127 intelligence 50 level 79 strength 0 | attack_time 714 critical_strike_chance 1000 physical_damage_max 97 physical_damage_min 58 range 14 | +(12-18)% to Block chance | Warstaff#1 |
+| Anima Quarterstaff | — | 52 | dexterity 72 intelligence 29 level 52 strength 0 | attack_time 714 critical_strike_chance 1000 physical_damage_max 79 physical_damage_min 47 range 14 | — | Warstaff#1 |
 | Arcing Quarterstaff | 電弧細杖 | 51 | dexterity 71 intelligence 29 level 51 strength 0 | attack_time 714 critical_strike_chance 1000 physical_damage_max 55 physical_damage_min 14 range 14 | — | Warstaff#1 |
 | Barbarous Quarterstaff | 野蠻細杖 | 48 | dexterity 67 intelligence 27 level 48 strength 0 | attack_time 714 critical_strike_chance 1200 physical_damage_max 71 physical_damage_min 42 range 14 | — | Warstaff#1 |
 | Barrier Quarterstaff | 屏障細杖 | 37 | dexterity 52 intelligence 22 level 37 strength 0 | attack_time 714 critical_strike_chance 1000 physical_damage_max 58 physical_damage_min 35 range 14 | +(12-18)% to Block chance | Warstaff#1 |
@@ -16,6 +17,7 @@
 | Crescent Quarterstaff | 新月細杖 | 20 | dexterity 30 intelligence 14 level 20 strength 0 | attack_time 667 critical_strike_chance 1000 physical_damage_max 39 physical_damage_min 19 range 14 | — | Warstaff#1 |
 | Dreaming Quarterstaff | 夢境細杖 | 78 | dexterity 127 intelligence 50 level 78 strength 0 | attack_time 667 critical_strike_chance 0 physical_damage_max 133 physical_damage_min 99 range 14 | — | Warstaff#1 |
 | Gothic Quarterstaff | 歌德細杖 | 11 | dexterity 18 intelligence 9 level 11 strength 0 | attack_time 714 critical_strike_chance 1200 physical_damage_max 26 physical_damage_min 16 range 14 | — | Warstaff#1 |
+| Graceful Quarterstaff | — | 56 | dexterity 77 intelligence 31 level 56 strength 0 | attack_time 714 critical_strike_chance 1000 physical_damage_max 87 physical_damage_min 47 range 14 | — | Warstaff#1 |
 | Guardian Quarterstaff | 守護細杖 | 62 | dexterity 85 intelligence 34 level 62 strength 0 | attack_time 714 critical_strike_chance 1000 physical_damage_max 86 physical_damage_min 52 range 14 | +(12-18)% to Block chance | Warstaff#1 |
 | Hefty Quarterstaff | 堅固細杖 | 45 | dexterity 63 intelligence 26 level 45 strength 0 | attack_time 769 critical_strike_chance 1000 physical_damage_max 81 physical_damage_min 39 range 14 | (20-50)% chance to Daze on Hit | Warstaff#1 |
 | Long Quarterstaff | 加長細杖 | 4 | dexterity 9 intelligence 0 level 4 strength 0 | attack_time 714 critical_strike_chance 1000 physical_damage_max 18 physical_damage_min 9 range 14 | 16% increased Melee Strike Range with this weapon | Warstaff#1 |
@@ -37,13 +39,12 @@
 | Steelpoint Quarterstaff | 鋼尖細杖 | 28 | dexterity 41 intelligence 18 level 28 strength 0 | attack_time 714 critical_strike_chance 1000 physical_damage_max 51 physical_damage_min 28 range 14 | — | Warstaff#1 |
 | Striking Quarterstaff | 打擊細杖 | 77 | dexterity 127 intelligence 50 level 77 strength 0 | attack_time 714 critical_strike_chance 1000 physical_damage_max 111 physical_damage_min 53 range 14 | 16% increased Melee Strike Range with this weapon | Warstaff#1 |
 | Warding Quarterstaff | 庇護細杖 | 65 | dexterity 127 intelligence 50 level 65 strength 0 | attack_time 714 critical_strike_chance 1000 physical_damage_max 85 physical_damage_min 51 range 14 | +(30-50) to maximum Runic Ward | Warstaff#1 |
-| Waxing Quarterstaff | 白蠟細杖 | 54 | dexterity 75 intelligence 30 level 54 strength 0 | attack_time 667 critical_strike_chance 1000 physical_damage_max 82 physical_damage_min 39 range 14 | — | Warstaff#1 |
+| Waxing Quarterstaff | 月盈細杖 | 54 | dexterity 75 intelligence 30 level 54 strength 0 | attack_time 667 critical_strike_chance 1000 physical_damage_max 82 physical_damage_min 39 range 14 | — | Warstaff#1 |
 | Wrapped Quarterstaff | 纏繞細杖 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | attack_time 714 critical_strike_chance 1000 physical_damage_max 12 physical_damage_min 7 range 14 | — | Warstaff#1 |
-| Wyrm Quarterstaff | 蠕蟲細杖 | 65 | dexterity 89 intelligence 36 level 65 strength 0 | attack_time 714 critical_strike_chance 1000 physical_damage_max 94 physical_damage_min 57 range 14 | — | Warstaff#1 |
 
 ## 词缀池 Warstaff#1
 
-适用底子:Aegis Quarterstaff、Arcing Quarterstaff、Barbarous Quarterstaff、Barrier Quarterstaff、Bladed Quarterstaff、Bolting Quarterstaff、Crackling Quarterstaff、Crescent Quarterstaff、Dreaming Quarterstaff、Gothic Quarterstaff、Guardian Quarterstaff、Hefty Quarterstaff、Long Quarterstaff、Lunar Quarterstaff、Razor Quarterstaff、Reaching Quarterstaff、Runeforged Crescent Quarterstaff、Runeforged Gothic Quarterstaff、Runeforged Long Quarterstaff、Runeforged Steelpoint Quarterstaff、Runeforged Wrapped Quarterstaff、Runemastered Gothic Quarterstaff、Runemastered Long Quarterstaff、Runemastered Warding Quarterstaff、Sinister Quarterstaff、Skullcrusher Quarterstaff、Slicing Quarterstaff、Smooth Quarterstaff、Steelpoint Quarterstaff、Striking Quarterstaff、Warding Quarterstaff、Waxing Quarterstaff、Wrapped Quarterstaff、Wyrm Quarterstaff
+适用底子:Aegis Quarterstaff、Anima Quarterstaff、Arcing Quarterstaff、Barbarous Quarterstaff、Barrier Quarterstaff、Bladed Quarterstaff、Bolting Quarterstaff、Crackling Quarterstaff、Crescent Quarterstaff、Dreaming Quarterstaff、Gothic Quarterstaff、Graceful Quarterstaff、Guardian Quarterstaff、Hefty Quarterstaff、Long Quarterstaff、Lunar Quarterstaff、Razor Quarterstaff、Reaching Quarterstaff、Runeforged Crescent Quarterstaff、Runeforged Gothic Quarterstaff、Runeforged Long Quarterstaff、Runeforged Steelpoint Quarterstaff、Runeforged Wrapped Quarterstaff、Runemastered Gothic Quarterstaff、Runemastered Long Quarterstaff、Runemastered Warding Quarterstaff、Sinister Quarterstaff、Skullcrusher Quarterstaff、Slicing Quarterstaff、Smooth Quarterstaff、Steelpoint Quarterstaff、Striking Quarterstaff、Warding Quarterstaff、Waxing Quarterstaff、Wrapped Quarterstaff
 
 ### 前缀
 

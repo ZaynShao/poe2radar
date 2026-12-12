@@ -1,6 +1,6 @@
 # Talisman(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.3;repoe 0.5.5.10;trade2 546ebdeb83e2
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
 
 ## 底子
 
@@ -23,6 +23,7 @@
 | Nettle Talisman | 蕁麻魔符 | 5 | dexterity 0 intelligence 8 level 5 strength 9 | attack_time 800 critical_strike_chance 1100 physical_damage_max 20 physical_damage_min 12 range 12 | — | Talisman#1 |
 | Primal Talisman | 原始魔符 | 28 | dexterity 0 intelligence 25 level 28 strength 34 | attack_time 769 critical_strike_chance 900 physical_damage_max 46 physical_damage_min 31 range 12 | +(14-18)% to Block chance | Talisman#1 |
 | Rabid Talisman | 狂暴魔符 | 34 | dexterity 0 intelligence 29 level 34 strength 40 | attack_time 800 critical_strike_chance 800 physical_damage_max 58 physical_damage_min 31 range 12 | +(7-10) to Maximum Rage | Talisman#1 |
+| Roaring Talisman | — | 58 | dexterity 0 intelligence 47 level 58 strength 66 | attack_time 800 critical_strike_chance 800 physical_damage_max 96 physical_damage_min 57 range 12 | +(7-10) to Maximum Rage | Talisman#1 |
 | Runeforged Changeling Talisman | 符鍛變形魔符 | 38 | dexterity 0 intelligence 32 level 38 strength 45 | attack_time 800 critical_strike_chance 800 physical_damage_max 151 physical_damage_min 91 range 12 | — | Talisman#1 |
 | Runeforged Familial Talisman | 符鍛家族魔符 | 38 | dexterity 0 intelligence 32 level 38 strength 45 | attack_time 800 critical_strike_chance 800 physical_damage_max 91 physical_damage_min 54 range 12 | Minions deal (30-50)% increased Damage | Talisman#1 |
 | Runeforged Nettle Talisman | 符鍛蕁麻魔符 | 38 | dexterity 0 intelligence 32 level 38 strength 45 | attack_time 800 critical_strike_chance 1100 physical_damage_max 86 physical_damage_min 51 range 12 | — | Talisman#1 |
@@ -34,10 +35,11 @@
 | Vicious Talisman | 惡毒魔符 | 40 | dexterity 0 intelligence 34 level 40 strength 47 | attack_time 800 critical_strike_chance 800 physical_damage_max 71 physical_damage_min 43 range 12 | — | Talisman#1 |
 | Voltfang Talisman | 伏特之牙魔符 | 46 | dexterity 0 intelligence 38 level 46 strength 53 | attack_time 769 critical_strike_chance 800 physical_damage_max 130 physical_damage_min 23 range 12 | (20-30)% increased Magnitude of Shock you inflict | Talisman#1 |
 | Wildwood Talisman | 荒林魔符 | 70 | dexterity 0 intelligence 72 level 70 strength 98 | attack_time 800 critical_strike_chance 800 physical_damage_max 112 physical_damage_min 67 range 12 | — | Talisman#1 |
+| Wingbeat Talisman | — | 65 | dexterity 0 intelligence 52 level 65 strength 74 | attack_time 690 critical_strike_chance 700 physical_damage_max 83 physical_damage_min 45 range 12 | — | Talisman#1 |
 
 ## 词缀池 Talisman#1
 
-适用底子:Alpha Talisman、Ashbark Talisman、Changeling Talisman、Cinderbark Talisman、Cruel Talisman、Familial Talisman、Fang Talisman、Frenzied Talisman、Fungal Talisman、Fury Talisman、Howling Talisman、Jade Talisman、Lumbering Talisman、Maji Talisman、Nettle Talisman、Primal Talisman、Rabid Talisman、Runeforged Changeling Talisman、Runeforged Familial Talisman、Runeforged Nettle Talisman、Runeforged Vicious Talisman、Runemastered Familial Talisman、Runemastered Nettle Talisman、Spiny Talisman、Thunder Talisman、Vicious Talisman、Voltfang Talisman、Wildwood Talisman
+适用底子:Alpha Talisman、Ashbark Talisman、Changeling Talisman、Cinderbark Talisman、Cruel Talisman、Familial Talisman、Fang Talisman、Frenzied Talisman、Fungal Talisman、Fury Talisman、Howling Talisman、Jade Talisman、Lumbering Talisman、Maji Talisman、Nettle Talisman、Primal Talisman、Rabid Talisman、Roaring Talisman、Runeforged Changeling Talisman、Runeforged Familial Talisman、Runeforged Nettle Talisman、Runeforged Vicious Talisman、Runemastered Familial Talisman、Runemastered Nettle Talisman、Spiny Talisman、Thunder Talisman、Vicious Talisman、Voltfang Talisman、Wildwood Talisman、Wingbeat Talisman
 
 ### 前缀
 

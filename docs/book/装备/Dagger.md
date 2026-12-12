@@ -1,18 +1,16 @@
 # Dagger(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.3;repoe 0.5.5.10;trade2 546ebdeb83e2
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
 
 ## 底子
 
 | 底子 | 繁中 | 掉落等级 | 需求 | 基础属性 | 固有词条 | 词缀池 |
 |---|---|---|---|---|---|---|
-| Arcane Dirk | 奧術短刀 | 56 | dexterity 55 intelligence 55 level 56 strength 0 | attack_time 645 critical_strike_chance 1500 physical_damage_max 52 physical_damage_min 22 range 10 | — | Dagger#1 |
 | Bloodletting Dagger | 出血匕首 | 39 | dexterity 39 intelligence 39 level 39 strength 0 | attack_time 667 critical_strike_chance 1500 physical_damage_max 42 physical_damage_min 18 range 10 | 25% of Spell Mana Cost Converted to Life Cost | Dagger#1 |
 | Cinquedea | 五指短劍 | 65 | dexterity 63 intelligence 63 level 65 strength 0 | attack_time 645 critical_strike_chance 1500 physical_damage_max 62 physical_damage_min 21 range 10 | — | Dagger#1 |
 | Crone Knife | 巫婆小刀 | 6 | dexterity 9 intelligence 9 level 6 strength 0 | attack_time 645 critical_strike_chance 1500 physical_damage_max 15 physical_damage_min 4 range 10 | Leeches 4% of Physical Damage as Mana | Dagger#1 |
 | Engraved Knife | 紋刻小刀 | 27 | dexterity 29 intelligence 29 level 27 strength 0 | attack_time 645 critical_strike_chance 1350 physical_damage_max 34 physical_damage_min 11 range 10 | — | Dagger#1 |
 | Glass Shank | 玻璃利片 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | attack_time 645 critical_strike_chance 1500 physical_damage_max 10 physical_damage_min 3 range 10 | — | Dagger#1 |
-| Kris Knife | 波刃刀 | 49 | dexterity 49 intelligence 49 level 49 strength 0 | attack_time 606 critical_strike_chance 1500 physical_damage_max 48 physical_damage_min 16 range 10 | — | Dagger#1 |
 | Mail Breaker | 鎖甲破壞者 | 45 | dexterity 45 intelligence 45 level 45 strength 0 | attack_time 667 critical_strike_chance 1500 physical_damage_max 44 physical_damage_min 19 range 10 | Breaks (400-500) Armour on Critical Hit | Dagger#1 |
 | Moon Dagger | 月之匕首 | 20 | dexterity 22 intelligence 22 level 20 strength 0 | attack_time 645 critical_strike_chance 1500 physical_damage_max 26 physical_damage_min 11 range 10 | — | Dagger#1 |
 | Obsidian Dagger | 黑曜石匕首 | 33 | dexterity 34 intelligence 34 level 33 strength 0 | attack_time 645 critical_strike_chance 1500 physical_damage_max 39 physical_damage_min 13 range 10 | — | Dagger#1 |
@@ -22,7 +20,7 @@
 
 ## 词缀池 Dagger#1
 
-适用底子:Arcane Dirk、Bloodletting Dagger、Cinquedea、Crone Knife、Engraved Knife、Glass Shank、Kris Knife、Mail Breaker、Moon Dagger、Obsidian Dagger、Parrying Dagger、Simple Dagger、Skinning Knife
+适用底子:Bloodletting Dagger、Cinquedea、Crone Knife、Engraved Knife、Glass Shank、Mail Breaker、Moon Dagger、Obsidian Dagger、Parrying Dagger、Simple Dagger、Skinning Knife
 
 ### 前缀
 

@@ -215,11 +215,36 @@
   ],
   "zh": "信徒之衣"
  },
+ "Adorned Gloves": {
+  "class": "Gloves",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Gloves#2",
+  "props": {
+   "energy_shield": {
+    "max": 45,
+    "min": 45
+   }
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 80,
+   "level": 65,
+   "strength": 0
+  },
+  "tags": [
+   "int_armour",
+   "gloves",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Adorned Wraps": {
   "class": "Gloves",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 23,
@@ -243,6 +268,34 @@
    "default"
   ],
   "zh": "裝飾裹手"
+ },
+ "Aegis Buckler": {
+  "class": "Buckler",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Buckler#1",
+  "props": {
+   "block": 20,
+   "evasion": {
+    "max": 148,
+    "min": 148
+   }
+  },
+  "req": {
+   "dexterity": 91,
+   "intelligence": 0,
+   "level": 65,
+   "strength": 0
+  },
+  "tags": [
+   "dex_armour",
+   "dex_shield",
+   "buckler",
+   "shield",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Aegis Quarterstaff": {
   "class": "Warstaff",
@@ -695,33 +748,6 @@
   ],
   "zh": "遠古腕帶"
  },
- "Ancient Greatblade": {
-  "class": "Two Hand Sword",
-  "drop_level": 49,
-  "implicits": [],
-  "pool": "Two Hand Sword#1",
-  "props": {
-   "attack_time": 800,
-   "critical_strike_chance": 500,
-   "physical_damage_max": 103,
-   "physical_damage_min": 55,
-   "range": 16
-  },
-  "req": {
-   "dexterity": 49,
-   "intelligence": 0,
-   "level": 49,
-   "strength": 49
-  },
-  "tags": [
-   "sword",
-   "two_hand_weapon",
-   "twohand",
-   "weapon",
-   "default"
-  ],
-  "zh": "遠古巨刃"
- },
  "Ancient Leggings": {
   "class": "Boots",
   "drop_level": 65,
@@ -785,7 +811,7 @@
   "class": "Gloves",
   "drop_level": 54,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 137,
@@ -834,6 +860,33 @@
    "default"
   ],
   "zh": "遠古護面盔"
+ },
+ "Anima Quarterstaff": {
+  "class": "Warstaff",
+  "drop_level": 52,
+  "implicits": [],
+  "pool": "Warstaff#1",
+  "props": {
+   "attack_time": 714,
+   "critical_strike_chance": 1000,
+   "physical_damage_max": 79,
+   "physical_damage_min": 47,
+   "range": 14
+  },
+  "req": {
+   "dexterity": 72,
+   "intelligence": 29,
+   "level": 52,
+   "strength": 0
+  },
+  "tags": [
+   "warstaff",
+   "two_hand_weapon",
+   "twohand",
+   "weapon",
+   "default"
+  ],
+  "zh": null
  },
  "Antidote Charm": {
   "class": "UtilityFlask",
@@ -935,60 +988,33 @@
   ],
   "zh": "使徒護腿"
  },
- "Arcane Dirk": {
-  "class": "Dagger",
-  "drop_level": 56,
-  "implicits": [],
-  "pool": "Dagger#1",
+ "Arcane Raiment": {
+  "class": "Body Armour",
+  "drop_level": 73,
+  "implicits": [
+   "(20-25)% increased Energy Shield Recharge Rate"
+  ],
+  "pool": "Body Armour#1",
   "props": {
-   "attack_time": 645,
-   "critical_strike_chance": 1500,
-   "physical_damage_max": 52,
-   "physical_damage_min": 22,
-   "range": 10
+   "energy_shield": {
+    "max": 138,
+    "min": 138
+   },
+   "movement_speed": -300
   },
   "req": {
-   "dexterity": 55,
-   "intelligence": 55,
-   "level": 56,
+   "dexterity": 0,
+   "intelligence": 121,
+   "level": 73,
    "strength": 0
   },
   "tags": [
-   "dagger",
-   "one_hand_weapon",
-   "onehand",
-   "weapon",
+   "int_armour",
+   "body_armour",
+   "armour",
    "default"
   ],
-  "zh": "奧術短刀"
- },
- "Arced Longsword": {
-  "class": "Two Hand Sword",
-  "drop_level": 28,
-  "implicits": [],
-  "pool": "Two Hand Sword#1",
-  "props": {
-   "attack_time": 741,
-   "critical_strike_chance": 500,
-   "physical_damage_max": 58,
-   "physical_damage_min": 31,
-   "range": 16
-  },
-  "req": {
-   "dexterity": 29,
-   "intelligence": 0,
-   "level": 28,
-   "strength": 29
-  },
-  "tags": [
-   "maraketh_basetype",
-   "sword",
-   "two_hand_weapon",
-   "twohand",
-   "weapon",
-   "default"
-  ],
-  "zh": "弧形長劍"
+  "zh": "奧術之衣"
  },
  "Arched Greataxe": {
   "class": "Two Hand Axe",
@@ -1044,59 +1070,6 @@
    "default"
   ],
   "zh": "電弧細杖"
- },
- "Armoured Cap": {
-  "class": "Helmet",
-  "drop_level": 65,
-  "implicits": [],
-  "pool": "Helmet#3",
-  "props": {
-   "evasion": {
-    "max": 296,
-    "min": 296
-   }
-  },
-  "req": {
-   "dexterity": 91,
-   "intelligence": 0,
-   "level": 65,
-   "strength": 0
-  },
-  "tags": [
-   "dex_armour",
-   "helmet",
-   "armour",
-   "default"
-  ],
-  "zh": "裝甲便帽"
- },
- "Armoured Vest": {
-  "class": "Body Armour",
-  "drop_level": 73,
-  "implicits": [
-   "(30-40)% increased Elemental Ailment Threshold"
-  ],
-  "pool": "Body Armour#5",
-  "props": {
-   "evasion": {
-    "max": 451,
-    "min": 451
-   },
-   "movement_speed": -300
-  },
-  "req": {
-   "dexterity": 121,
-   "intelligence": 0,
-   "level": 73,
-   "strength": 0
-  },
-  "tags": [
-   "dex_armour",
-   "body_armour",
-   "armour",
-   "default"
-  ],
-  "zh": "裝甲背心"
  },
  "Array Buckler": {
   "class": "Buckler",
@@ -1298,6 +1271,31 @@
   ],
   "zh": "刺客裝束"
  },
+ "Attuned Focus": {
+  "class": "Focus",
+  "drop_level": 57,
+  "implicits": [],
+  "pool": "Focus#1",
+  "props": {
+   "energy_shield": {
+    "max": 51,
+    "min": 51
+   }
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 81,
+   "level": 57,
+   "strength": 0
+  },
+  "tags": [
+   "int_armour",
+   "focus",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Attuned Wand": {
   "class": "Wand",
   "drop_level": 2,
@@ -1354,7 +1352,7 @@
   "class": "Helmet",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 46,
@@ -1481,7 +1479,7 @@
   "class": "Gloves",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 19,
@@ -1565,7 +1563,7 @@
   "class": "Helmet",
   "drop_level": 48,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 39,
@@ -1619,7 +1617,7 @@
   "class": "Body Armour",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 355,
@@ -1672,7 +1670,7 @@
   "class": "Gloves",
   "drop_level": 75,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 163,
@@ -1727,7 +1725,7 @@
   "class": "Gloves",
   "drop_level": 54,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 39,
@@ -2229,6 +2227,49 @@
   ],
   "zh": "帶刃細杖"
  },
+ "Bladed Shoes": {
+  "class": "Boots",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Boots#4",
+  "props": {
+   "energy_shield": {
+    "max": 37,
+    "min": 37
+   },
+   "evasion": {
+    "max": 122,
+    "min": 122
+   }
+  },
+  "req": {
+   "dexterity": 47,
+   "intelligence": 47,
+   "level": 65,
+   "strength": 0
+  },
+  "tags": [
+   "dex_int_armour",
+   "boots",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
+ "Bladed Trap": {
+  "class": "TrapTool",
+  "drop_level": 27,
+  "implicits": [],
+  "pool": "TrapTool#1",
+  "props": {},
+  "req": {},
+  "tags": [
+   "trap",
+   "twohand",
+   "default"
+  ],
+  "zh": null
+ },
  "Bladeguard Buckler": {
   "class": "Buckler",
   "drop_level": 61,
@@ -2318,34 +2359,6 @@
   ],
   "zh": "無情十字弓"
  },
- "Blessed Claymore": {
-  "class": "Two Hand Sword",
-  "drop_level": 11,
-  "implicits": [],
-  "pool": "Two Hand Sword#1",
-  "props": {
-   "attack_time": 769,
-   "critical_strike_chance": 500,
-   "physical_damage_max": 32,
-   "physical_damage_min": 19,
-   "range": 16
-  },
-  "req": {
-   "dexterity": 14,
-   "intelligence": 0,
-   "level": 11,
-   "strength": 14
-  },
-  "tags": [
-   "ezomyte_basetype",
-   "sword",
-   "two_hand_weapon",
-   "twohand",
-   "weapon",
-   "default"
-  ],
-  "zh": "祝福大劍"
- },
  "Bloodletting Dagger": {
   "class": "Dagger",
   "drop_level": 39,
@@ -2433,11 +2446,40 @@
   ],
   "zh": "登船斧"
  },
+ "Bold Sabatons": {
+  "class": "Boots",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Boots#3",
+  "props": {
+   "armour": {
+    "max": 134,
+    "min": 134
+   },
+   "evasion": {
+    "max": 122,
+    "min": 122
+   }
+  },
+  "req": {
+   "dexterity": 47,
+   "intelligence": 0,
+   "level": 65,
+   "strength": 47
+  },
+  "tags": [
+   "str_dex_armour",
+   "boots",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Bolstered Mitts": {
   "class": "Gloves",
   "drop_level": 27,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 75,
@@ -2572,7 +2614,7 @@
   "class": "Boots",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 157,
@@ -2597,7 +2639,7 @@
   "class": "Gloves",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 42,
@@ -2864,7 +2906,7 @@
   "class": "Helmet",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 50,
@@ -2918,34 +2960,6 @@
    "default"
   ],
   "zh": "邊緣之盔"
- },
- "Broad Greatsword": {
-  "class": "Two Hand Sword",
-  "drop_level": 16,
-  "implicits": [],
-  "pool": "Two Hand Sword#1",
-  "props": {
-   "attack_time": 800,
-   "critical_strike_chance": 500,
-   "physical_damage_max": 42,
-   "physical_damage_min": 25,
-   "range": 16
-  },
-  "req": {
-   "dexterity": 19,
-   "intelligence": 0,
-   "level": 16,
-   "strength": 19
-  },
-  "tags": [
-   "maraketh_basetype",
-   "sword",
-   "two_hand_weapon",
-   "twohand",
-   "weapon",
-   "default"
-  ],
-  "zh": "闊刃巨劍"
  },
  "Broad Spear": {
   "class": "Spear",
@@ -3024,7 +3038,7 @@
   "class": "Boots",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 74,
@@ -3050,7 +3064,7 @@
   "class": "Gloves",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 19,
@@ -3080,7 +3094,7 @@
   "class": "Boots",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 244,
@@ -3218,7 +3232,7 @@
   "class": "Gloves",
   "drop_level": 51,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 21,
@@ -3306,7 +3320,7 @@
   "class": "Boots",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 223,
@@ -3420,7 +3434,7 @@
   "class": "Boots",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 233,
@@ -3643,7 +3657,7 @@
   "class": "Body Armour",
   "drop_level": 58,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 446,
@@ -3726,7 +3740,7 @@
   "class": "Boots",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 39,
@@ -3783,7 +3797,7 @@
   "class": "Body Armour",
   "drop_level": 50,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 390,
@@ -3862,7 +3876,7 @@
   "class": "Boots",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 222,
@@ -3939,6 +3953,83 @@
    "default"
   ],
   "zh": "五指短劍"
+ },
+ "Clamping Trap": {
+  "class": "TrapTool",
+  "drop_level": 6,
+  "implicits": [],
+  "pool": "TrapTool#1",
+  "props": {},
+  "req": {},
+  "tags": [
+   "trap",
+   "twohand",
+   "default"
+  ],
+  "zh": null
+ },
+ "Clandestine Jacket": {
+  "class": "Body Armour",
+  "drop_level": 52,
+  "implicits": [],
+  "pool": "Body Armour#3",
+  "props": {
+   "energy_shield": {
+    "max": 63,
+    "min": 63
+   },
+   "evasion": {
+    "max": 201,
+    "min": 201
+   },
+   "movement_speed": -300
+  },
+  "req": {
+   "dexterity": 46,
+   "intelligence": 46,
+   "level": 52,
+   "strength": 0
+  },
+  "tags": [
+   "dex_int_armour",
+   "body_armour",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
+ "Clasped Sceptre": {
+  "class": "Sceptre",
+  "drop_level": 36,
+  "implicits": [],
+  "pool": "Sceptre#1",
+  "props": {},
+  "req": {
+   "dexterity": 0,
+   "intelligence": 65,
+   "level": 36,
+   "strength": 0
+  },
+  "tags": [
+   "sceptre",
+   "onehand",
+   "default"
+  ],
+  "zh": null
+ },
+ "Clay Trap": {
+  "class": "TrapTool",
+  "drop_level": 2,
+  "implicits": [],
+  "pool": "TrapTool#1",
+  "props": {},
+  "req": {},
+  "tags": [
+   "trap",
+   "twohand",
+   "default"
+  ],
+  "zh": null
  },
  "Cleric Vestments": {
   "class": "Body Armour",
@@ -4088,6 +4179,32 @@
   ],
   "zh": "高階魔力藥劑"
  },
+ "Colosseum Plate": {
+  "class": "Body Armour",
+  "drop_level": 52,
+  "implicits": [],
+  "pool": "Body Armour#5",
+  "props": {
+   "armour": {
+    "max": 404,
+    "min": 404
+   },
+   "movement_speed": -500
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "level": 52,
+   "strength": 83
+  },
+  "tags": [
+   "str_armour",
+   "body_armour",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Commander Gauntlets": {
   "class": "Gloves",
   "drop_level": 70,
@@ -4121,7 +4238,7 @@
   "class": "Helmet",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 233,
@@ -4237,7 +4354,7 @@
   "implicits": [
    "(30-40)% increased Stun Threshold"
   ],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 496,
@@ -4337,7 +4454,7 @@
   "class": "Helmet",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 233,
@@ -4390,7 +4507,7 @@
   "class": "Helmet",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 210,
@@ -4418,7 +4535,7 @@
   "implicits": [
    "5% increased Movement Speed"
   ],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 451,
@@ -4445,7 +4562,7 @@
   "class": "Body Armour",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 320,
@@ -4563,7 +4680,7 @@
   "class": "Helmet",
   "drop_level": 56,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 257,
@@ -5235,6 +5352,36 @@
   ],
   "zh": "教徒塔盾"
  },
+ "Cumbrous Crossbow": {
+  "class": "Crossbow",
+  "drop_level": 52,
+  "implicits": [
+   "+1 to maximum number of Summoned Ballista Totems"
+  ],
+  "pool": "Crossbow#1",
+  "props": {
+   "attack_time": 625,
+   "critical_strike_chance": 500,
+   "physical_damage_max": 76,
+   "physical_damage_min": 19,
+   "range": 120
+  },
+  "req": {
+   "dexterity": 51,
+   "intelligence": 0,
+   "level": 52,
+   "strength": 51
+  },
+  "tags": [
+   "crossbow",
+   "ranged",
+   "two_hand_weapon",
+   "twohand",
+   "weapon",
+   "default"
+  ],
+  "zh": null
+ },
  "Cursespeaker's Robe": {
   "class": "Body Armour",
   "drop_level": 48,
@@ -5292,7 +5439,7 @@
   "class": "Boots",
   "drop_level": 80,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 43,
@@ -5343,7 +5490,7 @@
    "weapon",
    "default"
   ],
-  "zh": "黑暗之刃"
+  "zh": null
  },
  "Dastard Armour": {
   "class": "Body Armour",
@@ -5443,7 +5590,7 @@
   "class": "Helmet",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 50,
@@ -5497,11 +5644,39 @@
   ],
   "zh": "裝飾之盔"
  },
+ "Dedalian Crossbow": {
+  "class": "Crossbow",
+  "drop_level": 56,
+  "implicits": [],
+  "pool": "Crossbow#1",
+  "props": {
+   "attack_time": 645,
+   "critical_strike_chance": 700,
+   "physical_damage_max": 99,
+   "physical_damage_min": 25,
+   "range": 120
+  },
+  "req": {
+   "dexterity": 55,
+   "intelligence": 0,
+   "level": 56,
+   "strength": 55
+  },
+  "tags": [
+   "crossbow",
+   "ranged",
+   "two_hand_weapon",
+   "twohand",
+   "weapon",
+   "default"
+  ],
+  "zh": null
+ },
  "Deerstalker Hood": {
   "class": "Helmet",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 270,
@@ -5521,6 +5696,66 @@
    "default"
   ],
   "zh": "獵鹿者之兜"
+ },
+ "Defiant Tower Shield": {
+  "class": "Shield",
+  "drop_level": 58,
+  "implicits": [],
+  "pool": "Shield#1",
+  "props": {
+   "armour": {
+    "max": 183,
+    "min": 183
+   },
+   "block": 26,
+   "movement_speed": -300
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "level": 58,
+   "strength": 82
+  },
+  "tags": [
+   "str_armour",
+   "str_shield",
+   "shield",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
+ "Deified Crest Shield": {
+  "class": "Shield",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Shield#2",
+  "props": {
+   "armour": {
+    "max": 112,
+    "min": 112
+   },
+   "block": 25,
+   "energy_shield": {
+    "max": 31,
+    "min": 31
+   },
+   "movement_speed": -150
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 50,
+   "level": 65,
+   "strength": 50
+  },
+  "tags": [
+   "str_int_armour",
+   "str_int_shield",
+   "shield",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Dekharan Crest Shield": {
   "class": "Shield",
@@ -5619,7 +5854,7 @@
   "class": "Helmet",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 311,
@@ -5697,7 +5932,7 @@
   "class": "Gloves",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 116,
@@ -5853,6 +6088,34 @@
   ],
   "zh": "雙層腰帶"
  },
+ "Double Limb Bow": {
+  "class": "Bow",
+  "drop_level": 56,
+  "implicits": [],
+  "pool": "Bow#1",
+  "props": {
+   "attack_time": 833,
+   "critical_strike_chance": 500,
+   "physical_damage_max": 63,
+   "physical_damage_min": 42,
+   "range": 120
+  },
+  "req": {
+   "dexterity": 99,
+   "intelligence": 0,
+   "level": 56,
+   "strength": 0
+  },
+  "tags": [
+   "bow",
+   "ranged",
+   "two_hand_weapon",
+   "twohand",
+   "weapon",
+   "default"
+  ],
+  "zh": null
+ },
  "Doubled Gauntlets": {
   "class": "Gloves",
   "drop_level": 33,
@@ -5903,7 +6166,7 @@
   "class": "Boots",
   "drop_level": 75,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 244,
@@ -5928,7 +6191,7 @@
   "class": "Boots",
   "drop_level": 80,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 255,
@@ -6306,6 +6569,31 @@
   ],
   "zh": "靈像塔盾"
  },
+ "Elaborate Sandals": {
+  "class": "Boots",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Boots#2",
+  "props": {
+   "energy_shield": {
+    "max": 68,
+    "min": 68
+   }
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 86,
+   "level": 65,
+   "strength": 0
+  },
+  "tags": [
+   "int_armour",
+   "boots",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Elegant Crossbow": {
   "class": "Crossbow",
   "drop_level": 78,
@@ -6369,7 +6657,7 @@
   "class": "Helmet",
   "drop_level": 54,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 274,
@@ -6394,7 +6682,7 @@
   "class": "Boots",
   "drop_level": 54,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 206,
@@ -6419,7 +6707,7 @@
   "class": "Gloves",
   "drop_level": 51,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 130,
@@ -6444,7 +6732,7 @@
   "class": "Body Armour",
   "drop_level": 54,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 418,
@@ -6495,7 +6783,7 @@
   "class": "Gloves",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 26,
@@ -6551,7 +6839,7 @@
   "class": "Helmet",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 177,
@@ -6577,7 +6865,7 @@
   "class": "Gloves",
   "drop_level": 51,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 37,
@@ -6662,7 +6950,7 @@
   "class": "Boots",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 63,
@@ -6684,11 +6972,36 @@
   ],
   "zh": "浮雕長靴"
  },
+ "Embroidered Boots": {
+  "class": "Boots",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Boots#5",
+  "props": {
+   "evasion": {
+    "max": 222,
+    "min": 222
+   }
+  },
+  "req": {
+   "dexterity": 86,
+   "intelligence": 0,
+   "level": 65,
+   "strength": 0
+  },
+  "tags": [
+   "dex_armour",
+   "boots",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Embroidered Gloves": {
   "class": "Gloves",
   "drop_level": 52,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 38,
@@ -6742,7 +7055,7 @@
   "class": "Gloves",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 148,
@@ -6906,33 +7219,33 @@
   ],
   "zh": "紋刻小刀"
  },
- "Enlightened Robe": {
-  "class": "Body Armour",
-  "drop_level": 68,
-  "implicits": [
-   "(40-50)% increased Mana Regeneration Rate"
-  ],
-  "pool": "Body Armour#1",
+ "Esoteric Crossbow": {
+  "class": "Crossbow",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Crossbow#1",
   "props": {
-   "energy_shield": {
-    "max": 138,
-    "min": 138
-   },
-   "movement_speed": -300
+   "attack_time": 625,
+   "critical_strike_chance": 500,
+   "physical_damage_max": 113,
+   "physical_damage_min": 28,
+   "range": 120
   },
   "req": {
-   "dexterity": 0,
-   "intelligence": 121,
-   "level": 68,
-   "strength": 0
+   "dexterity": 63,
+   "intelligence": 0,
+   "level": 65,
+   "strength": 63
   },
   "tags": [
-   "int_armour",
-   "body_armour",
-   "armour",
+   "crossbow",
+   "ranged",
+   "two_hand_weapon",
+   "twohand",
+   "weapon",
    "default"
   ],
-  "zh": "啟蒙長袍"
+  "zh": null
  },
  "Evangelist Garb": {
   "class": "Body Armour",
@@ -7056,7 +7369,7 @@
   "class": "Body Armour",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 451,
@@ -7112,7 +7425,7 @@
   "class": "Helmet",
   "drop_level": 10,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 16,
@@ -7193,7 +7506,7 @@
    "weapon",
    "default"
   ],
-  "zh": "彎刃劍"
+  "zh": "厚背刀"
  },
  "Falconer's Jacket": {
   "class": "Body Armour",
@@ -7348,7 +7661,7 @@
   "class": "Helmet",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 52,
@@ -7377,7 +7690,7 @@
   "class": "Gloves",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 149,
@@ -7565,13 +7878,13 @@
    "weapon",
    "default"
   ],
-  "zh": "墮落巨棍棒"
+  "zh": "伐倒巨棍棒"
  },
  "Felt Cap": {
   "class": "Helmet",
   "drop_level": 10,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 58,
@@ -7597,7 +7910,7 @@
   "class": "Helmet",
   "drop_level": 51,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 260,
@@ -7638,7 +7951,7 @@
   "class": "Gloves",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 105,
@@ -7679,7 +7992,7 @@
   "class": "Gloves",
   "drop_level": 11,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 31,
@@ -7700,33 +8013,6 @@
    "default"
   ],
   "zh": "穩固護腕"
- },
- "Flanged Greatblade": {
-  "class": "Two Hand Sword",
-  "drop_level": 52,
-  "implicits": [],
-  "pool": "Two Hand Sword#1",
-  "props": {
-   "attack_time": 769,
-   "critical_strike_chance": 500,
-   "physical_damage_max": 106,
-   "physical_damage_min": 51,
-   "range": 16
-  },
-  "req": {
-   "dexterity": 51,
-   "intelligence": 0,
-   "level": 52,
-   "strength": 51
-  },
-  "tags": [
-   "sword",
-   "two_hand_weapon",
-   "twohand",
-   "weapon",
-   "default"
-  ],
-  "zh": "凸緣巨刃"
  },
  "Flanged Mace": {
   "class": "One Hand Mace",
@@ -7759,7 +8045,7 @@
   "class": "Boots",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 157,
@@ -7863,6 +8149,35 @@
    "default"
   ],
   "zh": "屈曲十字弓"
+ },
+ "Flexile Sabatons": {
+  "class": "Boots",
+  "drop_level": 52,
+  "implicits": [],
+  "pool": "Boots#3",
+  "props": {
+   "armour": {
+    "max": 109,
+    "min": 109
+   },
+   "evasion": {
+    "max": 99,
+    "min": 99
+   }
+  },
+  "req": {
+   "dexterity": 38,
+   "intelligence": 0,
+   "level": 52,
+   "strength": 38
+  },
+  "tags": [
+   "str_dex_armour",
+   "boots",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Flowing Raiment": {
   "class": "Body Armour",
@@ -8114,7 +8429,7 @@
   "class": "Boots",
   "drop_level": 5,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 10,
@@ -8144,7 +8459,7 @@
   "class": "Helmet",
   "drop_level": 80,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 340,
@@ -8194,11 +8509,35 @@
   ],
   "zh": "狂亂魔符"
  },
+ "Frigid Wand": {
+  "class": "Wand",
+  "drop_level": 45,
+  "implicits": [],
+  "pool": "Wand#3",
+  "props": {},
+  "req": {
+   "dexterity": 0,
+   "intelligence": 80,
+   "level": 45,
+   "strength": 0
+  },
+  "tags": [
+   "no_fire_spell_mods",
+   "no_lightning_spell_mods",
+   "no_chaos_spell_mods",
+   "no_physical_spell_mods",
+   "cold_implicit_skill",
+   "wand",
+   "onehand",
+   "default"
+  ],
+  "zh": null
+ },
  "Full Plate": {
   "class": "Body Armour",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 270,
@@ -8253,7 +8592,7 @@
   "class": "Body Armour",
   "drop_level": 4,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 66,
@@ -8312,7 +8651,7 @@
   "class": "Gloves",
   "drop_level": 52,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 21,
@@ -8396,11 +8735,40 @@
   ],
   "zh": "怒火魔符"
  },
+ "Gallant Helm": {
+  "class": "Helmet",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Helmet#2",
+  "props": {
+   "armour": {
+    "max": 179,
+    "min": 179
+   },
+   "evasion": {
+    "max": 163,
+    "min": 163
+   }
+  },
+  "req": {
+   "dexterity": 50,
+   "intelligence": 0,
+   "level": 65,
+   "strength": 50
+  },
+  "tags": [
+   "str_dex_armour",
+   "helmet",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Galvanic Wand": {
   "class": "Wand",
   "drop_level": 25,
   "implicits": [],
-  "pool": "Wand#3",
+  "pool": "Wand#4",
   "props": {},
   "req": {
    "dexterity": 0,
@@ -8472,7 +8840,7 @@
   "class": "Gloves",
   "drop_level": 4,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 6,
@@ -8667,6 +9035,35 @@
   ],
   "zh": "鍍金法衣"
  },
+ "Gilt Leggings": {
+  "class": "Boots",
+  "drop_level": 52,
+  "implicits": [],
+  "pool": "Boots#1",
+  "props": {
+   "armour": {
+    "max": 109,
+    "min": 109
+   },
+   "energy_shield": {
+    "max": 31,
+    "min": 31
+   }
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 38,
+   "level": 52,
+   "strength": 38
+  },
+  "tags": [
+   "str_int_armour",
+   "boots",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Glacial Fortress": {
   "class": "Shield",
   "drop_level": 70,
@@ -8694,6 +9091,36 @@
    "default"
   ],
   "zh": "冰川堡壘"
+ },
+ "Gladiator Armour": {
+  "class": "Body Armour",
+  "drop_level": 58,
+  "implicits": [],
+  "pool": "Body Armour#2",
+  "props": {
+   "armour": {
+    "max": 245,
+    "min": 245
+   },
+   "evasion": {
+    "max": 223,
+    "min": 223
+   },
+   "movement_speed": -400
+  },
+  "req": {
+   "dexterity": 51,
+   "intelligence": 0,
+   "level": 58,
+   "strength": 51
+  },
+  "tags": [
+   "str_dex_armour",
+   "body_armour",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Gladiatorial Helm": {
   "class": "Helmet",
@@ -8812,6 +9239,32 @@
   ],
   "zh": "黃昏戒指"
  },
+ "Glorious Plate": {
+  "class": "Body Armour",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Body Armour#5",
+  "props": {
+   "armour": {
+    "max": 496,
+    "min": 496
+   },
+   "movement_speed": -500
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "level": 65,
+   "strength": 121
+  },
+  "tags": [
+   "str_armour",
+   "body_armour",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Glowering Crest Shield": {
   "class": "Shield",
   "drop_level": 62,
@@ -8889,7 +9342,7 @@
   "class": "Gloves",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 42,
@@ -9110,6 +9563,31 @@
   ],
   "zh": "黃金塔盾"
  },
+ "Goliath Greathelm": {
+  "class": "Helmet",
+  "drop_level": 57,
+  "implicits": [],
+  "pool": "Helmet#4",
+  "props": {
+   "armour": {
+    "max": 288,
+    "min": 288
+   }
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "level": 57,
+   "strength": 81
+  },
+  "tags": [
+   "str_armour",
+   "helmet",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Gothic Quarterstaff": {
   "class": "Warstaff",
   "drop_level": 11,
@@ -9138,11 +9616,38 @@
   ],
   "zh": "歌德細杖"
  },
+ "Graceful Quarterstaff": {
+  "class": "Warstaff",
+  "drop_level": 56,
+  "implicits": [],
+  "pool": "Warstaff#1",
+  "props": {
+   "attack_time": 714,
+   "critical_strike_chance": 1000,
+   "physical_damage_max": 87,
+   "physical_damage_min": 47,
+   "range": 14
+  },
+  "req": {
+   "dexterity": 77,
+   "intelligence": 31,
+   "level": 56,
+   "strength": 0
+  },
+  "tags": [
+   "warstaff",
+   "two_hand_weapon",
+   "twohand",
+   "weapon",
+   "default"
+  ],
+  "zh": null
+ },
  "Grand Bracers": {
   "class": "Gloves",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 155,
@@ -9320,6 +9825,38 @@
   ],
   "zh": "宏偉長矛"
  },
+ "Grand Targe": {
+  "class": "Shield",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Buckler#2",
+  "props": {
+   "armour": {
+    "max": 112,
+    "min": 112
+   },
+   "block": 25,
+   "evasion": {
+    "max": 102,
+    "min": 102
+   },
+   "movement_speed": -150
+  },
+  "req": {
+   "dexterity": 50,
+   "intelligence": 0,
+   "level": 65,
+   "strength": 50
+  },
+  "tags": [
+   "str_dex_armour",
+   "str_dex_shield",
+   "shield",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Grand Visage": {
   "class": "Helmet",
   "drop_level": 65,
@@ -9432,6 +9969,34 @@
   ],
   "zh": "大型鏈錘"
  },
+ "Greatbow": {
+  "class": "Bow",
+  "drop_level": 52,
+  "implicits": [],
+  "pool": "Bow#1",
+  "props": {
+   "attack_time": 870,
+   "critical_strike_chance": 650,
+   "physical_damage_max": 82,
+   "physical_damage_min": 40,
+   "range": 120
+  },
+  "req": {
+   "dexterity": 92,
+   "intelligence": 0,
+   "level": 52,
+   "strength": 92
+  },
+  "tags": [
+   "bow",
+   "ranged",
+   "two_hand_weapon",
+   "twohand",
+   "weapon",
+   "default"
+  ],
+  "zh": null
+ },
  "Greater Life Flask": {
   "class": "LifeFlask",
   "drop_level": 10,
@@ -9460,11 +10025,38 @@
   ],
   "zh": "良質魔力藥劑"
  },
+ "Greatmace": {
+  "class": "Two Hand Mace",
+  "drop_level": 52,
+  "implicits": [],
+  "pool": "Two Hand Axe#1",
+  "props": {
+   "attack_time": 909,
+   "critical_strike_chance": 500,
+   "physical_damage_max": 124,
+   "physical_damage_min": 74,
+   "range": 15
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "level": 52,
+   "strength": 92
+  },
+  "tags": [
+   "mace",
+   "two_hand_weapon",
+   "twohand",
+   "weapon",
+   "default"
+  ],
+  "zh": null
+ },
  "Grim Gloves": {
   "class": "Gloves",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 45,
@@ -9489,7 +10081,7 @@
   "class": "Helmet",
   "drop_level": 80,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 57,
@@ -9758,6 +10350,57 @@
    "default"
   ],
   "zh": "聖潔法器"
+ },
+ "Hardened Bracers": {
+  "class": "Gloves",
+  "drop_level": 52,
+  "implicits": [],
+  "pool": "Gloves#5",
+  "props": {
+   "evasion": {
+    "max": 120,
+    "min": 120
+   }
+  },
+  "req": {
+   "dexterity": 64,
+   "intelligence": 0,
+   "level": 52,
+   "strength": 0
+  },
+  "tags": [
+   "dex_armour",
+   "gloves",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
+ "Hardleather Coat": {
+  "class": "Body Armour",
+  "drop_level": 56,
+  "implicits": [],
+  "pool": "Body Armour#6",
+  "props": {
+   "evasion": {
+    "max": 392,
+    "min": 392
+   },
+   "movement_speed": -300
+  },
+  "req": {
+   "dexterity": 89,
+   "intelligence": 0,
+   "level": 56,
+   "strength": 0
+  },
+  "tags": [
+   "dex_armour",
+   "body_armour",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Hardwood Spear": {
   "class": "Spear",
@@ -10068,7 +10711,7 @@
   "class": "Body Armour",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 453,
@@ -10272,7 +10915,7 @@
   "class": "Helmet",
   "drop_level": 5,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 13,
@@ -10357,7 +11000,7 @@
   "class": "Helmet",
   "drop_level": 51,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 260,
@@ -10382,7 +11025,7 @@
   "class": "Helmet",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 19,
@@ -10502,7 +11145,7 @@
   "class": "Helmet",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 158,
@@ -10528,7 +11171,7 @@
   "class": "Gloves",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 105,
@@ -10553,7 +11196,7 @@
   "class": "Body Armour",
   "drop_level": 48,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 339,
@@ -10579,7 +11222,7 @@
   "class": "Boots",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 22,
@@ -10666,7 +11309,7 @@
   "class": "Helmet",
   "drop_level": 80,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 374,
@@ -10687,6 +11330,32 @@
    "default"
   ],
   "zh": "帝國巨盔"
+ },
+ "Imperial Robe": {
+  "class": "Body Armour",
+  "drop_level": 52,
+  "implicits": [],
+  "pool": "Body Armour#1",
+  "props": {
+   "energy_shield": {
+    "max": 115,
+    "min": 115
+   },
+   "movement_speed": -300
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 83,
+   "level": 52,
+   "strength": 0
+  },
+  "tags": [
+   "int_armour",
+   "body_armour",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Inquisitor Crown": {
   "class": "Helmet",
@@ -10753,7 +11422,7 @@
   "class": "Gloves",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 27,
@@ -10854,7 +11523,7 @@
   "class": "Body Armour",
   "drop_level": 11,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 115,
@@ -10905,39 +11574,11 @@
   ],
   "zh": "鋼鐵鏈錘"
  },
- "Iron Greatsword": {
-  "class": "Two Hand Sword",
-  "drop_level": 6,
-  "implicits": [],
-  "pool": "Two Hand Sword#1",
-  "props": {
-   "attack_time": 741,
-   "critical_strike_chance": 500,
-   "physical_damage_max": 23,
-   "physical_damage_min": 13,
-   "range": 16
-  },
-  "req": {
-   "dexterity": 9,
-   "intelligence": 0,
-   "level": 6,
-   "strength": 9
-  },
-  "tags": [
-   "ezomyte_basetype",
-   "sword",
-   "two_hand_weapon",
-   "twohand",
-   "weapon",
-   "default"
-  ],
-  "zh": "鍛鐵巨劍"
- },
  "Iron Greaves": {
   "class": "Boots",
   "drop_level": 11,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 57,
@@ -11343,7 +11984,7 @@
   "class": "Gloves",
   "drop_level": 26,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 23,
@@ -11455,7 +12096,7 @@
   "class": "Body Armour",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 355,
@@ -11582,33 +12223,6 @@
   ],
   "zh": "卡瑪薩頭冠"
  },
- "Keen Greatsword": {
-  "class": "Two Hand Sword",
-  "drop_level": 45,
-  "implicits": [],
-  "pool": "Two Hand Sword#1",
-  "props": {
-   "attack_time": 769,
-   "critical_strike_chance": 500,
-   "physical_damage_max": 94,
-   "physical_damage_min": 45,
-   "range": 16
-  },
-  "req": {
-   "dexterity": 45,
-   "intelligence": 0,
-   "level": 45,
-   "strength": 45
-  },
-  "tags": [
-   "sword",
-   "two_hand_weapon",
-   "twohand",
-   "weapon",
-   "default"
-  ],
-  "zh": "鋒利巨劍"
- },
  "Keth Raiment": {
   "class": "Body Armour",
   "drop_level": 28,
@@ -11686,7 +12300,7 @@
   "class": "Gloves",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 162,
@@ -11707,38 +12321,11 @@
   ],
   "zh": "騎士長手套"
  },
- "Kris Knife": {
-  "class": "Dagger",
-  "drop_level": 49,
-  "implicits": [],
-  "pool": "Dagger#1",
-  "props": {
-   "attack_time": 606,
-   "critical_strike_chance": 1500,
-   "physical_damage_max": 48,
-   "physical_damage_min": 16,
-   "range": 10
-  },
-  "req": {
-   "dexterity": 49,
-   "intelligence": 49,
-   "level": 49,
-   "strength": 0
-  },
-  "tags": [
-   "dagger",
-   "one_hand_weapon",
-   "onehand",
-   "weapon",
-   "default"
-  ],
-  "zh": "波刃刀"
- },
  "Lace Hood": {
   "class": "Helmet",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 84,
@@ -11764,7 +12351,7 @@
   "class": "Boots",
   "drop_level": 11,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 47,
@@ -11926,6 +12513,35 @@
   ],
   "zh": "格子便鞋"
  },
+ "Lavish Crown": {
+  "class": "Helmet",
+  "drop_level": 52,
+  "implicits": [],
+  "pool": "Helmet#6",
+  "props": {
+   "armour": {
+    "max": 146,
+    "min": 146
+   },
+   "energy_shield": {
+    "max": 42,
+    "min": 42
+   }
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 41,
+   "level": 52,
+   "strength": 41
+  },
+  "tags": [
+   "str_int_armour",
+   "helmet",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Layered Gauntlets": {
   "class": "Gloves",
   "drop_level": 16,
@@ -11960,7 +12576,7 @@
   "class": "Body Armour",
   "drop_level": 54,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 379,
@@ -11996,6 +12612,20 @@
    "default"
   ],
   "zh": "青金石戒指"
+ },
+ "Lead Trap": {
+  "class": "TrapTool",
+  "drop_level": 49,
+  "implicits": [],
+  "pool": "TrapTool#1",
+  "props": {},
+  "req": {},
+  "tags": [
+   "trap",
+   "twohand",
+   "default"
+  ],
+  "zh": null
  },
  "Leaden Greathammer": {
   "class": "Two Hand Mace",
@@ -12058,7 +12688,7 @@
   "class": "Body Armour",
   "drop_level": 1,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 30,
@@ -12085,7 +12715,7 @@
   "class": "Helmet",
   "drop_level": 50,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 231,
@@ -12106,6 +12736,31 @@
    "default"
   ],
   "zh": "皮革兜帽"
+ },
+ "Leatherplate Boots": {
+  "class": "Boots",
+  "drop_level": 52,
+  "implicits": [],
+  "pool": "Boots#5",
+  "props": {
+   "evasion": {
+    "max": 180,
+    "min": 180
+   }
+  },
+  "req": {
+   "dexterity": 69,
+   "intelligence": 0,
+   "level": 52,
+   "strength": 0
+  },
+  "tags": [
+   "dex_armour",
+   "boots",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Lesser Life Flask": {
   "class": "LifeFlask",
@@ -12207,7 +12862,7 @@
   "class": "Gloves",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 10,
@@ -12237,7 +12892,7 @@
   "class": "Boots",
   "drop_level": 51,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 195,
@@ -12262,7 +12917,7 @@
   "class": "Boots",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 118,
@@ -12288,7 +12943,7 @@
   "class": "Body Armour",
   "drop_level": 62,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 432,
@@ -12382,6 +13037,33 @@
    "default"
   ],
   "zh": "笨重魔符"
+ },
+ "Lumen Mace": {
+  "class": "One Hand Mace",
+  "drop_level": 52,
+  "implicits": [],
+  "pool": "One Hand Axe#1",
+  "props": {
+   "attack_time": 690,
+   "critical_strike_chance": 500,
+   "physical_damage_max": 60,
+   "physical_damage_min": 36,
+   "range": 13
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "level": 52,
+   "strength": 92
+  },
+  "tags": [
+   "mace",
+   "one_hand_weapon",
+   "onehand",
+   "weapon",
+   "default"
+  ],
+  "zh": null
  },
  "Lunar Amulet": {
   "class": "Amulet",
@@ -12791,7 +13473,7 @@
   "class": "Body Armour",
   "drop_level": 20,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 178,
@@ -12902,7 +13584,7 @@
   "class": "Helmet",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 341,
@@ -12954,7 +13636,7 @@
   "class": "Gloves",
   "drop_level": 80,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 187,
@@ -13005,6 +13687,20 @@
   ],
   "zh": "巨型長矛"
  },
+ "Medallion Trap": {
+  "class": "TrapTool",
+  "drop_level": 52,
+  "implicits": [],
+  "pool": "TrapTool#1",
+  "props": {},
+  "req": {},
+  "tags": [
+   "trap",
+   "twohand",
+   "default"
+  ],
+  "zh": null
+ },
  "Medium Life Flask": {
   "class": "LifeFlask",
   "drop_level": 4,
@@ -13037,7 +13733,7 @@
   "class": "Helmet",
   "drop_level": 48,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 246,
@@ -13115,7 +13811,7 @@
    "weapon",
    "default"
   ],
-  "zh": "單手刀"
+  "zh": null
  },
  "Metalworked Tower Shield": {
   "class": "Shield",
@@ -13215,6 +13911,36 @@
   ],
   "zh": "熔火之錘"
  },
+ "Monastic Garb": {
+  "class": "Body Armour",
+  "drop_level": 56,
+  "implicits": [],
+  "pool": "Body Armour#3",
+  "props": {
+   "energy_shield": {
+    "max": 67,
+    "min": 67
+   },
+   "evasion": {
+    "max": 216,
+    "min": 216
+   },
+   "movement_speed": -300
+  },
+  "req": {
+   "dexterity": 50,
+   "intelligence": 50,
+   "level": 56,
+   "strength": 0
+  },
+  "tags": [
+   "dex_int_armour",
+   "body_armour",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Monument Greataxe": {
   "class": "Two Hand Axe",
   "drop_level": 57,
@@ -13241,6 +13967,31 @@
    "default"
   ],
   "zh": "豐碑巨斧"
+ },
+ "Monument Greaves": {
+  "class": "Boots",
+  "drop_level": 52,
+  "implicits": [],
+  "pool": "Boots#6",
+  "props": {
+   "armour": {
+    "max": 199,
+    "min": 199
+   }
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "level": 52,
+   "strength": 69
+  },
+  "tags": [
+   "str_armour",
+   "boots",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Moon Dagger": {
   "class": "Dagger",
@@ -13298,11 +14049,44 @@
   ],
   "zh": "晨星"
  },
+ "Mosaic Targe": {
+  "class": "Shield",
+  "drop_level": 52,
+  "implicits": [],
+  "pool": "Buckler#2",
+  "props": {
+   "armour": {
+    "max": 91,
+    "min": 91
+   },
+   "block": 25,
+   "evasion": {
+    "max": 82,
+    "min": 82
+   },
+   "movement_speed": -150
+  },
+  "req": {
+   "dexterity": 41,
+   "intelligence": 0,
+   "level": 52,
+   "strength": 41
+  },
+  "tags": [
+   "str_dex_armour",
+   "str_dex_shield",
+   "karui_basetype",
+   "shield",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Moulded Mitts": {
   "class": "Gloves",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 89,
@@ -13355,7 +14139,7 @@
   "class": "Helmet",
   "drop_level": 51,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 235,
@@ -13404,11 +14188,36 @@
   ],
   "zh": "蕁麻魔符"
  },
+ "Noble Circlet": {
+  "class": "Helmet",
+  "drop_level": 52,
+  "implicits": [],
+  "pool": "Helmet#1",
+  "props": {
+   "energy_shield": {
+    "max": 76,
+    "min": 76
+   }
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 74,
+   "level": 52,
+   "strength": 0
+  },
+  "tags": [
+   "int_armour",
+   "helmet",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Noble Greathelm": {
   "class": "Helmet",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 297,
@@ -13548,7 +14357,7 @@
   "class": "Helmet",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 37,
@@ -13631,34 +14440,6 @@
    "default"
   ],
   "zh": "黑曜石匕首"
- },
- "Obsidian Greatsword": {
-  "class": "Two Hand Sword",
-  "drop_level": 36,
-  "implicits": [],
-  "pool": "Two Hand Sword#1",
-  "props": {
-   "attack_time": 800,
-   "critical_strike_chance": 500,
-   "physical_damage_max": 73,
-   "physical_damage_min": 49,
-   "range": 16
-  },
-  "req": {
-   "dexterity": 37,
-   "intelligence": 0,
-   "level": 36,
-   "strength": 37
-  },
-  "tags": [
-   "vaal_basetype",
-   "sword",
-   "two_hand_weapon",
-   "twohand",
-   "weapon",
-   "default"
-  ],
-  "zh": "黑曜石巨劍"
  },
  "Occultist Mantle": {
   "class": "Body Armour",
@@ -13776,7 +14557,7 @@
   "class": "Gloves",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 34,
@@ -13816,7 +14597,7 @@
   "class": "Gloves",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 48,
@@ -13969,7 +14750,7 @@
   "class": "Boots",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 256,
@@ -13994,7 +14775,7 @@
   "class": "Gloves",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 171,
@@ -14021,7 +14802,7 @@
   "implicits": [
    "Regenerate (1.5-2.5)% of maximum Life per second"
   ],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 496,
@@ -14224,7 +15005,7 @@
   "class": "Helmet",
   "drop_level": 75,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 357,
@@ -14273,7 +15054,7 @@
   "class": "Helmet",
   "drop_level": 54,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 43,
@@ -14329,7 +15110,7 @@
   "class": "Body Armour",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 320,
@@ -14355,7 +15136,7 @@
   "class": "Body Armour",
   "drop_level": 11,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 96,
@@ -14382,7 +15163,7 @@
   "class": "Gloves",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 34,
@@ -14640,6 +15421,34 @@
   ],
   "zh": "永凍長杖"
  },
+ "Phalanx Tower Shield": {
+  "class": "Shield",
+  "drop_level": 52,
+  "implicits": [],
+  "pool": "Shield#1",
+  "props": {
+   "armour": {
+    "max": 166,
+    "min": 166
+   },
+   "block": 26,
+   "movement_speed": -300
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "level": 52,
+   "strength": 74
+  },
+  "tags": [
+   "str_armour",
+   "str_shield",
+   "shield",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Piercing Crossbow": {
   "class": "Crossbow",
   "drop_level": 50,
@@ -14780,7 +15589,7 @@
   "class": "Boots",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 174,
@@ -14833,7 +15642,7 @@
   "class": "Gloves",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 116,
@@ -14853,32 +15662,6 @@
    "default"
   ],
   "zh": "鎧甲長手套"
- },
- "Plated Raiment": {
-  "class": "Body Armour",
-  "drop_level": 58,
-  "implicits": [],
-  "pool": "Body Armour#1",
-  "props": {
-   "energy_shield": {
-    "max": 126,
-    "min": 126
-   },
-   "movement_speed": -300
-  },
-  "req": {
-   "dexterity": 0,
-   "intelligence": 92,
-   "level": 58,
-   "strength": 0
-  },
-  "tags": [
-   "int_armour",
-   "body_armour",
-   "armour",
-   "default"
-  ],
-  "zh": "鎧甲之衣"
  },
  "Plated Vestments": {
   "class": "Body Armour",
@@ -14968,7 +15751,7 @@
   "class": "Gloves",
   "drop_level": 80,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 170,
@@ -15036,6 +15819,33 @@
    "default"
   ],
   "zh": "惡兆護身符"
+ },
+ "Precise Greathammer": {
+  "class": "Two Hand Mace",
+  "drop_level": 54,
+  "implicits": [],
+  "pool": "Two Hand Axe#1",
+  "props": {
+   "attack_time": 909,
+   "critical_strike_chance": 500,
+   "physical_damage_max": 118,
+   "physical_damage_min": 87,
+   "range": 15
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "level": 54,
+   "strength": 96
+  },
+  "tags": [
+   "mace",
+   "two_hand_weapon",
+   "twohand",
+   "weapon",
+   "default"
+  ],
+  "zh": null
  },
  "Primal Markings": {
   "class": "Body Armour",
@@ -15271,7 +16081,7 @@
   "class": "Boots",
   "drop_level": 75,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 41,
@@ -15300,7 +16110,7 @@
   "class": "Body Armour",
   "drop_level": 4,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 49,
@@ -15357,7 +16167,7 @@
   "class": "Body Armour",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 150,
@@ -15499,7 +16309,7 @@
   "class": "Boots",
   "drop_level": 1,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 15,
@@ -15661,7 +16471,7 @@
   "class": "Boots",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 174,
@@ -15687,7 +16497,7 @@
   "class": "Gloves",
   "drop_level": 54,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 124,
@@ -15722,6 +16532,20 @@
    "default"
   ],
   "zh": "精製裂痕戒指"
+ },
+ "Refined Trap": {
+  "class": "TrapTool",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "TrapTool#1",
+  "props": {},
+  "req": {},
+  "tags": [
+   "trap",
+   "twohand",
+   "default"
+  ],
+  "zh": null
  },
  "Reflecting Staff": {
   "class": "Staff",
@@ -15767,7 +16591,7 @@
    "weapon",
    "default"
   ],
-  "zh": "王權長劍"
+  "zh": null
  },
  "Rending Halberd": {
   "class": "Two Hand Axe",
@@ -15796,6 +16620,30 @@
    "default"
   ],
   "zh": "撕扯斧槍"
+ },
+ "Rending Staff": {
+  "class": "Staff",
+  "drop_level": 33,
+  "implicits": [],
+  "pool": "Staff#6",
+  "props": {},
+  "req": {
+   "dexterity": 0,
+   "intelligence": 60,
+   "level": 33,
+   "strength": 0
+  },
+  "tags": [
+   "no_fire_spell_mods",
+   "no_cold_spell_mods",
+   "no_lightning_spell_mods",
+   "no_physical_spell_mods",
+   "chaos_implicit_skill",
+   "staff",
+   "twohand",
+   "default"
+  ],
+  "zh": null
  },
  "Revered Vestments": {
   "class": "Body Armour",
@@ -15833,7 +16681,7 @@
   "class": "Body Armour",
   "drop_level": 22,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 168,
@@ -15917,7 +16765,7 @@
   "class": "Body Armour",
   "drop_level": 51,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 359,
@@ -15938,6 +16786,35 @@
    "default"
   ],
   "zh": "騎乘外套"
+ },
+ "Righteous Cuffs": {
+  "class": "Gloves",
+  "drop_level": 52,
+  "implicits": [],
+  "pool": "Gloves#1",
+  "props": {
+   "armour": {
+    "max": 73,
+    "min": 73
+   },
+   "energy_shield": {
+    "max": 21,
+    "min": 21
+   }
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 36,
+   "level": 52,
+   "strength": 36
+  },
+  "tags": [
+   "str_int_armour",
+   "gloves",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Ring": {
   "class": "Ring",
@@ -16069,34 +16946,6 @@
   ],
   "zh": "環鎖護手"
  },
- "Rippled Greatsword": {
-  "class": "Two Hand Sword",
-  "drop_level": 22,
-  "implicits": [],
-  "pool": "Two Hand Sword#1",
-  "props": {
-   "attack_time": 769,
-   "critical_strike_chance": 500,
-   "physical_damage_max": 52,
-   "physical_damage_min": 28,
-   "range": 16
-  },
-  "req": {
-   "dexterity": 24,
-   "intelligence": 0,
-   "level": 22,
-   "strength": 24
-  },
-  "tags": [
-   "maraketh_basetype",
-   "sword",
-   "two_hand_weapon",
-   "twohand",
-   "weapon",
-   "default"
-  ],
-  "zh": "波紋巨劍"
- },
  "River Raiment": {
   "class": "Body Armour",
   "drop_level": 54,
@@ -16127,7 +16976,7 @@
   "class": "Gloves",
   "drop_level": 11,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 38,
@@ -16167,6 +17016,35 @@
    "default"
   ],
   "zh": "咆哮長杖"
+ },
+ "Roaring Talisman": {
+  "class": "Talisman",
+  "drop_level": 58,
+  "implicits": [
+   "+(7-10) to Maximum Rage"
+  ],
+  "pool": "Talisman#1",
+  "props": {
+   "attack_time": 800,
+   "critical_strike_chance": 800,
+   "physical_damage_max": 96,
+   "physical_damage_min": 57,
+   "range": 12
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 47,
+   "level": 58,
+   "strength": 66
+  },
+  "tags": [
+   "talisman",
+   "two_hand_weapon",
+   "twohand",
+   "weapon",
+   "default"
+  ],
+  "zh": null
  },
  "Robust Crossbow": {
   "class": "Crossbow",
@@ -16261,7 +17139,7 @@
   "class": "Helmet",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 210,
@@ -16286,7 +17164,7 @@
   "class": "Boots",
   "drop_level": 1,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 22,
@@ -16385,7 +17263,7 @@
   "class": "Body Armour",
   "drop_level": 48,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 376,
@@ -16548,7 +17426,7 @@
   "class": "Gloves",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 20,
@@ -16813,7 +17691,7 @@
   "class": "Gloves",
   "drop_level": 54,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 110,
@@ -16988,7 +17866,7 @@
   "class": "Helmet",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 39,
@@ -17051,7 +17929,7 @@
   "class": "Gloves",
   "drop_level": 75,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 148,
@@ -17108,7 +17986,7 @@
   "class": "Gloves",
   "drop_level": 54,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 34,
@@ -17413,7 +18291,7 @@
   "class": "Gloves",
   "drop_level": 27,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 75,
@@ -17468,7 +18346,7 @@
   "class": "Gloves",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 42,
@@ -17612,7 +18490,7 @@
   "class": "Helmet",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 49,
@@ -17673,7 +18551,7 @@
   "class": "Boots",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 74,
@@ -17700,7 +18578,7 @@
   "class": "Gloves",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 19,
@@ -17731,7 +18609,7 @@
   "class": "Boots",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 229,
@@ -17816,7 +18694,7 @@
   "class": "Boots",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 178,
@@ -17875,7 +18753,7 @@
   "class": "Boots",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 146,
@@ -17989,7 +18867,7 @@
   "implicits": [
    "+(750-1000) to maximum Runic Ward"
   ],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "movement_speed": -500
   },
@@ -18071,7 +18949,7 @@
   "class": "Boots",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 25,
@@ -18101,7 +18979,7 @@
   "class": "Body Armour",
   "drop_level": 50,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 390,
@@ -18163,7 +19041,7 @@
   "class": "Boots",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 209,
@@ -18314,7 +19192,7 @@
   "class": "Helmet",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 233,
@@ -18406,7 +19284,7 @@
   "implicits": [
    "(30-40)% increased Stun Threshold"
   ],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 595,
@@ -18433,7 +19311,7 @@
   "class": "Helmet",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 210,
@@ -18462,7 +19340,7 @@
   "implicits": [
    "5% increased Movement Speed"
   ],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 406,
@@ -18490,7 +19368,7 @@
   "class": "Body Armour",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 320,
@@ -18972,7 +19850,7 @@
   "class": "Boots",
   "drop_level": 80,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 17,
@@ -19100,7 +19978,7 @@
   "class": "Helmet",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 227,
@@ -19189,7 +20067,7 @@
   "class": "Helmet",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 243,
@@ -19215,7 +20093,7 @@
   "class": "Gloves",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 116,
@@ -19303,7 +20181,7 @@
   "class": "Boots",
   "drop_level": 75,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 222,
@@ -19329,7 +20207,7 @@
   "class": "Boots",
   "drop_level": 80,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 124,
@@ -19560,7 +20438,7 @@
   "class": "Helmet",
   "drop_level": 54,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 252,
@@ -19586,7 +20464,7 @@
   "class": "Boots",
   "drop_level": 54,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 189,
@@ -19612,7 +20490,7 @@
   "class": "Body Armour",
   "drop_level": 54,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 401,
@@ -19665,7 +20543,7 @@
   "class": "Gloves",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 18,
@@ -19723,7 +20601,7 @@
   "class": "Helmet",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 177,
@@ -19784,7 +20662,7 @@
   "class": "Boots",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 63,
@@ -19870,7 +20748,7 @@
   "class": "Helmet",
   "drop_level": 10,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 16,
@@ -19995,7 +20873,7 @@
   "class": "Helmet",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 41,
@@ -20025,7 +20903,7 @@
   "class": "Gloves",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 137,
@@ -20220,13 +21098,13 @@
    "weapon",
    "default"
   ],
-  "zh": "符鍛墮落巨棍棒"
+  "zh": "符鍛伐倒巨棍棒"
  },
  "Runeforged Felt Cap": {
   "class": "Helmet",
   "drop_level": 10,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 58,
@@ -20253,7 +21131,7 @@
   "class": "Helmet",
   "drop_level": 51,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 260,
@@ -20280,7 +21158,7 @@
   "class": "Gloves",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 105,
@@ -20307,7 +21185,7 @@
   "class": "Gloves",
   "drop_level": 11,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 31,
@@ -20334,7 +21212,7 @@
   "class": "Boots",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 157,
@@ -20536,7 +21414,7 @@
   "class": "Boots",
   "drop_level": 5,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 10,
@@ -20567,7 +21445,7 @@
   "class": "Helmet",
   "drop_level": 80,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 154,
@@ -20594,7 +21472,7 @@
   "class": "Body Armour",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 270,
@@ -20622,7 +21500,7 @@
   "class": "Body Armour",
   "drop_level": 4,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 66,
@@ -20671,7 +21549,7 @@
   "class": "Gloves",
   "drop_level": 4,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 6,
@@ -20822,7 +21700,7 @@
   "class": "Gloves",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 33,
@@ -21002,7 +21880,7 @@
   "class": "Gloves",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 109,
@@ -21062,7 +21940,7 @@
   "class": "Gloves",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 42,
@@ -21088,7 +21966,7 @@
   "class": "Helmet",
   "drop_level": 80,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 24,
@@ -21422,7 +22300,7 @@
   "class": "Body Armour",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 363,
@@ -21511,7 +22389,7 @@
   "class": "Helmet",
   "drop_level": 5,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 13,
@@ -21570,7 +22448,7 @@
   "class": "Helmet",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 19,
@@ -21632,7 +22510,7 @@
   "class": "Helmet",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 158,
@@ -21659,7 +22537,7 @@
   "class": "Boots",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 22,
@@ -21721,7 +22599,7 @@
   "class": "Helmet",
   "drop_level": 80,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 169,
@@ -21811,7 +22689,7 @@
   "class": "Gloves",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 27,
@@ -21899,7 +22777,7 @@
   "class": "Body Armour",
   "drop_level": 11,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 115,
@@ -21927,7 +22805,7 @@
   "class": "Boots",
   "drop_level": 11,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 57,
@@ -22073,7 +22951,7 @@
   "class": "Gloves",
   "drop_level": 26,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 23,
@@ -22163,7 +23041,7 @@
   "class": "Body Armour",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 355,
@@ -22359,7 +23237,7 @@
   "class": "Gloves",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 153,
@@ -22385,7 +23263,7 @@
   "class": "Helmet",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 84,
@@ -22412,7 +23290,7 @@
   "class": "Boots",
   "drop_level": 11,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 47,
@@ -22527,7 +23405,7 @@
   "class": "Body Armour",
   "drop_level": 54,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 364,
@@ -22613,7 +23491,7 @@
   "class": "Body Armour",
   "drop_level": 1,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 30,
@@ -22641,7 +23519,7 @@
   "class": "Helmet",
   "drop_level": 50,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 231,
@@ -22694,7 +23572,7 @@
   "class": "Gloves",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 10,
@@ -22725,7 +23603,7 @@
   "class": "Boots",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 118,
@@ -22752,7 +23630,7 @@
   "class": "Body Armour",
   "drop_level": 62,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 345,
@@ -23025,7 +23903,7 @@
   "class": "Body Armour",
   "drop_level": 20,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 178,
@@ -23112,7 +23990,7 @@
   "class": "Helmet",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 279,
@@ -23138,7 +24016,7 @@
   "class": "Gloves",
   "drop_level": 80,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 78,
@@ -23193,7 +24071,7 @@
   "class": "Gloves",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 89,
@@ -23277,7 +24155,7 @@
   "class": "Helmet",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 238,
@@ -23458,7 +24336,7 @@
   "class": "Gloves",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 33,
@@ -23539,7 +24417,7 @@
   "class": "Boots",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 161,
@@ -23565,7 +24443,7 @@
   "class": "Gloves",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 120,
@@ -23593,7 +24471,7 @@
   "implicits": [
    "Regenerate (1.5-2.5)% of maximum Life per second"
   ],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 327,
@@ -23681,7 +24559,7 @@
   "class": "Helmet",
   "drop_level": 75,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 351,
@@ -23707,7 +24585,7 @@
   "class": "Helmet",
   "drop_level": 54,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 39,
@@ -23737,7 +24615,7 @@
   "class": "Body Armour",
   "drop_level": 11,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 96,
@@ -23765,7 +24643,7 @@
   "class": "Gloves",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 34,
@@ -24101,7 +24979,7 @@
   "class": "Gloves",
   "drop_level": 80,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 77,
@@ -24194,7 +25072,7 @@
   "class": "Boots",
   "drop_level": 75,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 40,
@@ -24224,7 +25102,7 @@
   "class": "Body Armour",
   "drop_level": 4,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 49,
@@ -24252,7 +25130,7 @@
   "class": "Body Armour",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 150,
@@ -24343,7 +25221,7 @@
   "class": "Boots",
   "drop_level": 1,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 15,
@@ -24400,7 +25278,7 @@
   "class": "Boots",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 174,
@@ -24427,7 +25305,7 @@
   "class": "Gloves",
   "drop_level": 54,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 119,
@@ -24453,7 +25331,7 @@
   "class": "Body Armour",
   "drop_level": 22,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 168,
@@ -24599,7 +25477,7 @@
   "class": "Gloves",
   "drop_level": 11,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 38,
@@ -24689,7 +25567,7 @@
   "class": "Boots",
   "drop_level": 1,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 22,
@@ -24772,7 +25650,7 @@
   "class": "Body Armour",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 362,
@@ -24799,7 +25677,7 @@
   "class": "Body Armour",
   "drop_level": 1,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 45,
@@ -24827,7 +25705,7 @@
   "class": "Helmet",
   "drop_level": 1,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 29,
@@ -25156,7 +26034,7 @@
   "class": "Body Armour",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 240,
@@ -25252,7 +26130,7 @@
   "class": "Gloves",
   "drop_level": 28,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 68,
@@ -25310,7 +26188,7 @@
   "class": "Gloves",
   "drop_level": 80,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 10,
@@ -25435,7 +26313,7 @@
   "class": "Boots",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 170,
@@ -25461,7 +26339,7 @@
   "class": "Body Armour",
   "drop_level": 36,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 260,
@@ -25489,7 +26367,7 @@
   "class": "Helmet",
   "drop_level": 1,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 19,
@@ -25672,7 +26550,7 @@
   "class": "Body Armour",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 128,
@@ -25789,7 +26667,7 @@
   "class": "Gloves",
   "drop_level": 80,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 21,
@@ -25902,7 +26780,7 @@
   "class": "Body Armour",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 226,
@@ -25929,7 +26807,7 @@
   "class": "Body Armour",
   "drop_level": 51,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 359,
@@ -25957,7 +26835,7 @@
   "class": "Helmet",
   "drop_level": 75,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 52,
@@ -26020,7 +26898,7 @@
   "class": "Body Armour",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 258,
@@ -26047,7 +26925,7 @@
   "class": "Helmet",
   "drop_level": 12,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 80,
@@ -26074,7 +26952,7 @@
   "class": "Helmet",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 37,
@@ -26105,7 +26983,7 @@
   "class": "Gloves",
   "drop_level": 12,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 15,
@@ -26158,7 +27036,7 @@
   "class": "Gloves",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 113,
@@ -26272,7 +27150,7 @@
   "class": "Gloves",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 79,
@@ -26299,7 +27177,7 @@
   "class": "Gloves",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 15,
@@ -26330,7 +27208,7 @@
   "class": "Helmet",
   "drop_level": 27,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 149,
@@ -26449,7 +27327,7 @@
   "class": "Gloves",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 139,
@@ -26475,7 +27353,7 @@
   "class": "Body Armour",
   "drop_level": 27,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 228,
@@ -26562,7 +27440,7 @@
   "class": "Boots",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 28,
@@ -26589,38 +27467,11 @@
   ],
   "zh": "符鍛鋼尖輕鞋"
  },
- "Runeforged Steeltoe Boots": {
-  "class": "Boots",
-  "drop_level": 28,
-  "implicits": [],
-  "pool": "Boots#4",
-  "props": {
-   "evasion": {
-    "max": 102,
-    "min": 102
-   }
-  },
-  "req": {
-   "dexterity": 39,
-   "intelligence": 0,
-   "level": 28,
-   "strength": 0
-  },
-  "tags": [
-   "dex_armour",
-   "maraketh_basetype",
-   "runeforged",
-   "boots",
-   "armour",
-   "default"
-  ],
-  "zh": "符鍛鐵趾長靴"
- },
  "Runeforged Stitched Gloves": {
   "class": "Gloves",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 18,
@@ -26647,7 +27498,7 @@
   "class": "Gloves",
   "drop_level": 1,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 15,
@@ -26674,7 +27525,7 @@
   "class": "Body Armour",
   "drop_level": 62,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 417,
@@ -26701,7 +27552,7 @@
   "class": "Boots",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 133,
@@ -26851,7 +27702,7 @@
   "class": "Boots",
   "drop_level": 54,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 179,
@@ -26871,7 +27722,7 @@
    "armour",
    "default"
   ],
-  "zh": "符鍛鑲釘長靴"
+  "zh": "符鍛鉚釘長靴"
  },
  "Runeforged Studded Greatclub": {
   "class": "Two Hand Mace",
@@ -26940,7 +27791,7 @@
   "class": "Body Armour",
   "drop_level": 26,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 194,
@@ -26968,7 +27819,7 @@
   "class": "Gloves",
   "drop_level": 1,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 10,
@@ -26995,7 +27846,7 @@
   "class": "Helmet",
   "drop_level": 26,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 127,
@@ -27024,7 +27875,7 @@
   "implicits": [
    "(30-20)% reduced Slowing Potency of Debuffs on You"
   ],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 442,
@@ -27078,7 +27929,7 @@
   "class": "Boots",
   "drop_level": 80,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 127,
@@ -27163,7 +28014,7 @@
   "class": "Gloves",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 49,
@@ -27283,7 +28134,7 @@
   "class": "Boots",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 15,
@@ -27373,7 +28224,7 @@
   "class": "Gloves",
   "drop_level": 1,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 9,
@@ -27431,7 +28282,7 @@
   "class": "Helmet",
   "drop_level": 75,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 320,
@@ -27457,7 +28308,7 @@
   "class": "Boots",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 30,
@@ -27487,7 +28338,7 @@
   "class": "Helmet",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 30,
@@ -27518,7 +28369,7 @@
   "class": "Boots",
   "drop_level": 27,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 112,
@@ -27601,7 +28452,7 @@
   "implicits": [
    "(30-40)% increased Stun Threshold"
   ],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 446,
@@ -27661,7 +28512,7 @@
   "class": "Body Armour",
   "drop_level": 37,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 298,
@@ -27689,7 +28540,7 @@
   "class": "Gloves",
   "drop_level": 75,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 49,
@@ -27715,7 +28566,7 @@
   "class": "Boots",
   "drop_level": 75,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 253,
@@ -27741,7 +28592,7 @@
   "class": "Gloves",
   "drop_level": 75,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 169,
@@ -27796,7 +28647,7 @@
   "class": "Gloves",
   "drop_level": 75,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 26,
@@ -27858,7 +28709,7 @@
   "class": "Helmet",
   "drop_level": 28,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 27,
@@ -28002,7 +28853,7 @@
   "class": "Helmet",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 179,
@@ -28115,7 +28966,7 @@
   "class": "Boots",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 35,
@@ -28176,7 +29027,7 @@
   "class": "Gloves",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 23,
@@ -28299,7 +29150,7 @@
   "implicits": [
    "+(15-25)% of Armour also applies to Elemental Damage"
   ],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 466,
@@ -28327,7 +29178,7 @@
   "class": "Helmet",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 305,
@@ -28384,7 +29235,7 @@
   "class": "Helmet",
   "drop_level": 36,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 191,
@@ -28715,7 +29566,7 @@
   "class": "Helmet",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 290,
@@ -28768,7 +29619,7 @@
   "class": "Helmet",
   "drop_level": 54,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 219,
@@ -28794,7 +29645,7 @@
   "class": "Helmet",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 99,
@@ -28881,7 +29732,7 @@
   "implicits": [
    "(30-40)% increased Elemental Ailment Threshold"
   ],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 298,
@@ -29233,61 +30084,6 @@
   ],
   "zh": "符煉靈鹿法器"
  },
- "Runemastered Armoured Cap": {
-  "class": "Helmet",
-  "drop_level": 65,
-  "implicits": [],
-  "pool": "Helmet#3",
-  "props": {
-   "evasion": {
-    "max": 178,
-    "min": 178
-   }
-  },
-  "req": {
-   "dexterity": 91,
-   "intelligence": 0,
-   "level": 65,
-   "strength": 0
-  },
-  "tags": [
-   "dex_armour",
-   "runeforged",
-   "helmet",
-   "armour",
-   "default"
-  ],
-  "zh": "符煉裝甲便帽"
- },
- "Runemastered Armoured Vest": {
-  "class": "Body Armour",
-  "drop_level": 80,
-  "implicits": [
-   "(30-40)% increased Elemental Ailment Threshold"
-  ],
-  "pool": "Body Armour#5",
-  "props": {
-   "evasion": {
-    "max": 361,
-    "min": 361
-   },
-   "movement_speed": -300
-  },
-  "req": {
-   "dexterity": 121,
-   "intelligence": 0,
-   "level": 80,
-   "strength": 0
-  },
-  "tags": [
-   "dex_armour",
-   "runeforged",
-   "body_armour",
-   "armour",
-   "default"
-  ],
-  "zh": "符煉裝甲背心"
- },
  "Runemastered Array Buckler": {
   "class": "Buckler",
   "drop_level": 60,
@@ -29474,7 +30270,7 @@
   "class": "Gloves",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 80,
@@ -29625,7 +30421,7 @@
   "implicits": [
    "5% increased Movement Speed"
   ],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 135,
@@ -29742,7 +30538,7 @@
   "class": "Boots",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 178,
@@ -29832,7 +30628,7 @@
   "class": "Helmet",
   "drop_level": 55,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 202,
@@ -29923,7 +30719,7 @@
   "class": "Helmet",
   "drop_level": 56,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 129,
@@ -30098,7 +30894,7 @@
   "class": "Helmet",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 40,
@@ -30247,7 +31043,7 @@
   "class": "Helmet",
   "drop_level": 55,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 209,
@@ -30310,7 +31106,7 @@
   "implicits": [
    "5% increased Movement Speed"
   ],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 94,
@@ -30337,7 +31133,7 @@
   "class": "Gloves",
   "drop_level": 52,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 26,
@@ -30386,35 +31182,6 @@
   ],
   "zh": "符煉紋刻法器"
  },
- "Runemastered Enlightened Robe": {
-  "class": "Body Armour",
-  "drop_level": 75,
-  "implicits": [
-   "(40-50)% increased Mana Regeneration Rate"
-  ],
-  "pool": "Body Armour#1",
-  "props": {
-   "energy_shield": {
-    "max": 124,
-    "min": 124
-   },
-   "movement_speed": -300
-  },
-  "req": {
-   "dexterity": 0,
-   "intelligence": 121,
-   "level": 75,
-   "strength": 0
-  },
-  "tags": [
-   "int_armour",
-   "runeforged",
-   "body_armour",
-   "armour",
-   "default"
-  ],
-  "zh": "符煉啟蒙長袍"
- },
  "Runemastered Explorer Armour": {
   "class": "Body Armour",
   "drop_level": 55,
@@ -30451,7 +31218,7 @@
   "class": "Body Armour",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 338,
@@ -30478,7 +31245,7 @@
   "class": "Helmet",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 40,
@@ -30645,13 +31412,13 @@
    "weapon",
    "default"
   ],
-  "zh": "符煉墮落巨棍棒"
+  "zh": "符煉伐倒巨棍棒"
  },
  "Runemastered Felt Cap": {
   "class": "Helmet",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 134,
@@ -30678,7 +31445,7 @@
   "class": "Helmet",
   "drop_level": 55,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 334,
@@ -30705,7 +31472,7 @@
   "class": "Gloves",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 52,
@@ -30732,7 +31499,7 @@
   "class": "Gloves",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 63,
@@ -30759,7 +31526,7 @@
   "class": "Body Armour",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 231,
@@ -30787,7 +31554,7 @@
   "class": "Gloves",
   "drop_level": 55,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 17,
@@ -30817,7 +31584,7 @@
   "class": "Gloves",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {},
   "req": {
    "dexterity": 27,
@@ -31390,7 +32157,7 @@
   "class": "Helmet",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 10,
@@ -31449,7 +32216,7 @@
   "class": "Helmet",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 23,
@@ -31511,7 +32278,7 @@
   "class": "Helmet",
   "drop_level": 40,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 73,
@@ -31538,7 +32305,7 @@
   "class": "Boots",
   "drop_level": 40,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 23,
@@ -31602,7 +32369,7 @@
   "class": "Gloves",
   "drop_level": 55,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 47,
@@ -31690,7 +32457,7 @@
   "class": "Body Armour",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 260,
@@ -31720,7 +32487,7 @@
   "implicits": [
    "5% increased Movement Speed"
   ],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 120,
@@ -31835,7 +32602,7 @@
   "class": "Gloves",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 21,
@@ -31958,7 +32725,7 @@
   "implicits": [
    "5% increased Movement Speed"
   ],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 54,
@@ -32075,7 +32842,7 @@
   "class": "Body Armour",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 82,
@@ -32103,7 +32870,7 @@
   "class": "Helmet",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 266,
@@ -32130,7 +32897,7 @@
   "class": "Gloves",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 12,
@@ -32161,7 +32928,7 @@
   "class": "Boots",
   "drop_level": 40,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 99,
@@ -32342,7 +33109,7 @@
   "class": "Body Armour",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 275,
@@ -32401,7 +33168,7 @@
   "class": "Gloves",
   "drop_level": 55,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 70,
@@ -32612,7 +33379,7 @@
   "class": "Body Armour",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 219,
@@ -32640,7 +33407,7 @@
   "class": "Gloves",
   "drop_level": 55,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 30,
@@ -32756,33 +33523,6 @@
   ],
   "zh": "符煉鋼板輕盾"
  },
- "Runemastered Plated Raiment": {
-  "class": "Body Armour",
-  "drop_level": 65,
-  "implicits": [],
-  "pool": "Body Armour#1",
-  "props": {
-   "energy_shield": {
-    "max": 124,
-    "min": 124
-   },
-   "movement_speed": -300
-  },
-  "req": {
-   "dexterity": 0,
-   "intelligence": 103,
-   "level": 65,
-   "strength": 0
-  },
-  "tags": [
-   "int_armour",
-   "runeforged",
-   "body_armour",
-   "armour",
-   "default"
-  ],
-  "zh": "符煉鎧甲之衣"
- },
  "Runemastered Plumed Focus": {
   "class": "Focus",
   "drop_level": 75,
@@ -32845,7 +33585,7 @@
   "class": "Body Armour",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 178,
@@ -32937,7 +33677,7 @@
   "class": "Body Armour",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 219,
@@ -33026,7 +33766,7 @@
   "class": "Gloves",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 80,
@@ -33118,7 +33858,7 @@
   "implicits": [
    "10% increased Movement Speed"
   ],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 150,
@@ -33167,7 +33907,7 @@
   "class": "Body Armour",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 244,
@@ -33195,7 +33935,7 @@
   "class": "Helmet",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 360,
@@ -33355,7 +34095,7 @@
   "class": "Body Armour",
   "drop_level": 55,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 270,
@@ -33383,7 +34123,7 @@
   "class": "Gloves",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 76,
@@ -33443,7 +34183,7 @@
   "class": "Body Armour",
   "drop_level": 55,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 385,
@@ -33471,7 +34211,7 @@
   "class": "Helmet",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {},
   "req": {
    "dexterity": 54,
@@ -33556,7 +34296,7 @@
   "class": "Body Armour",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 164,
@@ -33673,7 +34413,7 @@
   "class": "Body Armour",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 406,
@@ -33701,7 +34441,7 @@
   "class": "Helmet",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 140,
@@ -33728,7 +34468,7 @@
   "class": "Helmet",
   "drop_level": 55,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 39,
@@ -33759,7 +34499,7 @@
   "class": "Gloves",
   "drop_level": 39,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 24,
@@ -33816,7 +34556,7 @@
   "class": "Gloves",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 72,
@@ -33843,7 +34583,7 @@
   "class": "Gloves",
   "drop_level": 55,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 12,
@@ -33873,7 +34613,7 @@
   "class": "Helmet",
   "drop_level": 40,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 115,
@@ -33996,7 +34736,7 @@
   "class": "Body Armour",
   "drop_level": 40,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 271,
@@ -34024,7 +34764,7 @@
   "class": "Gloves",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 30,
@@ -34051,7 +34791,7 @@
   "class": "Gloves",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 50,
@@ -34078,7 +34818,7 @@
   "class": "Boots",
   "drop_level": 55,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 157,
@@ -34134,7 +34874,7 @@
   "class": "Body Armour",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 384,
@@ -34190,7 +34930,7 @@
   "class": "Body Armour",
   "drop_level": 40,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 301,
@@ -34218,7 +34958,7 @@
   "class": "Gloves",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 63,
@@ -34273,7 +35013,7 @@
   "class": "Gloves",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 95,
@@ -34362,7 +35102,7 @@
   "implicits": [
    "5% increased Movement Speed"
   ],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 19,
@@ -34425,7 +35165,7 @@
   "class": "Gloves",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 114,
@@ -34508,7 +35248,7 @@
   "class": "Gloves",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 18,
@@ -34535,7 +35275,7 @@
   "class": "Helmet",
   "drop_level": 52,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 33,
@@ -34568,7 +35308,7 @@
   "implicits": [
    "5% increased Movement Speed"
   ],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 79,
@@ -34649,7 +35389,7 @@
   "class": "Gloves",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 15,
@@ -34679,7 +35419,7 @@
   "class": "Body Armour",
   "drop_level": 55,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 340,
@@ -34768,7 +35508,7 @@
   "class": "Helmet",
   "drop_level": 40,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 26,
@@ -34799,7 +35539,7 @@
   "class": "Boots",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 26,
@@ -34829,7 +35569,7 @@
   "class": "Helmet",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 222,
@@ -34960,7 +35700,7 @@
   "class": "Helmet",
   "drop_level": 55,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 139,
@@ -35103,7 +35843,7 @@
   "class": "Helmet",
   "drop_level": 55,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 111,
@@ -35309,7 +36049,7 @@
   "class": "Helmet",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 170,
@@ -35411,7 +36151,7 @@
   "class": "Body Armour",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 412,
@@ -35437,7 +36177,7 @@
   "class": "Body Armour",
   "drop_level": 1,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 45,
@@ -35464,7 +36204,7 @@
   "class": "Helmet",
   "drop_level": 1,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 29,
@@ -35730,7 +36470,7 @@
   "class": "Body Armour",
   "drop_level": 51,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 397,
@@ -36032,7 +36772,7 @@
   "class": "Body Armour",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 240,
@@ -36153,7 +36893,7 @@
   "class": "Gloves",
   "drop_level": 28,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 68,
@@ -36209,7 +36949,7 @@
   "class": "Gloves",
   "drop_level": 80,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 29,
@@ -36326,11 +37066,36 @@
   ],
   "zh": "絲克瑪紋章盾"
  },
+ "Sentinel Greathelm": {
+  "class": "Helmet",
+  "drop_level": 52,
+  "implicits": [],
+  "pool": "Helmet#4",
+  "props": {
+   "armour": {
+    "max": 265,
+    "min": 265
+   }
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "level": 52,
+   "strength": 74
+  },
+  "tags": [
+   "str_armour",
+   "helmet",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Serpentscale Boots": {
   "class": "Boots",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 203,
@@ -36355,7 +37120,7 @@
   "class": "Body Armour",
   "drop_level": 36,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 260,
@@ -36397,7 +37162,7 @@
   "class": "Helmet",
   "drop_level": 1,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 19,
@@ -36418,6 +37183,35 @@
    "default"
   ],
   "zh": "破舊兜帽"
+ },
+ "Shaded Mask": {
+  "class": "Helmet",
+  "drop_level": 52,
+  "implicits": [],
+  "pool": "Helmet#3",
+  "props": {
+   "energy_shield": {
+    "max": 42,
+    "min": 42
+   },
+   "evasion": {
+    "max": 132,
+    "min": 132
+   }
+  },
+  "req": {
+   "dexterity": 41,
+   "intelligence": 41,
+   "level": 52,
+   "strength": 0
+  },
+  "tags": [
+   "dex_int_armour",
+   "helmet",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Shaman Mantle": {
   "class": "Body Armour",
@@ -36622,7 +37416,7 @@
   "class": "Body Armour",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 128,
@@ -36736,6 +37530,35 @@
   ],
   "zh": "符印紋章盾"
  },
+ "Signet Cuffs": {
+  "class": "Gloves",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Gloves#1",
+  "props": {
+   "armour": {
+    "max": 89,
+    "min": 89
+   },
+   "energy_shield": {
+    "max": 25,
+    "min": 25
+   }
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 44,
+   "level": 65,
+   "strength": 44
+  },
+  "tags": [
+   "str_int_armour",
+   "gloves",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Silk Robe": {
   "class": "Body Armour",
   "drop_level": 22,
@@ -36809,7 +37632,7 @@
   "class": "Boots",
   "drop_level": 51,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 31,
@@ -36928,7 +37751,7 @@
   "class": "Gloves",
   "drop_level": 80,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 54,
@@ -36982,7 +37805,7 @@
   "class": "Helmet",
   "drop_level": 51,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 41,
@@ -37066,7 +37889,7 @@
   "class": "Boots",
   "drop_level": 51,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 177,
@@ -37205,7 +38028,7 @@
   "class": "Body Armour",
   "drop_level": 70,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 519,
@@ -37287,7 +38110,7 @@
   "class": "Body Armour",
   "drop_level": 51,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 359,
@@ -37371,7 +38194,7 @@
   "class": "Helmet",
   "drop_level": 75,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 55,
@@ -37475,7 +38298,7 @@
   "class": "Body Armour",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 570,
@@ -37501,7 +38324,7 @@
   "class": "Helmet",
   "drop_level": 12,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 80,
@@ -37612,7 +38435,7 @@
   "class": "Helmet",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 37,
@@ -37642,7 +38465,7 @@
   "class": "Gloves",
   "drop_level": 12,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 15,
@@ -37689,11 +38512,25 @@
   ],
   "zh": "巫術頭冠"
  },
+ "Spike Trap": {
+  "class": "TrapTool",
+  "drop_level": 38,
+  "implicits": [],
+  "pool": "TrapTool#1",
+  "props": {},
+  "req": {},
+  "tags": [
+   "trap",
+   "twohand",
+   "default"
+  ],
+  "zh": null
+ },
  "Spiked Bracers": {
   "class": "Gloves",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 135,
@@ -37832,7 +38669,7 @@
   "class": "Gloves",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 79,
@@ -37886,7 +38723,7 @@
   "class": "Gloves",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 15,
@@ -37916,7 +38753,7 @@
   "class": "Helmet",
   "drop_level": 27,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 149,
@@ -38128,7 +38965,7 @@
   "class": "Gloves",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 148,
@@ -38198,7 +39035,7 @@
   "class": "Body Armour",
   "drop_level": 27,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 228,
@@ -38309,7 +39146,7 @@
   "class": "Boots",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 28,
@@ -38335,32 +39172,6 @@
   ],
   "zh": "鋼尖輕鞋"
  },
- "Steeltoe Boots": {
-  "class": "Boots",
-  "drop_level": 28,
-  "implicits": [],
-  "pool": "Boots#4",
-  "props": {
-   "evasion": {
-    "max": 102,
-    "min": 102
-   }
-  },
-  "req": {
-   "dexterity": 39,
-   "intelligence": 0,
-   "level": 28,
-   "strength": 0
-  },
-  "tags": [
-   "dex_armour",
-   "maraketh_basetype",
-   "boots",
-   "armour",
-   "default"
-  ],
-  "zh": "鐵趾長靴"
- },
  "Stellar Amulet": {
   "class": "Amulet",
   "drop_level": 25,
@@ -38380,7 +39191,7 @@
   "class": "Gloves",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 18,
@@ -38406,7 +39217,7 @@
   "class": "Gloves",
   "drop_level": 1,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 15,
@@ -38427,6 +39238,38 @@
    "default"
   ],
   "zh": "結實長手套"
+ },
+ "Stoic Crest Shield": {
+  "class": "Shield",
+  "drop_level": 52,
+  "implicits": [],
+  "pool": "Shield#2",
+  "props": {
+   "armour": {
+    "max": 91,
+    "min": 91
+   },
+   "block": 25,
+   "energy_shield": {
+    "max": 26,
+    "min": 26
+   },
+   "movement_speed": -150
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 41,
+   "level": 52,
+   "strength": 41
+  },
+  "tags": [
+   "str_int_armour",
+   "str_int_shield",
+   "shield",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Stoic Sceptre": {
   "class": "Sceptre",
@@ -38467,7 +39310,7 @@
   "class": "Body Armour",
   "drop_level": 62,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 474,
@@ -38519,39 +39362,11 @@
   ],
   "zh": "岩石鏈錘"
  },
- "Stone Greatsword": {
-  "class": "Two Hand Sword",
-  "drop_level": 33,
-  "implicits": [],
-  "pool": "Two Hand Sword#1",
-  "props": {
-   "attack_time": 769,
-   "critical_strike_chance": 500,
-   "physical_damage_max": 67,
-   "physical_damage_min": 40,
-   "range": 16
-  },
-  "req": {
-   "dexterity": 34,
-   "intelligence": 0,
-   "level": 33,
-   "strength": 34
-  },
-  "tags": [
-   "vaal_basetype",
-   "sword",
-   "two_hand_weapon",
-   "twohand",
-   "weapon",
-   "default"
-  ],
-  "zh": "岩石巨劍"
- },
  "Stone Greaves": {
   "class": "Boots",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 133,
@@ -38724,7 +39539,7 @@
   "class": "Body Armour",
   "drop_level": 52,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 366,
@@ -38864,7 +39679,7 @@
   "class": "Boots",
   "drop_level": 54,
   "implicits": [],
-  "pool": "Boots#4",
+  "pool": "Boots#5",
   "props": {
    "evasion": {
     "max": 186,
@@ -38883,7 +39698,7 @@
    "armour",
    "default"
   ],
-  "zh": "鑲釘長靴"
+  "zh": "鉚釘長靴"
  },
  "Studded Greatclub": {
   "class": "Two Hand Mace",
@@ -38912,6 +39727,31 @@
    "default"
   ],
   "zh": "鑲釘巨棍棒"
+ },
+ "Studded Sandals": {
+  "class": "Boots",
+  "drop_level": 52,
+  "implicits": [],
+  "pool": "Boots#2",
+  "props": {
+   "energy_shield": {
+    "max": 57,
+    "min": 57
+   }
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 69,
+   "level": 52,
+   "strength": 0
+  },
+  "tags": [
+   "int_armour",
+   "boots",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Studded Targe": {
   "class": "Shield",
@@ -38950,7 +39790,7 @@
   "class": "Body Armour",
   "drop_level": 26,
   "implicits": [],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 194,
@@ -39006,7 +39846,7 @@
   "class": "Gloves",
   "drop_level": 1,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 10,
@@ -39032,7 +39872,7 @@
   "class": "Helmet",
   "drop_level": 26,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 127,
@@ -39058,7 +39898,7 @@
   "class": "Gloves",
   "drop_level": 51,
   "implicits": [],
-  "pool": "Gloves#4",
+  "pool": "Gloves#5",
   "props": {
    "evasion": {
     "max": 118,
@@ -39114,7 +39954,7 @@
   "implicits": [
    "(30-20)% reduced Slowing Potency of Debuffs on You"
   ],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 451,
@@ -39135,33 +39975,6 @@
    "default"
   ],
   "zh": "迅疾潛獵者外套"
- },
- "Sword Spear": {
-  "class": "Spear",
-  "drop_level": 52,
-  "implicits": [],
-  "pool": "Spear#1",
-  "props": {
-   "attack_time": 625,
-   "critical_strike_chance": 500,
-   "physical_damage_max": 56,
-   "physical_damage_min": 30,
-   "range": 15
-  },
-  "req": {
-   "dexterity": 72,
-   "intelligence": 0,
-   "level": 52,
-   "strength": 29
-  },
-  "tags": [
-   "spear",
-   "one_hand_weapon",
-   "onehand",
-   "weapon",
-   "default"
-  ],
-  "zh": "劍刃長矛"
  },
  "Tasalian Focus": {
   "class": "Focus",
@@ -39193,7 +40006,7 @@
   "class": "Boots",
   "drop_level": 80,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 280,
@@ -39362,7 +40175,7 @@
   "class": "Gloves",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 49,
@@ -39615,7 +40428,7 @@
   "class": "Boots",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 15,
@@ -39772,7 +40585,7 @@
   "class": "Gloves",
   "drop_level": 52,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 132,
@@ -39881,7 +40694,7 @@
   "class": "Gloves",
   "drop_level": 1,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 9,
@@ -39932,6 +40745,31 @@
    "default"
   ],
   "zh": "圖騰巨棍棒"
+ },
+ "Totemic Greaves": {
+  "class": "Boots",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Boots#6",
+  "props": {
+   "armour": {
+    "max": 244,
+    "min": 244
+   }
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "level": 65,
+   "strength": 86
+  },
+  "tags": [
+   "str_armour",
+   "boots",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Toxic Quiver": {
   "class": "Quiver",
@@ -40010,7 +40848,7 @@
   "class": "Helmet",
   "drop_level": 75,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 326,
@@ -40094,7 +40932,7 @@
   "class": "Boots",
   "drop_level": 59,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 34,
@@ -40152,7 +40990,7 @@
   "class": "Helmet",
   "drop_level": 33,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 30,
@@ -40182,7 +41020,7 @@
   "class": "Boots",
   "drop_level": 27,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 112,
@@ -40255,6 +41093,31 @@
    "default"
   ],
   "zh": "枝條法器"
+ },
+ "Twilight Tiara": {
+  "class": "Helmet",
+  "drop_level": 58,
+  "implicits": [],
+  "pool": "Helmet#1",
+  "props": {
+   "energy_shield": {
+    "max": 82,
+    "min": 82
+   }
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 82,
+   "level": 58,
+   "strength": 0
+  },
+  "tags": [
+   "int_armour",
+   "helmet",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Twin Bow": {
   "class": "Bow",
@@ -40438,33 +41301,6 @@
   ],
   "zh": "終極魔力藥劑"
  },
- "Ultra Greatsword": {
-  "class": "Two Hand Sword",
-  "drop_level": 65,
-  "implicits": [],
-  "pool": "Two Hand Sword#1",
-  "props": {
-   "attack_time": 769,
-   "critical_strike_chance": 500,
-   "physical_damage_max": 119,
-   "physical_damage_min": 72,
-   "range": 16
-  },
-  "req": {
-   "dexterity": 63,
-   "intelligence": 0,
-   "level": 65,
-   "strength": 63
-  },
-  "tags": [
-   "sword",
-   "two_hand_weapon",
-   "twohand",
-   "weapon",
-   "default"
-  ],
-  "zh": "終極巨劍"
- },
  "Unset Ring": {
   "class": "Ring",
   "drop_level": 44,
@@ -40479,6 +41315,20 @@
    "default"
   ],
   "zh": "潛能之戒"
+ },
+ "Urn Trap": {
+  "class": "TrapTool",
+  "drop_level": 16,
+  "implicits": [],
+  "pool": "TrapTool#1",
+  "props": {},
+  "req": {},
+  "tags": [
+   "trap",
+   "twohand",
+   "default"
+  ],
+  "zh": null
  },
  "Utility Belt": {
   "class": "Belt",
@@ -40499,7 +41349,7 @@
   "class": "Gloves",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 25,
@@ -40530,7 +41380,7 @@
   "implicits": [
    "(30-40)% increased Stun Threshold"
   ],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 496,
@@ -40588,7 +41438,7 @@
   "class": "Body Armour",
   "drop_level": 37,
   "implicits": [],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 298,
@@ -40615,7 +41465,7 @@
   "class": "Gloves",
   "drop_level": 75,
   "implicits": [],
-  "pool": "Gloves#5",
+  "pool": "Gloves#2",
   "props": {
    "energy_shield": {
     "max": 51,
@@ -40640,7 +41490,7 @@
   "class": "Boots",
   "drop_level": 75,
   "implicits": [],
-  "pool": "Boots#5",
+  "pool": "Boots#6",
   "props": {
    "armour": {
     "max": 268,
@@ -40665,7 +41515,7 @@
   "class": "Gloves",
   "drop_level": 75,
   "implicits": [],
-  "pool": "Gloves#3",
+  "pool": "Gloves#4",
   "props": {
    "armour": {
     "max": 179,
@@ -40718,7 +41568,7 @@
   "class": "Gloves",
   "drop_level": 75,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 27,
@@ -40774,34 +41624,6 @@
   ],
   "zh": "流浪者護甲"
  },
- "Vampiric Blade": {
-  "class": "One Hand Sword",
-  "drop_level": 11,
-  "implicits": [],
-  "pool": "One Hand Sword#1",
-  "props": {
-   "attack_time": 667,
-   "critical_strike_chance": 500,
-   "physical_damage_max": 20,
-   "physical_damage_min": 11,
-   "range": 13
-  },
-  "req": {
-   "dexterity": 14,
-   "intelligence": 0,
-   "level": 11,
-   "strength": 14
-  },
-  "tags": [
-   "ezomyte_basetype",
-   "sword",
-   "one_hand_weapon",
-   "onehand",
-   "weapon",
-   "default"
-  ],
-  "zh": "嗜血之刃"
- },
  "Varnished Crossbow": {
   "class": "Crossbow",
   "drop_level": 16,
@@ -40835,7 +41657,7 @@
   "class": "Helmet",
   "drop_level": 28,
   "implicits": [],
-  "pool": "Helmet#4",
+  "pool": "Helmet#3",
   "props": {
    "energy_shield": {
     "max": 27,
@@ -40865,7 +41687,7 @@
   "class": "Boots",
   "drop_level": 52,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 31,
@@ -40894,7 +41716,7 @@
   "class": "Helmet",
   "drop_level": 52,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 240,
@@ -40947,6 +41769,36 @@
    "default"
   ],
   "zh": "古老護衛盾"
+ },
+ "Venerated Mantle": {
+  "class": "Body Armour",
+  "drop_level": 54,
+  "implicits": [],
+  "pool": "Body Armour#4",
+  "props": {
+   "armour": {
+    "max": 230,
+    "min": 230
+   },
+   "energy_shield": {
+    "max": 65,
+    "min": 65
+   },
+   "movement_speed": -400
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 48,
+   "level": 54,
+   "strength": 48
+  },
+  "tags": [
+   "str_int_armour",
+   "body_armour",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Veridical Chain": {
   "class": "Amulet",
@@ -41103,7 +41955,7 @@
   "class": "Helmet",
   "drop_level": 38,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 179,
@@ -41204,7 +42056,7 @@
   "class": "Wand",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Wand#4",
+  "pool": "Wand#5",
   "props": {},
   "req": {
    "dexterity": 0,
@@ -41365,7 +42217,7 @@
   "class": "Boots",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 37,
@@ -41424,7 +42276,7 @@
   "class": "Gloves",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Gloves#2",
+  "pool": "Gloves#3",
   "props": {
    "energy_shield": {
     "max": 29,
@@ -41573,7 +42425,7 @@
   "implicits": [
    "+(15-25)% of Armour also applies to Elemental Damage"
   ],
-  "pool": "Body Armour#6",
+  "pool": "Body Armour#5",
   "props": {
    "armour": {
     "max": 496,
@@ -41628,7 +42480,7 @@
   "class": "Helmet",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 325,
@@ -41683,7 +42535,7 @@
   "class": "Helmet",
   "drop_level": 36,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 191,
@@ -41761,7 +42613,7 @@
    "weapon",
    "default"
   ],
-  "zh": "白蠟細杖"
+  "zh": "月盈細杖"
  },
  "Wayfarer Jacket": {
   "class": "Body Armour",
@@ -41798,7 +42650,7 @@
   "class": "Boots",
   "drop_level": 45,
   "implicits": [],
-  "pool": "Boots#6",
+  "pool": "Boots#4",
   "props": {
    "energy_shield": {
     "max": 28,
@@ -41981,6 +42833,33 @@
   ],
   "zh": "荒林魔符"
  },
+ "Wingbeat Talisman": {
+  "class": "Talisman",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Talisman#1",
+  "props": {
+   "attack_time": 690,
+   "critical_strike_chance": 700,
+   "physical_damage_max": 83,
+   "physical_damage_min": 45,
+   "range": 12
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 52,
+   "level": 65,
+   "strength": 74
+  },
+  "tags": [
+   "talisman",
+   "two_hand_weapon",
+   "twohand",
+   "weapon",
+   "default"
+  ],
+  "zh": null
+ },
  "Winged Spear": {
   "class": "Spear",
   "drop_level": 16,
@@ -42013,7 +42892,7 @@
   "class": "Wand",
   "drop_level": 1,
   "implicits": [],
-  "pool": "Wand#5",
+  "pool": "Wand#6",
   "props": {},
   "req": {
    "dexterity": 0,
@@ -42124,7 +43003,7 @@
   "class": "Helmet",
   "drop_level": 48,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 222,
@@ -42149,7 +43028,7 @@
   "class": "Helmet",
   "drop_level": 65,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 296,
@@ -42200,7 +43079,7 @@
   "class": "Helmet",
   "drop_level": 54,
   "implicits": [],
-  "pool": "Helmet#3",
+  "pool": "Helmet#5",
   "props": {
    "evasion": {
     "max": 248,
@@ -42225,7 +43104,7 @@
   "class": "Helmet",
   "drop_level": 16,
   "implicits": [],
-  "pool": "Helmet#5",
+  "pool": "Helmet#4",
   "props": {
    "armour": {
     "max": 99,
@@ -42346,40 +43225,13 @@
   ],
   "zh": "花環法器"
  },
- "Wyrm Quarterstaff": {
-  "class": "Warstaff",
-  "drop_level": 65,
-  "implicits": [],
-  "pool": "Warstaff#1",
-  "props": {
-   "attack_time": 714,
-   "critical_strike_chance": 1000,
-   "physical_damage_max": 94,
-   "physical_damage_min": 57,
-   "range": 14
-  },
-  "req": {
-   "dexterity": 89,
-   "intelligence": 36,
-   "level": 65,
-   "strength": 0
-  },
-  "tags": [
-   "warstaff",
-   "two_hand_weapon",
-   "twohand",
-   "weapon",
-   "default"
-  ],
-  "zh": "蠕蟲細杖"
- },
  "Wyrmscale Coat": {
   "class": "Body Armour",
   "drop_level": 75,
   "implicits": [
    "(30-40)% increased Elemental Ailment Threshold"
   ],
-  "pool": "Body Armour#5",
+  "pool": "Body Armour#6",
   "props": {
    "evasion": {
     "max": 451,

@@ -1,6 +1,6 @@
 # Shield(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.3;repoe 0.5.5.10;trade2 546ebdeb83e2
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
 
 ## 底子
 
@@ -21,6 +21,8 @@
 | Crescent Targe | 新月圓盾 | 26 | dexterity 22 intelligence 0 level 26 strength 22 | armour 50-50 block 25 evasion 44-44 movement_speed -150 | — | Buckler#2 |
 | Crucible Tower Shield | 磨煉塔盾 | 45 | dexterity 0 intelligence 0 level 45 strength 64 | armour 145-145 block 26 movement_speed -300 | — | Shield#1 |
 | Cultist Tower Shield | 教徒塔盾 | 51 | dexterity 0 intelligence 0 level 51 strength 73 | armour 163-163 block 26 movement_speed -300 | — | Shield#1 |
+| Defiant Tower Shield | — | 58 | dexterity 0 intelligence 0 level 58 strength 82 | armour 183-183 block 26 movement_speed -300 | — | Shield#1 |
+| Deified Crest Shield | — | 65 | dexterity 0 intelligence 50 level 65 strength 50 | armour 112-112 block 25 energy_shield 31-31 movement_speed -150 | — | Shield#2 |
 | Dekharan Crest Shield | 部下紋章盾 | 54 | dexterity 0 intelligence 42 level 54 strength 42 | armour 94-94 block 25 energy_shield 27-27 movement_speed -150 | — | Shield#2 |
 | Descry Crest Shield | 遠見紋章盾 | 51 | dexterity 0 intelligence 40 level 51 strength 40 | armour 89-89 block 25 energy_shield 26-26 movement_speed -150 | — | Shield#2 |
 | Effigial Tower Shield | 靈像塔盾 | 21 | dexterity 0 intelligence 0 level 21 strength 32 | armour 76-76 block 26 movement_speed -300 | — | Shield#1 |
@@ -33,6 +35,7 @@
 | Glowering Crest Shield | 怒視紋章盾 | 62 | dexterity 0 intelligence 48 level 62 strength 48 | armour 107-107 block 25 energy_shield 30-30 movement_speed -150 | — | Shield#2 |
 | Golden Targe | 耀金圓盾 | 80 | dexterity 63 intelligence 0 level 80 strength 63 | armour 145-145 block 25 evasion 132-132 movement_speed -150 | — | Buckler#2 |
 | Goldworked Tower Shield | 黃金塔盾 | 61 | dexterity 0 intelligence 0 level 61 strength 86 | armour 192-192 block 26 movement_speed -300 | — | Shield#1 |
+| Grand Targe | — | 65 | dexterity 50 intelligence 0 level 65 strength 50 | armour 112-112 block 25 evasion 102-102 movement_speed -150 | — | Buckler#2 |
 | Hardwood Targe | 硬木圓盾 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | armour 10-10 block 25 evasion 7-7 movement_speed -150 | — | Buckler#2 |
 | Heraldric Tower Shield | 紋章塔盾 | 33 | dexterity 0 intelligence 0 level 33 strength 48 | armour 111-111 block 26 movement_speed -300 | — | Shield#1 |
 | Intricate Crest Shield | 錯綜紋章盾 | 65 | dexterity 0 intelligence 50 level 65 strength 50 | armour 112-112 block 25 energy_shield 31-31 movement_speed -150 | — | Shield#2 |
@@ -41,11 +44,13 @@
 | Mammoth Targe | 猛獁圓盾 | 65 | dexterity 50 intelligence 0 level 65 strength 50 | armour 112-112 block 25 evasion 102-102 movement_speed -150 | — | Buckler#2 |
 | Mercenary Targe | 傭兵圓盾 | 51 | dexterity 40 intelligence 0 level 51 strength 40 | armour 89-89 block 25 evasion 81-81 movement_speed -150 | — | Buckler#2 |
 | Metalworked Tower Shield | 金屬塔盾 | 48 | dexterity 0 intelligence 0 level 48 strength 69 | armour 154-154 block 26 movement_speed -300 | — | Shield#1 |
+| Mosaic Targe | — | 52 | dexterity 41 intelligence 0 level 52 strength 41 | armour 91-91 block 25 evasion 82-82 movement_speed -150 | — | Buckler#2 |
 | Noble Tower Shield | 高貴塔盾 | 59 | dexterity 0 intelligence 0 level 59 strength 83 | armour 186-186 block 26 movement_speed -300 | — | Shield#1 |
 | Omen Crest Shield | 預兆紋章盾 | 36 | dexterity 0 intelligence 30 level 36 strength 30 | armour 66-66 block 25 energy_shield 20-20 movement_speed -150 | — | Shield#2 |
 | Painted Crest Shield | 彩繪紋章盾 | 45 | dexterity 0 intelligence 36 level 45 strength 36 | armour 80-80 block 25 energy_shield 23-23 movement_speed -150 | — | Shield#2 |
 | Painted Tower Shield | 彩繪塔盾 | 6 | dexterity 0 intelligence 0 level 6 strength 11 | armour 33-33 block 26 movement_speed -300 | — | Shield#1 |
 | Pelage Targe | 毛皮圓盾 | 8 | dexterity 9 intelligence 0 level 8 strength 9 | armour 21-21 block 25 evasion 17-17 movement_speed -150 | — | Buckler#2 |
+| Phalanx Tower Shield | — | 52 | dexterity 0 intelligence 0 level 52 strength 74 | armour 166-166 block 26 movement_speed -300 | — | Shield#1 |
 | Polished Targe | 拋光圓盾 | 54 | dexterity 42 intelligence 0 level 54 strength 42 | armour 94-94 block 25 evasion 85-85 movement_speed -150 | — | Buckler#2 |
 | Quartered Crest Shield | 四分紋章盾 | 59 | dexterity 0 intelligence 46 level 59 strength 46 | armour 102-102 block 25 energy_shield 29-29 movement_speed -150 | — | Shield#2 |
 | Rampart Tower Shield | 壁壘塔盾 | 28 | dexterity 0 intelligence 0 level 28 strength 42 | armour 96-96 block 26 movement_speed -300 | — | Shield#1 |
@@ -122,6 +127,7 @@
 | Sigil Crest Shield | 符印紋章盾 | 7 | dexterity 0 intelligence 8 level 7 strength 8 | armour 20-20 block 25 energy_shield 9-9 movement_speed -150 | — | Shield#2 |
 | Soaring Targe | 翱翔圓盾 | 75 | dexterity 59 intelligence 0 level 75 strength 59 | armour 134-134 block 25 evasion 122-122 movement_speed -150 | — | Buckler#2 |
 | Splintered Tower Shield | 朽木塔盾 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | armour 18-18 block 26 movement_speed -300 | — | Shield#1 |
+| Stoic Crest Shield | — | 52 | dexterity 0 intelligence 41 level 52 strength 41 | armour 91-91 block 25 energy_shield 26-26 movement_speed -150 | — | Shield#2 |
 | Stone Targe | 岩石圓盾 | 59 | dexterity 46 intelligence 0 level 59 strength 46 | armour 102-102 block 25 evasion 93-93 movement_speed -150 | — | Buckler#2 |
 | Stone Tower Shield | 岩石塔盾 | 36 | dexterity 0 intelligence 0 level 36 strength 52 | armour 119-119 block 26 movement_speed -300 | — | Shield#1 |
 | Stratified Targe | 分層圓盾 | 46 | dexterity 37 intelligence 0 level 46 strength 37 | armour 82-82 block 25 evasion 74-74 movement_speed -150 | — | Buckler#2 |
@@ -134,7 +140,7 @@
 
 ## 词缀池 Shield#1
 
-适用底子:Aged Tower Shield、Ancestor Tower Shield、Barricade Tower Shield、Blacksteel Tower Shield、Braced Tower Shield、Bulwark Tower Shield、Crucible Tower Shield、Cultist Tower Shield、Effigial Tower Shield、Fortress Tower Shield、Glacial Fortress、Goldworked Tower Shield、Heraldric Tower Shield、Metalworked Tower Shield、Noble Tower Shield、Painted Tower Shield、Rampart Tower Shield、Royal Tower Shield、Runeforged Ancestor Tower Shield、Runeforged Barricade Tower Shield、Runeforged Braced Tower Shield、Runeforged Bulwark Tower Shield、Runeforged Crucible Tower Shield、Runeforged Effigial Tower Shield、Runeforged Fortress Tower Shield、Runeforged Goldworked Tower Shield、Runeforged Heraldric Tower Shield、Runeforged Noble Tower Shield、Runeforged Painted Tower Shield、Runeforged Rampart Tower Shield、Runeforged Royal Tower Shield、Runeforged Splintered Tower Shield、Runeforged Stone Tower Shield、Runeforged Tawhoan Tower Shield、Runeforged Vaal Tower Shield、Runemastered Barricade Tower Shield、Runemastered Blacksteel Tower Shield、Runemastered Braced Tower Shield、Runemastered Crucible Tower Shield、Runemastered Glacial Fortress、Runemastered Heraldric Tower Shield、Runemastered Painted Tower Shield、Runemastered Rampart Tower Shield、Runemastered Splintered Tower Shield、Runemastered Vaal Tower Shield、Splintered Tower Shield、Stone Tower Shield、Tawhoan Tower Shield、Vaal Tower Shield
+适用底子:Aged Tower Shield、Ancestor Tower Shield、Barricade Tower Shield、Blacksteel Tower Shield、Braced Tower Shield、Bulwark Tower Shield、Crucible Tower Shield、Cultist Tower Shield、Defiant Tower Shield、Effigial Tower Shield、Fortress Tower Shield、Glacial Fortress、Goldworked Tower Shield、Heraldric Tower Shield、Metalworked Tower Shield、Noble Tower Shield、Painted Tower Shield、Phalanx Tower Shield、Rampart Tower Shield、Royal Tower Shield、Runeforged Ancestor Tower Shield、Runeforged Barricade Tower Shield、Runeforged Braced Tower Shield、Runeforged Bulwark Tower Shield、Runeforged Crucible Tower Shield、Runeforged Effigial Tower Shield、Runeforged Fortress Tower Shield、Runeforged Goldworked Tower Shield、Runeforged Heraldric Tower Shield、Runeforged Noble Tower Shield、Runeforged Painted Tower Shield、Runeforged Rampart Tower Shield、Runeforged Royal Tower Shield、Runeforged Splintered Tower Shield、Runeforged Stone Tower Shield、Runeforged Tawhoan Tower Shield、Runeforged Vaal Tower Shield、Runemastered Barricade Tower Shield、Runemastered Blacksteel Tower Shield、Runemastered Braced Tower Shield、Runemastered Crucible Tower Shield、Runemastered Glacial Fortress、Runemastered Heraldric Tower Shield、Runemastered Painted Tower Shield、Runemastered Rampart Tower Shield、Runemastered Splintered Tower Shield、Runemastered Vaal Tower Shield、Splintered Tower Shield、Stone Tower Shield、Tawhoan Tower Shield、Vaal Tower Shield
 
 ### 前缀
 
@@ -365,7 +371,7 @@
 
 ## 词缀池 Shield#2
 
-适用底子:Blacksteel Crest Shield、Blazon Crest Shield、Dekharan Crest Shield、Descry Crest Shield、Emblem Crest Shield、Engraved Crest Shield、Glowering Crest Shield、Intricate Crest Shield、Jingling Crest Shield、Omen Crest Shield、Painted Crest Shield、Quartered Crest Shield、Runeforged Blacksteel Crest Shield、Runeforged Blazon Crest Shield、Runeforged Dekharan Crest Shield、Runeforged Emblem Crest Shield、Runeforged Glowering Crest Shield、Runeforged Intricate Crest Shield、Runeforged Jingling Crest Shield、Runeforged Omen Crest Shield、Runeforged Quartered Crest Shield、Runeforged Sectarian Crest Shield、Runeforged Seer Crest Shield、Runeforged Sekheman Crest Shield、Runeforged Sigil Crest Shield、Runeforged Vaal Crest Shield、Runeforged Wayward Crest Shield、Runemastered Blazon Crest Shield、Runemastered Emblem Crest Shield、Runemastered Intricate Crest Shield、Runemastered Jingling Crest Shield、Runemastered Omen Crest Shield、Runemastered Sigil Crest Shield、Sectarian Crest Shield、Seer Crest Shield、Sekheman Crest Shield、Sigil Crest Shield、Vaal Crest Shield、Wayward Crest Shield
+适用底子:Blacksteel Crest Shield、Blazon Crest Shield、Deified Crest Shield、Dekharan Crest Shield、Descry Crest Shield、Emblem Crest Shield、Engraved Crest Shield、Glowering Crest Shield、Intricate Crest Shield、Jingling Crest Shield、Omen Crest Shield、Painted Crest Shield、Quartered Crest Shield、Runeforged Blacksteel Crest Shield、Runeforged Blazon Crest Shield、Runeforged Dekharan Crest Shield、Runeforged Emblem Crest Shield、Runeforged Glowering Crest Shield、Runeforged Intricate Crest Shield、Runeforged Jingling Crest Shield、Runeforged Omen Crest Shield、Runeforged Quartered Crest Shield、Runeforged Sectarian Crest Shield、Runeforged Seer Crest Shield、Runeforged Sekheman Crest Shield、Runeforged Sigil Crest Shield、Runeforged Vaal Crest Shield、Runeforged Wayward Crest Shield、Runemastered Blazon Crest Shield、Runemastered Emblem Crest Shield、Runemastered Intricate Crest Shield、Runemastered Jingling Crest Shield、Runemastered Omen Crest Shield、Runemastered Sigil Crest Shield、Sectarian Crest Shield、Seer Crest Shield、Sekheman Crest Shield、Sigil Crest Shield、Stoic Crest Shield、Vaal Crest Shield、Wayward Crest Shield
 
 ### 前缀
 

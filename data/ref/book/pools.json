@@ -506,21 +506,21 @@
   "bases": [
    "Adherent's Raiment",
    "Altar Robe",
+   "Arcane Raiment",
    "Avian Robe",
    "Bone Raiment",
    "Ceremonial Robe",
    "Cursespeaker's Robe",
    "Elementalist Robe",
-   "Enlightened Robe",
    "Feathered Raiment",
    "Feathered Robe",
    "Flowing Raiment",
    "Havoc Raiment",
    "Hexer's Robe",
+   "Imperial Robe",
    "Keth Raiment",
    "Luxurious Robe",
    "Mystic Raiment",
-   "Plated Raiment",
    "River Raiment",
    "Runeforged Adherent's Raiment",
    "Runeforged Altar Robe",
@@ -542,12 +542,10 @@
    "Runemastered Altar Robe",
    "Runemastered Bone Raiment",
    "Runemastered Elementalist Robe",
-   "Runemastered Enlightened Robe",
    "Runemastered Feathered Robe",
    "Runemastered Havoc Raiment",
    "Runemastered Hexer's Robe",
    "Runemastered Keth Raiment",
-   "Runemastered Plated Raiment",
    "Runemastered Silk Robe",
    "Runemastered Tattered Robe",
    "Runemastered Votive Raiment",
@@ -750,6 +748,7 @@
    "Dastard Armour",
    "Death Mail",
    "Explorer Armour",
+   "Gladiator Armour",
    "Golden Mail",
    "Heroic Armour",
    "Knight Armour",
@@ -998,6 +997,7 @@
    "Ascetic Garb",
    "Assassin Garb",
    "Austere Garb",
+   "Clandestine Jacket",
    "Evangelist Garb",
    "Falconer's Jacket",
    "Hatungo Garb",
@@ -1005,6 +1005,7 @@
    "Hermit Garb",
    "Itinerant Jacket",
    "Marabout Garb",
+   "Monastic Garb",
    "Oiled Jacket",
    "Primal Markings",
    "Rambler Jacket",
@@ -1288,6 +1289,7 @@
    "Shaman Mantle",
    "Templar Vestments",
    "Tideseer Mantle",
+   "Venerated Mantle",
    "Wolfskin Mantle"
   ],
   "class": "Body Armour",
@@ -1492,256 +1494,15 @@
  },
  "Body Armour#5": {
   "bases": [
-   "Armoured Vest",
-   "Corsair Coat",
-   "Corsair Vest",
-   "Exquisite Vest",
-   "Hunting Coat",
-   "Layered Vest",
-   "Leather Vest",
-   "Lizardscale Coat",
-   "Patchwork Vest",
-   "Pathfinder Coat",
-   "Quilted Vest",
-   "Rhoahide Coat",
-   "Riding Coat",
-   "Runeforged Corsair Coat",
-   "Runeforged Corsair Vest",
-   "Runeforged Layered Vest",
-   "Runeforged Leather Vest",
-   "Runeforged Lizardscale Coat",
-   "Runeforged Pathfinder Coat",
-   "Runeforged Quilted Vest",
-   "Runeforged Rhoahide Coat",
-   "Runeforged Runner Vest",
-   "Runeforged Scout's Vest",
-   "Runeforged Serpentscale Coat",
-   "Runeforged Shrouded Vest",
-   "Runeforged Slipstrike Vest",
-   "Runeforged Smuggler Coat",
-   "Runeforged Studded Vest",
-   "Runeforged Swiftstalker Coat",
-   "Runeforged Wyrmscale Coat",
-   "Runemastered Armoured Vest",
-   "Runemastered Exquisite Vest",
-   "Runemastered Leather Vest",
-   "Runemastered Pathfinder Coat",
-   "Runemastered Quilted Vest",
-   "Runemastered Rhoahide Coat",
-   "Runemastered Scout's Vest",
-   "Runemastered Serpentscale Coat",
-   "Runemastered Shrouded Vest",
-   "Runemastered Smuggler Coat",
-   "Runemastered Strider Vest",
-   "Runemastered Studded Vest",
-   "Runner Vest",
-   "Scout's Vest",
-   "Serpentscale Coat",
-   "Shrouded Vest",
-   "Slipstrike Vest",
-   "Smuggler Coat",
-   "Strider Vest",
-   "Studded Vest",
-   "Swiftstalker Coat",
-   "Wyrmscale Coat"
-  ],
-  "class": "Body Armour",
-  "prefix": {
-   "BaseSpirit": [
-    "IncreasedSpirit8",
-    "IncreasedSpirit7",
-    "IncreasedSpirit6",
-    "IncreasedSpirit5",
-    "IncreasedSpirit4",
-    "IncreasedSpirit3",
-    "IncreasedSpirit2",
-    "IncreasedSpirit1"
-   ],
-   "IncreasedLife": [
-    "IncreasedLife13",
-    "IncreasedLife12",
-    "IncreasedLife11",
-    "IncreasedLife10",
-    "IncreasedLife9",
-    "IncreasedLife8",
-    "IncreasedLife7",
-    "IncreasedLife6",
-    "IncreasedLife5",
-    "IncreasedLife4",
-    "IncreasedLife3",
-    "IncreasedLife2",
-    "IncreasedLife1"
-   ],
-   "LocalEvasionRating": [
-    "LocalIncreasedEvasionRating11",
-    "LocalIncreasedEvasionRating10",
-    "LocalIncreasedEvasionRating9___",
-    "LocalIncreasedEvasionRating8",
-    "LocalIncreasedEvasionRating7_",
-    "LocalIncreasedEvasionRating6",
-    "LocalIncreasedEvasionRating5",
-    "LocalIncreasedEvasionRating4",
-    "LocalIncreasedEvasionRating3",
-    "LocalIncreasedEvasionRating2",
-    "LocalIncreasedEvasionRating1"
-   ],
-   "LocalEvasionRatingIncreasePercent": [
-    "LocalIncreasedEvasionRatingPercent8",
-    "LocalIncreasedEvasionRatingPercent7",
-    "LocalIncreasedEvasionRatingPercent6",
-    "LocalIncreasedEvasionRatingPercent5",
-    "LocalIncreasedEvasionRatingPercent4",
-    "LocalIncreasedEvasionRatingPercent3",
-    "LocalIncreasedEvasionRatingPercent2",
-    "LocalIncreasedEvasionRatingPercent1"
-   ],
-   "LocalIncreasedEvasionAndBase": [
-    "LocalIncreasedEvasionAndBase6",
-    "LocalIncreasedEvasionAndBase5",
-    "LocalIncreasedEvasionAndBase4",
-    "LocalIncreasedEvasionAndBase3",
-    "LocalIncreasedEvasionAndBase2",
-    "LocalIncreasedEvasionAndBase1"
-   ],
-   "LocalIncreasedEvasionAndLife": [
-    "LocalIncreasedEvasionAndLife6",
-    "LocalIncreasedEvasionAndLife5",
-    "LocalIncreasedEvasionAndLife4",
-    "LocalIncreasedEvasionAndLife3",
-    "LocalIncreasedEvasionAndLife2",
-    "LocalIncreasedEvasionAndLife1"
-   ],
-   "ThornsPhysicalDamage": [
-    "AttackerTakesDamage7",
-    "AttackerTakesDamage6",
-    "AttackerTakesDamage5",
-    "AttackerTakesDamage4",
-    "AttackerTakesDamage3",
-    "AttackerTakesDamage2",
-    "AttackerTakesDamage1"
-   ]
-  },
-  "suffix": {
-   "ChaosResistance": [
-    "ChaosResist6",
-    "ChaosResist5",
-    "ChaosResist4",
-    "ChaosResist3",
-    "ChaosResist2",
-    "ChaosResist1"
-   ],
-   "ColdResistance": [
-    "ColdResist8",
-    "ColdResist7",
-    "ColdResist6",
-    "ColdResist5",
-    "ColdResist4",
-    "ColdResist3",
-    "ColdResist2",
-    "ColdResist1"
-   ],
-   "Dexterity": [
-    "Dexterity8",
-    "Dexterity7",
-    "Dexterity6",
-    "Dexterity5",
-    "Dexterity4",
-    "Dexterity3",
-    "Dexterity2",
-    "Dexterity1"
-   ],
-   "EvasionAppliesToDeflection": [
-    "EvasionGrantsDeflection6",
-    "EvasionGrantsDeflection5",
-    "EvasionGrantsDeflection4",
-    "EvasionGrantsDeflection3",
-    "EvasionGrantsDeflection2",
-    "EvasionGrantsDeflection1"
-   ],
-   "FireResistance": [
-    "FireResist8",
-    "FireResist7",
-    "FireResist6",
-    "FireResist5",
-    "FireResist4",
-    "FireResist3",
-    "FireResist2",
-    "FireResist1"
-   ],
-   "LifeRegeneration": [
-    "LifeRegeneration11____",
-    "LifeRegeneration10__",
-    "LifeRegeneration9",
-    "LifeRegeneration8_",
-    "LifeRegeneration7",
-    "LifeRegeneration6",
-    "LifeRegeneration5",
-    "LifeRegeneration4",
-    "LifeRegeneration3",
-    "LifeRegeneration2",
-    "LifeRegeneration1"
-   ],
-   "LightningResistance": [
-    "LightningResist8",
-    "LightningResist7",
-    "LightningResist6",
-    "LightningResist5",
-    "LightningResist4",
-    "LightningResist3",
-    "LightningResist2",
-    "LightningResist1"
-   ],
-   "LocalAttributeRequirements": [
-    "ReducedLocalAttributeRequirements5",
-    "ReducedLocalAttributeRequirements4",
-    "ReducedLocalAttributeRequirements3",
-    "ReducedLocalAttributeRequirements2",
-    "ReducedLocalAttributeRequirements1"
-   ],
-   "ReducedBleedDuration": [
-    "ReducedBleedDuration5",
-    "ReducedBleedDuration4",
-    "ReducedBleedDuration3",
-    "ReducedBleedDuration2",
-    "ReducedBleedDuration1"
-   ],
-   "ReducedBurnDuration": [
-    "ReducedBurnDuration5",
-    "ReducedBurnDuration4",
-    "ReducedBurnDuration3",
-    "ReducedBurnDuration2",
-    "ReducedBurnDuration1"
-   ],
-   "ReducedPoisonDuration": [
-    "ReducedPoisonDuration5",
-    "ReducedPoisonDuration4",
-    "ReducedPoisonDuration3",
-    "ReducedPoisonDuration2",
-    "ReducedPoisonDuration1"
-   ],
-   "StunThreshold": [
-    "StunThreshold10",
-    "StunThreshold9",
-    "StunThreshold8",
-    "StunThreshold7",
-    "StunThreshold6",
-    "StunThreshold5",
-    "StunThreshold4",
-    "StunThreshold3",
-    "StunThreshold2",
-    "StunThreshold1"
-   ]
-  }
- },
- "Body Armour#6": {
-  "bases": [
    "Barbarian Plate",
    "Champion Cuirass",
    "Chieftain Cuirass",
+   "Colosseum Plate",
    "Conqueror Plate",
    "Elegant Plate",
    "Full Plate",
    "Fur Plate",
+   "Glorious Plate",
    "Heavy Plate",
    "Iron Cuirass",
    "Juggernaut Plate",
@@ -1956,6 +1717,248 @@
     "Strength3",
     "Strength2",
     "Strength1"
+   ],
+   "StunThreshold": [
+    "StunThreshold10",
+    "StunThreshold9",
+    "StunThreshold8",
+    "StunThreshold7",
+    "StunThreshold6",
+    "StunThreshold5",
+    "StunThreshold4",
+    "StunThreshold3",
+    "StunThreshold2",
+    "StunThreshold1"
+   ]
+  }
+ },
+ "Body Armour#6": {
+  "bases": [
+   "Corsair Coat",
+   "Corsair Vest",
+   "Exquisite Vest",
+   "Hardleather Coat",
+   "Hunting Coat",
+   "Layered Vest",
+   "Leather Vest",
+   "Lizardscale Coat",
+   "Patchwork Vest",
+   "Pathfinder Coat",
+   "Quilted Vest",
+   "Rhoahide Coat",
+   "Riding Coat",
+   "Runeforged Corsair Coat",
+   "Runeforged Corsair Vest",
+   "Runeforged Layered Vest",
+   "Runeforged Leather Vest",
+   "Runeforged Lizardscale Coat",
+   "Runeforged Pathfinder Coat",
+   "Runeforged Quilted Vest",
+   "Runeforged Rhoahide Coat",
+   "Runeforged Runner Vest",
+   "Runeforged Scout's Vest",
+   "Runeforged Serpentscale Coat",
+   "Runeforged Shrouded Vest",
+   "Runeforged Slipstrike Vest",
+   "Runeforged Smuggler Coat",
+   "Runeforged Studded Vest",
+   "Runeforged Swiftstalker Coat",
+   "Runeforged Wyrmscale Coat",
+   "Runemastered Exquisite Vest",
+   "Runemastered Leather Vest",
+   "Runemastered Pathfinder Coat",
+   "Runemastered Quilted Vest",
+   "Runemastered Rhoahide Coat",
+   "Runemastered Scout's Vest",
+   "Runemastered Serpentscale Coat",
+   "Runemastered Shrouded Vest",
+   "Runemastered Smuggler Coat",
+   "Runemastered Strider Vest",
+   "Runemastered Studded Vest",
+   "Runner Vest",
+   "Scout's Vest",
+   "Serpentscale Coat",
+   "Shrouded Vest",
+   "Slipstrike Vest",
+   "Smuggler Coat",
+   "Strider Vest",
+   "Studded Vest",
+   "Swiftstalker Coat",
+   "Wyrmscale Coat"
+  ],
+  "class": "Body Armour",
+  "prefix": {
+   "BaseSpirit": [
+    "IncreasedSpirit8",
+    "IncreasedSpirit7",
+    "IncreasedSpirit6",
+    "IncreasedSpirit5",
+    "IncreasedSpirit4",
+    "IncreasedSpirit3",
+    "IncreasedSpirit2",
+    "IncreasedSpirit1"
+   ],
+   "IncreasedLife": [
+    "IncreasedLife13",
+    "IncreasedLife12",
+    "IncreasedLife11",
+    "IncreasedLife10",
+    "IncreasedLife9",
+    "IncreasedLife8",
+    "IncreasedLife7",
+    "IncreasedLife6",
+    "IncreasedLife5",
+    "IncreasedLife4",
+    "IncreasedLife3",
+    "IncreasedLife2",
+    "IncreasedLife1"
+   ],
+   "LocalEvasionRating": [
+    "LocalIncreasedEvasionRating11",
+    "LocalIncreasedEvasionRating10",
+    "LocalIncreasedEvasionRating9___",
+    "LocalIncreasedEvasionRating8",
+    "LocalIncreasedEvasionRating7_",
+    "LocalIncreasedEvasionRating6",
+    "LocalIncreasedEvasionRating5",
+    "LocalIncreasedEvasionRating4",
+    "LocalIncreasedEvasionRating3",
+    "LocalIncreasedEvasionRating2",
+    "LocalIncreasedEvasionRating1"
+   ],
+   "LocalEvasionRatingIncreasePercent": [
+    "LocalIncreasedEvasionRatingPercent8",
+    "LocalIncreasedEvasionRatingPercent7",
+    "LocalIncreasedEvasionRatingPercent6",
+    "LocalIncreasedEvasionRatingPercent5",
+    "LocalIncreasedEvasionRatingPercent4",
+    "LocalIncreasedEvasionRatingPercent3",
+    "LocalIncreasedEvasionRatingPercent2",
+    "LocalIncreasedEvasionRatingPercent1"
+   ],
+   "LocalIncreasedEvasionAndBase": [
+    "LocalIncreasedEvasionAndBase6",
+    "LocalIncreasedEvasionAndBase5",
+    "LocalIncreasedEvasionAndBase4",
+    "LocalIncreasedEvasionAndBase3",
+    "LocalIncreasedEvasionAndBase2",
+    "LocalIncreasedEvasionAndBase1"
+   ],
+   "LocalIncreasedEvasionAndLife": [
+    "LocalIncreasedEvasionAndLife6",
+    "LocalIncreasedEvasionAndLife5",
+    "LocalIncreasedEvasionAndLife4",
+    "LocalIncreasedEvasionAndLife3",
+    "LocalIncreasedEvasionAndLife2",
+    "LocalIncreasedEvasionAndLife1"
+   ],
+   "ThornsPhysicalDamage": [
+    "AttackerTakesDamage7",
+    "AttackerTakesDamage6",
+    "AttackerTakesDamage5",
+    "AttackerTakesDamage4",
+    "AttackerTakesDamage3",
+    "AttackerTakesDamage2",
+    "AttackerTakesDamage1"
+   ]
+  },
+  "suffix": {
+   "ChaosResistance": [
+    "ChaosResist6",
+    "ChaosResist5",
+    "ChaosResist4",
+    "ChaosResist3",
+    "ChaosResist2",
+    "ChaosResist1"
+   ],
+   "ColdResistance": [
+    "ColdResist8",
+    "ColdResist7",
+    "ColdResist6",
+    "ColdResist5",
+    "ColdResist4",
+    "ColdResist3",
+    "ColdResist2",
+    "ColdResist1"
+   ],
+   "Dexterity": [
+    "Dexterity8",
+    "Dexterity7",
+    "Dexterity6",
+    "Dexterity5",
+    "Dexterity4",
+    "Dexterity3",
+    "Dexterity2",
+    "Dexterity1"
+   ],
+   "EvasionAppliesToDeflection": [
+    "EvasionGrantsDeflection6",
+    "EvasionGrantsDeflection5",
+    "EvasionGrantsDeflection4",
+    "EvasionGrantsDeflection3",
+    "EvasionGrantsDeflection2",
+    "EvasionGrantsDeflection1"
+   ],
+   "FireResistance": [
+    "FireResist8",
+    "FireResist7",
+    "FireResist6",
+    "FireResist5",
+    "FireResist4",
+    "FireResist3",
+    "FireResist2",
+    "FireResist1"
+   ],
+   "LifeRegeneration": [
+    "LifeRegeneration11____",
+    "LifeRegeneration10__",
+    "LifeRegeneration9",
+    "LifeRegeneration8_",
+    "LifeRegeneration7",
+    "LifeRegeneration6",
+    "LifeRegeneration5",
+    "LifeRegeneration4",
+    "LifeRegeneration3",
+    "LifeRegeneration2",
+    "LifeRegeneration1"
+   ],
+   "LightningResistance": [
+    "LightningResist8",
+    "LightningResist7",
+    "LightningResist6",
+    "LightningResist5",
+    "LightningResist4",
+    "LightningResist3",
+    "LightningResist2",
+    "LightningResist1"
+   ],
+   "LocalAttributeRequirements": [
+    "ReducedLocalAttributeRequirements5",
+    "ReducedLocalAttributeRequirements4",
+    "ReducedLocalAttributeRequirements3",
+    "ReducedLocalAttributeRequirements2",
+    "ReducedLocalAttributeRequirements1"
+   ],
+   "ReducedBleedDuration": [
+    "ReducedBleedDuration5",
+    "ReducedBleedDuration4",
+    "ReducedBleedDuration3",
+    "ReducedBleedDuration2",
+    "ReducedBleedDuration1"
+   ],
+   "ReducedBurnDuration": [
+    "ReducedBurnDuration5",
+    "ReducedBurnDuration4",
+    "ReducedBurnDuration3",
+    "ReducedBurnDuration2",
+    "ReducedBurnDuration1"
+   ],
+   "ReducedPoisonDuration": [
+    "ReducedPoisonDuration5",
+    "ReducedPoisonDuration4",
+    "ReducedPoisonDuration3",
+    "ReducedPoisonDuration2",
+    "ReducedPoisonDuration1"
    ],
    "StunThreshold": [
     "StunThreshold10",
@@ -2254,6 +2257,7 @@
    "Bound Leggings",
    "Cryptic Leggings",
    "Faithful Leggings",
+   "Gilt Leggings",
    "Padded Leggings",
    "Pelt Leggings",
    "Runeforged Apostle Leggings",
@@ -2460,6 +2464,7 @@
    "Bangled Sandals",
    "Bound Sandals",
    "Dunerunner Sandals",
+   "Elaborate Sandals",
    "Elegant Slippers",
    "Feathered Sandals",
    "Flax Sandals",
@@ -2487,6 +2492,7 @@
    "Sekhema Sandals",
    "Silk Slippers",
    "Straw Sandals",
+   "Studded Sandals",
    "Wrapped Sandals"
   ],
   "class": "Boots",
@@ -2662,8 +2668,10 @@
   "bases": [
    "Bastion Sabatons",
    "Blacksteel Sabatons",
+   "Bold Sabatons",
    "Braced Sabatons",
    "Covered Sabatons",
+   "Flexile Sabatons",
    "Fortress Sabatons",
    "Goldwork Sabatons",
    "Mail Sabatons",
@@ -2874,419 +2882,7 @@
  },
  "Boots#4": {
   "bases": [
-   "Bound Boots",
-   "Cavalry Boots",
-   "Cinched Boots",
-   "Dragonscale Boots",
-   "Drakeskin Boots",
-   "Embossed Boots",
-   "Flared Boots",
-   "Laced Boots",
-   "Lizardscale Boots",
-   "Rawhide Boots",
-   "Runeforged Cavalry Boots",
-   "Runeforged Cinched Boots",
-   "Runeforged Dragonscale Boots",
-   "Runeforged Drakeskin Boots",
-   "Runeforged Embossed Boots",
-   "Runeforged Flared Boots",
-   "Runeforged Laced Boots",
-   "Runeforged Lizardscale Boots",
-   "Runeforged Rawhide Boots",
-   "Runeforged Serpentscale Boots",
-   "Runeforged Steeltoe Boots",
-   "Runeforged Studded Boots",
-   "Runemastered Cinched Boots",
-   "Runemastered Embossed Boots",
-   "Runemastered Laced Boots",
-   "Runemastered Lizardscale Boots",
-   "Serpentscale Boots",
-   "Sleek Boots",
-   "Steeltoe Boots",
-   "Studded Boots"
-  ],
-  "class": "Boots",
-  "prefix": {
-   "IncreasedLife": [
-    "IncreasedLife9",
-    "IncreasedLife8",
-    "IncreasedLife7",
-    "IncreasedLife6",
-    "IncreasedLife5",
-    "IncreasedLife4",
-    "IncreasedLife3",
-    "IncreasedLife2",
-    "IncreasedLife1"
-   ],
-   "IncreasedMana": [
-    "IncreasedMana9",
-    "IncreasedMana8",
-    "IncreasedMana7",
-    "IncreasedMana6",
-    "IncreasedMana5",
-    "IncreasedMana4",
-    "IncreasedMana3",
-    "IncreasedMana2",
-    "IncreasedMana1"
-   ],
-   "LocalEvasionAndStunThreshold": [
-    "LocalEvasionAndStunThreshold6",
-    "LocalEvasionAndStunThreshold5",
-    "LocalEvasionAndStunThreshold4",
-    "LocalEvasionAndStunThreshold3",
-    "LocalEvasionAndStunThreshold2",
-    "LocalEvasionAndStunThreshold1"
-   ],
-   "LocalEvasionRating": [
-    "LocalIncreasedEvasionRating7_",
-    "LocalIncreasedEvasionRating6",
-    "LocalIncreasedEvasionRating5",
-    "LocalIncreasedEvasionRating4",
-    "LocalIncreasedEvasionRating3",
-    "LocalIncreasedEvasionRating2",
-    "LocalIncreasedEvasionRating1"
-   ],
-   "LocalEvasionRatingIncreasePercent": [
-    "LocalIncreasedEvasionRatingPercent7",
-    "LocalIncreasedEvasionRatingPercent6",
-    "LocalIncreasedEvasionRatingPercent5",
-    "LocalIncreasedEvasionRatingPercent4",
-    "LocalIncreasedEvasionRatingPercent3",
-    "LocalIncreasedEvasionRatingPercent2",
-    "LocalIncreasedEvasionRatingPercent1"
-   ],
-   "MovementVelocity": [
-    "MovementVelocity6",
-    "MovementVelocity5",
-    "MovementVelocity4",
-    "MovementVelocity3",
-    "MovementVelocity2",
-    "MovementVelocity1"
-   ]
-  },
-  "suffix": {
-   "ChaosResistance": [
-    "ChaosResist6",
-    "ChaosResist5",
-    "ChaosResist4",
-    "ChaosResist3",
-    "ChaosResist2",
-    "ChaosResist1"
-   ],
-   "ColdResistance": [
-    "ColdResist8",
-    "ColdResist7",
-    "ColdResist6",
-    "ColdResist5",
-    "ColdResist4",
-    "ColdResist3",
-    "ColdResist2",
-    "ColdResist1"
-   ],
-   "Dexterity": [
-    "Dexterity8",
-    "Dexterity7",
-    "Dexterity6",
-    "Dexterity5",
-    "Dexterity4",
-    "Dexterity3",
-    "Dexterity2",
-    "Dexterity1"
-   ],
-   "EvasionAppliesToDeflection": [
-    "EvasionGrantsDeflection5",
-    "EvasionGrantsDeflection4",
-    "EvasionGrantsDeflection3",
-    "EvasionGrantsDeflection2",
-    "EvasionGrantsDeflection1"
-   ],
-   "FireResistance": [
-    "FireResist8",
-    "FireResist7",
-    "FireResist6",
-    "FireResist5",
-    "FireResist4",
-    "FireResist3",
-    "FireResist2",
-    "FireResist1"
-   ],
-   "ItemFoundRarityIncrease": [
-    "ItemFoundRarityIncrease3",
-    "ItemFoundRarityIncrease2",
-    "ItemFoundRarityIncrease1"
-   ],
-   "LifeRegeneration": [
-    "LifeRegeneration8_",
-    "LifeRegeneration7",
-    "LifeRegeneration6",
-    "LifeRegeneration5",
-    "LifeRegeneration4",
-    "LifeRegeneration3",
-    "LifeRegeneration2",
-    "LifeRegeneration1"
-   ],
-   "LightningResistance": [
-    "LightningResist8",
-    "LightningResist7",
-    "LightningResist6",
-    "LightningResist5",
-    "LightningResist4",
-    "LightningResist3",
-    "LightningResist2",
-    "LightningResist1"
-   ],
-   "LocalAttributeRequirements": [
-    "ReducedLocalAttributeRequirements5",
-    "ReducedLocalAttributeRequirements4",
-    "ReducedLocalAttributeRequirements3",
-    "ReducedLocalAttributeRequirements2",
-    "ReducedLocalAttributeRequirements1"
-   ],
-   "ReducedChillDuration": [
-    "ReducedChillDuration5",
-    "ReducedChillDuration4",
-    "ReducedChillDuration3",
-    "ReducedChillDuration2",
-    "ReducedChillDuration1"
-   ],
-   "ReducedFreezeDuration": [
-    "ReducedFreezeDuration5",
-    "ReducedFreezeDuration4",
-    "ReducedFreezeDuration3",
-    "ReducedFreezeDuration2",
-    "ReducedFreezeDuration1"
-   ],
-   "ReducedShockDuration": [
-    "ReducedShockDuration5",
-    "ReducedShockDuration4",
-    "ReducedShockDuration3",
-    "ReducedShockDuration2",
-    "ReducedShockDuration1"
-   ],
-   "StunThreshold": [
-    "StunThreshold11",
-    "StunThreshold10",
-    "StunThreshold9",
-    "StunThreshold8",
-    "StunThreshold7",
-    "StunThreshold6",
-    "StunThreshold5",
-    "StunThreshold4",
-    "StunThreshold3",
-    "StunThreshold2",
-    "StunThreshold1"
-   ]
-  }
- },
- "Boots#5": {
-  "bases": [
-   "Bronze Greaves",
-   "Bulwark Greaves",
-   "Carved Greaves",
-   "Elegant Greaves",
-   "Iron Greaves",
-   "Lionheart Greaves",
-   "Ornate Greaves",
-   "Plated Greaves",
-   "Reefsteel Greaves",
-   "Rough Greaves",
-   "Runeforged Bronze Greaves",
-   "Runeforged Bulwark Greaves",
-   "Runeforged Carved Greaves",
-   "Runeforged Elegant Greaves",
-   "Runeforged Iron Greaves",
-   "Runeforged Ornate Greaves",
-   "Runeforged Reefsteel Greaves",
-   "Runeforged Rough Greaves",
-   "Runeforged Stone Greaves",
-   "Runeforged Tasalian Greaves",
-   "Runeforged Trimmed Greaves",
-   "Runeforged Vaal Greaves",
-   "Runemastered Bronze Greaves",
-   "Runemastered Iron Greaves",
-   "Runemastered Rough Greaves",
-   "Runemastered Stone Greaves",
-   "Runemastered Trimmed Greaves",
-   "Stone Greaves",
-   "Tasalian Greaves",
-   "Trimmed Greaves",
-   "Vaal Greaves"
-  ],
-  "class": "Boots",
-  "prefix": {
-   "IncreasedLife": [
-    "IncreasedLife9",
-    "IncreasedLife8",
-    "IncreasedLife7",
-    "IncreasedLife6",
-    "IncreasedLife5",
-    "IncreasedLife4",
-    "IncreasedLife3",
-    "IncreasedLife2",
-    "IncreasedLife1"
-   ],
-   "IncreasedMana": [
-    "IncreasedMana9",
-    "IncreasedMana8",
-    "IncreasedMana7",
-    "IncreasedMana6",
-    "IncreasedMana5",
-    "IncreasedMana4",
-    "IncreasedMana3",
-    "IncreasedMana2",
-    "IncreasedMana1"
-   ],
-   "LocalArmourAndStunThreshold": [
-    "LocalArmourAndStunThreshold6",
-    "LocalArmourAndStunThreshold5",
-    "LocalArmourAndStunThreshold4",
-    "LocalArmourAndStunThreshold3",
-    "LocalArmourAndStunThreshold2",
-    "LocalArmourAndStunThreshold1"
-   ],
-   "LocalPhysicalDamageReductionRating": [
-    "LocalIncreasedPhysicalDamageReductionRating7__",
-    "LocalIncreasedPhysicalDamageReductionRating6",
-    "LocalIncreasedPhysicalDamageReductionRating5",
-    "LocalIncreasedPhysicalDamageReductionRating4",
-    "LocalIncreasedPhysicalDamageReductionRating3",
-    "LocalIncreasedPhysicalDamageReductionRating2",
-    "LocalIncreasedPhysicalDamageReductionRating1"
-   ],
-   "LocalPhysicalDamageReductionRatingPercent": [
-    "LocalIncreasedPhysicalDamageReductionRatingPercent7",
-    "LocalIncreasedPhysicalDamageReductionRatingPercent6",
-    "LocalIncreasedPhysicalDamageReductionRatingPercent5",
-    "LocalIncreasedPhysicalDamageReductionRatingPercent4",
-    "LocalIncreasedPhysicalDamageReductionRatingPercent3",
-    "LocalIncreasedPhysicalDamageReductionRatingPercent2",
-    "LocalIncreasedPhysicalDamageReductionRatingPercent1"
-   ],
-   "MovementVelocity": [
-    "MovementVelocity6",
-    "MovementVelocity5",
-    "MovementVelocity4",
-    "MovementVelocity3",
-    "MovementVelocity2",
-    "MovementVelocity1"
-   ]
-  },
-  "suffix": {
-   "ArmourAppliesToElementalDamage": [
-    "ArmourAppliesToElementalDamage5",
-    "ArmourAppliesToElementalDamage4",
-    "ArmourAppliesToElementalDamage3",
-    "ArmourAppliesToElementalDamage2",
-    "ArmourAppliesToElementalDamage1"
-   ],
-   "ChaosResistance": [
-    "ChaosResist6",
-    "ChaosResist5",
-    "ChaosResist4",
-    "ChaosResist3",
-    "ChaosResist2",
-    "ChaosResist1"
-   ],
-   "ColdResistance": [
-    "ColdResist8",
-    "ColdResist7",
-    "ColdResist6",
-    "ColdResist5",
-    "ColdResist4",
-    "ColdResist3",
-    "ColdResist2",
-    "ColdResist1"
-   ],
-   "FireResistance": [
-    "FireResist8",
-    "FireResist7",
-    "FireResist6",
-    "FireResist5",
-    "FireResist4",
-    "FireResist3",
-    "FireResist2",
-    "FireResist1"
-   ],
-   "ItemFoundRarityIncrease": [
-    "ItemFoundRarityIncrease3",
-    "ItemFoundRarityIncrease2",
-    "ItemFoundRarityIncrease1"
-   ],
-   "LifeRegeneration": [
-    "LifeRegeneration8_",
-    "LifeRegeneration7",
-    "LifeRegeneration6",
-    "LifeRegeneration5",
-    "LifeRegeneration4",
-    "LifeRegeneration3",
-    "LifeRegeneration2",
-    "LifeRegeneration1"
-   ],
-   "LightningResistance": [
-    "LightningResist8",
-    "LightningResist7",
-    "LightningResist6",
-    "LightningResist5",
-    "LightningResist4",
-    "LightningResist3",
-    "LightningResist2",
-    "LightningResist1"
-   ],
-   "LocalAttributeRequirements": [
-    "ReducedLocalAttributeRequirements5",
-    "ReducedLocalAttributeRequirements4",
-    "ReducedLocalAttributeRequirements3",
-    "ReducedLocalAttributeRequirements2",
-    "ReducedLocalAttributeRequirements1"
-   ],
-   "ReducedChillDuration": [
-    "ReducedChillDuration5",
-    "ReducedChillDuration4",
-    "ReducedChillDuration3",
-    "ReducedChillDuration2",
-    "ReducedChillDuration1"
-   ],
-   "ReducedFreezeDuration": [
-    "ReducedFreezeDuration5",
-    "ReducedFreezeDuration4",
-    "ReducedFreezeDuration3",
-    "ReducedFreezeDuration2",
-    "ReducedFreezeDuration1"
-   ],
-   "ReducedShockDuration": [
-    "ReducedShockDuration5",
-    "ReducedShockDuration4",
-    "ReducedShockDuration3",
-    "ReducedShockDuration2",
-    "ReducedShockDuration1"
-   ],
-   "Strength": [
-    "Strength8",
-    "Strength7",
-    "Strength6",
-    "Strength5",
-    "Strength4",
-    "Strength3",
-    "Strength2",
-    "Strength1"
-   ],
-   "StunThreshold": [
-    "StunThreshold11",
-    "StunThreshold10",
-    "StunThreshold9",
-    "StunThreshold8",
-    "StunThreshold7",
-    "StunThreshold6",
-    "StunThreshold5",
-    "StunThreshold4",
-    "StunThreshold3",
-    "StunThreshold2",
-    "StunThreshold1"
-   ]
-  }
- },
- "Boots#6": {
-  "bases": [
+   "Bladed Shoes",
    "Charmed Shoes",
    "Daggerfoot Shoes",
    "Frayed Shoes",
@@ -3479,6 +3075,421 @@
     "ReducedShockDuration3",
     "ReducedShockDuration2",
     "ReducedShockDuration1"
+   ],
+   "StunThreshold": [
+    "StunThreshold11",
+    "StunThreshold10",
+    "StunThreshold9",
+    "StunThreshold8",
+    "StunThreshold7",
+    "StunThreshold6",
+    "StunThreshold5",
+    "StunThreshold4",
+    "StunThreshold3",
+    "StunThreshold2",
+    "StunThreshold1"
+   ]
+  }
+ },
+ "Boots#5": {
+  "bases": [
+   "Bound Boots",
+   "Cavalry Boots",
+   "Cinched Boots",
+   "Dragonscale Boots",
+   "Drakeskin Boots",
+   "Embossed Boots",
+   "Embroidered Boots",
+   "Flared Boots",
+   "Laced Boots",
+   "Leatherplate Boots",
+   "Lizardscale Boots",
+   "Rawhide Boots",
+   "Runeforged Cavalry Boots",
+   "Runeforged Cinched Boots",
+   "Runeforged Dragonscale Boots",
+   "Runeforged Drakeskin Boots",
+   "Runeforged Embossed Boots",
+   "Runeforged Flared Boots",
+   "Runeforged Laced Boots",
+   "Runeforged Lizardscale Boots",
+   "Runeforged Rawhide Boots",
+   "Runeforged Serpentscale Boots",
+   "Runeforged Studded Boots",
+   "Runemastered Cinched Boots",
+   "Runemastered Embossed Boots",
+   "Runemastered Laced Boots",
+   "Runemastered Lizardscale Boots",
+   "Serpentscale Boots",
+   "Sleek Boots",
+   "Studded Boots"
+  ],
+  "class": "Boots",
+  "prefix": {
+   "IncreasedLife": [
+    "IncreasedLife9",
+    "IncreasedLife8",
+    "IncreasedLife7",
+    "IncreasedLife6",
+    "IncreasedLife5",
+    "IncreasedLife4",
+    "IncreasedLife3",
+    "IncreasedLife2",
+    "IncreasedLife1"
+   ],
+   "IncreasedMana": [
+    "IncreasedMana9",
+    "IncreasedMana8",
+    "IncreasedMana7",
+    "IncreasedMana6",
+    "IncreasedMana5",
+    "IncreasedMana4",
+    "IncreasedMana3",
+    "IncreasedMana2",
+    "IncreasedMana1"
+   ],
+   "LocalEvasionAndStunThreshold": [
+    "LocalEvasionAndStunThreshold6",
+    "LocalEvasionAndStunThreshold5",
+    "LocalEvasionAndStunThreshold4",
+    "LocalEvasionAndStunThreshold3",
+    "LocalEvasionAndStunThreshold2",
+    "LocalEvasionAndStunThreshold1"
+   ],
+   "LocalEvasionRating": [
+    "LocalIncreasedEvasionRating7_",
+    "LocalIncreasedEvasionRating6",
+    "LocalIncreasedEvasionRating5",
+    "LocalIncreasedEvasionRating4",
+    "LocalIncreasedEvasionRating3",
+    "LocalIncreasedEvasionRating2",
+    "LocalIncreasedEvasionRating1"
+   ],
+   "LocalEvasionRatingIncreasePercent": [
+    "LocalIncreasedEvasionRatingPercent7",
+    "LocalIncreasedEvasionRatingPercent6",
+    "LocalIncreasedEvasionRatingPercent5",
+    "LocalIncreasedEvasionRatingPercent4",
+    "LocalIncreasedEvasionRatingPercent3",
+    "LocalIncreasedEvasionRatingPercent2",
+    "LocalIncreasedEvasionRatingPercent1"
+   ],
+   "MovementVelocity": [
+    "MovementVelocity6",
+    "MovementVelocity5",
+    "MovementVelocity4",
+    "MovementVelocity3",
+    "MovementVelocity2",
+    "MovementVelocity1"
+   ]
+  },
+  "suffix": {
+   "ChaosResistance": [
+    "ChaosResist6",
+    "ChaosResist5",
+    "ChaosResist4",
+    "ChaosResist3",
+    "ChaosResist2",
+    "ChaosResist1"
+   ],
+   "ColdResistance": [
+    "ColdResist8",
+    "ColdResist7",
+    "ColdResist6",
+    "ColdResist5",
+    "ColdResist4",
+    "ColdResist3",
+    "ColdResist2",
+    "ColdResist1"
+   ],
+   "Dexterity": [
+    "Dexterity8",
+    "Dexterity7",
+    "Dexterity6",
+    "Dexterity5",
+    "Dexterity4",
+    "Dexterity3",
+    "Dexterity2",
+    "Dexterity1"
+   ],
+   "EvasionAppliesToDeflection": [
+    "EvasionGrantsDeflection5",
+    "EvasionGrantsDeflection4",
+    "EvasionGrantsDeflection3",
+    "EvasionGrantsDeflection2",
+    "EvasionGrantsDeflection1"
+   ],
+   "FireResistance": [
+    "FireResist8",
+    "FireResist7",
+    "FireResist6",
+    "FireResist5",
+    "FireResist4",
+    "FireResist3",
+    "FireResist2",
+    "FireResist1"
+   ],
+   "ItemFoundRarityIncrease": [
+    "ItemFoundRarityIncrease3",
+    "ItemFoundRarityIncrease2",
+    "ItemFoundRarityIncrease1"
+   ],
+   "LifeRegeneration": [
+    "LifeRegeneration8_",
+    "LifeRegeneration7",
+    "LifeRegeneration6",
+    "LifeRegeneration5",
+    "LifeRegeneration4",
+    "LifeRegeneration3",
+    "LifeRegeneration2",
+    "LifeRegeneration1"
+   ],
+   "LightningResistance": [
+    "LightningResist8",
+    "LightningResist7",
+    "LightningResist6",
+    "LightningResist5",
+    "LightningResist4",
+    "LightningResist3",
+    "LightningResist2",
+    "LightningResist1"
+   ],
+   "LocalAttributeRequirements": [
+    "ReducedLocalAttributeRequirements5",
+    "ReducedLocalAttributeRequirements4",
+    "ReducedLocalAttributeRequirements3",
+    "ReducedLocalAttributeRequirements2",
+    "ReducedLocalAttributeRequirements1"
+   ],
+   "ReducedChillDuration": [
+    "ReducedChillDuration5",
+    "ReducedChillDuration4",
+    "ReducedChillDuration3",
+    "ReducedChillDuration2",
+    "ReducedChillDuration1"
+   ],
+   "ReducedFreezeDuration": [
+    "ReducedFreezeDuration5",
+    "ReducedFreezeDuration4",
+    "ReducedFreezeDuration3",
+    "ReducedFreezeDuration2",
+    "ReducedFreezeDuration1"
+   ],
+   "ReducedShockDuration": [
+    "ReducedShockDuration5",
+    "ReducedShockDuration4",
+    "ReducedShockDuration3",
+    "ReducedShockDuration2",
+    "ReducedShockDuration1"
+   ],
+   "StunThreshold": [
+    "StunThreshold11",
+    "StunThreshold10",
+    "StunThreshold9",
+    "StunThreshold8",
+    "StunThreshold7",
+    "StunThreshold6",
+    "StunThreshold5",
+    "StunThreshold4",
+    "StunThreshold3",
+    "StunThreshold2",
+    "StunThreshold1"
+   ]
+  }
+ },
+ "Boots#6": {
+  "bases": [
+   "Bronze Greaves",
+   "Bulwark Greaves",
+   "Carved Greaves",
+   "Elegant Greaves",
+   "Iron Greaves",
+   "Lionheart Greaves",
+   "Monument Greaves",
+   "Ornate Greaves",
+   "Plated Greaves",
+   "Reefsteel Greaves",
+   "Rough Greaves",
+   "Runeforged Bronze Greaves",
+   "Runeforged Bulwark Greaves",
+   "Runeforged Carved Greaves",
+   "Runeforged Elegant Greaves",
+   "Runeforged Iron Greaves",
+   "Runeforged Ornate Greaves",
+   "Runeforged Reefsteel Greaves",
+   "Runeforged Rough Greaves",
+   "Runeforged Stone Greaves",
+   "Runeforged Tasalian Greaves",
+   "Runeforged Trimmed Greaves",
+   "Runeforged Vaal Greaves",
+   "Runemastered Bronze Greaves",
+   "Runemastered Iron Greaves",
+   "Runemastered Rough Greaves",
+   "Runemastered Stone Greaves",
+   "Runemastered Trimmed Greaves",
+   "Stone Greaves",
+   "Tasalian Greaves",
+   "Totemic Greaves",
+   "Trimmed Greaves",
+   "Vaal Greaves"
+  ],
+  "class": "Boots",
+  "prefix": {
+   "IncreasedLife": [
+    "IncreasedLife9",
+    "IncreasedLife8",
+    "IncreasedLife7",
+    "IncreasedLife6",
+    "IncreasedLife5",
+    "IncreasedLife4",
+    "IncreasedLife3",
+    "IncreasedLife2",
+    "IncreasedLife1"
+   ],
+   "IncreasedMana": [
+    "IncreasedMana9",
+    "IncreasedMana8",
+    "IncreasedMana7",
+    "IncreasedMana6",
+    "IncreasedMana5",
+    "IncreasedMana4",
+    "IncreasedMana3",
+    "IncreasedMana2",
+    "IncreasedMana1"
+   ],
+   "LocalArmourAndStunThreshold": [
+    "LocalArmourAndStunThreshold6",
+    "LocalArmourAndStunThreshold5",
+    "LocalArmourAndStunThreshold4",
+    "LocalArmourAndStunThreshold3",
+    "LocalArmourAndStunThreshold2",
+    "LocalArmourAndStunThreshold1"
+   ],
+   "LocalPhysicalDamageReductionRating": [
+    "LocalIncreasedPhysicalDamageReductionRating7__",
+    "LocalIncreasedPhysicalDamageReductionRating6",
+    "LocalIncreasedPhysicalDamageReductionRating5",
+    "LocalIncreasedPhysicalDamageReductionRating4",
+    "LocalIncreasedPhysicalDamageReductionRating3",
+    "LocalIncreasedPhysicalDamageReductionRating2",
+    "LocalIncreasedPhysicalDamageReductionRating1"
+   ],
+   "LocalPhysicalDamageReductionRatingPercent": [
+    "LocalIncreasedPhysicalDamageReductionRatingPercent7",
+    "LocalIncreasedPhysicalDamageReductionRatingPercent6",
+    "LocalIncreasedPhysicalDamageReductionRatingPercent5",
+    "LocalIncreasedPhysicalDamageReductionRatingPercent4",
+    "LocalIncreasedPhysicalDamageReductionRatingPercent3",
+    "LocalIncreasedPhysicalDamageReductionRatingPercent2",
+    "LocalIncreasedPhysicalDamageReductionRatingPercent1"
+   ],
+   "MovementVelocity": [
+    "MovementVelocity6",
+    "MovementVelocity5",
+    "MovementVelocity4",
+    "MovementVelocity3",
+    "MovementVelocity2",
+    "MovementVelocity1"
+   ]
+  },
+  "suffix": {
+   "ArmourAppliesToElementalDamage": [
+    "ArmourAppliesToElementalDamage5",
+    "ArmourAppliesToElementalDamage4",
+    "ArmourAppliesToElementalDamage3",
+    "ArmourAppliesToElementalDamage2",
+    "ArmourAppliesToElementalDamage1"
+   ],
+   "ChaosResistance": [
+    "ChaosResist6",
+    "ChaosResist5",
+    "ChaosResist4",
+    "ChaosResist3",
+    "ChaosResist2",
+    "ChaosResist1"
+   ],
+   "ColdResistance": [
+    "ColdResist8",
+    "ColdResist7",
+    "ColdResist6",
+    "ColdResist5",
+    "ColdResist4",
+    "ColdResist3",
+    "ColdResist2",
+    "ColdResist1"
+   ],
+   "FireResistance": [
+    "FireResist8",
+    "FireResist7",
+    "FireResist6",
+    "FireResist5",
+    "FireResist4",
+    "FireResist3",
+    "FireResist2",
+    "FireResist1"
+   ],
+   "ItemFoundRarityIncrease": [
+    "ItemFoundRarityIncrease3",
+    "ItemFoundRarityIncrease2",
+    "ItemFoundRarityIncrease1"
+   ],
+   "LifeRegeneration": [
+    "LifeRegeneration8_",
+    "LifeRegeneration7",
+    "LifeRegeneration6",
+    "LifeRegeneration5",
+    "LifeRegeneration4",
+    "LifeRegeneration3",
+    "LifeRegeneration2",
+    "LifeRegeneration1"
+   ],
+   "LightningResistance": [
+    "LightningResist8",
+    "LightningResist7",
+    "LightningResist6",
+    "LightningResist5",
+    "LightningResist4",
+    "LightningResist3",
+    "LightningResist2",
+    "LightningResist1"
+   ],
+   "LocalAttributeRequirements": [
+    "ReducedLocalAttributeRequirements5",
+    "ReducedLocalAttributeRequirements4",
+    "ReducedLocalAttributeRequirements3",
+    "ReducedLocalAttributeRequirements2",
+    "ReducedLocalAttributeRequirements1"
+   ],
+   "ReducedChillDuration": [
+    "ReducedChillDuration5",
+    "ReducedChillDuration4",
+    "ReducedChillDuration3",
+    "ReducedChillDuration2",
+    "ReducedChillDuration1"
+   ],
+   "ReducedFreezeDuration": [
+    "ReducedFreezeDuration5",
+    "ReducedFreezeDuration4",
+    "ReducedFreezeDuration3",
+    "ReducedFreezeDuration2",
+    "ReducedFreezeDuration1"
+   ],
+   "ReducedShockDuration": [
+    "ReducedShockDuration5",
+    "ReducedShockDuration4",
+    "ReducedShockDuration3",
+    "ReducedShockDuration2",
+    "ReducedShockDuration1"
+   ],
+   "Strength": [
+    "Strength8",
+    "Strength7",
+    "Strength6",
+    "Strength5",
+    "Strength4",
+    "Strength3",
+    "Strength2",
+    "Strength1"
    ],
    "StunThreshold": [
     "StunThreshold11",
@@ -3740,9 +3751,11 @@
    "Composite Bow",
    "Crude Bow",
    "Cultist Bow",
+   "Double Limb Bow",
    "Dualstring Bow",
    "Fanatic Bow",
    "Gemini Bow",
+   "Greatbow",
    "Guardian Bow",
    "Heartwood Shortbow",
    "Heavy Bow",
@@ -3957,6 +3970,7 @@
  },
  "Buckler#1": {
   "bases": [
+   "Aegis Buckler",
    "Ancient Buckler",
    "Array Buckler",
    "Bladeguard Buckler",
@@ -4176,10 +4190,12 @@
    "Feathered Targe",
    "Fur-lined Targe",
    "Golden Targe",
+   "Grand Targe",
    "Hardwood Targe",
    "Ironwood Targe",
    "Mammoth Targe",
    "Mercenary Targe",
+   "Mosaic Targe",
    "Pelage Targe",
    "Polished Targe",
    "Runeforged Avian Targe",
@@ -4398,10 +4414,13 @@
    "Bombard Crossbow",
    "Cannonade Crossbow",
    "Construct Crossbow",
+   "Cumbrous Crossbow",
+   "Dedalian Crossbow",
    "Desolate Crossbow",
    "Dyad Crossbow",
    "Elegant Crossbow",
    "Engraved Crossbow",
+   "Esoteric Crossbow",
    "Flexed Crossbow",
    "Gemini Crossbow",
    "Makeshift Crossbow",
@@ -4831,13 +4850,11 @@
  },
  "Dagger#1": {
   "bases": [
-   "Arcane Dirk",
    "Bloodletting Dagger",
    "Cinquedea",
    "Crone Knife",
    "Engraved Knife",
    "Glass Shank",
-   "Kris Knife",
    "Mail Breaker",
    "Moon Dagger",
    "Obsidian Dagger",
@@ -5285,6 +5302,7 @@
   "bases": [
    "Antler Focus",
    "Arrayed Focus",
+   "Attuned Focus",
    "Crystal Focus",
    "Cultist Focus",
    "Druidic Focus",
@@ -5531,6 +5549,7 @@
    "Heirloom Cuffs",
    "Kalguuran Cuffs",
    "Ornate Cuffs",
+   "Righteous Cuffs",
    "Rope Cuffs",
    "Runeforged Adherent Cuffs",
    "Runeforged Aged Cuffs",
@@ -5545,6 +5564,7 @@
    "Runemastered Goldcast Cuffs",
    "Runemastered Rope Cuffs",
    "Runemastered Verisium Cuffs",
+   "Signet Cuffs",
    "Tethering Bands"
   ],
   "class": "Gloves",
@@ -5800,6 +5820,282 @@
   }
  },
  "Gloves#2": {
+  "bases": [
+   "Adorned Gloves",
+   "Baroque Gloves",
+   "Embellished Gloves",
+   "Embroidered Gloves",
+   "Gold Gloves",
+   "Grim Gloves",
+   "Intricate Gloves",
+   "Jewelled Gloves",
+   "Ominous Gloves",
+   "Opulent Gloves",
+   "Pauascale Gloves",
+   "Runeforged Baroque Gloves",
+   "Runeforged Gold Gloves",
+   "Runeforged Grim Gloves",
+   "Runeforged Intricate Gloves",
+   "Runeforged Jewelled Gloves",
+   "Runeforged Opulent Gloves",
+   "Runeforged Pauascale Gloves",
+   "Runeforged Sirenscale Gloves",
+   "Runeforged Sombre Gloves",
+   "Runeforged Stitched Gloves",
+   "Runeforged Torn Gloves",
+   "Runeforged Vaal Gloves",
+   "Runemastered Embroidered Gloves",
+   "Runemastered Intricate Gloves",
+   "Runemastered Jewelled Gloves",
+   "Runemastered Pauascale Gloves",
+   "Runemastered Sombre Gloves",
+   "Runemastered Stitched Gloves",
+   "Runemastered Torn Gloves",
+   "Sirenscale Gloves",
+   "Sombre Gloves",
+   "Stitched Gloves",
+   "Torn Gloves",
+   "Vaal Gloves"
+  ],
+  "class": "Gloves",
+  "prefix": {
+   "ColdDamage": [
+    "AddedColdDamage9",
+    "AddedColdDamage8",
+    "AddedColdDamage7",
+    "AddedColdDamage6",
+    "AddedColdDamage5",
+    "AddedColdDamage4",
+    "AddedColdDamage3",
+    "AddedColdDamage2",
+    "AddedColdDamage1"
+   ],
+   "FireDamage": [
+    "AddedFireDamage9",
+    "AddedFireDamage8",
+    "AddedFireDamage7",
+    "AddedFireDamage6",
+    "AddedFireDamage5",
+    "AddedFireDamage4",
+    "AddedFireDamage3",
+    "AddedFireDamage2",
+    "AddedFireDamage1"
+   ],
+   "IncreasedAccuracy": [
+    "IncreasedAccuracy9",
+    "IncreasedAccuracy8",
+    "IncreasedAccuracy7",
+    "IncreasedAccuracy6",
+    "IncreasedAccuracy5",
+    "IncreasedAccuracy4",
+    "IncreasedAccuracy3",
+    "IncreasedAccuracy2",
+    "IncreasedAccuracy1"
+   ],
+   "IncreasedLife": [
+    "IncreasedLife9",
+    "IncreasedLife8",
+    "IncreasedLife7",
+    "IncreasedLife6",
+    "IncreasedLife5",
+    "IncreasedLife4",
+    "IncreasedLife3",
+    "IncreasedLife2",
+    "IncreasedLife1"
+   ],
+   "IncreasedMana": [
+    "IncreasedMana9",
+    "IncreasedMana8",
+    "IncreasedMana7",
+    "IncreasedMana6",
+    "IncreasedMana5",
+    "IncreasedMana4",
+    "IncreasedMana3",
+    "IncreasedMana2",
+    "IncreasedMana1"
+   ],
+   "LightningDamage": [
+    "AddedLightningDamage9",
+    "AddedLightningDamage8",
+    "AddedLightningDamage7",
+    "AddedLightningDamage6",
+    "AddedLightningDamage5",
+    "AddedLightningDamage4",
+    "AddedLightningDamage3",
+    "AddedLightningDamage2",
+    "AddedLightningDamage1"
+   ],
+   "LocalEnergyShield": [
+    "LocalIncreasedEnergyShield7",
+    "LocalIncreasedEnergyShield6",
+    "LocalIncreasedEnergyShield5",
+    "LocalIncreasedEnergyShield4",
+    "LocalIncreasedEnergyShield3",
+    "LocalIncreasedEnergyShield2",
+    "LocalIncreasedEnergyShield1"
+   ],
+   "LocalEnergyShieldPercent": [
+    "LocalIncreasedEnergyShieldPercent7_",
+    "LocalIncreasedEnergyShieldPercent6",
+    "LocalIncreasedEnergyShieldPercent5",
+    "LocalIncreasedEnergyShieldPercent4",
+    "LocalIncreasedEnergyShieldPercent3",
+    "LocalIncreasedEnergyShieldPercent2",
+    "LocalIncreasedEnergyShieldPercent1"
+   ],
+   "LocalIncreasedEnergyShieldAndLife": [
+    "LocalIncreasedEnergyShieldAndLife6",
+    "LocalIncreasedEnergyShieldAndLife5",
+    "LocalIncreasedEnergyShieldAndLife4",
+    "LocalIncreasedEnergyShieldAndLife3",
+    "LocalIncreasedEnergyShieldAndLife2",
+    "LocalIncreasedEnergyShieldAndLife1"
+   ],
+   "PhysicalDamage": [
+    "AddedPhysicalDamage9",
+    "AddedPhysicalDamage8",
+    "AddedPhysicalDamage7",
+    "AddedPhysicalDamage6",
+    "AddedPhysicalDamage5",
+    "AddedPhysicalDamage4",
+    "AddedPhysicalDamage3",
+    "AddedPhysicalDamage2",
+    "AddedPhysicalDamage1"
+   ]
+  },
+  "suffix": {
+   "ChaosResistance": [
+    "ChaosResist6",
+    "ChaosResist5",
+    "ChaosResist4",
+    "ChaosResist3",
+    "ChaosResist2",
+    "ChaosResist1"
+   ],
+   "ColdResistance": [
+    "ColdResist8",
+    "ColdResist7",
+    "ColdResist6",
+    "ColdResist5",
+    "ColdResist4",
+    "ColdResist3",
+    "ColdResist2",
+    "ColdResist1"
+   ],
+   "CriticalStrikeMultiplier": [
+    "CriticalMultiplier5",
+    "CriticalMultiplier4",
+    "CriticalMultiplier3",
+    "CriticalMultiplier2",
+    "CriticalMultiplier1"
+   ],
+   "Dexterity": [
+    "Dexterity9",
+    "Dexterity8",
+    "Dexterity7",
+    "Dexterity6",
+    "Dexterity5",
+    "Dexterity4",
+    "Dexterity3",
+    "Dexterity2",
+    "Dexterity1"
+   ],
+   "EnergyShieldRegeneration": [
+    "EnergyShieldRechargeRate4"
+   ],
+   "FireResistance": [
+    "FireResist8",
+    "FireResist7",
+    "FireResist6",
+    "FireResist5",
+    "FireResist4",
+    "FireResist3",
+    "FireResist2",
+    "FireResist1"
+   ],
+   "GlobalIncreaseMeleeSkillGemLevel": [
+    "GlobalMeleeSkillGemLevel2",
+    "GlobalMeleeSkillGemLevel1"
+   ],
+   "IncreasedAttackSpeed": [
+    "IncreasedAttackSpeed4",
+    "IncreasedAttackSpeed3",
+    "IncreasedAttackSpeed2",
+    "IncreasedAttackSpeed1"
+   ],
+   "Intelligence": [
+    "Intelligence8",
+    "Intelligence7",
+    "Intelligence6",
+    "Intelligence5",
+    "Intelligence4",
+    "Intelligence3",
+    "Intelligence2",
+    "Intelligence1"
+   ],
+   "ItemFoundRarityIncrease": [
+    "ItemFoundRarityIncrease3",
+    "ItemFoundRarityIncrease2",
+    "ItemFoundRarityIncrease1"
+   ],
+   "LifeGainPerTarget": [
+    "LifeGainPerTarget4",
+    "LifeGainPerTarget3",
+    "LifeGainPerTarget2",
+    "LifeGainPerTarget1"
+   ],
+   "LifeGainedFromEnemyDeath": [
+    "LifeGainedFromEnemyDeath8",
+    "LifeGainedFromEnemyDeath7",
+    "LifeGainedFromEnemyDeath6",
+    "LifeGainedFromEnemyDeath5",
+    "LifeGainedFromEnemyDeath4",
+    "LifeGainedFromEnemyDeath3",
+    "LifeGainedFromEnemyDeath2",
+    "LifeGainedFromEnemyDeath1"
+   ],
+   "LifeLeechPermyriad": [
+    "LifeLeech5",
+    "LifeLeech4",
+    "LifeLeech3",
+    "LifeLeech2"
+   ],
+   "LightningResistance": [
+    "LightningResist8",
+    "LightningResist7",
+    "LightningResist6",
+    "LightningResist5",
+    "LightningResist4",
+    "LightningResist3",
+    "LightningResist2",
+    "LightningResist1"
+   ],
+   "LocalAttributeRequirements": [
+    "ReducedLocalAttributeRequirements5",
+    "ReducedLocalAttributeRequirements4",
+    "ReducedLocalAttributeRequirements3",
+    "ReducedLocalAttributeRequirements2",
+    "ReducedLocalAttributeRequirements1"
+   ],
+   "ManaGainedFromEnemyDeath": [
+    "ManaGainedFromEnemyDeath8",
+    "ManaGainedFromEnemyDeath7",
+    "ManaGainedFromEnemyDeath6",
+    "ManaGainedFromEnemyDeath5",
+    "ManaGainedFromEnemyDeath4",
+    "ManaGainedFromEnemyDeath3",
+    "ManaGainedFromEnemyDeath2",
+    "ManaGainedFromEnemyDeath1"
+   ],
+   "ManaLeechPermyriad": [
+    "ManaLeech5",
+    "ManaLeech4",
+    "ManaLeech3",
+    "ManaLeech2"
+   ]
+  }
+ },
+ "Gloves#3": {
   "bases": [
    "Adorned Wraps",
    "Bandage Wraps",
@@ -6071,7 +6367,7 @@
    ]
   }
  },
- "Gloves#3": {
+ "Gloves#4": {
   "bases": [
    "Ancient Mitts",
    "Bolstered Mitts",
@@ -6349,7 +6645,7 @@
    ]
   }
  },
- "Gloves#4": {
+ "Gloves#5": {
   "bases": [
    "Barbed Bracers",
    "Bound Bracers",
@@ -6357,6 +6653,7 @@
    "Fine Bracers",
    "Firm Bracers",
    "Grand Bracers",
+   "Hardened Bracers",
    "Hunting Bracers",
    "Polished Bracers",
    "Refined Bracers",
@@ -6553,281 +6850,6 @@
     "IncreasedAttackSpeed3",
     "IncreasedAttackSpeed2",
     "IncreasedAttackSpeed1"
-   ],
-   "ItemFoundRarityIncrease": [
-    "ItemFoundRarityIncrease3",
-    "ItemFoundRarityIncrease2",
-    "ItemFoundRarityIncrease1"
-   ],
-   "LifeGainPerTarget": [
-    "LifeGainPerTarget4",
-    "LifeGainPerTarget3",
-    "LifeGainPerTarget2",
-    "LifeGainPerTarget1"
-   ],
-   "LifeGainedFromEnemyDeath": [
-    "LifeGainedFromEnemyDeath8",
-    "LifeGainedFromEnemyDeath7",
-    "LifeGainedFromEnemyDeath6",
-    "LifeGainedFromEnemyDeath5",
-    "LifeGainedFromEnemyDeath4",
-    "LifeGainedFromEnemyDeath3",
-    "LifeGainedFromEnemyDeath2",
-    "LifeGainedFromEnemyDeath1"
-   ],
-   "LifeLeechPermyriad": [
-    "LifeLeech5",
-    "LifeLeech4",
-    "LifeLeech3",
-    "LifeLeech2"
-   ],
-   "LightningResistance": [
-    "LightningResist8",
-    "LightningResist7",
-    "LightningResist6",
-    "LightningResist5",
-    "LightningResist4",
-    "LightningResist3",
-    "LightningResist2",
-    "LightningResist1"
-   ],
-   "LocalAttributeRequirements": [
-    "ReducedLocalAttributeRequirements5",
-    "ReducedLocalAttributeRequirements4",
-    "ReducedLocalAttributeRequirements3",
-    "ReducedLocalAttributeRequirements2",
-    "ReducedLocalAttributeRequirements1"
-   ],
-   "ManaGainedFromEnemyDeath": [
-    "ManaGainedFromEnemyDeath8",
-    "ManaGainedFromEnemyDeath7",
-    "ManaGainedFromEnemyDeath6",
-    "ManaGainedFromEnemyDeath5",
-    "ManaGainedFromEnemyDeath4",
-    "ManaGainedFromEnemyDeath3",
-    "ManaGainedFromEnemyDeath2",
-    "ManaGainedFromEnemyDeath1"
-   ],
-   "ManaLeechPermyriad": [
-    "ManaLeech5",
-    "ManaLeech4",
-    "ManaLeech3",
-    "ManaLeech2"
-   ]
-  }
- },
- "Gloves#5": {
-  "bases": [
-   "Baroque Gloves",
-   "Embellished Gloves",
-   "Embroidered Gloves",
-   "Gold Gloves",
-   "Grim Gloves",
-   "Intricate Gloves",
-   "Jewelled Gloves",
-   "Ominous Gloves",
-   "Opulent Gloves",
-   "Pauascale Gloves",
-   "Runeforged Baroque Gloves",
-   "Runeforged Gold Gloves",
-   "Runeforged Grim Gloves",
-   "Runeforged Intricate Gloves",
-   "Runeforged Jewelled Gloves",
-   "Runeforged Opulent Gloves",
-   "Runeforged Pauascale Gloves",
-   "Runeforged Sirenscale Gloves",
-   "Runeforged Sombre Gloves",
-   "Runeforged Stitched Gloves",
-   "Runeforged Torn Gloves",
-   "Runeforged Vaal Gloves",
-   "Runemastered Embroidered Gloves",
-   "Runemastered Intricate Gloves",
-   "Runemastered Jewelled Gloves",
-   "Runemastered Pauascale Gloves",
-   "Runemastered Sombre Gloves",
-   "Runemastered Stitched Gloves",
-   "Runemastered Torn Gloves",
-   "Sirenscale Gloves",
-   "Sombre Gloves",
-   "Stitched Gloves",
-   "Torn Gloves",
-   "Vaal Gloves"
-  ],
-  "class": "Gloves",
-  "prefix": {
-   "ColdDamage": [
-    "AddedColdDamage9",
-    "AddedColdDamage8",
-    "AddedColdDamage7",
-    "AddedColdDamage6",
-    "AddedColdDamage5",
-    "AddedColdDamage4",
-    "AddedColdDamage3",
-    "AddedColdDamage2",
-    "AddedColdDamage1"
-   ],
-   "FireDamage": [
-    "AddedFireDamage9",
-    "AddedFireDamage8",
-    "AddedFireDamage7",
-    "AddedFireDamage6",
-    "AddedFireDamage5",
-    "AddedFireDamage4",
-    "AddedFireDamage3",
-    "AddedFireDamage2",
-    "AddedFireDamage1"
-   ],
-   "IncreasedAccuracy": [
-    "IncreasedAccuracy9",
-    "IncreasedAccuracy8",
-    "IncreasedAccuracy7",
-    "IncreasedAccuracy6",
-    "IncreasedAccuracy5",
-    "IncreasedAccuracy4",
-    "IncreasedAccuracy3",
-    "IncreasedAccuracy2",
-    "IncreasedAccuracy1"
-   ],
-   "IncreasedLife": [
-    "IncreasedLife9",
-    "IncreasedLife8",
-    "IncreasedLife7",
-    "IncreasedLife6",
-    "IncreasedLife5",
-    "IncreasedLife4",
-    "IncreasedLife3",
-    "IncreasedLife2",
-    "IncreasedLife1"
-   ],
-   "IncreasedMana": [
-    "IncreasedMana9",
-    "IncreasedMana8",
-    "IncreasedMana7",
-    "IncreasedMana6",
-    "IncreasedMana5",
-    "IncreasedMana4",
-    "IncreasedMana3",
-    "IncreasedMana2",
-    "IncreasedMana1"
-   ],
-   "LightningDamage": [
-    "AddedLightningDamage9",
-    "AddedLightningDamage8",
-    "AddedLightningDamage7",
-    "AddedLightningDamage6",
-    "AddedLightningDamage5",
-    "AddedLightningDamage4",
-    "AddedLightningDamage3",
-    "AddedLightningDamage2",
-    "AddedLightningDamage1"
-   ],
-   "LocalEnergyShield": [
-    "LocalIncreasedEnergyShield7",
-    "LocalIncreasedEnergyShield6",
-    "LocalIncreasedEnergyShield5",
-    "LocalIncreasedEnergyShield4",
-    "LocalIncreasedEnergyShield3",
-    "LocalIncreasedEnergyShield2",
-    "LocalIncreasedEnergyShield1"
-   ],
-   "LocalEnergyShieldPercent": [
-    "LocalIncreasedEnergyShieldPercent7_",
-    "LocalIncreasedEnergyShieldPercent6",
-    "LocalIncreasedEnergyShieldPercent5",
-    "LocalIncreasedEnergyShieldPercent4",
-    "LocalIncreasedEnergyShieldPercent3",
-    "LocalIncreasedEnergyShieldPercent2",
-    "LocalIncreasedEnergyShieldPercent1"
-   ],
-   "LocalIncreasedEnergyShieldAndLife": [
-    "LocalIncreasedEnergyShieldAndLife6",
-    "LocalIncreasedEnergyShieldAndLife5",
-    "LocalIncreasedEnergyShieldAndLife4",
-    "LocalIncreasedEnergyShieldAndLife3",
-    "LocalIncreasedEnergyShieldAndLife2",
-    "LocalIncreasedEnergyShieldAndLife1"
-   ],
-   "PhysicalDamage": [
-    "AddedPhysicalDamage9",
-    "AddedPhysicalDamage8",
-    "AddedPhysicalDamage7",
-    "AddedPhysicalDamage6",
-    "AddedPhysicalDamage5",
-    "AddedPhysicalDamage4",
-    "AddedPhysicalDamage3",
-    "AddedPhysicalDamage2",
-    "AddedPhysicalDamage1"
-   ]
-  },
-  "suffix": {
-   "ChaosResistance": [
-    "ChaosResist6",
-    "ChaosResist5",
-    "ChaosResist4",
-    "ChaosResist3",
-    "ChaosResist2",
-    "ChaosResist1"
-   ],
-   "ColdResistance": [
-    "ColdResist8",
-    "ColdResist7",
-    "ColdResist6",
-    "ColdResist5",
-    "ColdResist4",
-    "ColdResist3",
-    "ColdResist2",
-    "ColdResist1"
-   ],
-   "CriticalStrikeMultiplier": [
-    "CriticalMultiplier5",
-    "CriticalMultiplier4",
-    "CriticalMultiplier3",
-    "CriticalMultiplier2",
-    "CriticalMultiplier1"
-   ],
-   "Dexterity": [
-    "Dexterity9",
-    "Dexterity8",
-    "Dexterity7",
-    "Dexterity6",
-    "Dexterity5",
-    "Dexterity4",
-    "Dexterity3",
-    "Dexterity2",
-    "Dexterity1"
-   ],
-   "EnergyShieldRegeneration": [
-    "EnergyShieldRechargeRate4"
-   ],
-   "FireResistance": [
-    "FireResist8",
-    "FireResist7",
-    "FireResist6",
-    "FireResist5",
-    "FireResist4",
-    "FireResist3",
-    "FireResist2",
-    "FireResist1"
-   ],
-   "GlobalIncreaseMeleeSkillGemLevel": [
-    "GlobalMeleeSkillGemLevel2",
-    "GlobalMeleeSkillGemLevel1"
-   ],
-   "IncreasedAttackSpeed": [
-    "IncreasedAttackSpeed4",
-    "IncreasedAttackSpeed3",
-    "IncreasedAttackSpeed2",
-    "IncreasedAttackSpeed1"
-   ],
-   "Intelligence": [
-    "Intelligence8",
-    "Intelligence7",
-    "Intelligence6",
-    "Intelligence5",
-    "Intelligence4",
-    "Intelligence3",
-    "Intelligence2",
-    "Intelligence1"
    ],
    "ItemFoundRarityIncrease": [
     "ItemFoundRarityIncrease3",
@@ -7477,6 +7499,7 @@
    "Jungle Tiara",
    "Kamasan Tiara",
    "Magus Tiara",
+   "Noble Circlet",
    "Runeforged Ancestral Tiara",
    "Runeforged Beaded Circlet",
    "Runeforged Chain Tiara",
@@ -7504,6 +7527,7 @@
    "Skycrown Tiara",
    "Sorcerous Tiara",
    "Twig Circlet",
+   "Twilight Tiara",
    "Vermeil Circlet",
    "Wicker Tiara"
   ],
@@ -7691,6 +7715,7 @@
    "Decorated Helm",
    "Domed Helm",
    "Engraved Helm",
+   "Gallant Helm",
    "Gladiatorial Helm",
    "Guarded Helm",
    "Runeforged Brimmed Helm",
@@ -7917,7 +7942,458 @@
  },
  "Helmet#3": {
   "bases": [
-   "Armoured Cap",
+   "Avian Mask",
+   "Bandit Mask",
+   "Brigand Mask",
+   "Death Mask",
+   "Face Mask",
+   "Faridun Mask",
+   "Grinning Mask",
+   "Hewn Mask",
+   "Hooded Mask",
+   "Oak Mask",
+   "Pariah Mask",
+   "Runeforged Avian Mask",
+   "Runeforged Brigand Mask",
+   "Runeforged Face Mask",
+   "Runeforged Faridun Mask",
+   "Runeforged Grinning Mask",
+   "Runeforged Hewn Mask",
+   "Runeforged Hooded Mask",
+   "Runeforged Pariah Mask",
+   "Runeforged Soaring Mask",
+   "Runeforged Solid Mask",
+   "Runeforged Tribal Mask",
+   "Runeforged Veiled Mask",
+   "Runemastered Death Mask",
+   "Runemastered Face Mask",
+   "Runemastered Hewn Mask",
+   "Runemastered Hooded Mask",
+   "Runemastered Solid Mask",
+   "Runemastered Tribal Mask",
+   "Runemastered Veiled Mask",
+   "Shaded Mask",
+   "Skulking Mask",
+   "Soaring Mask",
+   "Solid Mask",
+   "Tribal Mask",
+   "Veiled Mask"
+  ],
+  "class": "Helmet",
+  "prefix": {
+   "IncreasedAccuracy": [
+    "IncreasedAccuracy9",
+    "IncreasedAccuracy8",
+    "IncreasedAccuracy7",
+    "IncreasedAccuracy6",
+    "IncreasedAccuracy5",
+    "IncreasedAccuracy4",
+    "IncreasedAccuracy3",
+    "IncreasedAccuracy2",
+    "IncreasedAccuracy1"
+   ],
+   "IncreasedLife": [
+    "IncreasedLife10",
+    "IncreasedLife9",
+    "IncreasedLife8",
+    "IncreasedLife7",
+    "IncreasedLife6",
+    "IncreasedLife5",
+    "IncreasedLife4",
+    "IncreasedLife3",
+    "IncreasedLife2",
+    "IncreasedLife1"
+   ],
+   "IncreasedMana": [
+    "IncreasedMana10",
+    "IncreasedMana9",
+    "IncreasedMana8",
+    "IncreasedMana7",
+    "IncreasedMana6",
+    "IncreasedMana5",
+    "IncreasedMana4",
+    "IncreasedMana3",
+    "IncreasedMana2",
+    "IncreasedMana1"
+   ],
+   "ItemFoundRarityIncreasePrefix": [
+    "ItemFoundRarityIncreasePrefix3",
+    "ItemFoundRarityIncreasePrefix2",
+    "ItemFoundRarityIncreasePrefix1"
+   ],
+   "LocalBaseEvasionRatingAndEnergyShield": [
+    "LocalBaseEvasionRatingAndEnergyShield5_",
+    "LocalBaseEvasionRatingAndEnergyShield4",
+    "LocalBaseEvasionRatingAndEnergyShield3",
+    "LocalBaseEvasionRatingAndEnergyShield2",
+    "LocalBaseEvasionRatingAndEnergyShield1"
+   ],
+   "LocalEvasionAndEnergyShield": [
+    "LocalIncreasedEvasionAndEnergyShield7",
+    "LocalIncreasedEvasionAndEnergyShield6",
+    "LocalIncreasedEvasionAndEnergyShield5_",
+    "LocalIncreasedEvasionAndEnergyShield4",
+    "LocalIncreasedEvasionAndEnergyShield3",
+    "LocalIncreasedEvasionAndEnergyShield2",
+    "LocalIncreasedEvasionAndEnergyShield1"
+   ],
+   "LocalIncreasedEvasionAndEnergyShieldAndLife": [
+    "LocalIncreasedEvasionAndEnergyShieldAndLife6",
+    "LocalIncreasedEvasionAndEnergyShieldAndLife5",
+    "LocalIncreasedEvasionAndEnergyShieldAndLife4",
+    "LocalIncreasedEvasionAndEnergyShieldAndLife3",
+    "LocalIncreasedEvasionAndEnergyShieldAndLife2",
+    "LocalIncreasedEvasionAndEnergyShieldAndLife1"
+   ],
+   "LocalIncreasedEvasionAndEnergyShieldAndMana": [
+    "LocalIncreasedEvasionAndEnergyShieldAndMana6",
+    "LocalIncreasedEvasionAndEnergyShieldAndMana5",
+    "LocalIncreasedEvasionAndEnergyShieldAndMana4",
+    "LocalIncreasedEvasionAndEnergyShieldAndMana3",
+    "LocalIncreasedEvasionAndEnergyShieldAndMana2",
+    "LocalIncreasedEvasionAndEnergyShieldAndMana1"
+   ]
+  },
+  "suffix": {
+   "ChaosResistance": [
+    "ChaosResist6",
+    "ChaosResist5",
+    "ChaosResist4",
+    "ChaosResist3",
+    "ChaosResist2",
+    "ChaosResist1"
+   ],
+   "ColdResistance": [
+    "ColdResist8",
+    "ColdResist7",
+    "ColdResist6",
+    "ColdResist5",
+    "ColdResist4",
+    "ColdResist3",
+    "ColdResist2",
+    "ColdResist1"
+   ],
+   "CriticalStrikeChance": [
+    "CriticalStrikeChance5",
+    "CriticalStrikeChance4",
+    "CriticalStrikeChance3",
+    "CriticalStrikeChance2",
+    "CriticalStrikeChance1"
+   ],
+   "Dexterity": [
+    "Dexterity8",
+    "Dexterity7",
+    "Dexterity6",
+    "Dexterity5",
+    "Dexterity4",
+    "Dexterity3",
+    "Dexterity2",
+    "Dexterity1"
+   ],
+   "EnergyShieldRegeneration": [
+    "EnergyShieldRechargeRate4"
+   ],
+   "EvasionAppliesToDeflection": [
+    "EvasionGrantsDeflection5",
+    "EvasionGrantsDeflection4",
+    "EvasionGrantsDeflection3",
+    "EvasionGrantsDeflection2",
+    "EvasionGrantsDeflection1"
+   ],
+   "FireResistance": [
+    "FireResist8",
+    "FireResist7",
+    "FireResist6",
+    "FireResist5",
+    "FireResist4",
+    "FireResist3",
+    "FireResist2",
+    "FireResist1"
+   ],
+   "GlobalIncreaseMinionSpellSkillGemLevel": [
+    "GlobalMinionSpellSkillGemLevel2",
+    "GlobalMinionSpellSkillGemLevel1"
+   ],
+   "Intelligence": [
+    "Intelligence9",
+    "Intelligence8",
+    "Intelligence7",
+    "Intelligence6",
+    "Intelligence5",
+    "Intelligence4",
+    "Intelligence3",
+    "Intelligence2",
+    "Intelligence1"
+   ],
+   "ItemFoundRarityIncrease": [
+    "ItemFoundRarityIncrease3",
+    "ItemFoundRarityIncrease2",
+    "ItemFoundRarityIncrease1"
+   ],
+   "LifeRegeneration": [
+    "LifeRegeneration8_",
+    "LifeRegeneration7",
+    "LifeRegeneration6",
+    "LifeRegeneration5",
+    "LifeRegeneration4",
+    "LifeRegeneration3",
+    "LifeRegeneration2",
+    "LifeRegeneration1"
+   ],
+   "LightRadiusAndAccuracy": [
+    "LightRadiusAndAccuracy3",
+    "LightRadiusAndAccuracy2",
+    "LightRadiusAndAccuracy1"
+   ],
+   "LightningResistance": [
+    "LightningResist8",
+    "LightningResist7",
+    "LightningResist6",
+    "LightningResist5",
+    "LightningResist4",
+    "LightningResist3",
+    "LightningResist2",
+    "LightningResist1"
+   ],
+   "LocalAttributeRequirements": [
+    "ReducedLocalAttributeRequirements5",
+    "ReducedLocalAttributeRequirements4",
+    "ReducedLocalAttributeRequirements3",
+    "ReducedLocalAttributeRequirements2",
+    "ReducedLocalAttributeRequirements1"
+   ]
+  }
+ },
+ "Helmet#4": {
+  "bases": [
+   "Commander Greathelm",
+   "Corroded Greathelm",
+   "Elegant Greathelm",
+   "Elite Greathelm",
+   "Fierce Greathelm",
+   "Goliath Greathelm",
+   "Homeguard Greathelm",
+   "Imperial Greathelm",
+   "Masked Greathelm",
+   "Mercenary Greathelm",
+   "Noble Greathelm",
+   "Paragon Greathelm",
+   "Runeforged Commander Greathelm",
+   "Runeforged Elegant Greathelm",
+   "Runeforged Elite Greathelm",
+   "Runeforged Fierce Greathelm",
+   "Runeforged Imperial Greathelm",
+   "Runeforged Masked Greathelm",
+   "Runeforged Noble Greathelm",
+   "Runeforged Paragon Greathelm",
+   "Runeforged Rusted Greathelm",
+   "Runeforged Soldier Greathelm",
+   "Runeforged Spired Greathelm",
+   "Runeforged Warmonger Greathelm",
+   "Runeforged Warrior Greathelm",
+   "Runeforged Wrapped Greathelm",
+   "Runemastered Elite Greathelm",
+   "Runemastered Fierce Greathelm",
+   "Runemastered Rusted Greathelm",
+   "Runemastered Soldier Greathelm",
+   "Runemastered Spired Greathelm",
+   "Runemastered Warrior Greathelm",
+   "Runemastered Wrapped Greathelm",
+   "Rusted Greathelm",
+   "Sentinel Greathelm",
+   "Soldier Greathelm",
+   "Spired Greathelm",
+   "Warmonger Greathelm",
+   "Warrior Greathelm",
+   "Wrapped Greathelm"
+  ],
+  "class": "Helmet",
+  "prefix": {
+   "IncreasedAccuracy": [
+    "IncreasedAccuracy9",
+    "IncreasedAccuracy8",
+    "IncreasedAccuracy7",
+    "IncreasedAccuracy6",
+    "IncreasedAccuracy5",
+    "IncreasedAccuracy4",
+    "IncreasedAccuracy3",
+    "IncreasedAccuracy2",
+    "IncreasedAccuracy1"
+   ],
+   "IncreasedLife": [
+    "IncreasedLife10",
+    "IncreasedLife9",
+    "IncreasedLife8",
+    "IncreasedLife7",
+    "IncreasedLife6",
+    "IncreasedLife5",
+    "IncreasedLife4",
+    "IncreasedLife3",
+    "IncreasedLife2",
+    "IncreasedLife1"
+   ],
+   "IncreasedMana": [
+    "IncreasedMana10",
+    "IncreasedMana9",
+    "IncreasedMana8",
+    "IncreasedMana7",
+    "IncreasedMana6",
+    "IncreasedMana5",
+    "IncreasedMana4",
+    "IncreasedMana3",
+    "IncreasedMana2",
+    "IncreasedMana1"
+   ],
+   "ItemFoundRarityIncreasePrefix": [
+    "ItemFoundRarityIncreasePrefix3",
+    "ItemFoundRarityIncreasePrefix2",
+    "ItemFoundRarityIncreasePrefix1"
+   ],
+   "LocalIncreasedArmourAndLife": [
+    "LocalIncreasedArmourAndLife6",
+    "LocalIncreasedArmourAndLife5",
+    "LocalIncreasedArmourAndLife4",
+    "LocalIncreasedArmourAndLife3",
+    "LocalIncreasedArmourAndLife2",
+    "LocalIncreasedArmourAndLife1"
+   ],
+   "LocalIncreasedArmourAndMana": [
+    "LocalIncreasedArmourAndMana6",
+    "LocalIncreasedArmourAndMana5",
+    "LocalIncreasedArmourAndMana4",
+    "LocalIncreasedArmourAndMana3",
+    "LocalIncreasedArmourAndMana2",
+    "LocalIncreasedArmourAndMana1"
+   ],
+   "LocalPhysicalDamageReductionRating": [
+    "LocalIncreasedPhysicalDamageReductionRating8",
+    "LocalIncreasedPhysicalDamageReductionRating7__",
+    "LocalIncreasedPhysicalDamageReductionRating6",
+    "LocalIncreasedPhysicalDamageReductionRating5",
+    "LocalIncreasedPhysicalDamageReductionRating4",
+    "LocalIncreasedPhysicalDamageReductionRating3",
+    "LocalIncreasedPhysicalDamageReductionRating2",
+    "LocalIncreasedPhysicalDamageReductionRating1"
+   ],
+   "LocalPhysicalDamageReductionRatingPercent": [
+    "LocalIncreasedPhysicalDamageReductionRatingPercent7",
+    "LocalIncreasedPhysicalDamageReductionRatingPercent6",
+    "LocalIncreasedPhysicalDamageReductionRatingPercent5",
+    "LocalIncreasedPhysicalDamageReductionRatingPercent4",
+    "LocalIncreasedPhysicalDamageReductionRatingPercent3",
+    "LocalIncreasedPhysicalDamageReductionRatingPercent2",
+    "LocalIncreasedPhysicalDamageReductionRatingPercent1"
+   ]
+  },
+  "suffix": {
+   "ArmourAppliesToElementalDamage": [
+    "ArmourAppliesToElementalDamage5",
+    "ArmourAppliesToElementalDamage4",
+    "ArmourAppliesToElementalDamage3",
+    "ArmourAppliesToElementalDamage2",
+    "ArmourAppliesToElementalDamage1"
+   ],
+   "ChaosResistance": [
+    "ChaosResist6",
+    "ChaosResist5",
+    "ChaosResist4",
+    "ChaosResist3",
+    "ChaosResist2",
+    "ChaosResist1"
+   ],
+   "ColdResistance": [
+    "ColdResist8",
+    "ColdResist7",
+    "ColdResist6",
+    "ColdResist5",
+    "ColdResist4",
+    "ColdResist3",
+    "ColdResist2",
+    "ColdResist1"
+   ],
+   "CriticalStrikeChance": [
+    "CriticalStrikeChance5",
+    "CriticalStrikeChance4",
+    "CriticalStrikeChance3",
+    "CriticalStrikeChance2",
+    "CriticalStrikeChance1"
+   ],
+   "FireResistance": [
+    "FireResist8",
+    "FireResist7",
+    "FireResist6",
+    "FireResist5",
+    "FireResist4",
+    "FireResist3",
+    "FireResist2",
+    "FireResist1"
+   ],
+   "GlobalIncreaseMinionSpellSkillGemLevel": [
+    "GlobalMinionSpellSkillGemLevel2",
+    "GlobalMinionSpellSkillGemLevel1"
+   ],
+   "Intelligence": [
+    "Intelligence9",
+    "Intelligence8",
+    "Intelligence7",
+    "Intelligence6",
+    "Intelligence5",
+    "Intelligence4",
+    "Intelligence3",
+    "Intelligence2",
+    "Intelligence1"
+   ],
+   "ItemFoundRarityIncrease": [
+    "ItemFoundRarityIncrease3",
+    "ItemFoundRarityIncrease2",
+    "ItemFoundRarityIncrease1"
+   ],
+   "LifeRegeneration": [
+    "LifeRegeneration8_",
+    "LifeRegeneration7",
+    "LifeRegeneration6",
+    "LifeRegeneration5",
+    "LifeRegeneration4",
+    "LifeRegeneration3",
+    "LifeRegeneration2",
+    "LifeRegeneration1"
+   ],
+   "LightRadiusAndAccuracy": [
+    "LightRadiusAndAccuracy3",
+    "LightRadiusAndAccuracy2",
+    "LightRadiusAndAccuracy1"
+   ],
+   "LightningResistance": [
+    "LightningResist8",
+    "LightningResist7",
+    "LightningResist6",
+    "LightningResist5",
+    "LightningResist4",
+    "LightningResist3",
+    "LightningResist2",
+    "LightningResist1"
+   ],
+   "LocalAttributeRequirements": [
+    "ReducedLocalAttributeRequirements5",
+    "ReducedLocalAttributeRequirements4",
+    "ReducedLocalAttributeRequirements3",
+    "ReducedLocalAttributeRequirements2",
+    "ReducedLocalAttributeRequirements1"
+   ],
+   "Strength": [
+    "Strength8",
+    "Strength7",
+    "Strength6",
+    "Strength5",
+    "Strength4",
+    "Strength3",
+    "Strength2",
+    "Strength1"
+   ]
+  }
+ },
+ "Helmet#5": {
+  "bases": [
    "Corsair Cap",
    "Covert Hood",
    "Deerstalker Hood",
@@ -7943,7 +8419,6 @@
    "Runeforged Viper Cap",
    "Runeforged Woven Cap",
    "Runeforged Wrapped Cap",
-   "Runemastered Armoured Cap",
    "Runemastered Corsair Cap",
    "Runemastered Covert Hood",
    "Runemastered Felt Cap",
@@ -8146,455 +8621,6 @@
    ]
   }
  },
- "Helmet#4": {
-  "bases": [
-   "Avian Mask",
-   "Bandit Mask",
-   "Brigand Mask",
-   "Death Mask",
-   "Face Mask",
-   "Faridun Mask",
-   "Grinning Mask",
-   "Hewn Mask",
-   "Hooded Mask",
-   "Oak Mask",
-   "Pariah Mask",
-   "Runeforged Avian Mask",
-   "Runeforged Brigand Mask",
-   "Runeforged Face Mask",
-   "Runeforged Faridun Mask",
-   "Runeforged Grinning Mask",
-   "Runeforged Hewn Mask",
-   "Runeforged Hooded Mask",
-   "Runeforged Pariah Mask",
-   "Runeforged Soaring Mask",
-   "Runeforged Solid Mask",
-   "Runeforged Tribal Mask",
-   "Runeforged Veiled Mask",
-   "Runemastered Death Mask",
-   "Runemastered Face Mask",
-   "Runemastered Hewn Mask",
-   "Runemastered Hooded Mask",
-   "Runemastered Solid Mask",
-   "Runemastered Tribal Mask",
-   "Runemastered Veiled Mask",
-   "Skulking Mask",
-   "Soaring Mask",
-   "Solid Mask",
-   "Tribal Mask",
-   "Veiled Mask"
-  ],
-  "class": "Helmet",
-  "prefix": {
-   "IncreasedAccuracy": [
-    "IncreasedAccuracy9",
-    "IncreasedAccuracy8",
-    "IncreasedAccuracy7",
-    "IncreasedAccuracy6",
-    "IncreasedAccuracy5",
-    "IncreasedAccuracy4",
-    "IncreasedAccuracy3",
-    "IncreasedAccuracy2",
-    "IncreasedAccuracy1"
-   ],
-   "IncreasedLife": [
-    "IncreasedLife10",
-    "IncreasedLife9",
-    "IncreasedLife8",
-    "IncreasedLife7",
-    "IncreasedLife6",
-    "IncreasedLife5",
-    "IncreasedLife4",
-    "IncreasedLife3",
-    "IncreasedLife2",
-    "IncreasedLife1"
-   ],
-   "IncreasedMana": [
-    "IncreasedMana10",
-    "IncreasedMana9",
-    "IncreasedMana8",
-    "IncreasedMana7",
-    "IncreasedMana6",
-    "IncreasedMana5",
-    "IncreasedMana4",
-    "IncreasedMana3",
-    "IncreasedMana2",
-    "IncreasedMana1"
-   ],
-   "ItemFoundRarityIncreasePrefix": [
-    "ItemFoundRarityIncreasePrefix3",
-    "ItemFoundRarityIncreasePrefix2",
-    "ItemFoundRarityIncreasePrefix1"
-   ],
-   "LocalBaseEvasionRatingAndEnergyShield": [
-    "LocalBaseEvasionRatingAndEnergyShield5_",
-    "LocalBaseEvasionRatingAndEnergyShield4",
-    "LocalBaseEvasionRatingAndEnergyShield3",
-    "LocalBaseEvasionRatingAndEnergyShield2",
-    "LocalBaseEvasionRatingAndEnergyShield1"
-   ],
-   "LocalEvasionAndEnergyShield": [
-    "LocalIncreasedEvasionAndEnergyShield7",
-    "LocalIncreasedEvasionAndEnergyShield6",
-    "LocalIncreasedEvasionAndEnergyShield5_",
-    "LocalIncreasedEvasionAndEnergyShield4",
-    "LocalIncreasedEvasionAndEnergyShield3",
-    "LocalIncreasedEvasionAndEnergyShield2",
-    "LocalIncreasedEvasionAndEnergyShield1"
-   ],
-   "LocalIncreasedEvasionAndEnergyShieldAndLife": [
-    "LocalIncreasedEvasionAndEnergyShieldAndLife6",
-    "LocalIncreasedEvasionAndEnergyShieldAndLife5",
-    "LocalIncreasedEvasionAndEnergyShieldAndLife4",
-    "LocalIncreasedEvasionAndEnergyShieldAndLife3",
-    "LocalIncreasedEvasionAndEnergyShieldAndLife2",
-    "LocalIncreasedEvasionAndEnergyShieldAndLife1"
-   ],
-   "LocalIncreasedEvasionAndEnergyShieldAndMana": [
-    "LocalIncreasedEvasionAndEnergyShieldAndMana6",
-    "LocalIncreasedEvasionAndEnergyShieldAndMana5",
-    "LocalIncreasedEvasionAndEnergyShieldAndMana4",
-    "LocalIncreasedEvasionAndEnergyShieldAndMana3",
-    "LocalIncreasedEvasionAndEnergyShieldAndMana2",
-    "LocalIncreasedEvasionAndEnergyShieldAndMana1"
-   ]
-  },
-  "suffix": {
-   "ChaosResistance": [
-    "ChaosResist6",
-    "ChaosResist5",
-    "ChaosResist4",
-    "ChaosResist3",
-    "ChaosResist2",
-    "ChaosResist1"
-   ],
-   "ColdResistance": [
-    "ColdResist8",
-    "ColdResist7",
-    "ColdResist6",
-    "ColdResist5",
-    "ColdResist4",
-    "ColdResist3",
-    "ColdResist2",
-    "ColdResist1"
-   ],
-   "CriticalStrikeChance": [
-    "CriticalStrikeChance5",
-    "CriticalStrikeChance4",
-    "CriticalStrikeChance3",
-    "CriticalStrikeChance2",
-    "CriticalStrikeChance1"
-   ],
-   "Dexterity": [
-    "Dexterity8",
-    "Dexterity7",
-    "Dexterity6",
-    "Dexterity5",
-    "Dexterity4",
-    "Dexterity3",
-    "Dexterity2",
-    "Dexterity1"
-   ],
-   "EnergyShieldRegeneration": [
-    "EnergyShieldRechargeRate4"
-   ],
-   "EvasionAppliesToDeflection": [
-    "EvasionGrantsDeflection5",
-    "EvasionGrantsDeflection4",
-    "EvasionGrantsDeflection3",
-    "EvasionGrantsDeflection2",
-    "EvasionGrantsDeflection1"
-   ],
-   "FireResistance": [
-    "FireResist8",
-    "FireResist7",
-    "FireResist6",
-    "FireResist5",
-    "FireResist4",
-    "FireResist3",
-    "FireResist2",
-    "FireResist1"
-   ],
-   "GlobalIncreaseMinionSpellSkillGemLevel": [
-    "GlobalMinionSpellSkillGemLevel2",
-    "GlobalMinionSpellSkillGemLevel1"
-   ],
-   "Intelligence": [
-    "Intelligence9",
-    "Intelligence8",
-    "Intelligence7",
-    "Intelligence6",
-    "Intelligence5",
-    "Intelligence4",
-    "Intelligence3",
-    "Intelligence2",
-    "Intelligence1"
-   ],
-   "ItemFoundRarityIncrease": [
-    "ItemFoundRarityIncrease3",
-    "ItemFoundRarityIncrease2",
-    "ItemFoundRarityIncrease1"
-   ],
-   "LifeRegeneration": [
-    "LifeRegeneration8_",
-    "LifeRegeneration7",
-    "LifeRegeneration6",
-    "LifeRegeneration5",
-    "LifeRegeneration4",
-    "LifeRegeneration3",
-    "LifeRegeneration2",
-    "LifeRegeneration1"
-   ],
-   "LightRadiusAndAccuracy": [
-    "LightRadiusAndAccuracy3",
-    "LightRadiusAndAccuracy2",
-    "LightRadiusAndAccuracy1"
-   ],
-   "LightningResistance": [
-    "LightningResist8",
-    "LightningResist7",
-    "LightningResist6",
-    "LightningResist5",
-    "LightningResist4",
-    "LightningResist3",
-    "LightningResist2",
-    "LightningResist1"
-   ],
-   "LocalAttributeRequirements": [
-    "ReducedLocalAttributeRequirements5",
-    "ReducedLocalAttributeRequirements4",
-    "ReducedLocalAttributeRequirements3",
-    "ReducedLocalAttributeRequirements2",
-    "ReducedLocalAttributeRequirements1"
-   ]
-  }
- },
- "Helmet#5": {
-  "bases": [
-   "Commander Greathelm",
-   "Corroded Greathelm",
-   "Elegant Greathelm",
-   "Elite Greathelm",
-   "Fierce Greathelm",
-   "Homeguard Greathelm",
-   "Imperial Greathelm",
-   "Masked Greathelm",
-   "Mercenary Greathelm",
-   "Noble Greathelm",
-   "Paragon Greathelm",
-   "Runeforged Commander Greathelm",
-   "Runeforged Elegant Greathelm",
-   "Runeforged Elite Greathelm",
-   "Runeforged Fierce Greathelm",
-   "Runeforged Imperial Greathelm",
-   "Runeforged Masked Greathelm",
-   "Runeforged Noble Greathelm",
-   "Runeforged Paragon Greathelm",
-   "Runeforged Rusted Greathelm",
-   "Runeforged Soldier Greathelm",
-   "Runeforged Spired Greathelm",
-   "Runeforged Warmonger Greathelm",
-   "Runeforged Warrior Greathelm",
-   "Runeforged Wrapped Greathelm",
-   "Runemastered Elite Greathelm",
-   "Runemastered Fierce Greathelm",
-   "Runemastered Rusted Greathelm",
-   "Runemastered Soldier Greathelm",
-   "Runemastered Spired Greathelm",
-   "Runemastered Warrior Greathelm",
-   "Runemastered Wrapped Greathelm",
-   "Rusted Greathelm",
-   "Soldier Greathelm",
-   "Spired Greathelm",
-   "Warmonger Greathelm",
-   "Warrior Greathelm",
-   "Wrapped Greathelm"
-  ],
-  "class": "Helmet",
-  "prefix": {
-   "IncreasedAccuracy": [
-    "IncreasedAccuracy9",
-    "IncreasedAccuracy8",
-    "IncreasedAccuracy7",
-    "IncreasedAccuracy6",
-    "IncreasedAccuracy5",
-    "IncreasedAccuracy4",
-    "IncreasedAccuracy3",
-    "IncreasedAccuracy2",
-    "IncreasedAccuracy1"
-   ],
-   "IncreasedLife": [
-    "IncreasedLife10",
-    "IncreasedLife9",
-    "IncreasedLife8",
-    "IncreasedLife7",
-    "IncreasedLife6",
-    "IncreasedLife5",
-    "IncreasedLife4",
-    "IncreasedLife3",
-    "IncreasedLife2",
-    "IncreasedLife1"
-   ],
-   "IncreasedMana": [
-    "IncreasedMana10",
-    "IncreasedMana9",
-    "IncreasedMana8",
-    "IncreasedMana7",
-    "IncreasedMana6",
-    "IncreasedMana5",
-    "IncreasedMana4",
-    "IncreasedMana3",
-    "IncreasedMana2",
-    "IncreasedMana1"
-   ],
-   "ItemFoundRarityIncreasePrefix": [
-    "ItemFoundRarityIncreasePrefix3",
-    "ItemFoundRarityIncreasePrefix2",
-    "ItemFoundRarityIncreasePrefix1"
-   ],
-   "LocalIncreasedArmourAndLife": [
-    "LocalIncreasedArmourAndLife6",
-    "LocalIncreasedArmourAndLife5",
-    "LocalIncreasedArmourAndLife4",
-    "LocalIncreasedArmourAndLife3",
-    "LocalIncreasedArmourAndLife2",
-    "LocalIncreasedArmourAndLife1"
-   ],
-   "LocalIncreasedArmourAndMana": [
-    "LocalIncreasedArmourAndMana6",
-    "LocalIncreasedArmourAndMana5",
-    "LocalIncreasedArmourAndMana4",
-    "LocalIncreasedArmourAndMana3",
-    "LocalIncreasedArmourAndMana2",
-    "LocalIncreasedArmourAndMana1"
-   ],
-   "LocalPhysicalDamageReductionRating": [
-    "LocalIncreasedPhysicalDamageReductionRating8",
-    "LocalIncreasedPhysicalDamageReductionRating7__",
-    "LocalIncreasedPhysicalDamageReductionRating6",
-    "LocalIncreasedPhysicalDamageReductionRating5",
-    "LocalIncreasedPhysicalDamageReductionRating4",
-    "LocalIncreasedPhysicalDamageReductionRating3",
-    "LocalIncreasedPhysicalDamageReductionRating2",
-    "LocalIncreasedPhysicalDamageReductionRating1"
-   ],
-   "LocalPhysicalDamageReductionRatingPercent": [
-    "LocalIncreasedPhysicalDamageReductionRatingPercent7",
-    "LocalIncreasedPhysicalDamageReductionRatingPercent6",
-    "LocalIncreasedPhysicalDamageReductionRatingPercent5",
-    "LocalIncreasedPhysicalDamageReductionRatingPercent4",
-    "LocalIncreasedPhysicalDamageReductionRatingPercent3",
-    "LocalIncreasedPhysicalDamageReductionRatingPercent2",
-    "LocalIncreasedPhysicalDamageReductionRatingPercent1"
-   ]
-  },
-  "suffix": {
-   "ArmourAppliesToElementalDamage": [
-    "ArmourAppliesToElementalDamage5",
-    "ArmourAppliesToElementalDamage4",
-    "ArmourAppliesToElementalDamage3",
-    "ArmourAppliesToElementalDamage2",
-    "ArmourAppliesToElementalDamage1"
-   ],
-   "ChaosResistance": [
-    "ChaosResist6",
-    "ChaosResist5",
-    "ChaosResist4",
-    "ChaosResist3",
-    "ChaosResist2",
-    "ChaosResist1"
-   ],
-   "ColdResistance": [
-    "ColdResist8",
-    "ColdResist7",
-    "ColdResist6",
-    "ColdResist5",
-    "ColdResist4",
-    "ColdResist3",
-    "ColdResist2",
-    "ColdResist1"
-   ],
-   "CriticalStrikeChance": [
-    "CriticalStrikeChance5",
-    "CriticalStrikeChance4",
-    "CriticalStrikeChance3",
-    "CriticalStrikeChance2",
-    "CriticalStrikeChance1"
-   ],
-   "FireResistance": [
-    "FireResist8",
-    "FireResist7",
-    "FireResist6",
-    "FireResist5",
-    "FireResist4",
-    "FireResist3",
-    "FireResist2",
-    "FireResist1"
-   ],
-   "GlobalIncreaseMinionSpellSkillGemLevel": [
-    "GlobalMinionSpellSkillGemLevel2",
-    "GlobalMinionSpellSkillGemLevel1"
-   ],
-   "Intelligence": [
-    "Intelligence9",
-    "Intelligence8",
-    "Intelligence7",
-    "Intelligence6",
-    "Intelligence5",
-    "Intelligence4",
-    "Intelligence3",
-    "Intelligence2",
-    "Intelligence1"
-   ],
-   "ItemFoundRarityIncrease": [
-    "ItemFoundRarityIncrease3",
-    "ItemFoundRarityIncrease2",
-    "ItemFoundRarityIncrease1"
-   ],
-   "LifeRegeneration": [
-    "LifeRegeneration8_",
-    "LifeRegeneration7",
-    "LifeRegeneration6",
-    "LifeRegeneration5",
-    "LifeRegeneration4",
-    "LifeRegeneration3",
-    "LifeRegeneration2",
-    "LifeRegeneration1"
-   ],
-   "LightRadiusAndAccuracy": [
-    "LightRadiusAndAccuracy3",
-    "LightRadiusAndAccuracy2",
-    "LightRadiusAndAccuracy1"
-   ],
-   "LightningResistance": [
-    "LightningResist8",
-    "LightningResist7",
-    "LightningResist6",
-    "LightningResist5",
-    "LightningResist4",
-    "LightningResist3",
-    "LightningResist2",
-    "LightningResist1"
-   ],
-   "LocalAttributeRequirements": [
-    "ReducedLocalAttributeRequirements5",
-    "ReducedLocalAttributeRequirements4",
-    "ReducedLocalAttributeRequirements3",
-    "ReducedLocalAttributeRequirements2",
-    "ReducedLocalAttributeRequirements1"
-   ],
-   "Strength": [
-    "Strength8",
-    "Strength7",
-    "Strength6",
-    "Strength5",
-    "Strength4",
-    "Strength3",
-    "Strength2",
-    "Strength1"
-   ]
-  }
- },
  "Helmet#6": {
   "bases": [
    "Cryptic Crown",
@@ -8607,6 +8633,7 @@
    "Horned Crown",
    "Inquisitor Crown",
    "Iron Crown",
+   "Lavish Crown",
    "Mailed Crown",
    "Martyr Crown",
    "Runeforged Cryptic Crown",
@@ -11556,6 +11583,7 @@
    "Hook Axe",
    "Jade Club",
    "Kalguuran Forgehammer",
+   "Lumen Mace",
    "Marauding Mace",
    "Marching Mace",
    "Molten Hammer",
@@ -11794,8 +11822,7 @@
    "Scimitar",
    "Shortsword",
    "Sickle Sword",
-   "Treasured Blade",
-   "Vampiric Blade"
+   "Treasured Blade"
   ],
   "class": "One Hand Sword",
   "prefix": {
@@ -12461,6 +12488,7 @@
  },
  "Sceptre#1": {
   "bases": [
+   "Clasped Sceptre",
    "Omen Sceptre",
    "Rattling Sceptre",
    "Shrine Sceptre",
@@ -12677,6 +12705,7 @@
    "Bulwark Tower Shield",
    "Crucible Tower Shield",
    "Cultist Tower Shield",
+   "Defiant Tower Shield",
    "Effigial Tower Shield",
    "Fortress Tower Shield",
    "Glacial Fortress",
@@ -12685,6 +12714,7 @@
    "Metalworked Tower Shield",
    "Noble Tower Shield",
    "Painted Tower Shield",
+   "Phalanx Tower Shield",
    "Rampart Tower Shield",
    "Royal Tower Shield",
    "Runeforged Ancestor Tower Shield",
@@ -12892,6 +12922,7 @@
   "bases": [
    "Blacksteel Crest Shield",
    "Blazon Crest Shield",
+   "Deified Crest Shield",
    "Dekharan Crest Shield",
    "Descry Crest Shield",
    "Emblem Crest Shield",
@@ -12927,6 +12958,7 @@
    "Seer Crest Shield",
    "Sekheman Crest Shield",
    "Sigil Crest Shield",
+   "Stoic Crest Shield",
    "Vaal Crest Shield",
    "Wayward Crest Shield"
   ],
@@ -13147,7 +13179,6 @@
    "Steelhead Spear",
    "Striking Spear",
    "Swift Spear",
-   "Sword Spear",
    "War Spear",
    "Winged Spear"
   ],
@@ -14305,6 +14336,170 @@
    ]
   }
  },
+ "Staff#6": {
+  "bases": [
+   "Rending Staff"
+  ],
+  "class": "Staff",
+  "prefix": {
+   "ChaosDamageWeaponPrefix": [
+    "ChaosDamagePrefixOnTwoHandWeapon8",
+    "ChaosDamagePrefixOnTwoHandWeapon7",
+    "ChaosDamagePrefixOnTwoHandWeapon6",
+    "ChaosDamagePrefixOnTwoHandWeapon5",
+    "ChaosDamagePrefixOnTwoHandWeapon4",
+    "ChaosDamagePrefixOnTwoHandWeapon3",
+    "ChaosDamagePrefixOnTwoHandWeapon2",
+    "ChaosDamagePrefixOnTwoHandWeapon1"
+   ],
+   "DamageGainedAsCold": [
+    "SpellDamageGainedAsColdTwoHand6",
+    "SpellDamageGainedAsColdTwoHand5",
+    "SpellDamageGainedAsColdTwoHand4",
+    "SpellDamageGainedAsColdTwoHand3",
+    "SpellDamageGainedAsColdTwoHand2",
+    "SpellDamageGainedAsColdTwoHand1"
+   ],
+   "DamageGainedAsFire": [
+    "SpellDamageGainedAsFireTwoHand6",
+    "SpellDamageGainedAsFireTwoHand5",
+    "SpellDamageGainedAsFireTwoHand4",
+    "SpellDamageGainedAsFireTwoHand3",
+    "SpellDamageGainedAsFireTwoHand2",
+    "SpellDamageGainedAsFireTwoHand1"
+   ],
+   "DamageGainedAsLightning": [
+    "SpellDamageGainedAsLightningTwoHand6",
+    "SpellDamageGainedAsLightningTwoHand5",
+    "SpellDamageGainedAsLightningTwoHand4",
+    "SpellDamageGainedAsLightningTwoHand3",
+    "SpellDamageGainedAsLightningTwoHand2",
+    "SpellDamageGainedAsLightningTwoHand1"
+   ],
+   "IncreasedMana": [
+    "IncreasedManaTwoHandWeapon11",
+    "IncreasedManaTwoHandWeapon10",
+    "IncreasedManaTwoHandWeapon9",
+    "IncreasedManaTwoHandWeapon8_",
+    "IncreasedManaTwoHandWeapon7",
+    "IncreasedManaTwoHandWeapon6",
+    "IncreasedManaTwoHandWeapon5",
+    "IncreasedManaTwoHandWeapon4",
+    "IncreasedManaTwoHandWeapon3_",
+    "IncreasedManaTwoHandWeapon2_",
+    "IncreasedManaTwoHandWeapon1"
+   ],
+   "WeaponSpellDamage": [
+    "SpellDamageOnTwoHandWeapon8",
+    "SpellDamageOnTwoHandWeapon7",
+    "SpellDamageOnTwoHandWeapon6",
+    "SpellDamageOnTwoHandWeapon5",
+    "SpellDamageOnTwoHandWeapon4",
+    "SpellDamageOnTwoHandWeapon3",
+    "SpellDamageOnTwoHandWeapon2",
+    "SpellDamageOnTwoHandWeapon1"
+   ],
+   "WeaponSpellDamageAndMana": [
+    "SpellDamageAndManaOnTwoHandWeapon7",
+    "SpellDamageAndManaOnTwoHandWeapon6",
+    "SpellDamageAndManaOnTwoHandWeapon5",
+    "SpellDamageAndManaOnTwoHandWeapon4",
+    "SpellDamageAndManaOnTwoHandWeapon3",
+    "SpellDamageAndManaOnTwoHandWeapon2",
+    "SpellDamageAndManaOnTwoHandWeapon1"
+   ]
+  },
+  "suffix": {
+   "GlobalIncreaseChaosSpellSkillGemLevelWeapon": [
+    "GlobalChaosSpellGemsLevelTwoHandWeapon5",
+    "GlobalChaosSpellGemsLevelTwoHandWeapon4",
+    "GlobalChaosSpellGemsLevelTwoHandWeapon3",
+    "GlobalChaosSpellGemsLevelTwoHandWeapon2",
+    "GlobalChaosSpellGemsLevelTwoHandWeapon1"
+   ],
+   "GlobalIncreaseSpellSkillGemLevelWeapon": [
+    "GlobalSpellGemsLevelTwoHandWeapon4",
+    "GlobalSpellGemsLevelTwoHandWeapon3",
+    "GlobalSpellGemsLevelTwoHandWeapon2",
+    "GlobalSpellGemsLevelTwoHandWeapon1"
+   ],
+   "IncreasedCastSpeed": [
+    "IncreasedCastSpeedTwoHand7",
+    "IncreasedCastSpeedTwoHand6",
+    "IncreasedCastSpeedTwoHand5",
+    "IncreasedCastSpeedTwoHand4",
+    "IncreasedCastSpeedTwoHand3",
+    "IncreasedCastSpeedTwoHand2",
+    "IncreasedCastSpeedTwoHand1_"
+   ],
+   "Intelligence": [
+    "Intelligence8",
+    "Intelligence7",
+    "Intelligence6",
+    "Intelligence5",
+    "Intelligence4",
+    "Intelligence3",
+    "Intelligence2",
+    "Intelligence1"
+   ],
+   "LifeGainedFromEnemyDeath": [
+    "LifeGainedFromEnemyDeath8",
+    "LifeGainedFromEnemyDeath7",
+    "LifeGainedFromEnemyDeath6",
+    "LifeGainedFromEnemyDeath5",
+    "LifeGainedFromEnemyDeath4",
+    "LifeGainedFromEnemyDeath3",
+    "LifeGainedFromEnemyDeath2",
+    "LifeGainedFromEnemyDeath1"
+   ],
+   "LightRadiusAndManaRegeneration": [
+    "LightRadiusAndManaRegeneration3",
+    "LightRadiusAndManaRegeneration2",
+    "LightRadiusAndManaRegeneration1"
+   ],
+   "LocalAttributeRequirements": [
+    "ReducedLocalAttributeRequirements5",
+    "ReducedLocalAttributeRequirements4",
+    "ReducedLocalAttributeRequirements3",
+    "ReducedLocalAttributeRequirements2",
+    "ReducedLocalAttributeRequirements1"
+   ],
+   "ManaGainedFromEnemyDeath": [
+    "ManaGainedFromEnemyDeath8",
+    "ManaGainedFromEnemyDeath7",
+    "ManaGainedFromEnemyDeath6",
+    "ManaGainedFromEnemyDeath5",
+    "ManaGainedFromEnemyDeath4",
+    "ManaGainedFromEnemyDeath3",
+    "ManaGainedFromEnemyDeath2",
+    "ManaGainedFromEnemyDeath1"
+   ],
+   "ManaRegeneration": [
+    "ManaRegenerationTwoHand6",
+    "ManaRegenerationTwoHand5",
+    "ManaRegenerationTwoHand4",
+    "ManaRegenerationTwoHand3",
+    "ManaRegenerationTwoHand2",
+    "ManaRegenerationTwoHand1"
+   ],
+   "SpellCriticalStrikeChance": [
+    "SpellCriticalStrikeChanceTwoHand6",
+    "SpellCriticalStrikeChanceTwoHand5",
+    "SpellCriticalStrikeChanceTwoHand4",
+    "SpellCriticalStrikeChanceTwoHand3",
+    "SpellCriticalStrikeChanceTwoHand2",
+    "SpellCriticalStrikeChanceTwoHand1"
+   ],
+   "SpellCriticalStrikeMultiplier": [
+    "SpellCriticalStrikeMultiplierTwoHand6",
+    "SpellCriticalStrikeMultiplierTwoHand5",
+    "SpellCriticalStrikeMultiplierTwoHand4",
+    "SpellCriticalStrikeMultiplierTwoHand3",
+    "SpellCriticalStrikeMultiplierTwoHand2",
+    "SpellCriticalStrikeMultiplierTwoHand1"
+   ]
+  }
+ },
  "Talisman#1": {
   "bases": [
    "Alpha Talisman",
@@ -14324,6 +14519,7 @@
    "Nettle Talisman",
    "Primal Talisman",
    "Rabid Talisman",
+   "Roaring Talisman",
    "Runeforged Changeling Talisman",
    "Runeforged Familial Talisman",
    "Runeforged Nettle Talisman",
@@ -14334,7 +14530,8 @@
    "Thunder Talisman",
    "Vicious Talisman",
    "Voltfang Talisman",
-   "Wildwood Talisman"
+   "Wildwood Talisman",
+   "Wingbeat Talisman"
   ],
   "class": "Talisman",
   "prefix": {
@@ -14546,6 +14743,206 @@
    ]
   }
  },
+ "TrapTool#1": {
+  "bases": [
+   "Bladed Trap",
+   "Clamping Trap",
+   "Clay Trap",
+   "Lead Trap",
+   "Medallion Trap",
+   "Refined Trap",
+   "Spike Trap",
+   "Urn Trap"
+  ],
+  "class": "TrapTool",
+  "prefix": {
+   "ChaosDamageWeaponPrefix": [
+    "ChaosDamagePrefixOnWeapon8",
+    "ChaosDamagePrefixOnWeapon7",
+    "ChaosDamagePrefixOnWeapon6",
+    "ChaosDamagePrefixOnWeapon5",
+    "ChaosDamagePrefixOnWeapon4",
+    "ChaosDamagePrefixOnWeapon3",
+    "ChaosDamagePrefixOnWeapon2",
+    "ChaosDamagePrefixOnWeapon1"
+   ],
+   "ColdDamageWeaponPrefix": [
+    "ColdDamagePrefixOnWeapon8",
+    "ColdDamagePrefixOnWeapon7",
+    "ColdDamagePrefixOnWeapon6",
+    "ColdDamagePrefixOnWeapon5_",
+    "ColdDamagePrefixOnWeapon4",
+    "ColdDamagePrefixOnWeapon3_",
+    "ColdDamagePrefixOnWeapon2",
+    "ColdDamagePrefixOnWeapon1"
+   ],
+   "FireDamageWeaponPrefix": [
+    "FireDamagePrefixOnWeapon8_",
+    "FireDamagePrefixOnWeapon7_",
+    "FireDamagePrefixOnWeapon6",
+    "FireDamagePrefixOnWeapon5_",
+    "FireDamagePrefixOnWeapon4",
+    "FireDamagePrefixOnWeapon3",
+    "FireDamagePrefixOnWeapon2",
+    "FireDamagePrefixOnWeapon1"
+   ],
+   "IncreasedMana": [
+    "IncreasedMana11",
+    "IncreasedMana10",
+    "IncreasedMana9",
+    "IncreasedMana8",
+    "IncreasedMana7",
+    "IncreasedMana6",
+    "IncreasedMana5",
+    "IncreasedMana4",
+    "IncreasedMana3",
+    "IncreasedMana2",
+    "IncreasedMana1"
+   ],
+   "LightningDamageWeaponPrefix": [
+    "LightningDamagePrefixOnWeapon8",
+    "LightningDamagePrefixOnWeapon7",
+    "LightningDamagePrefixOnWeapon6",
+    "LightningDamagePrefixOnWeapon5",
+    "LightningDamagePrefixOnWeapon4",
+    "LightningDamagePrefixOnWeapon3",
+    "LightningDamagePrefixOnWeapon2",
+    "LightningDamagePrefixOnWeapon1_"
+   ],
+   "PhysicalSpellDamageWeaponPrefix": [
+    "PhysicalDamagePrefixOnWeapon8",
+    "PhysicalDamagePrefixOnWeapon7",
+    "PhysicalDamagePrefixOnWeapon6",
+    "PhysicalDamagePrefixOnWeapon5",
+    "PhysicalDamagePrefixOnWeapon4",
+    "PhysicalDamagePrefixOnWeapon3",
+    "PhysicalDamagePrefixOnWeapon2",
+    "PhysicalDamagePrefixOnWeapon1"
+   ],
+   "TrapDamageOnWeapon": [
+    "TrapDamageOnWeapon8",
+    "TrapDamageOnWeapon7",
+    "TrapDamageOnWeapon6",
+    "TrapDamageOnWeapon5",
+    "TrapDamageOnWeapon4",
+    "TrapDamageOnWeapon3",
+    "TrapDamageOnWeapon2",
+    "TrapDamageOnWeapon1"
+   ],
+   "WeaponTrapDamageAndMana": [
+    "TrapDamageAndManaOnWeapon7",
+    "TrapDamageAndManaOnWeapon6",
+    "TrapDamageAndManaOnWeapon5",
+    "TrapDamageAndManaOnWeapon4",
+    "TrapDamageAndManaOnWeapon3",
+    "TrapDamageAndManaOnWeapon2",
+    "TrapDamageAndManaOnWeapon1"
+   ]
+  },
+  "suffix": {
+   "Dexterity": [
+    "Dexterity8",
+    "Dexterity7",
+    "Dexterity6",
+    "Dexterity5",
+    "Dexterity4",
+    "Dexterity3",
+    "Dexterity2",
+    "Dexterity1"
+   ],
+   "FreezeDamageIncrease": [
+    "FreezeDamageIncrease5",
+    "FreezeDamageIncrease4",
+    "FreezeDamageIncrease3",
+    "FreezeDamageIncrease2",
+    "FreezeDamageIncrease1"
+   ],
+   "GlobalIncreaseTrapSkillGemLevelWeapon": [
+    "GlobalTrapSkillGemLevelWeapon5",
+    "GlobalTrapSkillGemLevelWeapon4",
+    "GlobalTrapSkillGemLevelWeapon3",
+    "GlobalTrapSkillGemLevelWeapon2",
+    "GlobalTrapSkillGemLevelWeapon1"
+   ],
+   "IgniteChanceIncrease": [
+    "IgniteChanceIncrease5",
+    "IgniteChanceIncrease4",
+    "IgniteChanceIncrease3",
+    "IgniteChanceIncrease2",
+    "IgniteChanceIncrease1"
+   ],
+   "Intelligence": [
+    "Intelligence8",
+    "Intelligence7",
+    "Intelligence6",
+    "Intelligence5",
+    "Intelligence4",
+    "Intelligence3",
+    "Intelligence2",
+    "Intelligence1"
+   ],
+   "LifeGainedFromEnemyDeath": [
+    "LifeGainedFromEnemyDeath8",
+    "LifeGainedFromEnemyDeath7",
+    "LifeGainedFromEnemyDeath6",
+    "LifeGainedFromEnemyDeath5",
+    "LifeGainedFromEnemyDeath4",
+    "LifeGainedFromEnemyDeath3",
+    "LifeGainedFromEnemyDeath2",
+    "LifeGainedFromEnemyDeath1"
+   ],
+   "ManaGainedFromEnemyDeath": [
+    "ManaGainedFromEnemyDeath8",
+    "ManaGainedFromEnemyDeath7",
+    "ManaGainedFromEnemyDeath6",
+    "ManaGainedFromEnemyDeath5",
+    "ManaGainedFromEnemyDeath4",
+    "ManaGainedFromEnemyDeath3",
+    "ManaGainedFromEnemyDeath2",
+    "ManaGainedFromEnemyDeath1"
+   ],
+   "ManaRegeneration": [
+    "ManaRegeneration6",
+    "ManaRegeneration5",
+    "ManaRegeneration4",
+    "ManaRegeneration3",
+    "ManaRegeneration2",
+    "ManaRegeneration1"
+   ],
+   "ShockChanceIncrease": [
+    "ShockChanceIncrease5",
+    "ShockChanceIncrease4",
+    "ShockChanceIncrease3",
+    "ShockChanceIncrease2",
+    "ShockChanceIncrease1"
+   ],
+   "TrapCriticalStrikeChance": [
+    "TrapCriticalStrikeChance6",
+    "TrapCriticalStrikeChance5",
+    "TrapCriticalStrikeChance4",
+    "TrapCriticalStrikeChance3",
+    "TrapCriticalStrikeChance2",
+    "TrapCriticalStrikeChance1"
+   ],
+   "TrapCriticalStrikeMultiplier": [
+    "TrapCriticalStrikeMultiplier6",
+    "TrapCriticalStrikeMultiplier5",
+    "TrapCriticalStrikeMultiplier4",
+    "TrapCriticalStrikeMultiplier3",
+    "TrapCriticalStrikeMultiplier2",
+    "TrapCriticalStrikeMultiplier1"
+   ],
+   "TrapThrowSpeed": [
+    "LocalTrapThrowSpeed7",
+    "LocalTrapThrowSpeed6",
+    "LocalTrapThrowSpeed5",
+    "LocalTrapThrowSpeed4",
+    "LocalTrapThrowSpeed3",
+    "LocalTrapThrowSpeed2",
+    "LocalTrapThrowSpeed1"
+   ]
+  }
+ },
  "Two Hand Axe#1": {
   "bases": [
    "Aberrant Sledge",
@@ -14563,6 +14960,7 @@
    "Felled Greatclub",
    "Forge Maul",
    "Giant Maul",
+   "Greatmace",
    "Heavy Greathammer",
    "Ironwood Greathammer",
    "Jagged Greataxe",
@@ -14572,6 +14970,7 @@
    "Monument Greataxe",
    "Oak Greathammer",
    "Pointed Maul",
+   "Precise Greathammer",
    "Reaver Glaive",
    "Rending Halberd",
    "Ruination Maul",
@@ -14802,19 +15201,8 @@
  },
  "Two Hand Sword#1": {
   "bases": [
-   "Ancient Greatblade",
-   "Arced Longsword",
-   "Blessed Claymore",
-   "Broad Greatsword",
    "Corroded Longsword",
-   "Flanged Greatblade",
-   "Iron Greatsword",
-   "Keen Greatsword",
-   "Obsidian Greatsword",
-   "Regalia Longsword",
-   "Rippled Greatsword",
-   "Stone Greatsword",
-   "Ultra Greatsword"
+   "Regalia Longsword"
   ],
   "class": "Two Hand Sword",
   "prefix": {
@@ -15541,6 +15929,177 @@
  },
  "Wand#3": {
   "bases": [
+   "Frigid Wand"
+  ],
+  "class": "Wand",
+  "prefix": {
+   "ColdDamageWeaponPrefix": [
+    "ColdDamagePrefixOnWeapon8",
+    "ColdDamagePrefixOnWeapon7",
+    "ColdDamagePrefixOnWeapon6",
+    "ColdDamagePrefixOnWeapon5_",
+    "ColdDamagePrefixOnWeapon4",
+    "ColdDamagePrefixOnWeapon3_",
+    "ColdDamagePrefixOnWeapon2",
+    "ColdDamagePrefixOnWeapon1"
+   ],
+   "DamageGainedAsCold": [
+    "SpellDamageGainedAsCold6",
+    "SpellDamageGainedAsCold5",
+    "SpellDamageGainedAsCold4",
+    "SpellDamageGainedAsCold3",
+    "SpellDamageGainedAsCold2",
+    "SpellDamageGainedAsCold1"
+   ],
+   "DamageGainedAsFire": [
+    "SpellDamageGainedAsFire6",
+    "SpellDamageGainedAsFire5",
+    "SpellDamageGainedAsFire4",
+    "SpellDamageGainedAsFire3",
+    "SpellDamageGainedAsFire2",
+    "SpellDamageGainedAsFire1"
+   ],
+   "DamageGainedAsLightning": [
+    "SpellDamageGainedAsLightning6",
+    "SpellDamageGainedAsLightning5",
+    "SpellDamageGainedAsLightning4",
+    "SpellDamageGainedAsLightning3",
+    "SpellDamageGainedAsLightning2",
+    "SpellDamageGainedAsLightning1"
+   ],
+   "IncreasedMana": [
+    "IncreasedMana11",
+    "IncreasedMana10",
+    "IncreasedMana9",
+    "IncreasedMana8",
+    "IncreasedMana7",
+    "IncreasedMana6",
+    "IncreasedMana5",
+    "IncreasedMana4",
+    "IncreasedMana3",
+    "IncreasedMana2",
+    "IncreasedMana1"
+   ],
+   "WeaponSpellDamage": [
+    "SpellDamageOnWeapon8_",
+    "SpellDamageOnWeapon7",
+    "SpellDamageOnWeapon6",
+    "SpellDamageOnWeapon5",
+    "SpellDamageOnWeapon4",
+    "SpellDamageOnWeapon3",
+    "SpellDamageOnWeapon2",
+    "SpellDamageOnWeapon1"
+   ],
+   "WeaponSpellDamageAndMana": [
+    "SpellDamageAndManaOnWeapon7",
+    "SpellDamageAndManaOnWeapon6",
+    "SpellDamageAndManaOnWeapon5",
+    "SpellDamageAndManaOnWeapon4",
+    "SpellDamageAndManaOnWeapon3",
+    "SpellDamageAndManaOnWeapon2",
+    "SpellDamageAndManaOnWeapon1"
+   ]
+  },
+  "suffix": {
+   "FreezeDamageIncrease": [
+    "FreezeDamageIncrease5",
+    "FreezeDamageIncrease4",
+    "FreezeDamageIncrease3",
+    "FreezeDamageIncrease2",
+    "FreezeDamageIncrease1"
+   ],
+   "GlobalIncreaseColdSpellSkillGemLevelWeapon": [
+    "GlobalColdSpellGemsLevelWeapon5",
+    "GlobalColdSpellGemsLevelWeapon4",
+    "GlobalColdSpellGemsLevelWeapon3",
+    "GlobalColdSpellGemsLevelWeapon2",
+    "GlobalColdSpellGemsLevelWeapon1"
+   ],
+   "GlobalIncreaseSpellSkillGemLevelWeapon": [
+    "GlobalSpellGemsLevelWeapon4",
+    "GlobalSpellGemsLevelWeapon3",
+    "GlobalSpellGemsLevelWeapon2",
+    "GlobalSpellGemsLevelWeapon1"
+   ],
+   "IncreasedCastSpeed": [
+    "IncreasedCastSpeed7",
+    "IncreasedCastSpeed6",
+    "IncreasedCastSpeed5",
+    "IncreasedCastSpeed4",
+    "IncreasedCastSpeed3",
+    "IncreasedCastSpeed2",
+    "IncreasedCastSpeed1"
+   ],
+   "Intelligence": [
+    "Intelligence8",
+    "Intelligence7",
+    "Intelligence6",
+    "Intelligence5",
+    "Intelligence4",
+    "Intelligence3",
+    "Intelligence2",
+    "Intelligence1"
+   ],
+   "LifeGainedFromEnemyDeath": [
+    "LifeGainedFromEnemyDeath8",
+    "LifeGainedFromEnemyDeath7",
+    "LifeGainedFromEnemyDeath6",
+    "LifeGainedFromEnemyDeath5",
+    "LifeGainedFromEnemyDeath4",
+    "LifeGainedFromEnemyDeath3",
+    "LifeGainedFromEnemyDeath2",
+    "LifeGainedFromEnemyDeath1"
+   ],
+   "LightRadiusAndManaRegeneration": [
+    "LightRadiusAndManaRegeneration3",
+    "LightRadiusAndManaRegeneration2",
+    "LightRadiusAndManaRegeneration1"
+   ],
+   "LocalAttributeRequirements": [
+    "ReducedLocalAttributeRequirements5",
+    "ReducedLocalAttributeRequirements4",
+    "ReducedLocalAttributeRequirements3",
+    "ReducedLocalAttributeRequirements2",
+    "ReducedLocalAttributeRequirements1"
+   ],
+   "ManaGainedFromEnemyDeath": [
+    "ManaGainedFromEnemyDeath8",
+    "ManaGainedFromEnemyDeath7",
+    "ManaGainedFromEnemyDeath6",
+    "ManaGainedFromEnemyDeath5",
+    "ManaGainedFromEnemyDeath4",
+    "ManaGainedFromEnemyDeath3",
+    "ManaGainedFromEnemyDeath2",
+    "ManaGainedFromEnemyDeath1"
+   ],
+   "ManaRegeneration": [
+    "ManaRegeneration6",
+    "ManaRegeneration5",
+    "ManaRegeneration4",
+    "ManaRegeneration3",
+    "ManaRegeneration2",
+    "ManaRegeneration1"
+   ],
+   "SpellCriticalStrikeChance": [
+    "SpellCriticalStrikeChance6_",
+    "SpellCriticalStrikeChance5",
+    "SpellCriticalStrikeChance4",
+    "SpellCriticalStrikeChance3",
+    "SpellCriticalStrikeChance2",
+    "SpellCriticalStrikeChance1"
+   ],
+   "SpellCriticalStrikeMultiplier": [
+    "SpellCriticalStrikeMultiplier6",
+    "SpellCriticalStrikeMultiplier5",
+    "SpellCriticalStrikeMultiplier4",
+    "SpellCriticalStrikeMultiplier3",
+    "SpellCriticalStrikeMultiplier2",
+    "SpellCriticalStrikeMultiplier1"
+   ]
+  }
+ },
+ "Wand#4": {
+  "bases": [
    "Galvanic Wand"
   ],
   "class": "Wand",
@@ -15710,7 +16269,7 @@
    ]
   }
  },
- "Wand#4": {
+ "Wand#5": {
   "bases": [
    "Volatile Wand"
   ],
@@ -15881,7 +16440,7 @@
    ]
   }
  },
- "Wand#5": {
+ "Wand#6": {
   "bases": [
    "Withered Wand"
   ],
@@ -16048,6 +16607,7 @@
  "Warstaff#1": {
   "bases": [
    "Aegis Quarterstaff",
+   "Anima Quarterstaff",
    "Arcing Quarterstaff",
    "Barbarous Quarterstaff",
    "Barrier Quarterstaff",
@@ -16057,6 +16617,7 @@
    "Crescent Quarterstaff",
    "Dreaming Quarterstaff",
    "Gothic Quarterstaff",
+   "Graceful Quarterstaff",
    "Guardian Quarterstaff",
    "Hefty Quarterstaff",
    "Long Quarterstaff",
@@ -16079,8 +16640,7 @@
    "Striking Quarterstaff",
    "Warding Quarterstaff",
    "Waxing Quarterstaff",
-   "Wrapped Quarterstaff",
-   "Wyrm Quarterstaff"
+   "Wrapped Quarterstaff"
   ],
   "class": "Warstaff",
   "prefix": {

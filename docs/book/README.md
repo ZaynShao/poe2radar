@@ -1,6 +1,6 @@
 # PoE2 说明书
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.3;repoe 0.5.5.10;trade2 546ebdeb83e2
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
 
 先读 [数据说明卡.md](数据说明卡.md)(已知的坑)和 [机制.md](机制.md)(做装规则)。更新与测试见 [维护.md](维护.md)。
 
@@ -45,6 +45,7 @@
 - [装备/Spear.md](装备/Spear.md)
 - [装备/Staff.md](装备/Staff.md)
 - [装备/Talisman.md](装备/Talisman.md)
+- [装备/TrapTool.md](装备/TrapTool.md)
 - [装备/Two Hand Axe.md](装备/Two%20Hand%20Axe.md)
 - [装备/Two Hand Sword.md](装备/Two%20Hand%20Sword.md)
 - [装备/UtilityFlask.md](装备/UtilityFlask.md)

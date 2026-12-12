@@ -33,25 +33,6 @@
   "type": "support",
   "zh": "飛速生長"
  },
- "Accelerated Growth II": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 100,
-   "strength": 0
-  },
-  "color": "b",
-  "support_text": "Supports Plant Skills, causing them to Trigger an explosion after they have been Overgrown, Blinding enemies Hit.",
-  "tags": [
-   "support",
-   "grants_active_skill",
-   "spell",
-   "area",
-   "trigger",
-   "plant"
-  ],
-  "type": "support",
-  "zh": "飛速生長II"
- },
  "Acrimony": {
   "attr": {
    "dexterity": 0,
@@ -274,20 +255,6 @@
   "type": "support",
   "zh": "阿姆那姆的稅賦"
  },
- "Ambrosia": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 100,
-   "strength": 0
-  },
-  "color": "b",
-  "support_text": "Supports Skills you use yourself which damage enemies with Hits. Supported Skills consume a percentage of your maximum Mana Flask charges, Gaining a percentage of damage as extra Lightning damage per Mana Flask charge consumed.",
-  "tags": [
-   "support"
-  ],
-  "type": "support",
-  "zh": "仙饌蜜酒"
- },
  "Ambrosia II": {
   "attr": {
    "dexterity": 0,
@@ -301,20 +268,6 @@
   ],
   "type": "support",
   "zh": "仙饌蜜酒 II"
- },
- "Ambush": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 100,
-   "strength": 0
-  },
-  "color": "b",
-  "support_text": "Supports any skill that Hits enemies, making it more likely to Critically Hit enemies on full life.",
-  "tags": [
-   "support"
-  ],
-  "type": "support",
-  "zh": "伏擊"
  },
  "Ammo Conservation I": {
   "attr": {
@@ -347,22 +300,6 @@
   ],
   "type": "support",
   "zh": "彈藥保存 II"
- },
- "Ammo Conservation III": {
-  "attr": {
-   "dexterity": 100,
-   "intelligence": 0,
-   "strength": 0
-  },
-  "color": "g",
-  "support_text": "Supports Crossbow Ammunition Skills, granting a chance to not consume a Bolt when firing, at the cost of Reload speed.",
-  "tags": [
-   "support",
-   "ammunition",
-   "projectile"
-  ],
-  "type": "support",
-  "zh": "彈藥保存 III"
  },
  "Ancestral Aid": {
   "attr": {
@@ -660,21 +597,6 @@
   ],
   "type": "support",
   "zh": "亞瓊的獎章"
- },
- "Armour Break I": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 0,
-   "strength": 100
-  },
-  "color": "r",
-  "support_text": "Supports Skills that Hit Enemies, causing those Hits to Break Armour based on a portion of Physical Damage dealt.",
-  "tags": [
-   "support",
-   "physical"
-  ],
-  "type": "support",
-  "zh": "護甲破壞 I"
  },
  "Armour Break II": {
   "attr": {
@@ -1195,22 +1117,6 @@
   "type": "support",
   "zh": "出價 II"
  },
- "Bidding III": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 100,
-   "strength": 0
-  },
-  "color": "b",
-  "support_text": "Supports Minion Skills. Supported Minions have significantly increased Cooldown Recovery Rate with Command Skills.",
-  "tags": [
-   "support",
-   "minion",
-   "command"
-  ],
-  "type": "support",
-  "zh": "出價 III"
- },
  "Bind Spectre": {
   "attr": {
    "dexterity": 0,
@@ -1242,7 +1148,7 @@
    "payoff"
   ],
   "type": "support",
-  "zh": "刺骨冰霜I"
+  "zh": "刺骨冰霜 I"
  },
  "Biting Frost II": {
   "attr": {
@@ -1258,7 +1164,7 @@
    "payoff"
   ],
   "type": "support",
-  "zh": "刺骨冰霜II"
+  "zh": "刺骨冰霜 II"
  },
  "Bitter Dead": {
   "attr": {
@@ -1374,34 +1280,6 @@
   ],
   "type": "support",
   "zh": "流血 IV"
- },
- "Blind I": {
-  "attr": {
-   "dexterity": 100,
-   "intelligence": 0,
-   "strength": 0
-  },
-  "color": "g",
-  "support_text": "Supports any skill that Hits enemies, causing them to Blind on Hit.",
-  "tags": [
-   "support"
-  ],
-  "type": "support",
-  "zh": "致盲 I"
- },
- "Blind II": {
-  "attr": {
-   "dexterity": 100,
-   "intelligence": 0,
-   "strength": 0
-  },
-  "color": "g",
-  "support_text": "Supports any skill that Hits enemies, causing them to Blind on Hit with increased effect.",
-  "tags": [
-   "support"
-  ],
-  "type": "support",
-  "zh": "致盲 II"
  },
  "Blindside": {
   "attr": {
@@ -1621,20 +1499,6 @@
   ],
   "type": "support",
   "zh": "無盡能量 II"
- },
- "Bounty I": {
-  "attr": {
-   "dexterity": 100,
-   "intelligence": 0,
-   "strength": 0
-  },
-  "color": "g",
-  "support_text": "Supports any Skill that Hits Enemies, causing Enemies it kills to grant more Flask and Charm charges.",
-  "tags": [
-   "support"
-  ],
-  "type": "support",
-  "zh": "寶物 I"
  },
  "Bounty II": {
   "attr": {
@@ -1866,21 +1730,6 @@
   ],
   "type": "support",
   "zh": "野性殘暴 II"
- },
- "Brutality III": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 0,
-   "strength": 100
-  },
-  "color": "r",
-  "support_text": "Supports any skill that deals damage, boosting its Physical damage at the expense of all other Damage Types, as well as giving Hits from that skill a chance to ignore Physical Damage reduction.",
-  "tags": [
-   "support",
-   "physical"
-  ],
-  "type": "support",
-  "zh": "野性殘暴 III"
  },
  "Brutus' Brain": {
   "attr": {
@@ -2620,21 +2469,6 @@
   "type": "support",
   "zh": "冰冷專精"
  },
- "Cold Penetration": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 100,
-   "strength": 0
-  },
-  "color": "b",
-  "support_text": "Supports any skill that Hits enemies, making those Hits Penetrate enemy Cold resistance.",
-  "tags": [
-   "support",
-   "cold"
-  ],
-  "type": "support",
-  "zh": "冰冷穿透"
- },
  "Combat Frenzy": {
   "attr": {
    "dexterity": 100,
@@ -2668,7 +2502,7 @@
    "conditional"
   ],
   "type": "support",
-  "zh": "連擊終結輔助 I"
+  "zh": "連擊終結 I"
  },
  "Combo Finisher II": {
   "attr": {
@@ -2686,7 +2520,7 @@
    "conditional"
   ],
   "type": "support",
-  "zh": "連擊終結輔助 II"
+  "zh": "連擊終結 II"
  },
  "Comet": {
   "attr": {
@@ -3206,23 +3040,6 @@
   ],
   "type": "support",
   "zh": "逐漸增強 II"
- },
- "Crescendo III": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 100,
-   "strength": 0
-  },
-  "color": "b",
-  "support_text": "Supports Strikes that perform a Final Strike at the end of a combination of attacks, causing the Final Strike to be Ancestrally Boosted.",
-  "tags": [
-   "support",
-   "attack",
-   "melee",
-   "strike"
-  ],
-  "type": "support",
-  "zh": "逐漸增強 III"
  },
  "Cross Slash": {
   "attr": {
@@ -4052,20 +3869,6 @@
   "type": "active",
   "zh": "恐懼之旗"
  },
- "Durability": {
-  "attr": {
-   "dexterity": 100,
-   "intelligence": 0,
-   "strength": 0
-  },
-  "color": "g",
-  "support_text": "Supports Skills which create objects that are destroyed after being Hit a number of times, allowing for them to last for additional Hits. Does not modify Skills used by Minions.",
-  "tags": [
-   "support"
-  ],
-  "type": "support",
-  "zh": "耐久"
- },
  "Earthquake": {
   "attr": {
    "dexterity": 0,
@@ -4255,21 +4058,6 @@
   ],
   "type": "support",
   "zh": "元素武裝 II"
- },
- "Elemental Armament III": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 0,
-   "strength": 100
-  },
-  "color": "r",
-  "support_text": "Supports Attacks, causing them to deal more Damage for each Elemental Ailment on Enemies they Hit. Supported Skills cannot themselves inflict Elemental Ailments.",
-  "tags": [
-   "support",
-   "attack"
-  ],
-  "type": "support",
-  "zh": "元素武裝 III"
  },
  "Elemental Army": {
   "attr": {
@@ -4467,44 +4255,6 @@
   ],
   "type": "active",
   "zh": "緊急裝填"
- },
- "Empowered Sparks I": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 100,
-   "strength": 0
-  },
-  "color": "b",
-  "support_text": "Supports Skills which generate Charges. When generating Power Charge with Supported Skills, Empower some of your Attacks to Trigger Spark Projectiles on use.",
-  "tags": [
-   "support",
-   "grants_active_skill",
-   "projectile",
-   "trigger",
-   "lightning",
-   "duration"
-  ],
-  "type": "support",
-  "zh": "強化電球I"
- },
- "Empowered Sparks II": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 100,
-   "strength": 0
-  },
-  "color": "b",
-  "support_text": "Supports Skills which generate Charges. When generating Power Charge with Supported Skills, Empower some of your Attacks to Trigger Spark Projectiles on use.",
-  "tags": [
-   "support",
-   "grants_active_skill",
-   "projectile",
-   "trigger",
-   "lightning",
-   "duration"
-  ],
-  "type": "support",
-  "zh": "強化電球II"
  },
  "Encroaching Ground": {
   "attr": {
@@ -4818,21 +4568,6 @@
   ],
   "type": "support",
   "zh": "永恆烈焰 II"
- },
- "Eternal Flame III": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 0,
-   "strength": 100
-  },
-  "color": "r",
-  "support_text": "Supports any skill that Hits enemies, causing it to refresh Ignites on Critical Hit.",
-  "tags": [
-   "support",
-   "fire"
-  ],
-  "type": "support",
-  "zh": "永恆烈焰 III"
  },
  "Eternal March": {
   "attr": {
@@ -5176,25 +4911,6 @@
   "type": "active",
   "zh": "崩雷鳴"
  },
- "Fan The Flames": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 0,
-   "strength": 100
-  },
-  "color": "r",
-  "support_text": "Supports Wind Skills which Hit enemies. Hits with Supported Skills against Ignited enemies Trigger a fiery explosion, dealing damage to that enemy and enemies in a cone behind them.",
-  "tags": [
-   "support",
-   "grants_active_skill",
-   "attack",
-   "area",
-   "trigger",
-   "fire"
-  ],
-  "type": "support",
-  "zh": "灼炎扇舞I"
- },
  "Fan The Flames II": {
   "attr": {
    "dexterity": 0,
@@ -5384,21 +5100,6 @@
   ],
   "type": "support",
   "zh": "火焰專精"
- },
- "Fire Penetration I": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 0,
-   "strength": 100
-  },
-  "color": "r",
-  "support_text": "Supports any skill that Hits enemies, making those Hits Penetrate enemy Fire resistance.",
-  "tags": [
-   "support",
-   "fire"
-  ],
-  "type": "support",
-  "zh": "火焰穿透 I"
  },
  "Fire Penetration II": {
   "attr": {
@@ -5612,22 +5313,6 @@
   "type": "active",
   "zh": "烈焰爆破"
  },
- "Flamepierce": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 0,
-   "strength": 100
-  },
-  "color": "r",
-  "support_text": "Supports Skills which can fire Projectiles. Initial Projectile created by Supported Skills will always Pierce Ignited Enemies, but Supported Skills cannot inflict Ignite themselves.",
-  "tags": [
-   "support",
-   "projectile",
-   "fire"
-  ],
-  "type": "support",
-  "zh": "烈焰穿透"
- },
  "Flammability": {
   "attr": {
    "dexterity": 0,
@@ -5812,7 +5497,7 @@
    "projectile"
   ],
   "type": "support",
-  "zh": "分岔"
+  "zh": "分裂"
  },
  "Fortifying Cry": {
   "attr": {
@@ -5923,22 +5608,6 @@
   "type": "support",
   "zh": "冰凍"
  },
- "Freezefork": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 100,
-   "strength": 0
-  },
-  "color": "b",
-  "support_text": "Supports Skills which can fire Projectiles. Projectiles from Supported Skills always Fork when the initial Projectile Hits Frozen Enemies, but Supported Skills cannot build up Freeze themselves.",
-  "tags": [
-   "support",
-   "projectile",
-   "cold"
-  ],
-  "type": "support",
-  "zh": "冰凍之叉"
- },
  "Freezing Mark": {
   "attr": {
    "dexterity": 50,
@@ -5993,34 +5662,6 @@
   ],
   "type": "support",
   "zh": "狂亂反擊"
- },
- "Fresh Clip I": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 0,
-   "strength": 100
-  },
-  "color": "r",
-  "support_text": "Supports Crossbow Skills, granting them more damage for each bolt reloaded by that Skill in the last 6 seconds.",
-  "tags": [
-   "support"
-  ],
-  "type": "support",
-  "zh": "全新彈夾 I"
- },
- "Fresh Clip II": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 0,
-   "strength": 100
-  },
-  "color": "r",
-  "support_text": "Supports Crossbow Skills, granting them more damage for each bolt reloaded by that Skill in the last 8 seconds.",
-  "tags": [
-   "support"
-  ],
-  "type": "support",
-  "zh": "全新彈夾 II"
  },
  "Frost Bomb": {
   "attr": {
@@ -6242,28 +5883,6 @@
   ],
   "type": "active",
   "zh": "山嶺之怒"
- },
- "Galvanic Shards": {
-  "attr": {
-   "dexterity": 50,
-   "intelligence": 0,
-   "strength": 50
-  },
-  "color": "w",
-  "support_text": null,
-  "tags": [
-   "strength",
-   "dexterity",
-   "grants_active_skill",
-   "attack",
-   "ammunition",
-   "projectile",
-   "lightning",
-   "chaining",
-   "merging"
-  ],
-  "type": "active",
-  "zh": "電能碎片"
  },
  "Gambleshot": {
   "attr": {
@@ -6671,7 +6290,7 @@
    "remnant"
   ],
   "type": "support",
-  "zh": "和諧的痕跡 I"
+  "zh": "和諧痕跡 I"
  },
  "Harmonic Remnants II": {
   "attr": {
@@ -6686,7 +6305,7 @@
    "remnant"
   ],
   "type": "support",
-  "zh": "和諧的痕跡 II"
+  "zh": "和諧痕跡 II"
  },
  "Hayoxi's Fulmination": {
   "attr": {
@@ -7131,7 +6750,7 @@
    "duration"
   ],
   "type": "support",
-  "zh": "神聖血統"
+  "zh": "神聖降臨"
  },
  "Hourglass": {
   "attr": {
@@ -7512,34 +7131,6 @@
   "type": "support",
   "zh": "切割"
  },
- "Inexorable Critical I": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 100,
-   "strength": 0
-  },
-  "color": "b",
-  "support_text": "Supports any skill you use yourself that Hits enemies, causing it to accumulate Critical Hit chance over time. ",
-  "tags": [
-   "support"
-  ],
-  "type": "support",
-  "zh": "無情暴擊 I"
- },
- "Inexorable Critical II": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 100,
-   "strength": 0
-  },
-  "color": "b",
-  "support_text": "Supports any skill you use yourself that Hits enemies, causing it to accumulate Critical Hit chance over time, but also reduce your Critical Damage Bonus.",
-  "tags": [
-   "support"
-  ],
-  "type": "support",
-  "zh": "無情暴擊 II"
- },
  "Infernal Cry": {
   "attr": {
    "dexterity": 0,
@@ -7612,21 +7203,6 @@
   "type": "support",
   "zh": "煉獄軍團 III"
  },
- "Inhibitor": {
-  "attr": {
-   "dexterity": 100,
-   "intelligence": 0,
-   "strength": 0
-  },
-  "color": "g",
-  "support_text": "Supports any Skill you use or Trigger yourself. Supported Skills cannot consume Charges or Infusion by any means. Cannot Support Skills which require Charges or Infusion to be used.",
-  "tags": [
-   "support",
-   "spell"
-  ],
-  "type": "support",
-  "zh": "抑制劑"
- },
  "Innervate": {
   "attr": {
    "dexterity": 100,
@@ -7694,44 +7270,6 @@
   ],
   "type": "support",
   "zh": "薩雷許的折磨"
- },
- "Jagged Ground I": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 0,
-   "strength": 100
-  },
-  "color": "r",
-  "support_text": "Supports Slam skills. Supported Skills will consume Endurance Charges on use to create Jagged Ground. Cannot Support Skills which consume Endurance Charges.",
-  "tags": [
-   "support",
-   "attack",
-   "area",
-   "melee",
-   "slam",
-   "duration"
-  ],
-  "type": "support",
-  "zh": "碎裂地面 I"
- },
- "Jagged Ground II": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 0,
-   "strength": 100
-  },
-  "color": "r",
-  "support_text": "Supports Slam skills. Aftershocks caused by Supported Slam Skills always create patches of Jagged Ground.",
-  "tags": [
-   "support",
-   "attack",
-   "area",
-   "melee",
-   "slam",
-   "duration"
-  ],
-  "type": "support",
-  "zh": "碎裂地面 II"
  },
  "Kalisa's Crescendo": {
   "attr": {
@@ -8122,21 +7660,6 @@
   "type": "support",
   "zh": "閃電專精"
  },
- "Lightning Penetration": {
-  "attr": {
-   "dexterity": 100,
-   "intelligence": 0,
-   "strength": 0
-  },
-  "color": "g",
-  "support_text": "Supports any skill that Hits enemies, making those Hits Penetrate enemy Lightning resistance.",
-  "tags": [
-   "support",
-   "lightning"
-  ],
-  "type": "support",
-  "zh": "閃電穿透"
- },
  "Lightning Rod": {
   "attr": {
    "dexterity": 100,
@@ -8240,25 +7763,6 @@
   "type": "active",
   "zh": "活體炸彈"
  },
- "Living Lightning": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 100,
-   "strength": 0
-  },
-  "color": "b",
-  "support_text": "Supports Skills which cause Damaging Hits. Living Lightning Minions are created when dealing Lightning damage with Supported Skills - bundles of living electricity that target nearby enemies with Chaining Attacks. Enemies will not directly engage these Minions, and can pass through them. Does not modify skills used by Minions.",
-  "tags": [
-   "support",
-   "grants_active_skill",
-   "minion",
-   "trigger",
-   "lightning",
-   "duration"
-  ],
-  "type": "support",
-  "zh": "活躍閃電"
- },
  "Living Lightning II": {
   "attr": {
    "dexterity": 0,
@@ -8276,7 +7780,7 @@
    "duration"
   ],
   "type": "support",
-  "zh": "活躍閃電 II"
+  "zh": "活體閃電 II"
  },
  "Lockdown": {
   "attr": {
@@ -8633,22 +8137,6 @@
   "type": "active",
   "zh": "毀滅神咒"
  },
- "Mark for Death": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 0,
-   "strength": 100
-  },
-  "color": "r",
-  "support_text": "Supports Mark Skills. Enemies affected by Supported Marks will have their Armour Broken by Physical Damage they take.",
-  "tags": [
-   "support",
-   "mark",
-   "physical"
-  ],
-  "type": "support",
-  "zh": "死亡標記"
- },
  "Mark for Death II": {
   "attr": {
    "dexterity": 0,
@@ -8664,21 +8152,6 @@
   ],
   "type": "support",
   "zh": "死亡標記 II"
- },
- "Mark of Siphoning": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 100,
-   "strength": 0
-  },
-  "color": "b",
-  "support_text": "Supports Mark Skills, causing enemies they Mark to Leech Mana to you when you Hit them with Attacks.",
-  "tags": [
-   "support",
-   "mark"
-  ],
-  "type": "support",
-  "zh": "汲取印記"
  },
  "Mark of Siphoning II": {
   "attr": {
@@ -8838,26 +8311,6 @@
   ],
   "type": "support",
   "zh": "召喚物擴散II"
- },
- "Mirage Archer": {
-  "attr": {
-   "dexterity": 100,
-   "intelligence": 0,
-   "strength": 0
-  },
-  "color": "g",
-  "support_text": null,
-  "tags": [
-   "buff",
-   "dexterity",
-   "grants_active_skill",
-   "persistent",
-   "trigger",
-   "duration",
-   "meta"
-  ],
-  "type": "spirit",
-  "zh": "幻影射手"
  },
  "Mobility": {
   "attr": {
@@ -9084,36 +8537,6 @@
   "type": "support",
   "zh": "靈活裝填"
  },
- "Nova Projectiles I": {
-  "attr": {
-   "dexterity": 100,
-   "intelligence": 0,
-   "strength": 0
-  },
-  "color": "g",
-  "support_text": "Supports Projectile Skills, making them fire Projectiles in a circle. Does not Support Skills which rain down Projectiles from above.",
-  "tags": [
-   "support",
-   "projectile"
-  ],
-  "type": "support",
-  "zh": "新星投射物I"
- },
- "Nova Projectiles II": {
-  "attr": {
-   "dexterity": 100,
-   "intelligence": 0,
-   "strength": 0
-  },
-  "color": "g",
-  "support_text": "Supports Projectile Skills, making them fire extra Projectiles in a circle, at the cost of Damage and gaining a cooldown. Does not Support Skills which rain down Projectiles from above. Cannot Support Skills which already have a cooldown.",
-  "tags": [
-   "support",
-   "projectile"
-  ],
-  "type": "support",
-  "zh": "新星投射物II"
- },
  "Oil Barrage": {
   "attr": {
    "dexterity": 0,
@@ -9285,21 +8708,6 @@
   ],
   "type": "support",
   "zh": "過剩 II"
- },
- "Overcharge": {
-  "attr": {
-   "dexterity": 100,
-   "intelligence": 0,
-   "strength": 0
-  },
-  "color": "g",
-  "support_text": "Supports any skill that Hits enemies, making its Shocks more effective but reflecting them back to you as well.",
-  "tags": [
-   "support",
-   "lightning"
-  ],
-  "type": "support",
-  "zh": "強化聚能"
  },
  "Overextend": {
   "attr": {
@@ -9592,21 +9000,6 @@
   "type": "support",
   "zh": "穿透 III"
  },
- "Pin I": {
-  "attr": {
-   "dexterity": 100,
-   "intelligence": 0,
-   "strength": 0
-  },
-  "color": "g",
-  "support_text": "Supports any skill that Hits enemies, allowing its Physical damage to Pin enemies but making it unable to Stun.",
-  "tags": [
-   "support",
-   "physical"
-  ],
-  "type": "support",
-  "zh": "釘身 I"
- },
  "Pin II": {
   "attr": {
    "dexterity": 100,
@@ -9856,22 +9249,6 @@
   "type": "active",
   "zh": "維里西姆強化"
  },
- "Practical Magic I": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 100,
-   "strength": 0
-  },
-  "color": "b",
-  "support_text": "Supports Skills which Hit enemies. Heavy Stunning an enemy with Supported Skills increases your Spell damage for a duration.",
-  "tags": [
-   "support",
-   "spell",
-   "duration"
-  ],
-  "type": "support",
-  "zh": "實用魔法 I"
- },
  "Practical Magic II": {
   "attr": {
    "dexterity": 0,
@@ -9992,111 +9369,6 @@
   "type": "active",
   "zh": "瀆神祭祀"
  },
- "Profanity I": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 100,
-   "strength": 0
-  },
-  "color": "b",
-  "support_text": "Supports Skills you use yourself. Supported Skills consume a Corpse on use, dealing more Chaos Damage if they do.",
-  "tags": [
-   "support",
-   "chaos"
-  ],
-  "type": "support",
-  "zh": "褻瀆 I"
- },
- "Profanity II": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 100,
-   "strength": 0
-  },
-  "color": "b",
-  "support_text": "Supports Skills you use yourself. Supported Skills consume many Corpses on use, dealing more Chaos Damage per Corpse consumed.",
-  "tags": [
-   "support",
-   "chaos"
-  ],
-  "type": "support",
-  "zh": "褻瀆 II"
- },
- "Projectile Acceleration I": {
-  "attr": {
-   "dexterity": 100,
-   "intelligence": 0,
-   "strength": 0
-  },
-  "color": "g",
-  "support_text": "Supports Projectile skills, making those Projectiles travel faster.",
-  "tags": [
-   "support",
-   "projectile"
-  ],
-  "type": "support",
-  "zh": "投射物加速 I"
- },
- "Projectile Acceleration II": {
-  "attr": {
-   "dexterity": 100,
-   "intelligence": 0,
-   "strength": 0
-  },
-  "color": "g",
-  "support_text": "Supports Projectile skills, making those Projectiles travel faster, and granting them a chance to Pierce Enemies.",
-  "tags": [
-   "support",
-   "projectile"
-  ],
-  "type": "support",
-  "zh": "投射物加速 II"
- },
- "Projectile Acceleration III": {
-  "attr": {
-   "dexterity": 100,
-   "intelligence": 0,
-   "strength": 0
-  },
-  "color": "g",
-  "support_text": "Supports Projectile skills, making those Projectiles travel faster, and causing increases and reductions to Projectile speed to also apply to Damage.",
-  "tags": [
-   "support",
-   "projectile"
-  ],
-  "type": "support",
-  "zh": "投射物加速 III"
- },
- "Projectile Deceleration I": {
-  "attr": {
-   "dexterity": 100,
-   "intelligence": 0,
-   "strength": 0
-  },
-  "color": "g",
-  "support_text": "Supports Projectile skills, making those Projectiles travel more slowly.",
-  "tags": [
-   "support",
-   "projectile"
-  ],
-  "type": "support",
-  "zh": "投射物減速 I"
- },
- "Projectile Deceleration II": {
-  "attr": {
-   "dexterity": 100,
-   "intelligence": 0,
-   "strength": 0
-  },
-  "color": "g",
-  "support_text": "Supports Projectile skills, making those Projectiles travel more slowly.",
-  "tags": [
-   "support",
-   "projectile"
-  ],
-  "type": "support",
-  "zh": "投射物減速 II"
- },
  "Prolonged Duration I": {
   "attr": {
    "dexterity": 0,
@@ -10156,7 +9428,7 @@
    "melee"
   ],
   "type": "support",
-  "zh": "透勁拳"
+  "zh": "貫穿打擊"
  },
  "Pursuit I": {
   "attr": {
@@ -10520,21 +9792,6 @@
   "type": "support",
   "zh": "疾速攻擊 II"
  },
- "Rapid Attacks III": {
-  "attr": {
-   "dexterity": 100,
-   "intelligence": 0,
-   "strength": 0
-  },
-  "color": "g",
-  "support_text": "Supports Attacks, causing them to Attack faster at the cost of Damage.",
-  "tags": [
-   "support",
-   "attack"
-  ],
-  "type": "support",
-  "zh": "疾速攻擊 III"
- },
  "Rapid Casting I": {
   "attr": {
    "dexterity": 0,
@@ -10564,21 +9821,6 @@
   ],
   "type": "support",
   "zh": "疾速施法 II"
- },
- "Rapid Casting III": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 100,
-   "strength": 0
-  },
-  "color": "b",
-  "support_text": "Supports Spells, causing them to cast faster for each different Spell you've cast in the last eight seconds.",
-  "tags": [
-   "support",
-   "spell"
-  ],
-  "type": "support",
-  "zh": "疾速施法 III"
  },
  "Rapid Shot": {
   "attr": {
@@ -10721,22 +9963,6 @@
   "type": "support",
   "zh": "折射 II"
  },
- "Refraction III": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 0,
-   "strength": 100
-  },
-  "color": "r",
-  "support_text": "Supports Banner Skills, causing Enemies within their area to gain Refractive Dissolution, a Debuff which lowers Elemental Resistances.",
-  "tags": [
-   "support",
-   "buff",
-   "persistent"
-  ],
-  "type": "support",
-  "zh": "折射 III"
- },
  "Refutation": {
   "attr": {
    "dexterity": 0,
@@ -10785,36 +10011,6 @@
   "type": "support",
   "zh": "強化圖騰 II"
  },
- "Remnant Potency I": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 0,
-   "strength": 100
-  },
-  "color": "r",
-  "support_text": "Supports Skills which create Remnants, making those Remnants more powerful.",
-  "tags": [
-   "support",
-   "remnant"
-  ],
-  "type": "support",
-  "zh": "痕跡強度 I"
- },
- "Remnant Potency II": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 0,
-   "strength": 100
-  },
-  "color": "r",
-  "support_text": "Supports Skills which create Remnants, making those Remnants more powerful, but delaying their effect.",
-  "tags": [
-   "support",
-   "remnant"
-  ],
-  "type": "support",
-  "zh": "痕跡強度 II"
- },
  "Remnant Potency III": {
   "attr": {
    "dexterity": 0,
@@ -10828,7 +10024,7 @@
    "remnant"
   ],
   "type": "support",
-  "zh": "痕跡強度 III"
+  "zh": "痕跡強度 II"
  },
  "Remnants of Kalguur": {
   "attr": {
@@ -11269,21 +10465,6 @@
   "type": "active",
   "zh": "符文喘息"
  },
- "Rupture": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 0,
-   "strength": 100
-  },
-  "color": "r",
-  "support_text": "Supports skills that Hit Enemies. Supported skills Aggravate Bleeding on Hitting Heavily Stunned Enemies.",
-  "tags": [
-   "support",
-   "physical"
-  ],
-  "type": "support",
-  "zh": "殘破"
- },
  "Rusted Spikes": {
   "attr": {
    "dexterity": 0,
@@ -11683,22 +10864,6 @@
   "type": "support",
   "zh": "感電"
  },
- "Shock Conduction": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 100,
-   "strength": 0
-  },
-  "color": "b",
-  "support_text": "Supports any skill that Hits enemies, giving it a chance to also Shock nearby enemies when you Shock an enemy.",
-  "tags": [
-   "support",
-   "area",
-   "lightning"
-  ],
-  "type": "support",
-  "zh": "感電傳導"
- },
  "Shock Conduction II": {
   "attr": {
    "dexterity": 0,
@@ -11729,28 +10894,6 @@
   ],
   "type": "support",
   "zh": "電擊虹吸"
- },
- "Shockburst Rounds": {
-  "attr": {
-   "dexterity": 50,
-   "intelligence": 0,
-   "strength": 50
-  },
-  "color": "w",
-  "support_text": null,
-  "tags": [
-   "strength",
-   "dexterity",
-   "grants_active_skill",
-   "attack",
-   "area",
-   "ammunition",
-   "projectile",
-   "lightning",
-   "payoff"
-  ],
-  "type": "active",
-  "zh": "震爆彈藥"
  },
  "Shockchain Arrow": {
   "attr": {
@@ -11839,6 +10982,23 @@
   ],
   "type": "support",
   "zh": "易怒 II"
+ },
+ "Shroud": {
+  "attr": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "strength": 0
+  },
+  "color": "w",
+  "support_text": null,
+  "tags": [
+   "grants_active_skill",
+   "spell",
+   "buff",
+   "persistent"
+  ],
+  "type": "active",
+  "zh": null
  },
  "Siege Ballista": {
   "attr": {
@@ -12782,20 +11942,6 @@
   "type": "support",
   "zh": "暈眩 II"
  },
- "Stun III": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 0,
-   "strength": 100
-  },
-  "color": "r",
-  "support_text": "Supports any skill that Hits Enemies, causing it to build up Stun significantly more quickly, at the cost of Damage.",
-  "tags": [
-   "support"
-  ],
-  "type": "support",
-  "zh": "暈眩 III"
- },
  "Styrn's Ferocity": {
   "attr": {
    "dexterity": 0,
@@ -12912,21 +12058,6 @@
   ],
   "type": "support",
   "zh": "極速苦痛 II"
- },
- "Swift Affliction III": {
-  "attr": {
-   "dexterity": 100,
-   "intelligence": 0,
-   "strength": 0
-  },
-  "color": "g",
-  "support_text": "Supports any skill that deals damage, causing effects with a duration of one second or less to deal more non-Ailment damage over time.",
-  "tags": [
-   "support",
-   "duration"
-  ],
-  "type": "support",
-  "zh": "極速苦痛 III"
  },
  "Syzygy": {
   "attr": {
@@ -13201,23 +12332,6 @@
   ],
   "type": "active",
   "zh": "藤蔓痛打"
- },
- "Thrill of the Kill": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 100,
-   "strength": 0
-  },
-  "color": "b",
-  "support_text": "Supports Skills you use yourself which Hit enemies. Culling a Shocked enemy with Supported Skills infuses all of your Attacks with Lightning damage for a short time.",
-  "tags": [
-   "support",
-   "attack",
-   "lightning",
-   "duration"
-  ],
-  "type": "support",
-  "zh": "殺戮渴望"
  },
  "Thrill of the Kill II": {
   "attr": {
@@ -13789,34 +12903,6 @@
   "type": "support",
   "zh": "屹立不搖"
  },
- "Upheaval I": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 0,
-   "strength": 100
-  },
-  "color": "r",
-  "support_text": "Supports Skills which create fissures in the ground, causing them to create an additional fissure at the cost of damage and speed.",
-  "tags": [
-   "support"
-  ],
-  "type": "support",
-  "zh": "動亂 I"
- },
- "Upheaval II": {
-  "attr": {
-   "dexterity": 0,
-   "intelligence": 0,
-   "strength": 100
-  },
-  "color": "r",
-  "support_text": "Supports Skills which create fissures in the ground, causing them to create additional fissures at the cost of damage and speed.",
-  "tags": [
-   "support"
-  ],
-  "type": "support",
-  "zh": "動亂 II"
- },
  "Upwelling I": {
   "attr": {
    "dexterity": 0,
@@ -13847,7 +12933,7 @@
    "persistent"
   ],
   "type": "support",
-  "zh": "湧升流 I"
+  "zh": "湧升流 II"
  },
  "Urgent Totems I": {
   "attr": {

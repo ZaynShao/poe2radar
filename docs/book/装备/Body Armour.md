@@ -1,6 +1,6 @@
 # Body Armour(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.3;repoe 0.5.5.10;trade2 546ebdeb83e2
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
 
 ## 底子
 
@@ -11,93 +11,98 @@
 | Ancestral Mail | 先祖鎖甲 | 50 | dexterity 44 intelligence 0 level 50 strength 44 | armour 214-214 evasion 194-194 movement_speed -400 | — | Body Armour#2 |
 | Anchorite Garb | 隱者裝束 | 33 | dexterity 31 intelligence 31 level 33 strength 0 | energy_shield 46-46 evasion 132-132 movement_speed -300 | — | Body Armour#3 |
 | Ancient Mail | 遠古鎖甲 | 70 | dexterity 0 intelligence 67 level 70 strength 67 | armour 273-273 energy_shield 76-76 movement_speed -400 | — | Body Armour#4 |
-| Armoured Vest | 裝甲背心 | 73 | dexterity 121 intelligence 0 level 73 strength 0 | evasion 451-451 movement_speed -300 | (30-40)% increased Elemental Ailment Threshold | Body Armour#5 |
+| Arcane Raiment | 奧術之衣 | 73 | dexterity 0 intelligence 121 level 73 strength 0 | energy_shield 138-138 movement_speed -300 | (20-25)% increased Energy Shield Recharge Rate | Body Armour#1 |
 | Ascetic Garb | 苦行者裝束 | 45 | dexterity 41 intelligence 41 level 45 strength 0 | energy_shield 57-57 evasion 176-176 movement_speed -300 | — | Body Armour#3 |
 | Assassin Garb | 刺客裝束 | 73 | dexterity 67 intelligence 67 level 73 strength 0 | energy_shield 76-76 evasion 248-248 movement_speed -300 | 5% increased Movement Speed | Body Armour#3 |
 | Austere Garb | 樸素裝束 | 80 | dexterity 67 intelligence 67 level 80 strength 0 | energy_shield 76-76 evasion 248-248 movement_speed -300 | (10-15)% reduced Elemental Ailment Duration on you | Body Armour#3 |
 | Avian Robe | 飛羽長袍 | 45 | dexterity 0 intelligence 72 level 45 strength 0 | energy_shield 103-103 movement_speed -300 | — | Body Armour#1 |
-| Barbarian Plate | 野蠻人鎧甲 | 45 | dexterity 0 intelligence 0 level 45 strength 72 | armour 355-355 movement_speed -500 | — | Body Armour#6 |
+| Barbarian Plate | 野蠻人鎧甲 | 45 | dexterity 0 intelligence 0 level 45 strength 72 | armour 355-355 movement_speed -500 | — | Body Armour#5 |
 | Bearskin Mantle | 熊皮披肩 | 48 | dexterity 0 intelligence 43 level 48 strength 43 | armour 207-207 energy_shield 60-60 movement_speed -400 | — | Body Armour#4 |
 | Bone Raiment | 骸骨之衣 | 16 | dexterity 0 intelligence 28 level 16 strength 0 | energy_shield 54-54 movement_speed -300 | — | Body Armour#1 |
 | Ceremonial Robe | 儀式長袍 | 62 | dexterity 0 intelligence 98 level 62 strength 0 | energy_shield 132-132 movement_speed -300 | — | Body Armour#1 |
 | Chain Mail | 鎖鍊鎖甲 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | armour 25-25 evasion 16-16 movement_speed -400 | — | Body Armour#2 |
 | Chain Vestments | 鎖鏈法衣 | 51 | dexterity 0 intelligence 45 level 51 strength 45 | armour 218-218 energy_shield 63-63 movement_speed -400 | — | Body Armour#4 |
-| Champion Cuirass | 冠軍胸甲 | 58 | dexterity 0 intelligence 0 level 58 strength 92 | armour 446-446 movement_speed -500 | — | Body Armour#6 |
-| Chieftain Cuirass | 酋長胸甲 | 50 | dexterity 0 intelligence 0 level 50 strength 80 | armour 390-390 movement_speed -500 | — | Body Armour#6 |
+| Champion Cuirass | 冠軍胸甲 | 58 | dexterity 0 intelligence 0 level 58 strength 92 | armour 446-446 movement_speed -500 | — | Body Armour#5 |
+| Chieftain Cuirass | 酋長胸甲 | 50 | dexterity 0 intelligence 0 level 50 strength 80 | armour 390-390 movement_speed -500 | — | Body Armour#5 |
+| Clandestine Jacket | — | 52 | dexterity 46 intelligence 46 level 52 strength 0 | energy_shield 63-63 evasion 201-201 movement_speed -300 | — | Body Armour#3 |
 | Cleric Vestments | 教士法衣 | 45 | dexterity 0 intelligence 41 level 45 strength 41 | armour 195-195 energy_shield 57-57 movement_speed -400 | — | Body Armour#4 |
 | Cloaked Mail | 斗篷鎖甲 | 26 | dexterity 25 intelligence 0 level 26 strength 25 | armour 121-121 evasion 107-107 movement_speed -400 | — | Body Armour#2 |
+| Colosseum Plate | — | 52 | dexterity 0 intelligence 0 level 52 strength 83 | armour 404-404 movement_speed -500 | — | Body Armour#5 |
 | Conjurer Mantle | 巫術師披肩 | 70 | dexterity 0 intelligence 67 level 70 strength 67 | armour 273-273 energy_shield 76-76 movement_speed -400 | +(20-30) to Spirit | Body Armour#4 |
-| Conqueror Plate | 征服者鎧甲 | 68 | dexterity 0 intelligence 0 level 68 strength 121 | armour 496-496 movement_speed -500 | (30-40)% increased Stun Threshold | Body Armour#6 |
-| Corsair Coat | 海盜外套 | 80 | dexterity 121 intelligence 0 level 80 strength 0 | evasion 451-451 movement_speed -300 | 5% increased Movement Speed | Body Armour#5 |
-| Corsair Vest | 海盜背心 | 45 | dexterity 72 intelligence 0 level 45 strength 0 | evasion 320-320 movement_speed -300 | — | Body Armour#5 |
+| Conqueror Plate | 征服者鎧甲 | 68 | dexterity 0 intelligence 0 level 68 strength 121 | armour 496-496 movement_speed -500 | (30-40)% increased Stun Threshold | Body Armour#5 |
+| Corsair Coat | 海盜外套 | 80 | dexterity 121 intelligence 0 level 80 strength 0 | evasion 451-451 movement_speed -300 | 5% increased Movement Speed | Body Armour#6 |
+| Corsair Vest | 海盜背心 | 45 | dexterity 72 intelligence 0 level 45 strength 0 | evasion 320-320 movement_speed -300 | — | Body Armour#6 |
 | Corvus Mantle | 烏鴉披肩 | 68 | dexterity 0 intelligence 67 level 68 strength 67 | armour 273-273 energy_shield 76-76 movement_speed -400 | +(20-30) to Spirit | Body Armour#4 |
 | Cursespeaker's Robe | 詛咒語者長袍 | 48 | dexterity 0 intelligence 77 level 48 strength 0 | energy_shield 109-109 movement_speed -300 | — | Body Armour#1 |
 | Dastard Armour | 惡徒護甲 | 65 | dexterity 67 intelligence 0 level 65 strength 67 | armour 303-303 evasion 276-276 movement_speed -400 | +(60-80) to maximum Life | Body Armour#2 |
 | Death Mail | 死亡鎖甲 | 75 | dexterity 67 intelligence 0 level 75 strength 67 | armour 313-313 evasion 285-285 movement_speed -400 | — | Body Armour#2 |
 | Death Mantle | 死亡披肩 | 75 | dexterity 0 intelligence 67 level 75 strength 67 | armour 273-273 energy_shield 76-76 movement_speed -400 | +1% to all Maximum Elemental Resistances | Body Armour#4 |
-| Elegant Plate | 優雅鎧甲 | 54 | dexterity 0 intelligence 0 level 54 strength 86 | armour 418-418 movement_speed -500 | — | Body Armour#6 |
+| Elegant Plate | 優雅鎧甲 | 54 | dexterity 0 intelligence 0 level 54 strength 86 | armour 418-418 movement_speed -500 | — | Body Armour#5 |
 | Elementalist Robe | 元素使長袍 | 45 | dexterity 0 intelligence 72 level 45 strength 0 | energy_shield 103-103 movement_speed -300 | — | Body Armour#1 |
-| Enlightened Robe | 啟蒙長袍 | 68 | dexterity 0 intelligence 121 level 68 strength 0 | energy_shield 138-138 movement_speed -300 | (40-50)% increased Mana Regeneration Rate | Body Armour#1 |
 | Evangelist Garb | 傳道者裝束 | 51 | dexterity 45 intelligence 45 level 51 strength 0 | energy_shield 63-63 evasion 197-197 movement_speed -300 | — | Body Armour#3 |
 | Explorer Armour | 探索者護甲 | 33 | dexterity 31 intelligence 0 level 33 strength 31 | armour 149-149 evasion 132-132 movement_speed -400 | — | Body Armour#2 |
-| Exquisite Vest | 精美背心 | 65 | dexterity 121 intelligence 0 level 65 strength 0 | evasion 451-451 movement_speed -300 | — | Body Armour#5 |
+| Exquisite Vest | 精美背心 | 65 | dexterity 121 intelligence 0 level 65 strength 0 | evasion 451-451 movement_speed -300 | — | Body Armour#6 |
 | Falconer's Jacket | 訓鷹者外衣 | 75 | dexterity 67 intelligence 67 level 75 strength 0 | energy_shield 76-76 evasion 248-248 movement_speed -300 | 5% increased Movement Speed | Body Armour#3 |
 | Feathered Raiment | 羽絨之衣 | 80 | dexterity 0 intelligence 121 level 80 strength 0 | energy_shield 153-153 movement_speed -300 | (5-10)% of Damage is taken from Mana before Life | Body Armour#1 |
 | Feathered Robe | 羽毛長袍 | 5 | dexterity 0 intelligence 11 level 5 strength 0 | energy_shield 35-35 movement_speed -300 | — | Body Armour#1 |
 | Flowing Raiment | 奔流之衣 | 70 | dexterity 0 intelligence 121 level 70 strength 0 | energy_shield 153-153 movement_speed -300 | (40-50)% increased Mana Regeneration Rate | Body Armour#1 |
-| Full Plate | 連身鎧甲 | 33 | dexterity 0 intelligence 0 level 33 strength 54 | armour 270-270 movement_speed -500 | — | Body Armour#6 |
-| Fur Plate | 毛皮鎧甲 | 4 | dexterity 0 intelligence 0 level 4 strength 10 | armour 66-66 movement_speed -500 | — | Body Armour#6 |
+| Full Plate | 連身鎧甲 | 33 | dexterity 0 intelligence 0 level 33 strength 54 | armour 270-270 movement_speed -500 | — | Body Armour#5 |
+| Fur Plate | 毛皮鎧甲 | 4 | dexterity 0 intelligence 0 level 4 strength 10 | armour 66-66 movement_speed -500 | — | Body Armour#5 |
 | Garment | 服裝 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | — | — | Body Armour#7 |
 | Gilded Vestments | 鍍金法衣 | 52 | dexterity 0 intelligence 46 level 52 strength 46 | armour 222-222 energy_shield 63-63 movement_speed -400 | — | Body Armour#4 |
+| Gladiator Armour | — | 58 | dexterity 51 intelligence 0 level 58 strength 51 | armour 245-245 evasion 223-223 movement_speed -400 | — | Body Armour#2 |
+| Glorious Plate | — | 65 | dexterity 0 intelligence 0 level 65 strength 121 | armour 496-496 movement_speed -500 | — | Body Armour#5 |
 | Golden Mail | 耀金鎖甲 | 62 | dexterity 54 intelligence 0 level 62 strength 54 | armour 261-261 evasion 237-237 movement_speed -400 | — | Body Armour#2 |
 | Grand Regalia | 宏偉華服 | 65 | dexterity 41 intelligence 41 level 65 strength 41 | armour 182-182 energy_shield 50-50 evasion 165-165 movement_speed -400 | — | Body Armour#7 |
 | Grasping Mail | 貪婪鎧甲 | 65 | dexterity 41 intelligence 41 level 65 strength 41 | armour 182-182 energy_shield 50-50 evasion 165-165 movement_speed -400 | Can roll Ring Modifiers<br>Catalysts can be applied to this item | Body Armour#7 |
+| Hardleather Coat | — | 56 | dexterity 89 intelligence 0 level 56 strength 0 | evasion 392-392 movement_speed -300 | — | Body Armour#6 |
 | Hatungo Garb | 靈語者裝束 | 59 | dexterity 52 intelligence 52 level 59 strength 0 | energy_shield 70-70 evasion 226-226 movement_speed -300 | — | Body Armour#3 |
 | Havoc Raiment | 禍害之衣 | 65 | dexterity 0 intelligence 121 level 65 strength 0 | energy_shield 138-138 movement_speed -300 | — | Body Armour#1 |
 | Hawker's Jacket | 飼鷹者外衣 | 62 | dexterity 54 intelligence 54 level 62 strength 0 | energy_shield 73-73 evasion 237-237 movement_speed -300 | — | Body Armour#3 |
 | Heartcarver Mantle | 雕心者披肩 | 62 | dexterity 0 intelligence 54 level 62 strength 54 | armour 261-261 energy_shield 73-73 movement_speed -400 | — | Body Armour#4 |
-| Heavy Plate | 重型鎧甲 | 59 | dexterity 0 intelligence 0 level 59 strength 94 | armour 453-453 movement_speed -500 | — | Body Armour#6 |
+| Heavy Plate | 重型鎧甲 | 59 | dexterity 0 intelligence 0 level 59 strength 94 | armour 453-453 movement_speed -500 | — | Body Armour#5 |
 | Hermit Garb | 隱士裝束 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | energy_shield 16-16 evasion 16-16 movement_speed -300 | — | Body Armour#3 |
 | Heroic Armour | 英雄護甲 | 65 | dexterity 67 intelligence 0 level 65 strength 67 | armour 273-273 evasion 248-248 movement_speed -400 | +(60-80) to maximum Life | Body Armour#2 |
 | Hexer's Robe | 咒術師長袍 | 11 | dexterity 0 intelligence 21 level 11 strength 0 | energy_shield 45-45 movement_speed -300 | — | Body Armour#1 |
-| Hunting Coat | 狩獵外套 | 48 | dexterity 77 intelligence 0 level 48 strength 0 | evasion 339-339 movement_speed -300 | — | Body Armour#5 |
-| Iron Cuirass | 鍛鐵胸甲 | 11 | dexterity 0 intelligence 0 level 11 strength 21 | armour 115-115 movement_speed -500 | — | Body Armour#6 |
+| Hunting Coat | 狩獵外套 | 48 | dexterity 77 intelligence 0 level 48 strength 0 | evasion 339-339 movement_speed -300 | — | Body Armour#6 |
+| Imperial Robe | — | 52 | dexterity 0 intelligence 83 level 52 strength 0 | energy_shield 115-115 movement_speed -300 | — | Body Armour#1 |
+| Iron Cuirass | 鍛鐵胸甲 | 11 | dexterity 0 intelligence 0 level 11 strength 21 | armour 115-115 movement_speed -500 | — | Body Armour#5 |
 | Ironclad Vestments | 鐵甲法衣 | 33 | dexterity 0 intelligence 31 level 33 strength 31 | armour 149-149 energy_shield 46-46 movement_speed -400 | — | Body Armour#4 |
 | Itinerant Jacket | 遊歷者外衣 | 54 | dexterity 48 intelligence 48 level 54 strength 0 | energy_shield 65-65 evasion 208-208 movement_speed -300 | — | Body Armour#3 |
-| Juggernaut Plate | 勇士鎧甲 | 45 | dexterity 0 intelligence 0 level 45 strength 72 | armour 355-355 movement_speed -500 | — | Body Armour#6 |
+| Juggernaut Plate | 勇士鎧甲 | 45 | dexterity 0 intelligence 0 level 45 strength 72 | armour 355-355 movement_speed -500 | — | Body Armour#5 |
 | Keth Raiment | 凱斯之衣 | 28 | dexterity 0 intelligence 47 level 28 strength 0 | energy_shield 74-74 movement_speed -300 | — | Body Armour#1 |
 | Knight Armour | 騎士護甲 | 45 | dexterity 41 intelligence 0 level 45 strength 41 | armour 195-195 evasion 176-176 movement_speed -400 | — | Body Armour#2 |
 | Lamellar Mail | 分層鎖甲 | 52 | dexterity 46 intelligence 0 level 52 strength 46 | armour 222-222 evasion 201-201 movement_speed -400 | — | Body Armour#2 |
-| Layered Vest | 分層背心 | 54 | dexterity 86 intelligence 0 level 54 strength 0 | evasion 379-379 movement_speed -300 | — | Body Armour#5 |
-| Leather Vest | 皮革背心 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | evasion 30-30 movement_speed -300 | — | Body Armour#5 |
-| Lizardscale Coat | 蜥蜴鱗外套 | 62 | dexterity 98 intelligence 0 level 62 strength 0 | evasion 432-432 movement_speed -300 | — | Body Armour#5 |
+| Layered Vest | 分層背心 | 54 | dexterity 86 intelligence 0 level 54 strength 0 | evasion 379-379 movement_speed -300 | — | Body Armour#6 |
+| Leather Vest | 皮革背心 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | evasion 30-30 movement_speed -300 | — | Body Armour#6 |
+| Lizardscale Coat | 蜥蜴鱗外套 | 62 | dexterity 98 intelligence 0 level 62 strength 0 | evasion 432-432 movement_speed -300 | — | Body Armour#6 |
 | Luxurious Robe | 奢華長袍 | 51 | dexterity 0 intelligence 82 level 51 strength 0 | energy_shield 114-114 movement_speed -300 | — | Body Armour#1 |
 | Mail Vestments | 鎖甲法衣 | 16 | dexterity 0 intelligence 17 level 16 strength 17 | armour 83-83 energy_shield 30-30 movement_speed -400 | — | Body Armour#4 |
 | Mantled Mail | 披風鎖甲 | 54 | dexterity 48 intelligence 0 level 54 strength 48 | armour 230-230 evasion 208-208 movement_speed -400 | — | Body Armour#2 |
 | Marabout Garb | 修士裝束 | 16 | dexterity 17 intelligence 17 level 16 strength 0 | energy_shield 30-30 evasion 71-71 movement_speed -300 | — | Body Armour#3 |
-| Maraketh Cuirass | 馬拉克斯胸甲 | 20 | dexterity 0 intelligence 0 level 20 strength 34 | armour 178-178 movement_speed -500 | — | Body Armour#6 |
+| Maraketh Cuirass | 馬拉克斯胸甲 | 20 | dexterity 0 intelligence 0 level 20 strength 34 | armour 178-178 movement_speed -500 | — | Body Armour#5 |
+| Monastic Garb | — | 56 | dexterity 50 intelligence 50 level 56 strength 0 | energy_shield 67-67 evasion 216-216 movement_speed -300 | — | Body Armour#3 |
 | Mystic Raiment | 神秘之衣 | 49 | dexterity 0 intelligence 78 level 49 strength 0 | energy_shield 110-110 movement_speed -300 | — | Body Armour#1 |
 | Occultist Mantle | 秘術披肩 | 54 | dexterity 0 intelligence 48 level 54 strength 48 | armour 230-230 energy_shield 65-65 movement_speed -400 | — | Body Armour#4 |
 | Oiled Jacket | 上油外衣 | 48 | dexterity 43 intelligence 43 level 48 strength 0 | energy_shield 60-60 evasion 187-187 movement_speed -300 | — | Body Armour#3 |
-| Ornate Plate | 華麗鎧甲 | 70 | dexterity 0 intelligence 0 level 70 strength 121 | armour 496-496 movement_speed -500 | Regenerate (1.5-2.5)% of maximum Life per second | Body Armour#6 |
+| Ornate Plate | 華麗鎧甲 | 70 | dexterity 0 intelligence 0 level 70 strength 121 | armour 496-496 movement_speed -500 | Regenerate (1.5-2.5)% of maximum Life per second | Body Armour#5 |
 | Ornate Ringmail | 華貴環甲 | 43 | dexterity 0 intelligence 45 level 43 strength 45 | armour 749-749 energy_shield 220-220 movement_speed -400 | — | Body Armour#4 |
-| Patchwork Vest | 拼湊背心 | 45 | dexterity 72 intelligence 0 level 45 strength 0 | evasion 320-320 movement_speed -300 | — | Body Armour#5 |
-| Pathfinder Coat | 追獵者外套 | 11 | dexterity 21 intelligence 0 level 11 strength 0 | evasion 96-96 movement_speed -300 | — | Body Armour#5 |
+| Patchwork Vest | 拼湊背心 | 45 | dexterity 72 intelligence 0 level 45 strength 0 | evasion 320-320 movement_speed -300 | — | Body Armour#6 |
+| Pathfinder Coat | 追獵者外套 | 11 | dexterity 21 intelligence 0 level 11 strength 0 | evasion 96-96 movement_speed -300 | — | Body Armour#6 |
 | Pelt Mantle | 堅皮披肩 | 10 | dexterity 0 intelligence 12 level 10 strength 12 | armour 59-59 energy_shield 24-24 movement_speed -400 | — | Body Armour#4 |
 | Pilgrim Vestments | 朝聖者法衣 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | armour 25-25 energy_shield 16-16 movement_speed -400 | — | Body Armour#4 |
-| Plated Raiment | 鎧甲之衣 | 58 | dexterity 0 intelligence 92 level 58 strength 0 | energy_shield 126-126 movement_speed -300 | — | Body Armour#1 |
 | Plated Vestments | 鎧甲法衣 | 59 | dexterity 0 intelligence 52 level 59 strength 52 | armour 249-249 energy_shield 70-70 movement_speed -400 | — | Body Armour#4 |
 | Primal Markings | 野性標記 | 70 | dexterity 67 intelligence 67 level 70 strength 0 | energy_shield 82-82 evasion 268-268 movement_speed -300 | — | Body Armour#3 |
-| Quilted Vest | 襯墊背心 | 4 | dexterity 10 intelligence 0 level 4 strength 0 | evasion 49-49 movement_speed -300 | — | Body Armour#5 |
-| Raider Plate | 俠客鎧甲 | 16 | dexterity 0 intelligence 0 level 16 strength 28 | armour 150-150 movement_speed -500 | — | Body Armour#6 |
+| Quilted Vest | 襯墊背心 | 4 | dexterity 10 intelligence 0 level 4 strength 0 | evasion 49-49 movement_speed -300 | — | Body Armour#6 |
+| Raider Plate | 俠客鎧甲 | 16 | dexterity 0 intelligence 0 level 16 strength 28 | armour 150-150 movement_speed -500 | — | Body Armour#5 |
 | Rambler Jacket | 漫步者外衣 | 70 | dexterity 67 intelligence 67 level 70 strength 0 | energy_shield 76-76 evasion 248-248 movement_speed -300 | +(7-13)% to Chaos Resistance | Body Armour#3 |
 | Revered Vestments | 尊敬法衣 | 65 | dexterity 0 intelligence 67 level 65 strength 67 | armour 273-273 energy_shield 76-76 movement_speed -400 | +1% to all Maximum Elemental Resistances | Body Armour#4 |
-| Rhoahide Coat | 恐喙鳥皮外套 | 22 | dexterity 37 intelligence 0 level 22 strength 0 | evasion 168-168 movement_speed -300 | — | Body Armour#5 |
-| Riding Coat | 騎乘外套 | 51 | dexterity 82 intelligence 0 level 51 strength 0 | evasion 359-359 movement_speed -300 | — | Body Armour#5 |
+| Rhoahide Coat | 恐喙鳥皮外套 | 22 | dexterity 37 intelligence 0 level 22 strength 0 | evasion 168-168 movement_speed -300 | — | Body Armour#6 |
+| Riding Coat | 騎乘外套 | 51 | dexterity 82 intelligence 0 level 51 strength 0 | evasion 359-359 movement_speed -300 | — | Body Armour#6 |
 | Ring Mail | 鐵環鎖甲 | 45 | dexterity 41 intelligence 0 level 45 strength 41 | armour 195-195 evasion 176-176 movement_speed -400 | — | Body Armour#2 |
 | River Raiment | 河流之衣 | 54 | dexterity 0 intelligence 86 level 54 strength 0 | energy_shield 119-119 movement_speed -300 | — | Body Armour#1 |
 | Rogue Armour | 盜賊護甲 | 11 | dexterity 13 intelligence 0 level 11 strength 13 | armour 63-63 evasion 53-53 movement_speed -400 | — | Body Armour#2 |
-| Rugged Cuirass | 堅實胸甲 | 48 | dexterity 0 intelligence 0 level 48 strength 77 | armour 376-376 movement_speed -500 | — | Body Armour#6 |
+| Rugged Cuirass | 堅實胸甲 | 48 | dexterity 0 intelligence 0 level 48 strength 77 | armour 376-376 movement_speed -500 | — | Body Armour#5 |
 | Runefather's Grasping Mail | 符文之父的貪婪鎧甲 | 65 | dexterity 57 intelligence 57 level 65 strength 57 | — | Can roll Ring Modifiers<br>Catalysts can be applied to this item | Body Armour#7 |
 | Runeforged Adherent's Raiment | 符鍛信徒之衣 | 59 | dexterity 0 intelligence 94 level 59 strength 0 | energy_shield 107-107 movement_speed -300 | — | Body Armour#1 |
 | Runeforged Altar Robe | 符鍛祭壇長袍 | 40 | dexterity 0 intelligence 65 level 40 strength 0 | energy_shield 95-95 movement_speed -300 | — | Body Armour#1 |
@@ -108,103 +113,102 @@
 | Runeforged Bone Raiment | 符鍛骸骨之衣 | 16 | dexterity 0 intelligence 28 level 16 strength 0 | energy_shield 54-54 movement_speed -300 | — | Body Armour#1 |
 | Runeforged Ceremonial Robe | 符鍛儀式長袍 | 62 | dexterity 0 intelligence 98 level 62 strength 0 | energy_shield 117-117 movement_speed -300 | — | Body Armour#1 |
 | Runeforged Chain Mail | 符鍛鎖鍊鎖甲 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | armour 25-25 evasion 16-16 movement_speed -400 | — | Body Armour#2 |
-| Runeforged Champion Cuirass | 符鍛冠軍胸甲 | 58 | dexterity 0 intelligence 0 level 58 strength 92 | movement_speed -500 | +(750-1000) to maximum Runic Ward | Body Armour#6 |
-| Runeforged Chieftain Cuirass | 符鍛酋長胸甲 | 50 | dexterity 0 intelligence 0 level 50 strength 80 | armour 390-390 movement_speed -500 | — | Body Armour#6 |
+| Runeforged Champion Cuirass | 符鍛冠軍胸甲 | 58 | dexterity 0 intelligence 0 level 58 strength 92 | movement_speed -500 | +(750-1000) to maximum Runic Ward | Body Armour#5 |
+| Runeforged Chieftain Cuirass | 符鍛酋長胸甲 | 50 | dexterity 0 intelligence 0 level 50 strength 80 | armour 390-390 movement_speed -500 | — | Body Armour#5 |
 | Runeforged Cleric Vestments | 符鍛教士法衣 | 45 | dexterity 0 intelligence 41 level 45 strength 41 | armour 195-195 energy_shield 57-57 movement_speed -400 | — | Body Armour#4 |
 | Runeforged Cloaked Mail | 符鍛斗篷鎖甲 | 26 | dexterity 25 intelligence 0 level 26 strength 25 | armour 121-121 evasion 107-107 movement_speed -400 | — | Body Armour#2 |
 | Runeforged Conjurer Mantle | 符鍛巫術師披肩 | 70 | dexterity 0 intelligence 67 level 70 strength 67 | armour 245-245 energy_shield 68-68 movement_speed -400 | +(20-30) to Spirit | Body Armour#4 |
-| Runeforged Conqueror Plate | 符鍛征服者鎧甲 | 68 | dexterity 0 intelligence 0 level 68 strength 121 | armour 595-595 movement_speed -500 | (30-40)% increased Stun Threshold | Body Armour#6 |
-| Runeforged Corsair Coat | 符鍛海盜外套 | 80 | dexterity 121 intelligence 0 level 80 strength 0 | evasion 406-406 movement_speed -300 | 5% increased Movement Speed | Body Armour#5 |
-| Runeforged Corsair Vest | 符鍛海盜背心 | 45 | dexterity 72 intelligence 0 level 45 strength 0 | evasion 320-320 movement_speed -300 | — | Body Armour#5 |
+| Runeforged Conqueror Plate | 符鍛征服者鎧甲 | 68 | dexterity 0 intelligence 0 level 68 strength 121 | armour 595-595 movement_speed -500 | (30-40)% increased Stun Threshold | Body Armour#5 |
+| Runeforged Corsair Coat | 符鍛海盜外套 | 80 | dexterity 121 intelligence 0 level 80 strength 0 | evasion 406-406 movement_speed -300 | 5% increased Movement Speed | Body Armour#6 |
+| Runeforged Corsair Vest | 符鍛海盜背心 | 45 | dexterity 72 intelligence 0 level 45 strength 0 | evasion 320-320 movement_speed -300 | — | Body Armour#6 |
 | Runeforged Dastard Armour | 符鍛惡徒護甲 | 65 | dexterity 67 intelligence 0 level 65 strength 67 | armour 180-180 evasion 164-164 movement_speed -400 | +(60-80) to maximum Life | Body Armour#2 |
 | Runeforged Death Mail | 符鍛死亡鎖甲 | 75 | dexterity 67 intelligence 0 level 75 strength 67 | armour 120-120 evasion 109-109 movement_speed -400 | — | Body Armour#2 |
 | Runeforged Death Mantle | 符鍛死亡披肩 | 75 | dexterity 0 intelligence 67 level 75 strength 67 | armour 191-191 energy_shield 53-53 movement_speed -400 | +1% to all Maximum Elemental Resistances | Body Armour#4 |
-| Runeforged Elegant Plate | 符鍛優雅鎧甲 | 54 | dexterity 0 intelligence 0 level 54 strength 86 | armour 401-401 movement_speed -500 | — | Body Armour#6 |
+| Runeforged Elegant Plate | 符鍛優雅鎧甲 | 54 | dexterity 0 intelligence 0 level 54 strength 86 | armour 401-401 movement_speed -500 | — | Body Armour#5 |
 | Runeforged Elementalist Robe | 符鍛元素使長袍 | 45 | dexterity 0 intelligence 72 level 45 strength 0 | energy_shield 103-103 movement_speed -300 | — | Body Armour#1 |
 | Runeforged Explorer Armour | 符鍛探索者護甲 | 33 | dexterity 31 intelligence 0 level 33 strength 31 | armour 149-149 evasion 132-132 movement_speed -400 | — | Body Armour#2 |
 | Runeforged Falconer's Jacket | 符鍛訓鷹者外衣 | 75 | dexterity 67 intelligence 67 level 75 strength 0 | energy_shield 57-57 evasion 186-186 movement_speed -300 | 5% increased Movement Speed | Body Armour#3 |
 | Runeforged Feathered Raiment | 符鍛羽絨之衣 | 80 | dexterity 0 intelligence 121 level 80 strength 0 | energy_shield 132-132 movement_speed -300 | (5-10)% of Damage is taken from Mana before Life | Body Armour#1 |
 | Runeforged Feathered Robe | 符鍛羽毛長袍 | 5 | dexterity 0 intelligence 11 level 5 strength 0 | energy_shield 35-35 movement_speed -300 | — | Body Armour#1 |
 | Runeforged Flowing Raiment | 符鍛奔流之衣 | 70 | dexterity 0 intelligence 121 level 70 strength 0 | energy_shield 91-91 movement_speed -300 | (30-40)% increased Runic Ward Regeneration Rate | Body Armour#1 |
-| Runeforged Full Plate | 符鍛連身鎧甲 | 33 | dexterity 0 intelligence 0 level 33 strength 54 | armour 270-270 movement_speed -500 | — | Body Armour#6 |
-| Runeforged Fur Plate | 符鍛毛皮鎧甲 | 4 | dexterity 0 intelligence 0 level 4 strength 10 | armour 66-66 movement_speed -500 | — | Body Armour#6 |
+| Runeforged Full Plate | 符鍛連身鎧甲 | 33 | dexterity 0 intelligence 0 level 33 strength 54 | armour 270-270 movement_speed -500 | — | Body Armour#5 |
+| Runeforged Fur Plate | 符鍛毛皮鎧甲 | 4 | dexterity 0 intelligence 0 level 4 strength 10 | armour 66-66 movement_speed -500 | — | Body Armour#5 |
 | Runeforged Garment | 符鍛服裝 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | — | — | Body Armour#7 |
 | Runeforged Golden Mail | 符鍛耀金鎖甲 | 62 | dexterity 54 intelligence 0 level 62 strength 54 | armour 235-235 evasion 214-214 movement_speed -400 | — | Body Armour#2 |
 | Runeforged Grasping Mail | 符鍛貪婪鎧甲 | 65 | dexterity 61 intelligence 0 level 65 strength 61 | armour 232-232 evasion 211-211 movement_speed -400 | Can roll Ring Modifiers<br>Catalysts can be applied to this item | Body Armour#7 |
 | Runeforged Hatungo Garb | 符鍛靈語者裝束 | 59 | dexterity 52 intelligence 52 level 59 strength 0 | energy_shield 56-56 evasion 181-181 movement_speed -300 | — | Body Armour#3 |
 | Runeforged Hawker's Jacket | 符鍛飼鷹者外衣 | 62 | dexterity 54 intelligence 54 level 62 strength 0 | energy_shield 64-64 evasion 209-209 movement_speed -300 | — | Body Armour#3 |
 | Runeforged Heartcarver Mantle | 符鍛雕心者披肩 | 62 | dexterity 0 intelligence 54 level 62 strength 54 | armour 230-230 energy_shield 64-64 movement_speed -400 | — | Body Armour#4 |
-| Runeforged Heavy Plate | 符鍛重型鎧甲 | 59 | dexterity 0 intelligence 0 level 59 strength 94 | armour 363-363 movement_speed -500 | — | Body Armour#6 |
+| Runeforged Heavy Plate | 符鍛重型鎧甲 | 59 | dexterity 0 intelligence 0 level 59 strength 94 | armour 363-363 movement_speed -500 | — | Body Armour#5 |
 | Runeforged Hermit Garb | 符鍛隱士裝束 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | energy_shield 16-16 evasion 16-16 movement_speed -300 | — | Body Armour#3 |
 | Runeforged Hexer's Robe | 符鍛咒術師長袍 | 11 | dexterity 0 intelligence 21 level 11 strength 0 | energy_shield 45-45 movement_speed -300 | — | Body Armour#1 |
-| Runeforged Iron Cuirass | 符鍛鍛鐵胸甲 | 11 | dexterity 0 intelligence 0 level 11 strength 21 | armour 115-115 movement_speed -500 | — | Body Armour#6 |
+| Runeforged Iron Cuirass | 符鍛鍛鐵胸甲 | 11 | dexterity 0 intelligence 0 level 11 strength 21 | armour 115-115 movement_speed -500 | — | Body Armour#5 |
 | Runeforged Ironclad Vestments | 符鍛鐵甲法衣 | 33 | dexterity 0 intelligence 31 level 33 strength 31 | armour 149-149 energy_shield 46-46 movement_speed -400 | — | Body Armour#4 |
 | Runeforged Itinerant Jacket | 符鍛遊歷者外衣 | 54 | dexterity 48 intelligence 48 level 54 strength 0 | energy_shield 60-60 evasion 192-192 movement_speed -300 | — | Body Armour#3 |
-| Runeforged Juggernaut Plate | 符鍛勇士鎧甲 | 45 | dexterity 0 intelligence 0 level 45 strength 72 | armour 355-355 movement_speed -500 | — | Body Armour#6 |
+| Runeforged Juggernaut Plate | 符鍛勇士鎧甲 | 45 | dexterity 0 intelligence 0 level 45 strength 72 | armour 355-355 movement_speed -500 | — | Body Armour#5 |
 | Runeforged Keth Raiment | 符鍛凱斯之衣 | 28 | dexterity 0 intelligence 47 level 28 strength 0 | energy_shield 74-74 movement_speed -300 | — | Body Armour#1 |
 | Runeforged Knight Armour | 符鍛騎士護甲 | 45 | dexterity 41 intelligence 0 level 45 strength 41 | armour 195-195 evasion 176-176 movement_speed -400 | — | Body Armour#2 |
-| Runeforged Layered Vest | 符鍛分層背心 | 54 | dexterity 86 intelligence 0 level 54 strength 0 | evasion 364-364 movement_speed -300 | — | Body Armour#5 |
-| Runeforged Leather Vest | 符鍛皮革背心 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | evasion 30-30 movement_speed -300 | — | Body Armour#5 |
-| Runeforged Lizardscale Coat | 符鍛蜥蜴鱗外套 | 62 | dexterity 98 intelligence 0 level 62 strength 0 | evasion 345-345 movement_speed -300 | — | Body Armour#5 |
+| Runeforged Layered Vest | 符鍛分層背心 | 54 | dexterity 86 intelligence 0 level 54 strength 0 | evasion 364-364 movement_speed -300 | — | Body Armour#6 |
+| Runeforged Leather Vest | 符鍛皮革背心 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | evasion 30-30 movement_speed -300 | — | Body Armour#6 |
+| Runeforged Lizardscale Coat | 符鍛蜥蜴鱗外套 | 62 | dexterity 98 intelligence 0 level 62 strength 0 | evasion 345-345 movement_speed -300 | — | Body Armour#6 |
 | Runeforged Mail Vestments | 符鍛鎖甲法衣 | 16 | dexterity 0 intelligence 17 level 16 strength 17 | armour 83-83 energy_shield 30-30 movement_speed -400 | — | Body Armour#4 |
 | Runeforged Mantled Mail | 符鍛披風鎖甲 | 54 | dexterity 48 intelligence 0 level 54 strength 48 | armour 221-221 evasion 200-200 movement_speed -400 | — | Body Armour#2 |
 | Runeforged Marabout Garb | 符鍛修士裝束 | 16 | dexterity 17 intelligence 17 level 16 strength 0 | energy_shield 30-30 evasion 71-71 movement_speed -300 | — | Body Armour#3 |
-| Runeforged Maraketh Cuirass | 符鍛馬拉克斯胸甲 | 20 | dexterity 0 intelligence 0 level 20 strength 34 | armour 178-178 movement_speed -500 | — | Body Armour#6 |
+| Runeforged Maraketh Cuirass | 符鍛馬拉克斯胸甲 | 20 | dexterity 0 intelligence 0 level 20 strength 34 | armour 178-178 movement_speed -500 | — | Body Armour#5 |
 | Runeforged Mystic Raiment | 符鍛神秘之衣 | 49 | dexterity 0 intelligence 78 level 49 strength 0 | energy_shield 110-110 movement_speed -300 | — | Body Armour#1 |
 | Runeforged Occultist Mantle | 符鍛秘術披肩 | 54 | dexterity 0 intelligence 48 level 54 strength 48 | armour 193-193 energy_shield 55-55 movement_speed -400 | — | Body Armour#4 |
-| Runeforged Ornate Plate | 符鍛華麗鎧甲 | 70 | dexterity 0 intelligence 0 level 70 strength 121 | armour 327-327 movement_speed -500 | Regenerate (1.5-2.5)% of maximum Life per second | Body Armour#6 |
-| Runeforged Pathfinder Coat | 符鍛追獵者外套 | 11 | dexterity 21 intelligence 0 level 11 strength 0 | evasion 96-96 movement_speed -300 | — | Body Armour#5 |
+| Runeforged Ornate Plate | 符鍛華麗鎧甲 | 70 | dexterity 0 intelligence 0 level 70 strength 121 | armour 327-327 movement_speed -500 | Regenerate (1.5-2.5)% of maximum Life per second | Body Armour#5 |
+| Runeforged Pathfinder Coat | 符鍛追獵者外套 | 11 | dexterity 21 intelligence 0 level 11 strength 0 | evasion 96-96 movement_speed -300 | — | Body Armour#6 |
 | Runeforged Pelt Mantle | 符鍛堅皮披肩 | 10 | dexterity 0 intelligence 12 level 10 strength 12 | armour 59-59 energy_shield 24-24 movement_speed -400 | — | Body Armour#4 |
 | Runeforged Pilgrim Vestments | 符鍛朝聖者法衣 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | armour 25-25 energy_shield 16-16 movement_speed -400 | — | Body Armour#4 |
 | Runeforged Plated Vestments | 符鍛鎧甲法衣 | 59 | dexterity 0 intelligence 52 level 59 strength 52 | armour 199-199 energy_shield 56-56 movement_speed -400 | — | Body Armour#4 |
-| Runeforged Quilted Vest | 符鍛襯墊背心 | 4 | dexterity 10 intelligence 0 level 4 strength 0 | evasion 49-49 movement_speed -300 | — | Body Armour#5 |
-| Runeforged Raider Plate | 符鍛俠客鎧甲 | 16 | dexterity 0 intelligence 0 level 16 strength 28 | armour 150-150 movement_speed -500 | — | Body Armour#6 |
+| Runeforged Quilted Vest | 符鍛襯墊背心 | 4 | dexterity 10 intelligence 0 level 4 strength 0 | evasion 49-49 movement_speed -300 | — | Body Armour#6 |
+| Runeforged Raider Plate | 符鍛俠客鎧甲 | 16 | dexterity 0 intelligence 0 level 16 strength 28 | armour 150-150 movement_speed -500 | — | Body Armour#5 |
 | Runeforged Rambler Jacket | 符鍛漫步者外衣 | 70 | dexterity 67 intelligence 67 level 70 strength 0 | energy_shield 68-68 evasion 223-223 movement_speed -300 | +(7-13)% to Chaos Resistance | Body Armour#3 |
-| Runeforged Rhoahide Coat | 符鍛恐喙鳥皮外套 | 22 | dexterity 37 intelligence 0 level 22 strength 0 | evasion 168-168 movement_speed -300 | — | Body Armour#5 |
+| Runeforged Rhoahide Coat | 符鍛恐喙鳥皮外套 | 22 | dexterity 37 intelligence 0 level 22 strength 0 | evasion 168-168 movement_speed -300 | — | Body Armour#6 |
 | Runeforged River Raiment | 符鍛河流之衣 | 54 | dexterity 0 intelligence 86 level 54 strength 0 | energy_shield 114-114 movement_speed -300 | — | Body Armour#1 |
 | Runeforged Rogue Armour | 符鍛盜賊護甲 | 11 | dexterity 13 intelligence 0 level 11 strength 13 | armour 63-63 evasion 53-53 movement_speed -400 | — | Body Armour#2 |
-| Runeforged Runner Vest | 符鍛奔走者背心 | 59 | dexterity 94 intelligence 0 level 59 strength 0 | evasion 362-362 movement_speed -300 | — | Body Armour#5 |
-| Runeforged Rusted Cuirass | 符鍛生鏽胸甲 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | armour 45-45 movement_speed -500 | — | Body Armour#6 |
+| Runeforged Runner Vest | 符鍛奔走者背心 | 59 | dexterity 94 intelligence 0 level 59 strength 0 | evasion 362-362 movement_speed -300 | — | Body Armour#6 |
+| Runeforged Rusted Cuirass | 符鍛生鏽胸甲 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | armour 45-45 movement_speed -500 | — | Body Armour#5 |
 | Runeforged Sacramental Robe | 符鍛聖禮長袍 | 75 | dexterity 0 intelligence 121 level 75 strength 0 | energy_shield 142-142 movement_speed -300 | (20-25)% increased Energy Shield Recharge Rate | Body Armour#1 |
 | Runeforged Sacrificial Mantle | 符鍛獻祭披肩 | 36 | dexterity 0 intelligence 33 level 36 strength 33 | armour 160-160 energy_shield 48-48 movement_speed -400 | — | Body Armour#4 |
 | Runeforged Sacrificial Regalia | 符鍛獻祭法衣 | 65 | dexterity 72 intelligence 72 level 65 strength 72 | armour 200-200 energy_shield 56-56 evasion 182-182 movement_speed -300 | +1 to Level of all Corrupted Skill Gems | Body Armour#7 |
 | Runeforged Scale Mail | 符鍛鱗片鎖甲 | 37 | dexterity 34 intelligence 0 level 37 strength 34 | armour 164-164 evasion 147-147 movement_speed -400 | — | Body Armour#2 |
 | Runeforged Scalper's Jacket | 符鍛投機者外衣 | 39 | dexterity 35 intelligence 35 level 39 strength 0 | energy_shield 51-51 evasion 154-154 movement_speed -300 | — | Body Armour#3 |
 | Runeforged Scoundrel Jacket | 符鍛流氓外衣 | 45 | dexterity 41 intelligence 41 level 45 strength 0 | energy_shield 57-57 evasion 176-176 movement_speed -300 | — | Body Armour#3 |
-| Runeforged Scout's Vest | 符鍛斥侯背心 | 33 | dexterity 54 intelligence 0 level 33 strength 0 | evasion 240-240 movement_speed -300 | — | Body Armour#5 |
+| Runeforged Scout's Vest | 符鍛斥侯背心 | 33 | dexterity 54 intelligence 0 level 33 strength 0 | evasion 240-240 movement_speed -300 | — | Body Armour#6 |
 | Runeforged Seastorm Mantle | 符鍛海洋風暴披肩 | 80 | dexterity 0 intelligence 67 level 80 strength 67 | armour 112-112 energy_shield 31-31 movement_speed -400 | (8-14)% of Damage taken Recouped as Life | Body Armour#4 |
-| Runeforged Serpentscale Coat | 符鍛蛇鱗外套 | 36 | dexterity 59 intelligence 0 level 36 strength 0 | evasion 260-260 movement_speed -300 | — | Body Armour#5 |
+| Runeforged Serpentscale Coat | 符鍛蛇鱗外套 | 36 | dexterity 59 intelligence 0 level 36 strength 0 | evasion 260-260 movement_speed -300 | — | Body Armour#6 |
 | Runeforged Shaman Mantle | 符鍛薩滿披肩 | 28 | dexterity 0 intelligence 26 level 28 strength 26 | armour 129-129 energy_shield 41-41 movement_speed -400 | — | Body Armour#4 |
 | Runeforged Shrouded Mail | 符鍛遮蔽鎖甲 | 70 | dexterity 67 intelligence 0 level 70 strength 67 | armour 245-245 evasion 223-223 movement_speed -400 | +(20-25)% to Fire Resistance | Body Armour#2 |
-| Runeforged Shrouded Vest | 符鍛籠罩背心 | 16 | dexterity 28 intelligence 0 level 16 strength 0 | evasion 128-128 movement_speed -300 | — | Body Armour#5 |
+| Runeforged Shrouded Vest | 符鍛籠罩背心 | 16 | dexterity 28 intelligence 0 level 16 strength 0 | evasion 128-128 movement_speed -300 | — | Body Armour#6 |
 | Runeforged Silk Robe | 符鍛絲質之袍 | 22 | dexterity 0 intelligence 37 level 22 strength 0 | energy_shield 64-64 movement_speed -300 | — | Body Armour#1 |
 | Runeforged Sleek Jacket | 符鍛光滑外衣 | 65 | dexterity 67 intelligence 67 level 65 strength 0 | energy_shield 35-35 evasion 114-114 movement_speed -300 | — | Body Armour#3 |
-| Runeforged Slipstrike Vest | 符鍛快速打擊背心 | 70 | dexterity 121 intelligence 0 level 70 strength 0 | evasion 226-226 movement_speed -300 | — | Body Armour#5 |
-| Runeforged Smuggler Coat | 符鍛走私者外套 | 51 | dexterity 82 intelligence 0 level 51 strength 0 | evasion 359-359 movement_speed -300 | — | Body Armour#5 |
-| Runeforged Soldier Cuirass | 符鍛士兵胸甲 | 65 | dexterity 0 intelligence 0 level 65 strength 121 | armour 258-258 movement_speed -500 | — | Body Armour#6 |
-| Runeforged Steel Plate | 符鍛堅鋼鎧甲 | 27 | dexterity 0 intelligence 0 level 27 strength 45 | armour 228-228 movement_speed -500 | — | Body Armour#6 |
-| Runeforged Stone Cuirass | 符鍛岩石胸甲 | 62 | dexterity 0 intelligence 0 level 62 strength 98 | armour 417-417 movement_speed -500 | — | Body Armour#6 |
-| Runeforged Studded Vest | 符鍛鑲釘背心 | 26 | dexterity 43 intelligence 0 level 26 strength 0 | evasion 194-194 movement_speed -300 | — | Body Armour#5 |
-| Runeforged Swiftstalker Coat | 符鍛迅疾潛獵者外套 | 65 | dexterity 121 intelligence 0 level 65 strength 0 | evasion 442-442 movement_speed -300 | (30-20)% reduced Slowing Potency of Debuffs on You | Body Armour#5 |
+| Runeforged Slipstrike Vest | 符鍛快速打擊背心 | 70 | dexterity 121 intelligence 0 level 70 strength 0 | evasion 226-226 movement_speed -300 | — | Body Armour#6 |
+| Runeforged Smuggler Coat | 符鍛走私者外套 | 51 | dexterity 82 intelligence 0 level 51 strength 0 | evasion 359-359 movement_speed -300 | — | Body Armour#6 |
+| Runeforged Soldier Cuirass | 符鍛士兵胸甲 | 65 | dexterity 0 intelligence 0 level 65 strength 121 | armour 258-258 movement_speed -500 | — | Body Armour#5 |
+| Runeforged Steel Plate | 符鍛堅鋼鎧甲 | 27 | dexterity 0 intelligence 0 level 27 strength 45 | armour 228-228 movement_speed -500 | — | Body Armour#5 |
+| Runeforged Stone Cuirass | 符鍛岩石胸甲 | 62 | dexterity 0 intelligence 0 level 62 strength 98 | armour 417-417 movement_speed -500 | — | Body Armour#5 |
+| Runeforged Studded Vest | 符鍛鑲釘背心 | 26 | dexterity 43 intelligence 0 level 26 strength 0 | evasion 194-194 movement_speed -300 | — | Body Armour#6 |
+| Runeforged Swiftstalker Coat | 符鍛迅疾潛獵者外套 | 65 | dexterity 121 intelligence 0 level 65 strength 0 | evasion 442-442 movement_speed -300 | (30-20)% reduced Slowing Potency of Debuffs on You | Body Armour#6 |
 | Runeforged Tattered Robe | 符鍛殘破長袍 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | energy_shield 28-28 movement_speed -300 | — | Body Armour#1 |
 | Runeforged Thane Mail | 符鍛領主鎖甲 | 80 | dexterity 67 intelligence 0 level 80 strength 67 | armour 267-267 evasion 243-243 movement_speed -400 | Hits against you have (15-25)% reduced Critical Damage Bonus | Body Armour#2 |
 | Runeforged Tideseer Mantle | 符鍛潮汐先知披肩 | 51 | dexterity 0 intelligence 45 level 51 strength 45 | armour 218-218 energy_shield 63-63 movement_speed -400 | — | Body Armour#4 |
 | Runeforged Trailblazer Armour | 符鍛開拓者護甲 | 59 | dexterity 52 intelligence 0 level 59 strength 52 | armour 199-199 evasion 181-181 movement_speed -400 | — | Body Armour#2 |
-| Runeforged Utzaal Cuirass | 符鍛奧札爾胸甲 | 75 | dexterity 0 intelligence 0 level 75 strength 121 | armour 446-446 movement_speed -500 | (30-40)% increased Stun Threshold | Body Armour#6 |
-| Runeforged Vaal Cuirass | 符鍛瓦爾胸甲 | 37 | dexterity 0 intelligence 0 level 37 strength 60 | armour 298-298 movement_speed -500 | — | Body Armour#6 |
+| Runeforged Utzaal Cuirass | 符鍛奧札爾胸甲 | 75 | dexterity 0 intelligence 0 level 75 strength 121 | armour 446-446 movement_speed -500 | (30-40)% increased Stun Threshold | Body Armour#5 |
+| Runeforged Vaal Cuirass | 符鍛瓦爾胸甲 | 37 | dexterity 0 intelligence 0 level 37 strength 60 | armour 298-298 movement_speed -500 | — | Body Armour#5 |
 | Runeforged Vagabond Armour | 符鍛流浪者護甲 | 16 | dexterity 17 intelligence 0 level 16 strength 17 | armour 83-83 evasion 71-71 movement_speed -400 | — | Body Armour#2 |
 | Runeforged Vile Robe | 符鍛惡毒長袍 | 65 | dexterity 0 intelligence 121 level 65 strength 0 | energy_shield 66-66 movement_speed -300 | — | Body Armour#1 |
 | Runeforged Votive Raiment | 符鍛還願之衣 | 33 | dexterity 0 intelligence 54 level 33 strength 0 | energy_shield 83-83 movement_speed -300 | — | Body Armour#1 |
-| Runeforged Warlord Cuirass | 符鍛總督胸甲 | 80 | dexterity 0 intelligence 0 level 80 strength 121 | armour 466-466 movement_speed -500 | +(15-25)% of Armour also applies to Elemental Damage | Body Armour#6 |
+| Runeforged Warlord Cuirass | 符鍛總督胸甲 | 80 | dexterity 0 intelligence 0 level 80 strength 121 | armour 466-466 movement_speed -500 | +(15-25)% of Armour also applies to Elemental Damage | Body Armour#5 |
 | Runeforged Waxed Jacket | 符鍛打蠟外衣 | 11 | dexterity 13 intelligence 13 level 11 strength 0 | energy_shield 25-25 evasion 53-53 movement_speed -300 | — | Body Armour#3 |
 | Runeforged Wayfarer Jacket | 符鍛旅人外衣 | 28 | dexterity 26 intelligence 26 level 28 strength 0 | energy_shield 41-41 evasion 114-114 movement_speed -300 | — | Body Armour#3 |
 | Runeforged Wolfskin Mantle | 符鍛狼皮披肩 | 65 | dexterity 0 intelligence 67 level 65 strength 67 | armour 114-114 energy_shield 32-32 movement_speed -400 | — | Body Armour#4 |
-| Runeforged Wyrmscale Coat | 符鍛龍鱗外套 | 75 | dexterity 121 intelligence 0 level 75 strength 0 | evasion 298-298 movement_speed -300 | (30-40)% increased Elemental Ailment Threshold | Body Armour#5 |
+| Runeforged Wyrmscale Coat | 符鍛龍鱗外套 | 75 | dexterity 121 intelligence 0 level 75 strength 0 | evasion 298-298 movement_speed -300 | (30-40)% increased Elemental Ailment Threshold | Body Armour#6 |
 | Runemastered Altar Robe | 符煉祭壇長袍 | 55 | dexterity 0 intelligence 87 level 55 strength 0 | energy_shield 72-72 movement_speed -300 | — | Body Armour#1 |
 | Runemastered Ancestral Mail | 符煉先祖鎖甲 | 65 | dexterity 57 intelligence 0 level 65 strength 57 | armour 191-191 evasion 174-174 movement_speed -400 | — | Body Armour#2 |
 | Runemastered Anchorite Garb | 符煉隱者裝束 | 55 | dexterity 49 intelligence 49 level 55 strength 0 | energy_shield 43-43 evasion 138-138 movement_speed -300 | — | Body Armour#3 |
 | Runemastered Ancient Mail | 符煉遠古鎖甲 | 70 | dexterity 0 intelligence 67 level 70 strength 67 | armour 218-218 energy_shield 61-61 movement_speed -400 | — | Body Armour#4 |
-| Runemastered Armoured Vest | 符煉裝甲背心 | 80 | dexterity 121 intelligence 0 level 80 strength 0 | evasion 361-361 movement_speed -300 | (30-40)% increased Elemental Ailment Threshold | Body Armour#5 |
 | Runemastered Assassin Garb | 符煉刺客裝束 | 73 | dexterity 67 intelligence 67 level 73 strength 0 | energy_shield 68-68 evasion 223-223 movement_speed -300 | 5% increased Movement Speed | Body Armour#3 |
 | Runemastered Bone Raiment | 符煉骸骨之衣 | 38 | dexterity 0 intelligence 61 level 38 strength 0 | energy_shield 46-46 movement_speed -300 | — | Body Armour#1 |
 | Runemastered Chain Mail | 符煉鎖鍊鎖甲 | 38 | dexterity 35 intelligence 0 level 38 strength 35 | armour 151-151 evasion 135-135 movement_speed -400 | — | Body Armour#2 |
@@ -212,11 +216,10 @@
 | Runemastered Cloaked Mail | 符煉斗篷鎖甲 | 40 | dexterity 36 intelligence 0 level 40 strength 36 | armour 114-114 evasion 102-102 movement_speed -400 | — | Body Armour#2 |
 | Runemastered Corvus Mantle | 符煉烏鴉披肩 | 70 | dexterity 0 intelligence 67 level 70 strength 67 | armour 218-218 energy_shield 61-61 movement_speed -400 | +(20-30) to Spirit | Body Armour#4 |
 | Runemastered Elementalist Robe | 符煉元素使長袍 | 55 | dexterity 0 intelligence 87 level 55 strength 0 | energy_shield 96-96 movement_speed -300 | — | Body Armour#1 |
-| Runemastered Enlightened Robe | 符煉啟蒙長袍 | 75 | dexterity 0 intelligence 121 level 75 strength 0 | energy_shield 124-124 movement_speed -300 | (40-50)% increased Mana Regeneration Rate | Body Armour#1 |
 | Runemastered Explorer Armour | 符煉探索者護甲 | 55 | dexterity 49 intelligence 0 level 55 strength 49 | armour 199-199 evasion 180-180 movement_speed -400 | — | Body Armour#2 |
-| Runemastered Exquisite Vest | 符煉精美背心 | 70 | dexterity 121 intelligence 0 level 70 strength 0 | evasion 338-338 movement_speed -300 | — | Body Armour#5 |
+| Runemastered Exquisite Vest | 符煉精美背心 | 70 | dexterity 121 intelligence 0 level 70 strength 0 | evasion 338-338 movement_speed -300 | — | Body Armour#6 |
 | Runemastered Feathered Robe | 符煉羽毛長袍 | 38 | dexterity 0 intelligence 61 level 38 strength 0 | energy_shield 55-55 movement_speed -300 | — | Body Armour#1 |
-| Runemastered Full Plate | 符煉連身鎧甲 | 45 | dexterity 0 intelligence 0 level 45 strength 72 | armour 231-231 movement_speed -500 | — | Body Armour#6 |
+| Runemastered Full Plate | 符煉連身鎧甲 | 45 | dexterity 0 intelligence 0 level 45 strength 72 | armour 231-231 movement_speed -500 | — | Body Armour#5 |
 | Runemastered Gilded Vestments | 符煉鍍金法衣 | 65 | dexterity 0 intelligence 57 level 65 strength 57 | armour 218-218 energy_shield 61-61 movement_speed -400 | — | Body Armour#4 |
 | Runemastered Grand Regalia | 符煉宏偉華服 | 65 | dexterity 41 intelligence 41 level 65 strength 41 | armour 145-145 energy_shield 40-40 evasion 132-132 movement_speed -400 | — | Body Armour#7 |
 | Runemastered Grasping Mail | 符煉貪婪鎧甲 | 65 | dexterity 0 intelligence 0 level 65 strength 112 | armour 421-421 movement_speed -400 | Can roll Ring Modifiers<br>Catalysts can be applied to this item | Body Armour#7 |
@@ -224,90 +227,90 @@
 | Runemastered Hermit Garb | 符煉隱士裝束 | 38 | dexterity 35 intelligence 35 level 38 strength 0 | energy_shield 45-45 evasion 135-135 movement_speed -300 | — | Body Armour#3 |
 | Runemastered Heroic Armour | 符煉英雄護甲 | 65 | dexterity 67 intelligence 0 level 65 strength 67 | armour 136-136 evasion 124-124 movement_speed -400 | +(60-80) to maximum Life | Body Armour#2 |
 | Runemastered Hexer's Robe | 符煉咒術師長袍 | 38 | dexterity 0 intelligence 61 level 38 strength 0 | energy_shield 64-64 movement_speed -300 | — | Body Armour#1 |
-| Runemastered Iron Cuirass | 符煉鍛鐵胸甲 | 38 | dexterity 0 intelligence 0 level 38 strength 61 | armour 260-260 movement_speed -500 | — | Body Armour#6 |
+| Runemastered Iron Cuirass | 符煉鍛鐵胸甲 | 38 | dexterity 0 intelligence 0 level 38 strength 61 | armour 260-260 movement_speed -500 | — | Body Armour#5 |
 | Runemastered Ironclad Vestments | 符煉鐵甲法衣 | 55 | dexterity 0 intelligence 49 level 55 strength 49 | armour 210-210 energy_shield 60-60 movement_speed -400 | — | Body Armour#4 |
 | Runemastered Keth Raiment | 符煉凱斯之衣 | 38 | dexterity 0 intelligence 61 level 38 strength 0 | energy_shield 73-73 movement_speed -300 | — | Body Armour#1 |
 | Runemastered Knight Armour | 符煉騎士護甲 | 55 | dexterity 49 intelligence 0 level 55 strength 49 | armour 175-175 evasion 159-159 movement_speed -400 | — | Body Armour#2 |
-| Runemastered Leather Vest | 符煉皮革背心 | 38 | dexterity 61 intelligence 0 level 38 strength 0 | evasion 82-82 movement_speed -300 | — | Body Armour#5 |
+| Runemastered Leather Vest | 符煉皮革背心 | 38 | dexterity 61 intelligence 0 level 38 strength 0 | evasion 82-82 movement_speed -300 | — | Body Armour#6 |
 | Runemastered Mail Vestments | 符煉鎖甲法衣 | 38 | dexterity 0 intelligence 35 level 38 strength 35 | armour 118-118 energy_shield 35-35 movement_speed -400 | — | Body Armour#4 |
 | Runemastered Marabout Garb | 符煉修士裝束 | 38 | dexterity 35 intelligence 35 level 38 strength 0 | energy_shield 30-30 evasion 90-90 movement_speed -300 | — | Body Armour#3 |
-| Runemastered Maraketh Cuirass | 符煉馬拉克斯胸甲 | 38 | dexterity 0 intelligence 0 level 38 strength 61 | armour 275-275 movement_speed -500 | — | Body Armour#6 |
+| Runemastered Maraketh Cuirass | 符煉馬拉克斯胸甲 | 38 | dexterity 0 intelligence 0 level 38 strength 61 | armour 275-275 movement_speed -500 | — | Body Armour#5 |
 | Runemastered Ornate Ringmail | 符煉華貴環甲 | 55 | dexterity 0 intelligence 57 level 55 strength 57 | armour 725-725 energy_shield 206-206 movement_speed -400 | — | Body Armour#4 |
-| Runemastered Pathfinder Coat | 符煉追獵者外套 | 38 | dexterity 61 intelligence 0 level 38 strength 0 | evasion 219-219 movement_speed -300 | — | Body Armour#5 |
+| Runemastered Pathfinder Coat | 符煉追獵者外套 | 38 | dexterity 61 intelligence 0 level 38 strength 0 | evasion 219-219 movement_speed -300 | — | Body Armour#6 |
 | Runemastered Pilgrim Vestments | 符煉朝聖者法衣 | 38 | dexterity 0 intelligence 35 level 38 strength 35 | armour 202-202 energy_shield 60-60 movement_speed -400 | — | Body Armour#4 |
-| Runemastered Plated Raiment | 符煉鎧甲之衣 | 65 | dexterity 0 intelligence 103 level 65 strength 0 | energy_shield 124-124 movement_speed -300 | — | Body Armour#1 |
 | Runemastered Primal Markings | 符煉野性標記 | 80 | dexterity 67 intelligence 67 level 80 strength 0 | energy_shield 68-68 evasion 223-223 movement_speed -300 | — | Body Armour#3 |
-| Runemastered Quilted Vest | 符煉襯墊背心 | 38 | dexterity 61 intelligence 0 level 38 strength 0 | evasion 178-178 movement_speed -300 | — | Body Armour#5 |
+| Runemastered Quilted Vest | 符煉襯墊背心 | 38 | dexterity 61 intelligence 0 level 38 strength 0 | evasion 178-178 movement_speed -300 | — | Body Armour#6 |
 | Runemastered Revered Vestments | 符煉尊敬法衣 | 70 | dexterity 0 intelligence 67 level 70 strength 67 | armour 232-232 energy_shield 64-64 movement_speed -400 | +1% to all Maximum Elemental Resistances<br>(30-50)% increased effect of Arcane Surge on you | Body Armour#4 |
-| Runemastered Rhoahide Coat | 符煉恐喙鳥皮外套 | 38 | dexterity 61 intelligence 0 level 38 strength 0 | evasion 219-219 movement_speed -300 | — | Body Armour#5 |
+| Runemastered Rhoahide Coat | 符煉恐喙鳥皮外套 | 38 | dexterity 61 intelligence 0 level 38 strength 0 | evasion 219-219 movement_speed -300 | — | Body Armour#6 |
 | Runemastered Rogue Armour | 符煉盜賊護甲 | 38 | dexterity 35 intelligence 0 level 38 strength 35 | armour 118-118 evasion 105-105 movement_speed -400 | — | Body Armour#2 |
-| Runemastered Rusted Cuirass | 符煉生鏽胸甲 | 38 | dexterity 0 intelligence 0 level 38 strength 61 | armour 244-244 movement_speed -500 | — | Body Armour#6 |
+| Runemastered Rusted Cuirass | 符煉生鏽胸甲 | 38 | dexterity 0 intelligence 0 level 38 strength 61 | armour 244-244 movement_speed -500 | — | Body Armour#5 |
 | Runemastered Sacrificial Mantle | 符煉獻祭披肩 | 55 | dexterity 0 intelligence 49 level 55 strength 49 | armour 210-210 energy_shield 60-60 movement_speed -400 | — | Body Armour#4 |
 | Runemastered Sacrificial Regalia | 符煉獻祭法衣 | 65 | dexterity 72 intelligence 72 level 65 strength 72 | armour 136-136 energy_shield 38-38 evasion 124-124 movement_speed -300 | +1 to Level of all Corrupted Skill Gems | Body Armour#7 |
 | Runemastered Scale Mail | 符煉鱗片鎖甲 | 55 | dexterity 49 intelligence 0 level 55 strength 49 | armour 187-187 evasion 170-170 movement_speed -400 | — | Body Armour#2 |
 | Runemastered Scalper's Jacket | 符煉投機者外衣 | 55 | dexterity 49 intelligence 49 level 55 strength 0 | energy_shield 53-53 evasion 170-170 movement_speed -300 | — | Body Armour#3 |
-| Runemastered Scout's Vest | 符煉斥侯背心 | 55 | dexterity 87 intelligence 0 level 55 strength 0 | evasion 270-270 movement_speed -300 | — | Body Armour#5 |
-| Runemastered Serpentscale Coat | 符煉蛇鱗外套 | 55 | dexterity 87 intelligence 0 level 55 strength 0 | evasion 385-385 movement_speed -300 | — | Body Armour#5 |
+| Runemastered Scout's Vest | 符煉斥侯背心 | 55 | dexterity 87 intelligence 0 level 55 strength 0 | evasion 270-270 movement_speed -300 | — | Body Armour#6 |
+| Runemastered Serpentscale Coat | 符煉蛇鱗外套 | 55 | dexterity 87 intelligence 0 level 55 strength 0 | evasion 385-385 movement_speed -300 | — | Body Armour#6 |
 | Runemastered Shaman Mantle | 符煉薩滿披肩 | 38 | dexterity 0 intelligence 35 level 38 strength 35 | armour 141-141 energy_shield 42-42 movement_speed -400 | — | Body Armour#4 |
-| Runemastered Shrouded Vest | 符煉籠罩背心 | 38 | dexterity 61 intelligence 0 level 38 strength 0 | evasion 164-164 movement_speed -300 | — | Body Armour#5 |
+| Runemastered Shrouded Vest | 符煉籠罩背心 | 38 | dexterity 61 intelligence 0 level 38 strength 0 | evasion 164-164 movement_speed -300 | — | Body Armour#6 |
 | Runemastered Silk Robe | 符煉絲質之袍 | 38 | dexterity 0 intelligence 61 level 38 strength 0 | energy_shield 27-27 movement_speed -300 | — | Body Armour#1 |
-| Runemastered Smuggler Coat | 符煉走私者外套 | 65 | dexterity 103 intelligence 0 level 65 strength 0 | evasion 406-406 movement_speed -300 | — | Body Armour#5 |
-| Runemastered Steel Plate | 符煉堅鋼鎧甲 | 40 | dexterity 0 intelligence 0 level 40 strength 65 | armour 271-271 movement_speed -500 | — | Body Armour#6 |
-| Runemastered Strider Vest | 符煉疾行者背心 | 70 | dexterity 103 intelligence 0 level 70 strength 0 | evasion 384-384 movement_speed -300 | — | Body Armour#5 |
-| Runemastered Studded Vest | 符煉鑲釘背心 | 40 | dexterity 65 intelligence 0 level 40 strength 0 | evasion 301-301 movement_speed -300 | — | Body Armour#5 |
+| Runemastered Smuggler Coat | 符煉走私者外套 | 65 | dexterity 103 intelligence 0 level 65 strength 0 | evasion 406-406 movement_speed -300 | — | Body Armour#6 |
+| Runemastered Steel Plate | 符煉堅鋼鎧甲 | 40 | dexterity 0 intelligence 0 level 40 strength 65 | armour 271-271 movement_speed -500 | — | Body Armour#5 |
+| Runemastered Strider Vest | 符煉疾行者背心 | 70 | dexterity 103 intelligence 0 level 70 strength 0 | evasion 384-384 movement_speed -300 | — | Body Armour#6 |
+| Runemastered Studded Vest | 符煉鑲釘背心 | 40 | dexterity 65 intelligence 0 level 40 strength 0 | evasion 301-301 movement_speed -300 | — | Body Armour#6 |
 | Runemastered Tattered Robe | 符煉殘破長袍 | 38 | dexterity 0 intelligence 61 level 38 strength 0 | energy_shield 9-9 movement_speed -300 | — | Body Armour#1 |
 | Runemastered Tideseer Mantle | 符煉潮汐先知披肩 | 65 | dexterity 0 intelligence 57 level 65 strength 57 | armour 55-55 energy_shield 15-15 movement_speed -400 | — | Body Armour#4 |
-| Runemastered Vaal Cuirass | 符煉瓦爾胸甲 | 55 | dexterity 0 intelligence 0 level 55 strength 87 | armour 340-340 movement_speed -500 | — | Body Armour#6 |
+| Runemastered Vaal Cuirass | 符煉瓦爾胸甲 | 55 | dexterity 0 intelligence 0 level 55 strength 87 | armour 340-340 movement_speed -500 | — | Body Armour#5 |
 | Runemastered Vagabond Armour | 符煉流浪者護甲 | 38 | dexterity 35 intelligence 0 level 38 strength 35 | armour 143-143 evasion 128-128 movement_speed -400 | — | Body Armour#2 |
 | Runemastered Votive Raiment | 符煉還願之衣 | 55 | dexterity 0 intelligence 87 level 55 strength 0 | energy_shield 48-48 movement_speed -300 | — | Body Armour#1 |
 | Runemastered Waxed Jacket | 符煉打蠟外衣 | 38 | dexterity 35 intelligence 35 level 38 strength 0 | energy_shield 38-38 evasion 113-113 movement_speed -300 | — | Body Armour#3 |
 | Runemastered Wayfarer Jacket | 符煉旅人外衣 | 40 | dexterity 36 intelligence 36 level 40 strength 0 | energy_shield 44-44 evasion 134-134 movement_speed -300 | — | Body Armour#3 |
-| Runner Vest | 奔走者背心 | 59 | dexterity 94 intelligence 0 level 59 strength 0 | evasion 412-412 movement_speed -300 | — | Body Armour#5 |
-| Rusted Cuirass | 生鏽胸甲 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | armour 45-45 movement_speed -500 | — | Body Armour#6 |
+| Runner Vest | 奔走者背心 | 59 | dexterity 94 intelligence 0 level 59 strength 0 | evasion 412-412 movement_speed -300 | — | Body Armour#6 |
+| Rusted Cuirass | 生鏽胸甲 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | armour 45-45 movement_speed -500 | — | Body Armour#5 |
 | Sacramental Robe | 聖禮長袍 | 75 | dexterity 0 intelligence 121 level 75 strength 0 | energy_shield 153-153 movement_speed -300 | (20-25)% increased Energy Shield Recharge Rate | Body Armour#1 |
 | Sacrificial Mantle | 獻祭披肩 | 36 | dexterity 0 intelligence 33 level 36 strength 33 | armour 160-160 energy_shield 48-48 movement_speed -400 | — | Body Armour#4 |
 | Sacrificial Regalia | 獻祭法衣 | 65 | dexterity 72 intelligence 72 level 65 strength 72 | armour 273-273 energy_shield 76-76 evasion 248-248 movement_speed -300 | +1 to Level of all Corrupted Skill Gems | Body Armour#7 |
-| Sandsworn Cuirass | 沙誓胸甲 | 51 | dexterity 0 intelligence 0 level 51 strength 82 | armour 397-397 movement_speed -500 | — | Body Armour#6 |
+| Sandsworn Cuirass | 沙誓胸甲 | 51 | dexterity 0 intelligence 0 level 51 strength 82 | armour 397-397 movement_speed -500 | — | Body Armour#5 |
 | Scale Mail | 鱗片鎖甲 | 37 | dexterity 34 intelligence 0 level 37 strength 34 | armour 164-164 evasion 147-147 movement_speed -400 | — | Body Armour#2 |
 | Scalper's Jacket | 投機者外衣 | 39 | dexterity 35 intelligence 35 level 39 strength 0 | energy_shield 51-51 evasion 154-154 movement_speed -300 | — | Body Armour#3 |
 | Scoundrel Armour | 惡棍護甲 | 48 | dexterity 43 intelligence 0 level 48 strength 43 | armour 207-207 evasion 187-187 movement_speed -400 | — | Body Armour#2 |
 | Scoundrel Jacket | 流氓外衣 | 45 | dexterity 41 intelligence 41 level 45 strength 0 | energy_shield 57-57 evasion 176-176 movement_speed -300 | — | Body Armour#3 |
-| Scout's Vest | 斥侯背心 | 33 | dexterity 54 intelligence 0 level 33 strength 0 | evasion 240-240 movement_speed -300 | — | Body Armour#5 |
+| Scout's Vest | 斥侯背心 | 33 | dexterity 54 intelligence 0 level 33 strength 0 | evasion 240-240 movement_speed -300 | — | Body Armour#6 |
 | Seastorm Mantle | 海洋風暴披肩 | 80 | dexterity 0 intelligence 67 level 80 strength 67 | armour 273-273 energy_shield 76-76 movement_speed -400 | (8-14)% of Damage taken Recouped as Life | Body Armour#4 |
-| Serpentscale Coat | 蛇鱗外套 | 36 | dexterity 59 intelligence 0 level 36 strength 0 | evasion 260-260 movement_speed -300 | — | Body Armour#5 |
+| Serpentscale Coat | 蛇鱗外套 | 36 | dexterity 59 intelligence 0 level 36 strength 0 | evasion 260-260 movement_speed -300 | — | Body Armour#6 |
 | Shaman Mantle | 薩滿披肩 | 28 | dexterity 0 intelligence 26 level 28 strength 26 | armour 129-129 energy_shield 41-41 movement_speed -400 | — | Body Armour#4 |
 | Shrouded Mail | 遮蔽鎖甲 | 70 | dexterity 67 intelligence 0 level 70 strength 67 | armour 273-273 evasion 248-248 movement_speed -400 | +(20-25)% to Fire Resistance | Body Armour#2 |
-| Shrouded Vest | 籠罩背心 | 16 | dexterity 28 intelligence 0 level 16 strength 0 | evasion 128-128 movement_speed -300 | — | Body Armour#5 |
+| Shrouded Vest | 籠罩背心 | 16 | dexterity 28 intelligence 0 level 16 strength 0 | evasion 128-128 movement_speed -300 | — | Body Armour#6 |
 | Silk Robe | 絲質之袍 | 22 | dexterity 0 intelligence 37 level 22 strength 0 | energy_shield 64-64 movement_speed -300 | — | Body Armour#1 |
 | Sleek Jacket | 光滑外衣 | 65 | dexterity 67 intelligence 67 level 65 strength 0 | energy_shield 87-87 evasion 285-285 movement_speed -300 | — | Body Armour#3 |
-| Slipstrike Vest | 快速打擊背心 | 70 | dexterity 121 intelligence 0 level 70 strength 0 | evasion 519-519 movement_speed -300 | — | Body Armour#5 |
-| Smuggler Coat | 走私者外套 | 51 | dexterity 82 intelligence 0 level 51 strength 0 | evasion 359-359 movement_speed -300 | — | Body Armour#5 |
-| Soldier Cuirass | 士兵胸甲 | 65 | dexterity 0 intelligence 0 level 65 strength 121 | armour 570-570 movement_speed -500 | — | Body Armour#6 |
-| Steel Plate | 堅鋼鎧甲 | 27 | dexterity 0 intelligence 0 level 27 strength 45 | armour 228-228 movement_speed -500 | — | Body Armour#6 |
-| Stone Cuirass | 岩石胸甲 | 62 | dexterity 0 intelligence 0 level 62 strength 98 | armour 474-474 movement_speed -500 | — | Body Armour#6 |
-| Strider Vest | 疾行者背心 | 52 | dexterity 83 intelligence 0 level 52 strength 0 | evasion 366-366 movement_speed -300 | — | Body Armour#5 |
-| Studded Vest | 鑲釘背心 | 26 | dexterity 43 intelligence 0 level 26 strength 0 | evasion 194-194 movement_speed -300 | — | Body Armour#5 |
-| Swiftstalker Coat | 迅疾潛獵者外套 | 65 | dexterity 121 intelligence 0 level 65 strength 0 | evasion 451-451 movement_speed -300 | (30-20)% reduced Slowing Potency of Debuffs on You | Body Armour#5 |
+| Slipstrike Vest | 快速打擊背心 | 70 | dexterity 121 intelligence 0 level 70 strength 0 | evasion 519-519 movement_speed -300 | — | Body Armour#6 |
+| Smuggler Coat | 走私者外套 | 51 | dexterity 82 intelligence 0 level 51 strength 0 | evasion 359-359 movement_speed -300 | — | Body Armour#6 |
+| Soldier Cuirass | 士兵胸甲 | 65 | dexterity 0 intelligence 0 level 65 strength 121 | armour 570-570 movement_speed -500 | — | Body Armour#5 |
+| Steel Plate | 堅鋼鎧甲 | 27 | dexterity 0 intelligence 0 level 27 strength 45 | armour 228-228 movement_speed -500 | — | Body Armour#5 |
+| Stone Cuirass | 岩石胸甲 | 62 | dexterity 0 intelligence 0 level 62 strength 98 | armour 474-474 movement_speed -500 | — | Body Armour#5 |
+| Strider Vest | 疾行者背心 | 52 | dexterity 83 intelligence 0 level 52 strength 0 | evasion 366-366 movement_speed -300 | — | Body Armour#6 |
+| Studded Vest | 鑲釘背心 | 26 | dexterity 43 intelligence 0 level 26 strength 0 | evasion 194-194 movement_speed -300 | — | Body Armour#6 |
+| Swiftstalker Coat | 迅疾潛獵者外套 | 65 | dexterity 121 intelligence 0 level 65 strength 0 | evasion 451-451 movement_speed -300 | (30-20)% reduced Slowing Potency of Debuffs on You | Body Armour#6 |
 | Tattered Robe | 殘破長袍 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | energy_shield 28-28 movement_speed -300 | — | Body Armour#1 |
 | Templar Vestments | 聖騎士法衣 | 45 | dexterity 0 intelligence 41 level 45 strength 41 | armour 195-195 energy_shield 57-57 movement_speed -400 | — | Body Armour#4 |
 | Thane Mail | 領主鎖甲 | 80 | dexterity 67 intelligence 0 level 80 strength 67 | armour 273-273 evasion 248-248 movement_speed -400 | Hits against you have (15-25)% reduced Critical Damage Bonus | Body Armour#2 |
 | Tideseer Mantle | 潮汐先知披肩 | 51 | dexterity 0 intelligence 45 level 51 strength 45 | armour 218-218 energy_shield 63-63 movement_speed -400 | — | Body Armour#4 |
 | Trailblazer Armour | 開拓者護甲 | 59 | dexterity 52 intelligence 0 level 59 strength 52 | armour 249-249 evasion 226-226 movement_speed -400 | — | Body Armour#2 |
-| Utzaal Cuirass | 奧札爾胸甲 | 75 | dexterity 0 intelligence 0 level 75 strength 121 | armour 496-496 movement_speed -500 | (30-40)% increased Stun Threshold | Body Armour#6 |
-| Vaal Cuirass | 瓦爾胸甲 | 37 | dexterity 0 intelligence 0 level 37 strength 60 | armour 298-298 movement_speed -500 | — | Body Armour#6 |
+| Utzaal Cuirass | 奧札爾胸甲 | 75 | dexterity 0 intelligence 0 level 75 strength 121 | armour 496-496 movement_speed -500 | (30-40)% increased Stun Threshold | Body Armour#5 |
+| Vaal Cuirass | 瓦爾胸甲 | 37 | dexterity 0 intelligence 0 level 37 strength 60 | armour 298-298 movement_speed -500 | — | Body Armour#5 |
 | Vagabond Armour | 流浪者護甲 | 16 | dexterity 17 intelligence 0 level 16 strength 17 | armour 83-83 evasion 71-71 movement_speed -400 | — | Body Armour#2 |
+| Venerated Mantle | — | 54 | dexterity 0 intelligence 48 level 54 strength 48 | armour 230-230 energy_shield 65-65 movement_speed -400 | — | Body Armour#4 |
 | Vile Robe | 惡毒長袍 | 65 | dexterity 0 intelligence 121 level 65 strength 0 | energy_shield 171-171 movement_speed -300 | — | Body Armour#1 |
 | Votive Raiment | 還願之衣 | 33 | dexterity 0 intelligence 54 level 33 strength 0 | energy_shield 83-83 movement_speed -300 | — | Body Armour#1 |
 | Wanderer Armour | 漫遊者護甲 | 51 | dexterity 45 intelligence 0 level 51 strength 45 | armour 218-218 evasion 197-197 movement_speed -400 | — | Body Armour#2 |
-| Warlord Cuirass | 總督胸甲 | 80 | dexterity 0 intelligence 0 level 80 strength 121 | armour 496-496 movement_speed -500 | +(15-25)% of Armour also applies to Elemental Damage | Body Armour#6 |
+| Warlord Cuirass | 總督胸甲 | 80 | dexterity 0 intelligence 0 level 80 strength 121 | armour 496-496 movement_speed -500 | +(15-25)% of Armour also applies to Elemental Damage | Body Armour#5 |
 | Waxed Jacket | 打蠟外衣 | 11 | dexterity 13 intelligence 13 level 11 strength 0 | energy_shield 25-25 evasion 53-53 movement_speed -300 | — | Body Armour#3 |
 | Wayfarer Jacket | 旅人外衣 | 28 | dexterity 26 intelligence 26 level 28 strength 0 | energy_shield 41-41 evasion 114-114 movement_speed -300 | — | Body Armour#3 |
 | Wolfskin Mantle | 狼皮披肩 | 65 | dexterity 0 intelligence 67 level 65 strength 67 | armour 313-313 energy_shield 87-87 movement_speed -400 | — | Body Armour#4 |
-| Wyrmscale Coat | 龍鱗外套 | 75 | dexterity 121 intelligence 0 level 75 strength 0 | evasion 451-451 movement_speed -300 | (30-40)% increased Elemental Ailment Threshold | Body Armour#5 |
+| Wyrmscale Coat | 龍鱗外套 | 75 | dexterity 121 intelligence 0 level 75 strength 0 | evasion 451-451 movement_speed -300 | (30-40)% increased Elemental Ailment Threshold | Body Armour#6 |
 
 ## 词缀池 Body Armour#1
 
-适用底子:Adherent's Raiment、Altar Robe、Avian Robe、Bone Raiment、Ceremonial Robe、Cursespeaker's Robe、Elementalist Robe、Enlightened Robe、Feathered Raiment、Feathered Robe、Flowing Raiment、Havoc Raiment、Hexer's Robe、Keth Raiment、Luxurious Robe、Mystic Raiment、Plated Raiment、River Raiment、Runeforged Adherent's Raiment、Runeforged Altar Robe、Runeforged Bone Raiment、Runeforged Ceremonial Robe、Runeforged Elementalist Robe、Runeforged Feathered Raiment、Runeforged Feathered Robe、Runeforged Flowing Raiment、Runeforged Hexer's Robe、Runeforged Keth Raiment、Runeforged Mystic Raiment、Runeforged River Raiment、Runeforged Sacramental Robe、Runeforged Silk Robe、Runeforged Tattered Robe、Runeforged Vile Robe、Runeforged Votive Raiment、Runemastered Altar Robe、Runemastered Bone Raiment、Runemastered Elementalist Robe、Runemastered Enlightened Robe、Runemastered Feathered Robe、Runemastered Havoc Raiment、Runemastered Hexer's Robe、Runemastered Keth Raiment、Runemastered Plated Raiment、Runemastered Silk Robe、Runemastered Tattered Robe、Runemastered Votive Raiment、Sacramental Robe、Silk Robe、Tattered Robe、Vile Robe、Votive Raiment
+适用底子:Adherent's Raiment、Altar Robe、Arcane Raiment、Avian Robe、Bone Raiment、Ceremonial Robe、Cursespeaker's Robe、Elementalist Robe、Feathered Raiment、Feathered Robe、Flowing Raiment、Havoc Raiment、Hexer's Robe、Imperial Robe、Keth Raiment、Luxurious Robe、Mystic Raiment、River Raiment、Runeforged Adherent's Raiment、Runeforged Altar Robe、Runeforged Bone Raiment、Runeforged Ceremonial Robe、Runeforged Elementalist Robe、Runeforged Feathered Raiment、Runeforged Feathered Robe、Runeforged Flowing Raiment、Runeforged Hexer's Robe、Runeforged Keth Raiment、Runeforged Mystic Raiment、Runeforged River Raiment、Runeforged Sacramental Robe、Runeforged Silk Robe、Runeforged Tattered Robe、Runeforged Vile Robe、Runeforged Votive Raiment、Runemastered Altar Robe、Runemastered Bone Raiment、Runemastered Elementalist Robe、Runemastered Feathered Robe、Runemastered Havoc Raiment、Runemastered Hexer's Robe、Runemastered Keth Raiment、Runemastered Silk Robe、Runemastered Tattered Robe、Runemastered Votive Raiment、Sacramental Robe、Silk Robe、Tattered Robe、Vile Robe、Votive Raiment
 
 ### 前缀
 
@@ -551,7 +554,7 @@
 
 ## 词缀池 Body Armour#2
 
-适用底子:Ancestral Mail、Chain Mail、Cloaked Mail、Dastard Armour、Death Mail、Explorer Armour、Golden Mail、Heroic Armour、Knight Armour、Lamellar Mail、Mantled Mail、Ring Mail、Rogue Armour、Runeforged Ancestral Mail、Runeforged Chain Mail、Runeforged Cloaked Mail、Runeforged Dastard Armour、Runeforged Death Mail、Runeforged Explorer Armour、Runeforged Golden Mail、Runeforged Knight Armour、Runeforged Mantled Mail、Runeforged Rogue Armour、Runeforged Scale Mail、Runeforged Shrouded Mail、Runeforged Thane Mail、Runeforged Trailblazer Armour、Runeforged Vagabond Armour、Runemastered Ancestral Mail、Runemastered Chain Mail、Runemastered Cloaked Mail、Runemastered Explorer Armour、Runemastered Heroic Armour、Runemastered Knight Armour、Runemastered Rogue Armour、Runemastered Scale Mail、Runemastered Vagabond Armour、Scale Mail、Scoundrel Armour、Shrouded Mail、Thane Mail、Trailblazer Armour、Vagabond Armour、Wanderer Armour
+适用底子:Ancestral Mail、Chain Mail、Cloaked Mail、Dastard Armour、Death Mail、Explorer Armour、Gladiator Armour、Golden Mail、Heroic Armour、Knight Armour、Lamellar Mail、Mantled Mail、Ring Mail、Rogue Armour、Runeforged Ancestral Mail、Runeforged Chain Mail、Runeforged Cloaked Mail、Runeforged Dastard Armour、Runeforged Death Mail、Runeforged Explorer Armour、Runeforged Golden Mail、Runeforged Knight Armour、Runeforged Mantled Mail、Runeforged Rogue Armour、Runeforged Scale Mail、Runeforged Shrouded Mail、Runeforged Thane Mail、Runeforged Trailblazer Armour、Runeforged Vagabond Armour、Runemastered Ancestral Mail、Runemastered Chain Mail、Runemastered Cloaked Mail、Runemastered Explorer Armour、Runemastered Heroic Armour、Runemastered Knight Armour、Runemastered Rogue Armour、Runemastered Scale Mail、Runemastered Vagabond Armour、Scale Mail、Scoundrel Armour、Shrouded Mail、Thane Mail、Trailblazer Armour、Vagabond Armour、Wanderer Armour
 
 ### 前缀
 
@@ -819,7 +822,7 @@
 
 ## 词缀池 Body Armour#3
 
-适用底子:Anchorite Garb、Ascetic Garb、Assassin Garb、Austere Garb、Evangelist Garb、Falconer's Jacket、Hatungo Garb、Hawker's Jacket、Hermit Garb、Itinerant Jacket、Marabout Garb、Oiled Jacket、Primal Markings、Rambler Jacket、Runeforged Anchorite Garb、Runeforged Ascetic Garb、Runeforged Austere Garb、Runeforged Falconer's Jacket、Runeforged Hatungo Garb、Runeforged Hawker's Jacket、Runeforged Hermit Garb、Runeforged Itinerant Jacket、Runeforged Marabout Garb、Runeforged Rambler Jacket、Runeforged Scalper's Jacket、Runeforged Scoundrel Jacket、Runeforged Sleek Jacket、Runeforged Waxed Jacket、Runeforged Wayfarer Jacket、Runemastered Anchorite Garb、Runemastered Assassin Garb、Runemastered Hermit Garb、Runemastered Marabout Garb、Runemastered Primal Markings、Runemastered Scalper's Jacket、Runemastered Waxed Jacket、Runemastered Wayfarer Jacket、Scalper's Jacket、Scoundrel Jacket、Sleek Jacket、Waxed Jacket、Wayfarer Jacket
+适用底子:Anchorite Garb、Ascetic Garb、Assassin Garb、Austere Garb、Clandestine Jacket、Evangelist Garb、Falconer's Jacket、Hatungo Garb、Hawker's Jacket、Hermit Garb、Itinerant Jacket、Marabout Garb、Monastic Garb、Oiled Jacket、Primal Markings、Rambler Jacket、Runeforged Anchorite Garb、Runeforged Ascetic Garb、Runeforged Austere Garb、Runeforged Falconer's Jacket、Runeforged Hatungo Garb、Runeforged Hawker's Jacket、Runeforged Hermit Garb、Runeforged Itinerant Jacket、Runeforged Marabout Garb、Runeforged Rambler Jacket、Runeforged Scalper's Jacket、Runeforged Scoundrel Jacket、Runeforged Sleek Jacket、Runeforged Waxed Jacket、Runeforged Wayfarer Jacket、Runemastered Anchorite Garb、Runemastered Assassin Garb、Runemastered Hermit Garb、Runemastered Marabout Garb、Runemastered Primal Markings、Runemastered Scalper's Jacket、Runemastered Waxed Jacket、Runemastered Wayfarer Jacket、Scalper's Jacket、Scoundrel Jacket、Sleek Jacket、Waxed Jacket、Wayfarer Jacket
 
 ### 前缀
 
@@ -1084,7 +1087,7 @@
 
 ## 词缀池 Body Armour#4
 
-适用底子:Ancient Mail、Bearskin Mantle、Chain Vestments、Cleric Vestments、Conjurer Mantle、Corvus Mantle、Death Mantle、Gilded Vestments、Heartcarver Mantle、Ironclad Vestments、Mail Vestments、Occultist Mantle、Ornate Ringmail、Pelt Mantle、Pilgrim Vestments、Plated Vestments、Revered Vestments、Runeforged Cleric Vestments、Runeforged Conjurer Mantle、Runeforged Death Mantle、Runeforged Heartcarver Mantle、Runeforged Ironclad Vestments、Runeforged Mail Vestments、Runeforged Occultist Mantle、Runeforged Pelt Mantle、Runeforged Pilgrim Vestments、Runeforged Plated Vestments、Runeforged Sacrificial Mantle、Runeforged Seastorm Mantle、Runeforged Shaman Mantle、Runeforged Tideseer Mantle、Runeforged Wolfskin Mantle、Runemastered Ancient Mail、Runemastered Cleric Vestments、Runemastered Corvus Mantle、Runemastered Gilded Vestments、Runemastered Ironclad Vestments、Runemastered Mail Vestments、Runemastered Ornate Ringmail、Runemastered Pilgrim Vestments、Runemastered Revered Vestments、Runemastered Sacrificial Mantle、Runemastered Shaman Mantle、Runemastered Tideseer Mantle、Sacrificial Mantle、Seastorm Mantle、Shaman Mantle、Templar Vestments、Tideseer Mantle、Wolfskin Mantle
+适用底子:Ancient Mail、Bearskin Mantle、Chain Vestments、Cleric Vestments、Conjurer Mantle、Corvus Mantle、Death Mantle、Gilded Vestments、Heartcarver Mantle、Ironclad Vestments、Mail Vestments、Occultist Mantle、Ornate Ringmail、Pelt Mantle、Pilgrim Vestments、Plated Vestments、Revered Vestments、Runeforged Cleric Vestments、Runeforged Conjurer Mantle、Runeforged Death Mantle、Runeforged Heartcarver Mantle、Runeforged Ironclad Vestments、Runeforged Mail Vestments、Runeforged Occultist Mantle、Runeforged Pelt Mantle、Runeforged Pilgrim Vestments、Runeforged Plated Vestments、Runeforged Sacrificial Mantle、Runeforged Seastorm Mantle、Runeforged Shaman Mantle、Runeforged Tideseer Mantle、Runeforged Wolfskin Mantle、Runemastered Ancient Mail、Runemastered Cleric Vestments、Runemastered Corvus Mantle、Runemastered Gilded Vestments、Runemastered Ironclad Vestments、Runemastered Mail Vestments、Runemastered Ornate Ringmail、Runemastered Pilgrim Vestments、Runemastered Revered Vestments、Runemastered Sacrificial Mantle、Runemastered Shaman Mantle、Runemastered Tideseer Mantle、Sacrificial Mantle、Seastorm Mantle、Shaman Mantle、Templar Vestments、Tideseer Mantle、Venerated Mantle、Wolfskin Mantle
 
 ### 前缀
 
@@ -1349,254 +1352,7 @@
 
 ## 词缀池 Body Armour#5
 
-适用底子:Armoured Vest、Corsair Coat、Corsair Vest、Exquisite Vest、Hunting Coat、Layered Vest、Leather Vest、Lizardscale Coat、Patchwork Vest、Pathfinder Coat、Quilted Vest、Rhoahide Coat、Riding Coat、Runeforged Corsair Coat、Runeforged Corsair Vest、Runeforged Layered Vest、Runeforged Leather Vest、Runeforged Lizardscale Coat、Runeforged Pathfinder Coat、Runeforged Quilted Vest、Runeforged Rhoahide Coat、Runeforged Runner Vest、Runeforged Scout's Vest、Runeforged Serpentscale Coat、Runeforged Shrouded Vest、Runeforged Slipstrike Vest、Runeforged Smuggler Coat、Runeforged Studded Vest、Runeforged Swiftstalker Coat、Runeforged Wyrmscale Coat、Runemastered Armoured Vest、Runemastered Exquisite Vest、Runemastered Leather Vest、Runemastered Pathfinder Coat、Runemastered Quilted Vest、Runemastered Rhoahide Coat、Runemastered Scout's Vest、Runemastered Serpentscale Coat、Runemastered Shrouded Vest、Runemastered Smuggler Coat、Runemastered Strider Vest、Runemastered Studded Vest、Runner Vest、Scout's Vest、Serpentscale Coat、Shrouded Vest、Slipstrike Vest、Smuggler Coat、Strider Vest、Studded Vest、Swiftstalker Coat、Wyrmscale Coat
-
-### 前缀
-
-#### BaseSpirit:# to Spirit(交易网站 explicit.stat_2704225257, explicit.stat_3981240776;繁中 #精魂)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | Queen's | 78 | +(57-61) to Spirit | 100 |
-| T2 | Princess' | 65 | +(54-56) to Spirit | 200 |
-| T3 | Duchess' | 60 | +(51-53) to Spirit | 300 |
-| T4 | Countess' | 54 | +(47-50) to Spirit | 400 |
-| T5 | Marchioness' | 46 | +(43-46) to Spirit | 500 |
-| T6 | Viscountess' | 33 | +(38-42) to Spirit | 500 |
-| T7 | Baronness' | 25 | +(34-37) to Spirit | 500 |
-| T8 | Lady's | 16 | +(30-33) to Spirit | 500 |
-
-#### IncreasedLife:# to maximum Life(交易网站 explicit.stat_3299347043;繁中 #最大生命)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | Prime | 80 | +(200-214) to maximum Life | 1000 |
-| T2 | Rapturous | 75 | +(190-199) to maximum Life | 1000 |
-| T3 | Vigorous | 70 | +(175-189) to maximum Life | 1000 |
-| T4 | Fecund | 65 | +(150-174) to maximum Life | 1000 |
-| T5 | Athlete's | 60 | +(120-149) to maximum Life | 1000 |
-| T6 | Virile | 54 | +(100-119) to maximum Life | 1000 |
-| T7 | Rotund | 46 | +(85-99) to maximum Life | 1000 |
-| T8 | Robust | 38 | +(70-84) to maximum Life | 1000 |
-| T9 | Stout | 33 | +(60-69) to maximum Life | 1000 |
-| T10 | Stalwart | 24 | +(40-59) to maximum Life | 1000 |
-| T11 | Sanguine | 16 | +(30-39) to maximum Life | 1000 |
-| T12 | Healthy | 6 | +(20-29) to maximum Life | 1000 |
-| T13 | Hale | 1 | +(10-19) to maximum Life | 1000 |
-
-#### LocalEvasionRating:# to Evasion Rating(交易网站 explicit.stat_2144192055;繁中 #閃避值)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | Fugitive | 79 | +(262-300) to Evasion Rating | 1000 |
-| T2 | Lissome | 75 | +(235-261) to Evasion Rating | 1000 |
-| T3 | Adroit | 65 | +(208-234) to Evasion Rating | 1000 |
-| T4 | Elusory | 60 | +(177-207) to Evasion Rating | 1000 |
-| T5 | Vaporous | 54 | +(147-176) to Evasion Rating | 1000 |
-| T6 | Phased | 46 | +(117-146) to Evasion Rating | 1000 |
-| T7 | Blurred | 33 | +(88-116) to Evasion Rating | 1000 |
-| T8 | Fleet | 25 | +(67-87) to Evasion Rating | 1000 |
-| T9 | Acrobat's | 16 | +(47-66) to Evasion Rating | 1000 |
-| T10 | Dancer's | 8 | +(19-46) to Evasion Rating | 1000 |
-| T11 | Agile | 1 | +(11-18) to Evasion Rating | 1000 |
-
-#### LocalEvasionRatingIncreasePercent:#% increased Evasion Rating(交易网站 explicit.stat_2106365538;繁中 增加#%閃避值)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | Illusion's | 75 | (101-110)% increased Evasion Rating | 1000 |
-| T2 | Mirage's | 65 | (92-100)% increased Evasion Rating | 1000 |
-| T3 | Nightmare's | 60 | (80-91)% increased Evasion Rating | 1000 |
-| T4 | Phantasm's | 54 | (68-79)% increased Evasion Rating | 1000 |
-| T5 | Wraith's | 46 | (56-67)% increased Evasion Rating | 1000 |
-| T6 | Spectre's | 33 | (43-55)% increased Evasion Rating | 1000 |
-| T7 | Ghost's | 16 | (27-42)% increased Evasion Rating | 1000 |
-| T8 | Shade's | 2 | (15-26)% increased Evasion Rating | 1000 |
-
-#### LocalIncreasedEvasionAndBase:#% increased Evasion Rating(交易网站 explicit.stat_2106365538, explicit.stat_2144192055;繁中 增加#%閃避值)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | Antelope's | 78 | (39-42)% increased Evasion Rating<br>+(71-90) to Evasion Rating | 1000 |
-| T2 | Caribou's | 60 | (33-38)% increased Evasion Rating<br>+(54-70) to Evasion Rating | 1000 |
-| T3 | Deer's | 46 | (27-32)% increased Evasion Rating<br>+(39-53) to Evasion Rating | 1000 |
-| T4 | Moose's | 33 | (21-26)% increased Evasion Rating<br>+(27-38) to Evasion Rating | 1000 |
-| T5 | Buck's | 16 | (14-20)% increased Evasion Rating<br>+(7-26) to Evasion Rating | 1000 |
-| T6 | Impala's | 8 | (6-13)% increased Evasion Rating<br>+(4-6) to Evasion Rating | 1000 |
-
-#### LocalIncreasedEvasionAndLife:#% increased Evasion Rating(交易网站 explicit.stat_2106365538, explicit.stat_3299347043;繁中 增加#%閃避值)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | Stag's | 78 | (39-42)% increased Evasion Rating<br>+(42-49) to maximum Life | 1000 |
-| T2 | Ibex's | 60 | (33-38)% increased Evasion Rating<br>+(33-41) to maximum Life | 1000 |
-| T3 | Ram's | 46 | (27-32)% increased Evasion Rating<br>+(26-32) to maximum Life | 1000 |
-| T4 | Mouflon's | 33 | (21-26)% increased Evasion Rating<br>+(20-25) to maximum Life | 1000 |
-| T5 | Fawn's | 16 | (14-20)% increased Evasion Rating<br>+(11-19) to maximum Life | 1000 |
-| T6 | Flea's | 8 | (6-13)% increased Evasion Rating<br>+(7-10) to maximum Life | 1000 |
-
-#### ThornsPhysicalDamage:# to # Physical Thorns damage(交易网站 explicit.stat_2881298780;繁中 无)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | Jagged | 74 | (101-151) to (152-220) Physical Thorns damage | 1000 |
-| T2 | Edged | 63 | (64-97) to (98-145) Physical Thorns damage | 1000 |
-| T3 | Spiked | 48 | (40-60) to (61-92) Physical Thorns damage | 1000 |
-| T4 | Pointed | 38 | (24-35) to (36-53) Physical Thorns damage | 1000 |
-| T5 | Barbed | 19 | (11-16) to (17-23) Physical Thorns damage | 1000 |
-| T6 | Spiny | 10 | (5-7) to (7-10) Physical Thorns damage | 1000 |
-| T7 | Thorny | 1 | (1-2) to (3-4) Physical Thorns damage | 未知 |
-
-### 后缀
-
-#### ChaosResistance:#% to Chaos Resistance(交易网站 explicit.stat_2923486259;繁中 #%混沌抗性)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of Bameth | 81 | +(24-27)% to Chaos Resistance | 250 |
-| T2 | of Exile | 68 | +(20-23)% to Chaos Resistance | 250 |
-| T3 | of Expulsion | 56 | +(16-19)% to Chaos Resistance | 250 |
-| T4 | of Eviction | 44 | +(12-15)% to Chaos Resistance | 250 |
-| T5 | of Banishment | 30 | +(8-11)% to Chaos Resistance | 250 |
-| T6 | of the Lost | 16 | +(4-7)% to Chaos Resistance | 250 |
-
-#### ColdResistance:#% to Cold Resistance(交易网站 explicit.stat_4220027924;繁中 #%冰冷抗性)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of Haast | 82 | +(41-45)% to Cold Resistance | 1000 |
-| T2 | of the Ice | 71 | +(36-40)% to Cold Resistance | 1000 |
-| T3 | of the Polar Bear | 60 | +(31-35)% to Cold Resistance | 1000 |
-| T4 | of the Walrus | 50 | +(26-30)% to Cold Resistance | 1000 |
-| T5 | of the Yeti | 38 | +(21-25)% to Cold Resistance | 1000 |
-| T6 | of the Narwhal | 26 | +(16-20)% to Cold Resistance | 1000 |
-| T7 | of the Penguin | 14 | +(11-15)% to Cold Resistance | 1000 |
-| T8 | of the Seal | 1 | +(6-10)% to Cold Resistance | 1000 |
-
-#### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of the Phantom | 74 | +(31-33) to Dexterity | 未知 |
-| T2 | of the Jaguar | 66 | +(28-30) to Dexterity | 未知 |
-| T3 | of the Leopard | 55 | +(25-27) to Dexterity | 未知 |
-| T4 | of the Panther | 44 | +(21-24) to Dexterity | 未知 |
-| T5 | of the Falcon | 33 | +(17-20) to Dexterity | 未知 |
-| T6 | of the Fox | 22 | +(13-16) to Dexterity | 未知 |
-| T7 | of the Lynx | 11 | +(9-12) to Dexterity | 未知 |
-| T8 | of the Mongoose | 1 | +(5-8) to Dexterity | 未知 |
-
-#### EvasionAppliesToDeflection:Gain Deflection Rating equal to #% of Evasion Rating(交易网站 explicit.stat_3033371881;繁中 獲得等同#%閃避值的偏斜值)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of Warping | 81 | Gain Deflection Rating equal to (24-26)% of Evasion Rating | 未知 |
-| T2 | of Flexure | 66 | Gain Deflection Rating equal to (21-23)% of Evasion Rating | 未知 |
-| T3 | of Diversion | 48 | Gain Deflection Rating equal to (18-20)% of Evasion Rating | 未知 |
-| T4 | of Curvation | 36 | Gain Deflection Rating equal to (15-17)% of Evasion Rating | 未知 |
-| T5 | of Bending | 16 | Gain Deflection Rating equal to (12-14)% of Evasion Rating | 未知 |
-| T6 | of Deflecting | 1 | Gain Deflection Rating equal to (8-11)% of Evasion Rating | 未知 |
-
-#### FireResistance:#% to Fire Resistance(交易网站 explicit.stat_3372524247;繁中 #%火焰抗性)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of Tzteosh | 82 | +(41-45)% to Fire Resistance | 1000 |
-| T2 | of Magma | 71 | +(36-40)% to Fire Resistance | 1000 |
-| T3 | of the Volcano | 60 | +(31-35)% to Fire Resistance | 1000 |
-| T4 | of the Furnace | 48 | +(26-30)% to Fire Resistance | 1000 |
-| T5 | of the Kiln | 36 | +(21-25)% to Fire Resistance | 1000 |
-| T6 | of the Drake | 24 | +(16-20)% to Fire Resistance | 1000 |
-| T7 | of the Salamander | 12 | +(11-15)% to Fire Resistance | 1000 |
-| T8 | of the Whelpling | 1 | +(6-10)% to Fire Resistance | 1000 |
-
-#### LifeRegeneration:# Life Regeneration per second(交易网站 explicit.stat_3325883026;繁中 #每秒生命回復)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of the Phoenix | 81 | (33.1-36) Life Regeneration per second | 1000 |
-| T2 | of Immortality | 75 | (29.1-33) Life Regeneration per second | 1000 |
-| T3 | of Resurgence | 68 | (23.1-29) Life Regeneration per second | 1000 |
-| T4 | of Recuperation | 58 | (18.1-23) Life Regeneration per second | 1000 |
-| T5 | of Convalescence | 47 | (13.1-18) Life Regeneration per second | 1000 |
-| T6 | of the Troll | 35 | (9.1-13) Life Regeneration per second | 1000 |
-| T7 | of the Hydra | 26 | (6.1-9) Life Regeneration per second | 1000 |
-| T8 | of the Starfish | 17 | (4.1-6) Life Regeneration per second | 1000 |
-| T9 | of the Flatworm | 11 | (3.1-4) Life Regeneration per second | 1000 |
-| T10 | of the Lizard | 5 | (2.1-3) Life Regeneration per second | 1000 |
-| T11 | of the Newt | 1 | (1-2) Life Regeneration per second | 1000 |
-
-#### LightningResistance:#% to Lightning Resistance(交易网站 explicit.stat_1671376347;繁中 #%閃電抗性)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of Ephij | 82 | +(41-45)% to Lightning Resistance | 1000 |
-| T2 | of the Lightning | 71 | +(36-40)% to Lightning Resistance | 1000 |
-| T3 | of the Maelstrom | 60 | +(31-35)% to Lightning Resistance | 1000 |
-| T4 | of the Tempest | 49 | +(26-30)% to Lightning Resistance | 1000 |
-| T5 | of the Thunderhead | 37 | +(21-25)% to Lightning Resistance | 1000 |
-| T6 | of the Storm | 25 | +(16-20)% to Lightning Resistance | 1000 |
-| T7 | of the Squall | 13 | +(11-15)% to Lightning Resistance | 1000 |
-| T8 | of the Cloud | 1 | +(6-10)% to Lightning Resistance | 1000 |
-
-#### LocalAttributeRequirements:#% increased Attribute Requirements(交易网站 explicit.stat_3639275092;繁中 增加#%能力值需求)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of the Proficient | 60 | 35% reduced Attribute Requirements | 未知 |
-| T2 | of the Skilled | 52 | 30% reduced Attribute Requirements | 未知 |
-| T3 | of the Talented | 40 | 25% reduced Attribute Requirements | 未知 |
-| T4 | of the Apt | 32 | 20% reduced Attribute Requirements | 未知 |
-| T5 | of the Worthy | 24 | 15% reduced Attribute Requirements | 未知 |
-
-#### ReducedBleedDuration:#% increased Duration of Bleeding on You(交易网站 explicit.stat_1692879867;繁中 增加#%你身上的流血持續時間)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of Staunching | 76 | (60-56)% reduced Duration of Bleeding on You | 500 |
-| T2 | of Assuaging | 64 | (55-51)% reduced Duration of Bleeding on You | 500 |
-| T3 | of Allaying | 50 | (50-46)% reduced Duration of Bleeding on You | 500 |
-| T4 | of Alleviation | 37 | (45-41)% reduced Duration of Bleeding on You | 500 |
-| T5 | of Sealing | 21 | (40-36)% reduced Duration of Bleeding on You | 500 |
-
-#### ReducedBurnDuration:#% reduced Ignite Duration on you(交易网站 explicit.stat_986397080;繁中 減少#%你身上的點燃持續時間)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of Dousing | 76 | (56-60)% reduced Ignite Duration on you | 500 |
-| T2 | of Quenching | 64 | (51-55)% reduced Ignite Duration on you | 500 |
-| T3 | of Quelling | 50 | (46-50)% reduced Ignite Duration on you | 500 |
-| T4 | of Quashing | 37 | (41-45)% reduced Ignite Duration on you | 500 |
-| T5 | of Damping | 21 | (36-40)% reduced Ignite Duration on you | 500 |
-
-#### ReducedPoisonDuration:#% increased Poison Duration on you(交易网站 explicit.stat_3301100256;繁中 增加#%你身上的中毒持續時間)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of the Antidote | 76 | (60-56)% reduced Poison Duration on you | 500 |
-| T2 | of the Panacea | 64 | (55-51)% reduced Poison Duration on you | 500 |
-| T3 | of the Cure | 50 | (50-46)% reduced Poison Duration on you | 500 |
-| T4 | of the Remedy | 37 | (45-41)% reduced Poison Duration on you | 500 |
-| T5 | of the Antitoxin | 21 | (40-36)% reduced Poison Duration on you | 500 |
-
-#### StunThreshold:# to Stun Threshold(交易网站 explicit.stat_915769802;繁中 暈眩門檻#)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of Obsidian Skin | 72 | +(254-304) to Stun Threshold | 800 |
-| T2 | of Corundum Skin | 63 | +(207-253) to Stun Threshold | 800 |
-| T3 | of Adamantite Skin | 54 | +(164-206) to Stun Threshold | 800 |
-| T4 | of Platinum Skin | 45 | +(125-163) to Stun Threshold | 800 |
-| T5 | of Granite Skin | 36 | +(98-124) to Stun Threshold | 800 |
-| T6 | of Steel Skin | 29 | +(73-97) to Stun Threshold | 800 |
-| T7 | of Iron Skin | 22 | +(50-72) to Stun Threshold | 800 |
-| T8 | of Stone Skin | 15 | +(30-49) to Stun Threshold | 800 |
-| T9 | of Reinforced Skin | 8 | +(12-29) to Stun Threshold | 800 |
-| T10 | of Thick Skin | 1 | +(6-11) to Stun Threshold | 800 |
-
-## 词缀池 Body Armour#6
-
-适用底子:Barbarian Plate、Champion Cuirass、Chieftain Cuirass、Conqueror Plate、Elegant Plate、Full Plate、Fur Plate、Heavy Plate、Iron Cuirass、Juggernaut Plate、Maraketh Cuirass、Ornate Plate、Raider Plate、Rugged Cuirass、Runeforged Champion Cuirass、Runeforged Chieftain Cuirass、Runeforged Conqueror Plate、Runeforged Elegant Plate、Runeforged Full Plate、Runeforged Fur Plate、Runeforged Heavy Plate、Runeforged Iron Cuirass、Runeforged Juggernaut Plate、Runeforged Maraketh Cuirass、Runeforged Ornate Plate、Runeforged Raider Plate、Runeforged Rusted Cuirass、Runeforged Soldier Cuirass、Runeforged Steel Plate、Runeforged Stone Cuirass、Runeforged Utzaal Cuirass、Runeforged Vaal Cuirass、Runeforged Warlord Cuirass、Runemastered Full Plate、Runemastered Iron Cuirass、Runemastered Maraketh Cuirass、Runemastered Rusted Cuirass、Runemastered Steel Plate、Runemastered Vaal Cuirass、Rusted Cuirass、Sandsworn Cuirass、Soldier Cuirass、Steel Plate、Stone Cuirass、Utzaal Cuirass、Vaal Cuirass、Warlord Cuirass
+适用底子:Barbarian Plate、Champion Cuirass、Chieftain Cuirass、Colosseum Plate、Conqueror Plate、Elegant Plate、Full Plate、Fur Plate、Glorious Plate、Heavy Plate、Iron Cuirass、Juggernaut Plate、Maraketh Cuirass、Ornate Plate、Raider Plate、Rugged Cuirass、Runeforged Champion Cuirass、Runeforged Chieftain Cuirass、Runeforged Conqueror Plate、Runeforged Elegant Plate、Runeforged Full Plate、Runeforged Fur Plate、Runeforged Heavy Plate、Runeforged Iron Cuirass、Runeforged Juggernaut Plate、Runeforged Maraketh Cuirass、Runeforged Ornate Plate、Runeforged Raider Plate、Runeforged Rusted Cuirass、Runeforged Soldier Cuirass、Runeforged Steel Plate、Runeforged Stone Cuirass、Runeforged Utzaal Cuirass、Runeforged Vaal Cuirass、Runeforged Warlord Cuirass、Runemastered Full Plate、Runemastered Iron Cuirass、Runemastered Maraketh Cuirass、Runemastered Rusted Cuirass、Runemastered Steel Plate、Runemastered Vaal Cuirass、Rusted Cuirass、Sandsworn Cuirass、Soldier Cuirass、Steel Plate、Stone Cuirass、Utzaal Cuirass、Vaal Cuirass、Warlord Cuirass
 
 ### 前缀
 
@@ -1825,6 +1581,253 @@
 | T6 | of the Bear | 22 | +(13-16) to Strength | 未知 |
 | T7 | of the Wrestler | 11 | +(9-12) to Strength | 未知 |
 | T8 | of the Brute | 1 | +(5-8) to Strength | 未知 |
+
+#### StunThreshold:# to Stun Threshold(交易网站 explicit.stat_915769802;繁中 暈眩門檻#)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Obsidian Skin | 72 | +(254-304) to Stun Threshold | 800 |
+| T2 | of Corundum Skin | 63 | +(207-253) to Stun Threshold | 800 |
+| T3 | of Adamantite Skin | 54 | +(164-206) to Stun Threshold | 800 |
+| T4 | of Platinum Skin | 45 | +(125-163) to Stun Threshold | 800 |
+| T5 | of Granite Skin | 36 | +(98-124) to Stun Threshold | 800 |
+| T6 | of Steel Skin | 29 | +(73-97) to Stun Threshold | 800 |
+| T7 | of Iron Skin | 22 | +(50-72) to Stun Threshold | 800 |
+| T8 | of Stone Skin | 15 | +(30-49) to Stun Threshold | 800 |
+| T9 | of Reinforced Skin | 8 | +(12-29) to Stun Threshold | 800 |
+| T10 | of Thick Skin | 1 | +(6-11) to Stun Threshold | 800 |
+
+## 词缀池 Body Armour#6
+
+适用底子:Corsair Coat、Corsair Vest、Exquisite Vest、Hardleather Coat、Hunting Coat、Layered Vest、Leather Vest、Lizardscale Coat、Patchwork Vest、Pathfinder Coat、Quilted Vest、Rhoahide Coat、Riding Coat、Runeforged Corsair Coat、Runeforged Corsair Vest、Runeforged Layered Vest、Runeforged Leather Vest、Runeforged Lizardscale Coat、Runeforged Pathfinder Coat、Runeforged Quilted Vest、Runeforged Rhoahide Coat、Runeforged Runner Vest、Runeforged Scout's Vest、Runeforged Serpentscale Coat、Runeforged Shrouded Vest、Runeforged Slipstrike Vest、Runeforged Smuggler Coat、Runeforged Studded Vest、Runeforged Swiftstalker Coat、Runeforged Wyrmscale Coat、Runemastered Exquisite Vest、Runemastered Leather Vest、Runemastered Pathfinder Coat、Runemastered Quilted Vest、Runemastered Rhoahide Coat、Runemastered Scout's Vest、Runemastered Serpentscale Coat、Runemastered Shrouded Vest、Runemastered Smuggler Coat、Runemastered Strider Vest、Runemastered Studded Vest、Runner Vest、Scout's Vest、Serpentscale Coat、Shrouded Vest、Slipstrike Vest、Smuggler Coat、Strider Vest、Studded Vest、Swiftstalker Coat、Wyrmscale Coat
+
+### 前缀
+
+#### BaseSpirit:# to Spirit(交易网站 explicit.stat_2704225257, explicit.stat_3981240776;繁中 #精魂)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Queen's | 78 | +(57-61) to Spirit | 100 |
+| T2 | Princess' | 65 | +(54-56) to Spirit | 200 |
+| T3 | Duchess' | 60 | +(51-53) to Spirit | 300 |
+| T4 | Countess' | 54 | +(47-50) to Spirit | 400 |
+| T5 | Marchioness' | 46 | +(43-46) to Spirit | 500 |
+| T6 | Viscountess' | 33 | +(38-42) to Spirit | 500 |
+| T7 | Baronness' | 25 | +(34-37) to Spirit | 500 |
+| T8 | Lady's | 16 | +(30-33) to Spirit | 500 |
+
+#### IncreasedLife:# to maximum Life(交易网站 explicit.stat_3299347043;繁中 #最大生命)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Prime | 80 | +(200-214) to maximum Life | 1000 |
+| T2 | Rapturous | 75 | +(190-199) to maximum Life | 1000 |
+| T3 | Vigorous | 70 | +(175-189) to maximum Life | 1000 |
+| T4 | Fecund | 65 | +(150-174) to maximum Life | 1000 |
+| T5 | Athlete's | 60 | +(120-149) to maximum Life | 1000 |
+| T6 | Virile | 54 | +(100-119) to maximum Life | 1000 |
+| T7 | Rotund | 46 | +(85-99) to maximum Life | 1000 |
+| T8 | Robust | 38 | +(70-84) to maximum Life | 1000 |
+| T9 | Stout | 33 | +(60-69) to maximum Life | 1000 |
+| T10 | Stalwart | 24 | +(40-59) to maximum Life | 1000 |
+| T11 | Sanguine | 16 | +(30-39) to maximum Life | 1000 |
+| T12 | Healthy | 6 | +(20-29) to maximum Life | 1000 |
+| T13 | Hale | 1 | +(10-19) to maximum Life | 1000 |
+
+#### LocalEvasionRating:# to Evasion Rating(交易网站 explicit.stat_2144192055;繁中 #閃避值)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Fugitive | 79 | +(262-300) to Evasion Rating | 1000 |
+| T2 | Lissome | 75 | +(235-261) to Evasion Rating | 1000 |
+| T3 | Adroit | 65 | +(208-234) to Evasion Rating | 1000 |
+| T4 | Elusory | 60 | +(177-207) to Evasion Rating | 1000 |
+| T5 | Vaporous | 54 | +(147-176) to Evasion Rating | 1000 |
+| T6 | Phased | 46 | +(117-146) to Evasion Rating | 1000 |
+| T7 | Blurred | 33 | +(88-116) to Evasion Rating | 1000 |
+| T8 | Fleet | 25 | +(67-87) to Evasion Rating | 1000 |
+| T9 | Acrobat's | 16 | +(47-66) to Evasion Rating | 1000 |
+| T10 | Dancer's | 8 | +(19-46) to Evasion Rating | 1000 |
+| T11 | Agile | 1 | +(11-18) to Evasion Rating | 1000 |
+
+#### LocalEvasionRatingIncreasePercent:#% increased Evasion Rating(交易网站 explicit.stat_2106365538;繁中 增加#%閃避值)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Illusion's | 75 | (101-110)% increased Evasion Rating | 1000 |
+| T2 | Mirage's | 65 | (92-100)% increased Evasion Rating | 1000 |
+| T3 | Nightmare's | 60 | (80-91)% increased Evasion Rating | 1000 |
+| T4 | Phantasm's | 54 | (68-79)% increased Evasion Rating | 1000 |
+| T5 | Wraith's | 46 | (56-67)% increased Evasion Rating | 1000 |
+| T6 | Spectre's | 33 | (43-55)% increased Evasion Rating | 1000 |
+| T7 | Ghost's | 16 | (27-42)% increased Evasion Rating | 1000 |
+| T8 | Shade's | 2 | (15-26)% increased Evasion Rating | 1000 |
+
+#### LocalIncreasedEvasionAndBase:#% increased Evasion Rating(交易网站 explicit.stat_2106365538, explicit.stat_2144192055;繁中 增加#%閃避值)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Antelope's | 78 | (39-42)% increased Evasion Rating<br>+(71-90) to Evasion Rating | 1000 |
+| T2 | Caribou's | 60 | (33-38)% increased Evasion Rating<br>+(54-70) to Evasion Rating | 1000 |
+| T3 | Deer's | 46 | (27-32)% increased Evasion Rating<br>+(39-53) to Evasion Rating | 1000 |
+| T4 | Moose's | 33 | (21-26)% increased Evasion Rating<br>+(27-38) to Evasion Rating | 1000 |
+| T5 | Buck's | 16 | (14-20)% increased Evasion Rating<br>+(7-26) to Evasion Rating | 1000 |
+| T6 | Impala's | 8 | (6-13)% increased Evasion Rating<br>+(4-6) to Evasion Rating | 1000 |
+
+#### LocalIncreasedEvasionAndLife:#% increased Evasion Rating(交易网站 explicit.stat_2106365538, explicit.stat_3299347043;繁中 增加#%閃避值)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Stag's | 78 | (39-42)% increased Evasion Rating<br>+(42-49) to maximum Life | 1000 |
+| T2 | Ibex's | 60 | (33-38)% increased Evasion Rating<br>+(33-41) to maximum Life | 1000 |
+| T3 | Ram's | 46 | (27-32)% increased Evasion Rating<br>+(26-32) to maximum Life | 1000 |
+| T4 | Mouflon's | 33 | (21-26)% increased Evasion Rating<br>+(20-25) to maximum Life | 1000 |
+| T5 | Fawn's | 16 | (14-20)% increased Evasion Rating<br>+(11-19) to maximum Life | 1000 |
+| T6 | Flea's | 8 | (6-13)% increased Evasion Rating<br>+(7-10) to maximum Life | 1000 |
+
+#### ThornsPhysicalDamage:# to # Physical Thorns damage(交易网站 explicit.stat_2881298780;繁中 无)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Jagged | 74 | (101-151) to (152-220) Physical Thorns damage | 1000 |
+| T2 | Edged | 63 | (64-97) to (98-145) Physical Thorns damage | 1000 |
+| T3 | Spiked | 48 | (40-60) to (61-92) Physical Thorns damage | 1000 |
+| T4 | Pointed | 38 | (24-35) to (36-53) Physical Thorns damage | 1000 |
+| T5 | Barbed | 19 | (11-16) to (17-23) Physical Thorns damage | 1000 |
+| T6 | Spiny | 10 | (5-7) to (7-10) Physical Thorns damage | 1000 |
+| T7 | Thorny | 1 | (1-2) to (3-4) Physical Thorns damage | 未知 |
+
+### 后缀
+
+#### ChaosResistance:#% to Chaos Resistance(交易网站 explicit.stat_2923486259;繁中 #%混沌抗性)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Bameth | 81 | +(24-27)% to Chaos Resistance | 250 |
+| T2 | of Exile | 68 | +(20-23)% to Chaos Resistance | 250 |
+| T3 | of Expulsion | 56 | +(16-19)% to Chaos Resistance | 250 |
+| T4 | of Eviction | 44 | +(12-15)% to Chaos Resistance | 250 |
+| T5 | of Banishment | 30 | +(8-11)% to Chaos Resistance | 250 |
+| T6 | of the Lost | 16 | +(4-7)% to Chaos Resistance | 250 |
+
+#### ColdResistance:#% to Cold Resistance(交易网站 explicit.stat_4220027924;繁中 #%冰冷抗性)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Haast | 82 | +(41-45)% to Cold Resistance | 1000 |
+| T2 | of the Ice | 71 | +(36-40)% to Cold Resistance | 1000 |
+| T3 | of the Polar Bear | 60 | +(31-35)% to Cold Resistance | 1000 |
+| T4 | of the Walrus | 50 | +(26-30)% to Cold Resistance | 1000 |
+| T5 | of the Yeti | 38 | +(21-25)% to Cold Resistance | 1000 |
+| T6 | of the Narwhal | 26 | +(16-20)% to Cold Resistance | 1000 |
+| T7 | of the Penguin | 14 | +(11-15)% to Cold Resistance | 1000 |
+| T8 | of the Seal | 1 | +(6-10)% to Cold Resistance | 1000 |
+
+#### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of the Phantom | 74 | +(31-33) to Dexterity | 未知 |
+| T2 | of the Jaguar | 66 | +(28-30) to Dexterity | 未知 |
+| T3 | of the Leopard | 55 | +(25-27) to Dexterity | 未知 |
+| T4 | of the Panther | 44 | +(21-24) to Dexterity | 未知 |
+| T5 | of the Falcon | 33 | +(17-20) to Dexterity | 未知 |
+| T6 | of the Fox | 22 | +(13-16) to Dexterity | 未知 |
+| T7 | of the Lynx | 11 | +(9-12) to Dexterity | 未知 |
+| T8 | of the Mongoose | 1 | +(5-8) to Dexterity | 未知 |
+
+#### EvasionAppliesToDeflection:Gain Deflection Rating equal to #% of Evasion Rating(交易网站 explicit.stat_3033371881;繁中 獲得等同#%閃避值的偏斜值)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Warping | 81 | Gain Deflection Rating equal to (24-26)% of Evasion Rating | 未知 |
+| T2 | of Flexure | 66 | Gain Deflection Rating equal to (21-23)% of Evasion Rating | 未知 |
+| T3 | of Diversion | 48 | Gain Deflection Rating equal to (18-20)% of Evasion Rating | 未知 |
+| T4 | of Curvation | 36 | Gain Deflection Rating equal to (15-17)% of Evasion Rating | 未知 |
+| T5 | of Bending | 16 | Gain Deflection Rating equal to (12-14)% of Evasion Rating | 未知 |
+| T6 | of Deflecting | 1 | Gain Deflection Rating equal to (8-11)% of Evasion Rating | 未知 |
+
+#### FireResistance:#% to Fire Resistance(交易网站 explicit.stat_3372524247;繁中 #%火焰抗性)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Tzteosh | 82 | +(41-45)% to Fire Resistance | 1000 |
+| T2 | of Magma | 71 | +(36-40)% to Fire Resistance | 1000 |
+| T3 | of the Volcano | 60 | +(31-35)% to Fire Resistance | 1000 |
+| T4 | of the Furnace | 48 | +(26-30)% to Fire Resistance | 1000 |
+| T5 | of the Kiln | 36 | +(21-25)% to Fire Resistance | 1000 |
+| T6 | of the Drake | 24 | +(16-20)% to Fire Resistance | 1000 |
+| T7 | of the Salamander | 12 | +(11-15)% to Fire Resistance | 1000 |
+| T8 | of the Whelpling | 1 | +(6-10)% to Fire Resistance | 1000 |
+
+#### LifeRegeneration:# Life Regeneration per second(交易网站 explicit.stat_3325883026;繁中 #每秒生命回復)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of the Phoenix | 81 | (33.1-36) Life Regeneration per second | 1000 |
+| T2 | of Immortality | 75 | (29.1-33) Life Regeneration per second | 1000 |
+| T3 | of Resurgence | 68 | (23.1-29) Life Regeneration per second | 1000 |
+| T4 | of Recuperation | 58 | (18.1-23) Life Regeneration per second | 1000 |
+| T5 | of Convalescence | 47 | (13.1-18) Life Regeneration per second | 1000 |
+| T6 | of the Troll | 35 | (9.1-13) Life Regeneration per second | 1000 |
+| T7 | of the Hydra | 26 | (6.1-9) Life Regeneration per second | 1000 |
+| T8 | of the Starfish | 17 | (4.1-6) Life Regeneration per second | 1000 |
+| T9 | of the Flatworm | 11 | (3.1-4) Life Regeneration per second | 1000 |
+| T10 | of the Lizard | 5 | (2.1-3) Life Regeneration per second | 1000 |
+| T11 | of the Newt | 1 | (1-2) Life Regeneration per second | 1000 |
+
+#### LightningResistance:#% to Lightning Resistance(交易网站 explicit.stat_1671376347;繁中 #%閃電抗性)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Ephij | 82 | +(41-45)% to Lightning Resistance | 1000 |
+| T2 | of the Lightning | 71 | +(36-40)% to Lightning Resistance | 1000 |
+| T3 | of the Maelstrom | 60 | +(31-35)% to Lightning Resistance | 1000 |
+| T4 | of the Tempest | 49 | +(26-30)% to Lightning Resistance | 1000 |
+| T5 | of the Thunderhead | 37 | +(21-25)% to Lightning Resistance | 1000 |
+| T6 | of the Storm | 25 | +(16-20)% to Lightning Resistance | 1000 |
+| T7 | of the Squall | 13 | +(11-15)% to Lightning Resistance | 1000 |
+| T8 | of the Cloud | 1 | +(6-10)% to Lightning Resistance | 1000 |
+
+#### LocalAttributeRequirements:#% increased Attribute Requirements(交易网站 explicit.stat_3639275092;繁中 增加#%能力值需求)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of the Proficient | 60 | 35% reduced Attribute Requirements | 未知 |
+| T2 | of the Skilled | 52 | 30% reduced Attribute Requirements | 未知 |
+| T3 | of the Talented | 40 | 25% reduced Attribute Requirements | 未知 |
+| T4 | of the Apt | 32 | 20% reduced Attribute Requirements | 未知 |
+| T5 | of the Worthy | 24 | 15% reduced Attribute Requirements | 未知 |
+
+#### ReducedBleedDuration:#% increased Duration of Bleeding on You(交易网站 explicit.stat_1692879867;繁中 增加#%你身上的流血持續時間)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Staunching | 76 | (60-56)% reduced Duration of Bleeding on You | 500 |
+| T2 | of Assuaging | 64 | (55-51)% reduced Duration of Bleeding on You | 500 |
+| T3 | of Allaying | 50 | (50-46)% reduced Duration of Bleeding on You | 500 |
+| T4 | of Alleviation | 37 | (45-41)% reduced Duration of Bleeding on You | 500 |
+| T5 | of Sealing | 21 | (40-36)% reduced Duration of Bleeding on You | 500 |
+
+#### ReducedBurnDuration:#% reduced Ignite Duration on you(交易网站 explicit.stat_986397080;繁中 減少#%你身上的點燃持續時間)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Dousing | 76 | (56-60)% reduced Ignite Duration on you | 500 |
+| T2 | of Quenching | 64 | (51-55)% reduced Ignite Duration on you | 500 |
+| T3 | of Quelling | 50 | (46-50)% reduced Ignite Duration on you | 500 |
+| T4 | of Quashing | 37 | (41-45)% reduced Ignite Duration on you | 500 |
+| T5 | of Damping | 21 | (36-40)% reduced Ignite Duration on you | 500 |
+
+#### ReducedPoisonDuration:#% increased Poison Duration on you(交易网站 explicit.stat_3301100256;繁中 增加#%你身上的中毒持續時間)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of the Antidote | 76 | (60-56)% reduced Poison Duration on you | 500 |
+| T2 | of the Panacea | 64 | (55-51)% reduced Poison Duration on you | 500 |
+| T3 | of the Cure | 50 | (50-46)% reduced Poison Duration on you | 500 |
+| T4 | of the Remedy | 37 | (45-41)% reduced Poison Duration on you | 500 |
+| T5 | of the Antitoxin | 21 | (40-36)% reduced Poison Duration on you | 500 |
 
 #### StunThreshold:# to Stun Threshold(交易网站 explicit.stat_915769802;繁中 暈眩門檻#)
 

@@ -1,11 +1,12 @@
 # Buckler(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.3;repoe 0.5.5.10;trade2 546ebdeb83e2
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
 
 ## 底子
 
 | 底子 | 繁中 | 掉落等级 | 需求 | 基础属性 | 固有词条 | 词缀池 |
 |---|---|---|---|---|---|---|
+| Aegis Buckler | — | 65 | dexterity 91 intelligence 0 level 65 strength 0 | block 20 evasion 148-148 | — | Buckler#1 |
 | Ancient Buckler | 遠古輕盾 | 75 | dexterity 107 intelligence 0 level 75 strength 0 | block 20 evasion 178-178 | — | Buckler#1 |
 | Array Buckler | 排列輕盾 | 55 | dexterity 78 intelligence 0 level 55 strength 0 | block 20 evasion 126-126 | — | Buckler#1 |
 | Bladeguard Buckler | 刃衛輕盾 | 61 | dexterity 86 intelligence 0 level 61 strength 0 | block 20 evasion 139-139 | — | Buckler#1 |
@@ -55,7 +56,7 @@
 
 ## 词缀池 Buckler#1
 
-适用底子:Ancient Buckler、Array Buckler、Bladeguard Buckler、Coiled Buckler、Desert Buckler、Edged Buckler、Gutspike Buckler、Iron Buckler、Jingling Buckler、Laminate Buckler、Leather Buckler、Oak Buckler、Ornate Buckler、Painted Buckler、Pearl Buckler、Plated Buckler、Ridged Buckler、Ringed Buckler、Runeforged Ancient Buckler、Runeforged Bladeguard Buckler、Runeforged Desert Buckler、Runeforged Edged Buckler、Runeforged Gutspike Buckler、Runeforged Iron Buckler、Runeforged Jingling Buckler、Runeforged Laminate Buckler、Runeforged Leather Buckler、Runeforged Ornate Buckler、Runeforged Pearl Buckler、Runeforged Plated Buckler、Runeforged Ridged Buckler、Runeforged Ringed Buckler、Runeforged Spiked Buckler、Runeforged Spikeward Buckler、Runeforged Wooden Buckler、Runemastered Array Buckler、Runemastered Iron Buckler、Runemastered Leather Buckler、Runemastered Ornate Buckler、Runemastered Plated Buckler、Runemastered Ridged Buckler、Runemastered Spiked Buckler、Runemastered Wooden Buckler、Spiked Buckler、Spikeward Buckler、Wooden Buckler
+适用底子:Aegis Buckler、Ancient Buckler、Array Buckler、Bladeguard Buckler、Coiled Buckler、Desert Buckler、Edged Buckler、Gutspike Buckler、Iron Buckler、Jingling Buckler、Laminate Buckler、Leather Buckler、Oak Buckler、Ornate Buckler、Painted Buckler、Pearl Buckler、Plated Buckler、Ridged Buckler、Ringed Buckler、Runeforged Ancient Buckler、Runeforged Bladeguard Buckler、Runeforged Desert Buckler、Runeforged Edged Buckler、Runeforged Gutspike Buckler、Runeforged Iron Buckler、Runeforged Jingling Buckler、Runeforged Laminate Buckler、Runeforged Leather Buckler、Runeforged Ornate Buckler、Runeforged Pearl Buckler、Runeforged Plated Buckler、Runeforged Ridged Buckler、Runeforged Ringed Buckler、Runeforged Spiked Buckler、Runeforged Spikeward Buckler、Runeforged Wooden Buckler、Runemastered Array Buckler、Runemastered Iron Buckler、Runemastered Leather Buckler、Runemastered Ornate Buckler、Runemastered Plated Buckler、Runemastered Ridged Buckler、Runemastered Spiked Buckler、Runemastered Wooden Buckler、Spiked Buckler、Spikeward Buckler、Wooden Buckler
 
 ### 前缀
 
@@ -276,7 +277,7 @@
 
 ## 词缀池 Buckler#2
 
-适用底子:Avian Targe、Baroque Targe、Carved Targe、Chiseled Targe、Crescent Targe、Feathered Targe、Fur-lined Targe、Golden Targe、Hardwood Targe、Ironwood Targe、Mammoth Targe、Mercenary Targe、Pelage Targe、Polished Targe、Runeforged Avian Targe、Runeforged Baroque Targe、Runeforged Carved Targe、Runeforged Chiseled Targe、Runeforged Crescent Targe、Runeforged Feathered Targe、Runeforged Golden Targe、Runeforged Hardwood Targe、Runeforged Mammoth Targe、Runeforged Pelage Targe、Runeforged Polished Targe、Runeforged Soaring Targe、Runeforged Stone Targe、Runeforged Stratified Targe、Runeforged Studded Targe、Runemastered Crescent Targe、Runemastered Hardwood Targe、Runemastered Venerable Defender、Soaring Targe、Stone Targe、Stratified Targe、Studded Targe、Venerable Defender
+适用底子:Avian Targe、Baroque Targe、Carved Targe、Chiseled Targe、Crescent Targe、Feathered Targe、Fur-lined Targe、Golden Targe、Grand Targe、Hardwood Targe、Ironwood Targe、Mammoth Targe、Mercenary Targe、Mosaic Targe、Pelage Targe、Polished Targe、Runeforged Avian Targe、Runeforged Baroque Targe、Runeforged Carved Targe、Runeforged Chiseled Targe、Runeforged Crescent Targe、Runeforged Feathered Targe、Runeforged Golden Targe、Runeforged Hardwood Targe、Runeforged Mammoth Targe、Runeforged Pelage Targe、Runeforged Polished Targe、Runeforged Soaring Targe、Runeforged Stone Targe、Runeforged Stratified Targe、Runeforged Studded Targe、Runemastered Crescent Targe、Runemastered Hardwood Targe、Runemastered Venerable Defender、Soaring Targe、Stone Targe、Stratified Targe、Studded Targe、Venerable Defender
 
 ### 前缀
 

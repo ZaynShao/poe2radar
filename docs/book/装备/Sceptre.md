@@ -1,11 +1,12 @@
 # Sceptre(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.3;repoe 0.5.5.10;trade2 546ebdeb83e2
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
 
 ## 底子
 
 | 底子 | 繁中 | 掉落等级 | 需求 | 基础属性 | 固有词条 | 词缀池 |
 |---|---|---|---|---|---|---|
+| Clasped Sceptre | — | 36 | dexterity 0 intelligence 65 level 36 strength 0 | — | — | Sceptre#1 |
 | Omen Sceptre | 徵兆權杖 | 16 | dexterity 0 intelligence 25 level 16 strength 12 | — | — | Sceptre#1 |
 | Rattling Sceptre | 雜響權杖 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | — | — | Sceptre#1 |
 | Shrine Sceptre | 神殿權杖 | 26 | dexterity 0 intelligence 38 level 26 strength 17 | — | — | Sceptre#1 |
@@ -14,7 +15,7 @@
 
 ## 词缀池 Sceptre#1
 
-适用底子:Omen Sceptre、Rattling Sceptre、Shrine Sceptre、Stoic Sceptre、Wrath Sceptre
+适用底子:Clasped Sceptre、Omen Sceptre、Rattling Sceptre、Shrine Sceptre、Stoic Sceptre、Wrath Sceptre
 
 ### 前缀
 

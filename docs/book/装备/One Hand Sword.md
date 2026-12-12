@@ -1,6 +1,6 @@
 # One Hand Sword(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.3;repoe 0.5.5.10;trade2 546ebdeb83e2
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
 
 ## 底子
 
@@ -10,19 +10,18 @@
 | Charred Shortsword | 焦黑短劍 | 21 | dexterity 23 intelligence 0 level 21 strength 23 | attack_time 625 critical_strike_chance 500 physical_damage_max 34 physical_damage_min 19 range 13 | — | One Hand Sword#1 |
 | Commander Sword | 指揮官劍 | 54 | dexterity 53 intelligence 0 level 54 strength 53 | attack_time 667 critical_strike_chance 500 physical_damage_max 60 physical_damage_min 36 range 13 | — | One Hand Sword#1 |
 | Cutlass | 軍用長刃 | 45 | dexterity 45 intelligence 0 level 45 strength 45 | attack_time 667 critical_strike_chance 500 physical_damage_max 49 physical_damage_min 33 range 13 | — | One Hand Sword#1 |
-| Dark Blade | 黑暗之刃 | 65 | dexterity 63 intelligence 0 level 65 strength 63 | attack_time 645 critical_strike_chance 500 physical_damage_max 65 physical_damage_min 43 range 13 | — | One Hand Sword#1 |
-| Falchion | 彎刃劍 | 33 | dexterity 34 intelligence 0 level 33 strength 34 | attack_time 667 critical_strike_chance 500 physical_damage_max 37 physical_damage_min 27 range 13 | — | One Hand Sword#1 |
-| Messer | 單手刀 | 52 | dexterity 51 intelligence 0 level 52 strength 51 | attack_time 625 critical_strike_chance 500 physical_damage_max 56 physical_damage_min 30 range 13 | — | One Hand Sword#1 |
+| Dark Blade | — | 65 | dexterity 63 intelligence 0 level 65 strength 63 | attack_time 645 critical_strike_chance 500 physical_damage_max 65 physical_damage_min 43 range 13 | — | One Hand Sword#1 |
+| Falchion | 厚背刀 | 33 | dexterity 34 intelligence 0 level 33 strength 34 | attack_time 667 critical_strike_chance 500 physical_damage_max 37 physical_damage_min 27 range 13 | — | One Hand Sword#1 |
+| Messer | — | 52 | dexterity 51 intelligence 0 level 52 strength 51 | attack_time 625 critical_strike_chance 500 physical_damage_max 56 physical_damage_min 30 range 13 | — | One Hand Sword#1 |
 | Runic Shortsword | 符文短劍 | 50 | dexterity 49 intelligence 0 level 50 strength 49 | attack_time 606 critical_strike_chance 500 physical_damage_max 55 physical_damage_min 26 range 13 | — | One Hand Sword#1 |
 | Scimitar | 短彎刀 | 16 | dexterity 19 intelligence 0 level 16 strength 19 | attack_time 645 critical_strike_chance 500 physical_damage_max 23 physical_damage_min 14 range 13 | — | One Hand Sword#1 |
 | Shortsword | 短劍 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | attack_time 645 critical_strike_chance 500 physical_damage_max 9 physical_damage_min 6 range 13 | — | One Hand Sword#1 |
 | Sickle Sword | 鐮劍 | 28 | dexterity 29 intelligence 0 level 28 strength 29 | attack_time 667 critical_strike_chance 500 physical_damage_max 38 physical_damage_min 18 range 13 | — | One Hand Sword#1 |
 | Treasured Blade | 貴重刀刃 | 40 | dexterity 40 intelligence 0 level 40 strength 40 | attack_time 645 critical_strike_chance 500 physical_damage_max 45 physical_damage_min 27 range 13 | — | One Hand Sword#1 |
-| Vampiric Blade | 嗜血之刃 | 11 | dexterity 14 intelligence 0 level 11 strength 14 | attack_time 667 critical_strike_chance 500 physical_damage_max 20 physical_damage_min 11 range 13 | — | One Hand Sword#1 |
 
 ## 词缀池 One Hand Sword#1
 
-适用底子:Broadsword、Charred Shortsword、Commander Sword、Cutlass、Dark Blade、Falchion、Messer、Runic Shortsword、Scimitar、Shortsword、Sickle Sword、Treasured Blade、Vampiric Blade
+适用底子:Broadsword、Charred Shortsword、Commander Sword、Cutlass、Dark Blade、Falchion、Messer、Runic Shortsword、Scimitar、Shortsword、Sickle Sword、Treasured Blade
 
 ### 前缀
 

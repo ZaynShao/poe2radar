@@ -294,7 +294,7 @@ def main(argv=None) -> int:
         if stale:
             print(f"\n可能过期 {len(stale)} 条(不能单独作依据;用前先按 why 复核):")
             for e in stale:
-                print(_line(e) + f"\n  待核:{e.get('why')}")
+                print(_line(e) + f"\n  why:{e.get('why')}")
         print("\n依据里写 KN 编号(如 evidence 的 kb: KN-0001)。")
         return 0
     if a.cmd == "mark-stale":

@@ -1,6 +1,6 @@
 # 每天看一次 NeverSink(PoE2)有没有发新版。有新版时:在 bot/neversink-<版本> 分支上把固定版本号升级,
 # 用新版重新生成白装底子候选(strategy/bases.yaml,保留已有 status),尝试开 PR;
-# 同时在 main 上更新 reports/neversink.md(Dots 每天读摘要时会看到),由 Dots 审核底子增减后合并。
+# 同时在 main 上更新 reports/neversink.md(Duet 每天读摘要时会看到),由 Duet 审核底子增减后合并。
 name: neversink-watch
 
 on:
@@ -58,20 +58,20 @@ jobs:
           add = sorted(new[i] for i in set(new) - set(old)); rem = sorted(old[i] for i in set(old) - set(new))
           print(f"NeverSink {sys.argv[1]} → {sys.argv[2]}:白装底子候选 {len(old)} → {len(new)} 个。")
           print(f"\n- 新增({len(add)}):{'、'.join(add) or '无'}\n- 移除({len(rem)}):{'、'.join(rem) or '无'}")
-          print("\n合并后:过滤器改用新版 NeverSink 基础过滤器;新增底子从 trial 开始每天抽样。请 Dots 审核后合并。")
+          print("\n合并后:过滤器改用新版 NeverSink 基础过滤器;新增底子从 trial 开始每天抽样。请 Duet 审核后合并。")
           PY
           git add scripts/neversink.ref strategy/bases.yaml
           git commit -q -m "NeverSink $P → $L:升级基础过滤器并重新生成白装底子候选"
           git push -q -f origin "$BR"
           gh pr create --base main --head "$BR" --title "NeverSink $L:升级基础过滤器与白装底子候选" --body-file /tmp/ns_summary.md \
             || echo "PR_FAILED=1" >> "$GITHUB_ENV"
-      - name: 在 main 上记录(Dots 每天会看到)
+      - name: 在 main 上记录(Duet 每天会看到)
         if: steps.v.outputs.latest != steps.v.outputs.pinned
         run: |
           git checkout -q main
           mkdir -p reports
           { echo "# NeverSink 上游更新"; echo; echo "- 检查时间:$(date -u +%Y-%m-%dT%H:%MZ)"; echo "- 状态:**待处理**(分支 bot/neversink-${{ steps.v.outputs.latest }})"
-            [ -n "${PR_FAILED:-}" ] && echo "- 自动开 PR 失败(仓库可能没允许 Actions 建 PR):请 Dots 从该分支开 PR"
+            [ -n "${PR_FAILED:-}" ] && echo "- 自动开 PR 失败(仓库可能没允许 Actions 建 PR):请 Duet 从该分支开 PR"
             echo; cat /tmp/ns_summary.md; } > reports/neversink.md
           git add reports/neversink.md
           git diff --cached --quiet || { git commit -q -m "reports: NeverSink 有新版 ${{ steps.v.outputs.latest }}"; git pull -q --rebase; git push -q; }

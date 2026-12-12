@@ -1,6 +1,6 @@
 #!/bin/bash
 # 把要发布的过滤器放进剪贴板,并在浏览器打开你的官网过滤器管理页;由你本人粘贴、保存(F3c)。
-# 程序和 Dots 都不登录你的 PoE 账号,所以这一步只能你来点。
+# 程序和 Duet 都不登录你的 PoE 账号,所以这一步只能你来点。
 #   bash mac/publish_filter.sh          发布主分支最新的 filters/poe2radar.filter
 #   bash mac/publish_filter.sh 3        发布第 3 档(1–6)
 #   bash mac/publish_filter.sh pr 3     从 PR #3 的分支生成(不合并),用于演示或试用

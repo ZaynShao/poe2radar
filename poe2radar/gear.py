@@ -1,5 +1,5 @@
 # poe2radar/gear.py
-"""装备门槛:目标清单(strategy/gear_targets.yaml,Dots 维护)+ 当前装备(PoB)+ 说明书 → data/gear/latest.json。
+"""装备门槛:目标清单(strategy/gear_targets.yaml,Duet 维护)+ 当前装备(PoB)+ 说明书 → data/gear/latest.json。
 
 只算不想:门槛 = 所需各词缀达到要求档位的物品等级要求的最大值;价格只引用 active 白装底子模板(G3),
 没有就留空,由页面写“需人工查价”。不调用交易网站任何接口。

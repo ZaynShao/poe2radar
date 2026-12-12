@@ -1,9 +1,9 @@
 """稀有装“词条组合模板”:读取、校验、展开阶梯、市场闸判定。
 
-模板由 Dots 写在 strategy/templates.yaml,格式见 docs/plans/2026-12-11-P1b-plan.md Task6。
+模板由 Duet 写在 strategy/templates.yaml,格式见 docs/plans/2026-12-11-P1b-plan.md Task6。
 两道闸(用户要求 U1:不靠模型直觉):
 - 先验闸:每个模板必须带 evidence(出处 + 日期 + 结论),否则校验不通过、进不了仓库。
-- 市场闸:Dots 只能写 trial / retired;active 由程序按抽样结果判定(gate),最近 2 轮置信度都是 A/B
+- 市场闸:Duet 只能写 trial / retired;active 由程序按抽样结果判定(gate),最近 2 轮置信度都是 A/B
   且没饱和才算 active。只有 active 模板的价格能进摘要和建议。
 
 evidence 可写知识库引用 kb: KN-0001(或列表),校验编号存在、未被推翻(见 check_kb_refs)。
@@ -165,7 +165,7 @@ def check_kb_refs(templates: List[Dict], entries: List[Dict]) -> Tuple[List[str]
 def gate(t: Dict, history: List[Dict]) -> Tuple[str, str]:
     """history:该模板 base 步的汇总,按时间从旧到新。"""
     if t.get("status") == "retired":
-        return "retired", "Dots 已淘汰"
+        return "retired", "Duet 已淘汰"
     if len(history) < 2:
         return "trial", f"样本不足 2 轮(现有 {len(history)} 轮)"
     last2 = history[-2:]

@@ -1142,6 +1142,9 @@
      "type": "Monastic Garb"
     },
     {
+     "type": "Reckoner Jacket"
+    },
+    {
      "type": "Assassin Garb"
     },
     {
@@ -3497,6 +3500,9 @@
      "type": "Goliath Greathelm"
     },
     {
+     "type": "Guardian Greathelm"
+    },
+    {
      "type": "Corroded Greathelm"
     },
     {
@@ -3825,6 +3831,9 @@
     },
     {
      "type": "Lavish Crown"
+    },
+    {
+     "type": "Archon Crown"
     },
     {
      "type": "Tenebrous Crown"
@@ -4239,6 +4248,9 @@
     },
     {
      "type": "Blazon Crest Shield"
+    },
+    {
+     "type": "Empyreal Crest Shield"
     },
     {
      "type": "Deified Crest Shield"
@@ -5688,6 +5700,14 @@
      "name": "Feathered Fortress",
      "text": "Feathered Fortress Runemastered Crescent Targe",
      "type": "Runemastered Crescent Targe"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
+     "name": "Fidelio",
+     "text": "Fidelio Shaded Mask",
+     "type": "Shaded Mask"
     },
     {
      "flags": {
@@ -7163,6 +7183,14 @@
      "flags": {
       "unique": true
      },
+     "name": "Spinehail",
+     "text": "Spinehail Penetrating Quiver",
+     "type": "Penetrating Quiver"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
      "name": "Stalwart Ode",
      "text": "Stalwart Ode Laminate Buckler",
      "type": "Laminate Buckler"
@@ -7526,6 +7554,14 @@
      "name": "The Lethal Draw",
      "text": "The Lethal Draw Sacral Quiver",
      "type": "Sacral Quiver"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
+     "name": "The Leviathan",
+     "text": "The Leviathan Chieftain Cuirass",
+     "type": "Chieftain Cuirass"
     },
     {
      "flags": {
@@ -10737,6 +10773,9 @@
      "type": "Bitter Dead"
     },
     {
+     "type": "Blade Conduit"
+    },
+    {
      "type": "Blade of Night"
     },
     {
@@ -10807,6 +10846,9 @@
     },
     {
      "type": "Despair"
+    },
+    {
+     "type": "Detonate"
     },
     {
      "type": "Detonate Dead"
@@ -11103,6 +11145,9 @@
      "type": "Skyfall"
     },
     {
+     "type": "Slicing Winds"
+    },
+    {
      "type": "Sniper's Mark"
     },
     {
@@ -11275,6 +11320,9 @@
     },
     {
      "type": "Phasing"
+    },
+    {
+     "type": "Abundant Remnants I"
     },
     {
      "type": "Aftershock I"
@@ -11500,6 +11548,9 @@
     },
     {
      "type": "Deadly Poison II"
+    },
+    {
+     "type": "Decay"
     },
     {
      "type": "Heavy Projectiles I"
@@ -12052,6 +12103,9 @@
     },
     {
      "type": "Second Wind II"
+    },
+    {
+     "type": "Sharpened Blades"
     },
     {
      "type": "Shock Siphon"
@@ -13898,6 +13952,9 @@
      "type": "Sanctuary Sword"
     },
     {
+     "type": "Mortuary Sword"
+    },
+    {
      "type": "Scimitar"
     },
     {
@@ -14348,6 +14405,9 @@
      "type": "Wingbeat Talisman"
     },
     {
+     "type": "Condemned Talisman"
+    },
+    {
      "type": "Nettle Talisman"
     },
     {
@@ -14451,6 +14511,9 @@
     },
     {
      "type": "Clamping Trap"
+    },
+    {
+     "type": "Jaw Trap"
     },
     {
      "type": "Urn Trap"
@@ -14667,6 +14730,9 @@
     },
     {
      "type": "Regalia Longsword"
+    },
+    {
+     "type": "Holy Longsword"
     },
     {
      "type": "Dread Longsword"
@@ -15589,6 +15655,14 @@
      "flags": {
       "unique": true
      },
+     "name": "Oro's Sacrifice",
+     "text": "Oro's Sacrifice Twilight Longsword",
+     "type": "Twilight Longsword"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
      "name": "Palm of the Dreamer",
      "text": "Palm of the Dreamer Shrine Sceptre",
      "type": "Shrine Sceptre"
@@ -15833,6 +15907,14 @@
      "name": "Seske's Spoon",
      "text": "Seske's Spoon Crone Knife",
      "type": "Crone Knife"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
+     "name": "Shattered Moon",
+     "text": "Shattered Moon Frigid Wand",
+     "type": "Frigid Wand"
     },
     {
      "flags": {

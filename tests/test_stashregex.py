@@ -26,7 +26,8 @@ def test_fragment_matches_game_like_text_with_or_without_spaces():
     life = re.compile(sr.fragment("explicit.stat_3299347043", 70, ZH))
     assert life.search("+80 最大生命") and not life.search("+65 最大生命")
     proj = re.compile(sr.fragment("explicit.stat_1202301673", 2, ZH))
-    assert proj.search("全部投射物技能等級 +2") and not proj.search("全部投射物技能等級 +1")
+    # EE2 v0.16.5(1.0)起数字在前:“+2 全部投射物技能等級”;待用户在游戏里复制一件实物核对
+    assert proj.search("+2 全部投射物技能等級") and not proj.search("+1 全部投射物技能等級")
     assert not proj.search("全部法術技能等級 +3")
     assert sr.fragment(RES, 60, ZH) is None             # 合计值表达不了
 

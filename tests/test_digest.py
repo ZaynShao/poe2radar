@@ -83,13 +83,14 @@ def test_book_watch_section(tmp_path):
 def test_kb_section(tmp_path):
     import yaml
     from poe2radar.digest import kb_section
-    nosrc = tmp_path / "none.json"
-    assert kb_section(tmp_path, nosrc) == ""
+    nogv = tmp_path / "none.json"
+    assert kb_section(tmp_path, nogv, tmp_path) == ""
     (tmp_path / "e.yaml").write_text(yaml.safe_dump({"entries": [
         {"id": "KN-0001", "status": "可能过期", "claim": "A"}, {"id": "KN-0002", "status": "有效", "claim": "B"}]},
         allow_unicode=True), encoding="utf-8")
-    s = kb_section(tmp_path, nosrc)
-    assert "知识库有 1 条可能过期" in s and "KN-0001" in s and "KN-0002" not in s
+    s = kb_section(tmp_path, nogv, tmp_path)
+    assert "知识库有 1 条可能过期" in s and "KN-0001" in s and "KN-0002" not in s.split("可能过期")[1].split("##")[0]
+    assert "无法判断版本落后" in s and "none.json" in s               # 没记当前游戏版本:提醒,而不是静默
 
 
 def test_main_without_samples_writes_placeholder(tmp_path, monkeypatch):
@@ -111,13 +112,34 @@ def test_kb_section_lists_version_lag(tmp_path):
     import yaml
     from poe2radar.digest import kb_section
     (tmp_path / "e.yaml").write_text(yaml.safe_dump({"entries": [
-        {"id": "KN-0001", "status": "有效", "claim": "A", "game_version": "0.5.5"},
-        {"id": "KN-0002", "status": "有效", "claim": "B", "game_version": "0.5.6"}]}, allow_unicode=True), encoding="utf-8")
-    src = tmp_path / "sources.json"
-    assert kb_section(tmp_path, src) == ""                   # 没有 sources.json:跳过
-    src.write_text(json.dumps({"repoe": "0.5.6"}), encoding="utf-8")
-    s = kb_section(tmp_path, src)
-    assert "1 条结论的游戏版本与说明书当前版本(0.5.6)不同,需复核" in s and "KN-0001" in s and "KN-0002" not in s
+        {"id": "KN-0001", "status": "有效", "claim": "A", "game_version": "0.5.5", "applies_to": ["qa"]},
+        {"id": "KN-0002", "status": "有效", "claim": "B", "game_version": "1.0.0", "applies_to": ["qa"]}]},
+        allow_unicode=True), encoding="utf-8")
+    gv = tmp_path / "game_version.json"
+    gv.write_text(json.dumps({"version": "1.0.0"}), encoding="utf-8")
+    s = kb_section(tmp_path, gv, tmp_path)
+    assert "1 条结论的游戏版本与当前游戏版本(1.0.0)不同,需复核" in s and "KN-0001" in s and "KN-0002" not in s
+
+
+def test_kb_section_lists_idle(tmp_path):
+    import json
+    import yaml
+    from poe2radar.digest import kb_section
+    (tmp_path / "kb").mkdir()
+    (tmp_path / "kb/e.yaml").write_text(yaml.safe_dump({"entries": [
+        {"id": "KN-0001", "status": "有效", "claim": "鞋子移速是门槛" * 5, "game_version": "1.0.0", "applies_to": ["templates"]},
+        {"id": "KN-0002", "status": "有效", "claim": "被引用", "game_version": "1.0.0", "applies_to": ["templates"]},
+        {"id": "KN-0003", "status": "有效", "claim": "只问答", "game_version": "1.0.0", "applies_to": ["qa"]}]},
+        allow_unicode=True), encoding="utf-8")
+    (tmp_path / "strategy").mkdir()
+    (tmp_path / "strategy/templates.yaml").write_text("# KN-0002\n", encoding="utf-8")
+    gv = tmp_path / "game_version.json"
+    gv.write_text(json.dumps({"version": "1.0.0"}), encoding="utf-8")
+    s = kb_section(tmp_path / "kb", gv, tmp_path)
+    assert "1 条知识闲置" in s and "KN-0001" in s and "KN-0002" not in s and "KN-0003" not in s
+    assert "鞋子移速是门槛" in s and ("鞋子移速是门槛" * 5) not in s                   # 只列结论开头
+    (tmp_path / "strategy/templates.yaml").write_text("# KN-0001 KN-0002\n", encoding="utf-8")
+    assert kb_section(tmp_path / "kb", gv, tmp_path) == ""                        # 没有闲置就不出这一段
 
 
 def test_placeholder_includes_neversink_section(tmp_path, monkeypatch):

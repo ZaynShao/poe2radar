@@ -15,6 +15,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [qa]
 - id: KN-0002
   claim: 开荒时优先打金色精英怪和蓝色魔法怪,经验多;大群普通小怪不用贪。
   why: V2 开荒经验;属于效率建议,未经数据验证。
@@ -26,6 +27,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [qa]
 - id: KN-0003
   claim: 按 U 打开地图,BOSS 图标带加号的支线是永久加成(天赋点、生命、抗性),必做;到第四章为止共 24 个额外天赋点,进异界后检查有没有漏。
   why: V2 口述 + 流程图;点数基于 0.5,1.0 新增第五、六章后总数可能变化。
@@ -37,6 +39,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [qa]
 - id: KN-0004
   claim: 第一章之后传送点旁的黑衣幽魂 NPC 可免费鉴定,按住 Ctrl 点 NPC 可一次鉴定背包全部物品;稀有装鉴定后再卖更值钱。
   why: V2 开荒经验(界面操作)。
@@ -48,6 +51,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [qa]
 - id: KN-0005
   claim: 每次升级 NPC 商店都会刷新,值得回城看;商店搜索框可以粘贴正则(开荒 UP 主常给现成的)。
   why: V2 开荒经验;与本项目“仓库正则”思路一致,但商店正则写法未验证。
@@ -59,6 +63,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [qa]
 - id: KN-0006
   claim: 关键换武器等级约在 5–10、16、33、45 级,通常在下一章节开始时换。
   why: V2 开荒经验;1.0 新章节可能改变节点。
@@ -70,6 +75,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [qa]
 - id: KN-0007
   claim: 开荒阶段除混沌石、神圣石外的通货(增幅石、巧匠石、磨刀石等)都该用掉,不要囤;崇高石剧情里也可以用。
   why: V2 开荒经验:剧情阶段更新装备快才是速度关键。
@@ -81,6 +87,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [qa]
   refs:
   - Chaos Orb
   - Divine Orb
@@ -99,6 +106,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [qa]
 - id: KN-0009
   claim: 天赋盘上 Ctrl + 单击可快速加点、不弹确认框;前期优先点能用上的“% 伤害”大点,属性点缺啥补啥。
   why: V2 开荒经验(界面操作 + 加点建议)。
@@ -110,6 +118,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [qa]
 - id: KN-0010
   claim: 第二章拿到门票后在地图传送门选丝克玛试炼完成第一次升华(2 点);升华之后可以洗掉、打更高级的升华试炼更换。
   why: V2 口述 + 流程图;试炼名称为转写。
@@ -121,6 +130,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [qa]
 - id: KN-0011
   claim: 不同物品等级的底子能出的词缀档位不同:例如力量胸甲的“最大生命”前缀 T1(+200~214)要求物品等级 80;做装/买底子前先查说明书的物品等级门槛。
   why: 说明书资料库(RePoE 0.5.5.10)与 Craft of Exile 两源一致(见 tests/fixtures/book_facts.yaml
@@ -136,6 +146,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 可能过期
+  applies_to: [gear_targets, templates, rules]
   refs:
   - IncreasedLife13
   - Rusted Cuirass
@@ -153,6 +164,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [templates, gear_targets]
 - id: KN-0013
   claim: 被瓦(腐化)过的装备不能再用任何通货修改;有人故意把做坏的腐化装挂出去等接盘,不接受就在筛选里屏蔽已腐化物品。
   why: V2 口述与用户经验一致;本项目 15 个词条组合模板已全部默认排除腐化。
@@ -165,6 +177,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [templates, gear_targets]
 - id: KN-0014
   claim: 市集一口价购买会传送到卖家藏身处,并额外支付金币(fee);空降买一堆东西前先确认金币够。
   why: 本项目交易站实测:130 条挂单里一口价单都带 fee 字段(研究报告 M4);V2 也提到“税是金币”。
@@ -177,6 +190,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [qa]
   refs:
   - trade2:fee
 - id: KN-0015
@@ -190,6 +204,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [qa]
 - id: KN-0016
   claim: 洗整盘天赋约需 60 万金币;买装备、洗点前先核对金币。
   why: V2 口述 + 流程图(0.5 数值),1.0 可能变化。
@@ -201,6 +216,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [qa]
 - id: KN-0017
   claim: 抄 poe.ninja 的技能宝石时复制英文名去游戏里搜;国际服是繁体,机翻中文差一个字就搜不到。
   why: V2 口述;本项目说明书提供英文 ↔ 繁中对照(ask lookup),可直接查繁中名。
@@ -212,6 +228,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [qa]
 - id: KN-0018
   claim: 三张同阶、同品质的地图可在重铸台合成为高一阶;多里亚尼 NPC 可以买低一阶的地图(前期偏贵)。
   why: V2 口述(0.5 机制),1.0 需核对。
@@ -223,6 +240,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [qa]
 - id: KN-0019
   claim: 碑牌最多插 3 个,词条随机(有前缀和后缀词库,可在编年史查);哪些组合掉落高主要靠试和经验,信息差大。
   why: V2 口述;适合作为以后研究的方向(组合 → 收益)。
@@ -234,6 +252,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [qa]
 - id: KN-0020
   claim: 三位大师(贾多、多里亚尼、希尔达)各有 4 个天赋点对应 4 个任务;多里亚尼最后一点需要在净化腐化区域后随机出现的“进化之路”(名称存疑)。
   why: V2 口述;“进化之路”出现条件与名称存疑,用前核对。
@@ -245,6 +264,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [qa]
 - id: KN-0021
   claim: 异界天赋(0.5 流程):进异界后左右两门尽头 BOSS 各给一个火焰巅峰碎片,加剧情送的一个共三个插中间城门打火焰巅峰;里面两个 BOSS 各掉起源碎片,两张合成开神圣巅峰,击败后给大量异界天赋点。
   why: V2 口述;1.0 已简化点数,流程估计不变但需核对。
@@ -256,6 +276,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [qa]
 - id: KN-0022
   claim: 标价习惯:好东西用神圣石(D);开服初期过渡装用崇高石(E);后期 E 贬值严重时改用混沌石(C)。
   why: V1 口述 + 流程图;本项目“价签货币单位策略”待办会以此为起点,再用 Currency Exchange 实测汇率验证。
@@ -270,6 +291,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [pricing]
   refs:
   - Divine Orb
   - Exalted Orb
@@ -285,6 +307,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [pricing]
   refs:
   - Divine Orb
 - id: KN-0024
@@ -298,6 +321,7 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [gear_targets]
 - id: KN-0025
   claim: 出售 NPC(藏身处管理商店)第四章解锁,商店页另购;下线后商店照样挂着,卖出后右下角提示;随机词条装备摸不准价格时先挂高再慢慢降。
   why: V1 口述。
@@ -309,3 +333,4 @@ entries:
   game_version: 0.5.5
   checked: '2026-12-12'
   status: 有效
+  applies_to: [pricing]

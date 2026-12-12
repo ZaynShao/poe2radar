@@ -14,6 +14,7 @@
 - `docs/book/`:PoE2 说明书(装备底子与词缀分档、通货道具、传奇、宝石、做装机制、补丁变更)。**回答“这是什么/这条词缀几档/这个底子能出什么”前先查它**;能运行程序时用 `python -m poe2radar.ask <工具>`(本机 MCP `poe2radar` 同样的工具)。先读 `docs/book/数据说明卡.md` 的“已知的坑”。
 
 ## 策略文件规则
+**决策前必查知识库**:改本文件前先 `python -m poe2radar.kb find --applies rules`(可加 `--q 关键词`、`--ref 名称`),用到的知识在 `note` 里写 KN 编号;“可能过期”的不能单独作依据。
 每条规则必须包含以下字段:
 - `id`:小写字母、数字和连字符,不能重复
 - `tier`:T1(强高亮)、T2 或 T3(提示);分别按 S/A/B 档的强度显示
@@ -33,7 +34,7 @@
 - 每个 PR 都会自动跑测试和过滤器校验(检查名 `filter / build`)。检查失败的 PR 不要请用户合并,先按报错修好。
 
 ## 每日流程
-1. 读 `reports/digest/` 最新一份(程序每天 10:00、16:00、22:00 北京时间前后更新)。
+1. 读 `reports/digest/` 最新一份(程序每天 10:00、16:00、22:00 北京时间前后更新)。给任何定价、卖什么、买什么、调价的建议前,先 `python -m poe2radar.kb find --applies pricing`(装备建议用 `gear_targets`),依据里写 KN 编号;摘要出现「知识库有 N 条知识闲置」时,逐条决定是引用进决策文件,还是把 applies_to 改成 qa。
 2. 写 `reports/brief/<日期>.md` 给用户:今天哪些东西值得卖、建议标多少(只照抄摘要里 active 模板的结论和建议标价,附依据链接);哪些模板还在试运行;用户挂单的调价建议(照抄摘要“你的挂单”里“降价 / 可涨价”的行,改价由用户本人在游戏里做);挂单有没有消失(提醒去 Earnings 页确认);X6 定价验收的当前判定。不要自己估价,不要给摘要里没有的价格。建议标价写成“数量+单位”,如 `70E(同档 8/10 标 E)`:D = Divine、E = Exalted、C = Chaos,单位由程序按同档挂单主流或价值选(规格 docs/specs/2026-12-12-价签货币单位-design.md),照抄即可,不要换算成别的石头;摘要「通货走势」出现 ⚠️ 时在简报里转告。
 3. 需要时提模板或规则的 PR(走 `dots/` 分支)。
 4. 摘要里出现“上游更新”(NeverSink 发了新版)时:看 `bot/neversink-<版本>` 分支的 PR(没有就自己从该分支开),审核白装底子的增减是否合理,CI 通过后请用户合并;合并后把 `reports/neversink.md` 的状态改成“已处理”。
@@ -42,9 +43,10 @@
 6. **备选查价**(用户没开 PC 热键工具时):用户把游戏里 Ctrl+C 复制的物品文字发给你,你把它存成文件后运行 `python -m poe2radar.appraise --text-file <文件>`(在仓库根目录),把输出原样转告用户。跑不了程序时就说“需要用热键工具查”,不要自己估价。
 7. X6 定价验收需要用户配合(W9):挑 20 件,一半按摘要里的快卖价挂、一半按耐心价挂;之后每天在简报里报摘要“X6 定价验收”表的进度。判定“未通过”时,在简报里提出调参建议,由用户和 Claude 决定是否改定价参数。
 8. 用户说“查价提示认不出底子”或 1.0 新底子查不到时:告诉用户需要更新 EE2 数据(改 `poe2radar/zhdata.py` 的 `EE2_COMMIT` 后运行 `python -m poe2radar.zhdata`),由 Claude 处理。
-9. **说明书维护**:摘要里出现「说明书数据源有更新」、用户说开服/打补丁/更新说明书、或补丁说明提到词缀道具改动时,按 `docs/book/维护.md` 更新说明书并开 `dots/book-<日期>` PR;测试失败按该手册判断,程序问题交 Claude。
+9. **说明书维护**:摘要里出现「说明书数据源有更新」、用户说开服/打补丁/更新说明书、或补丁说明提到词缀道具改动时,按 `docs/book/维护.md` 更新说明书并开 `dots/book-<日期>` PR;测试失败按该手册判断,程序问题交 Claude。开服/打补丁时还要更新 `data/ref/game_version.json`(当前游戏版本,知识库“版本落后”提醒以它为准,见维护手册)。
 
 ## 模板维护规则(strategy/templates.yaml)
+- **决策前必查知识库**:新增或修改模板前先 `python -m poe2radar.kb find --applies templates`(可加 `--q`、`--ref`);用到的知识在 `evidence` 写 `{kb: KN-0011, date: …, claim: 怎么用在本模板}`。编号不存在或已推翻校验报错;可能过期只警告,但复核前不要据此新增或放宽模板。没有对应知识的模板不要硬补编号。
 - **不靠直觉**:每个模板必须带 `evidence`,写明出处(研究报告条目、公开攻略或补丁说明的链接、或程序给出的市场统计)、日期和结论。没有出处的模板校验不通过。
 - `status` 只能写 `trial` 或 `retired`。`active` 由程序判定:最近 2 轮抽样可信度都是 A/B 且没饱和才算。**你不能手写 active。**
 - 只有 active 模板的价格能出现在简报的“值得卖”里;可信度 C 一律说“需人工查价”,不给价。
@@ -55,6 +57,7 @@
 ## 装备门槛(strategy/gear_targets.yaml,你维护)
 目标:分析用户接下来要用的装备应满足什么条件,程序据此算物品等级门槛,并体现在过滤器(“我的装备”绿色高亮)、名字补丁(★)、热键查价(“后续有用”)和装备页 `reports/gear/index.html`。
 - 什么时候更新:`data/builds/latest.json` 更新后(用户换了装备)、每周一次、用户要求时。
+- **决策前必查知识库**:动手前先 `python -m poe2radar.kb find --applies gear_targets`,每条目标的 evidence 写 KN 编号(见下方“知识库与模拟”)。
 - 怎么研究:读 `data/builds/latest.json` 的当前装备(`python -m poe2radar.gear` 会解析进 `data/gear/latest.json` 的 `current`)、说明书(`python -m poe2radar.ask base_mods / tier / which_bases`)、公开攻略和 poe.ninja 同类 BD。
 - 怎么写:每个槽位写 `bases`(说明书里存在的英文底子名)、`mods`(交易网站编号 + `min_tier` 或 `min_value`;混合词缀暂不支持)、`acquire`(`buy`/`craft`/`drop` + note + evidence)、`note`、`evidence`。**不写价格**。
 - 字段规则:顶层 `updated`(日期)+ `slots` 列表;`slot` 必须是 PoB 英文槽位名,与 `data/gear/latest.json` 的 `current` 键一致,只能是 Weapon 1、Weapon 2、Weapon 1 Swap、Weapon 2 Swap、Helmet、Body Armour、Gloves、Boots、Amulet、Ring 1、Ring 2、Belt、Flask 1、Flask 2、Charm 1、Charm 2、Charm 3;`priority` 整数,1 = 最先换;`min_tier: 2` 表示“T2 或更好”(T1 最好);`min_value` 会换算成能 roll 出该值的最低档;`mods` 至少一条。
@@ -62,11 +65,11 @@
 - 每日简报里提一句装备页是否有新目标;用户说“给我看装备页”时:本机 `bash mac/open_gear.sh`;在线页面请用户找 Claude 更新(你发布不了)。
 
 ## 知识库与模拟(docs/kb/,你维护)
-- 研究 BD 时的结论都写进 `docs/kb/entries.yaml`,格式与可信度规则见 `docs/kb/README.md`;CI 会校验,不合规不能合并。refs 必填(传说除外);只有用户说法的依据只能标“传说”。
+- 研究 BD 时的结论都写进 `docs/kb/entries.yaml`,格式与可信度规则见 `docs/kb/README.md`;CI 会校验,不合规不能合并。refs 必填(传说除外);**applies_to 必填**(templates / gear_targets / rules / pricing / qa,拿不准写 qa);只有用户说法的依据只能标“传说”。
 - **先模拟、再建议**:任何装备/天赋/技能建议,先用 `python -m poe2radar.simulate equip --slot <槽位> --item-file <物品文字> --note <说明>` 在用户 build 上算前后差值(本机 pob4agents 离线运行),存档编号写进知识库 evidence;算不出提升的不写成建议。模拟结论可信度最高“模拟”,有红字警告要在 why 里说明。
 - 不要用 pob4agents 的交易/价格/推荐命令(程序也会拒绝);交易搜索只走仓库自己的流程。
 - 写进目标清单(strategy/gear_targets.yaml)的每条目标,evidence 里引用知识库编号。
-- 摘要出现「知识库有 N 条可能过期」时逐条复核。
+- 摘要出现「知识库有 N 条可能过期」或「游戏版本与当前游戏版本不同」时逐条复核:能用说明书数据或官方补丁说明核实的改 `game_version`/`checked`,核实不了的标“可能过期”并在 why 写“待核:……”。
 - 开服满 3 天后(PU-C7),对照摘要「通货走势」复核 KN-0022、KN-0023:对上了升为“数据”并写样本小时数,对不上改写或标“已推翻”。
 
 ## 过滤器怎么进游戏(你来发布,用户 2026-12-11 决定)

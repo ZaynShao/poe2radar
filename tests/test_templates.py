@@ -122,3 +122,39 @@ def test_base_template_rules():
     assert any("require" in e for e in errs_for(require=[]))           # 稀有装模板不能没有词条条件
     assert any("every_hours" in e for e in validate_templates(doc(dict(BASE, every_hours=-1)), KNOWN))
     assert expand_steps(BASE) == [{"key": "base", "filters": []}]
+
+
+def _kb(id_, status="有效", **over):
+    e = {"id": id_, "status": status, "claim": "x", "applies_to": ["templates"]}
+    e.update(over)
+    return e
+
+
+def test_evidence_kb_refs():
+    from poe2radar.templates import check_kb_refs
+    entries = [_kb("KN-0001"), _kb("KN-0002", "可能过期"), _kb("KN-0003", "已推翻", replaced_by="KN-0001")]
+
+    def run(kb_value, **ev):
+        t = copy.deepcopy(GOOD)
+        t["evidence"].append(dict({"kb": kb_value, "date": "2026-12-12", "claim": "腐化装不能再改"}, **ev))
+        return check_kb_refs([t], entries)
+
+    assert run("KN-0001") == ([], [])
+    assert run(["KN-0001"]) == ([], [])
+    errs, warns = run("KN-0009")
+    assert any("KN-0009" in e and "不存在" in e for e in errs)
+    errs, warns = run("KN-0003")
+    assert any("KN-0003" in e and "已推翻" in e and "KN-0001" in e for e in errs)
+    errs, warns = run("KN-0002")
+    assert errs == [] and any("KN-0002" in w and "可能过期" in w for w in warns)
+    errs, _ = run("kn-1")
+    assert any("编号" in e for e in errs)
+    assert check_kb_refs([GOOD], entries) == ([], [])          # 不引用知识库照样合法
+
+
+def test_kb_evidence_item_needs_no_source():
+    t = copy.deepcopy(GOOD)
+    t["evidence"] = [{"kb": "KN-0001", "date": "2026-12-12", "claim": "c"}]
+    assert validate_templates(doc(t), KNOWN) == []
+    t["evidence"] = [{"kb": "KN-0001", "date": "2026-12-12"}]
+    assert any("claim" in e for e in validate_templates(doc(t), KNOWN))

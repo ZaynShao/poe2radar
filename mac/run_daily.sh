@@ -9,6 +9,9 @@ exec >>"state/logs/daily-$(date +%Y%m%d-%H%M).log" 2>&1
 echo "== $(date '+%F %T') 开始 =="
 PY="$REPO/.venv/bin/python"
 git pull --rebase --autostash -q || echo "git pull 失败,继续用本地数据"
+# GitHub 定时触发对新仓库很不可靠(12-10 到 12-12 只触发过 1 次):每次顺手手动触发价格采集,保证每天至少 3 次
+GH="$(command -v gh || echo /opt/homebrew/bin/gh)"
+"$GH" workflow run collect-prices || echo "触发价格采集失败(gh 未登录或无网络),不影响其余步骤"
 "$PY" -m poe2radar.refdata || echo "元数据刷新失败,沿用旧的 data/ref"
 "$PY" -m poe2radar.templates || echo "!! 模板校验未通过(开服后 stat 表可能变了),出错的模板会在抽样时被跳过,请让 Dots 按报错修"
 "$PY" -m poe2radar.sample --league auto || echo "抽样中途停止(见上方原因)"

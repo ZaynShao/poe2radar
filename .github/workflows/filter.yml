@@ -1,15 +1,15 @@
 # 策略或代码变更时:跑测试,校验模板,校验并生成过滤器。
 # PR:只检查、不提交(Dots 的 PR 会在这里显示通过或失败)。
 # main 上 strategy/ 或 data/ref/items.json 变更:重新生成 filters/poe2radar.filter 并提交。
-# NeverSink 基础过滤器固定版本;换版本 = 改 NEVERSINK_REF 走一次 PR。
+# NeverSink 基础过滤器固定版本写在 scripts/neversink.ref;换版本 = 改这个文件走一次 PR(neversink-watch 会自动开)。
 name: filter
 
 on:
   pull_request:
-    paths: ["strategy/**", "poe2radar/**", "tests/**", "data/ref/**", "docs/kb/**", "data/research/**", ".github/workflows/filter.yml"]
+    paths: ["strategy/**", "poe2radar/**", "tests/**", "scripts/**", "data/ref/**", "docs/kb/**", "data/research/**", ".github/workflows/filter.yml"]
   push:
     branches: [main]
-    paths: ["strategy/**", "data/ref/items.json", "data/builds/**", "docs/kb/**", "data/research/**", ".github/workflows/filter.yml"]
+    paths: ["strategy/**", "scripts/neversink.ref", "data/ref/items.json", "data/builds/**", "docs/kb/**", "data/research/**", ".github/workflows/filter.yml"]
   workflow_dispatch:
 
 permissions:
@@ -18,9 +18,6 @@ permissions:
 concurrency:
   group: ${{ github.event_name == 'pull_request' && format('filter-pr-{0}', github.ref) || 'repo-write' }}
   cancel-in-progress: false
-
-env:
-  NEVERSINK_REF: "1.0.0a"
 
 jobs:
   build:
@@ -43,7 +40,7 @@ jobs:
         run: python -m poe2radar.kb check
       - name: 下载 NeverSink 基础过滤器(固定版本)
         run: |
-          bash scripts/fetch_neversink.sh "$NEVERSINK_REF"
+          bash scripts/fetch_neversink.sh
       - name: 校验并生成过滤器(含按价格自动分档)与图例
         run: |
           python -m poe2radar.gear || { if [ "${{ github.event_name }}" = "pull_request" ]; then exit 1; else echo "::warning::装备门槛生成失败,沿用上一版"; fi; }

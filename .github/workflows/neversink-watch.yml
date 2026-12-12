@@ -34,7 +34,7 @@ jobs:
         id: v
         run: |
           latest=$(gh api repos/$NS_REPO/releases/latest --jq .tag_name)
-          pinned=$(grep -m1 'NEVERSINK_REF:' .github/workflows/filter.yml | sed -E 's/.*"([^"]+)".*/\1/')
+          pinned=$(tr -d '[:space:]' < scripts/neversink.ref)
           echo "latest=$latest" >> "$GITHUB_OUTPUT"; echo "pinned=$pinned" >> "$GITHUB_OUTPUT"
           echo "NeverSink 最新发布 $latest,我们固定在 $pinned"
       - name: 准备升级分支
@@ -48,7 +48,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B "$BR"
-          sed -i "s/NEVERSINK_REF: \"$P\"/NEVERSINK_REF: \"$L\"/" .github/workflows/filter.yml .github/workflows/collect.yml
+          echo "$L" > scripts/neversink.ref
           python -m poe2radar.basecands
           python -m poe2radar.templates
           python - "$P" "$L" > /tmp/ns_summary.md <<'PY'
@@ -60,7 +60,7 @@ jobs:
           print(f"\n- 新增({len(add)}):{'、'.join(add) or '无'}\n- 移除({len(rem)}):{'、'.join(rem) or '无'}")
           print("\n合并后:过滤器改用新版 NeverSink 基础过滤器;新增底子从 trial 开始每天抽样。请 Dots 审核后合并。")
           PY
-          git add .github/workflows/filter.yml .github/workflows/collect.yml strategy/bases.yaml
+          git add scripts/neversink.ref strategy/bases.yaml
           git commit -q -m "NeverSink $P → $L:升级基础过滤器并重新生成白装底子候选"
           git push -q -f origin "$BR"
           gh pr create --base main --head "$BR" --title "NeverSink $L:升级基础过滤器与白装底子候选" --body-file /tmp/ns_summary.md \

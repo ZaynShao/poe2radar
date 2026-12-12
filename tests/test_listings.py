@@ -91,7 +91,7 @@ def test_advice_lower_raise_keep_and_stale():
     now = "2026-12-12T06:00:00Z"
     assert advice(boots_row(0.6), LATEST, ZH, now)["advice"] == "保持"
     hi = advice(boots_row(2.0), LATEST, ZH, now)
-    assert hi["advice"] == "降价" and hi["target_div"] == 0.8 and hi["target"] == "160 Ex"
+    assert hi["advice"] == "降价" and hi["target_div"] == 0.8 and hi["target"] == "160E"
     lo = advice(boots_row(0.2), LATEST, ZH, now)
     assert lo["advice"] == "可涨价" and lo["target_div"] == 0.5 and "Divine 涨了" in lo["reason"]
     stale = advice(boots_row(2.0, indexed="2026-12-08T00:00:00Z"), LATEST, ZH, now)
@@ -133,3 +133,12 @@ def test_track_writes_advice_and_ledger(tmp_path):
     led = json.loads((tmp_path / "standard" / "ledger.json").read_text())
     assert set(led) == {"L1", "L2"} and led["L1"]["qf_div"] == 0.1
     assert ACCT not in (tmp_path / "standard" / "ledger.json").read_text()
+
+
+def test_advice_keeps_original_unit_when_comfortable():
+    latest = dict(LATEST, unit_div={"divine": 1.0, "exalted": 1 / 200, "chaos": 1 / 20})
+    now = "2026-12-12T06:00:00Z"
+    stale = advice(boots_row(2.0, currency="exalted", indexed="2026-12-08T00:00:00Z"), latest, ZH, now)
+    assert stale["target_div"] == 0.5 and stale["target"] == "100E"      # 原标 E,100 个仍舒服 → 沿用 E
+    hi = advice(boots_row(2.0, currency="exalted"), latest, ZH, now)
+    assert hi["target_div"] == 0.8 and hi["target"] == "16C"             # 160 E 超 100 → 价值规则选 C

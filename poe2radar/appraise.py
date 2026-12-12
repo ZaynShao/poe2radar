@@ -18,6 +18,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
+from poe2radar.units import fmt_value, unit_values
+
 SEP = "--------"
 NUM_RE = re.compile(r"[+-]?\d+(?:\.\d+)?")
 # 名字标价补丁(pc/)给底子名加的价签,如“藍玉戒指 3E”“神聖石 <1E”
@@ -323,12 +325,12 @@ def appraise(item: Dict, latest: Optional[Dict], zh: Dict) -> Dict:
 
 # ---------- 显示 ----------
 
-def _money(x_div: Optional[float], div_ex: Optional[float]) -> str:
+def _money(x_div: Optional[float], values: Optional[Dict[str, float]]) -> str:
     if x_div is None:
         return "-"
-    if x_div >= 1 or not div_ex:
+    if not values:
         return f"{x_div:.3g} Div"
-    return f"{x_div * div_ex:.3g} Ex"
+    return fmt_value(x_div, values)
 
 
 def _ago(ts: Optional[str], now: Optional[datetime] = None) -> str:
@@ -342,13 +344,15 @@ def _ago(ts: Optional[str], now: Optional[datetime] = None) -> str:
     return f"{h:.0f} 小时前抽样" if h < 48 else f"{h / 24:.0f} 天前抽样"
 
 
-def format_tip(res: Dict, zh: Dict, div_ex: Optional[float] = None, now: Optional[datetime] = None) -> List[str]:
+def format_tip(res: Dict, zh: Dict, div_ex: Optional[float] = None, now: Optional[datetime] = None,
+               values: Optional[Dict[str, float]] = None) -> List[str]:
+    values = values or (unit_values(div_ex) if div_ex else None)
     head = f"{res.get('base') or '?'}" + (f" · 物品等级 {res['ilvl']}" if res.get("ilvl") else "")
     out = [head]
     v = res["verdict"]
     if v == "值得卖":
-        out.append(f"值得卖 · 建议标价 {res.get('price') or _money(res['qf_div'], div_ex)}(快卖)"
-                   f" / 耐心价 {_money(res.get('qp_div'), div_ex)} · 可信度 {res.get('confidence')}")
+        out.append(f"值得卖 · 建议标价 {res.get('price') or _money(res['qf_div'], values)}(快卖)"
+                   f" / 耐心价 {_money(res.get('qp_div'), values)} · 可信度 {res.get('confidence')}")
     else:
         out.append(v)
     if res.get("template"):
@@ -435,7 +439,7 @@ def main(argv=None) -> int:
         print(json.dumps(res, ensure_ascii=False, indent=1))
     else:
         print(f"[{(ctx['latest'] or {}).get('league', '?')}]")
-        print("\n".join(format_tip(res, ctx["zh"], (ctx["latest"] or {}).get("div_ex"))))
+        print("\n".join(format_tip(res, ctx["zh"], (ctx["latest"] or {}).get("div_ex"), values=(ctx["latest"] or {}).get("unit_div"))))
     return 0
 
 

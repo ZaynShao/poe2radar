@@ -75,3 +75,8 @@ def test_star_gear_rows():
     by = {r.get("english_name") or r["metadata_path"]: r["price"] for r in out}
     assert by == {"Rusted Cuirass": "★3E", "Gold Ring": "★", "Metadata/X": "170E"}
     assert star_gear_rows(rows, None) == rows
+
+
+def test_fmt_price_uses_chaos_when_rate_known():
+    assert fmt_price(0.2, 200, ex_per_chaos=10) == "4C"      # C = 0.05 D,比 E 值钱
+    assert fmt_price(0.2, 200) == "40E"                       # 没有 C 汇率照旧

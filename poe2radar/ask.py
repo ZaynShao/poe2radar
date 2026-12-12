@@ -162,7 +162,7 @@ class Book:
             return self._out("这不像游戏里复制出的物品文字(悬停物品按 Ctrl+C)", result=None)
         ctx = load_context(self.repo)
         res = appraise_text(text, ctx)
-        return self._out(" ".join(format_tip(res, ctx["zh"])), result=res)
+        return self._out(" ".join(format_tip(res, ctx["zh"], values=(ctx["latest"] or {}).get("unit_div"))), result=res)
 
     def digest(self) -> Dict:
         files = sorted((self.repo / "reports/digest").glob("*.md"))

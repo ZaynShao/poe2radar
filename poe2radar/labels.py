@@ -5,7 +5,7 @@
   成交件数少于 min_volume 的不标(薄市场会乱跳)。Exalted 本身是计价单位,不标。
 输出:data/labels/<联赛 slug>/names.csv,列 metadata_path,price,price_div,volume。
   PC 端用开源工具 weixiao030/poe2_price 的 poe2_name_price_patch.py 按 metadata_path 给中文名字加价,再用其引擎写回游戏
-  (见 pc/README.md)。价格写法:≥1 Div 写 “xD”(截断一位小数),否则写 “xE”,不足 1 Exalted 写 “<1E”。
+  (见 pc/README.md)。价格写法见 units.fmt_value:≥1 Div 写 xD,否则在 E/C 里选更值钱的写 xE / xC,不足 1 Exalted 写 <1E。
 
 用法:python -m poe2radar.labels [--league auto] [--hours 24]
 """
@@ -13,28 +13,17 @@ import argparse
 import csv
 import json
 import sys
-from math import floor
 from pathlib import Path
 from typing import Dict, List, Optional
 
 from poe2radar.anchor import DIV, EX, _recent_cx, anchor_for
 from poe2radar.cxarchive import slug
+from poe2radar.units import _trunc, fmt_value, unit_values
 
 
-def _trunc(x: float, nd: int) -> str:
-    v = floor(x * 10 ** nd) / 10 ** nd
-    if nd == 0:
-        return str(int(v))
-    return f"{v:.{nd}f}".rstrip("0").rstrip(".")
-
-
-def fmt_price(div: float, div_ex: float) -> str:
-    if div >= 1:
-        return _trunc(div, 1) + "D"
-    ex = div * div_ex
-    if ex >= 1:
-        return (_trunc(ex, 0) if ex >= 10 else _trunc(ex, 1)) + "E"
-    return "<1E"
+def fmt_price(div: float, div_ex: float, ex_per_chaos: Optional[float] = None) -> str:
+    """价签只用价值规则(PU-C4 第 3 条):≥1 D 写 xD,否则在 E/C 里选更值钱的,不足 1 个写 <1E。"""
+    return fmt_value(div, unit_values(div_ex, ex_per_chaos))
 
 
 def item_values(hour_docs: List[Dict], div_ex: float, min_volume: int = 3) -> Dict[str, Dict]:
@@ -69,23 +58,23 @@ def item_values(hour_docs: List[Dict], div_ex: float, min_volume: int = 3) -> Di
     return out
 
 
-def build_label_rows(values: Dict[str, Dict], div_ex: float) -> List[Dict]:
+def build_label_rows(values: Dict[str, Dict], div_ex: float, unit_div: Optional[Dict[str, float]] = None) -> List[Dict]:
     rows = []
     for path, v in sorted(values.items()):
-        price = _trunc(div_ex, 0) + "E" if path == DIV else fmt_price(v["div"], div_ex)   # Divine 本身标成多少 Ex
+        price = _trunc(div_ex, 0) + "E" if path == DIV else fmt_value(v["div"], unit_div or unit_values(div_ex))   # Divine 本身标成多少 Ex
         rows.append({"metadata_path": path, "price": price,
                      "price_div": f"{v['div']:.6g}", "volume": int(v["volume"])})
     return rows
 
 
-def base_label_rows(templates_latest: Dict, div_ex: float) -> List[Dict]:
+def base_label_rows(templates_latest: Dict, div_ex: float, unit_div: Optional[Dict[str, float]] = None) -> List[Dict]:
     """白装底子标记:通过市场闸的底子模板,名字后面写“该底子 ilvl_min 级白板”的快速成交价。
     只有英文名,metadata_path 由 PC 端用英文名字表换算(pc/merge_labels.py)。"""
     rows = []
     for t in ((templates_latest or {}).get("templates") or {}).values():
         b = (t.get("steps") or {}).get("base") or {}
         if t.get("kind") == "base" and t.get("gate") == "active" and t.get("base_type") and b.get("qf_div"):
-            rows.append({"metadata_path": "", "english_name": t["base_type"], "price": fmt_price(b["qf_div"], div_ex),
+            rows.append({"metadata_path": "", "english_name": t["base_type"], "price": fmt_value(b["qf_div"], unit_div or unit_values(div_ex)),
                          "price_div": f"{b['qf_div']:.6g}", "volume": b.get("n_dedup", 0)})
     return rows
 
@@ -138,11 +127,13 @@ def main(argv=None) -> int:
         print(f"{league_slug}:没有成交存档,跳过")
         return 0
     league_name = docs[-1].get("league", league_slug)
-    div_ex = anchor_for(league_name)["div_ex"]
-    rows = build_label_rows(item_values(docs, div_ex), div_ex)
+    anc = anchor_for(league_name)
+    div_ex = anc["div_ex"]
+    unit_div = unit_values(div_ex, anc.get("ex_per_chaos"))
+    rows = build_label_rows(item_values(docs, div_ex), div_ex, unit_div)
     tl = Path("data/templates") / league_slug / "latest.json"
     if tl.exists():
-        rows += base_label_rows(json.loads(tl.read_text(encoding="utf-8")), div_ex)
+        rows += base_label_rows(json.loads(tl.read_text(encoding="utf-8")), div_ex, unit_div)
     gp = Path("data/gear/latest.json")
     rows = star_gear_rows(rows, json.loads(gp.read_text(encoding="utf-8")) if gp.exists() else None)
     out = Path(a.out) / league_slug / "names.csv"

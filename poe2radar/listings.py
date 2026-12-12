@@ -18,6 +18,7 @@ from typing import Callable, Dict, List, Optional
 
 from poe2radar.cxarchive import slug
 from poe2radar.pricing import format_price
+from poe2radar.units import fmt_value, unit_values
 
 MAX_ITEMS = 40
 MOD_KEYS = ("implicitMods", "explicitMods", "fracturedMods", "desecratedMods", "craftedMods", "runeMods", "enchantMods")
@@ -81,18 +82,14 @@ def _hours(a: Optional[str], b: str) -> Optional[float]:
     return (tb - ta).total_seconds() / 3600
 
 
-def _money(x_div: Optional[float], div_ex: float) -> str:
-    if x_div is None:
-        return "-"
-    return f"{x_div:.3g} Div" if x_div >= 1 else f"{x_div * div_ex:.3g} Ex"
-
-
 def advice(row: Dict, latest: Optional[Dict], zh: Dict, now: str) -> Dict:
     """一件挂单的调价建议。只有通过市场闸、可信度 A/B 的价格才给具体目标价。"""
     from poe2radar.appraise import appraise, item_from_listing
 
     res = appraise(item_from_listing(row, zh), latest, zh)
     div_ex = (latest or {}).get("div_ex") or 1.0
+    values = (latest or {}).get("unit_div") or unit_values(div_ex)
+    cur = row.get("currency")
     out = {"advice": None, "target": None, "target_div": None, "reason": "", "qf_div": res["qf_div"],
            "qp_div": res["qp_div"], "template": res["template"], "step": res["step"],
            "evidence_url": res["evidence_url"]}
@@ -109,17 +106,17 @@ def advice(row: Dict, latest: Optional[Dict], zh: Dict, now: str) -> Dict:
     elif p > qp * 1.15:
         stale = age is not None and age >= STALE_H
         tgt = qf if stale else qp
-        out.update(advice="降价", target_div=tgt, target=_money(tgt, div_ex),
-                   reason=f"高于耐心价 {_money(qp, div_ex)}" + (f";已挂 {age / 24:.0f} 天,降到快卖价" if stale else ""))
+        out.update(advice="降价", target_div=tgt, target=fmt_value(tgt, values, prefer=cur),
+                   reason=f"高于耐心价 {fmt_value(qp, values)}" + (f";已挂 {age / 24:.0f} 天,降到快卖价" if stale else ""))
     elif p < qf * 0.85:
-        why = f"低于快卖价 {_money(qf, div_ex)}"
+        why = f"低于快卖价 {fmt_value(qf, values)}"
         if row.get("currency") == "exalted":
             why += "(按 Exalted 标价,Divine 涨了折合会变低)"
-        out.update(advice="可涨价", target_div=qf, target=_money(qf, div_ex), reason=why)
+        out.update(advice="可涨价", target_div=qf, target=fmt_value(qf, values, prefer=cur), reason=why)
     elif age is not None and age >= STALE_H and p > qf * 1.05:
-        out.update(advice="降价", target_div=qf, target=_money(qf, div_ex), reason=f"已挂 {age / 24:.0f} 天没卖")
+        out.update(advice="降价", target_div=qf, target=fmt_value(qf, values, prefer=cur), reason=f"已挂 {age / 24:.0f} 天没卖")
     else:
-        out.update(advice="保持", reason=f"在快卖价 {_money(qf, div_ex)} 与耐心价 {_money(qp, div_ex)} 之间")
+        out.update(advice="保持", reason=f"在快卖价 {fmt_value(qf, values)} 与耐心价 {fmt_value(qp, values)} 之间")
     return out
 
 

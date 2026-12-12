@@ -132,3 +132,12 @@ def test_placeholder_includes_neversink_section(tmp_path, monkeypatch):
     assert digest.main(["--date", "2026-12-12", "--out", "out"]) == 0
     md = (tmp_path / "out/2026-12-12.md").read_text(encoding="utf-8")
     assert "还没有抽样数据" in md and "## 上游更新" in md and "新版本 9.9" in md
+
+
+def test_digest_reference_numbers_use_units_and_show_chaos_rate():
+    latest = dict(LATEST, unit_div={"divine": 1.0, "exalted": 1 / 200, "chaos": 1 / 20})
+    md = render_digest("2026-12-11", latest, dict(ANCHOR, ex_per_chaos=10, chaos_source="cx_vwap6h"),
+                       listings=None, stats=STATS)
+    assert "1 Chaos = 10 Exalted" in md
+    trial = md.split("## 试运行中")[1].split("## ")[0]
+    assert "/ 1C |" in trial                                  # ask1 0.05 D = 1 C

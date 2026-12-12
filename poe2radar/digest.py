@@ -14,6 +14,7 @@ from pathlib import Path
 from typing import Dict, List, Optional
 
 from poe2radar.cxarchive import slug
+from poe2radar.units import fmt_value, unit_values
 
 DEV_ALERT = 0.10
 
@@ -42,16 +43,12 @@ def _num(x, nd=3):
     return "-" if x is None else f"{x:.{nd}g}"
 
 
-def _money(x_div, div_ex):
-    """Divine 值转成好读的写法:≥1 Div 写 Divine,否则写 Exalted。"""
-    if x_div is None:
-        return "-"
-    return f"{x_div:.3g} Div" if x_div >= 1 else f"{x_div * div_ex:.3g} Ex"
 
 
 def render_digest(date: str, latest: Dict, anchor: Dict, listings: Optional[Dict], stats: Dict[str, str],
                   x6: Optional[Dict] = None) -> str:
     league = latest.get("league", "?")
+    values = latest.get("unit_div") or unit_values(latest.get("div_ex") or anchor["div_ex"], anchor.get("ex_per_chaos"))
     out = [f"# poe2radar 每日摘要 · {date} · {league}", "",
            f"> 抽样时间 {latest.get('updated', '-')}(UTC)。只列一口价;对你只给三种结论:值得卖(附建议标价)/ 不值得 / 需人工查价。", ""]
     dev = anchor.get("dev")
@@ -60,6 +57,10 @@ def render_digest(date: str, latest: Dict, anchor: Dict, listings: Optional[Dict
     out += ["## Divine 锚", "",
             f"1 Divine = {anchor['div_ex']:.0f} Exalted(来源 {anchor['source']};poe.ninja {_num(ninja, 4)};"
             f"偏差 {'-' if dev is None else f'{dev:.0%}'}){warn}", ""]
+    if anchor.get("ex_per_chaos"):
+        out += [f"1 Chaos = {anchor['ex_per_chaos']:.3g} Exalted(来源 {anchor.get('chaos_source')})", ""]
+    else:
+        out += ["缺 C 汇率:本轮价格只用 D / E。", ""]
 
     out += ["## 值得卖", "", "只列已通过市场闸(连续 2 轮可信度 A/B)的模板。", "",
             "| 模板 | 档位 | 结论 | 建议标价 | 可信度 | 一口价在售(去重) | 依据 |", "|---|---|---|---|---|---|---|"]
@@ -83,7 +84,7 @@ def render_digest(date: str, latest: Dict, anchor: Dict, listings: Optional[Dict
             continue
         b = t["steps"].get("base") or {}
         out.append(f"| {tid} | {t.get('gate_reason', '')} | {b.get('confidence', '-')} / {b.get('n_dedup', '-')} / "
-                   f"{_money(b.get('ask1'), latest.get('div_ex') or anchor['div_ex'])} |")
+                   f"{fmt_value(b.get('ask1'), values)} |")
     out.append("")
 
     out += ["## 你的挂单", ""]

@@ -17,6 +17,7 @@ from pathlib import Path
 from typing import Dict, List, Optional
 
 from poe2radar.cxarchive import is_trade_league, slug
+from poe2radar.units import unit_values
 from poe2radar.pricing import evidence_url, listing_to_row, summarize, verdict
 from poe2radar.templates import expand_steps, gate
 from poe2radar.trade import RateLimitHit, SessionInvalid, TradeClient, TradeError, direct_transport
@@ -42,14 +43,14 @@ def build_query(t: Dict, step: Dict, status: str = "securable") -> Dict:
 
 
 def sample_step(client, league: str, t: Dict, step: Dict, rates: Dict[str, float],
-                div_ex: float, ts: str) -> Dict:
+                div_ex: float, ts: str, values: Optional[Dict[str, float]] = None) -> Dict:
     sr = client.search(league, build_query(t, step))
     ids = (sr.get("result") or [])[:FETCH_TOP]
     fetched = []
     for i in range(0, len(ids), 10):
         fetched += (client.fetch(ids[i:i + 10], sr["id"]).get("result") or [])
     rows = [listing_to_row(r, rates) for r in fetched if r]
-    s = summarize(rows, min_unit_div=1 / div_ex, div_ex=div_ex)
+    s = summarize(rows, min_unit_div=1 / div_ex, div_ex=div_ex, values=values)
     return dict(s, template=t["id"], step=step["key"], filters=step["filters"], ts=ts,
                 query_id=sr["id"], total=sr.get("total"), evidence_url=evidence_url(league, sr["id"]),
                 fees=[r["fee"] for r in rows if r])
@@ -63,9 +64,11 @@ def _history(league_dir: Path) -> List[Dict]:
     return rounds
 
 
-def _write_latest(league_dir: Path, league: str, templates: List[Dict], div_ex: float, ts: str) -> Dict:
+def _write_latest(league_dir: Path, league: str, templates: List[Dict], div_ex: float, ts: str,
+                  values: Optional[Dict[str, float]] = None) -> Dict:
     rounds = _history(league_dir)
     out = {"league": league, "updated": ts, "div_ex": div_ex, "min_list_div": MIN_LIST_DIV, "templates": {}}
+    out["unit_div"] = values or unit_values(div_ex)
     for t in templates:
         base_hist = [r for rd in rounds for r in rd["results"] if r["template"] == t["id"] and r["step"] == "base"]
         state, reason = gate(t, base_hist)
@@ -109,7 +112,7 @@ def is_due(t: Dict, last_ts: Optional[str], now_ts: str) -> bool:
 
 
 def run(league: str, templates: List[Dict], client, rates: Dict[str, float], div_ex: float,
-        out_dir: Path, ts: Optional[str] = None) -> Dict:
+        out_dir: Path, ts: Optional[str] = None, values: Optional[Dict[str, float]] = None) -> Dict:
     ts = ts or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     results, stopped, errors = [], None, []
     last = _last_sampled(Path(out_dir) / slug(league))
@@ -118,7 +121,7 @@ def run(league: str, templates: List[Dict], client, rates: Dict[str, float], div
             continue
         for step in expand_steps(t):
             try:
-                results.append(sample_step(client, league, t, step, rates, div_ex, ts))
+                results.append(sample_step(client, league, t, step, rates, div_ex, ts, values))
             except (RateLimitHit, SessionInvalid) as e:
                 stopped = f"{type(e).__name__}: {e}"
                 break
@@ -131,9 +134,10 @@ def run(league: str, templates: List[Dict], client, rates: Dict[str, float], div
     league_dir.mkdir(parents=True, exist_ok=True)
     day_file = league_dir / f"{ts[:10]}.json"
     day = json.loads(day_file.read_text(encoding="utf-8")) if day_file.exists() else {"league": league, "rounds": []}
-    day["rounds"].append({"ts": ts, "div_ex": div_ex, "stopped": stopped, "errors": errors, "results": results})
+    day["rounds"].append({"ts": ts, "div_ex": div_ex, "unit_div": values or unit_values(div_ex), "stopped": stopped,
+                          "errors": errors, "results": results})
     day_file.write_text(json.dumps(day, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
-    _write_latest(league_dir, league, templates, div_ex, ts)
+    _write_latest(league_dir, league, templates, div_ex, ts, values)
     return {"results": len(results), "stopped": stopped, "errors": errors, "day_file": str(day_file)}
 
 
@@ -180,11 +184,13 @@ def main(argv=None) -> int:
     ninja_file = Path("data/prices") / slug(league) / "latest.json"
     snapshot = json.loads(ninja_file.read_text(encoding="utf-8")) if ninja_file.exists() else None
     rates = rates_from_ninja(snapshot, anc["div_ex"])
+    values = unit_values(anc["div_ex"], anc.get("ex_per_chaos"))
     Path(a.lock).parent.mkdir(parents=True, exist_ok=True)
     client = TradeClient(None, Path(a.lock), transport=direct_transport, rate_state_file="state/rate_state.json", min_interval=10.0)
     t0 = time.time()
-    s = run(league, templates, client, rates, anc["div_ex"], Path(a.out))
+    s = run(league, templates, client, rates, anc["div_ex"], Path(a.out), values=values)
     print(f"{league}:{s['results']} 步完成,用时 {time.time() - t0:.0f} 秒;1 Div = {anc['div_ex']:.0f} Ex"
+          + (f";1 C = {anc['ex_per_chaos']:.2f} Ex" if anc.get('ex_per_chaos') else ";缺 C 汇率") +
           f"({anc['source']});{'中途停止:' + s['stopped'] if s['stopped'] else '无限速'};"
           f"查询出错跳过 {len(s['errors'])} 个模板 → {s['day_file']}")
     for e in s["errors"]:

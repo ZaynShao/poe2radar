@@ -95,7 +95,7 @@ def test_acct_top_share_counts_raw_rows():
 
 def test_verdict_three_outcomes():
     good = {"confidence": "A", "qf": (10, "exalted"), "qf_div": 0.05}
-    assert verdict(good, min_list_div=0.05) == {"verdict": "值得", "price": "10 Exalted", "price_div": 0.05,
+    assert verdict(good, min_list_div=0.05) == {"verdict": "值得", "price": "10E", "price_div": 0.05,
                                                 "reason": "可信度 A"}
     cheap = dict(good, qf=(5, "exalted"), qf_div=0.025)
     v = verdict(cheap, min_list_div=0.05)
@@ -109,3 +109,24 @@ def test_evidence_url():
     assert evidence_url("Standard", "AbC123") == "https://www.pathofexile.com/trade2/search/poe2/Standard/AbC123"
     assert evidence_url("Conquerors of Wraeclast", "q") == \
         "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/q"
+
+
+from poe2radar.units import unit_values
+
+
+def test_summarize_records_currency_mix_of_cheapest_ten():
+    rs = rows([12] * 8) + [listing_to_row(fetched(100 + i, 1, "chaos"), RATES) for i in range(3)] \
+        + [listing_to_row(fetched(200, 50, "divine"), RATES)]
+    s = summarize(rs, min_unit_div=1 / DIV_EX, div_ex=DIV_EX)
+    assert s["cur_mix"] == {"chaos": 3, "exalted": 7}        # 最便宜 10 条:3 条 1 C(0.05 D)+ 7 条 12 E(0.06 D)
+
+
+def test_summarize_qf_follows_market_unit_and_verdict_notes_it():
+    vals = unit_values(DIV_EX, ex_per_chaos=10)            # C = 0.05 D,比 E 值钱
+    s = summarize(rows([40] * 12), min_unit_div=1 / DIV_EX, div_ex=DIV_EX, values=vals)
+    assert s["cur_mix"] == {"exalted": 10}
+    assert s["qf"] == (30, "exalted") and s["qf_div"] == pytest.approx(0.15)   # 墙 40 E → 主流 E 降一档 30 E
+    v = verdict(dict(s, confidence="A"), min_list_div=0.05)
+    assert v["price"] == "30E(同档 10/10 标 E)"
+    thin = summarize(rows([40] * 3), min_unit_div=1 / DIV_EX, div_ex=DIV_EX, values=vals)
+    assert thin["qf"] == (3, "chaos")                        # 参考不足 5 条 → 价值规则选 C:0.2 D = 4 C → 降一档 3 C

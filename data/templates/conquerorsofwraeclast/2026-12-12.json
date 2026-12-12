@@ -1,4 +1,860 @@
 {
  "league": "Conquerors of Wraeclast",
- "rounds": []
+ "rounds": [
+  {
+   "div_ex": 43.10930630190523,
+   "errors": [],
+   "results": [
+    {
+     "acct_top_share": 0.05,
+     "ask1": 0.10971,
+     "ask3": 0.11598423702259908,
+     "ask5": 0.11598423702259908,
+     "confidence": "A",
+     "cur_mix": {
+      "chaos": 3,
+      "exalted": 7
+     },
+     "disp": 1.057189290152211,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPQWoDMQxF76J1CaHQLnKVUIzGoxSDbRlJDoQwd688s5khKV5YsvT-_36CGlpXuDyBmyWucAGl2AWnTLB8wC1lI1kX7NEo7PpdGdHol-Vx0EEp3OU0MZsOKUFJdlzxJ3dZfFiSxv_EWaQ3o_mA3jDryjo8PuGr1y3jsK4z7LL7IDkNTanPfNqukGoUQqU5FL5ToWpBG9Eg75g7DbuS3Ovzy03eShgb5kB5pb0S0uRhaqQXke_zsvz4-QMOa_BOcwEAAA",
+     "fees": [
+      9815,
+      31188,
+      15630,
+      13460,
+      10875,
+      15791,
+      21484,
+      14855,
+      20753,
+      17337,
+      13722,
+      19476,
+      17532,
+      7336,
+      12997,
+      11399,
+      13198,
+      11015,
+      23261,
+      16252
+     ],
+     "filters": [
+      {
+       "min": 25,
+       "stat": "pseudo.pseudo_increased_movement_speed"
+      },
+      {
+       "min": 60,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      }
+     ],
+     "floor_ids": [
+      "75d38d69455913c6652d1b8c5284b1ece297c16923f3222c7e0e31342ded0913",
+      "143e2789b788a88c1bdca61178c6755499e7712700e79c45db36823ff3d6ec8f",
+      "87a48634562d3e80f8d46a600cda12caaec4d2b07f7ce1268e0f8fdc6bca1c9a",
+      "3db7c022fde170433129f7b34951301b36ec664eba42a0229f0ea63cf834a02e",
+      "4e771ed2c59bcdbc2143d182441a6f12755ef45e4ec973d727e663f91c72292a",
+      "998651901795a221f80ba610d009722177213239cc3bc163599e6fdad50afae4",
+      "eb67c6c79fa25ca7fd7f1e6d610e1ef04ea71b854e27ffaaa0d836db365f6079",
+      "67b355708428314a15c71bbb8424e9f30e1860737cd36232f303b511f7db4fca",
+      "d3d9dca14f9194d5e9e0a8aa2b2ed543ce62a724b531b6b995ea259a8d6f27be",
+      "a9574bcd20103f09477c4f4ff06cbcbe4ba8424a40fabed88111311e2d1e1120"
+     ],
+     "n_dedup": 20,
+     "qf": [
+      3,
+      "exalted"
+     ],
+     "qf_div": 0.06959054221355945,
+     "qp_div": 0.11598423702259908,
+     "query_id": "H4sIAAAAAAAAA3WPQWoDMQxF76J1CaHQLnKVUIzGoxSDbRlJDoQwd688s5khKV5YsvT-_36CGlpXuDyBmyWucAGl2AWnTLB8wC1lI1kX7NEo7PpdGdHol-Vx0EEp3OU0MZsOKUFJdlzxJ3dZfFiSxv_EWaQ3o_mA3jDryjo8PuGr1y3jsK4z7LL7IDkNTanPfNqukGoUQqU5FL5ToWpBG9Eg75g7DbuS3Ovzy03eShgb5kB5pb0S0uRhaqQXke_zsvz4-QMOa_BOcwEAAA",
+     "saturated": false,
+     "step": "base",
+     "template": "boots-ms-res",
+     "total": 130,
+     "ts": "2026-12-12T09:16:33Z",
+     "wall": 0.11598423702259908
+    },
+    {
+     "acct_top_share": 0.05,
+     "ask1": 0.11598423702259908,
+     "ask3": 0.274275,
+     "ask5": 0.4639369480903963,
+     "confidence": "B",
+     "cur_mix": {
+      "chaos": 4,
+      "exalted": 6
+     },
+     "disp": 4.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPQQoCMQxF75K1iCC48CoiJXaiFNqmJKkg4t1Nx80MKl00afLf_32CGlpXOD6BmyWucASl2AUvmeC1gWvKRjIv2KNRWPSLMqLRjeWx4qAU7rK9MJsOlKAkW6_4k7u8fFiSxn9wFunNaFpJr5h11rp4fMJXT5-Mw7pOsMjug-RqaEp94u3nCqlGIVSaQuE7FaoWtBEN5R1zp2FXknvtd27yE2FsmAPlWe2VkCYPUyN9QQ4OOft5AxFLxFVzAQAA",
+     "fees": [
+      31188,
+      15630,
+      13460,
+      14772,
+      21484,
+      14855,
+      17337,
+      19476,
+      12997,
+      16280,
+      33019,
+      16112,
+      17130,
+      24257,
+      23391,
+      19243,
+      25889,
+      24394,
+      25842,
+      23390
+     ],
+     "filters": [
+      {
+       "min": 30,
+       "stat": "pseudo.pseudo_increased_movement_speed"
+      },
+      {
+       "min": 60,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      }
+     ],
+     "floor_ids": [
+      "87a48634562d3e80f8d46a600cda12caaec4d2b07f7ce1268e0f8fdc6bca1c9a",
+      "67b355708428314a15c71bbb8424e9f30e1860737cd36232f303b511f7db4fca",
+      "a9574bcd20103f09477c4f4ff06cbcbe4ba8424a40fabed88111311e2d1e1120",
+      "5fdc2631854c0a61892071640c37b62c81d80f16e564e64dd47ec1f0b8567634",
+      "492eb4178370a8d870abad01f8df6411a3562c82425846cf17971984ac7cf1c5",
+      "69b8fb4aa436e3a89787b5be926602f252fc495026e37cac4af64eb4a086b7b8",
+      "acafb95a83126f757e4478dbddfb8deaf03d1eecb4b6e4f19adb8460ea9141d3",
+      "23267d8ebc56f38aded17ecde922a314b886f1fc51ca2beb552d74e99e6bd89b",
+      "2e2886b5cd3ec901c2ac0f5e25f7f1a1c1870de7bff2e2c808770c0734a51569",
+      "9a7fbb0858cfeb3739a68c804ed099b263c393713b2a4542e77067453fc43263"
+     ],
+     "n_dedup": 20,
+     "qf": [
+      10,
+      "exalted"
+     ],
+     "qf_div": 0.23196847404519816,
+     "qp_div": 0.4639369480903963,
+     "query_id": "H4sIAAAAAAAAA3WPQQoCMQxF75K1iCC48CoiJXaiFNqmJKkg4t1Nx80MKl00afLf_32CGlpXOD6BmyWucASl2AUvmeC1gWvKRjIv2KNRWPSLMqLRjeWx4qAU7rK9MJsOlKAkW6_4k7u8fFiSxn9wFunNaFpJr5h11rp4fMJXT5-Mw7pOsMjug-RqaEp94u3nCqlGIVSaQuE7FaoWtBEN5R1zp2FXknvtd27yE2FsmAPlWe2VkCYPUyN9QQ4OOft5AxFLxFVzAQAA",
+     "saturated": false,
+     "step": "pseudo.pseudo_increased_movement_speed>=30",
+     "template": "boots-ms-res",
+     "total": 64,
+     "ts": "2026-12-12T09:16:33Z",
+     "wall": 0.4639369480903963
+    },
+    {
+     "acct_top_share": 1.0,
+     "ask1": 5.0,
+     "ask3": null,
+     "ask5": null,
+     "confidence": "C",
+     "cur_mix": {
+      "divine": 1
+     },
+     "disp": null,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPQWoDMQxF76J1CYHSLnKVUIzGoxSDbRlJDoQwd688s5khKV5YsvT-_36CGlpXuDyBmyWucAGl2AWnTLB8wC1lI1kX7NEo7PpdGdHol-Vx0EEp3OU0MZsOKUFJdlzxJ3dZfFiSxv_EWaQ3o_mA3jDryjo8PuGr1y3jsK4z7LL7IDkNTanPfNqukGoUQqU5FL5ToWpBG9Eg75g7DbuS3Ovzy03eShgb5kB5pb0S0uRhaqQXke_zsvz4-QMUNB-PcwEAAA",
+     "fees": [
+      31760
+     ],
+     "filters": [
+      {
+       "min": 35,
+       "stat": "pseudo.pseudo_increased_movement_speed"
+      },
+      {
+       "min": 60,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      }
+     ],
+     "floor_ids": [
+      "13f57aefe3453bda49a2d6a869533aa25c3995a8da0ed03666f18f0ad8598d41"
+     ],
+     "n_dedup": 1,
+     "qf": null,
+     "qf_div": null,
+     "qp_div": null,
+     "query_id": "H4sIAAAAAAAAA3WPQWoDMQxF76J1CYHSLnKVUIzGoxSDbRlJDoQwd688s5khKV5YsvT-_36CGlpXuDyBmyWucAGl2AWnTLB8wC1lI1kX7NEo7PpdGdHol-Vx0EEp3OU0MZsOKUFJdlzxJ3dZfFiSxv_EWaQ3o_mA3jDryjo8PuGr1y3jsK4z7LL7IDkNTanPfNqukGoUQqU5FL5ToWpBG9Eg75g7DbuS3Ovzy03eShgb5kB5pb0S0uRhaqQXke_zsvz4-QMUNB-PcwEAAA",
+     "saturated": false,
+     "step": "pseudo.pseudo_increased_movement_speed>=35",
+     "template": "boots-ms-res",
+     "total": 1,
+     "ts": "2026-12-12T09:16:33Z",
+     "wall": null
+    },
+    {
+     "acct_top_share": 0.05,
+     "ask1": 0.23196847404519816,
+     "ask3": 0.6959054221355945,
+     "ask5": 0.9278738961807926,
+     "confidence": "B",
+     "cur_mix": {
+      "divine": 4,
+      "exalted": 6
+     },
+     "disp": 4.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA32PQWoDMQxF76J1CCXQFnKVEozj0RSBbRlJDoSQu0eebGZIG7ywZOn9_30DtWhd4XgDbkZc4QiKqUs8Z4T7DmbKhrIs2LVhWPWrMkXDX5brRidK4S77M7PpkJIoZNsVf3KXuw8LafpPnEV6M5w26ByzLqzD4xO--vPMOKzrBKvsPiCnoSn2iffPK1BNglFxCoUvWLBa0IY4yEvMHYddIfc6fLrJnxLGFnPAvNBeCSp5mJrwReTr471IpvkV-nbo5OcBGd3lHagBAAA",
+     "fees": [
+      17532,
+      16252,
+      16280,
+      24257,
+      22714,
+      20367,
+      23391,
+      11508,
+      13172,
+      15605,
+      18549,
+      30101,
+      13231,
+      22678,
+      16754,
+      19089,
+      20519,
+      18975,
+      19045,
+      16226
+     ],
+     "filters": [
+      {
+       "min": 25,
+       "stat": "pseudo.pseudo_increased_movement_speed"
+      },
+      {
+       "min": 60,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      },
+      {
+       "min": 70,
+       "stat": "pseudo.pseudo_total_life"
+      }
+     ],
+     "floor_ids": [
+      "d3d9dca14f9194d5e9e0a8aa2b2ed543ce62a724b531b6b995ea259a8d6f27be",
+      "5fdc2631854c0a61892071640c37b62c81d80f16e564e64dd47ec1f0b8567634",
+      "9a7fbb0858cfeb3739a68c804ed099b263c393713b2a4542e77067453fc43263",
+      "b686689fb5b044a51cfe381cc232b1540af6c00e5e8ba010c07a54bd88f0c1e4",
+      "46d89397c450395a87310611e4d2568994fc5c245907745b625d58de1d090df0",
+      "ed980bae83fbea92e88adc806ffecfe5772dedba47fe4c4a64c808fc17d0fc97",
+      "ea634bc1639a72ee43973fbaa21dd7a4338c15b5f83d85585612facade6d492e",
+      "69cbb712c579612c90e29a105d924db8e172aaf6032b4346e9f0a8643c6b1ee4",
+      "0063e8aa284ac799a4dc28042ef9d29e209204fbf7b2b5b3bc6559b355f4111b",
+      "621c86fdaedf21d1a8fe6367235f02128b07e01730dafc05431d91ad018eeb37"
+     ],
+     "n_dedup": 20,
+     "qf": [
+      20,
+      "exalted"
+     ],
+     "qf_div": 0.4639369480903963,
+     "qp_div": 1.0,
+     "query_id": "H4sIAAAAAAAAA32PQWoDMQxF76J1CCXQFnKVEozj0RSBbRlJDoSQu0eebGZIG7ywZOn9_30DtWhd4XgDbkZc4QiKqUs8Z4T7DmbKhrIs2LVhWPWrMkXDX5brRidK4S77M7PpkJIoZNsVf3KXuw8LafpPnEV6M5w26ByzLqzD4xO--vPMOKzrBKvsPiCnoSn2iffPK1BNglFxCoUvWLBa0IY4yEvMHYddIfc6fLrJnxLGFnPAvNBeCSp5mJrwReTr471IpvkV-nbo5OcBGd3lHagBAAA",
+     "saturated": false,
+     "step": "pseudo.pseudo_total_life>=70",
+     "template": "boots-ms-res",
+     "total": 30,
+     "ts": "2026-12-12T09:16:33Z",
+     "wall": 1.0
+    },
+    {
+     "acct_top_share": 0.1,
+     "ask1": 0.050772000000000005,
+     "ask3": 0.054855,
+     "ask5": 0.054855,
+     "confidence": "A",
+     "cur_mix": {
+      "chaos": 9
+     },
+     "disp": 1.0804183408177734,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPMQrDMAxF76K5lE4dcpVSguooQeDYRpILIeTulZMlGYoHy9J__8srqKFVhW6FXIxzgg6UQhX8RILtBiNHI9kFthTqT-9TGdBoyrJcfDAEUvXuXThNzUxQ2K4ib3nO5sOZNfyzzyK1GA0XdMSoO-tw-4ZLX8eWLTwNcNreB-w0FKU65Ptx9ZYNY0-RZkqtElJ2pxTI2S_GSi1wZk97Prbt7ecHxtlSzDIBAAA",
+     "fees": [
+      3982,
+      9386,
+      4001,
+      9522,
+      5219,
+      8765,
+      14263,
+      7308,
+      8806,
+      12203,
+      8195,
+      4264,
+      4651,
+      7056,
+      6327,
+      11385,
+      13252,
+      12734,
+      10767,
+      9203
+     ],
+     "filters": [
+      {
+       "min": 60,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      }
+     ],
+     "floor_ids": [
+      "95d94ec727dac3b8613d7ba80da676c1a131ca7a6ef9b405f1b783ddec3b7409",
+      "9ab3388572bf001c978c41d8a773ae85680da7cb1420e16c511041ed55a29160",
+      "720e1e88be77c5c796e6e21a5a136ee6d82825976b2361d8e75d3d8cd3548401",
+      "b27d7c67db710d248e321dc88838d8564dee496a456782f5bc9a1285fca456d4",
+      "82297643589a6fbd456ac1db46e362f8c52bf4da9c6d8776d088014f63d105c6",
+      "023a5f2a1c7f02c27b3fce61e17d0352c0e636607eaee7218074de37e5dd1e52",
+      "b431c2e16f7d4d54d9d26f7a8ae89640588be5d07a94d6332a64478ddf26f7c1",
+      "701e968756969b9d2ecf3a8764f44895330b2e270cead598d7c3e88bf9a456ce",
+      "4d37ce9a129848a3f52d2ca98f1f0f2d0b4099dfb54d0bcb0524d33a9f6865fe",
+      "1f4d48f1785a385709ccca8119f5b5d64f81f29d9b002b01dafcdf1fe218246e"
+     ],
+     "n_dedup": 19,
+     "qf": [
+      1,
+      "chaos"
+     ],
+     "qf_div": 0.052719844812577445,
+     "qp_div": 0.054855,
+     "query_id": "H4sIAAAAAAAAA3WPMQrDMAxF76K5lE4dcpVSguooQeDYRpILIeTulZMlGYoHy9J__8srqKFVhW6FXIxzgg6UQhX8RILtBiNHI9kFthTqT-9TGdBoyrJcfDAEUvXuXThNzUxQ2K4ib3nO5sOZNfyzzyK1GA0XdMSoO-tw-4ZLX8eWLTwNcNreB-w0FKU65Ptx9ZYNY0-RZkqtElJ2pxTI2S_GSi1wZk97Prbt7ecHxtlSzDIBAAA",
+     "saturated": false,
+     "step": "base",
+     "template": "ring-ele-res",
+     "total": 903,
+     "ts": "2026-12-12T09:16:33Z",
+     "wall": 0.054855
+    },
+    {
+     "acct_top_share": 0.1,
+     "ask1": 0.10971,
+     "ask3": 0.16456500000000002,
+     "ask5": 0.274275,
+     "confidence": "B",
+     "cur_mix": {
+      "chaos": 10
+     },
+     "disp": 2.5,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPwQqDMAyG3yXnMXYcvsoYktUogdqWJB2I-O5L9aKH0UPT5P_-P11BDa0qdCvkYpwTdKAUquAnEmw3GDkayS6wpVB_ep_KgEZTluXigyGQqnfvwmlqZoLCdhV5y3M2H86s4Z99FqnFaLigI0bdWYfbN1z6OrZs4WmA0_Y-YKehKNUh34-rt2wYe4o0U2qVkLI7pUDOfjFWaoEze9rzsW1vPz_0y9jZMgEAAA",
+     "fees": [
+      11385,
+      7690,
+      9777,
+      9231,
+      12804,
+      10139,
+      5700,
+      12939,
+      9541,
+      12224,
+      5203,
+      4615,
+      4364,
+      8062,
+      12718,
+      9888,
+      5340,
+      14754,
+      11218,
+      7122
+     ],
+     "filters": [
+      {
+       "min": 80,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      }
+     ],
+     "floor_ids": [
+      "30fdd4ff862d0ade1b80d1753081871d1f20ed689b0bfb5670ee9a824a67a6f0",
+      "2d31cee7794df2c65a9dc7dfa7e567a91defece3f6b0d9d8cf6d48a6d92f8b08",
+      "f35bc947c1cbd03a8194d6401a5db1738f57428fe63e1937f64c1b79fd4a2326",
+      "95f2ec42253f2ababca898a5410e66d29082a5826c6a12fed5421ca91ddf08ff",
+      "23bf1de9f5b6c342d9338e85cd4f7e732b111e1221d08a9d375286013f355aa5",
+      "d49187482942755524998bef2752e06792f0ba4c2cd2b794340e33c2dba0989a",
+      "dcb05059d51c361bf291478c2d9d36c5322c696b8942e4cc384921944de605a7",
+      "b3c4d65ca290d26d351117ed8cf23fc8c634e0e3f9819c15411bc6863917dec9",
+      "b5f1a57a946821ad76ca68734d940eebdaabdca3cf4f3d87790491d52bf33f35",
+      "a27f9ab5661f61fad7478e6c9db494dbf13b1f965934e5f6bd6e9a1bbaba42a9"
+     ],
+     "n_dedup": 19,
+     "qf": [
+      3,
+      "chaos"
+     ],
+     "qf_div": 0.15815953443773234,
+     "qp_div": 0.274275,
+     "query_id": "H4sIAAAAAAAAA3WPwQqDMAyG3yXnMXYcvsoYktUogdqWJB2I-O5L9aKH0UPT5P_-P11BDa0qdCvkYpwTdKAUquAnEmw3GDkayS6wpVB_ep_KgEZTluXigyGQqnfvwmlqZoLCdhV5y3M2H86s4Z99FqnFaLigI0bdWYfbN1z6OrZs4WmA0_Y-YKehKNUh34-rt2wYe4o0U2qVkLI7pUDOfjFWaoEze9rzsW1vPz_0y9jZMgEAAA",
+     "saturated": false,
+     "step": "pseudo.pseudo_total_elemental_resistance>=80",
+     "template": "ring-ele-res",
+     "total": 274,
+     "ts": "2026-12-12T09:16:33Z",
+     "wall": 0.274275
+    },
+    {
+     "acct_top_share": 0.05,
+     "ask1": 0.06959054221355945,
+     "ask3": 0.34795271106779724,
+     "ask5": 0.5799211851129954,
+     "confidence": "C",
+     "cur_mix": {
+      "divine": 2,
+      "exalted": 8
+     },
+     "disp": 8.333333333333332,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPwQqDMAyG3yXnIe7qq4whXY0SqG1J0oFI332pXvQwemia_N__pzuIOi0Cww4pK6UIAwj6wu4TEOoDZgqKfAh0yzhe3pfSO8Ul8Xbzcd6jiHU7prg0M3ZMehdZy3KqDVcS_88-MZesON3Q2QU5WIPbN0z6Ords4XGCy_Y2IKMhC5Ypdec1alIXRgy4YmwVo5A5RY_Gfl0o2AJXsrRn39f6tvMDWEz6AzMBAAA",
+     "fees": [
+      13291,
+      13442,
+      14279,
+      9274,
+      16374,
+      10467,
+      9130,
+      12707,
+      10555,
+      11544,
+      8228,
+      11453,
+      9106,
+      5331,
+      8544,
+      10513,
+      9122,
+      7090,
+      17095,
+      12619
+     ],
+     "filters": [
+      {
+       "min": 100,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      }
+     ],
+     "floor_ids": [
+      "8a1613819d3fd8ca32311dcbc2a3d290d5e3f10bc345e0506c048a0b3a252291",
+      "1e84500b55ee60aaef846e01583e5c27b86e42cb80c9a5b78e6a6ce554564f30",
+      "21c76c4c3345812e2629f16ca24ef3f1b4a1baa79f2e246fced4b703ebe85d2d",
+      "2f9ed554296216d8d0d26f79c40b6ed2371d6f0bb8d679624601eb05b74a189c",
+      "bd211e6b8217c76e4809de343b29f1daea0ee8fca8d12eba7e307a50aa9b550c",
+      "98bdf1952e14de8c4ca1658a3827e68902e55562f134da53f2c6133bf0ab42f9",
+      "07de6e8469a5a79e9fa13f589d951f8335bdbef1a46ce98da61b7d4d1e91c3f7",
+      "6e4223f177021521e8e4cf27168e6621b8788e37a4a3f359e2f90aca2c2784fd",
+      "22ec9b41bb7bda117604358cffd06ec6e050eaa7419e24b6e71bbbe75b0d0f38",
+      "a82d1e5518788754238199dad5451c6ce5164d643a0a2e780afe3c7e513f423b"
+     ],
+     "n_dedup": 20,
+     "qf": [
+      10,
+      "exalted"
+     ],
+     "qf_div": 0.23196847404519816,
+     "qp_div": 1.0,
+     "query_id": "H4sIAAAAAAAAA3WPwQqDMAyG3yXnIe7qq4whXY0SqG1J0oFI332pXvQwemia_N__pzuIOi0Cww4pK6UIAwj6wu4TEOoDZgqKfAh0yzhe3pfSO8Ul8Xbzcd6jiHU7prg0M3ZMehdZy3KqDVcS_88-MZesON3Q2QU5WIPbN0z6Ords4XGCy_Y2IKMhC5Ypdec1alIXRgy4YmwVo5A5RY_Gfl0o2AJXsrRn39f6tvMDWEz6AzMBAAA",
+     "saturated": false,
+     "step": "pseudo.pseudo_total_elemental_resistance>=100",
+     "template": "ring-ele-res",
+     "total": 41,
+     "ts": "2026-12-12T09:16:33Z",
+     "wall": 1.0
+    },
+    {
+     "acct_top_share": 0.15,
+     "ask1": 0.054855,
+     "ask3": 0.16456500000000002,
+     "ask5": 0.274275,
+     "confidence": "C",
+     "cur_mix": {
+      "chaos": 10
+     },
+     "disp": 5.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA32PwQqDMAyG3yXnIbtsB19lDOlqlEBtS5IORHz3pXpRxkYPTZP_-_90AVGnRaBdIGWlFKEFQV_YvQLCeoGBgiJvAp0zdof3ofROcUw8n3yc9yhi3YYpjtWMHZOeRdaynNWGE4n_ZZ-YS1bsT-jggmyswfUbJn3sW9bw2MNhexuQ0ZAFS5-a_eo0qQsdBpww1opRyJyiR2PfLhSsgRNZ2v1qMX9MAg3f0M2gp50PVPnkPWcBAAA",
+     "fees": [
+      14263,
+      12734,
+      12939,
+      6704,
+      12804,
+      8275,
+      6809,
+      10166,
+      12224,
+      11842,
+      6377,
+      5633,
+      6374,
+      15777,
+      7850,
+      11218,
+      12569,
+      8241,
+      14754,
+      16754
+     ],
+     "filters": [
+      {
+       "min": 60,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      },
+      {
+       "min": 50,
+       "stat": "pseudo.pseudo_total_life"
+      }
+     ],
+     "floor_ids": [
+      "b431c2e16f7d4d54d9d26f7a8ae89640588be5d07a94d6332a64478ddf26f7c1",
+      "3d11b76a962d0c600d1e94ae71f7db0749d1a3869d30aac7c7e70a8920201403",
+      "d84e28b0819a5819cbea87aa031da9b48fa828432ee288c3c45e605665518bd9",
+      "d71b0ae4f1041c8637b845d4c3cb70bdf282ba45797ffcca4cac74decf414917",
+      "23bf1de9f5b6c342d9338e85cd4f7e732b111e1221d08a9d375286013f355aa5",
+      "da1a80c28a7c622ced612c77f5bb52d22134525a0a6b57d6d2d68110236bf4c5",
+      "b14860329fe02efe3d33a9ec66f40cfcc1ef34acdb8e1494902b12decf03af3b",
+      "a27f9ab5661f61fad7478e6c9db494dbf13b1f965934e5f6bd6e9a1bbaba42a9",
+      "f280a23277ea6f18c9fe8d06fbdbe5cd805f349aad9d221ddc78caa6b2291e89",
+      "0c0299174023b7dd84ea2f887ae9fd9a7cf94270e4b85558c6a2d82ff39cbf57"
+     ],
+     "n_dedup": 18,
+     "qf": [
+      3,
+      "chaos"
+     ],
+     "qf_div": 0.15815953443773234,
+     "qp_div": 0.274275,
+     "query_id": "H4sIAAAAAAAAA32PwQqDMAyG3yXnIbtsB19lDOlqlEBtS5IORHz3pXpRxkYPTZP_-_90AVGnRaBdIGWlFKEFQV_YvQLCeoGBgiJvAp0zdof3ofROcUw8n3yc9yhi3YYpjtWMHZOeRdaynNWGE4n_ZZ-YS1bsT-jggmyswfUbJn3sW9bw2MNhexuQ0ZAFS5-a_eo0qQsdBpww1opRyJyiR2PfLhSsgRNZ2v1qMX9MAg3f0M2gp50PVPnkPWcBAAA",
+     "saturated": false,
+     "step": "pseudo.pseudo_total_life>=50",
+     "template": "ring-ele-res",
+     "total": 190,
+     "ts": "2026-12-12T09:16:33Z",
+     "wall": 0.274275
+    },
+    {
+     "acct_top_share": null,
+     "ask1": null,
+     "ask3": null,
+     "ask5": null,
+     "confidence": "C",
+     "cur_mix": {},
+     "disp": null,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA32PQWoDMQxF76J1CAkhi-YqpRjHoykC2zKSHAghd6882cyQtnhh2frvf-kBatG6wuUB3Iy4wgUUU5d4zQjPHcyUDWUR2L1hWL1XZYqG3yz3jU-Uwl32V2bTYSVRyLYS__KUpzcLafrLnEV6M5w26ByzLqzDYwmXfr5mHNF1gtXs3iCnoSn2ifevK1BNglFxCoVvWLBa0IY4yFvMHUdcIc86nT3kVwtjizlkmvENOh4O_1OYl0yvBJV8hZreXT7c5MvPD_cmukupAQAA",
+     "fees": [],
+     "filters": [
+      {
+       "min": 35,
+       "stat": "pseudo.pseudo_increased_movement_speed"
+      },
+      {
+       "min": 100,
+       "stat": "pseudo.pseudo_total_life"
+      },
+      {
+       "min": 90,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      }
+     ],
+     "floor_ids": [],
+     "n_dedup": 0,
+     "qf": null,
+     "qf_div": null,
+     "qp_div": null,
+     "query_id": "H4sIAAAAAAAAA32PQWoDMQxF76J1CAkhi-YqpRjHoykC2zKSHAghd6882cyQtnhh2frvf-kBatG6wuUB3Iy4wgUUU5d4zQjPHcyUDWUR2L1hWL1XZYqG3yz3jU-Uwl32V2bTYSVRyLYS__KUpzcLafrLnEV6M5w26ByzLqzDYwmXfr5mHNF1gtXs3iCnoSn2ifevK1BNglFxCoVvWLBa0IY4yFvMHUdcIc86nT3kVwtjizlkmvENOh4O_1OYl0yvBJV8hZreXT7c5MvPD_cmukupAQAA",
+     "saturated": false,
+     "step": "base",
+     "template": "boots-ms35-life-res",
+     "total": 0,
+     "ts": "2026-12-12T09:16:33Z",
+     "wall": null
+    },
+    {
+     "acct_top_share": 0.05,
+     "ask1": 0.054855,
+     "ask3": 0.054855,
+     "ask5": 0.054855,
+     "confidence": "A",
+     "cur_mix": {
+      "chaos": 10
+     },
+     "disp": 1.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPQYrDMAxF76J1CUO761XKYBRHHQy2ZSS5UEruPnK6SegMXliy9P7_foEaWle4voCbJa5wBaXYBedMsJ7gnrKRbAv2bBR2_a6MaPTD8jzooBTuMs3MpkNKUJIdV_zJXVYflqTxP3EW6c1oOaB3zLqxDo9P-OrtnXFY1wV22X2QnIam1Bee3ldINQqh0hIKP6hQtaCNaJAPzJ2GXUnudf5ykz8ljA1zoLzRXglp8jA10ofI5byu335-AUYLVEtzAQAA",
+     "fees": [
+      15611,
+      13919,
+      14115,
+      3242,
+      11943,
+      8323,
+      10629,
+      17150,
+      3942,
+      9766,
+      16221,
+      6171,
+      23057,
+      15243,
+      5372,
+      12322,
+      11573,
+      17467,
+      10740,
+      3238
+     ],
+     "filters": [
+      {
+       "min": 20,
+       "stat": "pseudo.pseudo_increased_movement_speed"
+      },
+      {
+       "min": 32,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      }
+     ],
+     "floor_ids": [
+      "581eedd3030c65605b318be69080a42fc85a264c1728a18f7a9fcc06a0a28e00",
+      "da94e1d7d9b2e6db60fbcf7ba5514ca045b0fed9323627878d53cde6765cddd4",
+      "ad855c9d616d3c06bc5054208c7bdf2eca75f7db0bdc121933ba6f73a8212be3",
+      "3a697e4473fa553f466036385449c68df8126b47c6f1e20322b50f2f8abf60f6",
+      "e828c6ab3fabbe08a4c285b5ab4369b2d94a4c5f256dcec06b96d00826fac7c4",
+      "c5ec771958a5f7646235b4cb0d9087e0d6d2d2b3841a7450d5f3bff4b6ede58b",
+      "0130a8f33b07ffb6dc28b2fdce39065bd56d639358048af709b69e76ec7f9247",
+      "733746c61dbdad3b8e4d4867b3d1a71c5d51d67da5a1176c9d76c58313dbb335",
+      "e46e3118d3307b083ab3010ff6174cf893c1bb6f5ad5524d2dba5cfbe8686d59",
+      "fbafbfe5772a3aba34e33e610909ea81b059c2a69ff7ee76f01bc07584f5ba11"
+     ],
+     "n_dedup": 20,
+     "qf": [
+      1,
+      "chaos"
+     ],
+     "qf_div": 0.052719844812577445,
+     "qp_div": 0.054855,
+     "query_id": "H4sIAAAAAAAAA3WPQYrDMAxF76J1CUO761XKYBRHHQy2ZSS5UEruPnK6SegMXliy9P7_foEaWle4voCbJa5wBaXYBedMsJ7gnrKRbAv2bBR2_a6MaPTD8jzooBTuMs3MpkNKUJIdV_zJXVYflqTxP3EW6c1oOaB3zLqxDo9P-OrtnXFY1wV22X2QnIam1Bee3ldINQqh0hIKP6hQtaCNaJAPzJ2GXUnudf5ykz8ljA1zoLzRXglp8jA10ofI5byu335-AUYLVEtzAQAA",
+     "saturated": false,
+     "step": "base",
+     "template": "boots-campaign-ms20-res",
+     "total": 1297,
+     "ts": "2026-12-12T09:16:33Z",
+     "wall": 0.054855
+    },
+    {
+     "acct_top_share": 0.05,
+     "ask1": 0.054855,
+     "ask3": 0.054855,
+     "ask5": 0.054855,
+     "confidence": "A",
+     "cur_mix": {
+      "chaos": 10
+     },
+     "disp": 1.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA32PwQrDIAyG3yXnUcbYLn2VMcTZtAhWJYmDMnz3xfbSHlY8GJP_-__4BRYrhaH_QsriU4QeGF0h-w4I9QKjD4K0CmTJaHbvXems4JRoOfhY55BZux35ODUzsuTlKNKW5lQdzp7dP_tEVLLgcEBHG3hlFW7fUOlz27KFxwF22-vAKw2ZsQyp2y4jSWwwLoXBELJXk-hQsY8NBVvW7DXo9tCEEx4DzhhbdWJyv9b60vMD8t_IaHIBAAA",
+     "fees": [
+      3398,
+      2923,
+      3471,
+      4937,
+      4668,
+      8882,
+      6551,
+      4950,
+      4582,
+      8989,
+      9522,
+      3325,
+      3400,
+      4321,
+      12203,
+      7308,
+      5997,
+      3760,
+      4584,
+      9563
+     ],
+     "filters": [
+      {
+       "min": 25,
+       "stat": "pseudo.pseudo_total_cold_resistance"
+      },
+      {
+       "min": 40,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      }
+     ],
+     "floor_ids": [
+      "b482eab9f684f63593be248aa39bf1f2c749eb815184f223fcf75b43018a8272",
+      "5e2f59c754540067d4eda66f038ea7fd06b4fd12ee31b050e6059b1e87619c2c",
+      "d537354369dc71e0269e433059e6606eb47a7f825fdb3c4a5564797f359de283",
+      "3fc7921be3dd575c6663b8254bd7efdcc13a28c29e93544cf7651680f24493d7",
+      "166967a3c535fec04d45c98c546074c0dd9522c3f4a582bf914be2cc45732fac",
+      "c2a1c4f61dc5b143a1ce71c00365241ad5fbe38ac3119c1126e12b6aed1a5795",
+      "5395cb3ed7db9bdc75ebd3eeb4b99ba50e14cdf8a50f501e4f9d8ea8498bbdec",
+      "110a9191f7340ddca7a972ccd604eecf3cdb340b98b298e693eed907c7599c45",
+      "bfa4bf7dc96c9dc29f8b41ee9458e456275489d35f311089c55545dd6cd0308a",
+      "d578ab5de1a376629d0bd03fde0601ab6aa60b16b9695162e3b4b979e639e874"
+     ],
+     "n_dedup": 20,
+     "qf": [
+      1,
+      "chaos"
+     ],
+     "qf_div": 0.052719844812577445,
+     "qp_div": 0.054855,
+     "query_id": "H4sIAAAAAAAAA32PwQrDIAyG3yXnUcbYLn2VMcTZtAhWJYmDMnz3xfbSHlY8GJP_-__4BRYrhaH_QsriU4QeGF0h-w4I9QKjD4K0CmTJaHbvXems4JRoOfhY55BZux35ODUzsuTlKNKW5lQdzp7dP_tEVLLgcEBHG3hlFW7fUOlz27KFxwF22-vAKw2ZsQyp2y4jSWwwLoXBELJXk-hQsY8NBVvW7DXo9tCEEx4DzhhbdWJyv9b60vMD8t_IaHIBAAA",
+     "saturated": false,
+     "step": "base",
+     "template": "ring-campaign-cold-res",
+     "total": 964,
+     "ts": "2026-12-12T09:16:33Z",
+     "wall": 0.054855
+    },
+    {
+     "acct_top_share": 0.1,
+     "ask1": 0.008462,
+     "ask3": 0.054855,
+     "ask5": 0.054855,
+     "confidence": "C",
+     "cur_mix": {
+      "chaos": 8
+     },
+     "disp": 6.482510044906641,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA32PwQqDMAyG3yXnIWNsF19lDMlqlEJtJUkHMvruS_Wih0kPTZP_-__0C6KoWaD9QprVpwgtCLnM-A4E5QKDD0q8CnSZqdu9d6VDpTHxcvBB50jEug37OFYzRvZ6FFnLcooNJy_un31izrNSf0AHDLKyBtdvmPS5bVnDYw-77W3gjYZZKPep2a5Ok2KwTKaOSbyZREeGfTBkqlmTt6DbwxJOeAo0UazVicn9WsrLzg_ievQucgEAAA",
+     "fees": [
+      4635,
+      3982,
+      8173,
+      4051,
+      3850,
+      4001,
+      4339,
+      3843,
+      5327,
+      2689,
+      3713,
+      3351,
+      8636,
+      3774,
+      8681,
+      3434,
+      9333,
+      6077,
+      4546,
+      5194
+     ],
+     "filters": [
+      {
+       "min": 25,
+       "stat": "pseudo.pseudo_total_fire_resistance"
+      },
+      {
+       "min": 40,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      }
+     ],
+     "floor_ids": [
+      "8d56f1360e1882ff2156e943ead9c5fe1810cf0e05f2d7750cbd759a6884f0ca",
+      "95d94ec727dac3b8613d7ba80da676c1a131ca7a6ef9b405f1b783ddec3b7409",
+      "1d63892fbb0932616daf80b1aff83d053642ac9fed37f2122f7d7aeeff09b418",
+      "00ec1bafe31b1259beddc9178eb6dfaf618d8126a24f05b1366f790854afe669",
+      "af399812ef23ca0ca2b0394a0ac6382d25b441817f39efedad872ad81eb9ec15",
+      "720e1e88be77c5c796e6e21a5a136ee6d82825976b2361d8e75d3d8cd3548401",
+      "1b0911752de6b6c63808d8ecca3d0afc973a1ac8e5d37e29b80fbab952269e50",
+      "90d3fa5a52253ec30c9ac838f300b8ef9be63efecf522ec197661c8a7748ad92",
+      "e6e2ec624af7d5ff181b36f8a0271e2b7546bbf6f25d2b39b70a72a24528e594",
+      "352a0c42e2c76b671927b1a41606aa87b9b0ac558faf749d084f43ded2603155"
+     ],
+     "n_dedup": 19,
+     "qf": [
+      1,
+      "chaos"
+     ],
+     "qf_div": 0.052719844812577445,
+     "qp_div": 0.054855,
+     "query_id": "H4sIAAAAAAAAA32PwQqDMAyG3yXnIWNsF19lDMlqlEJtJUkHMvruS_Wih0kPTZP_-__0C6KoWaD9QprVpwgtCLnM-A4E5QKDD0q8CnSZqdu9d6VDpTHxcvBB50jEug37OFYzRvZ6FFnLcooNJy_un31izrNSf0AHDLKyBtdvmPS5bVnDYw-77W3gjYZZKPep2a5Ok2KwTKaOSbyZREeGfTBkqlmTt6DbwxJOeAo0UazVicn9WsrLzg_ievQucgEAAA",
+     "saturated": true,
+     "step": "base",
+     "template": "ring-campaign-fire-res",
+     "total": 1163,
+     "ts": "2026-12-12T09:16:33Z",
+     "wall": 0.054855
+    },
+    {
+     "acct_top_share": 0.1,
+     "ask1": 0.16456500000000002,
+     "ask3": 0.383985,
+     "ask5": 0.383985,
+     "confidence": "B",
+     "cur_mix": {
+      "chaos": 10
+     },
+     "disp": 2.333333333333333,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA32PwQqDMAyG3yXnMXaYF19lDKk1jkBtS5IORHz3pXpRxkYPTZP_-_90AVGnRaBdIGWlFKEFQV_Y9QFhvcBIQZE3gc4Zu8P7UHqn-Eo8n3yc9yhi3WuPQasZOyY9i6xlOasNJxL_yz4xl6w4nNDRBdlYg-s3TPrYt6zhcYDD9jYgoyELliFd96vTpC50GHDCWCtGIXOKHo19u1CwBk5kac3NYv6YBBq_oXuzrk87H9OsU7hnAQAA",
+     "fees": [
+      6973,
+      4667,
+      5431,
+      5467,
+      5543,
+      4806,
+      5587,
+      11931,
+      7202,
+      8986,
+      8037,
+      7520,
+      5535,
+      8091,
+      12546,
+      7487,
+      13198,
+      10388,
+      8495,
+      5601
+     ],
+     "filters": [
+      {
+       "min": 50,
+       "stat": "pseudo.pseudo_total_elemental_resistance"
+      },
+      {
+       "min": 45,
+       "stat": "pseudo.pseudo_total_life"
+      }
+     ],
+     "floor_ids": [
+      "d2e05a4760fa0cd13b8223c616bc10dde730a1c555b0b7eb8602bf39ad7a6615",
+      "6d600cfefaa912fb1a0c7d07beea9b1d516fcdfd854b1869533868f61ecfeee6",
+      "3eff70c329312e3e04db586160d635dc01aca1e5f4fd2bcfd8d6aeb5e5538f3f",
+      "bf7919bd845b82a76360d0c57a2f17d8b319a12a99dae28c1ab0f90243c9ebfc",
+      "e36f7f085f269cb632be175e056677026deccc070fcc0da66206abe949de7a22",
+      "b41d414aafed8732213977d8656136f8c7e81c03c0e6eb871ad63b50e20c1df4",
+      "2a5f3a8c78bd5833458627b20772163a0c207f09ebb3b85a0df133fa4c22cebf",
+      "3878d237cf58c021092c5b1292731bc1a5fcef37e52106ef1703d87f692f2ddb",
+      "a8be0512bd00952263d91d1ebfde1f606e50e303411f503bba9d265a4369cd02",
+      "a392e4d7b8d08a5cd58acc682ffdc84dfd1b21deb15d7c7adfdcb2d0d78984f7"
+     ],
+     "n_dedup": 19,
+     "qf": [
+      7,
+      "chaos"
+     ],
+     "qf_div": 0.3690389136880421,
+     "qp_div": 0.383985,
+     "query_id": "H4sIAAAAAAAAA32PwQqDMAyG3yXnMXaYF19lDKk1jkBtS5IORHz3pXpRxkYPTZP_-_90AVGnRaBdIGWlFKEFQV_Y9QFhvcBIQZE3gc4Zu8P7UHqn-Eo8n3yc9yhi3WuPQasZOyY9i6xlOasNJxL_yz4xl6w4nNDRBdlYg-s3TPrYt6zhcYDD9jYgoyELliFd96vTpC50GHDCWCtGIXOKHo19u1CwBk5kac3NYv6YBBq_oXuzrk87H9OsU7hnAQAA",
+     "saturated": false,
+     "step": "base",
+     "template": "belt-ele-res-life",
+     "total": 172,
+     "ts": "2026-12-12T09:16:33Z",
+     "wall": 0.383985
+    }
+   ],
+   "stopped": "RateLimitHit: HTTP 429,Retry-After=600;限速头={}",
+   "ts": "2026-12-12T09:16:33Z",
+   "unit_div": {
+    "chaos": 0.052719844812577445,
+    "divine": 1.0,
+    "exalted": 0.023196847404519817
+   }
+  }
+ ]
 }

@@ -14,7 +14,7 @@ from pathlib import Path
 from typing import Dict, List, Optional
 
 from poe2radar.cxarchive import slug
-from poe2radar.units import fmt_value, unit_values
+from poe2radar.units import SHORT, fmt_value, unit_values
 
 DEV_ALERT = 0.10
 
@@ -41,8 +41,6 @@ def step_label(key: str, filters: List[Dict], stats: Dict[str, str]) -> str:
 
 def _num(x, nd=3):
     return "-" if x is None else f"{x:.{nd}g}"
-
-
 
 
 def render_digest(date: str, latest: Dict, anchor: Dict, listings: Optional[Dict], stats: Dict[str, str],
@@ -122,6 +120,28 @@ def render_digest(date: str, latest: Dict, anchor: Dict, listings: Optional[Dict
     return "\n".join(out)
 
 
+TREND_ALERT = -0.15
+
+
+def trend_section(trend: Dict) -> str:
+    """PU-C6:E、C 相对 D 的涨跌;24 小时跌超 15% 提醒。只提醒,不影响建议标价的单位。"""
+    def pct(x):
+        return "数据不足" if x is None else f"{x:+.0%}"
+    out = ["## 通货走势", "", "以 Divine 为基准(Currency Exchange 6 小时成交量加权)。只做提醒,不影响建议标价用什么石头。", "",
+           "| 石头 | 24 小时 | 3 天 |", "|---|---|---|"]
+    alerts = []
+    for u, name in (("exalted", "E(崇高石)"), ("chaos", "C(混沌石)")):
+        d24 = (trend.get("24h") or {}).get(u)
+        d3 = (trend.get("3d") or {}).get(u)
+        out.append(f"| {name} | {pct(d24)} | {pct(d3)} |")
+        if d24 is not None and d24 <= TREND_ALERT + 1e-9:
+            alerts.append(f"- ⚠️ {SHORT[u]} 24 小时 {d24:+.0%},收到的 {SHORT[u]} 尽早换成 D")
+    out.append("")
+    if alerts:
+        out += alerts + [""]
+    return "\n".join(out) + "\n"
+
+
 def book_watch_section(path: Path) -> str:
     """说明书数据源有新版本(reports/book-watch.md 状态为待处理)时,摘要里加一节提醒 Dots。"""
     if not path.exists():
@@ -192,6 +212,8 @@ def main(argv=None) -> int:
         x6 = x6_summary(json.loads(ledger_file.read_text(encoding="utf-8")),
                         datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
     md = render_digest(a.date, latest, anchor_for(league), listings, load_stat_texts(Path("data/ref/stats.json")), x6)
+    from poe2radar.anchor import _recent_cx, currency_trend
+    md += "\n" + trend_section(currency_trend(_recent_cx(Path("data/cx"), s, 24 * 3 + 6)))
     md += neversink_section(Path("reports/neversink.md"))
     md += book_watch_section(Path("reports/book-watch.md"))
     md += kb_section(Path("docs/kb"))

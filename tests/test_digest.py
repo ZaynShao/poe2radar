@@ -141,3 +141,20 @@ def test_digest_reference_numbers_use_units_and_show_chaos_rate():
     assert "1 Chaos = 10 Exalted" in md
     trial = md.split("## 试运行中")[1].split("## ")[0]
     assert "/ 1C |" in trial                                  # ask1 0.05 D = 1 C
+
+
+from poe2radar.digest import trend_section
+
+
+def test_trend_section_alerts_on_15_percent_drop():
+    md = trend_section({"24h": {"exalted": -0.18, "chaos": -0.05}, "3d": {"exalted": None, "chaos": None}})
+    assert "## 通货走势" in md
+    assert "| E(崇高石) | -18% | 数据不足 |" in md
+    assert "| C(混沌石) | -5% | 数据不足 |" in md
+    assert "E 24 小时 -18%,收到的 E 尽早换成 D" in md
+    assert "C 24 小时" not in md
+
+
+def test_trend_section_without_data():
+    md = trend_section({})
+    assert "| E(崇高石) | 数据不足 | 数据不足 |" in md and "⚠️" not in md

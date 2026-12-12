@@ -1,6 +1,7 @@
 # 知识库条目:暗影(Infiltrator)陷阱开荒,整理自 Fubgun 的 Mobalytics 攻略“[1.0] Shadow leveling Guide”和 B站苏丹你好的译文(2026-12-12 读)。
 # 全部是攻略作者的说法,可信度“传说”;完整笔记在频道文件 2026-12-12-Fubgun暗影陷阱开荒.md。规则见 docs/kb/README.md;CI 跑 python -m poe2radar.kb check。
-# 没读到的:天赋树节点路线(画布)、终局篇(页面还是空的)。
+# 没读到的:天赋树节点路线(画布)、终局篇的装备和技能(页面读不到)。
+# 2026-12-12 同日复核:原文删掉了“52+ cluster”一栏,KN-0051 至 KN-0059 里相关的条目已按新版改写,KN-0053 标“可能过期”。
 entries:
 - id: KN-0026
   claim: 陷阱武器(Trap)的词缀优先级:物理伤害提高 % > 附加物理伤害(要和 % 物理搭配)> 所有陷阱技能等级 > 附加元素伤害;比较两把时看面板 DPS 即可,但要把符文和品质算进去。
@@ -465,12 +466,15 @@ entries:
   applies_to:
   - qa
 - id: KN-0051
-  claim: 暗影陷阱 52 级可换成偏物理的 Cluster Trap 打法:Cluster Trap 是打 BOSS 和稀有怪的主力(一次叠 15 层以上穿刺),之后马上用 Electrocution Trap 电击所有穿刺并引出;清怪用 Null Trap;BOSS 连招是 4 个 Shrapnel Trap → Cluster Trap → Despair → Electrocution Trap → Cluster Trap → Electrocution Trap。
-  why: Fubgun“52+ cluster”一栏。两个风险:作者自己写“可能还要加一个 Freezing Trap,到了再看”,写的时候这套 BOSS 连招没验证;B站译者 12-10 在视频简介里说集群陷阱单个伤害效能超过 10000%、官方很可能开服前削弱,是否削弱没核实。
+  claim: Fubgun 开荒篇原先有一栏“52+ cluster”(52 级换成偏物理的 Cluster Trap 打法),开服当天(2026-12-12)已从原文删掉,52 级以后只剩震荡陷阱一栏;B站译文还是删之前的旧版,仍带集群陷阱那一段。别按 B站那一段规划 52 级以后的打法。
+  why: 原文 2026-12-12 读了两次:北京时间 13:45 左右还有“52+ cluster”一栏(Cluster Trap 打 BOSS 和稀有怪、Electrocution Trap 电击穿刺、Null Trap 清怪;作者当时写“可能还要加一个 Freezing Trap,到了再看”,那套连招没验证过),17:10 左右这一栏已经不在。删的原因作者没写;B站译者 12-10 在视频简介里说集群陷阱很可能开服前被削弱,没核实。Cluster Trap 会不会用在终局,要等终局篇能读到内容再看。旧栏的配置记在频道笔记第 4 节。
   confidence: 传说
   evidence:
   - type: url
     ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.bilibili.com/opus/1280758569082290179
     date: '2026-12-12'
   - type: url
     ref: https://www.bilibili.com/video/BV1uQCjzREV8/
@@ -482,13 +486,11 @@ entries:
   - Cluster Trap
   - Electrocution Trap
   - Null Trap
-  - Shrapnel Trap
-  - Despair
   applies_to:
   - qa
 - id: KN-0052
-  claim: 暗影陷阱 52 级以后也可以不换集群陷阱,继续用 31–51 级的冻结 + Concussive Trap 打法(原文“52+ concussive”一栏),技能和连招不变,升华第三项改点 Cadigan's Masterwork。
-  why: Fubgun 给了两套 52 级以后的配置,没写哪套更好;集群陷阱若被削弱或手感不好,这是退路。
+  claim: 暗影陷阱 52 级以后,Fubgun 开荒篇只给一套配置(“52+ concussive”一栏):继续 31–51 级的冻结 + Concussive Trap 打法,BOSS 连招不变;Concussive Trap 加第四个辅助 Cold Attunement,技能栏不再带 Fire Trap,升华第三项写的是 Cadigan's Masterwork。
+  why: 原文“52+ concussive”一栏,2026-12-12 北京时间 17:10 左右读。原文之前还有一栏集群陷阱的配置,同一天被删(见 KN-0051),所以这一栏从备选变成 52 级以后的唯一路线。这一栏里 Elemental Weakness 的辅助是 Prolonged Duration I 和 Efficiency I(31–51 级是 Heightened Curse 和 Efficiency I)。
   confidence: 传说
   evidence:
   - type: url
@@ -501,11 +503,12 @@ entries:
   - Concussive Trap
   - Freezing Trap
   - Detonate
+  - Cold Attunement
   applies_to:
   - qa
 - id: KN-0053
   claim: Despair 在第三次升华之后才强;第三次升华试炼之前,暗影陷阱集群版的诅咒先用 Vulnerability。
-  why: Fubgun“52+ cluster”说明;原因攻略没展开。
+  why: 出自原文“52+ cluster”一栏的说明;这一栏 2026-12-12 当天被原文删掉(见 KN-0051),现在的开荒篇里用到的诅咒只有 Elemental Weakness,所以这条标“可能过期”,不当依据。等终局篇能读到内容时复核:终局若用 Despair 再改回有效,否则推翻。原因攻略没展开。
   confidence: 传说
   evidence:
   - type: url
@@ -513,15 +516,15 @@ entries:
     date: '2026-12-12'
   game_version: 1.0.0
   checked: '2026-12-12'
-  status: 有效
+  status: 可能过期
   refs:
   - Despair
   - Vulnerability
   applies_to:
   - qa
 - id: KN-0054
-  claim: 'Fubgun 暗影陷阱的升华是 Infiltrator,升华点顺序:Expert Planning → Target: The Lord''s Labyrinth → Target: Maligaro''s Workshop;52 级后继续用震荡陷阱的版本,第三项换成 Cadigan''s Masterwork。'
-  why: 原文各等级段的天赋说明;天赋树本体是画布,节点路线没读到。B站把 Infiltrator 译作渗透者。
+  claim: 'Fubgun 暗影陷阱的升华是 Infiltrator,升华点顺序:Expert Planning → Target: The Lord''s Labyrinth → 第三项;第三项在 51 级以前各栏写的是 Target: Maligaro''s Workshop,在 52 级以后那一栏写的是 Cadigan''s Masterwork。'
+  why: 原文各等级段的天赋说明,2026-12-12 读;两处写法不同,作者没说明以哪个为准。天赋树本体是画布,节点路线没读到。B站把 Infiltrator 译作渗透者。
   confidence: 传说
   evidence:
   - type: url
@@ -537,7 +540,7 @@ entries:
   - qa
 - id: KN-0055
   claim: Dart Traps 配 Living Lightning II 会在使用陷阱时自动触发,活体闪电命中时引出穿刺;攻略从 31 级起一直带这组(加 Chain II 和 Fork)。
-  why: Fubgun“52+ cluster”说明和 31–51 级配置。
+  why: 机制说明出自原文“52+ cluster”一栏,2026-12-12 北京时间 13:45 左右读到,同一天这一栏被删(见 KN-0051);这组宝石的配置在 31–51 级和 52 级以后两栏里都还在。
   confidence: 传说
   evidence:
   - type: url
@@ -554,7 +557,7 @@ entries:
   applies_to:
   - qa
 - id: KN-0056
-  claim: 暗影陷阱开荒的精魂安排:6 级起开 Herald of Ice(30 精魂);31 级起再开 Scrap Collector(30 精魂,配 Harmonic Remnants II),共 60;52 级集群版把 Herald of Ice 换成 Wind Dancer(30 精魂)。
+  claim: 暗影陷阱开荒的精魂安排:6 级起开 Herald of Ice(30 精魂);31 级起再开 Scrap Collector(30 精魂,配 Harmonic Remnants II),共 60,52 级以后不变。
   why: 原文各等级段的精魂预算(30、30、60、60)和技能栏。按原文任务奖励(精魂 +30、+30、+40)算,这 60 点不用靠装备。
   confidence: 传说
   evidence:
@@ -568,7 +571,6 @@ entries:
   - Herald of Ice
   - Scrap Collector
   - Harmonic Remnants II
-  - Wind Dancer
   applies_to:
   - qa
 - id: KN-0057
@@ -588,7 +590,7 @@ entries:
   applies_to:
   - qa
 - id: KN-0058
-  claim: 暗影陷阱开荒的属性需求随等级段变化:6–14 级 力 15 / 敏 5 / 智 10,31–51 级 力 40 / 敏 20 / 智 60,52 级集群版 力 30 / 敏 60 / 智 40;天赋属性点默认点敏捷,其余靠带属性的项链和带力量的腰带补。
+  claim: 暗影陷阱开荒的属性需求随等级段变化:6–14 级 力 15 / 敏 5 / 智 10,31–51 级 力 40 / 敏 20 / 智 60,52 级以后 力 35 / 敏 20 / 智 55;天赋属性点默认点敏捷,其余靠带属性的项链和带力量的腰带补。
   why: 原文各等级段“辅助宝石属性需求”和天赋说明。15–30 级原文读到力 35 / 敏 10 / 智 35,B站截图是智 50,两处不一致,没写进结论。对装备门槛的含义:腰带和项链要留属性词缀位。
   confidence: 传说
   evidence:
@@ -607,8 +609,8 @@ entries:
   applies_to:
   - gear_targets
 - id: KN-0059
-  claim: 截至 2026-12-12(开服十来个小时),Fubgun 暗影陷阱开荒攻略的评论区评价不一:有人反映陷阱太多、连招繁琐、伤害不足,有人认为 10–16 级用 Viper Strike 当主技能更强,也有人打到第五章认为冻结、穿刺、引出这套可用;终局篇页面还是空的。
-  why: 原文页面评论(约 69 条)和终局篇页面,2026-12-12 读;评论是玩家体感,不是数据。用途:决定是否照这篇配装前,要知道它还在边玩边改。
+  claim: 截至 2026-12-12(开服十来个小时),Fubgun 暗影陷阱开荒攻略还在边玩边改:当天删掉了 52 级集群陷阱一栏(见 KN-0051);评论区评价不一,有人反映陷阱太多、连招繁琐、伤害不足,有人认为 10–16 级用 Viper Strike 当主技能更强,也有人打到第五章认为冻结、穿刺、引出这套可用;终局篇页面只有任务奖励,装备和技能还读不到。
+  why: 原文页面评论(约 70 条)和终局篇页面,2026-12-12 读了两次;评论是玩家体感,不是数据。终局篇页面显示作者的角色已经 83 级,但装备栏是空的,有评论说页面显示不出内容。用途:决定是否照这篇配装前,要知道它还在变,隔几天要重读。
   confidence: 传说
   evidence:
   - type: url

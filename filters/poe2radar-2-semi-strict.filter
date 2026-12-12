@@ -1,7 +1,7 @@
 #==============================================================================
 # poe2radar 规则层(自动生成,勿手改;改 strategy/ 下的 YAML)
-# strategy-version: 759a61e161e5  rules: 17
-# prices: Conquerors of Wraeclast @ 2026-12-12T08:05:33Z(poe.ninja)
+# strategy-version: 0968c19adc8a  rules: 20
+# prices: Conquerors of Wraeclast @ 2026-12-12T14:05:34Z(poe.ninja)
 # 样式 = 类别主色 × 价位档(S/A/B/C,T1/T2/T3 同 S/A/B);图例 reports/filter-legend.html;其余样式来自下方 NeverSink
 #==============================================================================
 Show # poe2radar:p0-verify-rare-boots tier=T2 cat=rare conf=high
@@ -46,8 +46,29 @@ Show # poe2radar:price-currency-s tier=S cat=currency conf=price
 	MinimapIcon 0 Yellow Circle
 	PlayAlertSound 6 300
 
+Show # poe2radar:price-gem-s tier=S cat=gem conf=price
+	BaseType == "Ailith's Chimes" "Atziri's Communion" "Dialla's Desire" "Rakiata's Flow" "Uhtred's Augury"
+	SetFontSize 45
+	SetTextColor 20 16 10 255
+	SetBackgroundColor 96 206 190 255
+	SetBorderColor 255 255 255 255
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Triangle
+	PlayAlertSound 6 300
+
+Show # poe2radar:price-unique-s tier=S cat=unique conf=price
+	Rarity Unique
+	BaseType == "Bloodstone Amulet" "Golden Charm" "Jade Amulet" "Plumed Cap" "Primed Quiver" "Ring" "Utility Belt"
+	SetFontSize 45
+	SetTextColor 20 16 10 255
+	SetBackgroundColor 226 128 52 255
+	SetBorderColor 255 255 255 255
+	PlayEffect Orange
+	MinimapIcon 0 Orange Star
+	PlayAlertSound 6 300
+
 Show # poe2radar:price-currency-a tier=A cat=currency conf=price
-	BaseType == "Ancient Collarbone" "Divine Orb" "Expedition Logbook" "Fracturing Orb" "Omen of Light" "Perfect Chaos Orb" "Perfect Exalted Orb" "Perfect Jeweller's Orb" "Transcendent Alloy"
+	BaseType == "Ancient Collarbone" "Ancient Jawbone" "Divine Orb" "Fracturing Orb" "Omen of Dextral Crystallisation" "Omen of Light" "Omen of Sinistral Crystallisation" "Omen of Whittling" "Perfect Flux" "Perfect Jeweller's Orb" "Thaumaturgic Flux (Level 20)"
 	SetFontSize 42
 	SetTextColor 240 186 82 255
 	SetBackgroundColor 24 20 17 245
@@ -56,8 +77,18 @@ Show # poe2radar:price-currency-a tier=A cat=currency conf=price
 	MinimapIcon 1 Yellow Circle
 	PlayAlertSound 1 200
 
+Show # poe2radar:price-fragment-a tier=A cat=fragment conf=price
+	BaseType == "Ancient Crisis Fragment" "Origin Cradle" "Origin Spark" "Weathered Crisis Fragment"
+	SetFontSize 42
+	SetTextColor 196 160 240 255
+	SetBackgroundColor 24 20 17 245
+	SetBorderColor 196 160 240 255
+	PlayEffect Purple Temp
+	MinimapIcon 1 Purple Hexagon
+	PlayAlertSound 1 200
+
 Show # poe2radar:price-gem-a tier=A cat=gem conf=price
-	BaseType == "Doedre's Undoing"
+	BaseType == "Ahn's Citadel" "Atalui's Bloodletting" "Doedre's Undoing" "Garukhan's Resolve" "Kaom's Madness" "Styrn's Ferocity" "Tecrod's Revenge" "Uncut Spirit Gem (Level 20)" "Vorana's Siege"
 	SetFontSize 42
 	SetTextColor 96 206 190 255
 	SetBackgroundColor 24 20 17 245
@@ -68,7 +99,7 @@ Show # poe2radar:price-gem-a tier=A cat=gem conf=price
 
 Show # poe2radar:price-unique-a tier=A cat=unique conf=price
 	Rarity Unique
-	BaseType == "Fine Bracers" "Riveted Mitts" "Shaman Mantle" "Smuggler Coat"
+	BaseType == "Amethyst Ring" "Ancient Leggings" "Ancient Visor" "Assassin Garb" "Broadhead Quiver" "Champion Cuirass" "Cleric Vestments" "Decorated Helm" "Diamond" "Embroidered Gloves" "Fine Bracers" "Gargantuan Mana Flask" "Garment" "Glass Shank" "Heroic Armour" "Lattice Sandals" "Mail Belt" "Morning Star" "Riveted Mitts" "Runeforged Recurve Bow" "Shaman Mantle" "Shrine Sceptre" "Smuggler Coat" "Stellar Amulet" "Transcendent Mana Flask" "Two-Stone Ring" "Vampiric Longsword"
 	SetFontSize 42
 	SetTextColor 226 128 52 255
 	SetBackgroundColor 24 20 17 245
@@ -78,7 +109,7 @@ Show # poe2radar:price-unique-a tier=A cat=unique conf=price
 	PlayAlertSound 1 200
 
 Show # poe2radar:price-currency-b tier=B cat=currency conf=price
-	BaseType == "Blazing Flux" "Chilling Flux" "Concentrated Liquid Fear" "Crackling Flux" "Diluted Liquid Greed" "Essence of Abrasion" "Gnawed Jawbone" "Greater Chaos Orb" "Greater Essence of Abrasion" "Greater Essence of Opulence" "Greater Exalted Orb" "Greater Jeweller's Orb" "Lesser Essence of Abrasion" "Liquid Despair" "Liquid Disgust" "Liquid Paranoia" "Medved's Crest of the Circle" "Medved's Saga" "Mystic Alloy" "Omen of Abyssal Echoes" "Omen of Dextral Exaltation" "Omen of Dextral Necromancy" "Omen of Greater Exaltation" "Omen of Putrefaction" "Omen of Sinistral Necromancy" "Omen of the Liege" "Orb of Annulment" "Perfect Essence of Abrasion" "Perfect Essence of Battle" "Perfect Essence of Command" "Perfect Essence of Enhancement" "Perfect Essence of Flames" "Perfect Essence of Haste" "Perfect Essence of Ice" "Perfect Essence of Sorcery" "Perfect Orb of Augmentation" "Perfect Regal Orb" "Preserved Collarbone" "Preserved Cranium" "Preserved Jawbone" "Preserved Rib" "Uhtred's Crest of the Chalice" "Uhtred's Saga" "Vorana's Crest of the Scythe" "Warding Starlit Ore"
+	BaseType == "Ancient Rib" "Architect's Orb" "Celestial Alloy" "Chilling Flux" "Concentrated Liquid Fear" "Concentrated Liquid Isolation" "Concentrated Liquid Suffering" "Essence of Abrasion" "Essence of Horror" "Essence of Hysteria" "Expedition Logbook" "Greater Chaos Orb" "Greater Exalted Orb" "Greater Jeweller's Orb" "Liquid Despair" "Liquid Paranoia" "Liquid Verisium" "Olroth's Crest of the Sun" "Omen of Abyssal Echoes" "Omen of Dextral Exaltation" "Omen of Dextral Necromancy" "Omen of Greater Exaltation" "Omen of Putrefaction" "Omen of Sinistral Exaltation" "Omen of Sinistral Necromancy" "Omen of the Liege" "Orb of Annulment" "Perfect Chaos Orb" "Perfect Essence of Abrasion" "Perfect Essence of Battle" "Perfect Essence of Sorcery" "Perfect Exalted Orb" "Perfect Regal Orb" "Potent Liquid Melancholy" "Preserved Collarbone" "Preserved Cranium" "Preserved Jawbone" "Preserved Rib" "The Runebinder's Alloy" "Transcendent Alloy" "Uhtred's Crest of the Chalice" "Vaal Catalysing Infuser" "Vaal Cultivation Orb" "Void Flux" "Warding Starlit Ore"
 	SetFontSize 38
 	SetTextColor 240 186 82 255
 	SetBackgroundColor 24 20 17 230
@@ -86,7 +117,7 @@ Show # poe2radar:price-currency-b tier=B cat=currency conf=price
 	MinimapIcon 2 Yellow Circle
 
 Show # poe2radar:price-fragment-b tier=B cat=fragment conf=price
-	BaseType == "Cowardly Fate" "Deadly Fate"
+	BaseType == "Cowardly Fate" "Deadly Fate" "Kulemak's Invitation" "Victorious Fate"
 	SetFontSize 38
 	SetTextColor 196 160 240 255
 	SetBackgroundColor 24 20 17 230
@@ -94,7 +125,7 @@ Show # poe2radar:price-fragment-b tier=B cat=fragment conf=price
 	MinimapIcon 2 Purple Hexagon
 
 Show # poe2radar:price-socketable-b tier=B cat=socketable conf=price
-	BaseType == "Ancient Rune of Splinters" "Astrid's Creativity" "Breath of Aldur" "Countess Seske's Rune of Archery" "Courtesan Mannan's Rune of Cruelty" "Craiceann's Rune of Warding" "Farrul's Rune of the Hunt" "Greater Iron Rune" "Hawk Idol" "Hedgewitch Assandra's Rune of Wisdom" "Idol of Sirrius" "Lady Hestra's Rune of Winter" "Masterwork Rune" "Passion of Aldur" "Primate Idol" "Rune of Reach" "Rune of the Hunt" "Saqawal's Rune of Erosion" "Saqawal's Rune of the Sky" "Soul Core of Azcapa" "Soul Core of Quipolatl" "Thane Grannell's Rune of Mastery" "The Greatwolf's Rune of Willpower" "Warding Rune of Equinox"
+	BaseType == "Ancient Rune of Discovery" "Astrid's Creativity" "Betrayal of Aldur" "Cadigan's Epiphany" "Carved Tenacity" "Cholotl's Soul Core of War" "Countess Seske's Rune of Archery" "Emergent Protection" "Farrul's Rune of the Chase" "Greater Iron Rune" "Greater Rune of Alacrity" "Greater Vision Rune" "Hawk Idol" "Hedgewitch Assandra's Rune of Wisdom" "Idol of Eeshta" "Idol of Ralakesh" "Idol of Sirrius" "Idol of Thruldana" "Idol of the Martyr" "Idol of the Pharisee" "Jiquani's Soul Core of Rippling" "Jiquani's Soul Core of Severing" "Jiquani's Soul Core of Squalls" "Kolr's Hunt" "Medved's Tending" "Primate Idol" "Rabbit Idol" "Saqawal's Rune of the Sky" "Serle's Triumph" "Soul Core of Atmohua" "Soul Core of Azcapa" "Soul Core of Cholotl" "Soul Core of Jiquani" "Soul Core of Quipolatl" "Soul Core of Tzamoto" "Tzamoto's Soul Core of Ferocity" "Warding Rune of Annihilation" "Warding Rune of Obsession" "Xipocado's Soul Core of Dominion"
 	SetFontSize 38
 	SetTextColor 120 180 245 255
 	SetBackgroundColor 24 20 17 230
@@ -102,7 +133,7 @@ Show # poe2radar:price-socketable-b tier=B cat=socketable conf=price
 	MinimapIcon 2 Blue Kite
 
 Show # poe2radar:price-gem-b tier=B cat=gem conf=price
-	BaseType == "Ahn's Citadel" "Amanamu's Tithe" "Dominus' Grasp" "Eonyr's Thunder" "Medved's Felling" "Oisín's Oath" "Paquate's Pact" "Sione's Temper" "Tawhoa's Tending" "Uncut Skill Gem (Level 19)" "Uncut Skill Gem (Level 20)" "Uncut Spirit Gem (Level 14)" "Uncut Spirit Gem (Level 15)" "Uncut Spirit Gem (Level 16)" "Uncut Spirit Gem (Level 17)" "Uncut Spirit Gem (Level 18)" "Uncut Spirit Gem (Level 8)" "Vorana's Siege"
+	BaseType == "Amanamu's Tithe" "Atziri's Allure" "Dominus' Grasp" "Eonyr's Thunder" "Khatal's Rejuvenation" "Medved's Felling" "Sione's Temper" "Uhtred's Constellation" "Uhtred's Rite" "Uncut Skill Gem (Level 20)" "Uncut Spirit Gem (Level 8)" "Xibaqua's Rending" "Zarokh's Refrain" "Zarokh's Revolt" "Zerphi's Infamy"
 	SetFontSize 38
 	SetTextColor 96 206 190 255
 	SetBackgroundColor 24 20 17 230
@@ -111,7 +142,7 @@ Show # poe2radar:price-gem-b tier=B cat=gem conf=price
 
 Show # poe2radar:price-unique-b tier=B cat=unique conf=price
 	Rarity Unique
-	BaseType == "Altar Robe" "Elite Greathelm" "Explorer Armour" "Feathered Sandals" "Felt Cap" "Fierce Greathelm" "Furtive Wraps" "Garment" "Gauze Wraps" "Goldcast Cuffs" "Hunting Shoes" "Iron Crown" "Jade Tiara" "Lattice Sandals" "Leatherbound Hood" "Martyr Crown" "Moulded Mitts" "Plated Vestments" "Scale Mail" "Secured Leggings" "Silk Robe" "Sombre Gloves" "Spined Bracers" "Spired Greathelm" "Stone Greaves" "Strider Vest" "Tattered Robe" "Threaded Shoes" "Tideseer Mantle" "Torn Gloves" "Toxic Quiver" "Tribal Mask" "Trimmed Greaves" "Vermeil Circlet" "Viper Cap"
+	BaseType == "Abyss Tablet" "Amber Amulet" "Arcane Raiment" "Arced Blade" "Barbed Spear" "Blacksteel Tower Shield" "Bloodletting Dagger" "Burnished Gauntlets" "Composite Bow" "Conqueror Plate" "Corvus Mantle" "Covert Hood" "Crucible Tower Shield" "Death Mask" "Dousing Charm" "Felt Cap" "Fierce Greathelm" "Fine Belt" "Furtive Wraps" "Gauze Wraps" "Gold Amulet" "Havoc Raiment" "Heraldric Tower Shield" "Iron Ring" "Irradiated Tablet" "Oak Greathammer" "Ornate Belt" "Pearl Ring" "Plate Belt" "Pointed Maul" "Recurve Bow" "Sanctuary Sword" "Sapphire Ring" "Scale Mail" "Secured Leggings" "Silk Robe" "Silver Charm" "Solar Amulet" "Sombre Gloves" "Spiked Club" "Spined Bracers" "Spired Greathelm" "Stone Greaves" "Strider Vest" "Tattered Robe" "Thawing Charm" "Tideseer Mantle" "Topaz Ring" "Toxic Quiver" "Tribal Mask" "Trimmed Greaves" "Vermeil Circlet" "Viper Cap" "Zealot Bow"
 	SetFontSize 38
 	SetTextColor 226 128 52 255
 	SetBackgroundColor 24 20 17 230
@@ -119,28 +150,28 @@ Show # poe2radar:price-unique-b tier=B cat=unique conf=price
 	MinimapIcon 2 Orange Star
 
 Show # poe2radar:price-currency-c tier=C cat=currency conf=price
-	BaseType == "Chaos Orb" "Diluted Liquid Guilt" "Diluted Liquid Ire" "Essence of Alacrity" "Essence of Command" "Essence of Electricity" "Essence of Enhancement" "Essence of Flames" "Essence of Grounding" "Essence of Haste" "Essence of Hysteria" "Essence of Ice" "Essence of Insulation" "Essence of Opulence" "Essence of Ruin" "Essence of Seeking" "Essence of Sorcery" "Essence of Thawing" "Essence of the Abyss" "Essence of the Body" "Essence of the Infinite" "Exalted Orb" "Exceptional Verisium" "Expansive Alloy" "Gemcutter's Prism" "Gnawed Collarbone" "Gnawed Rib" "Greater Essence of Alacrity" "Greater Essence of Battle" "Greater Essence of Command" "Greater Essence of Electricity" "Greater Essence of Enhancement" "Greater Essence of Flames" "Greater Essence of Grounding" "Greater Essence of Haste" "Greater Essence of Ice" "Greater Essence of Insulation" "Greater Essence of Ruin" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of Thawing" "Greater Essence of the Body" "Greater Essence of the Infinite" "Greater Regal Orb" "Lesser Essence of Alacrity" "Lesser Essence of Battle" "Lesser Essence of Command" "Lesser Essence of Electricity" "Lesser Essence of Enhancement" "Lesser Essence of Grounding" "Lesser Essence of Haste" "Lesser Essence of Ice" "Lesser Essence of Insulation" "Lesser Essence of Opulence" "Lesser Essence of Ruin" "Lesser Essence of Seeking" "Lesser Essence of Sorcery" "Lesser Essence of Thawing" "Lesser Essence of the Body" "Lesser Essence of the Infinite" "Liquid Envy" "Olroth's Crest of the Sun" "Omen of Bartering" "Omen of Chaotic Quantity" "Omen of Sinistral Exaltation" "Omen of the Ancients" "Omen of the Blackblooded" "Omen of the Sovereign" "Orb of Chance" "Perfect Essence of Electricity" "Perfect Essence of the Body" "Perfect Essence of the Mind" "Perfect Orb of Transmutation" "Prismatic Alloy" "Thaumaturgic Flux (Level 13)" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 17)"
+	BaseType == "Adaptive Alloy" "Blazing Flux" "Chaos Orb" "Crackling Flux" "Crystallised Corruption" "Cyclonic Alloy" "Diluted Liquid Greed" "Diluted Liquid Guilt" "Essence of Battle" "Essence of Command" "Essence of Delirium" "Essence of Electricity" "Essence of Enhancement" "Essence of Grounding" "Essence of Haste" "Essence of Ice" "Essence of Insulation" "Essence of Opulence" "Essence of Ruin" "Essence of Seeking" "Essence of Sorcery" "Essence of Thawing" "Essence of the Abyss" "Essence of the Body" "Exalted Orb" "Exceptional Verisium" "Expansive Alloy" "Gemcutter's Prism" "Gnawed Collarbone" "Gnawed Jawbone" "Gnawed Rib" "Greater Essence of Abrasion" "Greater Essence of Command" "Greater Essence of Enhancement" "Greater Essence of Grounding" "Greater Essence of Haste" "Greater Essence of Ice" "Greater Essence of Insulation" "Greater Essence of Opulence" "Greater Essence of Ruin" "Greater Essence of Thawing" "Greater Regal Orb" "Lesser Essence of Abrasion" "Lesser Essence of Alacrity" "Lesser Essence of Battle" "Lesser Essence of Grounding" "Lesser Essence of Haste" "Lesser Essence of Opulence" "Lesser Essence of Ruin" "Lesser Essence of Seeking" "Lesser Essence of Thawing" "Liquid Disgust" "Liquid Envy" "Medved's Crest of the Circle" "Medved's Saga" "Mystic Alloy" "Olroth's Saga" "Omen of Amelioration" "Omen of Bartering" "Omen of Chaotic Monsters" "Omen of Chaotic Quantity" "Omen of Chaotic Rarity" "Omen of Gambling" "Omen of Resurgence" "Omen of the Ancients" "Omen of the Blackblooded" "Omen of the Sovereign" "Orb of Chance" "Perfect Essence of Alacrity" "Perfect Essence of Command" "Perfect Essence of Electricity" "Perfect Essence of Enhancement" "Perfect Essence of Flames" "Perfect Essence of Grounding" "Perfect Essence of Haste" "Perfect Essence of Ice" "Perfect Essence of Opulence" "Perfect Essence of Ruin" "Perfect Essence of Seeking" "Perfect Essence of Thawing" "Perfect Essence of the Body" "Perfect Essence of the Infinite" "Perfect Essence of the Mind" "Perfect Orb of Augmentation" "Perfect Orb of Transmutation" "Prismatic Alloy" "Runic Alloy" "Sovereign Alloy" "Swift Alloy" "Thaumaturgic Flux (Level 13)" "Thaumaturgic Flux (Level 15)" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 17)" "Thaumaturgic Flux (Level 18)" "Thaumaturgic Flux (Level 19)" "The Runefather's Alloy" "Uhtred's Saga" "Vaal Blacksmith's Infuser" "Veridical Starlit Ore" "Vorana's Crest of the Scythe" "Vorana's Saga"
 	SetFontSize 34
 	SetTextColor 192 148 65 230
 	SetBackgroundColor 24 20 17 200
 	SetBorderColor 24 20 17 200
 
 Show # poe2radar:price-fragment-c tier=C cat=fragment conf=price
-	BaseType == "Esh's Catalyst" "Twilight Reliquary Key" "Xoph's Catalyst"
+	BaseType == "Adaptive Catalyst" "Esh's Catalyst" "Flesh Catalyst" "Reaver Catalyst" "Sibilant Catalyst" "Twilight Reliquary Key" "Xoph's Catalyst"
 	SetFontSize 34
 	SetTextColor 156 128 192 230
 	SetBackgroundColor 24 20 17 200
 	SetBorderColor 24 20 17 200
 
 Show # poe2radar:price-socketable-c tier=C cat=socketable conf=price
-	BaseType == "Adept Rune" "Ancient Rune of Witchcraft" "Bear Idol" "Boar Idol" "Body Rune" "Cat Idol" "Craiceann's Rune of Recovery" "Desert Rune" "Farrul's Rune of the Chase" "Fenumus' Rune of Agony" "Glacial Rune" "Greater Adept Rune" "Greater Body Rune" "Greater Desert Rune" "Greater Glacial Rune" "Greater Inspiration Rune" "Greater Rebirth Rune" "Greater Resolve Rune" "Greater Robust Rune" "Greater Storm Rune" "Greater Vision Rune" "Greater Ward Rune" "Idol of Alira" "Idol of Eeshta" "Idol of Egrin" "Idol of Grold" "Idol of Maxarius" "Idol of Ralakesh" "Idol of Thruldana" "Inspiration Rune" "Iron Rune" "Lesser Adept Rune" "Lesser Glacial Rune" "Lesser Iron Rune" "Lesser Rebirth Rune" "Lesser Resolve Rune" "Lesser Robust Rune" "Owl Idol" "Ox Idol" "Rebirth Rune" "Resolve Rune" "Robust Rune" "Rune of Consistency" "Rune of Foundations" "Rune of Liberation" "Rune of Renown" "Rune of the Blossom" "Rune of the Prism" "Saqawal's Rune of Memory" "Snake Idol" "Soul Core of Cholotl" "Soul Core of Citaqualotl" "Soul Core of Opiloti" "Soul Core of Puhuarte" "Soul Core of Tacati" "Soul Core of Topotante" "Soul Core of Xopec" "Soul Core of Zalatl" "Stag Idol" "Stoat Idol" "Stone Rune" "Storm Rune" "Thane Leld's Rune of Spring" "The Greatwolf's Rune of Claws" "Vision Rune" "Warding Rune of Heart" "Warding Rune of Hollowing" "Warding Rune of Nourishment" "Warding Rune of Reinforcement" "Wolf Idol"
+	BaseType == "Adept Rune" "Ancient Rune of Control" "Ancient Rune of Detonation" "Ancient Rune of Extraction" "Ancient Rune of Retaliation" "Ancient Rune of Shattering" "Ancient Rune of Splinters" "Ancient Rune of Witchcraft" "Ancient Rune of the Horde" "Bear Idol" "Boar Idol" "Body Rune" "Breath of Aldur" "Cat Idol" "Courtesan Mannan's Rune of Cruelty" "Craiceann's Rune of Recovery" "Craiceann's Rune of Warding" "Desert Rune" "Farrul's Rune of Grace" "Farrul's Rune of the Hunt" "Fenumus' Rune of Agony" "Fenumus' Rune of Draining" "Fenumus' Rune of Spinning" "Glacial Rune" "Greater Adept Rune" "Greater Body Rune" "Greater Charging Rune" "Greater Desert Rune" "Greater Glacial Rune" "Greater Rebirth Rune" "Greater Resolve Rune" "Greater Robust Rune" "Greater Storm Rune" "Greater Ward Rune" "Hayoxi's Soul Core of Heatproofing" "Idol of Alira" "Idol of Egrin" "Idol of Greust" "Idol of Grold" "Idol of Kraityn" "Idol of Maxarius" "Idol of Oak" "Idol of Silk" "Ire of Aldur" "Iron Rune" "Jiquani's Soul Core of Quaking" "Jiquani's Soul Core of Radiance" "Jiquani's Soul Core of Targeting" "Katla's Gloom" "Lady Hestra's Rune of Winter" "Lesser Iron Rune" "Masterwork Rune" "Opiloti's Soul Core of Assault" "Owl Idol" "Ox Idol" "Panther Idol" "Passion of Aldur" "Quipolatl's Soul Core of Flow" "Rebirth Rune" "Resolve Rune" "Robust Rune" "Rune of Accumulation" "Rune of Confrontation" "Rune of Consistency" "Rune of Culmination" "Rune of Foundations" "Rune of Liberation" "Rune of Reach" "Rune of Renown" "Rune of Vital Flame" "Rune of Vitality" "Rune of the Blossom" "Rune of the Hunt" "Rune of the Prism" "Saqawal's Rune of Erosion" "Saqawal's Rune of Memory" "Snake Idol" "Soul Core of Citaqualotl" "Soul Core of Puhuarte" "Soul Core of Tacati" "Soul Core of Ticaba" "Soul Core of Xopec" "Soul Core of Zalatl" "Soul Core of Zantipi" "Stag Idol" "Stoat Idol" "Storm Rune" "Tacati's Soul Core of Affliction" "Thane Girt's Rune of Wildness" "Thane Grannell's Rune of Mastery" "Thane Leld's Rune of Spring" "Thane Myrk's Rune of Summer" "The Greatwolf's Rune of Claws" "The Greatwolf's Rune of Willpower" "Ward Rune" "Warding Rune of Bodyguards" "Warding Rune of Disintegration" "Warding Rune of Equinox" "Warding Rune of Heart" "Warding Rune of Hollowing" "Warding Rune of Nourishment" "Warding Rune of Reinforcement" "Warding Rune of Salvaging" "Wolf Idol" "Xopec's Soul Core of Power" "Zalatl's Soul Core of Insulation"
 	SetFontSize 34
 	SetTextColor 96 144 196 230
 	SetBackgroundColor 24 20 17 200
 	SetBorderColor 24 20 17 200
 
 Show # poe2radar:price-gem-c tier=C cat=gem conf=price
-	BaseType == "Arakaali's Lust" "Arjun's Medal" "Bhatair's Vengeance" "Daresso's Passion" "Kulemak's Dominion" "Kurgal's Leash" "Morgana's Tempest" "Ratha's Assault" "Romira's Requital" "Tacati's Ire" "Uncut Skill Gem (Level 11)" "Uncut Skill Gem (Level 12)" "Uncut Skill Gem (Level 13)" "Uncut Skill Gem (Level 14)" "Uncut Skill Gem (Level 15)" "Uncut Skill Gem (Level 16)" "Uncut Skill Gem (Level 17)" "Uncut Skill Gem (Level 18)" "Uncut Skill Gem (Level 5)" "Uncut Skill Gem (Level 7)" "Uncut Skill Gem (Level 8)" "Uncut Spirit Gem (Level 10)" "Uncut Spirit Gem (Level 11)" "Uncut Spirit Gem (Level 13)" "Uncut Spirit Gem (Level 19)" "Uncut Spirit Gem (Level 4)" "Uncut Spirit Gem (Level 5)" "Uncut Spirit Gem (Level 6)" "Uncut Spirit Gem (Level 7)" "Uncut Spirit Gem (Level 9)" "Uncut Support Gem (Level 3)" "Uncut Support Gem (Level 4)" "Uncut Support Gem (Level 5)" "Uruk's Smelting" "Vilenta's Propulsion"
+	BaseType == "Arakaali's Lust" "Arjun's Medal" "Bhatair's Vengeance" "Daresso's Passion" "Helbrym's Hide" "Kulemak's Dominion" "Kurgal's Leash" "Morgana's Tempest" "Oisín's Oath" "Olroth's Hubris" "Paquate's Pact" "Ratha's Assault" "Romira's Requital" "Tacati's Ire" "Tasalio's Rhythm" "Tawhoa's Tending" "Uncut Skill Gem (Level 1)" "Uncut Skill Gem (Level 15)" "Uncut Skill Gem (Level 16)" "Uncut Skill Gem (Level 17)" "Uncut Skill Gem (Level 18)" "Uncut Skill Gem (Level 19)" "Uncut Skill Gem (Level 7)" "Uncut Skill Gem (Level 8)" "Uncut Spirit Gem (Level 10)" "Uncut Spirit Gem (Level 11)" "Uncut Spirit Gem (Level 13)" "Uncut Spirit Gem (Level 14)" "Uncut Spirit Gem (Level 15)" "Uncut Spirit Gem (Level 16)" "Uncut Spirit Gem (Level 17)" "Uncut Spirit Gem (Level 18)" "Uncut Spirit Gem (Level 19)" "Uncut Spirit Gem (Level 4)" "Uncut Spirit Gem (Level 5)" "Uncut Spirit Gem (Level 7)" "Uncut Spirit Gem (Level 9)" "Uncut Support Gem (Level 3)" "Uncut Support Gem (Level 4)" "Uncut Support Gem (Level 5)" "Uruk's Smelting" "Vilenta's Propulsion" "Vruun's Aftermath" "Vruun's Inevitability"
 	SetFontSize 34
 	SetTextColor 76 164 152 230
 	SetBackgroundColor 24 20 17 200
@@ -148,7 +179,7 @@ Show # poe2radar:price-gem-c tier=C cat=gem conf=price
 
 Show # poe2radar:price-unique-c tier=C cat=unique conf=price
 	Rarity Unique
-	BaseType == "Aged Cuffs" "Ancestral Mail" "Anchorite Garb" "Antler Focus" "Barricade Tower Shield" "Beaded Circlet" "Blazon Crest Shield" "Blunt Quiver" "Bolstered Mitts" "Bone Raiment" "Braced Sabatons" "Brimmed Helm" "Chain Mail" "Cloaked Mail" "Corsair Cap" "Covered Sabatons" "Cowled Helm" "Crescent Targe" "Crystal Focus" "Cultist Crown" "Doubled Gauntlets" "Elementalist Robe" "Emblem Crest Shield" "Embossed Boots" "Engraved Focus" "Face Mask" "Feathered Tiara" "Firm Bracers" "Fur Plate" "Heavy Crown" "Hermit Garb" "Hewn Mask" "Hexer's Robe" "Horned Crown" "Hunter Hood" "Iron Buckler" "Iron Cuirass" "Jingling Crest Shield" "Lace Hood" "Laced Boots" "Layered Gauntlets" "Lizardscale Boots" "Marabout Garb" "Maraketh Cuirass" "Ornate Buckler" "Painted Tower Shield" "Pauascale Gloves" "Plated Buckler" "Revered Vestments" "Rope Cuffs" "Rusted Cuirass" "Rusted Greathelm" "Sacral Quiver" "Sacrificial Mantle" "Scout's Vest" "Sectioned Bracers" "Serpentscale Coat" "Shabby Hood" "Shielded Helm" "Shrouded Vest" "Silk Slippers" "Soldier Greathelm" "Solid Mask" "Spiked Buckler" "Splintered Tower Shield" "Stacked Sabatons" "Steel Plate" "Stitched Gloves" "Stocky Mitts" "Straw Sandals" "Studded Vest" "Suede Bracers" "Tempered Mitts" "Titan Mitts" "Tonal Focus" "Twig Circlet" "Twig Focus" "Vaal Cuirass" "Veiled Mask" "Visored Helm" "Voodoo Focus" "Votive Raiment" "Warrior Greathelm" "Waxed Jacket" "Wayfarer Jacket" "Wicker Tiara" "Wooden Buckler" "Woven Focus"
+	BaseType == "Altar Robe" "Amethyst Charm" "Ancestral Mail" "Anchorite Garb" "Ancient Mail" "Antidote Charm" "Antler Focus" "Artillery Bow" "Ashen Staff" "Attuned Wand" "Azure Amulet" "Barricade Tower Shield" "Bastard Sword" "Blunt Quiver" "Bolstered Mitts" "Braced Sabatons" "Braced Tower Shield" "Breach Tablet" "Brimmed Helm" "Bronze Greaves" "Changeling Talisman" "Chiming Staff" "Clasped Sceptre" "Cloaked Mail" "Corsair Cap" "Cowled Helm" "Crescent Quarterstaff" "Crescent Targe" "Crimson Amulet" "Crone Knife" "Crude Bow" "Crystal Focus" "Cultist Crown" "Cultist Greathammer" "Delirium Tablet" "Double Belt" "Doubled Gauntlets" "Druidic Staff" "Dualstring Bow" "Dyad Crossbow" "Elementalist Robe" "Elite Greathelm" "Emblem Crest Shield" "Embossed Boots" "Emerald Ring" "Engraved Focus" "Execratus Hammer" "Explorer Armour" "Face Mask" "Familial Talisman" "Feathered Sandals" "Feathered Tiara" "Fire Quiver" "Firm Bracers" "Forge Maul" "Forked Spear" "Frayed Shoes" "Full Plate" "Fur Plate" "Galvanic Wand" "Gargantuan Life Flask" "Gelid Staff" "Gilded Vestments" "Gold Circlet" "Gold Ring" "Goldcast Cuffs" "Gothic Quarterstaff" "Grounding Charm" "Guarded Helm" "Hardwood Spear" "Heavy Belt" "Heavy Crown" "Hermit Garb" "Hewn Mask" "Hexer's Robe" "Hooded Mask" "Horned Crown" "Hunter Hood" "Hunting Shoes" "Hunting Spear" "Intricate Gloves" "Iron Buckler" "Iron Crown" "Iron Cuirass" "Iron Greaves" "Ironhead Spear" "Jade Tiara" "Jewelled Gloves" "Jingling Crest Shield" "Kalguuran Cuffs" "Keth Raiment" "Knight Armour" "Lace Hood" "Laced Boots" "Lapis Amulet" "Layered Gauntlets" "Lazuli Ring" "Leaden Greathammer" "Leather Vest" "Leatherbound Hood" "Linen Belt" "Lizardscale Boots" "Long Belt" "Long Quarterstaff" "Lumbering Talisman" "Lunar Amulet" "Magus Tiara" "Mail Sabatons" "Mail Vestments" "Marabout Garb" "Maraketh Cuirass" "Martyr Crown" "Moulded Mitts" "Nettle Talisman" "Omen Crest Shield" "Omen Sceptre" "Ornate Buckler" "Overseer Tablet" "Pathfinder Coat" "Pauascale Gloves" "Pilgrim Vestments" "Plate Gauntlets" "Plated Buckler" "Plated Vestments" "Prismatic Ring" "Pyrophyte Staff" "Quilted Vest" "Rampart Tower Shield" "Rawhide Belt" "Revered Vestments" "Rhoahide Coat" "Ridged Buckler" "Ringmail Gauntlets" "Ritual Tablet" "Roaring Staff" "Rope Cuffs" "Rough Greaves" "Ruby Charm" "Ruby Ring" "Rusted Cuirass" "Rusted Greathelm" "Sacral Quiver" "Sacrificial Mantle" "Sapphire Charm" "Scout's Vest" "Sectioned Bracers" "Serpentscale Coat" "Shabby Hood" "Shielded Helm" "Shortbow" "Shortsword" "Shrouded Vest" "Sickle Sword" "Silk Slippers" "Slim Mace" "Soldier Greathelm" "Solid Mask" "Spiked Buckler" "Splintered Tower Shield" "Stacked Sabatons" "Staunching Charm" "Steel Plate" "Steelpoint Quarterstaff" "Stitched Gloves" "Stocky Mitts" "Stone Charm" "Straw Sandals" "Studded Greatclub" "Studded Vest" "Suede Bracers" "Tempered Mitts" "Temple Maul" "Tense Crossbow" "Threaded Shoes" "Titan Mitts" "Tonal Focus" "Topaz Charm" "Torn Gloves" "Twig Circlet" "Twig Focus" "Vaal Cuirass" "Veiled Mask" "Vicious Talisman" "Visored Helm" "Voltaic Staff" "Voodoo Focus" "Votive Raiment" "War Spear" "Warden Bow" "Warpick" "Warrior Greathelm" "Waxed Jacket" "Wayfarer Jacket" "Wicker Tiara" "Wide Belt" "Winged Spear" "Wooden Buckler" "Woven Focus"
 	SetFontSize 34
 	SetTextColor 180 102 41 230
 	SetBackgroundColor 24 20 17 200

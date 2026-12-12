@@ -47,6 +47,52 @@ def test_anchor_falls_back_to_ninja_then_fails(tmp_path):
     (prices / "standard").mkdir(parents=True)
     (prices / "standard" / "latest.json").write_text(json.dumps({"rates": {"exalted": 1213}}))
     a = anchor_for("Standard", cx_dir=tmp_path / "cx", prices_dir=prices)
-    assert a == {"div_ex": 1213, "source": "ninja", "ninja_div_ex": 1213, "dev": None}
+    assert a == {"div_ex": 1213, "source": "ninja", "ninja_div_ex": 1213, "dev": None,
+                 "ex_per_chaos": None, "chaos_source": None}
     with pytest.raises(RuntimeError):
         anchor_for("Nowhere", cx_dir=tmp_path / "cx", prices_dir=prices)
+
+
+from poe2radar.anchor import CH, currency_trend, ex_chaos_vwap
+
+
+def ch_market(ex, ch):
+    return {"market_id": f"{CH}|{EX}", "volume_traded": {EX: ex, CH: ch}}
+
+
+def test_ex_chaos_vwap_weights_and_skips_thin_hours():
+    docs = [{"markets": [ch_market(180, 100)]}, {"markets": [ch_market(20, 10)]}, {"markets": [ch_market(999, 1)]}]
+    assert ex_chaos_vwap(docs, window=6, min_ch_volume=5) == pytest.approx(200 / 110)
+    assert ex_chaos_vwap([{"markets": []}]) is None
+
+
+def test_anchor_reports_chaos_from_cx_then_ninja(tmp_path):
+    cx, prices = tmp_path / "cx", tmp_path / "prices"
+    _write_cx(cx, "testleague", "2026-12-12", "01", {"markets": hour(3000, 100)["markets"] + [ch_market(180, 100)]})
+    (prices / "testleague").mkdir(parents=True)
+    (prices / "testleague" / "latest.json").write_text(json.dumps({"rates": {"exalted": 30, "chaos": 15}}))
+    a = anchor_for("Test League", cx_dir=cx, prices_dir=prices)
+    assert a["ex_per_chaos"] == pytest.approx(1.8) and a["chaos_source"] == "cx_vwap6h"
+    b = anchor_for("Test League", cx_dir=tmp_path / "nocx", prices_dir=prices)
+    assert b["ex_per_chaos"] == pytest.approx(2.0) and b["chaos_source"] == "ninja"   # 30 E/D ÷ 15 C/D
+
+
+def _h(hour_idx, div_ex, ex_per_ch):
+    return {"hour": 1797000000 + hour_idx * 3600,
+            "markets": hour(div_ex * 10, 10)["markets"] + [ch_market(ex_per_ch * 10, 10)]}
+
+
+def test_currency_trend_24h_and_3d():
+    docs = [_h(i, 30, 2.0) for i in range(0, 6)]          # 3 天前:1 D = 30 E,1 C = 2 E
+    docs += [_h(i, 30, 2.0) for i in range(48, 54)]       # 24 小时前:同上
+    docs += [_h(i, 40, 2.0) for i in range(72, 78)]       # 现在:1 D = 40 E(E 相对 D 跌 25%)
+    t = currency_trend(docs)
+    assert t["24h"]["exalted"] == pytest.approx(30 / 40 - 1)
+    assert t["24h"]["chaos"] == pytest.approx(30 / 40 - 1)  # C 值 = 2/40 vs 2/30
+    assert t["3d"]["exalted"] == pytest.approx(30 / 40 - 1)
+
+
+def test_currency_trend_not_enough_data():
+    t = currency_trend([_h(i, 30, 2.0) for i in range(0, 6)])
+    assert t["24h"] == {"exalted": None, "chaos": None} and t["3d"] == {"exalted": None, "chaos": None}
+    assert currency_trend([]) == {}

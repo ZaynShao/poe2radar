@@ -62,7 +62,7 @@ def render(latest: Dict) -> str:
     cells = "".join(_slot_cell(s, cur.get(s), s in targeted) for s in SLOTS)
     lg = b.get("league")
     trade_url = "https://www.pathofexile.com/trade2/search/poe2" + (f"/{quote(str(lg), safe='')}" if lg else "")
-    targets = "".join(_target(t, trade_url) for t in latest.get("targets") or []) or '<p class="muted">还没有目标(等 Dots 写 strategy/gear_targets.yaml)</p>'
+    targets = "".join(_target(t, trade_url) for t in latest.get("targets") or []) or '<p class="muted">还没有目标(等 Duet 写 strategy/gear_targets.yaml)</p>'
     book = ";".join(f"{k} {v}" for k, v in sorted((latest.get("book") or {}).items()))
     return (f'<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8"><title>我的装备</title><style>{CSS}</style></head><body>'
             f'<h1>{_e(b.get("character"))} · {_e(b.get("class"))}/{_e(b.get("ascendancy"))} · 等级 {_e(b.get("level"))}</h1>'

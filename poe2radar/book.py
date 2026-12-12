@@ -1,5 +1,5 @@
 # poe2radar/book.py
-"""说明书命令行(Dots 按 docs/book/维护.md 使用)。
+"""说明书命令行(Duet 按 docs/book/维护.md 使用)。
 
   python -m poe2radar.book check [--report reports/book-watch.md]   比对各数据源最新版本(不下载大文件)
   python -m poe2radar.book refresh [--no-fetch]                      下载 → 整理 → 生成说明书 → 写变更页
@@ -44,7 +44,7 @@ def _safe(s: str) -> str:
 
 def watch_report(changes: Dict, latest: Dict) -> str:
     if changes:
-        lines = ["# 说明书数据源更新", "", "- 状态:**待处理**(Dots 按 docs/book/维护.md 更新说明书)", ""]
+        lines = ["# 说明书数据源更新", "", "- 状态:**待处理**(Duet 按 docs/book/维护.md 更新说明书)", ""]
         lines += [f"- {k}:{old or '无'} → {new}" for k, (old, new) in sorted(changes.items())]
     else:
         lines = ["# 说明书数据源更新", "", "- 状态:已处理(说明书与各数据源最新版本一致)", ""]

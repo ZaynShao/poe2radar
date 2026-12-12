@@ -28,7 +28,7 @@ def _desc(sec: str, rec: Dict) -> str:
 
 
 def render_diff(d: Dict, old: Dict, new: Dict, old_v: str, new_v: str) -> str:
-    out = [f"# 说明书变更:{old_v} → {new_v}", "", "> 程序生成。Dots 据此判断补丁改了什么(见 维护.md)。", ""]
+    out = [f"# 说明书变更:{old_v} → {new_v}", "", "> 程序生成。Duet 据此判断补丁改了什么(见 维护.md)。", ""]
     if is_empty(d):
         return "\n".join(out + ["没有变化。"]) + "\n"
     for s in DIFF_SECTIONS:

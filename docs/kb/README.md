@@ -1,4 +1,4 @@
-# 知识库(Dots 维护)
+# 知识库(Duet 维护)
 
 目的:让研究结论正确沉淀——有依据、可复核、会过期、错了能改。CI 跑 `python -m poe2radar.kb check`,不合规的 PR 不能合并。
 

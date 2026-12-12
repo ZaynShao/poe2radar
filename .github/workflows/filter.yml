@@ -1,5 +1,5 @@
 # 策略或代码变更时:跑测试,校验模板,校验并生成过滤器。
-# PR:只检查、不提交(Dots 的 PR 会在这里显示通过或失败)。
+# PR:只检查、不提交(Duet 的 PR 会在这里显示通过或失败)。
 # main 上 strategy/ 或 data/ref/items.json 变更:重新生成 filters/poe2radar.filter 并提交。
 # NeverSink 基础过滤器固定版本写在 scripts/neversink.ref;换版本 = 改这个文件走一次 PR(neversink-watch 会自动开)。
 name: filter

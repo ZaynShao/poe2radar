@@ -72,7 +72,7 @@ def test_book_watch_section(tmp_path):
     from poe2radar.digest import book_watch_section
     p = tmp_path / "book-watch.md"
     assert book_watch_section(p) == ""
-    p.write_text("# 说明书数据源更新\n\n- 状态:**待处理**(Dots 按 docs/book/维护.md 更新说明书)\n\n- repoe:0.5.5.10 → 0.5.6.0\n",
+    p.write_text("# 说明书数据源更新\n\n- 状态:**待处理**(Duet 按 docs/book/维护.md 更新说明书)\n\n- repoe:0.5.5.10 → 0.5.6.0\n",
                  encoding="utf-8")
     s = book_watch_section(p)
     assert s.startswith("\n## 说明书数据源有更新") and "0.5.6.0" in s and "维护.md" in s

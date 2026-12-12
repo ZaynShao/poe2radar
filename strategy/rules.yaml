@@ -1,4 +1,4 @@
-# poe2radar 策略文件:由 Dots 维护,每条规则都要写依据(note)。
+# poe2radar 策略文件:由 Duet 维护,每条规则都要写依据(note)。
 # 分级:T1 强高亮 / T2 次级 / T3 提示。G4:隐藏规则必须 confidence=high 且 approved=true。
 # 改完后由生成器校验并生成 filters/poe2radar.filter;校验不过不会发布。
 version: 1

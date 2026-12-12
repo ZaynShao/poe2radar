@@ -3,7 +3,7 @@
 出处(先验闸):NeverSink 0.10.4a 静态版里这几组:
   $type->endgame->normalcraft->economy(经济档白底,82/81/79 级)、$type->endgame->jewellery jt1/jt2(一二档首饰白底,82 级)。
 它们是上赛季的社区分档,所以全部写成 trial;每天抽一次 82 级白板的一口价,由市场闸决定哪些转 active。
-Dots 可以增删条目(同样要写 evidence)。重新生成会覆盖 bases.yaml,保留已有条目的 status。
+Duet 可以增删条目(同样要写 evidence)。重新生成会覆盖 bases.yaml,保留已有条目的 status。
 用法:python -m poe2radar.basecands [--base vendor/neversink/semi-strict.filter]
 """
 import argparse
@@ -72,7 +72,7 @@ def main(argv=None) -> int:
         for t in (yaml.safe_load(Path(a.out).read_text(encoding="utf-8")) or {}).get("templates") or []:
             keep[t["id"]] = t.get("status", "trial")
     templates = build_templates(cands, base_category, keep)
-    head = ("# 白装底子模板(kind: base)。由 python -m poe2radar.basecands 从 NeverSink 分档生成,Dots 可增删(要写 evidence)。\n"
+    head = ("# 白装底子模板(kind: base)。由 python -m poe2radar.basecands 从 NeverSink 分档生成,Duet 可增删(要写 evidence)。\n"
             "# 每天抽一次“该底子、达到 ilvl_min 的白板”一口价;active 由市场闸判定。\n")
     Path(a.out).write_text(head + yaml.safe_dump({"version": 1, "templates": templates}, allow_unicode=True,
                                                  sort_keys=False, width=200), encoding="utf-8")

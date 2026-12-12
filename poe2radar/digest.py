@@ -1,4 +1,4 @@
-"""每日摘要:reports/digest/<日期>.md(程序写,Dots 读后写简报)。
+"""每日摘要:reports/digest/<日期>.md(程序写,Duet 读后写简报)。
 
 内容按用户 12-11 的简化口径:Divine 锚;值得卖(只列 active 模板,每步一个结论 + 建议标价 + 依据链接);
 试运行中的模板及差在哪;你的挂单;本轮抽样情况。置信度 C 只显示“需人工”,不给价(G4 补充)。
@@ -161,7 +161,7 @@ def trend_section(trend: Dict) -> str:
 
 
 def book_watch_section(path: Path) -> str:
-    """说明书数据源有新版本(reports/book-watch.md 状态为待处理)时,摘要里加一节提醒 Dots。"""
+    """说明书数据源有新版本(reports/book-watch.md 状态为待处理)时,摘要里加一节提醒 Duet。"""
     if not path.exists():
         return ""
     text = path.read_text(encoding="utf-8")

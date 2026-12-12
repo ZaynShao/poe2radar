@@ -14,13 +14,14 @@ from pathlib import Path
 from typing import Dict, Iterable
 
 EE2_REPO = "Kvan7/Exiled-Exchange-2"
-EE2_COMMIT = "cca30662bf31eaf38bd711e2ec1a6b899a06c40e"   # v0.16.3,2026-09-06
+EE2_COMMIT = "ea5ef6ea9db83d4248b4e77a8c8f4f6b91f505b5"   # v0.16.5,2026-12-11(1.0 开服前)
 DOMAINS = ("explicit", "implicit", "rune", "fractured", "desecrated", "crafted", "enchant")
 
 # EE2 的物品类别(英文 item class)→ 交易站 category
 CLASS_TO_CATEGORY = {
     "Body Armour": "armour.chest", "Helmet": "armour.helmet", "Gloves": "armour.gloves", "Boots": "armour.boots",
     "Shield": "armour.shield", "Buckler": "armour.buckler", "Focus": "armour.focus", "Quiver": "armour.quiver",
+    "Targe": "armour.shield", "CrestShield": "armour.shield",   # EE2 v0.16.5 起盾牌拆成这两类
     "Ring": "accessory.ring", "Amulet": "accessory.amulet", "Belt": "accessory.belt",
     "One Hand Mace": "weapon.onemace", "Two Hand Mace": "weapon.twomace", "Warstaff": "weapon.warstaff",
     "Spear": "weapon.spear", "Bow": "weapon.bow", "Crossbow": "weapon.crossbow", "Talisman": "weapon.talisman",
@@ -36,14 +37,20 @@ def build(stats_lines: Iterable[str], items_lines: Iterable[str], commit: str) -
     for line in stats_lines:
         if not line.strip():
             continue
-        e = json.loads(line)
-        ids = (e.get("trade") or {}).get("ids") or {}
-        keep = {d: sorted(ids[d]) for d in DOMAINS if ids.get(d)}
-        # 只收一个数值的写法(查价要的词条都是这种);固定值写法(如“無物理傷害”)不收
-        zh = [[m["string"], bool(m.get("negate"))] for m in e.get("matchers") or []
-              if m.get("string", "").count("#") == 1]
-        if keep and zh:
-            stats[e["ref"]] = {"zh": zh, "ids": keep}
+        doc = json.loads(line)
+        # EE2 v0.16.5 起,同一英文写法的多条词条包在 {"resolve":…, "stats":[…]} 里:展开后按 ref 合并
+        for e in doc.get("stats") or [doc]:
+            ids = (e.get("trade") or {}).get("ids") or {}
+            keep = {d: sorted(ids[d]) for d in DOMAINS if ids.get(d)}
+            # 只收一个数值的写法(查价要的词条都是这种);固定值写法(如“無物理傷害”)不收
+            zh = [[m["string"], bool(m.get("negate"))] for m in e.get("matchers") or []
+                  if m.get("string", "").count("#") == 1]
+            if not (keep and zh):
+                continue
+            cur = stats.setdefault(e["ref"], {"zh": [], "ids": {}})
+            cur["zh"] += [z for z in zh if z not in cur["zh"]]
+            for d, v in keep.items():
+                cur["ids"][d] = sorted(set(cur["ids"].get(d, [])) | set(v))
     bases: Dict[str, list] = {}
     for line in items_lines:
         if not line.strip():

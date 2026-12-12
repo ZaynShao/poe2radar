@@ -20,6 +20,10 @@
 "Cinquedea",
 "weapon.dagger"
 ],
+"亙古細杖": [
+"Aeonic Quarterstaff",
+"weapon.warstaff"
+],
 "亞麻便鞋": [
 "Flax Sandals",
 "armour.boots"
@@ -35,6 +39,10 @@
 "伏特之牙魔符": [
 "Voltfang Talisman",
 "weapon.talisman"
+],
+"伐倒巨棍棒": [
+"Felled Greatclub",
+"weapon.twomace"
 ],
 "使徒護腿": [
 "Apostle Leggings",
@@ -136,6 +144,10 @@
 "Elementalist Robe",
 "armour.chest"
 ],
+"充能短劍": [
+"Charged Dirk",
+"weapon.dagger"
+],
 "兇猛巨盔": [
 "Fierce Greathelm",
 "armour.helmet"
@@ -191,10 +203,6 @@
 "凱斯之衣": [
 "Keth Raiment",
 "armour.chest"
-],
-"凸緣巨刃": [
-"Flanged Greatblade",
-"weapon.twosword"
 ],
 "出血匕首": [
 "Bloodletting Dagger",
@@ -269,7 +277,7 @@
 "armour.quiver"
 ],
 "劍刃長矛": [
-"Sword Spear",
+"Bladed Spear",
 "weapon.spear"
 ],
 "加固塔盾": [
@@ -328,6 +336,10 @@
 "Penumbra Amulet",
 "accessory.amulet"
 ],
+"半手劍": [
+"Bastard Sword",
+"weapon.twosword"
+],
 "卡爾葛腕帶": [
 "Kalguuran Cuffs",
 "armour.gloves"
@@ -343,6 +355,10 @@
 "卡賽斯之盔": [
 "Cassis Helm",
 "armour.helmet"
+],
+"厚背刀": [
+"Falchion",
+"weapon.onesword"
 ],
 "原始魔符": [
 "Primal Talisman",
@@ -372,6 +388,10 @@
 "Alloy Crossbow",
 "weapon.crossbow"
 ],
+"吸血長劍": [
+"Vampiric Longsword",
+"weapon.twosword"
+],
 "咆哮長杖": [
 "Roaring Staff",
 "weapon.staff"
@@ -380,21 +400,9 @@
 "Hexer's Robe",
 "armour.chest"
 ],
-"啟蒙長袍": [
-"Enlightened Robe",
-"armour.chest"
-],
-"單手刀": [
-"Messer",
-"weapon.onesword"
-],
 "單挑法杖": [
 "Dueling Wand",
 "weapon.wand"
-],
-"嗜血之刃": [
-"Vampiric Blade",
-"weapon.onesword"
 ],
 "四分紋章盾": [
 "Quartered Crest Shield",
@@ -462,10 +470,6 @@
 ],
 "塔赫亞巨棍棒": [
 "Tawhoan Greatclub",
-"weapon.twomace"
-],
-"墮落巨棍棒": [
-"Felled Greatclub",
 "weapon.twomace"
 ],
 "壁壘塔盾": [
@@ -540,9 +544,9 @@
 "Utzaal Cuirass",
 "armour.chest"
 ],
-"奧術短刀": [
-"Arcane Dirk",
-"weapon.dagger"
+"奧術之衣": [
+"Arcane Raiment",
+"armour.chest"
 ],
 "好戰者之弓": [
 "Militant Bow",
@@ -551,6 +555,10 @@
 "嫩枝頭環": [
 "Twig Circlet",
 "armour.helmet"
+],
+"學士法衣": [
+"Scholar's Raiment",
+"armour.chest"
 ],
 "守護塔盾": [
 "Bulwark Tower Shield",
@@ -696,10 +704,6 @@
 "Stone Tower Shield",
 "armour.shield"
 ],
-"岩石巨劍": [
-"Stone Greatsword",
-"weapon.twosword"
-],
 "岩石胸甲": [
 "Stone Cuirass",
 "armour.chest"
@@ -780,6 +784,10 @@
 "Smooth Quarterstaff",
 "weapon.warstaff"
 ],
+"幻影曲刃": [
+"Phantom Kris",
+"weapon.dagger"
+],
 "幻象鎖鏈": [
 "Veridical Chain",
 "accessory.amulet"
@@ -816,8 +824,8 @@
 "Construct Hammer",
 "weapon.onemace"
 ],
-"弧形長劍": [
-"Arced Longsword",
+"弧形彎刀": [
+"Arced Blade",
 "weapon.twosword"
 ],
 "強健十字弓": [
@@ -839,10 +847,6 @@
 "強盜斧": [
 "Bandit Hatchet",
 "weapon.oneaxe"
-],
-"彎刃劍": [
-"Falchion",
-"weapon.onesword"
 ],
 "彩繪十字弓": [
 "Painted Crossbow",
@@ -1172,6 +1176,10 @@
 "Sombre Gloves",
 "armour.gloves"
 ],
+"暮光長劍": [
+"Twilight Longsword",
+"weapon.twosword"
+],
 "暴怒權杖": [
 "Wrath Sceptre",
 "weapon.sceptre"
@@ -1179,6 +1187,10 @@
 "月之匕首": [
 "Moon Dagger",
 "weapon.dagger"
+],
+"月盈細杖": [
+"Waxing Quarterstaff",
+"weapon.warstaff"
 ],
 "月神細杖": [
 "Lunar Quarterstaff",
@@ -1219,6 +1231,10 @@
 "枝條頭冠": [
 "Wicker Tiara",
 "armour.helmet"
+],
+"柯庇斯彎刀": [
+"Kopis",
+"weapon.onesword"
 ],
 "格子便鞋": [
 "Lattice Sandals",
@@ -1276,6 +1292,10 @@
 "Gothic Quarterstaff",
 "weapon.warstaff"
 ],
+"武裝長劍": [
+"Arming Longsword",
+"weapon.twosword"
+],
 "歧路腰帶": [
 "Forking Belt",
 "accessory.belt"
@@ -1303,6 +1323,10 @@
 "殉難之冠": [
 "Martyr Crown",
 "armour.helmet"
+],
+"殘暴之刃": [
+"Slaughter Blade",
+"weapon.onesword"
 ],
 "殘破長袍": [
 "Tattered Robe",
@@ -1388,12 +1412,8 @@
 "Faridun Mask",
 "armour.helmet"
 ],
-"波刃刀": [
-"Kris Knife",
-"weapon.dagger"
-],
-"波紋巨劍": [
-"Rippled Greatsword",
+"波紋長劍": [
+"Rippled Longsword",
 "weapon.twosword"
 ],
 "泰坦長手套": [
@@ -1668,10 +1688,6 @@
 "Jade Club",
 "weapon.onemace"
 ],
-"王權長劍": [
-"Regalia Longsword",
-"weapon.twosword"
-],
 "玻璃利片": [
 "Glass Shank",
 "weapon.dagger"
@@ -1755,10 +1771,6 @@
 "登船斧": [
 "Boarding Hatchet",
 "weapon.oneaxe"
-],
-"白蠟細杖": [
-"Waxing Quarterstaff",
-"weapon.warstaff"
 ],
 "皇冠之錘": [
 "Crown Mace",
@@ -1876,10 +1888,6 @@
 "Invoking Belt",
 "accessory.belt"
 ],
-"祝福大劍": [
-"Blessed Claymore",
-"weapon.twosword"
-],
 "神化長杖": [
 "Sanctified Staff",
 "weapon.staff"
@@ -1915,6 +1923,10 @@
 "神聖鏈錘": [
 "Holy Flail",
 "weapon.flail"
+],
+"祭儀長劍": [
+"Ritual Sword",
+"weapon.twosword"
 ],
 "祭壇長袍": [
 "Altar Robe",
@@ -1975,6 +1987,10 @@
 "符煉乾草便鞋": [
 "Runemastered Straw Sandals",
 "armour.boots"
+],
+"符煉伐倒巨棍棒": [
+"Runemastered Felled Greatclub",
+"weapon.twomace"
 ],
 "符煉修士裝束": [
 "Runemastered Marabout Garb",
@@ -2040,10 +2056,6 @@
 "Runemastered Hexer's Robe",
 "armour.chest"
 ],
-"符煉啟蒙長袍": [
-"Runemastered Enlightened Robe",
-"armour.chest"
-],
 "符煉堅固之面": [
 "Runemastered Solid Mask",
 "armour.helmet"
@@ -2051,10 +2063,6 @@
 "符煉堅鋼鎧甲": [
 "Runemastered Steel Plate",
 "armour.chest"
-],
-"符煉墮落巨棍棒": [
-"Runemastered Felled Greatclub",
-"weapon.twomace"
 ],
 "符煉壁壘塔盾": [
 "Runemastered Rampart Tower Shield",
@@ -2068,9 +2076,17 @@
 "Runemastered Velvet Cap",
 "armour.helmet"
 ],
+"符煉奧術之衣": [
+"Runemastered Arcane Raiment",
+"armour.chest"
+],
 "符煉嫩枝頭環": [
 "Runemastered Twig Circlet",
 "armour.helmet"
+],
+"符煉學士法衣": [
+"Runemastered Scholar's Raiment",
+"armour.chest"
 ],
 "符煉宏偉手鐲": [
 "Runemastered Grand Manchettes",
@@ -2480,6 +2496,10 @@
 "Runemastered Silk Robe",
 "armour.chest"
 ],
+"符煉綁帶兜帽": [
+"Runemastered Lace Hood",
+"armour.helmet"
+],
 "符煉維里西姆腕帶": [
 "Runemastered Verisium Cuffs",
 "armour.gloves"
@@ -2510,6 +2530,10 @@
 ],
 "符煉纏繞巨盔": [
 "Runemastered Wrapped Greathelm",
+"armour.helmet"
+],
+"符煉羽毛便帽": [
+"Runemastered Plumed Cap",
 "armour.helmet"
 ],
 "符煉羽毛便鞋": [
@@ -2567,14 +2591,6 @@
 "符煉蜥蜴鱗長靴": [
 "Runemastered Lizardscale Boots",
 "armour.boots"
-],
-"符煉裝甲便帽": [
-"Runemastered Armoured Cap",
-"armour.helmet"
-],
-"符煉裝甲背心": [
-"Runemastered Armoured Vest",
-"armour.chest"
 ],
 "符煉裝飾之盔": [
 "Runemastered Decorated Helm",
@@ -2700,10 +2716,6 @@
 "Runemastered Chain Tiara",
 "armour.helmet"
 ],
-"符煉鎧甲之衣": [
-"Runemastered Plated Raiment",
-"armour.chest"
-],
 "符煉鎧甲護手": [
 "Runemastered Plate Gauntlets",
 "armour.gloves"
@@ -2804,6 +2816,10 @@
 "Runemastered Laced Boots",
 "armour.boots"
 ],
+"符煉飾裝大衣": [
+"Runemastered Adorned Coat",
+"armour.chest"
+],
 "符煉馬拉克斯胸甲": [
 "Runemastered Maraketh Cuirass",
 "armour.chest"
@@ -2855,6 +2871,10 @@
 "符鍛亮澤護腕": [
 "Runeforged Polished Bracers",
 "armour.gloves"
+],
+"符鍛伐倒巨棍棒": [
+"Runeforged Felled Greatclub",
+"weapon.twomace"
 ],
 "符鍛使徒護腿": [
 "Runeforged Apostle Leggings",
@@ -3075,10 +3095,6 @@
 "符鍛塔赫亞塔盾": [
 "Runeforged Tawhoan Tower Shield",
 "armour.shield"
-],
-"符鍛墮落巨棍棒": [
-"Runeforged Felled Greatclub",
-"weapon.twomace"
 ],
 "符鍛壁壘塔盾": [
 "Runeforged Rampart Tower Shield",
@@ -4228,6 +4244,10 @@
 "Runeforged Riveted Mitts",
 "armour.gloves"
 ],
+"符鍛鉚釘長靴": [
+"Runeforged Studded Boots",
+"armour.boots"
+],
 "符鍛鉤刺護腕": [
 "Runeforged Barbed Bracers",
 "armour.gloves"
@@ -4311,10 +4331,6 @@
 "符鍛鐵甲法衣": [
 "Runeforged Ironclad Vestments",
 "armour.chest"
-],
-"符鍛鐵趾長靴": [
-"Runeforged Steeltoe Boots",
-"armour.boots"
 ],
 "符鍛鐵鍛脛甲": [
 "Runeforged Iron Greaves",
@@ -4648,10 +4664,6 @@
 "Amethyst Ring",
 "accessory.ring"
 ],
-"終極巨劍": [
-"Ultra Greatsword",
-"weapon.twosword"
-],
 "結實長手套": [
 "Stocky Mitts",
 "armour.gloves"
@@ -4792,6 +4804,10 @@
 "Wool Cap",
 "armour.helmet"
 ],
+"羽毛便帽": [
+"Plumed Cap",
+"armour.helmet"
+],
 "羽毛便鞋": [
 "Feathered Sandals",
 "armour.boots"
@@ -4859,6 +4875,10 @@
 "老兵鎧靴": [
 "Veteran Sabatons",
 "armour.boots"
+],
+"聖域之劍": [
+"Sanctuary Sword",
+"weapon.onesword"
 ],
 "聖徒之冠": [
 "Saintly Crown",
@@ -4940,6 +4960,10 @@
 "Ornate Ringmail",
 "armour.chest"
 ],
+"華飾長劍": [
+"Flourished Longsword",
+"weapon.twosword"
+],
 "華麗之錘": [
 "Plated Mace",
 "weapon.onemace"
@@ -4971,6 +4995,10 @@
 "華麗長手套": [
 "Ornate Mitts",
 "armour.gloves"
+],
+"蒙坦特大劍": [
+"Montante",
+"weapon.twosword"
 ],
 "蒼涼十字弓": [
 "Desolate Crossbow",
@@ -5044,10 +5072,6 @@
 "Helix Spear",
 "weapon.spear"
 ],
-"蠕蟲細杖": [
-"Wyrm Quarterstaff",
-"weapon.warstaff"
-],
 "血石項鍊": [
 "Bloodstone Amulet",
 "accessory.amulet"
@@ -5075,14 +5099,6 @@
 "裂紋細杖": [
 "Crackling Quarterstaff",
 "weapon.warstaff"
-],
-"裝甲便帽": [
-"Armoured Cap",
-"armour.helmet"
-],
-"裝甲背心": [
-"Armoured Vest",
-"armour.chest"
 ],
 "裝飾之盔": [
 "Decorated Helm",
@@ -5252,10 +5268,6 @@
 "Itinerant Jacket",
 "armour.chest"
 ],
-"遠古巨刃": [
-"Ancient Greatblade",
-"weapon.twosword"
-],
 "遠古腕帶": [
 "Ancient Cuffs",
 "armour.gloves"
@@ -5324,6 +5336,10 @@
 "Chieftain Cuirass",
 "armour.chest"
 ],
+"酋長長劍": [
+"Chieftain Sword",
+"weapon.twosword"
+],
 "重型巨錘": [
 "Heavy Greathammer",
 "weapon.twomace"
@@ -5388,6 +5404,10 @@
 "Riveted Mitts",
 "armour.gloves"
 ],
+"鉚釘長靴": [
+"Studded Boots",
+"armour.boots"
+],
 "鉤刺斧": [
 "Bearded Axe",
 "weapon.oneaxe"
@@ -5412,8 +5432,8 @@
 "Fang Talisman",
 "weapon.talisman"
 ],
-"鋒利巨劍": [
-"Keen Greatsword",
+"鋸齒大劍": [
+"Saw Blade",
 "weapon.twosword"
 ],
 "鋸齒巨斧": [
@@ -5476,10 +5496,6 @@
 "Iron Crown",
 "armour.helmet"
 ],
-"鍛鐵巨劍": [
-"Iron Greatsword",
-"weapon.twosword"
-],
 "鍛鐵戒指": [
 "Iron Ring",
 "accessory.ring"
@@ -5527,10 +5543,6 @@
 "鎖鏈鏈錘": [
 "Chain Flail",
 "weapon.flail"
-],
-"鎧甲之衣": [
-"Plated Raiment",
-"armour.chest"
 ],
 "鎧甲法衣": [
 "Plated Vestments",
@@ -5592,10 +5604,6 @@
 "Anvil Maul",
 "weapon.twomace"
 ],
-"鐵趾長靴": [
-"Steeltoe Boots",
-"armour.boots"
-],
 "鐵鍛脛甲": [
 "Iron Greaves",
 "armour.boots"
@@ -5651,10 +5659,6 @@
 "開拓者護甲": [
 "Trailblazer Armour",
 "armour.chest"
-],
-"闊刃巨劍": [
-"Broad Greatsword",
-"weapon.twosword"
 ],
 "闊刃長矛": [
 "Broad Spear",
@@ -5759,6 +5763,10 @@
 "雙弦弓": [
 "Dualstring Bow",
 "weapon.bow"
+],
+"雙手大劍": [
+"Claymore",
+"weapon.twosword"
 ],
 "雙玉戒指": [
 "Two-Stone Ring",
@@ -5875,6 +5883,10 @@
 "飾帶長靴": [
 "Laced Boots",
 "armour.boots"
+],
+"飾裝大衣": [
+"Adorned Coat",
+"armour.chest"
 ],
 "餘燼巨斧": [
 "Ember Greataxe",
@@ -6004,10 +6016,6 @@
 "Gold Circlet",
 "armour.helmet"
 ],
-"黑暗之刃": [
-"Dark Blade",
-"weapon.onesword"
-],
 "黑暗戒指": [
 "Tenebrous Ring",
 "accessory.ring"
@@ -6019,10 +6027,6 @@
 "黑曜石匕首": [
 "Obsidian Dagger",
 "weapon.dagger"
-],
-"黑曜石巨劍": [
-"Obsidian Greatsword",
-"weapon.twosword"
 ],
 "黑火十字弓": [
 "Blackfire Crossbow",
@@ -6049,12 +6053,11 @@
 "armour.boots"
 ]
 },
-"source": "https://github.com/Kvan7/Exiled-Exchange-2 @ cca30662bf31eaf38bd711e2ec1a6b899a06c40e(MIT)",
+"source": "https://github.com/Kvan7/Exiled-Exchange-2 @ ea5ef6ea9db83d4248b4e77a8c8f4f6b91f505b5(MIT)",
 "stats": {
 "# Charm Slot": {
 "ids": {
 "explicit": [
-"explicit.stat_2582079000",
 "explicit.stat_554899692"
 ],
 "rune": [
@@ -6247,7 +6250,7 @@ false
 },
 "zh": [
 [
-"允許前綴#",
+"允許#條前綴",
 false
 ]
 ]
@@ -6282,7 +6285,7 @@ false
 },
 "zh": [
 [
-"允許後綴#",
+"允許#條後綴",
 false
 ]
 ]
@@ -6368,7 +6371,7 @@ false
 ]
 ]
 },
-"# metres to Melee Strike Range": {
+"# metre to Melee Strike Range": {
 "ids": {
 "implicit": [
 "implicit.stat_2264295449"
@@ -6376,7 +6379,7 @@ false
 },
 "zh": [
 [
-"近戰打擊範圍#公尺",
+"#公尺近戰打擊範圍",
 false
 ]
 ]
@@ -6493,6 +6496,28 @@ false
 "zh": [
 [
 "每有1精魂#護甲值",
+false
+]
+]
+},
+"# to Ballista Totem Limit": {
+"ids": {
+"crafted": [
+"crafted.stat_1823942939"
+],
+"desecrated": [
+"desecrated.stat_1823942939"
+],
+"explicit": [
+"explicit.stat_1823942939"
+],
+"fractured": [
+"fractured.stat_1823942939"
+]
+},
+"zh": [
+[
+"#個砲塔圖騰上限",
 false
 ]
 ]
@@ -6647,7 +6672,7 @@ false
 },
 "zh": [
 [
-"元素要害技能等級#",
+"#元素要害技能等級",
 false
 ]
 ]
@@ -6999,7 +7024,7 @@ false
 false
 ],
 [
-"全部震爆彈藥技能#等級",
+"全部電能彈藥技能#等級",
 false
 ],
 [
@@ -7191,7 +7216,7 @@ false
 false
 ],
 [
-"全部電能碎片技能#等級",
+"全部震爆碎片技能#等級",
 false
 ],
 [
@@ -7471,7 +7496,7 @@ false
 false
 ],
 [
-"全部幻影射手技能#等級",
+"全部幻影投射技能#等級",
 false
 ],
 [
@@ -7690,7 +7715,7 @@ false
 },
 "zh": [
 [
-"全部攻擊技能等級#",
+"#全部攻擊技能等級",
 false
 ]
 ]
@@ -7703,7 +7728,7 @@ false
 },
 "zh": [
 [
-"全部混沌技能等級#",
+"#全部混沌技能等級",
 false
 ]
 ]
@@ -7725,7 +7750,7 @@ false
 },
 "zh": [
 [
-"全部混沌法術技能等級#",
+"#全部混沌法術技能等級",
 false
 ]
 ]
@@ -7741,7 +7766,7 @@ false
 },
 "zh": [
 [
-"全部冰冷技能等級#",
+"#全部冰冷技能等級",
 false
 ]
 ]
@@ -7763,7 +7788,7 @@ false
 },
 "zh": [
 [
-"全部冰冷法術技能等級#",
+"#全部冰冷法術技能等級",
 false
 ]
 ]
@@ -7805,7 +7830,7 @@ false
 },
 "zh": [
 [
-"全部詛咒技能等級#",
+"#全部詛咒技能等級",
 false
 ]
 ]
@@ -7853,7 +7878,33 @@ false
 },
 "zh": [
 [
-"全部火焰法術技能等級#",
+"#全部火焰法術技能等級",
+false
+]
+]
+},
+"# to Level of all Grenade Skill Gems": {
+"ids": {
+"rune": [
+"rune.stat_3268281424"
+]
+},
+"zh": [
+[
+"#全部擲彈技能寶石等級",
+false
+]
+]
+},
+"# to Level of all Herald Skill Gems": {
+"ids": {
+"rune": [
+"rune.stat_776287420"
+]
+},
+"zh": [
+[
+"#全部捷光環技能寶石等級",
 false
 ]
 ]
@@ -7869,7 +7920,7 @@ false
 },
 "zh": [
 [
-"全部閃電技能等級#",
+"#全部閃電技能等級",
 false
 ]
 ]
@@ -7891,7 +7942,7 @@ false
 },
 "zh": [
 [
-"全部閃電法術技能等級#",
+"#全部閃電法術技能等級",
 false
 ]
 ]
@@ -7903,11 +7954,14 @@ false
 ],
 "explicit": [
 "explicit.stat_1992191903"
+],
+"fractured": [
+"fractured.stat_1992191903"
 ]
 },
 "zh": [
 [
-"#所有印記技能等級",
+"#全部印記技能等級",
 false
 ]
 ]
@@ -7954,7 +8008,20 @@ false
 },
 "zh": [
 [
-"全部召喚物技能等級#",
+"#全部召喚物技能等級",
+false
+]
+]
+},
+"# to Level of all Nova Skill Gems": {
+"ids": {
+"rune": [
+"rune.stat_3148103963"
+]
+},
+"zh": [
+[
+"#全部新星技能寶石等級",
 false
 ]
 ]
@@ -7976,7 +8043,20 @@ false
 },
 "zh": [
 [
-"全部物理法術技能等級#",
+"#全部物理法術技能等級",
+false
+]
+]
+},
+"# to Level of all Plant Skill Gems": {
+"ids": {
+"rune": [
+"rune.stat_2296009672"
+]
+},
+"zh": [
+[
+"#全部植物技能寶石等級",
 false
 ]
 ]
@@ -7995,7 +8075,7 @@ false
 },
 "zh": [
 [
-"全部投射物技能等級#",
+"#全部投射物技能等級",
 false
 ]
 ]
@@ -8039,7 +8119,59 @@ false
 },
 "zh": [
 [
-"全部法術技能等級#",
+"#全部法術技能等級",
+false
+]
+]
+},
+"# to Level of all Strike Skill Gems": {
+"ids": {
+"rune": [
+"rune.stat_2305301734"
+]
+},
+"zh": [
+[
+"#全部打擊技能寶石等級",
+false
+]
+]
+},
+"# to Level of all Totem Skill Gems": {
+"ids": {
+"rune": [
+"rune.stat_2336703514"
+]
+},
+"zh": [
+[
+"#全部圖騰技能寶石的等級",
+false
+]
+]
+},
+"# to Level of all Warcry Skill Gems": {
+"ids": {
+"rune": [
+"rune.stat_2148999925"
+]
+},
+"zh": [
+[
+"#全部戰吼技能寶石等級",
+false
+]
+]
+},
+"# to Level of all Wind Skill Gems": {
+"ids": {
+"rune": [
+"rune.stat_653358410"
+]
+},
+"zh": [
+[
+"#全部疾風技能寶石等級",
 false
 ]
 ]
@@ -8193,6 +8325,19 @@ false
 "zh": [
 [
 "你裝備中每鑲嵌一個魔偶即#精魂",
+false
+]
+]
+},
+"# to Spirit per Socket filled": {
+"ids": {
+"explicit": [
+"explicit.stat_4163415912"
+]
+},
+"zh": [
+[
+"每個鑲嵌的插槽使精魂#",
 false
 ]
 ]
@@ -8389,7 +8534,7 @@ false
 "zh": [
 [
 "每級使所有能力值#",
-true
+false
 ]
 ]
 },
@@ -8573,19 +8718,6 @@ false
 ]
 ]
 },
-"# to maximum Valour": {
-"ids": {
-"explicit": [
-"explicit.stat_1896726125"
-]
-},
-"zh": [
-[
-"#最大勇氣",
-false
-]
-]
-},
 "# to maximum number of Elemental Infusions": {
 "ids": {
 "crafted": [
@@ -8605,25 +8737,6 @@ false
 ]
 ]
 },
-"# to maximum number of Summoned Ballista Totems": {
-"ids": {
-"crafted": [
-"crafted.stat_1823942939"
-],
-"desecrated": [
-"desecrated.stat_1823942939"
-],
-"explicit": [
-"explicit.stat_1823942939"
-]
-},
-"zh": [
-[
-"召喚砲塔圖騰最大數量#",
-false
-]
-]
-},
 "# to maximum number of Summoned Totems": {
 "ids": {
 "explicit": [
@@ -8637,7 +8750,7 @@ false
 ]
 ]
 },
-"#% Chance to gain a Charge when you kill an enemy": {
+"#% Chance to gain a charge when you kill an enemy": {
 "ids": {
 "explicit": [
 "explicit.stat_828533480"
@@ -8645,7 +8758,7 @@ false
 },
 "zh": [
 [
-"殺死敵人時有#%機率獲得一顆充能",
+"擊殺一名敵人時有#%機率獲得一個充能",
 false
 ]
 ]
@@ -8717,27 +8830,72 @@ false
 ]
 ]
 },
-"#% Surpassing chance to fire an additional Arrow": {
+"#% Surpassing chance for Mace Slam Skills you use yourself to cause an Aftershock": {
 "ids": {
 "desecrated": [
-"desecrated.stat_2463230181"
+"desecrated.stat_3950000557"
 ],
 "explicit": [
-"explicit.stat_2463230181"
-],
-"fractured": [
-"fractured.stat_2463230181"
-],
-"implicit": [
-"implicit.stat_2463230181"
-],
-"rune": [
-"rune.stat_2463230181"
+"explicit.stat_3950000557"
 ]
 },
 "zh": [
 [
-"#%滿溢機率發射額外一枚箭矢",
+"由你自身使用的錘重擊技能有#%滿溢機率造成餘震",
+false
+]
+]
+},
+"#% Surpassing chance for Slam Skills to cause an Aftershock": {
+"ids": {
+"explicit": [
+"explicit.stat_1157523820"
+]
+},
+"zh": [
+[
+"重擊技能有#%滿溢機率造成餘震",
+false
+]
+]
+},
+"#% Surpassing chance for Slam Skills you use yourself to cause an Aftershock": {
+"ids": {
+"explicit": [
+"explicit.stat_2045949233"
+],
+"rune": [
+"rune.stat_2045949233"
+]
+},
+"zh": [
+[
+"由你自身使用的重擊技能有#%滿溢機率造成餘震",
+false
+]
+]
+},
+"#% Surpassing chance to Pierce a target": {
+"ids": {
+"desecrated": [
+"desecrated.stat_2321178454"
+],
+"enchant": [
+"enchant.stat_2321178454"
+],
+"explicit": [
+"explicit.stat_2321178454"
+],
+"fractured": [
+"fractured.stat_2321178454"
+],
+"implicit": [
+"implicit.stat_2321178454"
+]
+},
+"zh": [
+[
+"#% Surpassing chance to Pierce a target",
 false
 ]
 ]
@@ -8777,10 +8935,6 @@ false
 ]
 },
 "zh": [
-[
-"#%額外物理傷害減免",
-false
-],
 [
 "額外#%物理傷害減免",
 false
@@ -8861,22 +9015,6 @@ false
 ]
 ]
 },
-"#% chance for Mace Slam Skills you use yourself to cause an additional Aftershock": {
-"ids": {
-"desecrated": [
-"desecrated.stat_3950000557"
-],
-"explicit": [
-"explicit.stat_3950000557"
-]
-},
-"zh": [
-[
-"你自身使用的錘重擊技能有#%機率造成額外一次餘震",
-false
-]
-]
-},
 "#% chance for Remnants you pick up to count as picking up an additional Remnant": {
 "ids": {
 "explicit": [
@@ -8905,35 +9043,6 @@ false
 "zh": [
 [
 "技能有#%機率在使用後保持40%的榮耀",
-false
-]
-]
-},
-"#% chance for Slam Skills to cause an additional Aftershock": {
-"ids": {
-"explicit": [
-"explicit.stat_1157523820"
-]
-},
-"zh": [
-[
-"重擊技能有#%機率造成額外一次餘震",
-false
-]
-]
-},
-"#% chance for Slam Skills you use yourself to cause an additional Aftershock": {
-"ids": {
-"explicit": [
-"explicit.stat_2045949233"
-],
-"rune": [
-"rune.stat_2045949233"
-]
-},
-"zh": [
-[
-"你自身使用的重擊技能有#%機率造成額外一次餘震",
 false
 ]
 ]
@@ -9180,25 +9289,6 @@ false
 ]
 ]
 },
-"#% chance to Chain an additional time": {
-"ids": {
-"crafted": [
-"crafted.stat_1028592286"
-],
-"explicit": [
-"explicit.stat_1028592286"
-],
-"implicit": [
-"implicit.stat_1028592286"
-]
-},
-"zh": [
-[
-"有#%機率額外連鎖一次",
-false
-]
-]
-},
 "#% chance to Curse Enemies with Enfeeble on Block": {
 "ids": {
 "explicit": [
@@ -9253,31 +9343,6 @@ false
 "zh": [
 [
 "擊中時有#%機率造成癱瘓",
-false
-]
-]
-},
-"#% chance to Pierce an Enemy": {
-"ids": {
-"desecrated": [
-"desecrated.stat_2321178454"
-],
-"enchant": [
-"enchant.stat_2321178454"
-],
-"explicit": [
-"explicit.stat_2321178454"
-],
-"fractured": [
-"fractured.stat_2321178454"
-],
-"implicit": [
-"implicit.stat_2321178454"
-]
-},
-"zh": [
-[
-"有#%機率穿透一個敵人",
 false
 ]
 ]
@@ -9446,6 +9511,25 @@ false
 ]
 ]
 },
+"#% chance to gain Archon of Undeath when you create an Offering": {
+"ids": {
+"crafted": [
+"crafted.stat_933355817"
+],
+"desecrated": [
+"desecrated.stat_933355817"
+],
+"explicit": [
+"explicit.stat_933355817"
+]
+},
+"zh": [
+[
+"當你創造一個奉獻時，有#%機率獲得亡靈統治者",
+false
+]
+]
+},
 "#% chance to gain Nature's Archon when your Plants Overgrow": {
 "ids": {
 "crafted": [
@@ -9559,20 +9643,32 @@ false
 ]
 ]
 },
-"#% chance to inflict Bleeding on Hit": {
+"#% chance to inflict Bleeding": {
 "ids": {
 "desecrated": [
 "desecrated.stat_2174054121"
 ],
-"enchant": [
-"enchant.stat_1519615863"
-],
 "explicit": [
-"explicit.stat_1519615863",
 "explicit.stat_2174054121"
 ],
 "fractured": [
 "fractured.stat_2174054121"
+]
+},
+"zh": [
+[
+"擊中時有#%機率造成流血",
+false
+]
+]
+},
+"#% chance to inflict Bleeding on Hit": {
+"ids": {
+"enchant": [
+"enchant.stat_1519615863"
+],
+"explicit": [
+"explicit.stat_1519615863"
 ],
 "rune": [
 "rune.stat_1519615863"
@@ -9624,7 +9720,7 @@ false
 ]
 ]
 },
-"#% chance to not destroy Corpses when Consuming Corpses": {
+"#% chance to not destroy Corpses when Consuming them": {
 "ids": {
 "explicit": [
 "explicit.stat_965913123"
@@ -9632,7 +9728,7 @@ false
 },
 "zh": [
 [
-"消耗屍體時，有#%機率不摧毀屍體",
+"消耗屍體時有#%機率不摧毀該屍體",
 false
 ]
 ]
@@ -9770,11 +9866,11 @@ false
 },
 "zh": [
 [
-"詛咒啟動速度減緩#%",
-true
+"詛咒啟動速度加快#%",
+false
 ],
 [
-"詛咒啟動速度加快#%",
+"詛咒啟動速度減緩#%",
 true
 ]
 ]
@@ -9849,23 +9945,6 @@ false
 ],
 [
 "減少#%命中值",
-true
-]
-]
-},
-"#% increased Accuracy Rating against Enemies affected by Abyssal Wasting": {
-"ids": {
-"explicit": [
-"explicit.stat_4255854327"
-]
-},
-"zh": [
-[
-"對於受深淵耗損影響的敵人，增加#%命中值",
-false
-],
-[
-"對於受深淵耗損影響的敵人，減少#%命中值",
 true
 ]
 ]
@@ -10092,6 +10171,9 @@ true
 ],
 "explicit": [
 "explicit.stat_2637470878"
+],
+"fractured": [
+"fractured.stat_2637470878"
 ]
 },
 "zh": [
@@ -10217,16 +10299,8 @@ true
 },
 "zh": [
 [
-"增加#%護甲、閃避、和能量護盾",
-false
-],
-[
 "增加#%護甲值、閃避和能量護盾",
 false
-],
-[
-"減少#%護甲、閃避、和能量護盾",
-true
 ],
 [
 "減少#%護甲值、閃避和能量護盾",
@@ -10850,12 +10924,12 @@ true
 false
 ],
 [
-"增加#%格擋機率",
-false
-],
-[
 "減少#%格擋機率",
 true
+],
+[
+"增加#%格擋機率",
+false
 ]
 ]
 },
@@ -10954,7 +11028,7 @@ true
 ]
 ]
 },
-"#% increased Cast Speed during any Flask Effect": {
+"#% increased Cast Speed during any Mana Flask Effect": {
 "ids": {
 "explicit": [
 "explicit.stat_145581225"
@@ -10962,7 +11036,7 @@ true
 },
 "zh": [
 [
-"在任何藥劑效果期間，增加#%施放速度",
+"在任何藥劑效果期間，增加#%施法速度",
 false
 ]
 ]
@@ -11144,23 +11218,6 @@ true
 ]
 ]
 },
-"#% increased Charges": {
-"ids": {
-"explicit": [
-"explicit.stat_1366840608"
-]
-},
-"zh": [
-[
-"增加#%充能",
-false
-],
-[
-"減少#%充能",
-true
-]
-]
-},
 "#% increased Charges gained": {
 "ids": {
 "explicit": [
@@ -11307,7 +11364,7 @@ true
 ]
 ]
 },
-"#% increased Cold Damage if you've collected a Cold Infusion in the last 8 seconds": {
+"#% increased Cold Damage if you've collected a Cold Infusion in the past 8 seconds": {
 "ids": {
 "crafted": [
 "crafted.stat_1002535626"
@@ -11321,7 +11378,7 @@ true
 },
 "zh": [
 [
-"若你在過去8秒內拾起了冰冷灌注，增加#%冰冷傷害",
+"若你在過去8秒內拾起過一個冰冷灌注，增加#%冰冷傷害",
 false
 ]
 ]
@@ -11756,7 +11813,7 @@ true
 ]
 ]
 },
-"#% increased Crossbow Reload Speed": {
+"#% increased Crossbow Reload speed": {
 "ids": {
 "desecrated": [
 "desecrated.stat_3192728503"
@@ -11775,26 +11832,6 @@ false
 ],
 [
 "減少#%十字弓裝填速度",
-true
-]
-]
-},
-"#% increased Culling Strike Threshold": {
-"ids": {
-"desecrated": [
-"desecrated.stat_3563080185"
-],
-"explicit": [
-"explicit.stat_3563080185"
-]
-},
-"zh": [
-[
-"增加#%撲殺門檻",
-false
-],
-[
-"減少#%撲殺門檻",
 true
 ]
 ]
@@ -12440,26 +12477,6 @@ true
 ]
 ]
 },
-"#% increased Duration of Ailments on You": {
-"ids": {
-"explicit": [
-"explicit.stat_548070846"
-],
-"fractured": [
-"fractured.stat_548070846"
-]
-},
-"zh": [
-[
-"增加#%你身上的異常狀態持續時間",
-false
-],
-[
-"減少#%你身上的異常狀態持續時間",
-true
-]
-]
-},
 "#% increased Duration of Bleeding on You": {
 "ids": {
 "desecrated": [
@@ -12652,6 +12669,23 @@ false
 ],
 [
 "減少#%含有已汙染稀有珠寶的\n珠寶插槽天賦效果",
+true
+]
+]
+},
+"#% increased Effect of Non-Damaging Ailments on you": {
+"ids": {
+"rune": [
+"rune.stat_1519474779"
+]
+},
+"zh": [
+[
+"增加#%你身上的非傷害型異常狀態效果",
+false
+],
+[
+"減少#%你身上的非傷害型異常狀態效果",
 true
 ]
 ]
@@ -13039,6 +13073,9 @@ true
 ],
 "explicit": [
 "explicit.stat_1195319608"
+],
+"rune": [
+"rune.stat_1195319608"
 ]
 },
 "zh": [
@@ -13058,6 +13095,9 @@ false
 ],
 "fractured": [
 "fractured.stat_3174700878"
+],
+"rune": [
+"rune.stat_3174700878"
 ]
 },
 "zh": [
@@ -13225,6 +13265,19 @@ true
 ]
 ]
 },
+"#% increased Expedition Explosive Area of Effect in Map": {
+"ids": {
+"explicit": [
+"explicit.stat_3039133122"
+]
+},
+"zh": [
+[
+"增加#%地圖中探險炸藥的範圍效果",
+false
+]
+]
+},
 "#% increased Expedition Explosive Placement Range in Map": {
 "ids": {
 "explicit": [
@@ -13282,6 +13335,19 @@ false
 [
 "減少#%探險爆炸的半徑",
 true
+]
+]
+},
+"#% increased Expedition Monster Rarity in Map": {
+"ids": {
+"explicit": [
+"explicit.stat_2905096233"
+]
+},
+"zh": [
+[
+"增加#%地圖中的探險怪物稀有度",
+false
 ]
 ]
 },
@@ -13354,6 +13420,23 @@ true
 ]
 ]
 },
+"#% increased Explicit Cold Modifier magnitudes": {
+"ids": {
+"explicit": [
+"explicit.stat_3206904707"
+]
+},
+"zh": [
+[
+"增加#%變動冰冷詞綴的大小",
+false
+],
+[
+"減少#%變動冰冷詞綴的大小",
+true
+]
+]
+},
 "#% increased Explicit Critical Modifier magnitudes": {
 "ids": {
 "desecrated": [
@@ -13381,6 +13464,9 @@ true
 ],
 "explicit": [
 "explicit.stat_231689132"
+],
+"fractured": [
+"fractured.stat_231689132"
 ]
 },
 "zh": [
@@ -13401,6 +13487,9 @@ true
 ],
 "explicit": [
 "explicit.stat_3574578302"
+],
+"fractured": [
+"fractured.stat_3574578302"
 ]
 },
 "zh": [
@@ -13427,6 +13516,26 @@ false
 ],
 [
 "減少#%變動閃電詞綴的大小",
+true
+]
+]
+},
+"#% increased Explicit Mana Modifier magnitudes": {
+"ids": {
+"desecrated": [
+"desecrated.stat_3514984677"
+],
+"explicit": [
+"explicit.stat_3514984677"
+]
+},
+"zh": [
+[
+"增加#%變動魔力詞綴的大小",
+false
+],
+[
+"減少#%變動魔力詞綴的大小",
 true
 ]
 ]
@@ -13552,7 +13661,7 @@ true
 ]
 ]
 },
-"#% increased Fire Damage if you've collected a Fire Infusion in the last 8 seconds": {
+"#% increased Fire Damage if you've collected a Fire Infusion in the past 8 seconds": {
 "ids": {
 "crafted": [
 "crafted.stat_3858572996"
@@ -13566,7 +13675,7 @@ true
 },
 "zh": [
 [
-"若你在過去8秒內拾起了火焰灌注，增加#%火焰傷害",
+"若你在過去8秒內拾起過一個火焰灌注，增加#%火焰傷害",
 false
 ]
 ]
@@ -13950,7 +14059,6 @@ false
 "#% increased Gold found in Map": {
 "ids": {
 "explicit": [
-"explicit.stat_1133965702",
 "explicit.stat_1276056105"
 ]
 },
@@ -13981,6 +14089,31 @@ true
 ]
 ]
 },
+"#% increased Gold found in this Area": {
+"ids": {
+"explicit": [
+"explicit.stat_1133965702"
+]
+},
+"zh": [
+[
+"增加#%你地圖內金幣的掉落量",
+false
+],
+[
+"增加#%本區域中金幣的掉落量",
+false
+],
+[
+"減少#%你地圖內金幣的掉落量",
+true
+],
+[
+"減少#%本區域中金幣的掉落量",
+true
+]
+]
+},
 "#% increased Grenade Damage": {
 "ids": {
 "desecrated": [
@@ -13997,26 +14130,6 @@ false
 ],
 [
 "減少#%擲彈傷害",
-true
-]
-]
-},
-"#% increased Grenade Duration": {
-"ids": {
-"desecrated": [
-"desecrated.stat_1365232741"
-],
-"explicit": [
-"explicit.stat_1365232741"
-]
-},
-"zh": [
-[
-"增加#%擲彈持續時間",
-false
-],
-[
-"減少#%擲彈持續時間",
 true
 ]
 ]
@@ -14094,6 +14207,9 @@ true
 ],
 "implicit": [
 "implicit.stat_3791899485"
+],
+"rune": [
+"rune.stat_3791899485"
 ]
 },
 "zh": [
@@ -14107,7 +14223,7 @@ true
 ]
 ]
 },
-"#% increased Immobilisation buildup": {
+"#% increased Immobilisation Buildup": {
 "ids": {
 "desecrated": [
 "desecrated.stat_330530785"
@@ -14456,7 +14572,7 @@ true
 ]
 ]
 },
-"#% increased Lightning Damage if you've collected a Lightning Infusion in the last 8 seconds": {
+"#% increased Lightning Damage if you've collected a Lightning Infusion in the past 8 seconds": {
 "ids": {
 "desecrated": [
 "desecrated.stat_797289402"
@@ -14467,7 +14583,7 @@ true
 },
 "zh": [
 [
-"若你在過去8秒內拾起了閃電灌注，增加#%閃電傷害",
+"若你在過去8秒內拾起過一個閃電灌注，增加#%閃電傷害",
 false
 ]
 ]
@@ -14670,6 +14786,26 @@ true
 ]
 ]
 },
+"#% increased Magnitude of Impales inflicted with Spells": {
+"ids": {
+"desecrated": [
+"desecrated.stat_4259875040"
+],
+"explicit": [
+"explicit.stat_4259875040"
+]
+},
+"zh": [
+[
+"增加#%法術所造成之穿刺的幅度",
+false
+],
+[
+"減少#%法術所造成之穿刺的幅度",
+true
+]
+]
+},
 "#% increased Magnitude of Non-Damaging Ailments you inflict": {
 "ids": {
 "rune": [
@@ -14697,6 +14833,9 @@ true
 ],
 "fractured": [
 "fractured.stat_2487305362"
+],
+"rune": [
+"rune.stat_2487305362"
 ]
 },
 "zh": [
@@ -14777,6 +14916,9 @@ true
 ],
 "implicit": [
 "implicit.stat_2527686725"
+],
+"rune": [
+"rune.stat_2527686725"
 ]
 },
 "zh": [
@@ -15045,23 +15187,6 @@ true
 ]
 ]
 },
-"#% increased Mana Regeneration Rate per Fragile Regrowth": {
-"ids": {
-"explicit": [
-"explicit.stat_344174146"
-]
-},
-"zh": [
-[
-"增加#%每層脆弱生長使魔力回復率",
-false
-],
-[
-"減少#%每層脆弱生長使魔力回復率",
-true
-]
-]
-},
 "#% increased Mana Regeneration Rate while Surrounded": {
 "ids": {
 "explicit": [
@@ -15110,11 +15235,11 @@ true
 },
 "zh": [
 [
-"站立時，增加#%魔力回復率",
+"處於靜止狀態時，增加#%魔力回復率",
 false
 ],
 [
-"站立時減少#%魔力回復率",
+"處於靜止狀態時，減少#%魔力回復率",
 true
 ]
 ]
@@ -15123,6 +15248,9 @@ true
 "ids": {
 "implicit": [
 "implicit.stat_4169430079"
+],
+"rune": [
+"rune.stat_4169430079"
 ]
 },
 "zh": [
@@ -15434,15 +15562,7 @@ true
 false
 ],
 [
-"玩家增加#%移動速度",
-false
-],
-[
 "減少#%移動速度",
-true
-],
-[
-"玩家減少#%移動速度",
 true
 ]
 ]
@@ -15761,6 +15881,23 @@ true
 ]
 ]
 },
+"#% increased Pin Duration": {
+"ids": {
+"rune": [
+"rune.stat_3985867204"
+]
+},
+"zh": [
+[
+"增加#%釘身持續時間",
+false
+],
+[
+"減少#%釘身持續時間",
+true
+]
+]
+},
 "#% increased Poison Duration": {
 "ids": {
 "desecrated": [
@@ -16026,19 +16163,15 @@ true
 },
 "zh": [
 [
-"增加#%符文怪物掉落的探險日誌數量",
-false
-],
-[
 "增加#%符文怪物掉落探險日誌的數量",
 false
 ],
 [
-"增加#%地圖內的探險事件所生成的符文怪物掉落的探險日誌數量",
+"增加#%地圖中的符文怪物所掉落的探險日誌數量",
 false
 ],
 [
-"減少#%符文怪物掉落的探險日誌數量",
+"增加#%符文怪物掉落探險日誌的數量",
 true
 ],
 [
@@ -16046,7 +16179,7 @@ true
 true
 ],
 [
-"減少#%地圖內的探險事件所生成的符文怪物掉落的探險日誌數量",
+"減少#%地圖中的符文怪物所掉落的探險日誌數量",
 true
 ]
 ]
@@ -16282,11 +16415,9 @@ true
 "desecrated.stat_3917489142"
 ],
 "enchant": [
-"enchant.stat_2306002879",
 "enchant.stat_3917489142"
 ],
 "explicit": [
-"explicit.stat_2306002879",
 "explicit.stat_3917489142"
 ],
 "fractured": [
@@ -16305,15 +16436,7 @@ true
 false
 ],
 [
-"增加#%地圖內找到的物品稀有度",
-false
-],
-[
 "減少#%找到的物品稀有度",
-true
-],
-[
-"減少#%地圖內找到的物品稀有度",
 true
 ]
 ]
@@ -16332,6 +16455,34 @@ false
 ],
 [
 "降低#%找到物品的稀有度\n使你其他的物品稀有度詞綴無效",
+true
+]
+]
+},
+"#% increased Rarity of Items found in Map": {
+"ids": {
+"enchant": [
+"enchant.stat_2306002879"
+],
+"explicit": [
+"explicit.stat_2306002879"
+]
+},
+"zh": [
+[
+"增加#%找到的物品稀有度",
+false
+],
+[
+"增加#%地圖內找到的物品稀有度",
+false
+],
+[
+"減少#%找到的物品稀有度",
+true
+],
+[
+"減少#%地圖內找到的物品稀有度",
 true
 ]
 ]
@@ -16387,7 +16538,7 @@ true
 ]
 ]
 },
-"#% increased Reload Speed": {
+"#% increased Reload speed": {
 "ids": {
 "desecrated": [
 "desecrated.stat_710476746"
@@ -16498,11 +16649,11 @@ true
 },
 "zh": [
 [
-"增加#%產生不死召喚物技能的保留效率",
+"增加#%產生不死召喚物技能的保留效用",
 false
 ],
 [
-"減少#%產生不死召喚物技能的保留效率",
+"減少#%產生不死召喚物技能的保留效用",
 true
 ]
 ]
@@ -16614,7 +16765,27 @@ true
 ]
 ]
 },
-"#% increased Skill Effect Duration with Plant Skills": {
+"#% increased Skill Effect Duration for Grenade Skills": {
+"ids": {
+"desecrated": [
+"desecrated.stat_1365232741"
+],
+"explicit": [
+"explicit.stat_1365232741"
+]
+},
+"zh": [
+[
+"增加#%擲彈技能的持續時間",
+false
+],
+[
+"減少#%擲彈技能的持續時間",
+true
+]
+]
+},
+"#% increased Skill Effect Duration for Plant Skills": {
 "ids": {
 "rune": [
 "rune.stat_4065951768"
@@ -16653,6 +16824,23 @@ false
 ],
 [
 "減少#%技能速度",
+true
+]
+]
+},
+"#% increased Skill Speed for each Corrupted Item Equipped": {
+"ids": {
+"rune": [
+"rune.stat_2203195791"
+]
+},
+"zh": [
+[
+"每裝備一件已汙染物品，即增加#%技能速度",
+false
+],
+[
+"每裝備一件已汙染物品，即減少#%技能速度",
 true
 ]
 ]
@@ -17041,6 +17229,23 @@ true
 ]
 ]
 },
+"#% increased Spirit for each Corrupted Item Equipped": {
+"ids": {
+"rune": [
+"rune.stat_2247017114"
+]
+},
+"zh": [
+[
+"每裝備一件已汙染物品，即增加#%精魂",
+false
+],
+[
+"每裝備一件已汙染物品，即減少#%精魂",
+true
+]
+]
+},
 "#% increased Spirit per socketed Grand Spectrum": {
 "ids": {
 "explicit": [
@@ -17136,25 +17341,16 @@ true
 "#% increased Stun Buildup": {
 "ids": {
 "desecrated": [
-"desecrated.stat_239367161",
-"desecrated.stat_791928121"
-],
-"enchant": [
-"enchant.stat_791928121"
+"desecrated.stat_239367161"
 ],
 "explicit": [
-"explicit.stat_239367161",
-"explicit.stat_791928121"
+"explicit.stat_239367161"
 ],
 "fractured": [
-"fractured.stat_791928121"
+"fractured.stat_239367161"
 ],
 "implicit": [
-"implicit.stat_239367161",
-"implicit.stat_791928121"
-],
-"rune": [
-"rune.stat_791928121"
+"implicit.stat_239367161"
 ]
 },
 "zh": [
@@ -17551,6 +17747,9 @@ true
 ],
 "explicit": [
 "explicit.stat_4159248054"
+],
+"fractured": [
+"fractured.stat_4159248054"
 ]
 },
 "zh": [
@@ -17637,6 +17836,9 @@ true
 ],
 "explicit": [
 "explicit.stat_3973629633"
+],
+"fractured": [
+"fractured.stat_3973629633"
 ],
 "rune": [
 "rune.stat_3973629633"
@@ -18033,6 +18235,26 @@ true
 ]
 ]
 },
+"#% increased duration of Ailments on you": {
+"ids": {
+"explicit": [
+"explicit.stat_548070846"
+],
+"fractured": [
+"fractured.stat_548070846"
+]
+},
+"zh": [
+[
+"增加#%你身上的異常狀態持續時間",
+false
+],
+[
+"減少#%你身上的異常狀態持續時間",
+true
+]
+]
+},
 "#% increased effect of Arcane Surge on you": {
 "ids": {
 "desecrated": [
@@ -18166,6 +18388,23 @@ false
 ],
 [
 "減少#%插槽中靈魂核心效果",
+true
+]
+]
+},
+"#% increased maximum Charges": {
+"ids": {
+"explicit": [
+"explicit.stat_1366840608"
+]
+},
+"zh": [
+[
+"增加#%最大充能",
+false
+],
+[
+"減少#%最大充能",
 true
 ]
 ]
@@ -18687,6 +18926,19 @@ false
 [
 "#%更少最小物理攻擊傷害",
 true
+]
+]
+},
+"#% maximum Player Resistances": {
+"ids": {
+"explicit": [
+"explicit.stat_3376488707"
+]
+},
+"zh": [
+[
+"玩家#%最大抗性",
+false
 ]
 ]
 },
@@ -19541,22 +19793,6 @@ false
 ]
 ]
 },
-"#% of Physical Damage taken as Lightning while your Shield is raised": {
-"ids": {
-"desecrated": [
-"desecrated.stat_321970274"
-],
-"explicit": [
-"explicit.stat_321970274"
-]
-},
-"zh": [
-[
-"當你舉起盾牌時，你承受的#%物理傷害視為閃電傷害",
-false
-]
-]
-},
 "#% of Physical damage dealt by your Hits causes Blood Loss": {
 "ids": {
 "explicit": [
@@ -19579,6 +19815,22 @@ false
 "zh": [
 [
 "承受的#%擊中物理傷害視為閃電傷害",
+false
+]
+]
+},
+"#% of Physical damage taken as Lightning damage while Blocking": {
+"ids": {
+"desecrated": [
+"desecrated.stat_321970274"
+],
+"explicit": [
+"explicit.stat_321970274"
+]
+},
+"zh": [
+[
+"格擋時，承受的#%物理傷害轉換為閃電",
 false
 ]
 ]
@@ -19672,19 +19924,6 @@ false
 "zh": [
 [
 "承受來自擁有暴露破綻敵人的#%傷害會補償為生命",
-false
-]
-]
-},
-"#% of maximum Life Regenerated per second per Fragile Regrowth": {
-"ids": {
-"explicit": [
-"explicit.stat_3175722882"
-]
-},
-"zh": [
-[
-"每層脆弱再生使每秒回復#%生命",
 false
 ]
 ]
@@ -20057,6 +20296,19 @@ false
 ]
 ]
 },
+"#% to Chaos Resistance for each Corrupted Item Equipped": {
+"ids": {
+"rune": [
+"rune.stat_138373935"
+]
+},
+"zh": [
+[
+"每一裝備的已汙染物品#%混沌抗性",
+false
+]
+]
+},
 "#% to Chaos Resistance per Socket filled": {
 "ids": {
 "explicit": [
@@ -20239,7 +20491,7 @@ false
 "zh": [
 [
 "貧血狀態時，#%火焰抗性",
-true
+false
 ]
 ]
 },
@@ -20617,7 +20869,7 @@ false
 },
 "zh": [
 [
-"每個鑲嵌的插槽使全元素抗性+#%",
+"每個鑲嵌的插槽使全元素抗性#%",
 false
 ],
 [
@@ -20664,19 +20916,6 @@ false
 ]
 ]
 },
-"#% to all Maximum Resistances": {
-"ids": {
-"explicit": [
-"explicit.stat_3376488707"
-]
-},
-"zh": [
-[
-"玩家#%最大抗性",
-false
-]
-]
-},
 "#% to all Resistances for each Corrupted Item Equipped": {
 "ids": {
 "implicit": [
@@ -20705,25 +20944,6 @@ false
 "zh": [
 [
 "#%最大全部抗性",
-false
-]
-]
-},
-"#% to gain Archon of Undeath when you create an Offering": {
-"ids": {
-"crafted": [
-"crafted.stat_933355817"
-],
-"desecrated": [
-"desecrated.stat_933355817"
-],
-"explicit": [
-"explicit.stat_933355817"
-]
-},
-"zh": [
-[
-"當你創造一個奉獻時，有#%機率獲得亡靈統治者",
 false
 ]
 ]
@@ -20783,6 +21003,9 @@ false
 ],
 "explicit": [
 "explicit.stat_1484026495"
+],
+"fractured": [
+"fractured.stat_1484026495"
 ]
 },
 "zh": [
@@ -20806,19 +21029,6 @@ false
 [
 "每10最大符文保護-#偏斜值",
 true
-]
-]
-},
-"+# to Spirit per Socket filled": {
-"ids": {
-"explicit": [
-"explicit.stat_4163415912"
-]
-},
-"zh": [
-[
-"每個鑲嵌的插槽使精魂+#",
-false
 ]
 ]
 },
@@ -21264,7 +21474,17 @@ false
 "ids": {
 "explicit": [
 "explicit.stat_3081479811"
-],
+]
+},
+"zh": [
+[
+"處於你的存在範圍中的友方每秒回復#%最大生命",
+false
+]
+]
+},
+"Allies in your Presence Regenerate #% of your Maximum Life per second": {
+"ids": {
 "rune": [
 "rune.stat_1911097163"
 ]
@@ -21922,7 +22142,7 @@ false
 ]
 ]
 },
-"Attacks have #% chance to cause Bleeding": {
+"Attacks have #% chance to inflict Bleeding": {
 "ids": {
 "implicit": [
 "implicit.stat_2055966527"
@@ -21974,18 +22194,15 @@ false
 ]
 ]
 },
-"Attacks with this Weapon Penetrate #% Cold Resistance": {
+"Attacks with this Weapon Gain #% of Physical damage as extra damage of each Element": {
 "ids": {
-"desecrated": [
-"desecrated.stat_1740229525"
-],
 "explicit": [
-"explicit.stat_1740229525"
+"explicit.stat_3620731914"
 ]
 },
 "zh": [
 [
-"此武器的攻擊穿透#%的冰冷抗性",
+"以此武器攻擊會獲得等同於物理傷害#%的每一元素額外傷害",
 false
 ]
 ]
@@ -21999,51 +22216,6 @@ false
 "zh": [
 [
 "此武器的攻擊穿透#%的元素抗性",
-false
-]
-]
-},
-"Attacks with this Weapon Penetrate #% Fire Resistance": {
-"ids": {
-"desecrated": [
-"desecrated.stat_3398283493"
-],
-"explicit": [
-"explicit.stat_3398283493"
-]
-},
-"zh": [
-[
-"此武器的攻擊穿透#%的火焰抗性",
-false
-]
-]
-},
-"Attacks with this Weapon Penetrate #% Lightning Resistance": {
-"ids": {
-"desecrated": [
-"desecrated.stat_2387539034"
-],
-"explicit": [
-"explicit.stat_2387539034"
-]
-},
-"zh": [
-[
-"此武器的攻擊穿透#%的閃電抗性",
-false
-]
-]
-},
-"Attacks with this Weapon gain #% of Physical damage as Extra damage of each Element": {
-"ids": {
-"explicit": [
-"explicit.stat_3620731914"
-]
-},
-"zh": [
-[
-"以該武器攻擊獲得等同於物理傷害#%的各種元素額外傷害",
 false
 ]
 ]
@@ -22120,6 +22292,9 @@ true
 ],
 "explicit": [
 "explicit.stat_2720982137"
+],
+"fractured": [
+"fractured.stat_2720982137"
 ]
 },
 "zh": [
@@ -22130,6 +22305,19 @@ false
 [
 "鬥旗技能減少#%持續時間",
 true
+]
+]
+},
+"Banners also grant #% of Life Regenerated per second to affected targets": {
+"ids": {
+"rune": [
+"rune.stat_119336587"
+]
+},
+"zh": [
+[
+"鬥旗同時賦予被其影響的目標#%每秒生命回復",
+false
 ]
 ]
 },
@@ -22162,7 +22350,7 @@ false
 ]
 ]
 },
-"Bleeding you inflict deals Damage #% faster": {
+"Bleeding you inflict deals damage #% faster": {
 "ids": {
 "implicit": [
 "implicit.stat_3828375170"
@@ -22261,7 +22449,7 @@ false
 },
 "zh": [
 [
-"命定: 全部攻擊技能等級#",
+"命定: #全部攻擊技能等級",
 false
 ]
 ]
@@ -22274,7 +22462,7 @@ false
 },
 "zh": [
 [
-"命定: 全部閃電技能等級#",
+"命定: #全部閃電技能等級",
 false
 ]
 ]
@@ -22287,7 +22475,7 @@ false
 },
 "zh": [
 [
-"命定: 全部召喚物技能等級#",
+"命定: #全部召喚物技能等級",
 false
 ]
 ]
@@ -22734,7 +22922,7 @@ false
 ]
 ]
 },
-"Bonded: #% increased Crossbow Reload Speed": {
+"Bonded: #% increased Crossbow Reload speed": {
 "ids": {
 "rune": [
 "rune.stat_2453678274"
@@ -23059,7 +23247,7 @@ false
 ]
 ]
 },
-"Bonded: #% increased Immobilisation buildup": {
+"Bonded: #% increased Immobilisation Buildup": {
 "ids": {
 "rune": [
 "rune.stat_1112792773"
@@ -23371,7 +23559,7 @@ false
 ]
 ]
 },
-"Bonded: #% increased Skill Effect Duration with Plant Skills": {
+"Bonded: #% increased Skill Effect Duration for Plant Skills": {
 "ids": {
 "rune": [
 "rune.stat_2530800730"
@@ -23601,6 +23789,19 @@ false
 "zh": [
 [
 "命定: 增加#%最大魔力",
+false
+]
+]
+},
+"Bonded: #% increased maximum Runic Ward": {
+"ids": {
+"rune": [
+"rune.stat_3634438849"
+]
+},
+"zh": [
+[
+"命定: 增加#%最大符文保護",
 false
 ]
 ]
@@ -23891,19 +24092,6 @@ false
 ]
 ]
 },
-"Bonded: Attacks have #% chance to cause Bleeding": {
-"ids": {
-"rune": [
-"rune.stat_368025119"
-]
-},
-"zh": [
-[
-"命定: 攻擊有#%機率造成流血",
-false
-]
-]
-},
 "Bonded: Attacks have #% to Critical Hit Chance": {
 "ids": {
 "rune": [
@@ -23939,19 +24127,6 @@ false
 "zh": [
 [
 "命定: 增加#%護甲值破壞",
-false
-]
-]
-},
-"Bonded: Break Armour on Critical Hit with Spells equal to #% of Physical Damage dealt": {
-"ids": {
-"rune": [
-"rune.stat_3990135792"
-]
-},
-"zh": [
-[
-"命定: 法術暴擊時，破壞等同於#%造成的物理傷害的護甲",
 false
 ]
 ]
@@ -24134,32 +24309,6 @@ false
 "zh": [
 [
 "命定: 獲得等同於#%最大生命的額外最大符文保護",
-false
-]
-]
-},
-"Bonded: Gain additional Ailment Threshold equal to #% of maximum Energy Shield": {
-"ids": {
-"rune": [
-"rune.stat_1419386315"
-]
-},
-"zh": [
-[
-"命定: 獲得等同於最大能量護盾#%的額外異常狀態門檻",
-false
-]
-]
-},
-"Bonded: Gain additional Stun Threshold equal to #% of maximum Energy Shield": {
-"ids": {
-"rune": [
-"rune.stat_2001460689"
-]
-},
-"zh": [
-[
-"命定: 獲得等同於最大能量護盾#%的額外暈眩門檻",
 false
 ]
 ]
@@ -24517,6 +24666,31 @@ false
 ]
 ]
 },
+"Bow Attacks have #% Surpassing chance to fire an additional Projectile": {
+"ids": {
+"desecrated": [
+"desecrated.stat_2463230181"
+],
+"explicit": [
+"explicit.stat_2463230181"
+],
+"fractured": [
+"fractured.stat_2463230181"
+],
+"implicit": [
+"implicit.stat_2463230181"
+],
+"rune": [
+"rune.stat_2463230181"
+]
+},
+"zh": [
+[
+"弓攻擊擁有#%滿溢機率發射一個額外投射物",
+false
+]
+]
+},
 "Breach Hives in Map have an additional wave of Hiveborn Monsters": {
 "ids": {
 "explicit": [
@@ -24702,6 +24876,9 @@ false
 ],
 "explicit": [
 "explicit.stat_1776411443"
+],
+"fractured": [
+"fractured.stat_1776411443"
 ]
 },
 "zh": [
@@ -24743,6 +24920,19 @@ false
 "zh": [
 [
 "法術暴擊時，破壞等同於#%造成的物理傷害的護甲",
+false
+]
+]
+},
+"Breaks # Armour on Hit": {
+"ids": {
+"explicit": [
+"explicit.stat_289086688"
+]
+},
+"zh": [
+[
+"擊中時破壞#護甲",
 false
 ]
 ]
@@ -24796,6 +24986,38 @@ false
 [
 "可擁有額外#個滴注詞綴",
 false
+]
+]
+},
+"Causes #% increased Stun Buildup": {
+"ids": {
+"desecrated": [
+"desecrated.stat_791928121"
+],
+"enchant": [
+"enchant.stat_791928121"
+],
+"explicit": [
+"explicit.stat_791928121"
+],
+"fractured": [
+"fractured.stat_791928121"
+],
+"implicit": [
+"implicit.stat_791928121"
+],
+"rune": [
+"rune.stat_791928121"
+]
+},
+"zh": [
+[
+"增加#%暈眩累積",
+false
+],
+[
+"減少#%暈眩累積",
+true
 ]
 ]
 },
@@ -25657,22 +25879,6 @@ false
 ]
 ]
 },
-"Deal #% of Overkill damage to enemies within 2 metres of the enemy killed": {
-"ids": {
-"explicit": [
-"explicit.stat_2301852600"
-],
-"rune": [
-"rune.stat_2301852600"
-]
-},
-"zh": [
-[
-"對被擊殺敵人2公尺內的敵人造成等同於溢出傷害#%的傷害",
-false
-]
-]
-},
 "Deals #% of current Mana as Chaos Damage to you when Effect ends": {
 "ids": {
 "explicit": [
@@ -25987,7 +26193,7 @@ true
 ]
 ]
 },
-"Delirium Fog in Map spawns #% increased MirrorShards": {
+"Delirium Fog in Map spawns #% increased Mirror Shards": {
 "ids": {
 "explicit": [
 "explicit.stat_900933517"
@@ -26070,6 +26276,9 @@ false
 ],
 "explicit": [
 "explicit.stat_1569101201"
+],
+"fractured": [
+"fractured.stat_1569101201"
 ]
 },
 "zh": [
@@ -26230,23 +26439,6 @@ false
 [
 "處於你的存在範圍之中的敵人會被點燃，等同於造成#基礎火焰傷害",
 false
-]
-]
-},
-"Enemies in your Presence count as having double Power": {
-"ids": {
-"explicit": [
-"explicit.stat_2836928993"
-]
-},
-"zh": [
-[
-"處於你存在範圍中的敵人視為擁有#%更多強度",
-false
-],
-[
-"處於你存在範圍中的敵人視為擁有#%更少強度",
-true
 ]
 ]
 },
@@ -26441,19 +26633,6 @@ true
 ]
 ]
 },
-"Every 4 seconds, Recover 1 Life for every # Life Recovery per second from Regeneration": {
-"ids": {
-"explicit": [
-"explicit.stat_1457411584"
-]
-},
-"zh": [
-[
-"每4秒，根據每#每秒回復的生命恢復1生命",
-false
-]
-]
-},
 "Every 4 seconds, gain Guard equal to #% of maximum Runic Ward for 2 seconds": {
 "ids": {
 "rune": [
@@ -26557,6 +26736,84 @@ false
 "zh": [
 [
 "多餘生命恢復會附加為守護，持續#秒",
+false
+]
+]
+},
+"Expeditions contain 1 Additional Boss encased in ice in Map": {
+"ids": {
+"explicit": [
+"explicit.stat_1183698646"
+]
+},
+"zh": [
+[
+"地圖中的探險含有#個額外封存於冰霜中的頭目",
+false
+]
+]
+},
+"Expeditions contain 1 Additional Verisium Sentry in Map": {
+"ids": {
+"explicit": [
+"explicit.stat_1109460697"
+]
+},
+"zh": [
+[
+"地圖中的探險含有#個額外維里西姆守望",
+false
+]
+]
+},
+"Expeditions contain 1 Vaal Relic in Map": {
+"ids": {
+"explicit": [
+"explicit.stat_2852112245"
+]
+},
+"zh": [
+[
+"地圖中的探險含有#個瓦爾遺物",
+false
+]
+]
+},
+"Expeditions contain 1 buried Strongbox in Map": {
+"ids": {
+"explicit": [
+"explicit.stat_181823691"
+]
+},
+"zh": [
+[
+"地圖中的探險含有#個埋藏的保險箱",
+false
+]
+]
+},
+"Expeditions have #% Surpassing chance to Duplicate Runic Monsters in Map": {
+"ids": {
+"explicit": [
+"explicit.stat_779964546"
+]
+},
+"zh": [
+[
+"探險擁有#%滿溢機率複製地圖中的符文怪物",
+false
+]
+]
+},
+"Expeditions have #% Surpassing chance to contain an additional Verisium Remnant": {
+"ids": {
+"explicit": [
+"explicit.stat_3653794255"
+]
+},
+"zh": [
+[
+"探險擁有#%滿溢機率含有額外一個維里西姆遺物",
 false
 ]
 ]
@@ -26684,11 +26941,11 @@ false
 },
 "zh": [
 [
-"每秒獲得#脆弱生長",
+"每秒獲得#脆弱再生",
 false
 ],
 [
-"每秒失去#脆弱生長",
+"每秒失去#脆弱再生",
 true
 ]
 ]
@@ -26815,9 +27072,6 @@ true
 },
 "Gain # Rage on Hit": {
 "ids": {
-"enchant": [
-"enchant.stat_1725749947"
-],
 "explicit": [
 "explicit.stat_2258007247"
 ]
@@ -27550,50 +27804,6 @@ false
 ]
 ]
 },
-"Gain additional Ailment Threshold equal to #% of maximum Energy Shield": {
-"ids": {
-"desecrated": [
-"desecrated.stat_3398301358"
-],
-"explicit": [
-"explicit.stat_3398301358"
-],
-"fractured": [
-"fractured.stat_3398301358"
-],
-"rune": [
-"rune.stat_3398301358"
-]
-},
-"zh": [
-[
-"獲得等同於最大能量護盾#%的額外異常狀態門檻",
-false
-]
-]
-},
-"Gain additional Stun Threshold equal to #% of maximum Energy Shield": {
-"ids": {
-"desecrated": [
-"desecrated.stat_416040624"
-],
-"explicit": [
-"explicit.stat_416040624"
-],
-"fractured": [
-"fractured.stat_416040624"
-],
-"rune": [
-"rune.stat_416040624"
-]
-},
-"zh": [
-[
-"獲得等同於最大能量護盾#%的額外暈眩門檻",
-false
-]
-]
-},
 "Gain maximum Runic Ward equal to #% of this Weapon's maximum damage": {
 "ids": {
 "rune": [
@@ -27708,6 +27918,19 @@ true
 ]
 ]
 },
+"Grants # Rage on Hit": {
+"ids": {
+"enchant": [
+"enchant.stat_1725749947"
+]
+},
+"zh": [
+[
+"擊中時獲得#層盛怒",
+false
+]
+]
+},
 "Grants #% of Life Recovery to Minions": {
 "ids": {
 "explicit": [
@@ -27763,6 +27986,9 @@ false
 ],
 "explicit": [
 "explicit.stat_2250681686"
+],
+"fractured": [
+"fractured.stat_2250681686"
 ]
 },
 "zh": [
@@ -27794,13 +28020,18 @@ false
 "Has # Charm Slot": {
 "ids": {
 "explicit": [
-"explicit.stat_1416292992"
+"explicit.stat_1416292992",
+"explicit.stat_2582079000"
 ],
 "implicit": [
 "implicit.stat_1416292992"
 ]
 },
 "zh": [
+[
+"擁有#護符欄位",
+false
+],
 [
 "有#個護符欄位",
 false
@@ -27840,19 +28071,6 @@ false
 [
 "減少#%捷光環技能造成的傷害",
 true
-]
-]
-},
-"Hits Break # Armour": {
-"ids": {
-"explicit": [
-"explicit.stat_289086688"
-]
-},
-"zh": [
-[
-"擊中時破壞#點護甲值",
-false
 ]
 ]
 },
@@ -27955,6 +28173,67 @@ true
 ]
 ]
 },
+"Hits with this Weapon Penetrate #% Cold Resistance": {
+"ids": {
+"desecrated": [
+"desecrated.stat_1740229525"
+],
+"explicit": [
+"explicit.stat_1740229525"
+]
+},
+"zh": [
+[
+"以此武器造成的擊中會穿透#%冰冷抗性",
+false
+]
+]
+},
+"Hits with this Weapon Penetrate #% Fire Resistance": {
+"ids": {
+"desecrated": [
+"desecrated.stat_3398283493"
+],
+"explicit": [
+"explicit.stat_3398283493"
+]
+},
+"zh": [
+[
+"以此武器造成的擊中會穿透#%火焰抗性",
+false
+]
+]
+},
+"Hits with this Weapon Penetrate #% Lightning Resistance": {
+"ids": {
+"desecrated": [
+"desecrated.stat_2387539034"
+],
+"explicit": [
+"explicit.stat_2387539034"
+]
+},
+"zh": [
+[
+"以此武器造成的擊中會穿透#%閃電抗性",
+false
+]
+]
+},
+"Hits with this Weapon have #% chance to Trigger Molten Shower per 25 Strength": {
+"ids": {
+"explicit": [
+"explicit.stat_1867725690"
+]
+},
+"zh": [
+[
+"Hits with this Weapon have #% chance to Trigger Molten Shower per 25 Strength",
+false
+]
+]
+},
 "Hits with this Weapon inflict # Gruelling Madness": {
 "ids": {
 "explicit": [
@@ -28024,7 +28303,7 @@ false
 ]
 ]
 },
-"Inflict Anaemia on Hit\nAnaemia allows # Corrupted Blood debuffs to be inflicted on enemies": {
+"Inflict Anaemia on Hit, increasing additional Life Loss from Corrupted Blood by #%": {
 "ids": {
 "crafted": [
 "crafted.stat_971590056"
@@ -28038,7 +28317,7 @@ false
 },
 "zh": [
 [
-"擊中時施加缺血\n缺血允許敵人被施加#層腐化之血減益",
+"擊中時施加缺血，增加#%腐化之血造成的額外生命失去",
 false
 ]
 ]
@@ -28069,7 +28348,7 @@ false
 ]
 ]
 },
-"Inflicts Runefather's Challenge on enemies # metres in front of you when raised, no more than once every 2 seconds": {
+"Inflicts Runefather's Challenge on enemies # metres in front of you when Raised, no more than once every 2 seconds": {
 "ids": {
 "explicit": [
 "explicit.stat_774222208"
@@ -28077,7 +28356,7 @@ false
 },
 "zh": [
 [
-"舉起時對你前方#公尺內的敵人施加符文之父的挑戰，每2秒不超過一次",
+"舉盾期間，對你前方#公尺內的敵人施加符文之父的挑戰，每 2 秒最多一次",
 false
 ]
 ]
@@ -28108,26 +28387,6 @@ false
 [
 "格擋時威嚇敵人，持續#秒",
 false
-]
-]
-},
-"Invocated Spells deal #% increased Damage": {
-"ids": {
-"desecrated": [
-"desecrated.stat_1078309513"
-],
-"explicit": [
-"explicit.stat_1078309513"
-]
-},
-"zh": [
-[
-"祈願法術增加#%造成的傷害",
-false
-],
-[
-"祈願法術減少#%造成的傷害",
-true
 ]
 ]
 },
@@ -28478,7 +28737,6 @@ false
 "desecrated.stat_3490187949"
 ],
 "explicit": [
-"explicit.stat_1070816711",
 "explicit.stat_3490187949"
 ]
 },
@@ -28489,10 +28747,6 @@ false
 ],
 [
 "區域中含有額外#道深淵",
-false
-],
-[
-"你的地圖含有#個額外深淵",
 false
 ]
 ]
@@ -28517,7 +28771,6 @@ false
 "Map contains # additional Strongboxes": {
 "ids": {
 "explicit": [
-"explicit.stat_3040603554",
 "explicit.stat_3240183538"
 ]
 },
@@ -28532,10 +28785,6 @@ false
 ],
 [
 "地圖內含有額外的#個保險箱",
-false
-],
-[
-"具有地圖頭目的地區內含#個額外的保險箱",
 false
 ]
 ]
@@ -28576,6 +28825,27 @@ true
 ]
 ]
 },
+"Map contains an additional Abyss": {
+"ids": {
+"explicit": [
+"explicit.stat_1070816711"
+]
+},
+"zh": [
+[
+"地圖內含有額外#道深淵",
+false
+],
+[
+"區域中含有額外#道深淵",
+false
+],
+[
+"你的地圖含有#個額外深淵",
+false
+]
+]
+},
 "Map contains an additional Azmeri Spirit": {
 "ids": {
 "explicit": [
@@ -28602,19 +28872,19 @@ false
 },
 "zh": [
 [
-"區域含有#個額外精髓",
-false
-],
-[
-"你的地圖含有#個額外精髓",
-false
-],
-[
 "地圖內含有額外的#個精髓",
 false
 ],
 [
 "具有地圖頭目的地區內含#個額外的精髓",
+false
+],
+[
+"區域含有#個額外精髓",
+false
+],
+[
+"你的地圖含有#個額外精髓",
 false
 ]
 ]
@@ -28649,19 +28919,36 @@ false
 },
 "zh": [
 [
+"地圖內含有額外的#個神殿",
+false
+],
+[
+"具有地圖頭目的地區內含#座額外的神殿",
+false
+],
+[
 "區域含有#個額外神殿",
 false
 ],
 [
 "你的地圖含有#個額外神殿",
 false
-],
+]
+]
+},
+"Map contains an additional Strongbox": {
+"ids": {
+"explicit": [
+"explicit.stat_3040603554"
+]
+},
+"zh": [
 [
-"地圖內含有額外的#個神殿",
+"地圖內含有額外的#個保險箱",
 false
 ],
 [
-"具有地圖頭目的地區內含#座額外的神殿",
+"具有地圖頭目的地區內含#個額外的保險箱",
 false
 ]
 ]
@@ -29120,22 +29407,6 @@ false
 ]
 ]
 },
-"Melee Attack Skills have # to maximum number of Summoned Totems": {
-"ids": {
-"desecrated": [
-"desecrated.stat_2013356568"
-],
-"explicit": [
-"explicit.stat_2013356568"
-]
-},
-"zh": [
-[
-"近戰攻擊技能#召喚圖騰的最大數量",
-false
-]
-]
-},
 "Meta Skills gain #% increased Energy": {
 "ids": {
 "desecrated": [
@@ -29200,6 +29471,19 @@ true
 "zh": [
 [
 "召喚物破壞的護甲值等同於所造成物理傷害的#%",
+false
+]
+]
+},
+"Minions Gain #% of their Physical Damage as Extra Lightning Damage": {
+"ids": {
+"rune": [
+"rune.stat_1433756169"
+]
+},
+"zh": [
+[
+"召喚物獲得等同於其物理傷害#%的額外閃電傷害",
 false
 ]
 ]
@@ -29309,19 +29593,6 @@ false
 [
 "減少#%召喚物的號令技能造成的傷害",
 true
-]
-]
-},
-"Minions gain #% of their Physical Damage as Extra Lightning Damage": {
-"ids": {
-"rune": [
-"rune.stat_1433756169"
-]
-},
-"zh": [
-[
-"召喚物獲得等同於其物理傷害#%的額外閃電傷害",
-false
 ]
 ]
 },
@@ -29884,6 +30155,19 @@ false
 ]
 ]
 },
+"Monsters from Verisium Remnants drop #% increased Verisium": {
+"ids": {
+"explicit": [
+"explicit.stat_3520418269"
+]
+},
+"zh": [
+[
+"增加#%維里西姆遺物怪物掉落的維里西姆",
+false
+]
+]
+},
 "Monsters gain #% of maximum Life as Extra maximum Energy Shield": {
 "ids": {
 "desecrated": [
@@ -30224,6 +30508,57 @@ false
 ]
 ]
 },
+"Non-Channelling Skills deal #% increased Spell Damage per 100 maximum Life": {
+"ids": {
+"explicit": [
+"explicit.stat_1027889455"
+]
+},
+"zh": [
+[
+"每100最大生命會使非引導技能增加#%造成的法術傷害",
+false
+],
+[
+"每100最大生命會使非引導技能減少#%造成的法術傷害",
+true
+]
+]
+},
+"Non-Channelling Skills deal #% increased Spell Damage per 100 maximum Mana": {
+"ids": {
+"explicit": [
+"explicit.stat_3843734793"
+]
+},
+"zh": [
+[
+"每100最大魔力會使非引導技能增加#%造成的法術傷害",
+false
+],
+[
+"每100最大魔力會使非引導技能減少#%造成的法術傷害",
+true
+]
+]
+},
+"Non-Channelling Skills have #% increased Spell Critical Hit Chance per 100 maximum Life": {
+"ids": {
+"explicit": [
+"explicit.stat_170426423"
+]
+},
+"zh": [
+[
+"每100最大生命會使非引導技能增加#%法術暴擊率",
+false
+],
+[
+"每100最大生命會使非引導技能減少#%法術暴擊率",
+true
+]
+]
+},
 "Non-Channelling Skills have #% increased Spell Critical Hit Chance per 100 maximum Mana": {
 "ids": {
 "explicit": [
@@ -30251,57 +30586,6 @@ true
 [
 "非引導法術額外消耗你的#%最大生命",
 false
-]
-]
-},
-"Non-Channelling Spells deal #% increased Damage per 100 maximum Life": {
-"ids": {
-"explicit": [
-"explicit.stat_1027889455"
-]
-},
-"zh": [
-[
-"每100最大生命，增加#%非引導法術的傷害",
-false
-],
-[
-"每100最大生命，減少#%非引導法術的傷害",
-true
-]
-]
-},
-"Non-Channelling Spells deal #% increased Damage per 100 maximum Mana": {
-"ids": {
-"explicit": [
-"explicit.stat_3843734793"
-]
-},
-"zh": [
-[
-"每100最大魔力，增加#%非引導法術的傷害",
-false
-],
-[
-"每100最大魔力，減少#%非引導法術的傷害",
-true
-]
-]
-},
-"Non-Channelling Spells have #% increased Critical Hit Chance per 100 maximum Life": {
-"ids": {
-"explicit": [
-"explicit.stat_170426423"
-]
-},
-"zh": [
-[
-"每100最大生命，增加#%非引導法術的暴擊率",
-false
-],
-[
-"每100最大生命，減少#%非引導法術的暴擊率",
-true
 ]
 ]
 },
@@ -30354,7 +30638,7 @@ false
 ]
 ]
 },
-"Notable Passive Skills in Radius also grant #% chance to Pierce an Enemy": {
+"Notable Passive Skills in Radius also grant #% Surpassing chance to Pierce a target": {
 "ids": {
 "desecrated": [
 "desecrated.stat_1800303440"
@@ -30368,7 +30652,7 @@ false
 },
 "zh": [
 [
-"範圍內核心天賦也會賦予 有#%機率穿透一個敵人",
+"範圍內核心天賦也會賦予 #% Surpassing chance to Pierce a target",
 false
 ]
 ]
@@ -30594,6 +30878,9 @@ false
 },
 "Notable Passive Skills in Radius also grant #% increased Blind Effect": {
 "ids": {
+"desecrated": [
+"desecrated.stat_2912416697"
+],
 "explicit": [
 "explicit.stat_2912416697"
 ],
@@ -30851,7 +31138,7 @@ false
 ]
 ]
 },
-"Notable Passive Skills in Radius also grant #% increased Crossbow Reload Speed": {
+"Notable Passive Skills in Radius also grant #% increased Crossbow Reload speed": {
 "ids": {
 "desecrated": [
 "desecrated.stat_3856744003"
@@ -32631,12 +32918,12 @@ false
 },
 "zh": [
 [
-"抵禦偏斜擊中的#%傷害",
+"#%偏斜抵禦傷害量",
 false
 ],
 [
-"#%偏斜抵禦傷害量",
-true
+"抵禦偏斜擊中的#%傷害",
+false
 ]
 ]
 },
@@ -32650,6 +32937,25 @@ true
 [
 "若你近期沒有偏斜擊中，\n避免#%來自偏斜擊中的傷害",
 true
+]
+]
+},
+"Projectile Attacks have #% chance to Chain": {
+"ids": {
+"crafted": [
+"crafted.stat_1028592286"
+],
+"explicit": [
+"explicit.stat_1028592286"
+],
+"implicit": [
+"implicit.stat_1028592286"
+]
+},
+"zh": [
+[
+"投射物攻擊有#%機率會連鎖",
+false
 ]
 ]
 },
@@ -32783,6 +33089,9 @@ false
 ],
 "fractured": [
 "fractured.stat_4081947835"
+],
+"rune": [
+"rune.stat_4081947835"
 ]
 },
 "zh": [
@@ -33829,6 +34138,19 @@ true
 ]
 ]
 },
+"Skills Gain #% of Damage as Chaos Damage per 3 Life Cost": {
+"ids": {
+"explicit": [
+"explicit.stat_4117005593"
+]
+},
+"zh": [
+[
+"技能每消耗3生命，獲得等同於#%傷害的混沌傷害",
+false
+]
+]
+},
 "Skills Gain #% of Mana Cost as Extra Life Cost": {
 "ids": {
 "explicit": [
@@ -33877,19 +34199,6 @@ false
 "zh": [
 [
 "來自腐化寶石的技能的#%魔力消耗轉換為生命消耗",
-false
-]
-]
-},
-"Skills gain #% of Damage as Chaos Damage per 3 Life Cost": {
-"ids": {
-"explicit": [
-"explicit.stat_4117005593"
-]
-},
-"zh": [
-[
-"技能每消耗3生命，獲得等同於傷害#%的混沌傷害",
 false
 ]
 ]
@@ -34025,7 +34334,7 @@ true
 },
 "zh": [
 [
-"強化攻擊的技能有#%機率不計該次攻擊",
+"賦能攻擊的技能有#%機率不計該次攻擊",
 false
 ]
 ]
@@ -34147,7 +34456,7 @@ false
 ]
 ]
 },
-"Small Passive Skills in Radius also grant #% chance to inflict Bleeding on Hit": {
+"Small Passive Skills in Radius also grant #% chance to inflict Bleeding": {
 "ids": {
 "desecrated": [
 "desecrated.stat_944643028"
@@ -34831,6 +35140,9 @@ false
 ],
 "explicit": [
 "explicit.stat_1337740333"
+],
+"fractured": [
+"fractured.stat_1337740333"
 ]
 },
 "zh": [
@@ -35471,44 +35783,6 @@ false
 ]
 ]
 },
-"Small Passive Skills in Radius also grant Gain additional Ailment Threshold equal to #% of maximum Energy Shield": {
-"ids": {
-"desecrated": [
-"desecrated.stat_693237939"
-],
-"explicit": [
-"explicit.stat_693237939"
-],
-"fractured": [
-"fractured.stat_693237939"
-]
-},
-"zh": [
-[
-"範圍內小型天賦也會賦予 獲得等同於最大能量護盾#%的額外異常狀態門檻",
-false
-]
-]
-},
-"Small Passive Skills in Radius also grant Gain additional Stun Threshold equal to #% of maximum Energy Shield": {
-"ids": {
-"desecrated": [
-"desecrated.stat_1653682082"
-],
-"explicit": [
-"explicit.stat_1653682082"
-],
-"fractured": [
-"fractured.stat_1653682082"
-]
-},
-"zh": [
-[
-"範圍內小型天賦也會賦予 獲得等同於最大能量護盾#%的額外暈眩門檻",
-false
-]
-]
-},
 "Small Passive Skills in Radius also grant Herald Skills deal #% increased Damage": {
 "ids": {
 "desecrated": [
@@ -35722,22 +35996,6 @@ false
 ]
 ]
 },
-"Spell Skills have # to maximum number of Summoned Totems": {
-"ids": {
-"desecrated": [
-"desecrated.stat_2474424958"
-],
-"explicit": [
-"explicit.stat_2474424958"
-]
-},
-"zh": [
-[
-"法術技能#召喚圖騰的最大數量",
-false
-]
-]
-},
 "Spell Skills have #% increased Area of Effect": {
 "ids": {
 "crafted": [
@@ -35942,6 +36200,19 @@ false
 ]
 ]
 },
+"The first unearthed Runic Monster will be a Rare Monster in Map": {
+"ids": {
+"explicit": [
+"explicit.stat_3963944561"
+]
+},
+"zh": [
+[
+"地圖中前#名出土的符文怪物會是稀有怪物",
+false
+]
+]
+},
 "This Weapon's Critical Hit Chance is #%": {
 "ids": {
 "explicit": [
@@ -36092,6 +36363,19 @@ false
 ]
 ]
 },
+"Verisium Remnants have #% chance to add an additional Runic Modifier in Map": {
+"ids": {
+"explicit": [
+"explicit.stat_3871299443"
+]
+},
+"zh": [
+[
+"地圖中的維里西姆遺物擁有#%機率添加一條額外符文詞綴",
+false
+]
+]
+},
 "Warcries Empower an additional Attack": {
 "ids": {
 "desecrated": [
@@ -36106,7 +36390,7 @@ false
 },
 "zh": [
 [
-"戰吼強化額外#次攻擊",
+"戰吼賦能額外#次攻擊",
 false
 ]
 ]
@@ -36461,7 +36745,7 @@ false
 ]
 ]
 },
-"You take #% of damage from Blocked Hits with a raised Shield": {
+"You take #% of damage from Blocked Hits while Blocking": {
 "ids": {
 "desecrated": [
 "desecrated.stat_3694078435"
@@ -36472,7 +36756,7 @@ false
 },
 "zh": [
 [
-"你僅承受舉起盾牌格檔的#%擊中傷害。",
+"當你格擋時，承受#%來自格擋擊中的傷害",
 false
 ]
 ]

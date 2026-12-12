@@ -9,7 +9,7 @@ from poe2radar import kb
 def E(**over):
     e = {"id": "KN-0001", "claim": "胸甲换 X 不划算", "why": "闪避大降", "confidence": "推算",
          "evidence": [{"type": "doc", "ref": "docs/book/机制.md"}], "game_version": "0.5.5",
-         "checked": "2026-12-12", "status": "有效", "refs": ["Wyrmscale Coat"]}
+         "checked": "2026-12-12", "status": "有效", "refs": ["Wyrmscale Coat"], "applies_to": ["gear_targets"]}
     e.update(over)
     return e
 
@@ -222,3 +222,66 @@ def test_measured_n_must_be_on_non_user_evidence(tmp_path):
     assert any("样本量" in x for x in kb.check([e], tmp_path))
     ok = E(confidence="实测", evidence=[{"type": "url", "ref": "https://x", "n": 30}])
     assert kb.check([ok], tmp_path) == []
+
+
+def test_applies_to_required_and_valid(tmp_path):
+    bad = E()
+    del bad["applies_to"]
+    assert any("applies_to" in x for x in kb.check([bad], tmp_path))
+    assert any("applies_to" in x for x in kb.check([E(applies_to=[])], tmp_path))
+    assert any("applies_to" in x for x in kb.check([E(applies_to="qa")], tmp_path))
+    assert any("瞎写" in x for x in kb.check([E(applies_to=["qa", "瞎写"])], tmp_path))
+    assert kb.check([E(applies_to=["templates", "pricing"])], tmp_path) == []
+
+
+def test_find_splits_valid_and_stale():
+    es = [E(id="KN-0001", applies_to=["templates"], claim="鞋子要移速"),
+          E(id="KN-0002", applies_to=["templates", "rules"], status="可能过期", claim="戒指补抗"),
+          E(id="KN-0003", applies_to=["templates"], status="已推翻", replaced_by="KN-0001"),
+          E(id="KN-0004", applies_to=["qa"]),
+          E(id="KN-0005", applies_to=["templates"], refs=["Divine Orb"], why="开服 D 跌")]
+    valid, stale = kb.find(es, "templates")
+    assert [e["id"] for e in valid] == ["KN-0001", "KN-0005"] and [e["id"] for e in stale] == ["KN-0002"]
+    valid, stale = kb.find(es, "templates", q="移速")
+    assert [e["id"] for e in valid] == ["KN-0001"] and stale == []
+    assert [e["id"] for e in kb.find(es, "templates", q="d 跌")[0]] == ["KN-0005"]     # 查 why,不分大小写
+    assert [e["id"] for e in kb.find(es, "templates", ref="divine orb")[0]] == ["KN-0005"]
+    try:
+        kb.find(es, "瞎写")
+        assert False
+    except kb.KbError:
+        pass
+
+
+def test_references_and_idle(tmp_path):
+    (tmp_path / "strategy").mkdir()
+    (tmp_path / "strategy/templates.yaml").write_text("evidence:\n  - {kb: KN-0001}\n", encoding="utf-8")
+    (tmp_path / "strategy/rules.yaml").write_text("# 依据 KN-0002(某某)\n", encoding="utf-8")
+    (tmp_path / "docs/specs").mkdir(parents=True)
+    (tmp_path / "docs/specs/x.md").write_text("起点是 KN-0003。", encoding="utf-8")
+    (tmp_path / "AGENTS.md").write_text("KN-0004", encoding="utf-8")          # 不算决策引用
+    assert kb.references(tmp_path) == {"KN-0001", "KN-0002", "KN-0003"}
+    es = [E(id="KN-0001"), E(id="KN-0004"), E(id="KN-0005", applies_to=["qa"]),
+          E(id="KN-0006", status="可能过期"), E(id="KN-0007", applies_to=["qa", "pricing"])]
+    assert [e["id"] for e in kb.idle(es, kb.references(tmp_path))] == ["KN-0004", "KN-0007"]
+
+
+def test_game_version_file(tmp_path):
+    f = tmp_path / "game_version.json"
+    assert kb.load_game_version(f) is None
+    f.write_text(json.dumps({"version": "1.0.0", "source": "https://x", "updated": "2026-12-12"}), encoding="utf-8")
+    assert kb.load_game_version(f) == "1.0.0"
+    assert kb.version_lag([E(), E(id="KN-0002", game_version="1.0.0.2")], "1.0.0") == ["KN-0001"]
+
+
+def test_find_cli(tmp_path, monkeypatch, capsys):
+    (tmp_path / "docs/kb").mkdir(parents=True)
+    (tmp_path / "docs/kb/entries.yaml").write_text(yaml.safe_dump({"entries": [
+        E(claim="有效的那条"), E(id="KN-0002", status="可能过期", claim="旧的那条")]}, allow_unicode=True), encoding="utf-8")
+    monkeypatch.chdir(tmp_path)
+    assert kb.main(["find", "--applies", "gear_targets"]) == 0
+    out = capsys.readouterr().out
+    assert "KN-0001" in out and "有效的那条" in out and "可能过期" in out and "KN-0002" in out
+    assert out.index("KN-0001") < out.index("KN-0002")
+    assert kb.main(["find", "--applies", "rules"]) == 0 and "没有" in capsys.readouterr().out
+    assert kb.main(["find", "--applies", "瞎写"]) == 1

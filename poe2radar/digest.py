@@ -158,24 +158,35 @@ def neversink_section(path: Path) -> str:
     return ""
 
 
-def kb_section(kb_dir: Path, sources: Path = Path("data/ref/book/sources.json")) -> str:
-    """知识库里“可能过期”的条目与游戏版本落后的结论,提醒 Dots 复核(docs/kb/README.md)。"""
-    from poe2radar.kb import KbError, load_entries, version_lag
+def kb_section(kb_dir: Path, game_version_file: Path = Path("data/ref/game_version.json"),
+               repo: Path = Path(".")) -> str:
+    """知识库提醒(docs/kb/README.md):可能过期、游戏版本落后、闲置(有用途却没被任何决策文件引用)。"""
+    from poe2radar.kb import KbError, idle, load_entries, load_game_version, references, version_lag
     try:
         entries = load_entries(kb_dir)
     except KbError as ex:
         return f"\n## 知识库读取失败\n\n{ex}\n"
+    if not entries:
+        return ""
     out = ""
     stale = [e for e in entries if e.get("status") == "可能过期"]
     if stale:
         lines = [f"- {e['id']}:{e.get('claim', '')}" for e in stale[:20]]
         out += f"\n## 知识库有 {len(stale)} 条可能过期\n\n" + "\n".join(lines) + "\n\n按 docs/kb/README.md 复核。\n"
-    if sources.exists():
-        cur = json.loads(sources.read_text(encoding="utf-8")).get("repoe")
-        lag = version_lag(entries, cur) if cur else []
+    cur = load_game_version(game_version_file)
+    if not cur:
+        out += (f"\n## 知识库无法判断版本落后\n\n缺 {game_version_file}(当前游戏版本),"
+                "按 docs/book/维护.md 补上。\n")
+    else:
+        lag = version_lag(entries, cur)
         if lag:
-            out += (f"\n## 知识库有 {len(lag)} 条结论的游戏版本与说明书当前版本({cur})不同,需复核\n\n"
+            out += (f"\n## 知识库有 {len(lag)} 条结论的游戏版本与当前游戏版本({cur})不同,需复核\n\n"
                     + "、".join(lag[:50]) + "\n")
+    unused = idle(entries, references(repo))
+    if unused:
+        lines = [f"- {e['id']}({'/'.join(e.get('applies_to') or [])}):{str(e.get('claim', ''))[:30]}…" for e in unused]
+        out += (f"\n## 知识库有 {len(unused)} 条知识闲置\n\n有效、标了决策用途,但模板/装备门槛/过滤器规则/规格都没引用。"
+                "该进决策就引用编号,不该就改 applies_to 为 qa。\n\n" + "\n".join(lines) + "\n")
     return out
 
 

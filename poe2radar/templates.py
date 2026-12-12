@@ -6,7 +6,9 @@
 - 市场闸:Dots 只能写 trial / retired;active 由程序按抽样结果判定(gate),最近 2 轮置信度都是 A/B
   且没饱和才算 active。只有 active 模板的价格能进摘要和建议。
 
-用法:python -m poe2radar.templates [--templates strategy/templates.yaml] [--ref data/ref]
+evidence 可写知识库引用 kb: KN-0001(或列表),校验编号存在、未被推翻(见 check_kb_refs)。
+
+用法:python -m poe2radar.templates [--templates strategy/templates.yaml] [--ref data/ref] [--kb docs/kb]
 """
 import argparse
 import json
@@ -112,7 +114,8 @@ def _check_one(t: Dict, known: Known) -> List[str]:
         errs.append(p + "缺少 evidence:每个模板必须写明出处(先验闸)")
     else:
         for e in ev:
-            missing = [k for k in ("source", "date", "claim") if not str(e.get(k) or "").strip()]
+            need = ("date", "claim") if e.get("kb") else ("source", "date", "claim")   # 引知识库时出处就是那条知识
+            missing = [k for k in need if not str(e.get(k) or "").strip()]
             if missing:
                 errs.append(p + f"evidence 缺少 {','.join(missing)}:{e}")
     return errs
@@ -127,6 +130,36 @@ def validate_templates(doc: Dict, known: Known) -> List[str]:
         seen.add(t.get("id"))
         errs += _check_one(t, known)
     return errs
+
+
+KN_ID = re.compile(r"^KN-\d{4}$")
+
+
+def check_kb_refs(templates: List[Dict], entries: List[Dict]) -> Tuple[List[str], List[str]]:
+    """evidence 里的知识库引用(kb: KN-0001 或列表)。返回 (错误, 警告)。
+    不存在 / 已推翻 → 错误:依据已知是错的,不能进仓库(推翻条目的那个 PR 要一并改模板)。
+    可能过期 → 警告:补丁后 mark-stale 会自动批量标记,报错会在开服/补丁时卡住所有 PR 和过滤器发布;
+    复核由摘要「知识库有 N 条可能过期」驱动。"""
+    by_id = {e.get("id"): e for e in entries if isinstance(e, dict)}
+    errs, warns = [], []
+    for t in templates:
+        p = f"[{t.get('id', '?')}] "
+        for ev in t.get("evidence") or []:
+            if not isinstance(ev, dict) or ev.get("kb") in (None, ""):
+                continue
+            ids = ev["kb"] if isinstance(ev["kb"], list) else [ev["kb"]]
+            for k in ids:
+                k = str(k)
+                e = by_id.get(k)
+                if not KN_ID.match(k):
+                    errs.append(p + f"知识库编号要写成 KN-0001 形式:{k}")
+                elif e is None:
+                    errs.append(p + f"引用的知识 {k} 不存在(docs/kb/)")
+                elif e.get("status") == "已推翻":
+                    errs.append(p + f"引用的知识 {k} 已推翻(由 {e.get('replaced_by')} 取代),改引新条目或重写依据")
+                elif e.get("status") == "可能过期":
+                    warns.append(p + f"引用的知识 {k} 可能过期,复核前不要据此新增或放宽模板")
+    return errs, warns
 
 
 def gate(t: Dict, history: List[Dict]) -> Tuple[str, str]:
@@ -150,12 +183,23 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--templates", nargs="+", default=["strategy/templates.yaml", "strategy/bases.yaml"])
     ap.add_argument("--ref", default="data/ref")
+    ap.add_argument("--kb", default="docs/kb")
     a = ap.parse_args(argv)
     templates = []
     for f in a.templates:
         if Path(f).exists():
             templates += (yaml.safe_load(Path(f).read_text(encoding="utf-8")) or {}).get("templates") or []
     errs = validate_templates({"templates": templates}, load_known(Path(a.ref)))   # 合并校验,id 跨文件也不能重复
+    from poe2radar.kb import KbError, load_entries
+    try:
+        entries = load_entries(Path(a.kb))
+    except KbError as ex:
+        entries = []
+        errs.append(f"知识库读取失败:{ex}")
+    kb_errs, kb_warns = check_kb_refs(templates, entries)
+    errs += kb_errs
+    for w in kb_warns:
+        print("  警告:" + w, file=sys.stderr)
     if errs:
         print("模板校验失败:", file=sys.stderr)
         for e in errs:

@@ -2,6 +2,8 @@
 # - 每个模板必须带 evidence(出处、日期、结论),没有出处的模板校验不通过(先验闸)。
 # - status 只写 trial 或 retired;active 由程序按抽样结果判定(市场闸),不能手写。
 # - 阶梯一维:每次只把一个维度抬到某一级。
+# - 全体模板的两条通用规则来自知识库:exclude_corrupted 默认 true 依据 KN-0013(腐化装不能再用通货修改);
+#   不用总防御值作条件依据 KN-0012(打孔/符文/品质会撑高防御)。新模板引用知识写 evidence 的 kb 字段(见 docs/kb/README.md)。
 version: 1
 templates:
   - id: boots-ms-res

@@ -8,6 +8,7 @@
   python -m poe2radar.ask diff [日期前缀]
   python -m poe2radar.ask appraise --text-file item.txt
   python -m poe2radar.ask digest
+  python -m poe2radar.ask kb_find templates --q 移速
 """
 import argparse
 import difflib
@@ -164,6 +165,14 @@ class Book:
         res = appraise_text(text, ctx)
         return self._out(" ".join(format_tip(res, ctx["zh"], values=(ctx["latest"] or {}).get("unit_div"))), result=res)
 
+    # f 决策前查知识库(与 python -m poe2radar.kb find 相同)
+    def kb_find(self, applies: str, q: Optional[str] = None, ref: Optional[str] = None) -> Dict:
+        from poe2radar.kb import find, load_entries
+        valid, stale = find(load_entries(self.repo / "docs/kb"), applies, q, ref)
+        clean = lambda es: [{k: v for k, v in e.items() if k != "_file"} for e in es]   # noqa: E731
+        s = f"用途 {applies}:有效 {len(valid)} 条" + (f",可能过期 {len(stale)} 条(不能单独作依据,先复核)" if stale else "")
+        return self._out(s + ";依据里写 KN 编号", valid=clean(valid), stale=clean(stale))
+
     def digest(self) -> Dict:
         files = sorted((self.repo / "reports/digest").glob("*.md"))
         if not files:
@@ -186,6 +195,10 @@ TOOLS: List[Dict] = [
     {"name": "appraise", "method": "appraise", "description": "单件查价:游戏里 Ctrl+C 复制的物品文字(只给 active 模板结论)",
      "params": [("text", "string", True, "物品文字")]},
     {"name": "digest", "method": "digest", "description": "读最新一份每日摘要", "params": []},
+    {"name": "kb_find", "method": "kb_find",
+     "description": "决策前查知识库:改模板/装备门槛/过滤器规则或给定价建议前,按用途列出有效知识与可能过期知识(KN 编号)",
+     "params": [("applies", "string", True, "用途:templates / gear_targets / rules / pricing / qa"),
+                ("q", "string", False, "关键词(匹配结论/理由/问题)"), ("ref", "string", False, "物品或词缀名(匹配 refs)")]},
 ]
 
 

@@ -70,7 +70,7 @@ def test_call_and_cli(repo, capsys, monkeypatch):
 
 def test_tools_registry_matches_methods():
     names = [t["name"] for t in ask.TOOLS]
-    assert names == ["lookup", "tier", "base_mods", "which_bases", "diff", "appraise", "digest"]
+    assert names == ["lookup", "tier", "base_mods", "which_bases", "diff", "appraise", "digest", "kb_find"]
     for t in ask.TOOLS:
         assert callable(getattr(ask.Book, t["method"]))
 
@@ -85,3 +85,24 @@ def test_tier_negative_range(tmp_path):
     save_db(db, {"repoe": "0.5.5.10"}, tmp_path / "data/ref/book")
     c = ask.Book(tmp_path).tier("Bleeding Duration", 58, "Rusted Cuirass")["candidates"][0]
     assert c["tier"] == 1 and c["range"] == [-60, -56]
+
+
+def test_kb_find(repo):
+    import yaml
+    (repo / "docs/kb").mkdir(parents=True)
+    base = {"why": "w", "confidence": "传说", "evidence": [{"type": "user", "ref": "x"}], "game_version": "1.0.0",
+            "checked": "2026-12-12"}
+    (repo / "docs/kb/e.yaml").write_text(yaml.safe_dump({"entries": [
+        dict(base, id="KN-0001", claim="鞋子要移速", status="有效", applies_to=["templates"]),
+        dict(base, id="KN-0002", claim="旧结论", status="可能过期", applies_to=["templates"]),
+        dict(base, id="KN-0003", claim="问答", status="有效", applies_to=["qa"])]}, allow_unicode=True),
+        encoding="utf-8")
+    b = ask.Book(repo)
+    r = ask.call(b, "kb_find", {"applies": "templates"})
+    assert [e["id"] for e in r["valid"]] == ["KN-0001"] and [e["id"] for e in r["stale"]] == ["KN-0002"]
+    assert "_file" not in r["valid"][0] and "有效 1 条" in r["summary"] and "可能过期 1 条" in r["summary"]
+    assert ask.call(b, "kb_find", {"applies": "templates", "q": "移速"})["stale"] == []
+    with pytest.raises(Exception):
+        ask.call(b, "kb_find", {"applies": "瞎写"})
+    with pytest.raises(ValueError):
+        ask.call(b, "kb_find", {})

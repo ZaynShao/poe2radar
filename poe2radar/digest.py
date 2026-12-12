@@ -43,6 +43,23 @@ def _num(x, nd=3):
     return "-" if x is None else f"{x:.{nd}g}"
 
 
+def last_round_section(lr: Optional[Dict]) -> List[str]:
+    """最近一轮抽样的结果:失败/中途停止要一眼看出来、写明为什么(价格表沿用此前成功的数据)。"""
+    if not lr:
+        return []
+    out = ["## 本轮抽样", ""]
+    if lr.get("stopped"):
+        out.append(f"⚠️ 最近一轮({lr.get('ts')} UTC)抽样失败或中途停止,完成 {lr.get('results', 0)} 步。"
+                   f"原因:{lr['stopped']}。下面的价格沿用此前成功的抽样。")
+    else:
+        out.append(f"最近一轮({lr.get('ts')} UTC)完成 {lr.get('results', 0)} 步,无中断。")
+    errs = lr.get("errors") or []
+    if errs:
+        out.append(f"查询出错跳过 {len(errs)} 个模板:" + ";".join(f"{e['template']}({e['step']}):{e['error'][:80]}"
+                                                       for e in errs[:10]))
+    return out + [""]
+
+
 def render_digest(date: str, latest: Dict, anchor: Dict, listings: Optional[Dict], stats: Dict[str, str],
                   x6: Optional[Dict] = None) -> str:
     league = latest.get("league", "?")
@@ -60,6 +77,7 @@ def render_digest(date: str, latest: Dict, anchor: Dict, listings: Optional[Dict
     elif "chaos" not in values:
         out += ["缺 C 汇率:本轮价格只用 D / E。", ""]
 
+    out += last_round_section(latest.get("last_round"))
     out += ["## 值得卖", "", "只列已通过市场闸(连续 2 轮可信度 A/B)的模板。", "",
             "| 模板 | 档位 | 结论 | 建议标价 | 可信度 | 一口价在售(去重) | 依据 |", "|---|---|---|---|---|---|---|"]
     n_active = 0
@@ -206,6 +224,13 @@ def main(argv=None) -> int:
     if not tl.exists():   # 新赛季刚出现(补丁/开服中),还没有抽样:照样写摘要,只带提醒
         md = (f"# poe2radar 每日摘要 · {a.date} · {league}\n\n> 新赛季 {league} 还没有抽样数据"
               "(补丁或开服中);定价、挂单与 X6 等有数据后自动恢复。\n")
+        if tl.parent.exists():
+            from poe2radar.sample import _history
+            hist = _history(tl.parent)
+            if hist:
+                r = hist[-1]
+                md += "\n" + "\n".join(last_round_section({"ts": r["ts"], "results": len(r.get("results") or []),
+                                                             "stopped": r.get("stopped"), "errors": r.get("errors")}))
         md += (neversink_section(Path("reports/neversink.md")) + book_watch_section(Path("reports/book-watch.md"))
                + kb_section(Path("docs/kb")))
         out = Path(a.out) / f"{a.date}.md"

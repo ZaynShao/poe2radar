@@ -208,3 +208,30 @@ def test_min_interval_spaces_requests(tmp_path):
     clock[0] += 1.0
     c.search("Standard", {"query": {}})
     assert slept == [pytest.approx(3.0)]
+
+
+def test_network_failure_raises_network_error_not_raw_urlerror():
+    import ssl
+    import urllib.error
+
+    from poe2radar.trade import NetworkError, _open_with
+
+    class BrokenOpener:
+        def __init__(self, exc):
+            self.exc = exc
+
+        def open(self, req, timeout=None):
+            raise self.exc
+
+    for exc in (urllib.error.URLError(ssl.SSLEOFError(8, "EOF occurred in violation of protocol")),
+                TimeoutError("timed out"), ConnectionResetError("reset")):
+        with pytest.raises(NetworkError) as ei:
+            _open_with(BrokenOpener(exc), "GET", "https://www.pathofexile.com/x", {}, None)
+        assert type(exc).__name__ in str(ei.value)
+
+
+def test_200_with_non_json_body_raises_trade_error(tmp_path):
+    from poe2radar.trade import TradeError
+    c = make_anon(tmp_path, FakeTransport(200, body=b"<html>maintenance</html>"))
+    with pytest.raises(TradeError, match="不是 JSON"):
+        c.search("Standard", {"query": {}})

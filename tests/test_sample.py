@@ -146,3 +146,55 @@ def test_base_query_has_no_stats_and_daily_cadence(tmp_path):
     c2 = FakeClient(n=16)
     run("Standard", [base], c2, RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T08:00:00Z")
     assert c2.calls == []                                   # 6 小时后不重复抽
+
+
+class FetchBreaks(FakeClient):
+    def __init__(self, exc, **kw):
+        super().__init__(**kw)
+        self.exc = exc
+
+    def fetch(self, ids, query_id):
+        self.calls.append(("fetch", len(ids)))
+        raise self.exc
+
+
+def test_network_error_stops_round_but_round_is_recorded(tmp_path):
+    from poe2radar.trade import NetworkError
+    c = FetchBreaks(NetworkError("URLError: EOF occurred in violation of protocol"))
+    s = run("Standard", [T, dict(T, id="ring-x")], c, RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-12T08:05:00Z")
+    assert s["stopped"].startswith("NetworkError") and s["results"] == 0
+    assert [x[0] for x in c.calls] == ["search", "fetch"]          # 停下,不重试、不接着抽下一个模板
+    day = json.loads((tmp_path / "standard" / "2026-12-12.json").read_text())
+    assert day["rounds"][0]["stopped"].startswith("NetworkError")
+    latest = json.loads((tmp_path / "standard" / "latest.json").read_text())
+    assert latest["last_round"] == {"ts": "2026-12-12T08:05:00Z", "results": 0,
+                                    "stopped": s["stopped"], "errors": []}
+
+
+def test_unexpected_exception_still_records_round(tmp_path):
+    s = run("Standard", [T], FetchBreaks(KeyError("listing")), RATES, div_ex=200, out_dir=tmp_path,
+            ts="2026-12-12T08:05:00Z")
+    assert s["stopped"].startswith("KeyError")
+    day = json.loads((tmp_path / "standard" / "2026-12-12.json").read_text())
+    assert len(day["rounds"]) == 1 and day["rounds"][0]["stopped"].startswith("KeyError")
+
+
+def test_main_records_round_when_preparation_fails(tmp_path, monkeypatch):
+    import poe2radar.anchor as anchor
+    from poe2radar.sample import main
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / "data" / "ref").mkdir(parents=True)
+    (tmp_path / "data" / "ref" / "leagues.json").write_text(json.dumps({"result": [{"id": "Standard"}]}))
+    run("Standard", [T], FakeClient(n=16), RATES, div_ex=200, out_dir=tmp_path / "data" / "templates",
+        ts="2026-12-12T02:05:00Z")
+
+    def boom(league):
+        raise RuntimeError("cx 和 poe.ninja 都没有 Div:Ex")
+    monkeypatch.setattr(anchor, "anchor_for", boom)
+    assert main(["--templates", "none.yaml"]) == 2
+    d = tmp_path / "data" / "templates" / "standard"
+    rounds = json.loads((d / "2026-12-12.json").read_text())["rounds"]
+    assert len(rounds) == 2 and "RuntimeError" in rounds[-1]["stopped"] and rounds[-1]["results"] == []
+    latest = json.loads((d / "latest.json").read_text())
+    assert latest["updated"] == "2026-12-12T02:05:00Z"            # 价格数据没变,只记下失败的这一轮
+    assert "RuntimeError" in latest["last_round"]["stopped"] and latest["last_round"]["ts"] > latest["updated"]

@@ -1,7 +1,9 @@
 """模板抽样:模板的每一步 → trade2 一口价搜索(匿名)→ 汇总定价 → 写 data/templates/<联赛>/。
 
 每一步 1 次 search + 最多 2 次 fetch(前 20 条);限速由 TradeClient 按一半余量自动等待,
-受限(RateLimitHit)或被拒(SessionInvalid/TradeError)立即停止本轮,已得结果照常落盘。
+受限(RateLimitHit)、被拒(SessionInvalid)、网络出错(NetworkError)或任何意外异常都立即停止本轮
+(不重试);单个查询出错(TradeError)跳过该模板。无论哪种,这一轮都照常落盘并在 latest.last_round 写明原因;
+抽样前的准备(选联赛之后的定价锚、汇率等)失败也记一轮失败。
 输出:
   data/templates/<联赛 slug>/<日期>.json   当天每一轮的全部结果(rounds 列表,追加)
   data/templates/<联赛 slug>/latest.json  每个模板每一步的最新汇总 + 值不值得 + 市场闸状态
@@ -20,7 +22,7 @@ from poe2radar.cxarchive import is_trade_league, slug
 from poe2radar.units import unit_values
 from poe2radar.pricing import evidence_url, listing_to_row, summarize, verdict
 from poe2radar.templates import expand_steps, gate
-from poe2radar.trade import RateLimitHit, SessionInvalid, TradeClient, TradeError, direct_transport
+from poe2radar.trade import NetworkError, RateLimitHit, SessionInvalid, TradeClient, TradeError, direct_transport
 
 FETCH_TOP = 20
 MIN_LIST_DIV = 0.05      # 低于这个价不值得挂单(用户可改)
@@ -65,9 +67,10 @@ def _history(league_dir: Path) -> List[Dict]:
 
 
 def _write_latest(league_dir: Path, league: str, templates: List[Dict], div_ex: float, ts: str,
-                  values: Optional[Dict[str, float]] = None) -> Dict:
+                  values: Optional[Dict[str, float]] = None, last_round: Optional[Dict] = None) -> Dict:
     rounds = _history(league_dir)
-    out = {"league": league, "updated": ts, "div_ex": div_ex, "min_list_div": MIN_LIST_DIV, "templates": {}}
+    out = {"league": league, "updated": ts, "div_ex": div_ex, "min_list_div": MIN_LIST_DIV, "templates": {},
+           "last_round": last_round}
     out["unit_div"] = values or unit_values(div_ex)
     for t in templates:
         base_hist = [r for rd in rounds for r in rd["results"] if r["template"] == t["id"] and r["step"] == "base"]
@@ -122,11 +125,14 @@ def run(league: str, templates: List[Dict], client, rates: Dict[str, float], div
         for step in expand_steps(t):
             try:
                 results.append(sample_step(client, league, t, step, rates, div_ex, ts, values))
-            except (RateLimitHit, SessionInvalid) as e:
+            except (RateLimitHit, SessionInvalid, NetworkError) as e:
                 stopped = f"{type(e).__name__}: {e}"
                 break
             except TradeError as e:          # 查询本身有问题(如开服后 stat id 变了):跳过这个模板,继续下一个
                 errors.append({"template": t["id"], "step": step["key"], "error": str(e)[:300]})
+                break
+            except Exception as e:           # 意外异常(程序 bug 等):停下本轮,但照常落盘,不能无声退出
+                stopped = f"{type(e).__name__}: {str(e)[:300]}(模板 {t['id']} 步骤 {step['key']})"
                 break
         if stopped:
             break
@@ -137,8 +143,26 @@ def run(league: str, templates: List[Dict], client, rates: Dict[str, float], div
     day["rounds"].append({"ts": ts, "div_ex": div_ex, "unit_div": values or unit_values(div_ex), "stopped": stopped,
                           "errors": errors, "results": results})
     day_file.write_text(json.dumps(day, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
-    _write_latest(league_dir, league, templates, div_ex, ts, values)
+    _write_latest(league_dir, league, templates, div_ex, ts, values,
+                  last_round={"ts": ts, "results": len(results), "stopped": stopped, "errors": errors})
     return {"results": len(results), "stopped": stopped, "errors": errors, "day_file": str(day_file)}
+
+
+def record_failed_round(league: str, out_dir: Path, reason: str, ts: Optional[str] = None) -> Path:
+    """抽样前的准备就失败了(没有定价锚等):记一轮空的失败轮次;latest.json 只更新 last_round,价格数据不动。"""
+    ts = ts or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    league_dir = Path(out_dir) / slug(league)
+    league_dir.mkdir(parents=True, exist_ok=True)
+    day_file = league_dir / f"{ts[:10]}.json"
+    day = json.loads(day_file.read_text(encoding="utf-8")) if day_file.exists() else {"league": league, "rounds": []}
+    day["rounds"].append({"ts": ts, "div_ex": None, "unit_div": None, "stopped": reason, "errors": [], "results": []})
+    day_file.write_text(json.dumps(day, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    lf = league_dir / "latest.json"
+    if lf.exists():
+        latest = json.loads(lf.read_text(encoding="utf-8"))
+        latest["last_round"] = {"ts": ts, "results": 0, "stopped": reason, "errors": []}
+        lf.write_text(json.dumps(latest, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    return day_file
 
 
 def pick_trade_league(leagues_doc: Dict) -> str:
@@ -180,18 +204,25 @@ def main(argv=None) -> int:
     if a.only:
         wanted = set(a.only.split(","))
         templates = [t for t in templates if t["id"] in wanted]
-    anc = anchor_for(league)
-    ninja_file = Path("data/prices") / slug(league) / "latest.json"
-    snapshot = json.loads(ninja_file.read_text(encoding="utf-8")) if ninja_file.exists() else None
-    rates = rates_from_ninja(snapshot, anc["div_ex"])
-    values = unit_values(anc["div_ex"], anc.get("ex_per_chaos"))
-    Path(a.lock).parent.mkdir(parents=True, exist_ok=True)
-    client = TradeClient(None, Path(a.lock), transport=direct_transport, rate_state_file="state/rate_state.json", min_interval=10.0)
+    try:
+        anc = anchor_for(league)
+        ninja_file = Path("data/prices") / slug(league) / "latest.json"
+        snapshot = json.loads(ninja_file.read_text(encoding="utf-8")) if ninja_file.exists() else None
+        rates = rates_from_ninja(snapshot, anc["div_ex"])
+        values = unit_values(anc["div_ex"], anc.get("ex_per_chaos"))
+        Path(a.lock).parent.mkdir(parents=True, exist_ok=True)
+        client = TradeClient(None, Path(a.lock), transport=direct_transport, rate_state_file="state/rate_state.json",
+                             min_interval=10.0)
+    except Exception as e:
+        reason = f"准备阶段失败 {type(e).__name__}: {str(e)[:300]}"
+        f = record_failed_round(league, Path(a.out), reason)
+        print(f"{league}:本轮抽样失败,0 步;{reason} → 已记入 {f}")
+        return 2
     t0 = time.time()
     s = run(league, templates, client, rates, anc["div_ex"], Path(a.out), values=values)
     print(f"{league}:{s['results']} 步完成,用时 {time.time() - t0:.0f} 秒;1 Div = {anc['div_ex']:.0f} Ex"
           + (f";1 C = {anc['ex_per_chaos']:.2f} Ex" if anc.get('ex_per_chaos') else ";缺 C 汇率") +
-          f"({anc['source']});{'中途停止:' + s['stopped'] if s['stopped'] else '无限速'};"
+          f"({anc['source']});{'中途停止:' + s['stopped'] if s['stopped'] else '无中断'};"
           f"查询出错跳过 {len(s['errors'])} 个模板 → {s['day_file']}")
     for e in s["errors"]:
         print(f"  跳过 {e['template']}({e['step']}):{e['error']}")

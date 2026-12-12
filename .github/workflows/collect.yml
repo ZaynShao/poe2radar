@@ -43,7 +43,7 @@ jobs:
           fi
       - name: 按新价格重新生成过滤器价位档与图例
         env:
-          NEVERSINK_REF: "0.10.4a"
+          NEVERSINK_REF: "1.0.0a"
         run: |
           pip install -q -r requirements.txt
           bash scripts/fetch_neversink.sh "$NEVERSINK_REF"

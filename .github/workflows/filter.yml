@@ -20,7 +20,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  NEVERSINK_REF: "0.10.4a"
+  NEVERSINK_REF: "1.0.0a"
 
 jobs:
   build:

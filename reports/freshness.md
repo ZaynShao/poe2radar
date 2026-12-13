@@ -1,11 +1,11 @@
 # 数据新鲜度
 
-- 检查时间:2026-12-13T06:25Z(在 GitHub Actions 上跑;登记表 data/ref/sources.yaml,程序 poe2radar/freshness.py)
+- 检查时间:2026-12-13T06:28Z(在 GitHub Actions 上跑;登记表 data/ref/sources.yaml,程序 poe2radar/freshness.py)
 - 结果:落后 1 个、无法判断 1 个、等上游 5 个、最新 6 个
 
 ## 要处理
 
-- **游戏版本(含热修号)**(落后):我们 1.0.0 Hotfix 6,上游 3.27.0。各上游:poepatchnotes.com 1.0.0 Hotfix 5;poe2k.com 3.27.0。
+- **游戏版本(含热修号)**(落后):我们 1.0.0 Hotfix 6,上游 1.0.0 Hotfix 7。各上游:poepatchnotes.com 1.0.0 Hotfix 5;poe2k.com 1.0.0 Hotfix 7。
   - 怎么办:读官方补丁说明,改 data/ref/game_version.json:version 写三段(热修不升三段号),patch 写完整热修号 (如“1.0.0 Hotfix 5”);补丁改到数值的,把相关 KN 标“可能过期”。三段号变了,摘要的知识库版本落后提醒会自动列出要复核的条目。
 - **交易网站元数据(items/stats/filters/leagues/static)**(无法判断):我们 -,上游 ≤30 小时。原因:Mac 记录 data/ref/mac_facts.json 的 refdata_ok_at 还没有记录(Mac 下一轮跑完会写;一直没有说明 Mac 没在跑)。
   - 怎么办:Mac 每轮(约 10:05/16:05/22:05)自动跑 python -m poe2radar.refdata;超时说明 Mac 没跑或刷新失败,看 Mac 上 state/logs/daily-*.log。

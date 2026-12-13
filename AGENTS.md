@@ -72,6 +72,7 @@
 - 写进目标清单(strategy/gear_targets.yaml)的每条目标,evidence 里引用知识库编号。
 - 摘要出现「知识库有 N 条可能过期」或「游戏版本与当前游戏版本不同」时逐条复核:能用说明书数据或官方补丁说明核实的改 `game_version`/`checked`,核实不了的标“可能过期”并在 why 写“待核:……”。
 - 开服满 3 天后(PU-C7),对照摘要「通货走势」复核 KN-0022、KN-0023:对上了升为“数据”并写样本小时数,对不上改写或标“已推翻”。
+- **参考 build 与移植(RB 规格 docs/specs/2026-12-12-BD参考与移植-design.md)**:按用户方向列公开攻略候选(标题、作者、链接、日期、版本)给用户挑;用户点名后调度本机 Claude 逐个打开攻略普通页面取 PoB 码(取不到请用户复制),`python -m poe2radar.refbuild add ...` 存档;然后 `python -m poe2radar.simulate transplant --ref <编号>`,读 `data/research/transplant/<日期>_<编号>.md`。不要抓 poe.ninja BD / 角色数据,不要访问 pobb.in 的 /raw /json /xml /api。程序因“build 不是当前赛季”或“引擎数据不是当前版本”拒跑时,照实告诉用户,不要绕过。知识库条目依据写 `{type: sim}`(逐项移植存档)+ `{type: ref}`,用途写 `gear_targets`。
 
 ## 过滤器怎么进游戏(你来发布,用户 2026-12-11 决定)
 游戏用的是用户账号下的官网在线过滤器,共 7 个:`poe2radar`(= 第 2 档 SEMI-STRICT)和 `poe2radar-1-regular`、`poe2radar-2-semi-strict`、`poe2radar-3-strict`、`poe2radar-4-very-strict`、`poe2radar-5-uber-strict`、`poe2radar-6-uber-plus-strict`(NeverSink 1–6 档,越往后藏得越多,用户随进度在游戏里切换)。对应文件在 `filters/` 下同名。用户已决定(D10,12-11 放宽):由你在**用户已登录官网的浏览器**里更新这 7 个;首次新建由 Claude 完成。

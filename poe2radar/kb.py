@@ -92,6 +92,10 @@ def check(entries: List[Dict], repo: Path) -> List[str]:
             errs.append(f"{w}: evidence 不能为空")
         if any(not isinstance(x, dict) for x in ev):
             errs.append(f"{w}: evidence 每项必须是映射(type/ref)")
+        for x in ev:
+            if isinstance(x, dict) and x.get("type") == "ref" and \
+                    not (Path(repo) / "data/research/refs" / f"{x.get('ref')}.json").exists():
+                errs.append(f"{w}: 参考 build {x.get('ref')} 不存在(先 refbuild add)")
         types = [x.get("type") for x in ev if isinstance(x, dict)]
         if c != "传说" and types and all(t == "user" for t in types):
             errs.append(f"{w}: 只有用户说法的依据只能标“传说”")

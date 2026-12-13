@@ -285,3 +285,12 @@ def test_find_cli(tmp_path, monkeypatch, capsys):
     assert out.index("KN-0001") < out.index("KN-0002")
     assert kb.main(["find", "--applies", "rules"]) == 0 and "没有" in capsys.readouterr().out
     assert kb.main(["find", "--applies", "瞎写"]) == 1
+
+
+def test_ref_evidence_must_exist(tmp_path):
+    e = E(evidence=[{"type": "ref", "ref": "2026-12-14-001"}, {"type": "doc", "ref": "docs/x.md"}])
+    assert any("参考 build 2026-12-14-001 不存在" in x for x in kb.check([e], tmp_path))
+    d = tmp_path / "data/research/refs"
+    d.mkdir(parents=True)
+    (d / "2026-12-14-001.json").write_text("{}", encoding="utf-8")
+    assert kb.check([e], tmp_path) == []

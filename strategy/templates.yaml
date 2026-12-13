@@ -244,3 +244,160 @@ templates:
         date: 2026-12-10
         claim: "调研列出 ES、Spirit、双抗的组合，但来源偏弱；只借组合，不用其价格或利润。"
     note: "ES 与 Spirit 下限为试验值；抗性数量按 trade2 pseudo 统计，不保证两条天然抗性后缀。"
+
+  # ---- 2026-12-13:双匕刺客要买的匕首(买方参考价;依据见 docs/kb/暗影职业.yaml)----
+  # 抽样查询筛不了面板 DPS 和需求等级,所以按底子分开抽:底子决定几级能用。
+  # “附加物理伤害 ≥8.5”是 T7 的下限(6–9 到 11–16;我的理解是交易站按两个数的平均值比较,没核实)。
+  - id: dagger-skinning-knife-flat-phys
+    status: trial
+    category: weapon.dagger
+    rarity: rare
+    exclude_corrupted: true
+    base_type: Skinning Knife
+    require:
+      - {stat: explicit.stat_1940865751, min: 8.5}
+    ladder: {}
+    evidence:
+      - kb: [KN-0094, KN-0067]
+        date: 2026-12-13
+        claim: "双匕刺客第 1–2 章的匕首看附加物理伤害,16 级换 Skinning Knife;16 级是第一个花通货换武器的点。"
+    note: "买方参考价:用户的刺客 16 级要两把。T7 是 16 级物品能出的最高档,档位是我定的,知识库没给数。"
+
+  - id: dagger-engraved-knife-phys
+    status: trial
+    category: weapon.dagger
+    rarity: rare
+    exclude_corrupted: true
+    base_type: Engraved Knife
+    require:
+      - {stat: explicit.stat_1509134228, min: 50}
+      - {stat: explicit.stat_1940865751, min: 8.5}
+    ladder: {}
+    evidence:
+      - kb: [KN-0094, KN-0067]
+        date: 2026-12-13
+        claim: "第 3–4 章换 Engraved Knife(27 级),每把物理伤害提高 ≥50% 加附加物理伤害;28 级是花通货换武器的点。"
+      - kb: KN-0093
+        date: 2026-12-13
+        claim: "三位作者的匕首上附加物理伤害最低是 T7,所以附加物理按 T7 下限抽。"
+    note: "买方参考价,28 级前后用。"
+
+  - id: dagger-obsidian-dagger-phys
+    status: trial
+    category: weapon.dagger
+    rarity: rare
+    exclude_corrupted: true
+    base_type: Obsidian Dagger
+    require:
+      - {stat: explicit.stat_1509134228, min: 50}
+      - {stat: explicit.stat_1940865751, min: 8.5}
+    ladder: {}
+    evidence:
+      - kb: [KN-0094, KN-0067, KN-0082]
+        date: 2026-12-13
+        claim: "第 3–4 章换 Obsidian Dagger(33 级),门槛同 Engraved Knife;33 级是花通货换武器的点,第四章换到一把合格匕首后节奏恢复。"
+    note: "买方参考价,33 级前后用。"
+
+  - id: dagger-phantom-kris-phys
+    status: trial
+    category: weapon.dagger
+    rarity: rare
+    exclude_corrupted: true
+    base_type: Phantom Kris
+    require:
+      - {stat: explicit.stat_1509134228, min: 50}
+      - {stat: explicit.stat_1940865751, min: 8.5}
+    ladder:
+      explicit.stat_1509134228: [75]
+    evidence:
+      - kb: [KN-0094, KN-0093]
+        date: 2026-12-13
+        claim: "Phantom Kris(49 级)在第 3–4 章按物理伤害提高 ≥50% 找,进图前按 ≥75% 找;SiahZ 65–69 级时两把都是 Phantom Kris。"
+    note: "买方参考价。这个底子是 1.0 新增的,说明书里没有,所以只在这里抽价,写不进装备门槛。阶梯 75% 是进图前的门槛。"
+
+  - id: dagger-parrying-dagger-phys
+    status: trial
+    category: weapon.dagger
+    rarity: rare
+    exclude_corrupted: true
+    base_type: Parrying Dagger
+    require:
+      - {stat: explicit.stat_1509134228, min: 75}
+      - {stat: explicit.stat_1940865751, min: 8.5}
+    ladder: {}
+    evidence:
+      - kb: [KN-0094, KN-0093]
+        date: 2026-12-13
+        claim: "进图前(约 54–65 级)换 Parrying Dagger,每把物理伤害提高 ≥75% 加附加物理伤害,或面板 DPS ≥160;GuyThatDies 的主手就是这个底子。"
+    note: "买方参考价,进图前要两把。查询筛不了面板 DPS,只按词条抽。"
+
+  - id: dagger-charged-dirk-phys
+    status: trial
+    category: weapon.dagger
+    rarity: rare
+    exclude_corrupted: true
+    base_type: Charged Dirk
+    require:
+      - {stat: explicit.stat_1509134228, min: 75}
+      - {stat: explicit.stat_1940865751, min: 8.5}
+    ladder: {}
+    evidence:
+      - kb: [KN-0094, KN-0093, KN-0097]
+        date: 2026-12-13
+        claim: "进图前的另一个底子 Charged Dirk(58 级,要敏 66 / 智 47),门槛同 Parrying Dagger;GuyThatDies 的副手是这个底子。"
+    note: "买方参考价。1.0 新底子,说明书里没有,只在这里抽价。"
+
+  - id: dagger-shade-limit-phys
+    status: trial
+    category: weapon.dagger
+    rarity: rare
+    exclude_corrupted: true
+    require:
+      - {stat: explicit.stat_4085211790, min: 1}
+      - {stat: explicit.stat_1509134228, min: 50}
+    ladder:
+      explicit.stat_1509134228: [75]
+    evidence:
+      - kb: [KN-0109, KN-0116]
+        date: 2026-12-13
+        claim: "匕首后缀 of Nightfall(55 级)+1 Shade 上限;暗影突袭路线两把都带时持续输出约 +35%(推算),毒路线用不上。"
+    note: "只跟路线有关:给约 30 点天赋选路提供价格依据(Shade 路线的匕首贵多少)。不限底子,后缀要 55 级物品才出。挂牌少的话样本数会很低。"
+
+  # ---- 2026-12-13:卖给陷阱潜伏者的开荒装(卖方;依据见 docs/kb/暗影陷阱.yaml)----
+  - id: trap-campaign-phys-trap-level
+    status: trial
+    category: weapon.trap
+    rarity: rare
+    exclude_corrupted: true
+    require:
+      - {stat: explicit.stat_1509134228, min: 40}
+      - {stat: explicit.stat_1940865751, min: 1}
+      - {stat: explicit.stat_239953100, min: 1}
+    ladder: {}
+    evidence:
+      - kb: [KN-0027, KN-0026]
+        date: 2026-12-13
+        claim: "Fubgun 攻略给开荒陷阱武器配的市集搜索条件:物理伤害提高 ≥40%、带附加物理伤害、所有陷阱技能等级 ≥1;这三条也是陷阱武器的词缀优先级前三。"
+      - kb: KN-0061
+        date: 2026-12-13
+        claim: "开服约 15 小时潜伏者占 8.7%(升华第 2),其中 92% 带稀有陷阱武器,买的人多。"
+    note: "卖方模板:照抄攻略读者会点的那条搜索,不限底子。开荒过渡装,需求随大家打完战役会掉,抽几轮没量就退役。"
+
+  - id: gloves-campaign-attack-phys-speed
+    status: trial
+    category: armour.gloves
+    rarity: rare
+    exclude_corrupted: true
+    require:
+      - {stat: explicit.stat_3299347043, min: 10}
+      - {stat: explicit.stat_3032590688, min: 1}
+      - {stat: explicit.stat_681332047, min: 5}
+    ladder: {}
+    evidence:
+      - kb: [KN-0033, KN-0028]
+        date: 2026-12-13
+        claim: "Fubgun 攻略给开荒手套配的搜索门槛:生命 ≥10、带攻击附加物理伤害、攻击速度 ≥5%;手套词缀优先级是攻击附加伤害 > 攻速 > 生命 > 抗性。"
+      - kb: KN-0061
+        date: 2026-12-13
+        claim: "潜伏者占 8.7%,开荒手套的买家多;双匕刺客的手套也找同样的词条(KN-0094),所以也能当用户自己的买方参考。"
+    note: "卖方模板。攻速用的是全局攻速编号 681332047(说明书的手套词缀池对的是它);KN-0028 的备注写的是武器本地攻速 210067635,没核实哪个对:抽到 0 个样本就先查这个编号。"

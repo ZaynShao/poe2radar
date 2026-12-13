@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-13T14:05Z",
+ "checked_at": "2026-12-13T23:12Z",
  "where": "GitHub Actions",
  "results": [
   {
@@ -49,7 +49,6 @@
    ],
    "current": "1781640702",
    "upstream": "1781640702",
-   "detail": "Forbidden Rites",
    "note": "Craft of Exile 还停在 0.5(Forbidden Rites),没有 1.0 权重;说明书权重沿用 0.5,概率类结论要打折。",
    "status": "等上游"
   },
@@ -61,9 +60,9 @@
     "docs/book(繁中名)"
    ],
    "current": "v0.16.5",
-   "upstream": "v0.16.5",
-   "note": "EE2 v0.16.5 是 1.0 开服当天(12-11)的版本,缺 1.0 新底子、大部分新宝石和幽影词缀;book_build.py 的繁中覆盖门槛临时放宽, EE2 出新版后刷新说明书并把门槛改回。",
-   "status": "等上游"
+   "upstream": "v1.0.101",
+   "action": "按 docs/book/维护.md 刷新说明书(ee2 版本号随之更新)。",
+   "status": "落后"
   },
   {
    "id": "zh-hant",
@@ -76,9 +75,9 @@
     "poe2radar.listings"
    ],
    "current": "ea5ef6ea9db8",
-   "upstream": "v0.16.5",
-   "note": "同上:EE2 还没出 1.0 后的版本,繁中商店正则暂时写不出幽影上限等 1.0 新词条。",
-   "status": "等上游"
+   "upstream": "v1.0.101",
+   "action": "python -m poe2radar.zhdata --commit <上游新标签的提交号>(顺手改 zhdata.py 的 EE2_COMMIT),再跑 pytest 和 python -m poe2radar.shopregex。",
+   "status": "落后"
   },
   {
    "id": "trade2-book",
@@ -88,7 +87,7 @@
     "docs/book"
    ],
    "current": "7b984ec1ccce",
-   "upstream": "824aea478505",
+   "upstream": "bd9b284e84ab",
    "action": "交易网站元数据变了(Mac 每轮刷新 data/ref),按 docs/book/维护.md 刷新说明书。",
    "status": "落后"
   },
@@ -102,11 +101,9 @@
     "poe2radar.filtergen",
     "poe2radar.sample"
    ],
-   "status": "无法判断",
-   "current": "-",
+   "current": "2026-12-13T14:05Z(9 小时前)",
    "upstream": "≤30 小时",
-   "error": "Mac 记录 data/ref/mac_facts.json 的 refdata_ok_at 还没有记录(Mac 下一轮跑完会写;一直没有说明 Mac 没在跑)",
-   "action": "Mac 每轮(约 10:05/16:05/22:05)自动跑 python -m poe2radar.refdata;超时说明 Mac 没跑或刷新失败,看 Mac 上 state/logs/daily-*.log。"
+   "status": "最新"
   },
   {
    "id": "prices",
@@ -116,9 +113,10 @@
     "过滤器价位档",
     "摘要 Divine 锚"
    ],
-   "current": "2026-12-13T08:05Z(6 小时前)",
+   "current": "2026-12-13T08:05Z(15 小时前)",
    "upstream": "≤9 小时",
-   "status": "最新"
+   "status": "落后",
+   "action": "collect-prices 工作流(每 3 小时;Mac 每轮也会手动触发);超时看 GitHub Actions 页面 collect-prices 有没有跑、报什么错。"
   },
   {
    "id": "neversink",

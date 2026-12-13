@@ -10,7 +10,7 @@
 - `strategy/templates.yaml`:稀有装“词条组合模板”(值钱类别清单)。**你维护这个文件**,规则见下方“模板维护规则”。
 - `data/templates/<联赛>/latest.json`:程序对每个模板的抽样结果、建议标价和市场闸状态;`data/listings/`:用户自己的公开挂单;`data/prices/`、`data/cx/`:公开价格快照。都由程序写,不要手改。
 - `reports/digest/<日期>.md`:程序每天生成的数据摘要,**你每天先读它**;`reports/brief/<日期>.md`:你写给用户的简报。
-- `reports/stash-regex.md`:按价位档的仓库搜索正则(程序生成);`data/ref/zh-Hant.json`:繁中识别对照表(来自开源查价器 EE2,固定提交,见 `poe2radar/zhdata.py`);`poe2radar/appraise.py`:单件查价核心(PC 热键工具和你的备选查价共用)。
+- `reports/stash-regex.md`:按价位档的仓库搜索正则(程序生成);`reports/shop-regex.md`:按装备门槛表每个换装点生成的开荒 NPC 商店正则(繁中、英文各一条,外加合并版;程序生成,`poe2radar/shopregex.py`);`data/ref/zh-Hant.json`:繁中识别对照表(来自开源查价器 EE2,固定提交,见 `poe2radar/zhdata.py`);`poe2radar/appraise.py`:单件查价核心(PC 热键工具和你的备选查价共用)。
 - `docs/book/`:PoE2 说明书(装备底子与词缀分档、通货道具、传奇、宝石、做装机制、补丁变更)。**回答“这是什么/这条词缀几档/这个底子能出什么”前先查它**;能运行程序时用 `python -m poe2radar.ask <工具>`(本机 MCP `poe2radar` 同样的工具)。先读 `docs/book/数据说明卡.md` 的“已知的坑”。
 
 ## 策略文件规则
@@ -62,6 +62,7 @@
 - 怎么写:每个槽位写 `bases`(说明书里存在的英文底子名)、`mods`(交易网站编号 + `min_tier` 或 `min_value`;混合词缀暂不支持)、`acquire`(`buy`/`craft`/`drop` + note + evidence)、`note`、`evidence`。**不写价格**。
 - 字段规则:顶层 `updated`(日期)+ `slots` 列表;`slot` 必须是 PoB 英文槽位名,与 `data/gear/latest.json` 的 `current` 键一致,只能是 Weapon 1、Weapon 2、Weapon 1 Swap、Weapon 2 Swap、Helmet、Body Armour、Gloves、Boots、Amulet、Ring 1、Ring 2、Belt、Flask 1、Flask 2、Charm 1、Charm 2、Charm 3;`priority` 整数,1 = 最先换;`min_tier: 2` 表示“T2 或更好”(T1 最好);`min_value` 会换算成能 roll 出该值的最低档;`mods` 至少一条。
 - 提交:`duet/gear-<日期>` 分支 + PR,描述写依据;CI(filter 工作流)会跑 `python -m poe2radar.gear` 校验,失败按报错修;通过后请用户合并。
+- 开荒商店正则跟着门槛表走:main 上 strategy/ 变更时 CI 跑 `python -m poe2radar.shopregex` 重新生成 `reports/shop-regex.md`,不用手改。用户问商店正则时给他报告里对应换装点那条;报告最后的“在游戏里核对”清单核完前,说明它未经游戏核对。
 - 每日简报里提一句装备页是否有新目标;用户说“给我看装备页”时:本机 `bash mac/open_gear.sh`;在线页面请用户找 Claude 更新(你发布不了)。
 
 ## 知识库与模拟(docs/kb/,你维护)

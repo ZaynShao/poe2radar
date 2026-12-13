@@ -2,7 +2,8 @@
 
 数据来自开源查价器 Exiled Exchange 2(Kvan7/Exiled-Exchange-2,MIT 许可)固定提交的
 renderer/public/data/cmn-Hant/{stats,items}.ndjson。只保留查价要用的部分,写进 data/ref/zh-Hant.json(进 git,
-PC 端热键工具和 Duet 直接读)。1.0 开服后 EE2 更新了数据,改 EE2_COMMIT 重新生成即可。
+PC 端热键工具和 Duet 直接读)。两个数值的写法(如“附加#至#物理傷害”)另存在 stats_multi,
+只给商店正则(poe2radar/shopregex.py)用,查价不读它。1.0 开服后 EE2 更新了数据,改 EE2_COMMIT 重新生成即可。
 
 用法:python -m poe2radar.zhdata [--commit <sha>] [--out data/ref/zh-Hant.json]
 """
@@ -34,6 +35,7 @@ CLASS_TO_CATEGORY = {
 
 def build(stats_lines: Iterable[str], items_lines: Iterable[str], commit: str) -> Dict:
     stats: Dict[str, Dict] = {}
+    multi: Dict[str, Dict] = {}
     for line in stats_lines:
         if not line.strip():
             continue
@@ -45,6 +47,13 @@ def build(stats_lines: Iterable[str], items_lines: Iterable[str], commit: str) -
             # 只收一个数值的写法(查价要的词条都是这种);固定值写法(如“無物理傷害”)不收
             zh = [[m["string"], bool(m.get("negate"))] for m in e.get("matchers") or []
                   if m.get("string", "").count("#") == 1]
+            zh2 = [[m["string"], bool(m.get("negate"))] for m in e.get("matchers") or []
+                   if m.get("string", "").count("#") == 2]
+            if keep and zh2 and not zh:
+                cur2 = multi.setdefault(e["ref"], {"zh": [], "ids": {}})
+                cur2["zh"] += [z for z in zh2 if z not in cur2["zh"]]
+                for d, v in keep.items():
+                    cur2["ids"][d] = sorted(set(cur2["ids"].get(d, [])) | set(v))
             if not (keep and zh):
                 continue
             cur = stats.setdefault(e["ref"], {"zh": [], "ids": {}})
@@ -59,7 +68,8 @@ def build(stats_lines: Iterable[str], items_lines: Iterable[str], commit: str) -
         cat = CLASS_TO_CATEGORY.get((e.get("craftable") or {}).get("category"))
         if e.get("namespace") == "ITEM" and cat and e.get("name") and e["name"] not in bases:
             bases[e["name"]] = [e["refName"], cat]
-    return {"source": f"https://github.com/{EE2_REPO} @ {commit}(MIT)", "stats": stats, "bases": bases}
+    return {"source": f"https://github.com/{EE2_REPO} @ {commit}(MIT)", "stats": stats, "stats_multi": multi,
+            "bases": bases}
 
 
 def _fetch(commit: str, name: str) -> str:

@@ -36820,5 +36820,626 @@ false
 ]
 ]
 }
+},
+"stats_multi": {
+"# to # Added Attack Fire Damage per 25 Strength": {
+"ids": {
+"explicit": [
+"explicit.stat_4186798932"
+]
+},
+"zh": [
+[
+"每25力量附加#至#攻擊火焰傷害",
+false
+]
+]
+},
+"# to # Cold Thorns damage": {
+"ids": {
+"explicit": [
+"explicit.stat_1515531208"
+]
+},
+"zh": [
+[
+"#至#點冰冷荊棘傷害",
+false
+]
+]
+},
+"# to # Fire Thorns damage": {
+"ids": {
+"explicit": [
+"explicit.stat_1993950627"
+]
+},
+"zh": [
+[
+"#至#點火焰荊棘傷害",
+false
+]
+]
+},
+"# to # Fire Thorns damage per 100 maximum Life": {
+"ids": {
+"desecrated": [
+"desecrated.stat_287294012"
+],
+"explicit": [
+"explicit.stat_287294012"
+]
+},
+"zh": [
+[
+"每100點最大生命，附加#至#點火焰荊棘傷害",
+false
+]
+]
+},
+"# to # Lightning Thorns damage": {
+"ids": {
+"rune": [
+"rune.stat_757050353"
+]
+},
+"zh": [
+[
+"#至#點閃電荊棘傷害",
+false
+]
+]
+},
+"# to # Physical Thorns damage": {
+"ids": {
+"desecrated": [
+"desecrated.stat_2881298780"
+],
+"explicit": [
+"explicit.stat_2881298780"
+],
+"fractured": [
+"fractured.stat_2881298780"
+]
+},
+"zh": [
+[
+"#至#點物理荊棘傷害",
+false
+]
+]
+},
+"# to # added Physical Thorns damage per Runic Plate": {
+"ids": {
+"explicit": [
+"explicit.stat_3926910174"
+]
+},
+"zh": [
+[
+"每層符文鎧甲附加#至#物理荊棘傷害",
+false
+]
+]
+},
+"Adds # to # Chaos Damage to Attacks": {
+"ids": {
+"explicit": [
+"explicit.stat_674553446"
+]
+},
+"zh": [
+[
+"攻擊附加#至#混沌傷害",
+false
+]
+]
+},
+"Adds # to # Chaos damage": {
+"ids": {
+"desecrated": [
+"desecrated.stat_2223678961"
+],
+"enchant": [
+"enchant.stat_2223678961"
+],
+"explicit": [
+"explicit.stat_2223678961"
+],
+"rune": [
+"rune.stat_2223678961"
+]
+},
+"zh": [
+[
+"附加#至#混沌傷害",
+false
+]
+]
+},
+"Adds # to # Cold Damage": {
+"ids": {
+"crafted": [
+"crafted.stat_1037193709"
+],
+"desecrated": [
+"desecrated.stat_1037193709"
+],
+"enchant": [
+"enchant.stat_1037193709"
+],
+"explicit": [
+"explicit.stat_1037193709"
+],
+"fractured": [
+"fractured.stat_1037193709"
+],
+"rune": [
+"rune.stat_1037193709"
+]
+},
+"zh": [
+[
+"附加#至#冰冷傷害",
+false
+]
+]
+},
+"Adds # to # Cold Damage against Chilled Enemies": {
+"ids": {
+"rune": [
+"rune.stat_3734640451"
+]
+},
+"zh": [
+[
+"對冰緩敵人附加#至#冰冷傷害",
+false
+]
+]
+},
+"Adds # to # Cold damage to Attacks": {
+"ids": {
+"desecrated": [
+"desecrated.stat_4067062424"
+],
+"explicit": [
+"explicit.stat_4067062424"
+],
+"fractured": [
+"fractured.stat_4067062424"
+]
+},
+"zh": [
+[
+"攻擊附加#至#冰冷傷害",
+false
+]
+]
+},
+"Adds # to # Fire Damage": {
+"ids": {
+"crafted": [
+"crafted.stat_709508406"
+],
+"desecrated": [
+"desecrated.stat_709508406"
+],
+"enchant": [
+"enchant.stat_709508406"
+],
+"explicit": [
+"explicit.stat_709508406"
+],
+"fractured": [
+"fractured.stat_709508406"
+],
+"rune": [
+"rune.stat_709508406"
+]
+},
+"zh": [
+[
+"附加#至#火焰傷害",
+false
+]
+]
+},
+"Adds # to # Fire Damage to Attacks against Ignited Enemies": {
+"ids": {
+"rune": [
+"rune.stat_627339348"
+]
+},
+"zh": [
+[
+"對點燃敵人的攻擊附加#至#火焰傷害",
+false
+]
+]
+},
+"Adds # to # Fire damage to Attacks": {
+"ids": {
+"desecrated": [
+"desecrated.stat_1573130764"
+],
+"explicit": [
+"explicit.stat_1573130764"
+],
+"fractured": [
+"fractured.stat_1573130764"
+],
+"implicit": [
+"implicit.stat_1573130764"
+]
+},
+"zh": [
+[
+"攻擊附加#至#火焰傷害",
+false
+]
+]
+},
+"Adds # to # Lightning Damage": {
+"ids": {
+"crafted": [
+"crafted.stat_3336890334"
+],
+"desecrated": [
+"desecrated.stat_3336890334"
+],
+"enchant": [
+"enchant.stat_3336890334"
+],
+"explicit": [
+"explicit.stat_3336890334"
+],
+"fractured": [
+"fractured.stat_3336890334"
+],
+"rune": [
+"rune.stat_3336890334"
+]
+},
+"zh": [
+[
+"附加#至#閃電傷害",
+false
+]
+]
+},
+"Adds # to # Lightning Damage against Shocked Enemies": {
+"ids": {
+"rune": [
+"rune.stat_90012347"
+]
+},
+"zh": [
+[
+"對感電的敵人附加#至#閃電傷害",
+false
+]
+]
+},
+"Adds # to # Lightning Damage to Attacks per 20 Intelligence": {
+"ids": {
+"explicit": [
+"explicit.stat_3111921451"
+]
+},
+"zh": [
+[
+"每20點智慧，攻擊附加#至#閃電傷害",
+false
+]
+]
+},
+"Adds # to # Lightning Damage to Unarmed Melee Hits": {
+"ids": {
+"explicit": [
+"explicit.stat_3835522656"
+]
+},
+"zh": [
+[
+"空手近戰擊中附加#至#閃電傷害",
+false
+]
+]
+},
+"Adds # to # Lightning damage to Attacks": {
+"ids": {
+"desecrated": [
+"desecrated.stat_1754445556"
+],
+"explicit": [
+"explicit.stat_1754445556"
+],
+"fractured": [
+"fractured.stat_1754445556"
+],
+"implicit": [
+"implicit.stat_1754445556"
+]
+},
+"zh": [
+[
+"攻擊附加#至#閃電傷害",
+false
+]
+]
+},
+"Adds # to # Physical Damage": {
+"ids": {
+"crafted": [
+"crafted.stat_1940865751"
+],
+"desecrated": [
+"desecrated.stat_1940865751"
+],
+"explicit": [
+"explicit.stat_1940865751"
+],
+"fractured": [
+"fractured.stat_1940865751"
+],
+"rune": [
+"rune.stat_1940865751"
+]
+},
+"zh": [
+[
+"附加#至#物理傷害",
+false
+]
+]
+},
+"Adds # to # Physical Damage to Attacks": {
+"ids": {
+"desecrated": [
+"desecrated.stat_3032590688"
+],
+"explicit": [
+"explicit.stat_3032590688"
+],
+"fractured": [
+"fractured.stat_3032590688"
+],
+"implicit": [
+"implicit.stat_3032590688"
+],
+"rune": [
+"rune.stat_3032590688"
+]
+},
+"zh": [
+[
+"攻擊附加#至#物理傷害",
+false
+]
+]
+},
+"Allies in your Presence deal # to # added Attack Chaos Damage": {
+"ids": {
+"explicit": [
+"explicit.stat_262946222"
+],
+"rune": [
+"rune.stat_262946222"
+]
+},
+"zh": [
+[
+"處於你存在範圍中的友方造成#至#附加攻擊混沌傷害",
+false
+]
+]
+},
+"Allies in your Presence deal # to # added Attack Cold Damage": {
+"ids": {
+"desecrated": [
+"desecrated.stat_2347036682"
+],
+"explicit": [
+"explicit.stat_2347036682"
+],
+"fractured": [
+"fractured.stat_2347036682"
+]
+},
+"zh": [
+[
+"處於你存在範圍中的友方造成#至#額外攻擊冰冷傷害",
+false
+]
+]
+},
+"Allies in your Presence deal # to # added Attack Fire Damage": {
+"ids": {
+"desecrated": [
+"desecrated.stat_849987426"
+],
+"explicit": [
+"explicit.stat_849987426"
+],
+"fractured": [
+"fractured.stat_849987426"
+]
+},
+"zh": [
+[
+"處於你存在範圍中的友方造成#至#額外攻擊火焰傷害",
+false
+]
+]
+},
+"Allies in your Presence deal # to # added Attack Lightning Damage": {
+"ids": {
+"desecrated": [
+"desecrated.stat_2854751904"
+],
+"explicit": [
+"explicit.stat_2854751904"
+],
+"fractured": [
+"fractured.stat_2854751904"
+],
+"rune": [
+"rune.stat_2854751904"
+]
+},
+"zh": [
+[
+"處於你存在範圍中的友方造成#至#額外攻擊閃電傷害",
+false
+]
+]
+},
+"Allies in your Presence deal # to # added Attack Physical Damage": {
+"ids": {
+"desecrated": [
+"desecrated.stat_1574590649"
+],
+"explicit": [
+"explicit.stat_1574590649"
+],
+"fractured": [
+"fractured.stat_1574590649"
+],
+"rune": [
+"rune.stat_1574590649"
+]
+},
+"zh": [
+[
+"處於你存在範圍中的友方造成#至#額外攻擊物理傷害",
+false
+]
+]
+},
+"Alternating every 5 seconds:\nTake #% more Damage from Hits\nTake #% more Damage over time": {
+"ids": {
+"explicit": [
+"explicit.stat_258955603"
+]
+},
+"zh": [
+[
+"每隔5秒替換：\n承受#%更多擊中傷害\n承受#%更多持續傷害",
+false
+],
+[
+"每隔5秒替換：\n承受#%更少擊中傷害\n承受#%更少持續傷害",
+true
+]
+]
+},
+"Attacks with this Weapon have Added Cold Damage equal to #% to #% of maximum Mana": {
+"ids": {
+"explicit": [
+"explicit.stat_566086661"
+],
+"rune": [
+"rune.stat_566086661"
+]
+},
+"zh": [
+[
+"以此武器攻擊時會附加等同於#%至#%最大魔力的冰冷傷害",
+false
+]
+]
+},
+"Bonded: # to # Physical Thorns damage": {
+"ids": {
+"rune": [
+"rune.stat_1386257341"
+]
+},
+"zh": [
+[
+"命定: #至#點物理荊棘傷害",
+false
+]
+]
+},
+"Bonded: Adds # to # Fire damage to Attacks": {
+"ids": {
+"rune": [
+"rune.stat_3308150554"
+]
+},
+"zh": [
+[
+"命定: 攻擊附加#至#火焰傷害",
+false
+]
+]
+},
+"Bonded: Adds # to # Physical Damage to Attacks": {
+"ids": {
+"rune": [
+"rune.stat_3738367433"
+]
+},
+"zh": [
+[
+"命定: 攻擊附加#至#物理傷害",
+false
+]
+]
+},
+"Bow Attacks consume #% of your maximum Life Flask Charges if possible to deal added Physical damage equal to #% of Flask's Life Recovery amount": {
+"ids": {
+"explicit": [
+"explicit.stat_3893788785"
+]
+},
+"zh": [
+[
+"情況許可時，弓的攻擊會消耗你所擁有最大生命藥劑充能的#%，造成等同於藥劑生命恢復量#%的附加物理傷害",
+false
+]
+]
+},
+"Gain Physical Thorns damage equal to #% - #% of maximum Life": {
+"ids": {
+"explicit": [
+"explicit.stat_2163764037"
+]
+},
+"zh": [
+[
+"獲得等同於最大生命#%-#%的物理荊棘傷害",
+false
+]
+]
+},
+"Hits with this weapon have # to # Added Physical Damage per 1% Block Chance": {
+"ids": {
+"explicit": [
+"explicit.stat_2036307261"
+]
+},
+"zh": [
+[
+"每擁有1%格擋機率，以此武器造成的擊中即附加#至#物理傷害",
+false
+]
+]
+},
+"When you Reload, triggers Gemini Surge to alternately\ngain # Cold Surge or # Fire Surge": {
+"ids": {
+"explicit": [
+"explicit.stat_331648983"
+]
+},
+"zh": [
+[
+"當你裝填時，觸發雙靈波動，\n交替獲得#冰冷波動或#火焰波動",
+false
+]
+]
+}
 }
 }

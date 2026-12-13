@@ -40,3 +40,13 @@ def test_resolve_wrapper_lines_are_flattened_and_merged_by_ref():
     assert stats["#% increased Attack Speed"]["ids"]["explicit"] == ["explicit.stat_210067635", "explicit.stat_681332047"]
     assert stats["#% increased Attack Speed"]["zh"] == [["增加#%攻擊速度", False]]
     assert stats["#% increased Movement Speed"]["ids"] == {"explicit": ["explicit.stat_2250533757"]}
+
+
+def test_two_number_matchers_go_to_stats_multi_only():
+    """“附加#至#物理傷害”这类两个数值的写法只进 stats_multi(给商店正则),查价用的 stats 不变。"""
+    line = json.dumps(_stat("Adds # to # Physical Damage", ["附加#至#物理傷害"],
+                            {"explicit": ["explicit.stat_1940865751"]}), ensure_ascii=False)
+    doc = build([line], [], "x")
+    assert "Adds # to # Physical Damage" not in doc["stats"]
+    assert doc["stats_multi"]["Adds # to # Physical Damage"] == {
+        "zh": [["附加#至#物理傷害", False]], "ids": {"explicit": ["explicit.stat_1940865751"]}}

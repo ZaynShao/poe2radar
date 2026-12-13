@@ -4,6 +4,7 @@
 只许离线命令(load / what-if / summary / compare / export / status / stop),一律 --json --offline;
 任何交易网站相关命令都拒绝(D5:交易搜索只走我们自己的流程)。每次模拟写 data/research/sims/<id>.json。
 用法:python -m poe2radar.simulate equip --slot "Body Armour" --item-file item.txt --note "试胸甲"
+     python -m poe2radar.simulate compare --ref <编号>;python -m poe2radar.simulate transplant --ref <编号>
 """
 import argparse
 import hashlib
@@ -136,7 +137,14 @@ def main(argv=None) -> int:
     e.add_argument("--item-file", required=True)
     e.add_argument("--note", default="")
     e.add_argument("--build", default="data/builds/latest.json")
+    for name in ("compare", "transplant"):
+        p = sub.add_parser(name)
+        p.add_argument("--ref", required=True)
+        p.add_argument("--build", default="data/builds/latest.json")
     a = ap.parse_args(argv)
+    if a.cmd in ("compare", "transplant"):
+        from poe2radar import transplant
+        return transplant.cli(a.cmd, a.ref, Path(a.build))
     build_json = json.loads(Path(a.build).read_text(encoding="utf-8"))
     code = build_json["pob_code"]
     with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False, encoding="utf-8") as fh:

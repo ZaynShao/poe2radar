@@ -2,11 +2,19 @@
 出“提升输出 / 补短板”汇总。只用本机 pob4agents 离线命令(经 simulate.run),不联网。
 用法:python -m poe2radar.simulate compare --ref <编号>;python -m poe2radar.simulate transplant --ref <编号>
 """
+import json
+import os
 import re
+import tempfile
+from datetime import datetime
+from pathlib import Path
 from typing import Dict, List, Optional
 
-from poe2radar.gear import _parse_item
+from poe2radar import pobxml
+from poe2radar.gear import SLOTS, _parse_item
 from poe2radar.kb import norm_version
+from poe2radar.simulate import (SIMS, Runner, build_block, metric_pairs, run, simulate_equip, summary_metrics,
+                                write_record)
 
 HITS = (("PhysicalMaximumHitTaken", "物理"), ("FireMaximumHitTaken", "火"), ("ColdMaximumHitTaken", "冰"),
         ("LightningMaximumHitTaken", "电"), ("ChaosMaximumHitTaken", "混沌"))
@@ -172,3 +180,188 @@ def render_md(r: Dict) -> str:
                 f"- 你点了、参考没点:{t.get('removed', 0)} 个;参考点了、你没点:{t.get('added', 0)} 个"
                 f"(节点清单见整体对比存档 {r['compare_sim']})", ""]
     return "\n".join(out) + "\n"
+
+
+REPORTS = Path("data/research/transplant")
+SIM_ERRORS = (RuntimeError, ValueError, OSError)
+
+
+def _tmp(text: str) -> str:
+    fd, path = tempfile.mkstemp(suffix=".txt")
+    with os.fdopen(fd, "w", encoding="utf-8") as fh:
+        fh.write(text)
+    return path
+
+
+def _today(today: Optional[str]) -> str:
+    return today or datetime.now().strftime("%Y-%m-%d")
+
+
+def _record(kind: str, user_code: str, build_meta: Optional[Dict], ref_id: str, doc: Dict, metrics: Dict,
+            today: str, **extra) -> Dict:
+    rec = {"id": "", "date": today, "kind": kind, "ref": ref_id, "build": build_block(user_code, build_meta),
+           "metrics": metrics, "warnings": doc.get("warnings") or [], "pob2Version": doc.get("pob2Version"),
+           "gamePatch": engine_patch(doc), "tool": "pob4agents"}
+    rec.update(extra)
+    return rec
+
+
+def _load_and_check(code_file: str, runner: Optional[Runner], game_version: Optional[str]) -> Dict:
+    run(["load", "--file", code_file], runner)
+    doc = run(["summary"], runner)
+    if game_version:
+        precheck_engine(engine_patch(doc), game_version)
+    return doc
+
+
+def run_compare(ref: Dict, user_code: str, runner: Optional[Runner] = None, out_dir: Path = SIMS,
+                today: Optional[str] = None, build_meta: Optional[Dict] = None,
+                game_version: Optional[str] = None) -> Dict:
+    today = _today(today)
+    uf, rf = _tmp(user_code), _tmp(ref["pob_code"])
+    try:
+        _load_and_check(uf, runner, game_version)
+        doc = run(["compare", "--file", rf], runner)
+    finally:
+        os.unlink(uf)
+        os.unlink(rf)
+    mine, other = doc.get("main") or {}, doc.get("ref") or {}
+    metrics = metric_pairs({"CombinedDPS": mine.get("primaryDps"), "TotalEHP": mine.get("totalEhp"), "Life": mine.get("life")},
+                           {"CombinedDPS": other.get("primaryDps"), "TotalEHP": other.get("totalEhp"), "Life": other.get("life")})
+    metrics = {k: v for k, v in metrics.items() if v["before"] is not None and v["after"] is not None}
+    tree = doc.get("treeDiff") or {}
+    rec = _record("compare", user_code, build_meta, ref["id"], doc, metrics, today, note=f"对比参考 {ref['id']}",
+                  dimensions=doc.get("dimensions") or [],
+                  treeDiff={"removedNodes": tree.get("removedNodes") or [], "addedNodes": tree.get("addedNodes") or []})
+    return write_record(rec, Path(out_dir), today)
+
+
+def _entry(label: str, kind: str, rec: Dict, baseline: Dict[str, float], req: Optional[str]) -> Dict:
+    m = full_metrics(rec.get("metrics") or {}, baseline)
+    return {"label": label, "kind": kind, "sim_id": rec["id"], "metrics": m, "flags": cost_flags(m),
+            "requirements": req, "warnings": rec.get("warnings") or []}
+
+
+def _gem_entries(uxml: str, rxml: str, user_code: str, ref: Dict, baseline: Dict[str, float],
+                 runner: Optional[Runner], out_dir: Path, today: str, build_meta: Optional[Dict],
+                 failed: List[Dict], skipped: List[str]) -> List[Dict]:
+    mu, mr = pobxml.main_skill(uxml), pobxml.main_skill(rxml)
+    if not mu or not mr or mu[0] != mr[0]:
+        skipped.append(f"主技能不同(你:{mu[1] if mu else '无'};参考:{mr[1] if mr else '无'}),不移植辅助宝石")
+        return []
+    us, rs = pobxml.main_supports(uxml), pobxml.main_supports(rxml)
+    uids, rids = {g.get("skillId") for g in us}, {g.get("skillId") for g in rs}
+    ins = [g for g in rs if g.get("skillId") not in uids]
+    outs = [g for g in us if g.get("skillId") not in rids]
+    if ins and not outs:
+        skipped.append("你的辅助宝石都在参考组里,不做宝石移植(不新增宝石槽)")
+    found = []
+    for s in ins:
+        best = None
+        for u in outs:
+            label = f"宝石 {s.get('nameSpec')} 换 {u.get('nameSpec')}"
+            f = None
+            try:
+                f = _tmp(pobxml.encode(pobxml.swap_support(uxml, u["skillId"], s)))
+                run(["load", "--file", f], runner)
+                doc = run(["summary"], runner)
+            except SIM_ERRORS as e:
+                failed.append({"label": label, "error": str(e)[:200]})
+                continue
+            finally:
+                if f:
+                    os.unlink(f)
+            rec = write_record(_record("skill", user_code, build_meta, ref["id"], doc,
+                                       metric_pairs(baseline, summary_metrics(doc)), today,
+                                       gem_in=s.get("nameSpec"), gem_out=u.get("nameSpec"),
+                                       note=f"移植参考 {ref['id']} 的辅助宝石"), Path(out_dir), today)
+            e = _entry(label, "skill", rec, baseline, None)
+            if best is None or (_dps_gain(e["metrics"]), _worst_gain(e["metrics"])) > \
+                    (_dps_gain(best["metrics"]), _worst_gain(best["metrics"])):
+                best = e
+        if best:
+            found.append(best)
+    return found
+
+
+def run_transplant(ref: Dict, user_code: str, runner: Optional[Runner] = None, out_dir: Path = SIMS,
+                   reports_dir: Path = REPORTS, today: Optional[str] = None, build_meta: Optional[Dict] = None,
+                   bases: Optional[Dict] = None, game_version: Optional[str] = None) -> Dict:
+    today = _today(today)
+    uf = _tmp(user_code)
+    entries: List[Dict] = []
+    failed: List[Dict] = []
+    skipped: List[str] = []
+    try:
+        base_doc = _load_and_check(uf, runner, game_version)        # 引擎版本不对:任何存档之前就停
+        cmp_rec = run_compare(ref, user_code, runner, out_dir, today, build_meta)
+        baseline = summary_metrics(base_doc)
+        core = base_doc.get("coreStats") or {}
+        attrs = {k: core.get(k) for k in ("Str", "Dex", "Int")}
+        uxml, rxml = pobxml.decode(user_code), pobxml.decode(ref["pob_code"])
+        level = pobxml.build_info(uxml)["level"]
+        mine, theirs = pobxml.slot_items(uxml), pobxml.slot_items(rxml)
+        for slot in SLOTS:
+            text = theirs.get(slot)
+            if not text or text == mine.get(slot):
+                continue
+            label = f"装备 {slot}"
+            req = requirement_gap(text, bases or {}, level, attrs)
+            try:
+                rec = simulate_equip(Path(uf), slot, text, f"移植参考 {ref['id']}", runner, Path(out_dir), today,
+                                     build_meta, extra={"ref": ref["id"], "requirements": req})
+            except SIM_ERRORS as e:
+                failed.append({"label": label, "error": str(e)[:200]})
+                continue
+            entries.append(_entry(label, "equip", rec, baseline, req))
+        entries += _gem_entries(uxml, rxml, user_code, ref, baseline, runner, Path(out_dir), today, build_meta,
+                                failed, skipped)
+    finally:
+        os.unlink(uf)
+        try:
+            run(["stop"], runner)
+        except SIM_ERRORS:
+            pass                                    # 停后台失败不影响结果;下次 load 会复用或重启
+    tree = cmp_rec.get("treeDiff") or {}
+    report = {"ref": ref["id"], "date": today, "ref_title": ref.get("title"), "ref_author": ref.get("author"),
+              "ref_url": ref.get("url"), "ref_game_version": ref.get("game_version"), "game_version": game_version,
+              "guide_outdated": outdated(ref.get("game_version"), game_version), "compare_sim": cmp_rec["id"],
+              "baseline": {"CombinedDPS": baseline.get("CombinedDPS"), "TotalEHP": baseline.get("TotalEHP"),
+                           "worst_hit": worst_hit(full_metrics({}, baseline), "before")},
+              "sections": rank(entries), "failed": failed, "skipped": skipped,
+              "tree": {"removed": len(tree.get("removedNodes") or []), "added": len(tree.get("addedNodes") or [])}}
+    reports_dir = Path(reports_dir)
+    reports_dir.mkdir(parents=True, exist_ok=True)
+    stem = reports_dir / f"{today}_{ref['id']}"
+    stem.with_suffix(".json").write_text(json.dumps(report, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
+                                         encoding="utf-8")
+    stem.with_suffix(".md").write_text(render_md(report), encoding="utf-8")
+    return report
+
+
+def cli(cmd: str, ref_id: str, build_path: Path) -> int:
+    from poe2radar.kb import load_game_version
+    from poe2radar.refbuild import load_ref
+    from poe2radar.sample import pick_trade_league
+
+    build = json.loads(Path(build_path).read_text(encoding="utf-8"))
+    meta = {"source": str(build_path), "fetched_at": build.get("fetched_at"), "character": build.get("character")}
+    try:
+        ref = load_ref(ref_id)
+        precheck_league(build.get("league"),
+                        pick_trade_league(json.loads(Path("data/ref/leagues.json").read_text(encoding="utf-8"))))
+        gv = load_game_version()
+        if cmd == "compare":
+            rec = run_compare(ref, build["pob_code"], build_meta=meta, game_version=gv)
+            print(f"对比存档 {rec['id']}:" + ",".join(f"{k} {v['deltaPct']:+.1f}%" for k, v in rec["metrics"].items()))
+            return 0
+        bp = Path("data/ref/book/bases.json")
+        bases = json.loads(bp.read_text(encoding="utf-8")) if bp.exists() else {}
+        rep = run_transplant(ref, build["pob_code"], build_meta=meta, bases=bases, game_version=gv)
+    except (PrecheckError, ValueError) as e:
+        print(f"不能运行:{e}")
+        return 1
+    n = {s: len(v) for s, v in rep["sections"].items()}
+    print(f"移植汇总 {REPORTS / (rep['date'] + '_' + rep['ref'])}.md:提升输出 {n['提升输出']} 项、"
+          f"补短板 {n['补短板']} 项、无提升 {n['无提升']} 项、未能模拟 {len(rep['failed'])} 项")
+    return 0

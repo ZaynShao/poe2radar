@@ -1,6 +1,6 @@
 #==============================================================================
 # poe2radar 规则层(自动生成,勿手改;改 strategy/ 下的 YAML)
-# strategy-version: 2227d829a192  rules: 29
+# strategy-version: 7fdc657998f9  rules: 29
 # prices: Conquerors of Wraeclast @ 2026-12-13T08:05:35Z(poe.ninja)
 # 样式 = 类别主色 × 价位档(S/A/B/C,T1/T2/T3 同 S/A/B);图例 reports/filter-legend.html;其余样式来自下方 NeverSink
 #==============================================================================
@@ -190,7 +190,7 @@ Show # poe2radar:price-socketable-a tier=A cat=socketable conf=price
 	PlayAlertSound 1 200
 
 Show # poe2radar:price-gem-a tier=A cat=gem conf=price
-	BaseType == "Ahn's Citadel" "Ailith's Chimes" "Arbiter's Ignition" "Atalui's Bloodletting" "Doedre's Undoing" "Esh's Prowess" "Kaom's Madness" "Mórrigan's Insight" "Olroth's Conviction" "Sione's Temper" "Tangmazu's Thurible" "Tecrod's Revenge" "Uhtred's Augury" "Zarokh's Refrain" "Zerphi's Infamy"
+	BaseType == "Ahn's Citadel" "Ailith's Chimes" "Arbiter's Ignition" "Atalui's Bloodletting" "Darktongue's Reproach" "Doedre's Undoing" "Esh's Prowess" "Kaom's Madness" "Mórrigan's Insight" "Olroth's Conviction" "Sione's Temper" "Tangmazu's Thurible" "Tecrod's Revenge" "Uhtred's Augury" "Zarokh's Refrain" "Zerphi's Infamy"
 	SetFontSize 42
 	SetTextColor 96 206 190 255
 	SetBackgroundColor 24 20 17 245
@@ -235,7 +235,7 @@ Show # poe2radar:price-socketable-b tier=B cat=socketable conf=price
 	MinimapIcon 2 Blue Kite
 
 Show # poe2radar:price-gem-b tier=B cat=gem conf=price
-	BaseType == "Atziri's Allure" "Atziri's Impatience" "Dominus' Grasp" "Einhar's Beastrite" "Ixchel's Torment" "Medved's Felling" "Olroth's Hubris" "Prototype Seventeen" "Uhtred's Constellation" "Uhtred's Omen" "Uncut Skill Gem (Level 19)" "Uncut Skill Gem (Level 20)" "Uncut Spirit Gem (Level 20)" "Uncut Spirit Gem (Level 8)"
+	BaseType == "Atziri's Allure" "Atziri's Impatience" "Dominus' Grasp" "Einhar's Beastrite" "Ixchel's Torment" "Medved's Felling" "Ngamahu's Fire" "Olroth's Hubris" "Prototype Seventeen" "Uhtred's Constellation" "Uhtred's Omen" "Uncut Skill Gem (Level 19)" "Uncut Skill Gem (Level 20)" "Uncut Spirit Gem (Level 20)" "Uncut Spirit Gem (Level 8)"
 	SetFontSize 38
 	SetTextColor 96 206 190 255
 	SetBackgroundColor 24 20 17 230

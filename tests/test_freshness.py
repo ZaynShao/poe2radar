@@ -243,3 +243,10 @@ def test_multiple_upstreams_require_version_compare(tmp_path):
     registry(tmp_path, [src(current={"value": "1"}, upstream=[{"kind": "local_trade2"}, {"kind": "local_trade2"}])])
     with pytest.raises(fr.RegistryError):
         fr.load_registry(tmp_path / "data/ref/sources.yaml")
+
+
+def test_game_version_upstreams_ignore_poe1_versions():
+    sources = {s["id"]: s for s in fr.load_registry(REPO_ROOT / "data/ref/sources.yaml")}
+    page = b"<li>3.27.0 Hotfix 2</li><li>3.28.0</li><h2>1.0.0 Hotfix 6</h2><h2>1.0.0 Hotfix 5</h2><p>0.5.5</p>"
+    for spec in sources["game-version"]["upstream"]:
+        assert fr.read_upstream(spec, REPO_ROOT, lambda u: page, no_git)["version"] == "1.0.0 Hotfix 6"

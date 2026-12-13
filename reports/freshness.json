@@ -1,0 +1,165 @@
+{
+ "checked_at": "2026-12-13T06:19Z",
+ "where": "GitHub Actions",
+ "results": [
+  {
+   "id": "game-version",
+   "name": "游戏版本(含热修号)",
+   "used_by": [
+    "data/ref/game_version.json",
+    "docs/kb(知识库“版本落后”提醒)"
+   ],
+   "current": "1.0.0 Hotfix 5",
+   "upstream": "1.0.0 Hotfix 5",
+   "status": "最新"
+  },
+  {
+   "id": "repoe",
+   "name": "说明书底子/词缀/宝石(RePoE)",
+   "used_by": [
+    "data/ref/book",
+    "docs/book",
+    "poe2radar.ask"
+   ],
+   "current": "1.0.0.2.8",
+   "upstream": "1.0.0.2.8",
+   "note": "过渡中:RePoE 1.0 的词条翻译导出是空的,说明书的交易编号改用 PoB2 dev 的 1.0 英文词条表按文字匹配,对不上的才用 0.5.5.10 表(scripts/book_interim)。",
+   "status": "等上游"
+  },
+  {
+   "id": "pob2-statdesc",
+   "name": "说明书过渡做法用的 PoB2 词条表",
+   "used_by": [
+    "scripts/book_interim/sd_build.py",
+    "data/ref/book(交易编号)"
+   ],
+   "current": "8b7f8153c5a6",
+   "upstream": "8b7f8153c5a6",
+   "status": "最新"
+  },
+  {
+   "id": "coe",
+   "name": "说明书词缀权重(Craft of Exile)",
+   "used_by": [
+    "data/ref/book/pools.json",
+    "docs/book(权重)"
+   ],
+   "current": "1781640702",
+   "upstream": "1781640702",
+   "detail": "Forbidden Rites",
+   "note": "Craft of Exile 还停在 0.5(Forbidden Rites),没有 1.0 权重;说明书权重沿用 0.5,概率类结论要打折。",
+   "status": "等上游"
+  },
+  {
+   "id": "ee2-book",
+   "name": "说明书繁中名称(Exiled Exchange 2)",
+   "used_by": [
+    "data/ref/book",
+    "docs/book(繁中名)"
+   ],
+   "current": "v0.16.5",
+   "upstream": "v0.16.5",
+   "note": "EE2 v0.16.5 是 1.0 开服当天(12-11)的版本,缺 1.0 新底子、大部分新宝石和幽影词缀;book_build.py 的繁中覆盖门槛临时放宽, EE2 出新版后刷新说明书并把门槛改回。",
+   "status": "等上游"
+  },
+  {
+   "id": "zh-hant",
+   "name": "繁中识别对照表(查价、商店/仓库正则)",
+   "used_by": [
+    "data/ref/zh-Hant.json",
+    "poe2radar.appraise",
+    "poe2radar.shopregex",
+    "poe2radar.stashregex",
+    "poe2radar.listings"
+   ],
+   "current": "ea5ef6ea9db8",
+   "upstream": "v0.16.5",
+   "note": "同上:EE2 还没出 1.0 后的版本,繁中商店正则暂时写不出幽影上限等 1.0 新词条。",
+   "status": "等上游"
+  },
+  {
+   "id": "trade2-book",
+   "name": "说明书里的交易网站编号",
+   "used_by": [
+    "data/ref/book",
+    "docs/book"
+   ],
+   "current": "7b984ec1ccce",
+   "upstream": "7b984ec1ccce",
+   "status": "最新"
+  },
+  {
+   "id": "trade-meta",
+   "name": "交易网站元数据(items/stats/filters/leagues/static)",
+   "used_by": [
+    "data/ref/items.json",
+    "data/ref/stats.json",
+    "poe2radar.templates",
+    "poe2radar.filtergen",
+    "poe2radar.sample"
+   ],
+   "status": "无法判断",
+   "current": "-",
+   "upstream": "≤30 小时",
+   "error": "Mac 记录 data/ref/mac_facts.json 的 refdata_ok_at 还没有记录(Mac 下一轮跑完会写;一直没有说明 Mac 没在跑)",
+   "action": "Mac 每轮(约 10:05/16:05/22:05)自动跑 python -m poe2radar.refdata;超时说明 Mac 没跑或刷新失败,看 Mac 上 state/logs/daily-*.log。"
+  },
+  {
+   "id": "prices",
+   "name": "poe.ninja 价格快照",
+   "used_by": [
+    "data/prices",
+    "过滤器价位档",
+    "摘要 Divine 锚"
+   ],
+   "current": "2026-12-13T02:05Z(4 小时前)",
+   "upstream": "≤9 小时",
+   "status": "最新"
+  },
+  {
+   "id": "neversink",
+   "name": "NeverSink 基础过滤器",
+   "used_by": [
+    "scripts/neversink.ref",
+    "filters/",
+    "strategy/bases.yaml"
+   ],
+   "current": "1.0.0a",
+   "upstream": "1.0.0a",
+   "status": "最新"
+  },
+  {
+   "id": "pob4agents",
+   "name": "Mac 模拟引擎 pob4agents",
+   "used_by": [
+    "poe2radar.simulate(Mac 本机)",
+    "mac/"
+   ],
+   "current": "0.2.3",
+   "upstream": "0.2.3",
+   "status": "最新"
+  },
+  {
+   "id": "pob2-engine",
+   "name": "Mac 模拟引擎里的 PoB2 数据(dev 提交)",
+   "used_by": [
+    "poe2radar.simulate(Mac 本机)"
+   ],
+   "current": "3a815eba",
+   "upstream": "868135ae474e",
+   "note": "上游比我们多 7 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。",
+   "status": "等上游"
+  },
+  {
+   "id": "passive-tree",
+   "name": "暗影天赋树数据(伤害模型用)",
+   "used_by": [
+    "research/data/shadow_passive_tree_1_0.json",
+    "research/assassin_dmg_model.py"
+   ],
+   "current": "95be1a7d4014",
+   "upstream": "95be1a7d4014",
+   "status": "最新"
+  }
+ ]
+}

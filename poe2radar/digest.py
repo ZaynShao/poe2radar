@@ -134,7 +134,8 @@ def render_digest(date: str, latest: Dict, anchor: Dict, listings: Optional[Dict
         out += ["", f"验收线:按快卖价挂的 24 小时消失 ≥40%、72 小时 ≥60%。当前判定:**{x6.get('judgement', '-')}**", ""]
     out += ["## 查价工具", "",
             "- 包里/仓库里单件查价:游戏里悬停物品按 Ctrl+C,再按查价键(默认 F2),鼠标旁弹出建议价(PC 上的热键小工具,见 pc/README.md)。",
-            "- 仓库粗筛:reports/stash-regex.md 里按价位档的仓库搜索正则,粘进仓库搜索框,值钱的会发亮。", ""]
+            "- 仓库粗筛:reports/stash-regex.md 里按价位档的仓库搜索正则,粘进仓库搜索框,值钱的会发亮。",
+            "- 开荒商店:reports/shop-regex.md 里按装备门槛每个换装点的商店正则(繁中、英文各一条),粘进 NPC 商店搜索框。", ""]
     return "\n".join(out)
 
 

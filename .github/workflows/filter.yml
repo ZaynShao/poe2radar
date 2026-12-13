@@ -41,9 +41,10 @@ jobs:
       - name: 下载 NeverSink 基础过滤器(固定版本)
         run: |
           bash scripts/fetch_neversink.sh
-      - name: 校验并生成过滤器(含按价格自动分档)与图例
+      - name: 校验并生成过滤器(含按价格自动分档)、图例与开荒商店正则
         run: |
           python -m poe2radar.gear || { if [ "${{ github.event_name }}" = "pull_request" ]; then exit 1; else echo "::warning::装备门槛生成失败,沿用上一版"; fi; }
+          python -m poe2radar.shopregex || { if [ "${{ github.event_name }}" = "pull_request" ]; then exit 1; else echo "::warning::开荒商店正则生成失败,沿用上一版"; fi; }
           python -m poe2radar.filtergen
           python -m poe2radar.legend
       - name: 提交过滤器(仅 main)
@@ -51,7 +52,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add filters/ reports/filter-legend.html data/gear reports/gear
+          git add filters/ reports/filter-legend.html data/gear reports/gear reports/shop-regex.md
           if git diff --cached --quiet; then
             echo "过滤器没有变化,不提交"
           else

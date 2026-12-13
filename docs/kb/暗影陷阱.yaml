@@ -1,0 +1,628 @@
+# 知识库条目:暗影(Infiltrator)陷阱开荒,整理自 Fubgun 的 Mobalytics 攻略“[1.0] Shadow leveling Guide”和 B站苏丹你好的译文(2026-12-12 读)。
+# 全部是攻略作者的说法,可信度“传说”;完整笔记在频道文件 2026-12-12-Fubgun暗影陷阱开荒.md。规则见 docs/kb/README.md;CI 跑 python -m poe2radar.kb check。
+# 没读到的:天赋树节点路线(画布)、终局篇的装备和技能(页面读不到)。
+# 2026-12-12 同日复核:原文删掉了“52+ cluster”一栏,KN-0051 至 KN-0059 里相关的条目已按新版改写,KN-0053 标“可能过期”。
+entries:
+- id: KN-0026
+  claim: 陷阱武器(Trap)的词缀优先级:物理伤害提高 % > 附加物理伤害(要和 % 物理搭配)> 所有陷阱技能等级 > 附加元素伤害;比较两把时看面板 DPS 即可,但要把符文和品质算进去。
+  why: Fubgun 暗影陷阱开荒攻略的装备说明,B站译文一致;是作者经验,没有模拟或实测。交易网站有 weapon.trap 分类,对应词条编号:物理伤害提高 % explicit.stat_1509134228、附加物理伤害 explicit.stat_1940865751、所有陷阱技能等级 explicit.stat_239953100。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.bilibili.com/opus/1280758569082290179
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Clay Trap
+  - Urn Trap
+  applies_to:
+  - templates
+  - gear_targets
+- id: KN-0027
+  claim: Fubgun 攻略给开荒陷阱武器配的市集搜索条件是:物理伤害提高 ≥40%、带附加物理伤害、所有陷阱技能等级 ≥1。
+  why: 原文装备栏主手位搜索链接里的三个条件(示例底子 Clay Trap);这是开荒过渡的最低门槛,不是毕业标准。写陷阱武器模板时可作“值钱词条组合”的出处。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Clay Trap
+  applies_to:
+  - templates
+  - gear_targets
+- id: KN-0028
+  claim: 暗影陷阱开荒的手套和戒指词缀优先级:攻击附加伤害(物理或元素,取 DPS 高的)> 攻击速度(只有手套)> 生命 > 抗性;第一章里攻击附加伤害是装备上最重要的词缀。
+  why: Fubgun 装备说明,B站译文一致;未经模拟。攻略没解释原因,推测是陷阱技能按攻击结算(未核实)。词条编号:攻击附加物理伤害 explicit.stat_3032590688、手套攻击速度 explicit.stat_210067635。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.bilibili.com/opus/1280758569082290179
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Gauze Wraps
+  - Iron Ring
+  applies_to:
+  - templates
+  - gear_targets
+- id: KN-0029
+  claim: 暗影陷阱开荒的头、胸甲、腰带词缀优先级:生命 > 抗性 > 力量(只看腰带)> 高闪避或能量护盾(30–40 级的胸甲,数值好时比生命更强)。
+  why: Fubgun 装备说明,B站译文一致;作者经验。腰带看力量,推测与辅助宝石的力量需求有关(各等级段力量需求 15–40)。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.bilibili.com/opus/1280758569082290179
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Face Mask
+  - Marabout Garb
+  - Wide Belt
+  applies_to:
+  - gear_targets
+- id: KN-0030
+  claim: 开荒期鞋子必须带移速:带移速的蓝装鞋好过没有移速的稀有鞋;每升 1–2 级回商店找移速鞋。
+  why: Fubgun 装备说明原话是移速“必备”,B站译文一致;攻略装备栏的鞋子搜索条件是移速 ≥10%(explicit.stat_2250533757)。与已有移速鞋模板(boots-campaign-ms20-res)的需求假设同向,可作它的出处之一。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.bilibili.com/opus/1280758569082290179
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Embossed Boots
+  applies_to:
+  - templates
+  - gear_targets
+- id: KN-0031
+  claim: 暗影陷阱开荒的项链优先级:技能等级 > 属性 > 生命 > 抗性 > 精魂;剧情第 1–6 章一共只会遇到 2–3 条稀有项链。
+  why: Fubgun 装备说明,B站译文一致。“2–3 条”是作者的经验数,不是掉率数据。项链上能不能出“所有陷阱技能等级”没核对,要查 1.0 的说明书数据。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.bilibili.com/opus/1280758569082290179
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Stellar Amulet
+  applies_to:
+  - gear_targets
+- id: KN-0032
+  claim: 剧情期不需要把抗性堆到 75% 上限;备几个不同单抗的戒指,打单一元素伤害的 BOSS 时换上。
+  why: Fubgun 装备说明,B站译文一致;作者经验。与已有的开荒单抗戒指、腰带模板(ring-campaign-cold-res 等)的需求假设同向,可作它们的出处之一。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.bilibili.com/opus/1280758569082290179
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  applies_to:
+  - templates
+  - gear_targets
+- id: KN-0033
+  claim: Fubgun 攻略给开荒防具和饰品配的市集搜索门槛:头 生命 ≥10 且元素抗性合计 ≥12;腰带 生命 ≥10 且力量 ≥5;手套 生命 ≥10、带攻击附加物理伤害、攻击速度 ≥5%;胸甲 元素抗性合计 ≥18 且闪避与能量护盾提高 ≥56%;鞋 移速 ≥10%;项链 生命 ≥10;戒指 带附加物理伤害。
+  why: 原文装备栏各部位搜索链接里的条件,2026-12-12 读;门槛很低,是开荒过渡用,不是终局标准。词条编号:生命 explicit.stat_3299347043、力量 explicit.stat_4080418644、移速 explicit.stat_2250533757、闪避与能量护盾 % explicit.stat_1999113824。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Face Mask
+  - Wide Belt
+  - Gauze Wraps
+  - Marabout Garb
+  - Embossed Boots
+  - Stellar Amulet
+  - Iron Ring
+  applies_to:
+  - gear_targets
+- id: KN-0034
+  claim: Fubgun 暗影陷阱开荒的防具示例底子是敏智系(闪避 + 能量护盾):头 Face Mask、手套 Gauze Wraps、胸甲 Marabout Garb;鞋是纯敏捷系的 Embossed Boots;饰品是 Stellar Amulet、Iron Ring ×2、Wide Belt。
+  why: 原文装备栏列的底子;都是低等级底子(4–25 级),只说明走哪个防御系,不是毕业底子。系别用说明书数据核过(Face Mask、Gauze Wraps、Marabout Garb 是 dex_int_armour,Embossed Boots 是 dex_armour)。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Face Mask
+  - Gauze Wraps
+  - Marabout Garb
+  - Embossed Boots
+  - Stellar Amulet
+  - Iron Ring
+  - Wide Belt
+  applies_to:
+  - gear_targets
+- id: KN-0035
+  claim: 暗影陷阱开荒在 16 级做一把 2 孔、6 条词缀的 Urn Trap 当核心过渡武器;11 级先换 DPS 最高的 Clamping Trap(掉落或商店),不在它身上花通货;巧匠石、崇高石、富豪石、点金石都留到 16 级这一把。
+  why: Fubgun 装备说明;B站译文只说“2 孔 6 词缀的核心过渡武器”,没写底子名。与 KN-0007“开荒通货别囤”方向不同:Fubgun 是留到 16 级集中用。说明书数据(0.5.5.10)里 Clamping Trap 掉落等级是 6、Urn Trap 是 16,前者和攻略说的 11 级对不上,待说明书更新到 1.0 后核对。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.bilibili.com/opus/1280758569082290179
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Urn Trap
+  - Clamping Trap
+  - Artificer's Orb
+  - Exalted Orb
+  - Regal Orb
+  - Orb of Alchemy
+  applies_to:
+  - gear_targets
+- id: KN-0036
+  claim: 开荒期符文稀缺,只打在不会很快换掉的防具(头、鞋、手套、胸甲)和 16、33、46 级的武器升级上;防具打抗性或生命符文,陷阱武器打 Iron Rune。
+  why: Fubgun 装备说明,B站译文一致(译作“钢铁符文”)。关键武器等级 16、33、46 与 KN-0006 的 16、33、45 差一级,以游戏内底子等级为准。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.bilibili.com/opus/1280758569082290179
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Iron Rune
+  applies_to:
+  - gear_targets
+- id: KN-0037
+  claim: 暗影陷阱开荒第一章:在 Red Vale 拿到 Clay Trap,打 Rust King 之前升到 5 级,并给 Clay Trap 用蜕变石和增幅石。
+  why: Fubgun 装备说明,B站译文一致(红河谷、锈污之王)。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.bilibili.com/opus/1280758569082290179
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Clay Trap
+  - Orb of Transmutation
+  - Orb of Augmentation
+  applies_to:
+  - qa
+- id: KN-0038
+  claim: 商店药剂换档的等级是 10、16、23、30、40、50、60 级,到这些等级回商店换药剂。
+  why: Fubgun 装备说明,B站译文一致;1.0 的实际药剂底子等级没用说明书数据核对。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.bilibili.com/opus/1280758569082290179
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  applies_to:
+  - qa
+- id: KN-0039
+  claim: 开荒生命药剂首选“即时回复比例”词缀;魔力药剂选回复量提高或每秒获得充能。
+  why: Fubgun 装备说明,B站译文一致;攻略的生命药剂搜索条件是即时回复比例 ≥20%(explicit.stat_2503377690)。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.bilibili.com/opus/1280758569082290179
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  applies_to:
+  - gear_targets
+- id: KN-0040
+  claim: 开荒期带品质的武器分解得磨刀石,带孔的装备分解得巧匠石(次要);稀有装卖商店换金币,金币留到第三、四章赌装备。
+  why: Fubgun 装备说明,B站译文一致。对过滤器的含义:开荒期带品质的武器和带孔装备有捡的价值;规则文件能不能按品质和孔数匹配,要先查生成器。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.bilibili.com/opus/1280758569082290179
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Blacksmith's Whetstone
+  - Artificer's Orb
+  applies_to:
+  - rules
+  - qa
+- id: KN-0041
+  claim: Fubgun 给了暗影陷阱开荒用的商店正则:只看匕首底子(Glass Shank、Crone Knife、Simple Dagger)和陷阱、饰品、防具几类,并命中移速、所有陷阱技能等级、附加伤害、40% 以上物理或 20–49% 抗性之一;正则按英文客户端写,繁中客户端要换成中文词。
+  why: 原文 Vendor Regex 一栏,原串记在频道笔记《2026-12-12-Fubgun暗影陷阱开荒》第 6 节。“繁中要换词”是按 KN-0017(国际服繁体搜索)推的,没在游戏里试。呼应 KN-0005(商店搜索框可粘正则)。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Glass Shank
+  - Crone Knife
+  - Simple Dagger
+  applies_to:
+  - qa
+- id: KN-0042
+  claim: 暗影陷阱开荒第一章 BOSS 顺序:Devourer(Mud Burrow)→ Beira(Clearfell)→ Areagne(Grelwood)→ Rust King(Red Vale);Devourer 可以跳过,但打了多给一颗辅助宝石和一颗技能宝石。
+  why: Fubgun 1–5 级说明;作者的速通路线。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  applies_to:
+  - qa
+- id: KN-0043
+  claim: 暗影陷阱开荒第一章技能宝石的获取顺序:海滩 Shroud → 营地 Viper Strike → Clearfell 拿 Ethereal Knives → Devourer 给的 2 级宝石做 Freezing Trap → Rust King 给的 3 级宝石做 Concussive Trap(多出来的做 Frost Bomb);辅助宝石顺序 Brutality I → Ice Bite I → Concentrated Area → Elemental Armament I。
+  why: Fubgun 1–5 级说明。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Shroud
+  - Viper Strike
+  - Ethereal Knives
+  - Freezing Trap
+  - Concussive Trap
+  - Frost Bomb
+  - Brutality I
+  - Ice Bite I
+  - Concentrated Area
+  - Elemental Armament I
+  applies_to:
+  - qa
+- id: KN-0044
+  claim: 暗影陷阱 1–5 级的打法:Shroud → Ethereal Knives(只在潜行中用)→ Freezing Trap;目标已带穿刺时用 Viper Strike 补伤害,否则丢 Shrapnel Trap;第一次升华后不再用 Ethereal Knives。
+  why: Fubgun 1–5 级与 15–30 级说明。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Shroud
+  - Ethereal Knives
+  - Freezing Trap
+  - Viper Strike
+  - Shrapnel Trap
+  applies_to:
+  - qa
+- id: KN-0045
+  claim: 暗影陷阱 6–51 级的核心循环是先用 Freezing Trap 冻住、再丢 Concussive Trap 收割;Concussive Trap 只在目标被冻住后用,是这一段打 BOSS 的主要伤害。
+  why: Fubgun 6–14、15–30、31–51 级说明一致。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Freezing Trap
+  - Concussive Trap
+  applies_to:
+  - qa
+- id: KN-0046
+  claim: 每个 Shrapnel Trap 给目标叠 3 层穿刺;打 BOSS 前预埋 4 个共 12 层,此时 2 个 Freezing Trap 应能冻住 BOSS;冻不住就在第 2 个 Freezing Trap 前再补 2 个 Shrapnel Trap。
+  why: Fubgun 6–14 与 31–51 级说明;“应能冻住”是作者经验,没有冻结积累的数值依据。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Shrapnel Trap
+  - Freezing Trap
+  applies_to:
+  - qa
+- id: KN-0047
+  claim: Shroud 是暗影陷阱的核心技能:使用时返还陷阱 1 次冷却,击杀任意怪后重置;要用 Shroud,第二武器组必须放匕首(攻略用 Crone Knife ×2)。
+  why: Fubgun 各等级段说明和装备栏(武器组 2 是两把 Crone Knife)。对装备门槛的含义:暗影陷阱的第二武器组要留给匕首。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Shroud
+  - Crone Knife
+  applies_to:
+  - qa
+  - gear_targets
+- id: KN-0048
+  claim: 暗影陷阱用 Frost Bomb 上曝露;Frost Bomb 的宝石等级要跟上,否则曝露挂不上。
+  why: Fubgun 15–30 级说明;“挂不上”的具体机制攻略没解释。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Frost Bomb
+  - Potent Exposure
+  applies_to:
+  - qa
+- id: KN-0049
+  claim: Freezing Mark(攻略在 22 级起用)让冻结更快,并对正被冻结的目标附加 30% 冰霜伤害,用在 BOSS 和稀有怪上;22 级前用 Thunderstorm 的淋湿效果加快冻结积累。
+  why: Fubgun 6–14 与 15–30 级说明;30% 是攻略写的数,没对照宝石面板。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Freezing Mark
+  - Thunderstorm
+  applies_to:
+  - qa
+- id: KN-0050
+  claim: 暗影陷阱 31–51 级的 BOSS 连招:预埋 4 个 Shrapnel Trap → Frost Bomb → Freezing Mark → Elemental Weakness → 2 个 Freezing Trap → 冻住后 Shroud 并丢 4 个 Concussive Trap → Detonate;有 30 点黑暗(darkness)时 Detonate 让这 4 个震荡陷阱多造成 60% 伤害。
+  why: Fubgun 31–51 级说明;60% 是攻略写的数。Freezing Trap 配 Deep Freeze 延长冻结,方便接 Shroud 和 Detonate。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Shrapnel Trap
+  - Frost Bomb
+  - Freezing Mark
+  - Elemental Weakness
+  - Freezing Trap
+  - Shroud
+  - Concussive Trap
+  - Detonate
+  - Deep Freeze
+  applies_to:
+  - qa
+- id: KN-0051
+  claim: Fubgun 开荒篇原先有一栏“52+ cluster”(52 级换成偏物理的 Cluster Trap 打法),开服当天(2026-12-12)已从原文删掉,52 级以后只剩震荡陷阱一栏;B站译文还是删之前的旧版,仍带集群陷阱那一段。别按 B站那一段规划 52 级以后的打法。
+  why: 原文 2026-12-12 读了两次:北京时间 13:45 左右还有“52+ cluster”一栏(Cluster Trap 打 BOSS 和稀有怪、Electrocution Trap 电击穿刺、Null Trap 清怪;作者当时写“可能还要加一个 Freezing Trap,到了再看”,那套连招没验证过),17:10 左右这一栏已经不在。删的原因作者没写;B站译者 12-10 在视频简介里说集群陷阱很可能开服前被削弱,没核实。Cluster Trap 会不会用在终局,要等终局篇能读到内容再看。旧栏的配置记在频道笔记第 4 节。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.bilibili.com/opus/1280758569082290179
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.bilibili.com/video/BV1uQCjzREV8/
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Cluster Trap
+  - Electrocution Trap
+  - Null Trap
+  applies_to:
+  - qa
+- id: KN-0052
+  claim: 暗影陷阱 52 级以后,Fubgun 开荒篇只给一套配置(“52+ concussive”一栏):继续 31–51 级的冻结 + Concussive Trap 打法,BOSS 连招不变;Concussive Trap 加第四个辅助 Cold Attunement,技能栏不再带 Fire Trap,升华第三项写的是 Cadigan's Masterwork。
+  why: 原文“52+ concussive”一栏,2026-12-12 北京时间 17:10 左右读。原文之前还有一栏集群陷阱的配置,同一天被删(见 KN-0051),所以这一栏从备选变成 52 级以后的唯一路线。这一栏里 Elemental Weakness 的辅助是 Prolonged Duration I 和 Efficiency I(31–51 级是 Heightened Curse 和 Efficiency I)。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Concussive Trap
+  - Freezing Trap
+  - Detonate
+  - Cold Attunement
+  applies_to:
+  - qa
+- id: KN-0053
+  claim: Despair 在第三次升华之后才强;第三次升华试炼之前,暗影陷阱集群版的诅咒先用 Vulnerability。
+  why: 出自原文“52+ cluster”一栏的说明;这一栏 2026-12-12 当天被原文删掉(见 KN-0051),现在的开荒篇里用到的诅咒只有 Elemental Weakness,所以这条标“可能过期”,不当依据。等终局篇能读到内容时复核:终局若用 Despair 再改回有效,否则推翻。原因攻略没展开。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 可能过期
+  refs:
+  - Despair
+  - Vulnerability
+  applies_to:
+  - qa
+- id: KN-0054
+  claim: 'Fubgun 暗影陷阱的升华是 Infiltrator,升华点顺序:Expert Planning → Target: The Lord''s Labyrinth → 第三项;第三项在 51 级以前各栏写的是 Target: Maligaro''s Workshop,在 52 级以后那一栏写的是 Cadigan''s Masterwork。'
+  why: 原文各等级段的天赋说明,2026-12-12 读;两处写法不同,作者没说明以哪个为准。天赋树本体是画布,节点路线没读到。B站把 Infiltrator 译作渗透者。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.bilibili.com/opus/1280758569082290179
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  applies_to:
+  - qa
+- id: KN-0055
+  claim: Dart Traps 配 Living Lightning II 会在使用陷阱时自动触发,活体闪电命中时引出穿刺;攻略从 31 级起一直带这组(加 Chain II 和 Fork)。
+  why: 机制说明出自原文“52+ cluster”一栏,2026-12-12 北京时间 13:45 左右读到,同一天这一栏被删(见 KN-0051);这组宝石的配置在 31–51 级和 52 级以后两栏里都还在。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Dart Traps
+  - Living Lightning II
+  - Chain II
+  - Fork
+  applies_to:
+  - qa
+- id: KN-0056
+  claim: 暗影陷阱开荒的精魂安排:6 级起开 Herald of Ice(30 精魂);31 级起再开 Scrap Collector(30 精魂,配 Harmonic Remnants II),共 60,52 级以后不变。
+  why: 原文各等级段的精魂预算(30、30、60、60)和技能栏。按原文任务奖励(精魂 +30、+30、+40)算,这 60 点不用靠装备。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Herald of Ice
+  - Scrap Collector
+  - Harmonic Remnants II
+  applies_to:
+  - qa
+- id: KN-0057
+  claim: Fubgun 暗影陷阱开荒的任务奖励选择:第三章 Venom Draught 选眩晕阈值提高 25%;第二章 Valley of the Titans 的勋章二选一(护符充能获取量提高 30% 或护符栏位 +1),原文和 B站译文都没标选哪个。
+  why: 原文任务奖励列表与 B站“剧情天赋选择”一段;第四章列的几项(抗性 +5%、全局防御 +30%、药剂生命回复 +30%)没有别的选项可比。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.bilibili.com/opus/1280758569082290179
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  applies_to:
+  - qa
+- id: KN-0058
+  claim: 暗影陷阱开荒的属性需求随等级段变化:6–14 级 力 15 / 敏 5 / 智 10,31–51 级 力 40 / 敏 20 / 智 60,52 级以后 力 35 / 敏 20 / 智 55;天赋属性点默认点敏捷,其余靠带属性的项链和带力量的腰带补。
+  why: 原文各等级段“辅助宝石属性需求”和天赋说明。15–30 级原文读到力 35 / 敏 10 / 智 35,B站截图是智 50,两处不一致,没写进结论。对装备门槛的含义:腰带和项链要留属性词缀位。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  - type: url
+    ref: https://www.bilibili.com/opus/1280758569082290179
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Stellar Amulet
+  - Wide Belt
+  applies_to:
+  - gear_targets
+- id: KN-0059
+  claim: 截至 2026-12-12(开服十来个小时),Fubgun 暗影陷阱开荒攻略还在边玩边改:当天删掉了 52 级集群陷阱一栏(见 KN-0051);评论区评价不一,有人反映陷阱太多、连招繁琐、伤害不足,有人认为 10–16 级用 Viper Strike 当主技能更强,也有人打到第五章认为冻结、穿刺、引出这套可用;终局篇页面只有任务奖励,装备和技能还读不到。
+  why: 原文页面评论(约 70 条)和终局篇页面,2026-12-12 读了两次;评论是玩家体感,不是数据。终局篇页面显示作者的角色已经 83 级,但装备栏是空的,有评论说页面显示不出内容。用途:决定是否照这篇配装前,要知道它还在变,隔几天要重读。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide
+    date: '2026-12-12'
+  - type: url
+    ref: https://mobalytics.gg/poe-2/builds/fubgun-shadow-endgame-build-guide
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-12'
+  status: 有效
+  refs:
+  - Viper Strike
+  applies_to:
+  - qa

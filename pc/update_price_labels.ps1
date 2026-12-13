@@ -31,6 +31,28 @@ function Invoke-Git {
     $global:LASTEXITCODE = $LASTEXITCODE
 }
 
+# 开机登录后网络/代理可能还没起来(2026-12-13 实测:登录后 2 分钟仍连不上 GitHub):失败就等 30 秒重试,最多 5 次
+function Invoke-GitPull {
+    for ($i = 1; $i -le 5; $i++) {
+        Invoke-Git pull --rebase --autostash -q
+        if (-not $LASTEXITCODE) { return }
+        if ($i -lt 5) { Write-Warning "git pull 失败(第 $i 次),30 秒后重试"; Start-Sleep -Seconds 30 }
+    }
+}
+
+# 推送失败可能是网络,也可能是远端在本次运行期间有了新提交:等一会儿、先 rebase 再推
+function Invoke-GitPush {
+    for ($i = 1; $i -le 5; $i++) {
+        Invoke-Git push -q
+        if (-not $LASTEXITCODE) { return }
+        if ($i -lt 5) {
+            Write-Warning "git push 失败(第 $i 次),30 秒后重试"; Start-Sleep -Seconds 30
+            Invoke-Git pull --rebase --autostash -q
+        }
+    }
+    Write-Warning '状态提交没推上去,留在本地,下次运行再推'
+}
+
 function New-SingleEntryZip([string]$Source, [string]$EntryPath, [string]$ZipPath) {
     Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem
     Remove-Item -LiteralPath $ZipPath -Force -ErrorAction SilentlyContinue
@@ -44,8 +66,8 @@ function New-SingleEntryZip([string]$Source, [string]$EntryPath, [string]$ZipPat
 
 try {
     if (Test-GameRunning) { $status = '跳过'; $detail = '游戏正在运行'; return }
-    Invoke-Git pull --rebase --autostash -q
-    if ($LASTEXITCODE) { Write-Warning "git pull 失败(退出码 $LASTEXITCODE),用本地已有数据继续" }
+    Invoke-GitPull
+    if ($LASTEXITCODE) { Write-Warning "git pull 重试后仍失败(退出码 $LASTEXITCODE),用本地已有数据继续" }
     if ($Prices) {
         $csv = Get-Item -LiteralPath $Prices
     }
@@ -125,7 +147,7 @@ finally {
         Set-Content -Path (Join-Path $rp 'latest.md') -Value $md -Encoding UTF8
         Invoke-Git add reports/pc/latest.md
         Invoke-Git commit -q -m "pc: 名字标价补丁 $status $(Get-Date -Format 'yyyy-MM-dd HH:mm')" -- reports/pc/latest.md
-        Invoke-Git push -q   # 没有推送权限就留在本地
+        Invoke-GitPush   # 推不上去(没权限/没网)就留在本地,下次运行再推
     }
     Stop-Transcript | Out-Null
 }

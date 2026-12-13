@@ -31,11 +31,12 @@ sources:
     current: {json: data/ref/game_version.json, key: patch}
     # 两个补丁汇总站,取较新的:poepatchnotes 12-13 06:19Z 还停在 Hotfix 5,poe2k 04:00Z 前已列出 Hotfix 6。
     # 官方补丁帖要 JS 才能打开,所以不直接读官方站;poe2k 每条热修都链到官方帖。
+    # poe2k 页面上也有 PoE1 的版本号(3.27.0 等),所以版本号首位只认 0–2(PoE2 是 0.x / 1.x)。
     upstream:
       - {kind: url_text, url: "https://poepatchnotes.com/poe2", strip_html: true, pick: max,
-         pattern: '(\d+\.\d+\.\d+[a-z]?(?:\s+Hotfix\s+\d+)?)'}
+         pattern: '\b([0-2]\.\d+\.\d+[a-z]?(?:\s+Hotfix\s+\d+)?)'}
       - {kind: url_text, url: "https://poe2k.com/db/patch-notes/hotfixes", strip_html: true, pick: max,
-         pattern: '(\d+\.\d+\.\d+[a-z]?(?:\s+Hotfix\s+\d+)?)'}
+         pattern: '\b([0-2]\.\d+\.\d+[a-z]?(?:\s+Hotfix\s+\d+)?)'}
     compare: version
     refresh: >-
       读官方补丁说明,改 data/ref/game_version.json:version 写三段(热修不升三段号),patch 写完整热修号

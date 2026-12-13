@@ -185,16 +185,20 @@ def test_main_records_round_when_preparation_fails(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)
     (tmp_path / "data" / "ref").mkdir(parents=True)
     (tmp_path / "data" / "ref" / "leagues.json").write_text(json.dumps({"result": [{"id": "Standard"}]}))
+    # main() 按当天(UTC)写文件,所以先跑的这一轮也记在当天;原来写死 2026-12-12,过了那天这条测试就挂
+    from datetime import datetime, timezone
+    day = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    seed_ts = f"{day}T00:00:00Z"
     run("Standard", [T], FakeClient(n=16), RATES, div_ex=200, out_dir=tmp_path / "data" / "templates",
-        ts="2026-12-12T02:05:00Z")
+        ts=seed_ts)
 
     def boom(league):
         raise RuntimeError("cx 和 poe.ninja 都没有 Div:Ex")
     monkeypatch.setattr(anchor, "anchor_for", boom)
     assert main(["--templates", "none.yaml"]) == 2
     d = tmp_path / "data" / "templates" / "standard"
-    rounds = json.loads((d / "2026-12-12.json").read_text())["rounds"]
+    rounds = json.loads((d / f"{day}.json").read_text())["rounds"]
     assert len(rounds) == 2 and "RuntimeError" in rounds[-1]["stopped"] and rounds[-1]["results"] == []
     latest = json.loads((d / "latest.json").read_text())
-    assert latest["updated"] == "2026-12-12T02:05:00Z"            # 价格数据没变,只记下失败的这一轮
-    assert "RuntimeError" in latest["last_round"]["stopped"] and latest["last_round"]["ts"] > latest["updated"]
+    assert latest["updated"] == seed_ts                           # 价格数据没变,只记下失败的这一轮
+    assert "RuntimeError" in latest["last_round"]["stopped"] and latest["last_round"]["ts"] >= latest["updated"]

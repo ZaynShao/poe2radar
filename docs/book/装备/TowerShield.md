@@ -81,7 +81,7 @@
 | T10 | Healthy | 6 | +(20-29) to maximum Life | 1000 |
 | T11 | Hale | 1 | +(10-19) to maximum Life | 1000 |
 
-#### LocalArmourAndStunThreshold:#% increased Armour(交易网站 explicit.stat_2866361420, explicit.stat_915769802;繁中 增加#%護甲值)
+#### LocalArmourAndStunThreshold:#% increased Armour (Local)(交易网站 explicit.stat_1062208444, explicit.stat_915769802;繁中 增加#%護甲值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -92,7 +92,7 @@
 | T5 | Crab's | 19 | (14-20)% increased Armour<br>+(14-24) to Stun Threshold | 1000 |
 | T6 | Beetle's | 10 | (6-13)% increased Armour<br>+(8-13) to Stun Threshold | 1000 |
 
-#### LocalIncreasedBlockPercentage:#% increased Block chance(交易网站 explicit.stat_4147897060;繁中 增加#%格擋率)
+#### LocalIncreasedBlockPercentage:#% increased Block chance (Local)(交易网站 explicit.stat_2481353198;繁中 增加#%格擋率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -100,7 +100,7 @@
 | T2 | Unrelenting | 33 | (20-24)% increased Block chance | 1000 |
 | T3 | Steadfast | 1 | (15-19)% increased Block chance | 1000 |
 
-#### LocalPhysicalDamageReductionRating:# to Armour(交易网站 explicit.stat_809229260;繁中 #護甲值)
+#### LocalPhysicalDamageReductionRating:# to Armour (Local)(交易网站 explicit.stat_3484657501;繁中 #護甲值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -115,7 +115,7 @@
 | T9 | Studded | 8 | +(28-56) to Armour | 1000 |
 | T10 | Lacquered | 1 | +(16-27) to Armour | 1000 |
 
-#### LocalPhysicalDamageReductionRatingPercent:#% increased Armour(交易网站 explicit.stat_2866361420;繁中 增加#%護甲值)
+#### LocalPhysicalDamageReductionRatingPercent:#% increased Armour (Local)(交易网站 explicit.stat_1062208444;繁中 增加#%護甲值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

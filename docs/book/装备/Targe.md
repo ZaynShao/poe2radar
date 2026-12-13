@@ -93,7 +93,7 @@
 | T5 | Commander's | 19 | (14-20)% increased Armour and Evasion<br>+(14-24) to Stun Threshold | 1000 |
 | T6 | Captain's | 10 | (6-13)% increased Armour and Evasion<br>+(8-13) to Stun Threshold | 1000 |
 
-#### LocalBaseArmourAndEvasionRating:# to Armour(交易网站 explicit.stat_809229260, explicit.stat_2144192055;繁中 #護甲值)
+#### LocalBaseArmourAndEvasionRating:# to Armour (Local)(交易网站 explicit.stat_3484657501, explicit.stat_53045048;繁中 #護甲值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -105,7 +105,7 @@
 | T6 | Pliant | 16 | +(17-46) to Armour<br>+(11-41) to Evasion Rating | 1000 |
 | T7 | Supple | 1 | +(9-16) to Armour<br>+(6-10) to Evasion Rating | 1000 |
 
-#### LocalIncreasedBlockPercentage:#% increased Block chance(交易网站 explicit.stat_4147897060;繁中 增加#%格擋率)
+#### LocalIncreasedBlockPercentage:#% increased Block chance (Local)(交易网站 explicit.stat_2481353198;繁中 增加#%格擋率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

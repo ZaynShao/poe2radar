@@ -46,7 +46,7 @@
 | T5 | Infusing | 16 | (48-71)% increased Elemental Damage with Attacks | 500 |
 | T6 | Catalysing | 4 | (34-47)% increased Elemental Damage with Attacks | 500 |
 
-#### LocalAccuracyRating:# to Accuracy Rating(交易网站 explicit.stat_803737631;繁中 #命中值)
+#### LocalAccuracyRating:# to Accuracy Rating (Local)(交易网站 explicit.stat_691932474;繁中 #命中值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -91,7 +91,7 @@
 | T9 | Smouldering | 8 | Adds (5-9) to (9-15) Fire Damage | 未知 |
 | T10 | Heated | 1 | Adds (2-4) to (5-7) Fire Damage | 未知 |
 
-#### LocalIncreasedPhysicalDamagePercentAndAccuracyRating:#% increased Physical Damage(交易网站 explicit.stat_1509134228, explicit.stat_803737631;繁中 增加#%物理傷害)
+#### LocalIncreasedPhysicalDamagePercentAndAccuracyRating:#% increased Physical Damage(交易网站 explicit.stat_1509134228, explicit.stat_691932474;繁中 增加#%物理傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -161,7 +161,7 @@
 | T7 | of the Lynx | 11 | +(9-12) to Dexterity | 未知 |
 | T8 | of the Mongoose | 1 | +(5-8) to Dexterity | 未知 |
 
-#### GlobalIncreaseTrapSkillGemLevelWeapon:+5 to Level of all Trap Skills(交易网站 无;繁中 无)
+#### GlobalIncreaseTrapSkillGemLevelWeapon:# to Level of all Trap Skills(交易网站 explicit.stat_239953100;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -246,7 +246,7 @@
 | T5 | of Anger | 21 | +(12-13)% to Critical Damage Bonus | 1000 |
 | T6 | of Ire | 8 | +(10-11)% to Critical Damage Bonus | 1000 |
 
-#### LocalIncreasedAttackSpeed:#% increased Attack Speed(交易网站 explicit.stat_681332047;繁中 增加#%攻擊速度)
+#### LocalIncreasedAttackSpeed:#% increased Attack Speed (Local)(交易网站 explicit.stat_210067635;繁中 增加#%攻擊速度)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -256,7 +256,7 @@
 | T4 | of Ease | 11 | (8-10)% increased Attack Speed | 1000 |
 | T5 | of Skill | 1 | (5-7)% increased Attack Speed | 未知 |
 
-#### LocalLightRadiusAndAccuracy:#% increased Light Radius(交易网站 explicit.stat_1263695895, explicit.stat_803737631;繁中 增加#%照亮範圍)
+#### LocalLightRadiusAndAccuracy:#% increased Light Radius(交易网站 explicit.stat_1263695895, explicit.stat_691932474;繁中 增加#%照亮範圍)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -286,7 +286,7 @@
 | T3 | of the Arid | 38 | Leeches (6-6.9)% of Physical Damage as Mana | 1000 |
 | T4 | of the Parched | 21 | Leeches (5-5.9)% of Physical Damage as Mana | 1000 |
 
-#### TrapCooldownRecoveryWeapon:(32-38)% increased Cooldown Recovery Rate for throwing Traps(交易网站 无;繁中 无)
+#### TrapCooldownRecoveryWeapon:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -294,7 +294,7 @@
 | T2 | of Recycling | 66 | (24-31)% increased Cooldown Recovery Rate for throwing Traps | 未知 |
 | T3 | of Tinkering | 42 | (15-23)% increased Cooldown Recovery Rate for throwing Traps | 未知 |
 
-#### TrapGlobalLimit:+2 to Trap Limit(交易网站 无;繁中 无)
+#### TrapGlobalLimit:# to Trap Limit(交易网站 explicit.stat_1010044143;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

@@ -231,7 +231,7 @@
 |---|---|---|---|---|
 | T1 | Burning | 1 | (8-12)% increased Ignite Magnitude | 100 |
 
-#### ImpaleEffect:(8-12)% increased Impale Magnitude(交易网站 无;繁中 无)
+#### ImpaleEffect:#% increased Impale Magnitude(交易网站 explicit.stat_859094198;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -267,7 +267,7 @@
 |---|---|---|---|---|
 | T1 | Chaotic | 1 | (8-12)% increased Chaos Damage | 100 |
 
-#### IncreasedDaggerDamageForJewel:(9-12)% increased Damage with Daggers(交易网站 无;繁中 无)
+#### IncreasedDaggerDamageForJewel:#% increased Damage with Daggers(交易网站 explicit.stat_3586984690;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -285,7 +285,7 @@
 |---|---|---|---|---|
 | T1 | Monk's | 1 | (9-12)% increased Damage with Quarterstaves | 100 |
 
-#### IncreasedSwordDamageForJewel:(9-12)% increased Damage with Swords(交易网站 无;繁中 无)
+#### IncreasedSwordDamageForJewel:#% increased Damage with Swords(交易网站 explicit.stat_83050999;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -447,7 +447,7 @@
 |---|---|---|---|---|
 | T1 | Shaman's | 1 | (12-16)% increased Totem Damage | 100 |
 
-#### TrapDamage:(9-12)% increased Trap Damage(交易网站 无;繁中 无)
+#### TrapDamage:#% increased Trap Damage(交易网站 explicit.stat_2941585404;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -953,7 +953,7 @@
 |---|---|---|---|---|
 | T1 | of Apocalypse | 1 | (6-10)% Surpassing Chance to create an additional Fissure | 未知 |
 
-#### TrapCooldownRecovery:(6-10)% increased Cooldown Recovery Rate for throwing Traps(交易网站 无;繁中 无)
+#### TrapCooldownRecovery:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1073,7 +1073,7 @@
 |---|---|---|---|---|
 | T1 | Heralding | 1 | Herald Skills deal (16-24)% increased Damage | 100 |
 
-#### ImpaleEffect:(8-12)% increased Impale Magnitude(交易网站 无;繁中 无)
+#### ImpaleEffect:#% increased Impale Magnitude(交易网站 explicit.stat_859094198;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1429,7 +1429,7 @@
 |---|---|---|---|---|
 | T1 | of Biding | 1 | (16-24)% increased Stun Threshold while Parrying | 100 |
 
-#### TrapCooldownRecovery:(6-10)% increased Cooldown Recovery Rate for throwing Traps(交易网站 无;繁中 无)
+#### TrapCooldownRecovery:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1531,7 +1531,7 @@
 |---|---|---|---|---|
 | T1 | Beating | 1 | (9-12)% increased Damage with Maces | 100 |
 
-#### IncreasedSwordDamageForJewel:(9-12)% increased Damage with Swords(交易网站 无;繁中 无)
+#### IncreasedSwordDamageForJewel:#% increased Damage with Swords(交易网站 explicit.stat_83050999;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1863,7 +1863,7 @@
 |---|---|---|---|---|
 | T1 | Chaotic | 1 | (8-12)% increased Chaos Damage | 100 |
 
-#### IncreasedDaggerDamageForJewel:(9-12)% increased Damage with Daggers(交易网站 无;繁中 无)
+#### IncreasedDaggerDamageForJewel:#% increased Damage with Daggers(交易网站 explicit.stat_3586984690;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1905,7 +1905,7 @@
 |---|---|---|---|---|
 | T1 | Jolting | 1 | (10-15)% increased Magnitude of Shock you inflict | 100 |
 
-#### TrapDamage:(9-12)% increased Trap Damage(交易网站 无;繁中 无)
+#### TrapDamage:#% increased Trap Damage(交易网站 explicit.stat_2941585404;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -2123,7 +2123,7 @@
 |---|---|---|---|---|
 | T1 | of Barriers | 1 | Add (8-12)% of maximum Energy Shield to your Stun Threshold | 100 |
 
-#### TrapCooldownRecovery:(6-10)% increased Cooldown Recovery Rate for throwing Traps(交易网站 无;繁中 无)
+#### TrapCooldownRecovery:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -2345,7 +2345,7 @@
 |---|---|---|---|---|
 | T1 | Burning | 1 | (4-6)% increased Ignite Magnitude | 100 |
 
-#### ImpaleEffect:(2-3)% increased Impale Magnitude(交易网站 无;繁中 无)
+#### ImpaleEffect:#% increased Impale Magnitude(交易网站 explicit.stat_859094198;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -2375,7 +2375,7 @@
 |---|---|---|---|---|
 | T1 | Chaotic | 1 | (1-2)% increased Chaos Damage | 100 |
 
-#### IncreasedDaggerDamageForJewel:(1-2)% increased Damage with Daggers(交易网站 无;繁中 无)
+#### IncreasedDaggerDamageForJewel:#% increased Damage with Daggers(交易网站 explicit.stat_3586984690;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -2393,7 +2393,7 @@
 |---|---|---|---|---|
 | T1 | Monk's | 1 | (1-2)% increased Damage with Quarterstaves | 100 |
 
-#### IncreasedSwordDamageForJewel:(1-2)% increased Damage with Swords(交易网站 无;繁中 无)
+#### IncreasedSwordDamageForJewel:#% increased Damage with Swords(交易网站 explicit.stat_83050999;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -2411,7 +2411,7 @@
 |---|---|---|---|---|
 | T1 | Greater | 1 | Upgrades Radius to Medium | 未知 |
 
-#### JewelRadiusLargerRadiusTwo:Upgrades Radius to Medium(交易网站 explicit.stat_3891355829|1, explicit.stat_3891355829|2, explicit.stat_3891355829|3, explicit.stat_1060572482;繁中 无)
+#### JewelRadiusLargerRadiusTwo:Upgrades Radius to Medium(交易网站 explicit.stat_3891355829|1, explicit.stat_3891355829|2, explicit.stat_3891355829|3, explicit.stat_1060572482;繁中 增加#%範圍內小型天賦的效果)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -2567,7 +2567,7 @@
 |---|---|---|---|---|
 | T1 | Shaman's | 1 | (2-3)% increased Totem Damage | 100 |
 
-#### TrapDamage:(1-2)% increased Trap Damage(交易网站 无;繁中 无)
+#### TrapDamage:#% increased Trap Damage(交易网站 explicit.stat_2941585404;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -3067,7 +3067,7 @@
 |---|---|---|---|---|
 | T1 | of Apocalypse | 1 | (3-4)% Surpassing Chance to create an additional Fissure | 未知 |
 
-#### TrapCooldownRecovery:(3-4)% increased Cooldown Recovery Rate for throwing Traps(交易网站 无;繁中 无)
+#### TrapCooldownRecovery:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -3187,7 +3187,7 @@
 |---|---|---|---|---|
 | T1 | Heralding | 1 | Herald Skills deal (2-4)% increased Damage | 100 |
 
-#### ImpaleEffect:(2-3)% increased Impale Magnitude(交易网站 无;繁中 无)
+#### ImpaleEffect:#% increased Impale Magnitude(交易网站 explicit.stat_859094198;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -3217,7 +3217,7 @@
 |---|---|---|---|---|
 | T1 | Greater | 1 | Upgrades Radius to Medium | 未知 |
 
-#### JewelRadiusLargerRadiusTwo:Upgrades Radius to Medium(交易网站 explicit.stat_3891355829|1, explicit.stat_3891355829|2, explicit.stat_3891355829|3, explicit.stat_1060572482;繁中 无)
+#### JewelRadiusLargerRadiusTwo:Upgrades Radius to Medium(交易网站 explicit.stat_3891355829|1, explicit.stat_3891355829|2, explicit.stat_3891355829|3, explicit.stat_1060572482;繁中 增加#%範圍內小型天賦的效果)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -3555,7 +3555,7 @@
 |---|---|---|---|---|
 | T1 | of Biding | 1 | (8-12)% increased Stun Threshold while Parrying | 100 |
 
-#### TrapCooldownRecovery:(3-4)% increased Cooldown Recovery Rate for throwing Traps(交易网站 无;繁中 无)
+#### TrapCooldownRecovery:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -3657,7 +3657,7 @@
 |---|---|---|---|---|
 | T1 | Beating | 1 | (1-2)% increased Damage with Maces | 100 |
 
-#### IncreasedSwordDamageForJewel:(1-2)% increased Damage with Swords(交易网站 无;繁中 无)
+#### IncreasedSwordDamageForJewel:#% increased Damage with Swords(交易网站 explicit.stat_83050999;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -3675,7 +3675,7 @@
 |---|---|---|---|---|
 | T1 | Greater | 1 | Upgrades Radius to Medium | 未知 |
 
-#### JewelRadiusLargerRadiusTwo:Upgrades Radius to Medium(交易网站 explicit.stat_3891355829|1, explicit.stat_3891355829|2, explicit.stat_3891355829|3, explicit.stat_1060572482;繁中 无)
+#### JewelRadiusLargerRadiusTwo:Upgrades Radius to Medium(交易网站 explicit.stat_3891355829|1, explicit.stat_3891355829|2, explicit.stat_3891355829|3, explicit.stat_1060572482;繁中 增加#%範圍內小型天賦的效果)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -4007,7 +4007,7 @@
 |---|---|---|---|---|
 | T1 | Chaotic | 1 | (1-2)% increased Chaos Damage | 100 |
 
-#### IncreasedDaggerDamageForJewel:(1-2)% increased Damage with Daggers(交易网站 无;繁中 无)
+#### IncreasedDaggerDamageForJewel:#% increased Damage with Daggers(交易网站 explicit.stat_3586984690;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -4019,7 +4019,7 @@
 |---|---|---|---|---|
 | T1 | Greater | 1 | Upgrades Radius to Medium | 未知 |
 
-#### JewelRadiusLargerRadiusTwo:Upgrades Radius to Medium(交易网站 explicit.stat_3891355829|1, explicit.stat_3891355829|2, explicit.stat_3891355829|3, explicit.stat_1060572482;繁中 无)
+#### JewelRadiusLargerRadiusTwo:Upgrades Radius to Medium(交易网站 explicit.stat_3891355829|1, explicit.stat_3891355829|2, explicit.stat_3891355829|3, explicit.stat_1060572482;繁中 增加#%範圍內小型天賦的效果)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -4061,7 +4061,7 @@
 |---|---|---|---|---|
 | T1 | Jolting | 1 | (5-7)% increased Magnitude of Shock you inflict | 100 |
 
-#### TrapDamage:(1-2)% increased Trap Damage(交易网站 无;繁中 无)
+#### TrapDamage:#% increased Trap Damage(交易网站 explicit.stat_2941585404;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -4285,7 +4285,7 @@
 |---|---|---|---|---|
 | T1 | of Barriers | 1 | Add (1-2)% of maximum Energy Shield to your Stun Threshold | 100 |
 
-#### TrapCooldownRecovery:(3-4)% increased Cooldown Recovery Rate for throwing Traps(交易网站 无;繁中 无)
+#### TrapCooldownRecovery:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

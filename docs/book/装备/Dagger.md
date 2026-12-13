@@ -46,7 +46,7 @@
 | T5 | Infusing | 16 | (36-52)% increased Elemental Damage with Attacks | 500 |
 | T6 | Catalysing | 4 | (19-35)% increased Elemental Damage with Attacks | 500 |
 
-#### LocalAccuracyRating:# to Accuracy Rating(交易网站 explicit.stat_803737631;繁中 #命中值)
+#### LocalAccuracyRating:# to Accuracy Rating (Local)(交易网站 explicit.stat_691932474;繁中 #命中值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -90,7 +90,7 @@
 | T9 | Smouldering | 8 | Adds (4-6) to (7-10) Fire Damage | 未知 |
 | T10 | Heated | 1 | Adds (1-2) to (3-5) Fire Damage | 未知 |
 
-#### LocalIncreasedPhysicalDamagePercentAndAccuracyRating:#% increased Physical Damage(交易网站 explicit.stat_1509134228, explicit.stat_803737631;繁中 增加#%物理傷害)
+#### LocalIncreasedPhysicalDamagePercentAndAccuracyRating:#% increased Physical Damage(交易网站 explicit.stat_1509134228, explicit.stat_691932474;繁中 增加#%物理傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -258,7 +258,7 @@
 | T5 | of Anger | 21 | +(12-13)% to Critical Damage Bonus | 1000 |
 | T6 | of Ire | 8 | +(10-11)% to Critical Damage Bonus | 1000 |
 
-#### LocalIncreasedAttackSpeed:#% increased Attack Speed(交易网站 explicit.stat_681332047;繁中 增加#%攻擊速度)
+#### LocalIncreasedAttackSpeed:#% increased Attack Speed (Local)(交易网站 explicit.stat_210067635;繁中 增加#%攻擊速度)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -271,7 +271,7 @@
 | T7 | of Ease | 11 | (8-10)% increased Attack Speed | 1000 |
 | T8 | of Skill | 1 | (5-7)% increased Attack Speed | 未知 |
 
-#### LocalLightRadiusAndAccuracy:#% increased Light Radius(交易网站 explicit.stat_1263695895, explicit.stat_803737631;繁中 增加#%照亮範圍)
+#### LocalLightRadiusAndAccuracy:#% increased Light Radius(交易网站 explicit.stat_1263695895, explicit.stat_691932474;繁中 增加#%照亮範圍)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

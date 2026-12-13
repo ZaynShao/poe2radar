@@ -1956,12 +1956,14 @@
     "id": "strength_skill_gem_level_+",
     "max": 1,
     "min": 1,
-    "trade_text": null
+    "trade_text": "# to Level of all Skills with a Strength requirement"
    }
   ],
   "text": "+1 to Level of all Skills with a Strength requirement",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2339012908"
+  ],
+  "trade_text": "# to Level of all Skills with a Strength requirement",
   "weight": null,
   "zh": null
  },
@@ -1975,12 +1977,14 @@
     "id": "base_reservation_efficiency_+%",
     "max": 40,
     "min": 30,
-    "trade_text": null
+    "trade_text": "#% increased Reservation Efficiency of Skills"
    }
   ],
   "text": "(30-40)% increased Reservation Efficiency of Skills",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2587176568"
+  ],
+  "trade_text": "#% increased Reservation Efficiency of Skills",
   "weight": null,
   "zh": null
  },
@@ -1994,12 +1998,14 @@
     "id": "cold_damage_taken_%_as_fire",
     "max": 30,
     "min": 18,
-    "trade_text": null
+    "trade_text": "#% of Cold Damage from Hits taken as Fire Damage"
    }
   ],
   "text": "(18-30)% of Cold Damage from Hits taken as Fire Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_1189760108"
+  ],
+  "trade_text": "#% of Cold Damage from Hits taken as Fire Damage",
   "weight": null,
   "zh": null
  },
@@ -2013,12 +2019,14 @@
     "id": "lightning_damage_taken_%_as_fire",
     "max": 30,
     "min": 18,
-    "trade_text": null
+    "trade_text": "#% of Lightning Damage from Hits taken as Fire Damage"
    }
   ],
   "text": "(18-30)% of Lightning Damage from Hits taken as Fire Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3375859421"
+  ],
+  "trade_text": "#% of Lightning Damage from Hits taken as Fire Damage",
   "weight": null,
   "zh": null
  },
@@ -2032,12 +2040,14 @@
     "id": "physical_damage_taken_%_as_fire",
     "max": 10,
     "min": 6,
-    "trade_text": null
+    "trade_text": "#% of Physical Damage from Hits taken as Fire Damage"
    }
   ],
   "text": "(6-10)% of Physical Damage from Hits taken as Fire Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3342989455"
+  ],
+  "trade_text": "#% of Physical Damage from Hits taken as Fire Damage",
   "weight": null,
   "zh": null
  },
@@ -2051,12 +2061,14 @@
     "id": "ancestral_boosted_attack_damage_+%",
     "max": 60,
     "min": 40,
-    "trade_text": null
+    "trade_text": "Ancestrally Boosted Attacks deal #% increased Damage"
    }
   ],
   "text": "Ancestrally Boosted Attacks deal (40-60)% increased Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3248534916"
+  ],
+  "trade_text": "Ancestrally Boosted Attacks deal #% increased Damage",
   "weight": null,
   "zh": null
  },
@@ -2112,14 +2124,16 @@
     "id": "chance_to_gain_1_more_frenzy_charge_%",
     "max": 30,
     "min": 20,
-    "trade_text": null
+    "trade_text": "#% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge"
    }
   ],
   "text": "(20-30)% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2916861134"
+  ],
+  "trade_text": "#% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge",
   "weight": null,
-  "zh": null
+  "zh": "當你獲得一顆狂怒球時，有#%機率獲得一顆額外的狂怒球"
  },
  "AssassinCoinAzmeriBrew1": {
   "affix": "suffix",
@@ -2173,12 +2187,14 @@
     "id": "hits_ignore_enemy_monster_physical_damage_reduction_%_chance",
     "max": 50,
     "min": 35,
-    "trade_text": null
+    "trade_text": "Hits have #% chance to ignore Enemy Monster Physical Damage Reduction"
    }
   ],
   "text": "Hits have (35-50)% chance to ignore Enemy Monster Physical Damage Reduction",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2839577586"
+  ],
+  "trade_text": "Hits have #% chance to ignore Enemy Monster Physical Damage Reduction",
   "weight": null,
   "zh": null
  },
@@ -2192,12 +2208,14 @@
     "id": "apply_X_critical_weakness_on_consuming_mark",
     "max": 3,
     "min": 2,
-    "trade_text": null
+    "trade_text": "Apply # Critical Weakness to Enemies when Consuming a Mark on them"
    }
   ],
   "text": "Apply (2-3) Critical Weakness to Enemies when Consuming a Mark on them",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2280697754"
+  ],
+  "trade_text": "Apply # Critical Weakness to Enemies when Consuming a Mark on them",
   "weight": null,
   "zh": null
  },
@@ -2253,12 +2271,14 @@
     "id": "physical_hit_and_dot_damage_%_taken_as_chaos",
     "max": 10,
     "min": 5,
-    "trade_text": null
+    "trade_text": "#% of Physical Damage taken as Chaos Damage"
    }
   ],
   "text": "(5-10)% of Physical Damage taken as Chaos Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_4228756144"
+  ],
+  "trade_text": "#% of Physical Damage taken as Chaos Damage",
   "weight": null,
   "zh": null
  },
@@ -2314,12 +2334,14 @@
     "id": "gain_%_life_from_body_es",
     "max": 30,
     "min": 15,
-    "trade_text": null
+    "trade_text": "Gain additional maximum Life equal to #% of the Item Energy Shield on Equipped Body Armour"
    }
   ],
   "text": "Gain additional maximum Life equal to (15-30)% of the Item Energy Shield on Equipped Body Armour",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_1428343098"
+  ],
+  "trade_text": "Gain additional maximum Life equal to #% of the Item Energy Shield on Equipped Body Armour",
   "weight": null,
   "zh": null
  },
@@ -2333,12 +2355,14 @@
     "id": "titan_damage_+%_final_against_heavy_stunned_enemies",
     "max": 10,
     "min": 7,
-    "trade_text": null
+    "trade_text": "#% more Damage against Heavy Stunned Enemies"
    }
   ],
   "text": "(7-10)% more Damage against Heavy Stunned Enemies",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_1264234372"
+  ],
+  "trade_text": "#% more Damage against Heavy Stunned Enemies",
   "weight": null,
   "zh": null
  },
@@ -2373,12 +2397,14 @@
     "id": "minion_resummon_speed_+%_if_all_active_minions_are_companions",
     "max": 35,
     "min": 25,
-    "trade_text": null
+    "trade_text": "Minions Revive #% faster if all your Minions are Companions"
    }
   ],
   "text": "Minions Revive (25-35)% faster if all your Minions are Companions",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3634268666"
+  ],
+  "trade_text": "Minions Revive #% faster if all your Minions are Companions",
   "weight": null,
   "zh": null
  },
@@ -2560,12 +2586,14 @@
     "id": "deadeye_projectile_damage_+%_final_max_as_distance_travelled_decreases",
     "max": 10,
     "min": 7,
-    "trade_text": null
+    "trade_text": "Projectiles deal #% more Hit damage to targets in the first 3.5 metres of their movement, scaling down with distance travelled to reach 0% after 7 metres"
    }
   ],
   "text": "Projectiles deal (7-10)% more Hit damage to targets in the first 3.5 metres of their movement, scaling down with distance travelled to reach 0% after 7 metres",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_1799386149"
+  ],
+  "trade_text": "Projectiles deal #% more Hit damage to targets in the first 3.5 metres of their movement, scaling down with distance travelled to reach 0% after 7 metres",
   "weight": null,
   "zh": null
  },
@@ -2757,12 +2785,14 @@
     "id": "lose_%_of_life_loss_over_4_seconds_instead",
     "max": 10,
     "min": 6,
-    "trade_text": null
+    "trade_text": "#% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead"
    }
   ],
   "text": "(6-10)% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2694936384"
+  ],
+  "trade_text": "#% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead",
   "weight": null,
   "zh": null
  },
@@ -2881,12 +2911,14 @@
     "id": "damage_+%_while_channelling",
     "max": 50,
     "min": 40,
-    "trade_text": null
+    "trade_text": "#% increased Damage while Channelling"
    }
   ],
   "text": "(40-50)% increased Damage while Channelling",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3117350999"
+  ],
+  "trade_text": "#% increased Damage while Channelling",
   "weight": null,
   "zh": null
  },
@@ -2900,12 +2932,14 @@
     "id": "small_passives_effect_+%",
     "max": 14,
     "min": 10,
-    "trade_text": null
+    "trade_text": "#% increased effect of Small Passive Skills"
    }
   ],
   "text": "(10-14)% increased effect of Small Passive Skills",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_1292410993"
+  ],
+  "trade_text": "#% increased effect of Small Passive Skills",
   "weight": null,
   "zh": null
  },
@@ -2940,12 +2974,14 @@
     "id": "create_chilling_ground_on_freeze",
     "max": 1,
     "min": 1,
-    "trade_text": null
+    "trade_text": "On Freezing Enemies create Chilled Ground"
    }
   ],
   "text": "On Freezing Enemies create Chilled Ground",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2606784727"
+  ],
+  "trade_text": "On Freezing Enemies create Chilled Ground",
   "weight": null,
   "zh": null
  },
@@ -2980,12 +3016,14 @@
     "id": "chance_%_to_create_shocking_ground_on_shock",
     "max": 7,
     "min": 5,
-    "trade_text": null
+    "trade_text": "#% chance on Shocking Enemies to created Shocked Ground"
    }
   ],
   "text": "(5-7)% chance on Shocking Enemies to created Shocked Ground",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3578019404"
+  ],
+  "trade_text": "#% chance on Shocking Enemies to created Shocked Ground",
   "weight": null,
   "zh": null
  },
@@ -2999,12 +3037,14 @@
     "id": "reservation_efficiency_+%_of_skills_per_socketed_idol",
     "max": 2,
     "min": 1,
-    "trade_text": null
+    "trade_text": "#% increased Reservation Efficiency of Skills per Idol in your Equipment"
    }
   ],
   "text": "(1-2)% increased Reservation Efficiency of Skills per Idol in your Equipment",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_49738426"
+  ],
+  "trade_text": "#% increased Reservation Efficiency of Skills per Idol in your Equipment",
   "weight": null,
   "zh": null
  },
@@ -3018,12 +3058,14 @@
     "id": "companion_damage_+%_per_socketed_idol",
     "max": 8,
     "min": 6,
-    "trade_text": null
+    "trade_text": "Companions deal #% increased damage per Idol in your Equipment"
    }
   ],
   "text": "Companions deal (6-8)% increased damage per Idol in your Equipment",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2472650718"
+  ],
+  "trade_text": "Companions deal #% increased damage per Idol in your Equipment",
   "weight": null,
   "zh": null
  },
@@ -3058,12 +3100,14 @@
     "id": "curse_skill_effect_duration_+%",
     "max": 100,
     "min": 100,
-    "trade_text": null
+    "trade_text": "Curse Skills have #% increased Skill Effect Duration"
    }
   ],
   "text": "Curse Skills have 100% increased Skill Effect Duration",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_1435748744"
+  ],
+  "trade_text": "Curse Skills have #% increased Skill Effect Duration",
   "weight": null,
   "zh": null
  },
@@ -3140,12 +3184,14 @@
     "id": "minion_hit_damage_stun_multiplier_+%",
     "max": 100,
     "min": 50,
-    "trade_text": null
+    "trade_text": "Minions cause #% increased Stun Buildup"
    }
   ],
   "text": "Minions cause (50-100)% increased Stun Buildup",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2528874562"
+  ],
+  "trade_text": "Minions cause #% increased Stun Buildup",
   "weight": null,
   "zh": null
  },
@@ -3307,12 +3353,14 @@
     "id": "can_gain_combo_from_any_attack_hit",
     "max": 1,
     "min": 1,
-    "trade_text": null
+    "trade_text": "Gain Combo from all Attack Hits"
    }
   ],
   "text": "Gain Combo from all Attack Hits",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2274473678"
+  ],
+  "trade_text": "Gain Combo from all Attack Hits",
   "weight": null,
   "zh": null
  },
@@ -3326,12 +3374,14 @@
     "id": "share_combo_across_weapon_sets_and_weapon_types",
     "max": 1,
     "min": 1,
-    "trade_text": null
+    "trade_text": "Skills can build and retain Combo regardless of Weapon Set"
    }
   ],
   "text": "Skills can build and retain Combo regardless of Weapon Set",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_650991853"
+  ],
+  "trade_text": "Skills can build and retain Combo regardless of Weapon Set",
   "weight": null,
   "zh": null
  },
@@ -3366,12 +3416,14 @@
     "id": "your_aftershock_area_of_effect_+%",
     "max": 25,
     "min": 15,
-    "trade_text": null
+    "trade_text": "Slam Skills you use yourself have #% increased Aftershock Area of Effect"
    }
   ],
   "text": "Slam Skills you use yourself have (15-25)% increased Aftershock Area of Effect",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_4236459278"
+  ],
+  "trade_text": "Slam Skills you use yourself have #% increased Aftershock Area of Effect",
   "weight": null,
   "zh": null
  },
@@ -3469,12 +3521,14 @@
     "id": "equipped_jewellery_effect_of_bonuses_+%",
     "max": 12,
     "min": 10,
-    "trade_text": null
+    "trade_text": "#% increased bonuses gained from Equipped Rings and Amulets"
    }
   ],
   "text": "(10-12)% increased bonuses gained from Equipped Rings and Amulets",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3129377932"
+  ],
+  "trade_text": "#% increased bonuses gained from Equipped Rings and Amulets",
   "weight": null,
   "zh": null
  },
@@ -3578,12 +3632,13 @@
     "id": "ascendancy_spell_deja_vu_spell_%_chance_to_reoccur_an_additional_time",
     "max": 10,
     "min": 8,
-    "trade_text": null
+    "trade_text": "Repeatable Spells have #% chance to Repeat an additional time"
    }
   ],
   "text": "Cascadable Spells have (8-10)% chance to Echo\nRepeatable Spells have (8-10)% chance to Repeat an additional time",
   "trade": [
-   "explicit.stat_4015291326"
+   "explicit.stat_4015291326",
+   "explicit.stat_3813829651"
   ],
   "trade_text": "Cascadable Spells have #% chance to Echo",
   "weight": null,
@@ -3626,12 +3681,13 @@
     "id": "pathfinder_poison_duration_+%_final",
     "max": -20,
     "min": -20,
-    "trade_text": null
+    "trade_text": "#% less Poison Duration"
    }
   ],
   "text": "Targets can be affected by +1 of your Poisons at the same time\n20% less Poison Duration",
   "trade": [
-   "explicit.stat_1755296234"
+   "explicit.stat_1755296234",
+   "explicit.stat_785351631"
   ],
   "trade_text": "Targets can be affected by # of your Poisons at the same time",
   "weight": null,
@@ -3666,12 +3722,14 @@
     "id": "deadeye_projectile_damage_+%_final_max_as_distance_travelled_increases",
     "max": 10,
     "min": 7,
-    "trade_text": null
+    "trade_text": "Projectiles deal 0% more Hit damage to targets in the first 3.5 metres of their movement, scaling up with distance travelled to reach #% after 7 metres"
    }
   ],
   "text": "Projectiles deal 0% more Hit damage to targets in the first 3.5 metres of their movement, scaling up with distance travelled to reach (7-10)% after 7 metres",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_4097623660"
+  ],
+  "trade_text": "Projectiles deal 0% more Hit damage to targets in the first 3.5 metres of their movement, scaling up with distance travelled to reach #% after 7 metres",
   "weight": null,
   "zh": null
  },
@@ -4567,12 +4625,14 @@
     "id": "hit_damage_electrocute_multiplier_+%",
     "max": 25,
     "min": 15,
-    "trade_text": null
+    "trade_text": "#% increased Electrocute Buildup"
    }
   ],
   "text": "(15-25)% increased Electrocute Buildup",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_997712883"
+  ],
+  "trade_text": "#% increased Electrocute Buildup",
   "weight": null,
   "zh": null
  },
@@ -4586,12 +4646,14 @@
     "id": "hit_damage_electrocute_multiplier_+%",
     "max": 35,
     "min": 20,
-    "trade_text": null
+    "trade_text": "#% increased Electrocute Buildup"
    }
   ],
   "text": "(20-35)% increased Electrocute Buildup",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_997712883"
+  ],
+  "trade_text": "#% increased Electrocute Buildup",
   "weight": null,
   "zh": null
  },
@@ -5235,12 +5297,14 @@
     "id": "impale_magnitude_+%",
     "max": 18,
     "min": 12,
-    "trade_text": null
+    "trade_text": "#% increased Impale Magnitude"
    }
   ],
   "text": "(12-18)% increased Impale Magnitude",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_859094198"
+  ],
+  "trade_text": "#% increased Impale Magnitude",
   "weight": null,
   "zh": null
  },
@@ -5254,12 +5318,14 @@
     "id": "impale_magnitude_+%",
     "max": 25,
     "min": 16,
-    "trade_text": null
+    "trade_text": "#% increased Impale Magnitude"
    }
   ],
   "text": "(16-25)% increased Impale Magnitude",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_859094198"
+  ],
+  "trade_text": "#% increased Impale Magnitude",
   "weight": null,
   "zh": null
  },
@@ -6197,14 +6263,16 @@
     "id": "pin_duration_+%",
     "max": 10,
     "min": 5,
-    "trade_text": null
+    "trade_text": "#% increased Pin Duration"
    }
   ],
   "text": "(5-10)% increased Pin Duration",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3985867204"
+  ],
+  "trade_text": "#% increased Pin Duration",
   "weight": null,
-  "zh": null
+  "zh": "增加#%釘身持續時間"
  },
  "AssassinCoinPrefixPinDuration2": {
   "affix": "prefix",
@@ -6216,14 +6284,16 @@
     "id": "pin_duration_+%",
     "max": 12,
     "min": 8,
-    "trade_text": null
+    "trade_text": "#% increased Pin Duration"
    }
   ],
   "text": "(8-12)% increased Pin Duration",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3985867204"
+  ],
+  "trade_text": "#% increased Pin Duration",
   "weight": null,
-  "zh": null
+  "zh": "增加#%釘身持續時間"
  },
  "AssassinCoinPrefixProjectileSpeed1": {
   "affix": "prefix",
@@ -6726,18 +6796,21 @@
     "id": "gain_X_adaptation_matching_type_when_hit_by_elemental_damage",
     "max": 1,
     "min": 1,
-    "trade_text": null
+    "trade_text": "Adapt to the highest Elemental Damage Type of each Hit you take"
    },
    {
     "id": "ascendancy_druid_shaman_elemental_damage_taken_+%_final_per_matching_adaptation",
     "max": -4,
     "min": -5,
-    "trade_text": null
+    "trade_text": "#% less Damage taken of each Elemental Damage Type per matching Adaptation"
    }
   ],
   "text": "Adapt to the highest Elemental Damage Type of each Hit you take\n(5-4)% less Damage taken of each Elemental Damage Type per matching Adaptation",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_356428267",
+   "explicit.stat_130984807"
+  ],
+  "trade_text": "Adapt to the highest Elemental Damage Type of each Hit you take",
   "weight": null,
   "zh": null
  },
@@ -6856,12 +6929,14 @@
     "id": "resist_all_elements_%_per_socketed_rune",
     "max": 2,
     "min": 1,
-    "trade_text": null
+    "trade_text": "#% to all Elemental Resistances per Rune in your Equipment"
    }
   ],
   "text": "+(1-2)% to all Elemental Resistances per Rune in your Equipment",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2136270435"
+  ],
+  "trade_text": "#% to all Elemental Resistances per Rune in your Equipment",
   "weight": null,
   "zh": null
  },
@@ -6896,18 +6971,20 @@
     "id": "explode_cursed_enemies_for_25%_life_as_chaos_on_kill_chance_%",
     "max": 6,
     "min": 6,
-    "trade_text": null
+    "trade_text": "Cursed Enemies you kill have a #% chance to explode, dealing a quarter of their maximum Life as Chaos damage"
    },
    {
     "id": "allies_in_presence_have_explode_cursed_enemies_for_25%_life_as_chaos_on_kill_chance_%",
     "max": 6,
     "min": 6,
-    "trade_text": null
+    "trade_text": "Cursed Enemies you kill have a #% chance to explode, dealing a quarter of their maximum Life as Chaos damage"
    }
   ],
   "text": "Cursed Enemies killed by you, or by Allies in your Presence, have a 6% chance to explode, dealing a quarter of their maximum Life as Chaos damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_939568070"
+  ],
+  "trade_text": "Cursed Enemies you kill have a #% chance to explode, dealing a quarter of their maximum Life as Chaos damage",
   "weight": null,
   "zh": null
  },
@@ -6921,12 +6998,14 @@
     "id": "spirit_+_per_empty_charm_slot",
     "max": 18,
     "min": 12,
-    "trade_text": null
+    "trade_text": "# to Spirit for each of your empty Charm slots"
    }
   ],
   "text": "+(12-18) to Spirit for each of your empty Charm slots",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_187400278"
+  ],
+  "trade_text": "# to Spirit for each of your empty Charm slots",
   "weight": null,
   "zh": null
  },
@@ -7071,12 +7150,14 @@
     "id": "physical_damage_can_shock",
     "max": 1,
     "min": 1,
-    "trade_text": null
+    "trade_text": "Physical Damage from Hits also Contributes to Shock Chance"
    }
   ],
   "text": "Physical Damage from Hits also Contributes to Shock Chance",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3848047105"
+  ],
+  "trade_text": "Physical Damage from Hits also Contributes to Shock Chance",
   "weight": null,
   "zh": null
  },
@@ -7090,12 +7171,14 @@
     "id": "physical_damage_can_chill",
     "max": 1,
     "min": 1,
-    "trade_text": null
+    "trade_text": "Physical Damage from Hits also Contributes to Chill Magnitude"
    }
   ],
   "text": "Physical Damage from Hits also Contributes to Chill Magnitude",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2227042420"
+  ],
+  "trade_text": "Physical Damage from Hits also Contributes to Chill Magnitude",
   "weight": null,
   "zh": null
  },
@@ -7221,12 +7304,14 @@
     "id": "regenerate_mana_equal_to_x%_of_life_per_minute",
     "max": 20,
     "min": 20,
-    "trade_text": null
+    "trade_text": "Regenerate Mana equal to #% of maximum Life per second"
    }
   ],
   "text": "Regenerate Mana equal to 0.3% of maximum Life per second",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_469662523"
+  ],
+  "trade_text": "Regenerate Mana equal to #% of maximum Life per second",
   "weight": null,
   "zh": null
  },
@@ -7240,12 +7325,14 @@
     "id": "ascendancy_titan_damage_reduction_rating_from_body_armour_+%_final",
     "max": 24,
     "min": 16,
-    "trade_text": null
+    "trade_text": "#% more Armour from Equipped Body Armour"
    }
   ],
   "text": "(16-24)% more Armour from Equipped Body Armour",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_964903593"
+  ],
+  "trade_text": "#% more Armour from Equipped Body Armour",
   "weight": null,
   "zh": null
  },
@@ -7350,12 +7437,14 @@
     "id": "critical_strikes_ignore_positive_elemental_resistances",
     "max": 1,
     "min": 1,
-    "trade_text": null
+    "trade_text": "Critical Hits ignore non-negative Enemy Monster Elemental Resistances"
    }
   ],
   "text": "Critical Hits ignore non-negative Enemy Monster Elemental Resistances",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2550130596"
+  ],
+  "trade_text": "Critical Hits ignore non-negative Enemy Monster Elemental Resistances",
   "weight": null,
   "zh": null
  },
@@ -7369,18 +7458,21 @@
     "id": "spell_additional_critical_strike_chance_permyriad",
     "max": 300,
     "min": 150,
-    "trade_text": null
+    "trade_text": "#% to Spell Critical Hit Chance"
    },
    {
     "id": "base_spell_critical_strike_chance_cap_is_15%",
     "max": 1,
     "min": 1,
-    "trade_text": null
+    "trade_text": "Maximum base Critical Hit Chance for Spells is 15%"
    }
   ],
   "text": "+(1.5-3)% to Spell Critical Hit Chance\nMaximum base Critical Hit Chance for Spells is 15%",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_791835907",
+   "explicit.stat_1853099731"
+  ],
+  "trade_text": "#% to Spell Critical Hit Chance",
   "weight": null,
   "zh": null
  },
@@ -7394,12 +7486,14 @@
     "id": "elemental_damage_reduction_%_from_evasion_rating",
     "max": 20,
     "min": 15,
-    "trade_text": null
+    "trade_text": "#% of Evasion Rating also grants Elemental Damage reduction"
    }
   ],
   "text": "(15-20)% of Evasion Rating also grants Elemental Damage reduction",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2733471571"
+  ],
+  "trade_text": "#% of Evasion Rating also grants Elemental Damage reduction",
   "weight": null,
   "zh": null
  },
@@ -7434,12 +7528,14 @@
     "id": "energy_shield_recharge_starts_X_ms_sooner",
     "max": 300,
     "min": 300,
-    "trade_text": null
+    "trade_text": "-# second to base Energy Shield Recharge delay"
    }
   ],
   "text": "-0.3 seconds to base Energy Shield Recharge delay",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_4231559485"
+  ],
+  "trade_text": "-# second to base Energy Shield Recharge delay",
   "weight": null,
   "zh": null
  },
@@ -7493,12 +7589,14 @@
     "id": "reservation_efficiency_+%_of_meta_skills",
     "max": 30,
     "min": 20,
-    "trade_text": null
+    "trade_text": "Meta Skills have #% increased Reservation Efficiency"
    }
   ],
   "text": "Meta Skills have (20-30)% increased Reservation Efficiency",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_1672384027"
+  ],
+  "trade_text": "Meta Skills have #% increased Reservation Efficiency",
   "weight": null,
   "zh": null
  },
@@ -7533,7 +7631,7 @@
     "id": "lightning_damage_cannot_shock",
     "max": 1,
     "min": 1,
-    "trade_text": null
+    "trade_text": "Lightning damage from Hits does not Contribute to Shock Chance"
    },
    {
     "id": "base_lightning_damage_can_electrocute",
@@ -7544,9 +7642,10 @@
   ],
   "text": "Lightning damage from Hits does not Contribute to Shock Chance\nLightning damage from Hits Contributes to Electrocution Buildup",
   "trade": [
+   "explicit.stat_960127487",
    "explicit.stat_1017648537"
   ],
-  "trade_text": "Lightning damage from Hits Contributes to Electrocution Buildup",
+  "trade_text": "Lightning damage from Hits does not Contribute to Shock Chance",
   "weight": null,
   "zh": null
  },
@@ -7581,12 +7680,14 @@
     "id": "chance_%_to_double_effect_of_removing_frenzy_charges",
     "max": 20,
     "min": 15,
-    "trade_text": null
+    "trade_text": "Benefits from consuming Frenzy Charges for your Skills have #% chance to be doubled"
    }
   ],
   "text": "Benefits from consuming Frenzy Charges for your Skills have (15-20)% chance to be doubled",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_4193188499"
+  ],
+  "trade_text": "Benefits from consuming Frenzy Charges for your Skills have #% chance to be doubled",
   "weight": null,
   "zh": null
  },
@@ -7637,7 +7738,7 @@
   ],
   "trade_text": "Gain #% of Physical Damage as Extra Damage of a random Element",
   "weight": null,
-  "zh": null
+  "zh": "增加#%曝曬效果"
  },
  "AssassinCoinTurtleCharm1": {
   "affix": "suffix",
@@ -7718,12 +7819,13 @@
     "id": "skills_used_by_totem_cost_efficiency_+%",
     "max": 50,
     "min": 20,
-    "trade_text": null
+    "trade_text": "#% increased Cost Efficiency of Skills used by Totems"
    }
   ],
   "text": "+1 to maximum number of Summoned Totems\n(20-50)% increased Cost Efficiency of Skills used by Totems",
   "trade": [
-   "explicit.stat_429867172"
+   "explicit.stat_429867172",
+   "explicit.stat_1397301201"
   ],
   "trade_text": "# to maximum number of Summoned Totems",
   "weight": null,
@@ -7882,12 +7984,14 @@
     "id": "unarmed_damage_+%",
     "max": 60,
     "min": 40,
-    "trade_text": null
+    "trade_text": "#% increased Damage with Unarmed Attacks"
    }
   ],
   "text": "(40-60)% increased Damage with Unarmed Attacks",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2037855018"
+  ],
+  "trade_text": "#% increased Damage with Unarmed Attacks",
   "weight": null,
   "zh": null
  },
@@ -7922,12 +8026,14 @@
     "id": "base_additional_chain_chance_%",
     "max": 50,
     "min": 30,
-    "trade_text": null
+    "trade_text": "Projectiles have #% additional chance to Chain"
    }
   ],
   "text": "Projectiles have (30-50)% additional chance to Chain",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3919642001"
+  ],
+  "trade_text": "Projectiles have #% additional chance to Chain",
   "weight": null,
   "zh": null
  },
@@ -8068,12 +8174,14 @@
     "id": "chance_to_intimidate_enemies_in_presence_on_killing_blow_%",
     "max": 100,
     "min": 100,
-    "trade_text": null
+    "trade_text": "#% chance to Intimidate enemies in your Presence on kill"
    }
   ],
   "text": "Intimidate enemies in your Presence on kill",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3645995347"
+  ],
+  "trade_text": "#% chance to Intimidate enemies in your Presence on kill",
   "weight": null,
   "zh": null
  },
@@ -8150,12 +8258,14 @@
     "id": "ambushing_strikes_inflict_corrupted_blood_%_damage_dealt",
     "max": 25,
     "min": 15,
-    "trade_text": null
+    "trade_text": "Ambushing Hits are Corrupting"
    }
   ],
   "text": "Ambushing Hits inflict Corrupted Blood equal to (15-25)% of Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2530234429"
+  ],
+  "trade_text": "Ambushing Hits are Corrupting",
   "weight": null,
   "zh": null
  },
@@ -8274,12 +8384,14 @@
     "id": "enemies_cursed_by_you_have_life_regeneration_rate_+%",
     "max": -50,
     "min": -100,
-    "trade_text": null
+    "trade_text": "Targets Cursed by you have #% increased Life Regeneration Rate"
    }
   ],
   "text": "Targets Cursed by you have (100-50)% reduced Life Regeneration Rate",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3679978192"
+  ],
+  "trade_text": "Targets Cursed by you have #% increased Life Regeneration Rate",
   "weight": null,
   "zh": null
  },
@@ -8293,12 +8405,14 @@
     "id": "life_recovery_rate_+%_per_5%_missing_life",
     "max": 6,
     "min": 5,
-    "trade_text": null
+    "trade_text": "#% increased Life Recovery rate per 5% missing Unreserved Life"
    }
   ],
   "text": "(5-6)% increased Life Recovery rate per 5% missing Unreserved Life",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3193713651"
+  ],
+  "trade_text": "#% increased Life Recovery rate per 5% missing Unreserved Life",
   "weight": null,
   "zh": null
  },
@@ -8333,12 +8447,14 @@
     "id": "damage_removed_from_your_nearest_totem_before_life_or_es_%",
     "max": 12,
     "min": 8,
-    "trade_text": null
+    "trade_text": "#% of Damage from Hits is taken from your nearest Totem's Life before you"
    }
   ],
   "text": "(8-12)% of Damage from Hits is taken from your nearest Totem's Life before you",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2762445213"
+  ],
+  "trade_text": "#% of Damage from Hits is taken from your nearest Totem's Life before you",
   "weight": null,
   "zh": null
  },
@@ -8352,12 +8468,14 @@
     "id": "skills_gain_damage_+%_per_sockted_or_adjacent_red_support_gem",
     "max": 12,
     "min": 10,
-    "trade_text": null
+    "trade_text": "Skills deal #% increased Damage per Connected Red Support Gem"
    }
   ],
   "text": "Skills deal (10-12)% increased Damage per Connected Red Support Gem",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3947148752"
+  ],
+  "trade_text": "Skills deal #% increased Damage per Connected Red Support Gem",
   "weight": null,
   "zh": null
  },
@@ -8371,12 +8489,14 @@
     "id": "skills_gain_skill_speed_+%_per_sockted_or_adjacent_green_support_gem",
     "max": 4,
     "min": 3,
-    "trade_text": null
+    "trade_text": "Skills have #% increased Skill Speed per Connected Green Support Gem"
    }
   ],
   "text": "Skills have (3-4)% increased Skill Speed per Connected Green Support Gem",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_1943936136"
+  ],
+  "trade_text": "Skills have #% increased Skill Speed per Connected Green Support Gem",
   "weight": null,
   "zh": null
  },
@@ -8390,12 +8510,14 @@
     "id": "skills_gain_critical_strike_chance_+%_per_sockted_or_adjacent_blue_support_gem",
     "max": 8,
     "min": 6,
-    "trade_text": null
+    "trade_text": "Skills have #% increased Critical Hit Chance per Connected Blue Support Gem"
    }
   ],
   "text": "Skills have (6-8)% increased Critical Hit Chance per Connected Blue Support Gem",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_610095670"
+  ],
+  "trade_text": "Skills have #% increased Critical Hit Chance per Connected Blue Support Gem",
   "weight": null,
   "zh": null
  },
@@ -8409,12 +8531,14 @@
     "id": "intelligence_skill_gem_level_+",
     "max": 1,
     "min": 1,
-    "trade_text": null
+    "trade_text": "# to Level of all Skills with an Intelligence requirement"
    }
   ],
   "text": "+1 to Level of all Skills with an Intelligence requirement",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_493812998"
+  ],
+  "trade_text": "# to Level of all Skills with an Intelligence requirement",
   "weight": null,
   "zh": null
  },
@@ -8428,12 +8552,14 @@
     "id": "dexterity_skill_gem_level_+",
     "max": 1,
     "min": 1,
-    "trade_text": null
+    "trade_text": "# to Level of all Skills with a Dexterity requirement"
    }
   ],
   "text": "+1 to Level of all Skills with a Dexterity requirement",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_146924886"
+  ],
+  "trade_text": "# to Level of all Skills with a Dexterity requirement",
   "weight": null,
   "zh": null
  },
@@ -8468,12 +8594,14 @@
     "id": "evasion_rating_%_to_gain_as_ailment_threshold",
     "max": 60,
     "min": 50,
-    "trade_text": null
+    "trade_text": "Gain #% of Evasion Rating as extra Ailment Threshold"
    }
   ],
   "text": "Gain (50-60)% of Evasion Rating as extra Ailment Threshold",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3846708615"
+  ],
+  "trade_text": "Gain #% of Evasion Rating as extra Ailment Threshold",
   "weight": null,
   "zh": null
  },
@@ -8508,12 +8636,14 @@
     "id": "pin_stops_enemies",
     "max": 1,
     "min": 1,
-    "trade_text": null
+    "trade_text": "Pinned enemies cannot perform actions"
    }
   ],
   "text": "Pinned enemies cannot perform actions",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_451088309"
+  ],
+  "trade_text": "Pinned enemies cannot perform actions",
   "weight": null,
   "zh": null
  },
@@ -8527,12 +8657,14 @@
     "id": "ascendancy_tactician_suppressing_fire_hit_damage_immobilisation_multiplier_+%_final",
     "max": 18,
     "min": 15,
-    "trade_text": null
+    "trade_text": "Cannot cause Immobilisation buildup"
    }
   ],
   "text": "(15-18)% more Immobilisation buildup",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_266106022"
+  ],
+  "trade_text": "Cannot cause Immobilisation buildup",
   "weight": null,
   "zh": null
  },
@@ -8546,12 +8678,14 @@
     "id": "maximum_fire_resistance_+1_per_X_corresponding_support",
     "max": 3,
     "min": 3,
-    "trade_text": null
+    "trade_text": "+1% to Maximum Fire Resistance per Red Support Gem Socketed"
    }
   ],
   "text": "+1% to Maximum Fire Resistance per 3 Red Support Gems Socketed",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3810671395"
+  ],
+  "trade_text": "+1% to Maximum Fire Resistance per Red Support Gem Socketed",
   "weight": null,
   "zh": null
  },
@@ -8565,12 +8699,14 @@
     "id": "maximum_lightning_resistance_+1_per_X_corresponding_support",
     "max": 3,
     "min": 3,
-    "trade_text": null
+    "trade_text": "+1% to Maximum Lightning Resistance per Green Support Gem Socketed"
    }
   ],
   "text": "+1% to Maximum Lightning Resistance per 3 Green Support Gems Socketed",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_4155166839"
+  ],
+  "trade_text": "+1% to Maximum Lightning Resistance per Green Support Gem Socketed",
   "weight": null,
   "zh": null
  },
@@ -8584,12 +8720,14 @@
     "id": "maximum_cold_resistance_+1_per_X_corresponding_support",
     "max": 3,
     "min": 3,
-    "trade_text": null
+    "trade_text": "+1% to Maximum Cold Resistance per Blue Support Gem Socketed"
    }
   ],
   "text": "+1% to Maximum Cold Resistance per 3 Blue Support Gems Socketed",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3481131474"
+  ],
+  "trade_text": "+1% to Maximum Cold Resistance per Blue Support Gem Socketed",
   "weight": null,
   "zh": null
  },
@@ -8603,12 +8741,14 @@
     "id": "banners_gain_X_glory_per_second",
     "max": 4,
     "min": 4,
-    "trade_text": null
+    "trade_text": "Banners gain # Glory per second"
    }
   ],
   "text": "Banners gain 4 Glory per second",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_4149302743"
+  ],
+  "trade_text": "Banners gain # Glory per second",
   "weight": null,
   "zh": null
  },
@@ -10155,14 +10295,16 @@
     "id": "chance_to_gain_1_more_endurance_charge_%",
     "max": 50,
     "min": 30,
-    "trade_text": null
+    "trade_text": "#% chance when you gain an Endurance Charge to gain an additional Endurance Charge"
    }
   ],
   "text": "(30-50)% chance when you gain an Endurance Charge to gain an additional Endurance Charge",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_1228682002"
+  ],
+  "trade_text": "#% chance when you gain an Endurance Charge to gain an additional Endurance Charge",
   "weight": null,
-  "zh": null
+  "zh": "當你獲得一顆耐力球時，有#%機率獲得一顆額外的耐力球"
  },
  "ChanceForAdditionalFrenzy1": {
   "affix": "suffix",
@@ -10174,14 +10316,16 @@
     "id": "chance_to_gain_1_more_frenzy_charge_%",
     "max": 50,
     "min": 30,
-    "trade_text": null
+    "trade_text": "#% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge"
    }
   ],
   "text": "(30-50)% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2916861134"
+  ],
+  "trade_text": "#% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge",
   "weight": null,
-  "zh": null
+  "zh": "當你獲得一顆狂怒球時，有#%機率獲得一顆額外的狂怒球"
  },
  "ChanceForAdditionalPower1": {
   "affix": "suffix",
@@ -13587,7 +13731,7 @@
   ],
   "trade_text": "Instant Recovery",
   "weight": 850,
-  "zh": null
+  "zh": "增加#%恢復量"
  },
  "FlaskHealsMinions1": {
   "affix": "prefix",
@@ -16164,12 +16308,14 @@
     "id": "trap_skill_gem_level_+",
     "max": 1,
     "min": 1,
-    "trade_text": null
+    "trade_text": "# to Level of all Trap Skills"
    }
   ],
   "text": "+1 to Level of all Trap Skills",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_239953100"
+  ],
+  "trade_text": "# to Level of all Trap Skills",
   "weight": null,
   "zh": null
  },
@@ -16183,12 +16329,14 @@
     "id": "trap_skill_gem_level_+",
     "max": 2,
     "min": 2,
-    "trade_text": null
+    "trade_text": "# to Level of all Trap Skills"
    }
   ],
   "text": "+2 to Level of all Trap Skills",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_239953100"
+  ],
+  "trade_text": "# to Level of all Trap Skills",
   "weight": 250,
   "zh": null
  },
@@ -16202,12 +16350,14 @@
     "id": "trap_skill_gem_level_+",
     "max": 3,
     "min": 3,
-    "trade_text": null
+    "trade_text": "# to Level of all Trap Skills"
    }
   ],
   "text": "+3 to Level of all Trap Skills",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_239953100"
+  ],
+  "trade_text": "# to Level of all Trap Skills",
   "weight": 100,
   "zh": null
  },
@@ -16221,12 +16371,14 @@
     "id": "trap_skill_gem_level_+",
     "max": 2,
     "min": 2,
-    "trade_text": null
+    "trade_text": "# to Level of all Trap Skills"
    }
   ],
   "text": "+2 to Level of all Trap Skills",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_239953100"
+  ],
+  "trade_text": "# to Level of all Trap Skills",
   "weight": null,
   "zh": null
  },
@@ -16240,12 +16392,14 @@
     "id": "trap_skill_gem_level_+",
     "max": 3,
     "min": 3,
-    "trade_text": null
+    "trade_text": "# to Level of all Trap Skills"
    }
   ],
   "text": "+3 to Level of all Trap Skills",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_239953100"
+  ],
+  "trade_text": "# to Level of all Trap Skills",
   "weight": null,
   "zh": null
  },
@@ -16259,12 +16413,14 @@
     "id": "trap_skill_gem_level_+",
     "max": 4,
     "min": 4,
-    "trade_text": null
+    "trade_text": "# to Level of all Trap Skills"
    }
   ],
   "text": "+4 to Level of all Trap Skills",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_239953100"
+  ],
+  "trade_text": "# to Level of all Trap Skills",
   "weight": null,
   "zh": null
  },
@@ -16278,12 +16434,14 @@
     "id": "trap_skill_gem_level_+",
     "max": 5,
     "min": 5,
-    "trade_text": null
+    "trade_text": "# to Level of all Trap Skills"
    }
   ],
   "text": "+5 to Level of all Trap Skills",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_239953100"
+  ],
+  "trade_text": "# to Level of all Trap Skills",
   "weight": null,
   "zh": null
  },
@@ -20463,12 +20621,14 @@
     "id": "dagger_damage_+%",
     "max": 12,
     "min": 9,
-    "trade_text": null
+    "trade_text": "#% increased Damage with Daggers"
    }
   ],
   "text": "(9-12)% increased Damage with Daggers",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3586984690"
+  ],
+  "trade_text": "#% increased Damage with Daggers",
   "weight": 100,
   "zh": null
  },
@@ -21049,12 +21209,14 @@
     "id": "impale_magnitude_+%",
     "max": 12,
     "min": 8,
-    "trade_text": null
+    "trade_text": "#% increased Impale Magnitude"
    }
   ],
   "text": "(8-12)% increased Impale Magnitude",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_859094198"
+  ],
+  "trade_text": "#% increased Impale Magnitude",
   "weight": null,
   "zh": null
  },
@@ -23063,12 +23225,14 @@
     "id": "dagger_damage_+%",
     "max": 2,
     "min": 1,
-    "trade_text": null
+    "trade_text": "#% increased Damage with Daggers"
    }
   ],
   "text": "(1-2)% increased Damage with Daggers",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3586984690"
+  ],
+  "trade_text": "#% increased Damage with Daggers",
   "weight": 100,
   "zh": null
  },
@@ -23649,12 +23813,14 @@
     "id": "impale_magnitude_+%",
     "max": 3,
     "min": 2,
-    "trade_text": null
+    "trade_text": "#% increased Impale Magnitude"
    }
   ],
   "text": "(2-3)% increased Impale Magnitude",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_859094198"
+  ],
+  "trade_text": "#% increased Impale Magnitude",
   "weight": null,
   "zh": null
  },
@@ -23755,7 +23921,7 @@
   ],
   "trade_text": "Upgrades Radius to Medium",
   "weight": null,
-  "zh": null
+  "zh": "增加#%範圍內小型天賦的效果"
  },
  "JewelRadiusLifeCost": {
   "affix": "suffix",
@@ -25287,12 +25453,14 @@
     "id": "sword_damage_+%",
     "max": 2,
     "min": 1,
-    "trade_text": null
+    "trade_text": "#% increased Damage with Swords"
    }
   ],
   "text": "(1-2)% increased Damage with Swords",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_83050999"
+  ],
+  "trade_text": "#% increased Damage with Swords",
   "weight": 100,
   "zh": null
  },
@@ -25390,12 +25558,14 @@
     "id": "placing_traps_cooldown_recovery_+%",
     "max": 4,
     "min": 3,
-    "trade_text": null
+    "trade_text": "#% increased Cooldown Recovery Rate for throwing Traps"
    }
   ],
   "text": "(3-4)% increased Cooldown Recovery Rate for throwing Traps",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3417757416"
+  ],
+  "trade_text": "#% increased Cooldown Recovery Rate for throwing Traps",
   "weight": null,
   "zh": null
  },
@@ -25409,12 +25579,14 @@
     "id": "trap_damage_+%",
     "max": 2,
     "min": 1,
-    "trade_text": null
+    "trade_text": "#% increased Trap Damage"
    }
   ],
   "text": "(1-2)% increased Trap Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2941585404"
+  ],
+  "trade_text": "#% increased Trap Damage",
   "weight": null,
   "zh": null
  },
@@ -25953,12 +26125,14 @@
     "id": "sword_damage_+%",
     "max": 12,
     "min": 9,
-    "trade_text": null
+    "trade_text": "#% increased Damage with Swords"
    }
   ],
   "text": "(9-12)% increased Damage with Swords",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_83050999"
+  ],
+  "trade_text": "#% increased Damage with Swords",
   "weight": 100,
   "zh": null
  },
@@ -26056,12 +26230,14 @@
     "id": "placing_traps_cooldown_recovery_+%",
     "max": 10,
     "min": 6,
-    "trade_text": null
+    "trade_text": "#% increased Cooldown Recovery Rate for throwing Traps"
    }
   ],
   "text": "(6-10)% increased Cooldown Recovery Rate for throwing Traps",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3417757416"
+  ],
+  "trade_text": "#% increased Cooldown Recovery Rate for throwing Traps",
   "weight": null,
   "zh": null
  },
@@ -26075,12 +26251,14 @@
     "id": "trap_damage_+%",
     "max": 12,
     "min": 9,
-    "trade_text": null
+    "trade_text": "#% increased Trap Damage"
    }
   ],
   "text": "(9-12)% increased Trap Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2941585404"
+  ],
+  "trade_text": "#% increased Trap Damage",
   "weight": null,
   "zh": null
  },
@@ -29838,7 +30016,7 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 13,
     "min": 6,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "stun_threshold_+",
@@ -29849,10 +30027,10 @@
   ],
   "text": "(6-13)% increased Armour\n+(8-13) to Stun Threshold",
   "trade": [
-   "explicit.stat_2866361420",
+   "explicit.stat_1062208444",
    "explicit.stat_915769802"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -29866,7 +30044,7 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 20,
     "min": 14,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "stun_threshold_+",
@@ -29877,10 +30055,10 @@
   ],
   "text": "(14-20)% increased Armour\n+(14-24) to Stun Threshold",
   "trade": [
-   "explicit.stat_2866361420",
+   "explicit.stat_1062208444",
    "explicit.stat_915769802"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -29894,7 +30072,7 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 26,
     "min": 21,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "stun_threshold_+",
@@ -29905,10 +30083,10 @@
   ],
   "text": "(21-26)% increased Armour\n+(25-40) to Stun Threshold",
   "trade": [
-   "explicit.stat_2866361420",
+   "explicit.stat_1062208444",
    "explicit.stat_915769802"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -29922,7 +30100,7 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 32,
     "min": 27,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "stun_threshold_+",
@@ -29933,10 +30111,10 @@
   ],
   "text": "(27-32)% increased Armour\n+(41-63) to Stun Threshold",
   "trade": [
-   "explicit.stat_2866361420",
+   "explicit.stat_1062208444",
    "explicit.stat_915769802"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -29950,7 +30128,7 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 38,
     "min": 33,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "stun_threshold_+",
@@ -29961,10 +30139,10 @@
   ],
   "text": "(33-38)% increased Armour\n+(64-94) to Stun Threshold",
   "trade": [
-   "explicit.stat_2866361420",
+   "explicit.stat_1062208444",
    "explicit.stat_915769802"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -29978,7 +30156,7 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 42,
     "min": 39,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "stun_threshold_+",
@@ -29989,10 +30167,10 @@
   ],
   "text": "(39-42)% increased Armour\n+(95-136) to Stun Threshold",
   "trade": [
-   "explicit.stat_2866361420",
+   "explicit.stat_1062208444",
    "explicit.stat_915769802"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -30006,21 +30184,21 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 16,
     "min": 9,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 8,
     "min": 5,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(9-16) to Armour\n+(5-8) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_809229260",
-   "explicit.stat_3489782002"
+   "explicit.stat_3484657501",
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -30034,21 +30212,21 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 46,
     "min": 17,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 15,
     "min": 9,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(17-46) to Armour\n+(9-15) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_809229260",
-   "explicit.stat_3489782002"
+   "explicit.stat_3484657501",
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -30062,21 +30240,21 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 71,
     "min": 47,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 21,
     "min": 16,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(47-71) to Armour\n+(16-21) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_809229260",
-   "explicit.stat_3489782002"
+   "explicit.stat_3484657501",
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -30090,21 +30268,21 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 85,
     "min": 72,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 25,
     "min": 22,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(72-85) to Armour\n+(22-25) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_809229260",
-   "explicit.stat_3489782002"
+   "explicit.stat_3484657501",
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -30118,21 +30296,21 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 102,
     "min": 86,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 29,
     "min": 26,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(86-102) to Armour\n+(26-29) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_809229260",
-   "explicit.stat_3489782002"
+   "explicit.stat_3484657501",
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -30146,21 +30324,21 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 127,
     "min": 103,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 36,
     "min": 30,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(103-127) to Armour\n+(30-36) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_809229260",
-   "explicit.stat_3489782002"
+   "explicit.stat_3484657501",
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -30174,21 +30352,21 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 149,
     "min": 128,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 42,
     "min": 37,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(128-149) to Armour\n+(37-42) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_809229260",
-   "explicit.stat_3489782002"
+   "explicit.stat_3484657501",
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -30202,21 +30380,21 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 170,
     "min": 150,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 48,
     "min": 43,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(150-170) to Armour\n+(43-48) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_809229260",
-   "explicit.stat_3489782002"
+   "explicit.stat_3484657501",
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -30230,21 +30408,21 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 16,
     "min": 9,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_base_evasion_rating",
     "max": 10,
     "min": 6,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "+(9-16) to Armour\n+(6-10) to Evasion Rating",
   "trade": [
-   "explicit.stat_809229260",
-   "explicit.stat_2144192055"
+   "explicit.stat_3484657501",
+   "explicit.stat_53045048"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -30258,21 +30436,21 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 46,
     "min": 17,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_base_evasion_rating",
     "max": 41,
     "min": 11,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "+(17-46) to Armour\n+(11-41) to Evasion Rating",
   "trade": [
-   "explicit.stat_809229260",
-   "explicit.stat_2144192055"
+   "explicit.stat_3484657501",
+   "explicit.stat_53045048"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -30286,21 +30464,21 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 71,
     "min": 47,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_base_evasion_rating",
     "max": 64,
     "min": 42,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "+(47-71) to Armour\n+(42-64) to Evasion Rating",
   "trade": [
-   "explicit.stat_809229260",
-   "explicit.stat_2144192055"
+   "explicit.stat_3484657501",
+   "explicit.stat_53045048"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -30314,21 +30492,21 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 85,
     "min": 72,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_base_evasion_rating",
     "max": 78,
     "min": 65,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "+(72-85) to Armour\n+(65-78) to Evasion Rating",
   "trade": [
-   "explicit.stat_809229260",
-   "explicit.stat_2144192055"
+   "explicit.stat_3484657501",
+   "explicit.stat_53045048"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -30342,21 +30520,21 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 102,
     "min": 86,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_base_evasion_rating",
     "max": 94,
     "min": 79,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "+(86-102) to Armour\n+(79-94) to Evasion Rating",
   "trade": [
-   "explicit.stat_809229260",
-   "explicit.stat_2144192055"
+   "explicit.stat_3484657501",
+   "explicit.stat_53045048"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -30370,21 +30548,21 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 127,
     "min": 103,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_base_evasion_rating",
     "max": 119,
     "min": 95,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "+(103-127) to Armour\n+(95-119) to Evasion Rating",
   "trade": [
-   "explicit.stat_809229260",
-   "explicit.stat_2144192055"
+   "explicit.stat_3484657501",
+   "explicit.stat_53045048"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -30398,21 +30576,21 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 149,
     "min": 128,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_base_evasion_rating",
     "max": 141,
     "min": 120,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "+(128-149) to Armour\n+(120-141) to Evasion Rating",
   "trade": [
-   "explicit.stat_809229260",
-   "explicit.stat_2144192055"
+   "explicit.stat_3484657501",
+   "explicit.stat_53045048"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -30426,21 +30604,21 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 170,
     "min": 150,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_base_evasion_rating",
     "max": 161,
     "min": 142,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "+(150-170) to Armour\n+(142-161) to Evasion Rating",
   "trade": [
-   "explicit.stat_809229260",
-   "explicit.stat_2144192055"
+   "explicit.stat_3484657501",
+   "explicit.stat_53045048"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -30454,21 +30632,21 @@
     "id": "local_base_evasion_rating",
     "max": 10,
     "min": 6,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 8,
     "min": 5,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(6-10) to Evasion Rating\n+(5-8) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_2144192055",
-   "explicit.stat_3489782002"
+   "explicit.stat_53045048",
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to Evasion Rating",
+  "trade_text": "# to Evasion Rating (Local)",
   "weight": 1000,
   "zh": "#閃避值"
  },
@@ -30482,21 +30660,21 @@
     "id": "local_base_evasion_rating",
     "max": 41,
     "min": 11,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 15,
     "min": 9,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(11-41) to Evasion Rating\n+(9-15) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_2144192055",
-   "explicit.stat_3489782002"
+   "explicit.stat_53045048",
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to Evasion Rating",
+  "trade_text": "# to Evasion Rating (Local)",
   "weight": 1000,
   "zh": "#閃避值"
  },
@@ -30510,21 +30688,21 @@
     "id": "local_base_evasion_rating",
     "max": 64,
     "min": 42,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 21,
     "min": 16,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(42-64) to Evasion Rating\n+(16-21) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_2144192055",
-   "explicit.stat_3489782002"
+   "explicit.stat_53045048",
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to Evasion Rating",
+  "trade_text": "# to Evasion Rating (Local)",
   "weight": 1000,
   "zh": "#閃避值"
  },
@@ -30538,21 +30716,21 @@
     "id": "local_base_evasion_rating",
     "max": 78,
     "min": 65,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 25,
     "min": 22,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(65-78) to Evasion Rating\n+(22-25) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_2144192055",
-   "explicit.stat_3489782002"
+   "explicit.stat_53045048",
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to Evasion Rating",
+  "trade_text": "# to Evasion Rating (Local)",
   "weight": 1000,
   "zh": "#閃避值"
  },
@@ -30566,21 +30744,21 @@
     "id": "local_base_evasion_rating",
     "max": 94,
     "min": 79,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 29,
     "min": 26,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(79-94) to Evasion Rating\n+(26-29) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_2144192055",
-   "explicit.stat_3489782002"
+   "explicit.stat_53045048",
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to Evasion Rating",
+  "trade_text": "# to Evasion Rating (Local)",
   "weight": 1000,
   "zh": "#閃避值"
  },
@@ -30594,21 +30772,21 @@
     "id": "local_base_evasion_rating",
     "max": 119,
     "min": 95,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 36,
     "min": 30,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(95-119) to Evasion Rating\n+(30-36) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_2144192055",
-   "explicit.stat_3489782002"
+   "explicit.stat_53045048",
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to Evasion Rating",
+  "trade_text": "# to Evasion Rating (Local)",
   "weight": 1000,
   "zh": "#閃避值"
  },
@@ -30622,21 +30800,21 @@
     "id": "local_base_evasion_rating",
     "max": 141,
     "min": 120,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 42,
     "min": 37,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(120-141) to Evasion Rating\n+(37-42) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_2144192055",
-   "explicit.stat_3489782002"
+   "explicit.stat_53045048",
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to Evasion Rating",
+  "trade_text": "# to Evasion Rating (Local)",
   "weight": 1000,
   "zh": "#閃避值"
  },
@@ -30650,21 +30828,21 @@
     "id": "local_base_evasion_rating",
     "max": 161,
     "min": 142,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 48,
     "min": 43,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(142-161) to Evasion Rating\n+(43-48) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_2144192055",
-   "explicit.stat_3489782002"
+   "explicit.stat_53045048",
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to Evasion Rating",
+  "trade_text": "# to Evasion Rating (Local)",
   "weight": 1000,
   "zh": "#閃避值"
  },
@@ -30678,14 +30856,14 @@
     "id": "local_block_chance_+%",
     "max": 19,
     "min": 15,
-    "trade_text": "#% increased Block chance"
+    "trade_text": "#% increased Block chance (Local)"
    }
   ],
   "text": "(15-19)% increased Block chance",
   "trade": [
-   "explicit.stat_4147897060"
+   "explicit.stat_2481353198"
   ],
-  "trade_text": "#% increased Block chance",
+  "trade_text": "#% increased Block chance (Local)",
   "weight": 1000,
   "zh": "增加#%格擋率"
  },
@@ -30699,14 +30877,14 @@
     "id": "local_block_chance_+%",
     "max": 24,
     "min": 20,
-    "trade_text": "#% increased Block chance"
+    "trade_text": "#% increased Block chance (Local)"
    }
   ],
   "text": "(20-24)% increased Block chance",
   "trade": [
-   "explicit.stat_4147897060"
+   "explicit.stat_2481353198"
   ],
-  "trade_text": "#% increased Block chance",
+  "trade_text": "#% increased Block chance (Local)",
   "weight": 1000,
   "zh": "增加#%格擋率"
  },
@@ -30720,14 +30898,14 @@
     "id": "local_block_chance_+%",
     "max": 30,
     "min": 25,
-    "trade_text": "#% increased Block chance"
+    "trade_text": "#% increased Block chance (Local)"
    }
   ],
   "text": "(25-30)% increased Block chance",
   "trade": [
-   "explicit.stat_4147897060"
+   "explicit.stat_2481353198"
   ],
-  "trade_text": "#% increased Block chance",
+  "trade_text": "#% increased Block chance (Local)",
   "weight": 1000,
   "zh": "增加#%格擋率"
  },
@@ -31203,7 +31381,7 @@
     "id": "local_evasion_rating_+%",
     "max": 13,
     "min": 6,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "stun_threshold_+",
@@ -31214,10 +31392,10 @@
   ],
   "text": "(6-13)% increased Evasion Rating\n+(8-13) to Stun Threshold",
   "trade": [
-   "explicit.stat_2106365538",
+   "explicit.stat_124859000",
    "explicit.stat_915769802"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -31231,7 +31409,7 @@
     "id": "local_evasion_rating_+%",
     "max": 20,
     "min": 14,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "stun_threshold_+",
@@ -31242,10 +31420,10 @@
   ],
   "text": "(14-20)% increased Evasion Rating\n+(14-24) to Stun Threshold",
   "trade": [
-   "explicit.stat_2106365538",
+   "explicit.stat_124859000",
    "explicit.stat_915769802"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -31259,7 +31437,7 @@
     "id": "local_evasion_rating_+%",
     "max": 26,
     "min": 21,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "stun_threshold_+",
@@ -31270,10 +31448,10 @@
   ],
   "text": "(21-26)% increased Evasion Rating\n+(25-40) to Stun Threshold",
   "trade": [
-   "explicit.stat_2106365538",
+   "explicit.stat_124859000",
    "explicit.stat_915769802"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -31287,7 +31465,7 @@
     "id": "local_evasion_rating_+%",
     "max": 32,
     "min": 27,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "stun_threshold_+",
@@ -31298,10 +31476,10 @@
   ],
   "text": "(27-32)% increased Evasion Rating\n+(41-63) to Stun Threshold",
   "trade": [
-   "explicit.stat_2106365538",
+   "explicit.stat_124859000",
    "explicit.stat_915769802"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -31315,7 +31493,7 @@
     "id": "local_evasion_rating_+%",
     "max": 38,
     "min": 33,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "stun_threshold_+",
@@ -31326,10 +31504,10 @@
   ],
   "text": "(33-38)% increased Evasion Rating\n+(64-94) to Stun Threshold",
   "trade": [
-   "explicit.stat_2106365538",
+   "explicit.stat_124859000",
    "explicit.stat_915769802"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -31343,7 +31521,7 @@
     "id": "local_evasion_rating_+%",
     "max": 42,
     "min": 39,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "stun_threshold_+",
@@ -31354,10 +31532,10 @@
   ],
   "text": "(39-42)% increased Evasion Rating\n+(95-136) to Stun Threshold",
   "trade": [
-   "explicit.stat_2106365538",
+   "explicit.stat_124859000",
    "explicit.stat_915769802"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -31371,14 +31549,14 @@
     "id": "local_accuracy_rating",
     "max": 32,
     "min": 11,
-    "trade_text": "# to Accuracy Rating"
+    "trade_text": "# to Accuracy Rating (Local)"
    }
   ],
   "text": "+(11-32) to Accuracy Rating",
   "trade": [
-   "explicit.stat_803737631"
+   "explicit.stat_691932474"
   ],
-  "trade_text": "# to Accuracy Rating",
+  "trade_text": "# to Accuracy Rating (Local)",
   "weight": 800,
   "zh": "#命中值"
  },
@@ -31392,14 +31570,14 @@
     "id": "local_accuracy_rating",
     "max": 650,
     "min": 551,
-    "trade_text": "# to Accuracy Rating"
+    "trade_text": "# to Accuracy Rating (Local)"
    }
   ],
   "text": "+(551-650) to Accuracy Rating",
   "trade": [
-   "explicit.stat_803737631"
+   "explicit.stat_691932474"
   ],
-  "trade_text": "# to Accuracy Rating",
+  "trade_text": "# to Accuracy Rating (Local)",
   "weight": 100,
   "zh": "#命中值"
  },
@@ -31413,14 +31591,14 @@
     "id": "local_accuracy_rating",
     "max": 60,
     "min": 33,
-    "trade_text": "# to Accuracy Rating"
+    "trade_text": "# to Accuracy Rating (Local)"
    }
   ],
   "text": "+(33-60) to Accuracy Rating",
   "trade": [
-   "explicit.stat_803737631"
+   "explicit.stat_691932474"
   ],
-  "trade_text": "# to Accuracy Rating",
+  "trade_text": "# to Accuracy Rating (Local)",
   "weight": 800,
   "zh": "#命中值"
  },
@@ -31434,14 +31612,14 @@
     "id": "local_accuracy_rating",
     "max": 84,
     "min": 61,
-    "trade_text": "# to Accuracy Rating"
+    "trade_text": "# to Accuracy Rating (Local)"
    }
   ],
   "text": "+(61-84) to Accuracy Rating",
   "trade": [
-   "explicit.stat_803737631"
+   "explicit.stat_691932474"
   ],
-  "trade_text": "# to Accuracy Rating",
+  "trade_text": "# to Accuracy Rating (Local)",
   "weight": 800,
   "zh": "#命中值"
  },
@@ -31455,14 +31633,14 @@
     "id": "local_accuracy_rating",
     "max": 123,
     "min": 85,
-    "trade_text": "# to Accuracy Rating"
+    "trade_text": "# to Accuracy Rating (Local)"
    }
   ],
   "text": "+(85-123) to Accuracy Rating",
   "trade": [
-   "explicit.stat_803737631"
+   "explicit.stat_691932474"
   ],
-  "trade_text": "# to Accuracy Rating",
+  "trade_text": "# to Accuracy Rating (Local)",
   "weight": 800,
   "zh": "#命中值"
  },
@@ -31476,14 +31654,14 @@
     "id": "local_accuracy_rating",
     "max": 167,
     "min": 124,
-    "trade_text": "# to Accuracy Rating"
+    "trade_text": "# to Accuracy Rating (Local)"
    }
   ],
   "text": "+(124-167) to Accuracy Rating",
   "trade": [
-   "explicit.stat_803737631"
+   "explicit.stat_691932474"
   ],
-  "trade_text": "# to Accuracy Rating",
+  "trade_text": "# to Accuracy Rating (Local)",
   "weight": 800,
   "zh": "#命中值"
  },
@@ -31497,14 +31675,14 @@
     "id": "local_accuracy_rating",
     "max": 236,
     "min": 168,
-    "trade_text": "# to Accuracy Rating"
+    "trade_text": "# to Accuracy Rating (Local)"
    }
   ],
   "text": "+(168-236) to Accuracy Rating",
   "trade": [
-   "explicit.stat_803737631"
+   "explicit.stat_691932474"
   ],
-  "trade_text": "# to Accuracy Rating",
+  "trade_text": "# to Accuracy Rating (Local)",
   "weight": null,
   "zh": "#命中值"
  },
@@ -31518,14 +31696,14 @@
     "id": "local_accuracy_rating",
     "max": 346,
     "min": 237,
-    "trade_text": "# to Accuracy Rating"
+    "trade_text": "# to Accuracy Rating (Local)"
    }
   ],
   "text": "+(237-346) to Accuracy Rating",
   "trade": [
-   "explicit.stat_803737631"
+   "explicit.stat_691932474"
   ],
-  "trade_text": "# to Accuracy Rating",
+  "trade_text": "# to Accuracy Rating (Local)",
   "weight": null,
   "zh": "#命中值"
  },
@@ -31539,14 +31717,14 @@
     "id": "local_accuracy_rating",
     "max": 450,
     "min": 347,
-    "trade_text": "# to Accuracy Rating"
+    "trade_text": "# to Accuracy Rating (Local)"
    }
   ],
   "text": "+(347-450) to Accuracy Rating",
   "trade": [
-   "explicit.stat_803737631"
+   "explicit.stat_691932474"
   ],
-  "trade_text": "# to Accuracy Rating",
+  "trade_text": "# to Accuracy Rating (Local)",
   "weight": null,
   "zh": "#命中值"
  },
@@ -31560,14 +31738,14 @@
     "id": "local_accuracy_rating",
     "max": 550,
     "min": 451,
-    "trade_text": "# to Accuracy Rating"
+    "trade_text": "# to Accuracy Rating (Local)"
    }
   ],
   "text": "+(451-550) to Accuracy Rating",
   "trade": [
-   "explicit.stat_803737631"
+   "explicit.stat_691932474"
   ],
-  "trade_text": "# to Accuracy Rating",
+  "trade_text": "# to Accuracy Rating (Local)",
   "weight": 200,
   "zh": "#命中值"
  },
@@ -31581,21 +31759,21 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 13,
     "min": 6,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "local_base_physical_damage_reduction_rating",
     "max": 9,
     "min": 5,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    }
   ],
   "text": "(6-13)% increased Armour\n+(5-9) to Armour",
   "trade": [
-   "explicit.stat_2866361420",
-   "explicit.stat_809229260"
+   "explicit.stat_1062208444",
+   "explicit.stat_3484657501"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -31609,21 +31787,21 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 20,
     "min": 14,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "local_base_physical_damage_reduction_rating",
     "max": 29,
     "min": 10,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    }
   ],
   "text": "(14-20)% increased Armour\n+(10-29) to Armour",
   "trade": [
-   "explicit.stat_2866361420",
-   "explicit.stat_809229260"
+   "explicit.stat_1062208444",
+   "explicit.stat_3484657501"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -31637,21 +31815,21 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 26,
     "min": 21,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "local_base_physical_damage_reduction_rating",
     "max": 41,
     "min": 30,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    }
   ],
   "text": "(21-26)% increased Armour\n+(30-41) to Armour",
   "trade": [
-   "explicit.stat_2866361420",
-   "explicit.stat_809229260"
+   "explicit.stat_1062208444",
+   "explicit.stat_3484657501"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -31665,21 +31843,21 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 32,
     "min": 27,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "local_base_physical_damage_reduction_rating",
     "max": 57,
     "min": 42,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    }
   ],
   "text": "(27-32)% increased Armour\n+(42-57) to Armour",
   "trade": [
-   "explicit.stat_2866361420",
-   "explicit.stat_809229260"
+   "explicit.stat_1062208444",
+   "explicit.stat_3484657501"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -31693,21 +31871,21 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 38,
     "min": 33,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "local_base_physical_damage_reduction_rating",
     "max": 75,
     "min": 58,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    }
   ],
   "text": "(33-38)% increased Armour\n+(58-75) to Armour",
   "trade": [
-   "explicit.stat_2866361420",
-   "explicit.stat_809229260"
+   "explicit.stat_1062208444",
+   "explicit.stat_3484657501"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -31721,21 +31899,21 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 42,
     "min": 39,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "local_base_physical_damage_reduction_rating",
     "max": 95,
     "min": 76,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    }
   ],
   "text": "(39-42)% increased Armour\n+(76-95) to Armour",
   "trade": [
-   "explicit.stat_2866361420",
-   "explicit.stat_809229260"
+   "explicit.stat_1062208444",
+   "explicit.stat_3484657501"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -31923,20 +32101,20 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 5,
     "min": 3,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 4,
     "min": 2,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "(6-13)% increased Armour and Energy Shield\n+(3-5) to Armour\n+(2-4) to maximum Energy Shield",
   "trade": [
    "explicit.stat_3321629045",
-   "explicit.stat_809229260",
-   "explicit.stat_3489782002"
+   "explicit.stat_3484657501",
+   "explicit.stat_4052037485"
   ],
   "trade_text": "#% increased Armour and Energy Shield",
   "weight": 1000,
@@ -31958,20 +32136,20 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 16,
     "min": 6,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 6,
     "min": 5,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "(14-20)% increased Armour and Energy Shield\n+(6-16) to Armour\n+(5-6) to maximum Energy Shield",
   "trade": [
    "explicit.stat_3321629045",
-   "explicit.stat_809229260",
-   "explicit.stat_3489782002"
+   "explicit.stat_3484657501",
+   "explicit.stat_4052037485"
   ],
   "trade_text": "#% increased Armour and Energy Shield",
   "weight": 1000,
@@ -31993,20 +32171,20 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 23,
     "min": 17,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 8,
     "min": 7,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "(21-26)% increased Armour and Energy Shield\n+(17-23) to Armour\n+(7-8) to maximum Energy Shield",
   "trade": [
    "explicit.stat_3321629045",
-   "explicit.stat_809229260",
-   "explicit.stat_3489782002"
+   "explicit.stat_3484657501",
+   "explicit.stat_4052037485"
   ],
   "trade_text": "#% increased Armour and Energy Shield",
   "weight": 1000,
@@ -32028,20 +32206,20 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 32,
     "min": 24,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 10,
     "min": 9,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "(27-32)% increased Armour and Energy Shield\n+(24-32) to Armour\n+(9-10) to maximum Energy Shield",
   "trade": [
    "explicit.stat_3321629045",
-   "explicit.stat_809229260",
-   "explicit.stat_3489782002"
+   "explicit.stat_3484657501",
+   "explicit.stat_4052037485"
   ],
   "trade_text": "#% increased Armour and Energy Shield",
   "weight": 1000,
@@ -32063,20 +32241,20 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 41,
     "min": 33,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 12,
     "min": 11,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "(33-38)% increased Armour and Energy Shield\n+(33-41) to Armour\n+(11-12) to maximum Energy Shield",
   "trade": [
    "explicit.stat_3321629045",
-   "explicit.stat_809229260",
-   "explicit.stat_3489782002"
+   "explicit.stat_3484657501",
+   "explicit.stat_4052037485"
   ],
   "trade_text": "#% increased Armour and Energy Shield",
   "weight": 1000,
@@ -32098,20 +32276,20 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 52,
     "min": 42,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 15,
     "min": 13,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "(39-42)% increased Armour and Energy Shield\n+(42-52) to Armour\n+(13-15) to maximum Energy Shield",
   "trade": [
    "explicit.stat_3321629045",
-   "explicit.stat_809229260",
-   "explicit.stat_3489782002"
+   "explicit.stat_3484657501",
+   "explicit.stat_4052037485"
   ],
   "trade_text": "#% increased Armour and Energy Shield",
   "weight": 1000,
@@ -32637,20 +32815,20 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 5,
     "min": 3,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_base_evasion_rating",
     "max": 3,
     "min": 2,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "(6-13)% increased Armour and Evasion\n+(3-5) to Armour\n+(2-3) to Evasion Rating",
   "trade": [
    "explicit.stat_2451402625",
-   "explicit.stat_809229260",
-   "explicit.stat_2144192055"
+   "explicit.stat_3484657501",
+   "explicit.stat_53045048"
   ],
   "trade_text": "#% increased Armour and Evasion",
   "weight": 1000,
@@ -32672,20 +32850,20 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 16,
     "min": 6,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_base_evasion_rating",
     "max": 14,
     "min": 4,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "(14-20)% increased Armour and Evasion\n+(6-16) to Armour\n+(4-14) to Evasion Rating",
   "trade": [
    "explicit.stat_2451402625",
-   "explicit.stat_809229260",
-   "explicit.stat_2144192055"
+   "explicit.stat_3484657501",
+   "explicit.stat_53045048"
   ],
   "trade_text": "#% increased Armour and Evasion",
   "weight": 1000,
@@ -32707,20 +32885,20 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 23,
     "min": 17,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_base_evasion_rating",
     "max": 21,
     "min": 15,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "(21-26)% increased Armour and Evasion\n+(17-23) to Armour\n+(15-21) to Evasion Rating",
   "trade": [
    "explicit.stat_2451402625",
-   "explicit.stat_809229260",
-   "explicit.stat_2144192055"
+   "explicit.stat_3484657501",
+   "explicit.stat_53045048"
   ],
   "trade_text": "#% increased Armour and Evasion",
   "weight": 1000,
@@ -32742,20 +32920,20 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 32,
     "min": 24,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_base_evasion_rating",
     "max": 29,
     "min": 22,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "(27-32)% increased Armour and Evasion\n+(24-32) to Armour\n+(22-29) to Evasion Rating",
   "trade": [
    "explicit.stat_2451402625",
-   "explicit.stat_809229260",
-   "explicit.stat_2144192055"
+   "explicit.stat_3484657501",
+   "explicit.stat_53045048"
   ],
   "trade_text": "#% increased Armour and Evasion",
   "weight": 1000,
@@ -32777,20 +32955,20 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 41,
     "min": 33,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_base_evasion_rating",
     "max": 39,
     "min": 30,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "(33-38)% increased Armour and Evasion\n+(33-41) to Armour\n+(30-39) to Evasion Rating",
   "trade": [
    "explicit.stat_2451402625",
-   "explicit.stat_809229260",
-   "explicit.stat_2144192055"
+   "explicit.stat_3484657501",
+   "explicit.stat_53045048"
   ],
   "trade_text": "#% increased Armour and Evasion",
   "weight": 1000,
@@ -32812,20 +32990,20 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 52,
     "min": 42,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    },
    {
     "id": "local_base_evasion_rating",
     "max": 50,
     "min": 40,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "(39-42)% increased Armour and Evasion\n+(42-52) to Armour\n+(40-50) to Evasion Rating",
   "trade": [
    "explicit.stat_2451402625",
-   "explicit.stat_809229260",
-   "explicit.stat_2144192055"
+   "explicit.stat_3484657501",
+   "explicit.stat_53045048"
   ],
   "trade_text": "#% increased Armour and Evasion",
   "weight": 1000,
@@ -33345,7 +33523,7 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 13,
     "min": 6,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "base_maximum_life",
@@ -33356,10 +33534,10 @@
   ],
   "text": "(6-13)% increased Armour\n+(7-10) to maximum Life",
   "trade": [
-   "explicit.stat_2866361420",
+   "explicit.stat_1062208444",
    "explicit.stat_3299347043"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -33373,7 +33551,7 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 20,
     "min": 14,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "base_maximum_life",
@@ -33384,10 +33562,10 @@
   ],
   "text": "(14-20)% increased Armour\n+(11-19) to maximum Life",
   "trade": [
-   "explicit.stat_2866361420",
+   "explicit.stat_1062208444",
    "explicit.stat_3299347043"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -33401,7 +33579,7 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 26,
     "min": 21,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "base_maximum_life",
@@ -33412,10 +33590,10 @@
   ],
   "text": "(21-26)% increased Armour\n+(20-25) to maximum Life",
   "trade": [
-   "explicit.stat_2866361420",
+   "explicit.stat_1062208444",
    "explicit.stat_3299347043"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -33429,7 +33607,7 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 32,
     "min": 27,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "base_maximum_life",
@@ -33440,10 +33618,10 @@
   ],
   "text": "(27-32)% increased Armour\n+(26-32) to maximum Life",
   "trade": [
-   "explicit.stat_2866361420",
+   "explicit.stat_1062208444",
    "explicit.stat_3299347043"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -33457,7 +33635,7 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 38,
     "min": 33,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "base_maximum_life",
@@ -33468,10 +33646,10 @@
   ],
   "text": "(33-38)% increased Armour\n+(33-41) to maximum Life",
   "trade": [
-   "explicit.stat_2866361420",
+   "explicit.stat_1062208444",
    "explicit.stat_3299347043"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -33485,7 +33663,7 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 42,
     "min": 39,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "base_maximum_life",
@@ -33496,10 +33674,10 @@
   ],
   "text": "(39-42)% increased Armour\n+(42-49) to maximum Life",
   "trade": [
-   "explicit.stat_2866361420",
+   "explicit.stat_1062208444",
    "explicit.stat_3299347043"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -33513,7 +33691,7 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 13,
     "min": 6,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "base_maximum_mana",
@@ -33524,10 +33702,10 @@
   ],
   "text": "(6-13)% increased Armour\n+(6-8) to maximum Mana",
   "trade": [
-   "explicit.stat_2866361420",
+   "explicit.stat_1062208444",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -33541,7 +33719,7 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 20,
     "min": 14,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "base_maximum_mana",
@@ -33552,10 +33730,10 @@
   ],
   "text": "(14-20)% increased Armour\n+(9-16) to maximum Mana",
   "trade": [
-   "explicit.stat_2866361420",
+   "explicit.stat_1062208444",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -33569,7 +33747,7 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 26,
     "min": 21,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "base_maximum_mana",
@@ -33580,10 +33758,10 @@
   ],
   "text": "(21-26)% increased Armour\n+(17-20) to maximum Mana",
   "trade": [
-   "explicit.stat_2866361420",
+   "explicit.stat_1062208444",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -33597,7 +33775,7 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 32,
     "min": 27,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "base_maximum_mana",
@@ -33608,10 +33786,10 @@
   ],
   "text": "(27-32)% increased Armour\n+(21-26) to maximum Mana",
   "trade": [
-   "explicit.stat_2866361420",
+   "explicit.stat_1062208444",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -33625,7 +33803,7 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 38,
     "min": 33,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "base_maximum_mana",
@@ -33636,10 +33814,10 @@
   ],
   "text": "(33-38)% increased Armour\n+(27-32) to maximum Mana",
   "trade": [
-   "explicit.stat_2866361420",
+   "explicit.stat_1062208444",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -33653,7 +33831,7 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 42,
     "min": 39,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    },
    {
     "id": "base_maximum_mana",
@@ -33664,10 +33842,10 @@
   ],
   "text": "(39-42)% increased Armour\n+(33-39) to maximum Mana",
   "trade": [
-   "explicit.stat_2866361420",
+   "explicit.stat_1062208444",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -33681,14 +33859,14 @@
     "id": "local_attack_speed_+%",
     "max": 7,
     "min": 5,
-    "trade_text": "#% increased Attack Speed"
+    "trade_text": "#% increased Attack Speed (Local)"
    }
   ],
   "text": "(5-7)% increased Attack Speed",
   "trade": [
-   "explicit.stat_681332047"
+   "explicit.stat_210067635"
   ],
-  "trade_text": "#% increased Attack Speed",
+  "trade_text": "#% increased Attack Speed (Local)",
   "weight": null,
   "zh": "增加#%攻擊速度"
  },
@@ -33702,14 +33880,14 @@
     "id": "local_attack_speed_+%",
     "max": 10,
     "min": 8,
-    "trade_text": "#% increased Attack Speed"
+    "trade_text": "#% increased Attack Speed (Local)"
    }
   ],
   "text": "(8-10)% increased Attack Speed",
   "trade": [
-   "explicit.stat_681332047"
+   "explicit.stat_210067635"
   ],
-  "trade_text": "#% increased Attack Speed",
+  "trade_text": "#% increased Attack Speed (Local)",
   "weight": 1000,
   "zh": "增加#%攻擊速度"
  },
@@ -33723,14 +33901,14 @@
     "id": "local_attack_speed_+%",
     "max": 13,
     "min": 11,
-    "trade_text": "#% increased Attack Speed"
+    "trade_text": "#% increased Attack Speed (Local)"
    }
   ],
   "text": "(11-13)% increased Attack Speed",
   "trade": [
-   "explicit.stat_681332047"
+   "explicit.stat_210067635"
   ],
-  "trade_text": "#% increased Attack Speed",
+  "trade_text": "#% increased Attack Speed (Local)",
   "weight": null,
   "zh": "增加#%攻擊速度"
  },
@@ -33744,14 +33922,14 @@
     "id": "local_attack_speed_+%",
     "max": 16,
     "min": 14,
-    "trade_text": "#% increased Attack Speed"
+    "trade_text": "#% increased Attack Speed (Local)"
    }
   ],
   "text": "(14-16)% increased Attack Speed",
   "trade": [
-   "explicit.stat_681332047"
+   "explicit.stat_210067635"
   ],
-  "trade_text": "#% increased Attack Speed",
+  "trade_text": "#% increased Attack Speed (Local)",
   "weight": null,
   "zh": "增加#%攻擊速度"
  },
@@ -33765,14 +33943,14 @@
     "id": "local_attack_speed_+%",
     "max": 19,
     "min": 17,
-    "trade_text": "#% increased Attack Speed"
+    "trade_text": "#% increased Attack Speed (Local)"
    }
   ],
   "text": "(17-19)% increased Attack Speed",
   "trade": [
-   "explicit.stat_681332047"
+   "explicit.stat_210067635"
   ],
-  "trade_text": "#% increased Attack Speed",
+  "trade_text": "#% increased Attack Speed (Local)",
   "weight": null,
   "zh": "增加#%攻擊速度"
  },
@@ -33786,14 +33964,14 @@
     "id": "local_attack_speed_+%",
     "max": 22,
     "min": 20,
-    "trade_text": "#% increased Attack Speed"
+    "trade_text": "#% increased Attack Speed (Local)"
    }
   ],
   "text": "(20-22)% increased Attack Speed",
   "trade": [
-   "explicit.stat_681332047"
+   "explicit.stat_210067635"
   ],
-  "trade_text": "#% increased Attack Speed",
+  "trade_text": "#% increased Attack Speed (Local)",
   "weight": 500,
   "zh": "增加#%攻擊速度"
  },
@@ -33807,14 +33985,14 @@
     "id": "local_attack_speed_+%",
     "max": 25,
     "min": 23,
-    "trade_text": "#% increased Attack Speed"
+    "trade_text": "#% increased Attack Speed (Local)"
    }
   ],
   "text": "(23-25)% increased Attack Speed",
   "trade": [
-   "explicit.stat_681332047"
+   "explicit.stat_210067635"
   ],
-  "trade_text": "#% increased Attack Speed",
+  "trade_text": "#% increased Attack Speed (Local)",
   "weight": null,
   "zh": "增加#%攻擊速度"
  },
@@ -33828,14 +34006,14 @@
     "id": "local_attack_speed_+%",
     "max": 28,
     "min": 26,
-    "trade_text": "#% increased Attack Speed"
+    "trade_text": "#% increased Attack Speed (Local)"
    }
   ],
   "text": "(26-28)% increased Attack Speed",
   "trade": [
-   "explicit.stat_681332047"
+   "explicit.stat_210067635"
   ],
-  "trade_text": "#% increased Attack Speed",
+  "trade_text": "#% increased Attack Speed (Local)",
   "weight": 100,
   "zh": "增加#%攻擊速度"
  },
@@ -33975,14 +34153,14 @@
     "id": "local_energy_shield",
     "max": 17,
     "min": 10,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(10-17) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_3489782002"
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to maximum Energy Shield",
+  "trade_text": "# to maximum Energy Shield (Local)",
   "weight": 1000,
   "zh": "#最大能量護盾"
  },
@@ -33996,14 +34174,14 @@
     "id": "local_energy_shield",
     "max": 90,
     "min": 81,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(81-90) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_3489782002"
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to maximum Energy Shield",
+  "trade_text": "# to maximum Energy Shield (Local)",
   "weight": 1000,
   "zh": "#最大能量護盾"
  },
@@ -34017,14 +34195,14 @@
     "id": "local_energy_shield",
     "max": 96,
     "min": 91,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(91-96) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_3489782002"
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to maximum Energy Shield",
+  "trade_text": "# to maximum Energy Shield (Local)",
   "weight": 1000,
   "zh": "#最大能量護盾"
  },
@@ -34038,14 +34216,14 @@
     "id": "local_energy_shield",
     "max": 24,
     "min": 18,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(18-24) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_3489782002"
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to maximum Energy Shield",
+  "trade_text": "# to maximum Energy Shield (Local)",
   "weight": 1000,
   "zh": "#最大能量護盾"
  },
@@ -34059,14 +34237,14 @@
     "id": "local_energy_shield",
     "max": 30,
     "min": 25,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(25-30) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_3489782002"
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to maximum Energy Shield",
+  "trade_text": "# to maximum Energy Shield (Local)",
   "weight": 1000,
   "zh": "#最大能量護盾"
  },
@@ -34080,14 +34258,14 @@
     "id": "local_energy_shield",
     "max": 35,
     "min": 31,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(31-35) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_3489782002"
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to maximum Energy Shield",
+  "trade_text": "# to maximum Energy Shield (Local)",
   "weight": 1000,
   "zh": "#最大能量護盾"
  },
@@ -34101,14 +34279,14 @@
     "id": "local_energy_shield",
     "max": 41,
     "min": 36,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(36-41) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_3489782002"
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to maximum Energy Shield",
+  "trade_text": "# to maximum Energy Shield (Local)",
   "weight": 1000,
   "zh": "#最大能量護盾"
  },
@@ -34122,14 +34300,14 @@
     "id": "local_energy_shield",
     "max": 47,
     "min": 42,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(42-47) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_3489782002"
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to maximum Energy Shield",
+  "trade_text": "# to maximum Energy Shield (Local)",
   "weight": 1000,
   "zh": "#最大能量護盾"
  },
@@ -34143,14 +34321,14 @@
     "id": "local_energy_shield",
     "max": 60,
     "min": 48,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(48-60) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_3489782002"
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to maximum Energy Shield",
+  "trade_text": "# to maximum Energy Shield (Local)",
   "weight": 1000,
   "zh": "#最大能量護盾"
  },
@@ -34164,14 +34342,14 @@
     "id": "local_energy_shield",
     "max": 73,
     "min": 61,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(61-73) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_3489782002"
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to maximum Energy Shield",
+  "trade_text": "# to maximum Energy Shield (Local)",
   "weight": 1000,
   "zh": "#最大能量護盾"
  },
@@ -34185,14 +34363,14 @@
     "id": "local_energy_shield",
     "max": 80,
     "min": 74,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "+(74-80) to maximum Energy Shield",
   "trade": [
-   "explicit.stat_3489782002"
+   "explicit.stat_4052037485"
   ],
-  "trade_text": "# to maximum Energy Shield",
+  "trade_text": "# to maximum Energy Shield (Local)",
   "weight": 1000,
   "zh": "#最大能量護盾"
  },
@@ -34212,13 +34390,13 @@
     "id": "local_energy_shield",
     "max": 7,
     "min": 4,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "(6-13)% increased Energy Shield\n+(4-7) to maximum Energy Shield",
   "trade": [
    "explicit.stat_4015621042",
-   "explicit.stat_3489782002"
+   "explicit.stat_4052037485"
   ],
   "trade_text": "#% increased Energy Shield",
   "weight": 1000,
@@ -34240,13 +34418,13 @@
     "id": "local_energy_shield",
     "max": 13,
     "min": 8,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "(14-20)% increased Energy Shield\n+(8-13) to maximum Energy Shield",
   "trade": [
    "explicit.stat_4015621042",
-   "explicit.stat_3489782002"
+   "explicit.stat_4052037485"
   ],
   "trade_text": "#% increased Energy Shield",
   "weight": 1000,
@@ -34268,13 +34446,13 @@
     "id": "local_energy_shield",
     "max": 16,
     "min": 14,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "(21-26)% increased Energy Shield\n+(14-16) to maximum Energy Shield",
   "trade": [
    "explicit.stat_4015621042",
-   "explicit.stat_3489782002"
+   "explicit.stat_4052037485"
   ],
   "trade_text": "#% increased Energy Shield",
   "weight": 1000,
@@ -34296,13 +34474,13 @@
     "id": "local_energy_shield",
     "max": 20,
     "min": 17,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "(27-32)% increased Energy Shield\n+(17-20) to maximum Energy Shield",
   "trade": [
    "explicit.stat_4015621042",
-   "explicit.stat_3489782002"
+   "explicit.stat_4052037485"
   ],
   "trade_text": "#% increased Energy Shield",
   "weight": 1000,
@@ -34324,13 +34502,13 @@
     "id": "local_energy_shield",
     "max": 25,
     "min": 21,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "(33-38)% increased Energy Shield\n+(21-25) to maximum Energy Shield",
   "trade": [
    "explicit.stat_4015621042",
-   "explicit.stat_3489782002"
+   "explicit.stat_4052037485"
   ],
   "trade_text": "#% increased Energy Shield",
   "weight": 1000,
@@ -34352,13 +34530,13 @@
     "id": "local_energy_shield",
     "max": 30,
     "min": 26,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "(39-42)% increased Energy Shield\n+(26-30) to maximum Energy Shield",
   "trade": [
    "explicit.stat_4015621042",
-   "explicit.stat_3489782002"
+   "explicit.stat_4052037485"
   ],
   "trade_text": "#% increased Energy Shield",
   "weight": 1000,
@@ -34878,21 +35056,21 @@
     "id": "local_evasion_rating_+%",
     "max": 13,
     "min": 6,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "local_base_evasion_rating",
     "max": 6,
     "min": 4,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "(6-13)% increased Evasion Rating\n+(4-6) to Evasion Rating",
   "trade": [
-   "explicit.stat_2106365538",
-   "explicit.stat_2144192055"
+   "explicit.stat_124859000",
+   "explicit.stat_53045048"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -34906,21 +35084,21 @@
     "id": "local_evasion_rating_+%",
     "max": 20,
     "min": 14,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "local_base_evasion_rating",
     "max": 26,
     "min": 7,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "(14-20)% increased Evasion Rating\n+(7-26) to Evasion Rating",
   "trade": [
-   "explicit.stat_2106365538",
-   "explicit.stat_2144192055"
+   "explicit.stat_124859000",
+   "explicit.stat_53045048"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -34934,21 +35112,21 @@
     "id": "local_evasion_rating_+%",
     "max": 26,
     "min": 21,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "local_base_evasion_rating",
     "max": 38,
     "min": 27,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "(21-26)% increased Evasion Rating\n+(27-38) to Evasion Rating",
   "trade": [
-   "explicit.stat_2106365538",
-   "explicit.stat_2144192055"
+   "explicit.stat_124859000",
+   "explicit.stat_53045048"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -34962,21 +35140,21 @@
     "id": "local_evasion_rating_+%",
     "max": 32,
     "min": 27,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "local_base_evasion_rating",
     "max": 53,
     "min": 39,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "(27-32)% increased Evasion Rating\n+(39-53) to Evasion Rating",
   "trade": [
-   "explicit.stat_2106365538",
-   "explicit.stat_2144192055"
+   "explicit.stat_124859000",
+   "explicit.stat_53045048"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -34990,21 +35168,21 @@
     "id": "local_evasion_rating_+%",
     "max": 38,
     "min": 33,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "local_base_evasion_rating",
     "max": 70,
     "min": 54,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "(33-38)% increased Evasion Rating\n+(54-70) to Evasion Rating",
   "trade": [
-   "explicit.stat_2106365538",
-   "explicit.stat_2144192055"
+   "explicit.stat_124859000",
+   "explicit.stat_53045048"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -35018,21 +35196,21 @@
     "id": "local_evasion_rating_+%",
     "max": 42,
     "min": 39,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "local_base_evasion_rating",
     "max": 90,
     "min": 71,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "(39-42)% increased Evasion Rating\n+(71-90) to Evasion Rating",
   "trade": [
-   "explicit.stat_2106365538",
-   "explicit.stat_2144192055"
+   "explicit.stat_124859000",
+   "explicit.stat_53045048"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -35220,20 +35398,20 @@
     "id": "local_base_evasion_rating",
     "max": 3,
     "min": 2,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 4,
     "min": 2,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "(6-13)% increased Evasion and Energy Shield\n+(2-3) to Evasion Rating\n+(2-4) to maximum Energy Shield",
   "trade": [
    "explicit.stat_1999113824",
-   "explicit.stat_2144192055",
-   "explicit.stat_3489782002"
+   "explicit.stat_53045048",
+   "explicit.stat_4052037485"
   ],
   "trade_text": "#% increased Evasion and Energy Shield",
   "weight": 1000,
@@ -35255,20 +35433,20 @@
     "id": "local_base_evasion_rating",
     "max": 14,
     "min": 4,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 6,
     "min": 5,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "(14-20)% increased Evasion and Energy Shield\n+(4-14) to Evasion Rating\n+(5-6) to maximum Energy Shield",
   "trade": [
    "explicit.stat_1999113824",
-   "explicit.stat_2144192055",
-   "explicit.stat_3489782002"
+   "explicit.stat_53045048",
+   "explicit.stat_4052037485"
   ],
   "trade_text": "#% increased Evasion and Energy Shield",
   "weight": 1000,
@@ -35290,20 +35468,20 @@
     "id": "local_base_evasion_rating",
     "max": 21,
     "min": 15,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 8,
     "min": 7,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "(21-26)% increased Evasion and Energy Shield\n+(15-21) to Evasion Rating\n+(7-8) to maximum Energy Shield",
   "trade": [
    "explicit.stat_1999113824",
-   "explicit.stat_2144192055",
-   "explicit.stat_3489782002"
+   "explicit.stat_53045048",
+   "explicit.stat_4052037485"
   ],
   "trade_text": "#% increased Evasion and Energy Shield",
   "weight": 1000,
@@ -35325,20 +35503,20 @@
     "id": "local_base_evasion_rating",
     "max": 29,
     "min": 22,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 10,
     "min": 9,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "(27-32)% increased Evasion and Energy Shield\n+(22-29) to Evasion Rating\n+(9-10) to maximum Energy Shield",
   "trade": [
    "explicit.stat_1999113824",
-   "explicit.stat_2144192055",
-   "explicit.stat_3489782002"
+   "explicit.stat_53045048",
+   "explicit.stat_4052037485"
   ],
   "trade_text": "#% increased Evasion and Energy Shield",
   "weight": 1000,
@@ -35360,20 +35538,20 @@
     "id": "local_base_evasion_rating",
     "max": 39,
     "min": 30,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 12,
     "min": 11,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "(33-38)% increased Evasion and Energy Shield\n+(30-39) to Evasion Rating\n+(11-12) to maximum Energy Shield",
   "trade": [
    "explicit.stat_1999113824",
-   "explicit.stat_2144192055",
-   "explicit.stat_3489782002"
+   "explicit.stat_53045048",
+   "explicit.stat_4052037485"
   ],
   "trade_text": "#% increased Evasion and Energy Shield",
   "weight": 1000,
@@ -35395,20 +35573,20 @@
     "id": "local_base_evasion_rating",
     "max": 50,
     "min": 40,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    },
    {
     "id": "local_energy_shield",
     "max": 15,
     "min": 13,
-    "trade_text": "# to maximum Energy Shield"
+    "trade_text": "# to maximum Energy Shield (Local)"
    }
   ],
   "text": "(39-42)% increased Evasion and Energy Shield\n+(40-50) to Evasion Rating\n+(13-15) to maximum Energy Shield",
   "trade": [
    "explicit.stat_1999113824",
-   "explicit.stat_2144192055",
-   "explicit.stat_3489782002"
+   "explicit.stat_53045048",
+   "explicit.stat_4052037485"
   ],
   "trade_text": "#% increased Evasion and Energy Shield",
   "weight": 1000,
@@ -35760,7 +35938,7 @@
     "id": "local_evasion_rating_+%",
     "max": 13,
     "min": 6,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "base_maximum_life",
@@ -35771,10 +35949,10 @@
   ],
   "text": "(6-13)% increased Evasion Rating\n+(7-10) to maximum Life",
   "trade": [
-   "explicit.stat_2106365538",
+   "explicit.stat_124859000",
    "explicit.stat_3299347043"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -35788,7 +35966,7 @@
     "id": "local_evasion_rating_+%",
     "max": 20,
     "min": 14,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "base_maximum_life",
@@ -35799,10 +35977,10 @@
   ],
   "text": "(14-20)% increased Evasion Rating\n+(11-19) to maximum Life",
   "trade": [
-   "explicit.stat_2106365538",
+   "explicit.stat_124859000",
    "explicit.stat_3299347043"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -35816,7 +35994,7 @@
     "id": "local_evasion_rating_+%",
     "max": 26,
     "min": 21,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "base_maximum_life",
@@ -35827,10 +36005,10 @@
   ],
   "text": "(21-26)% increased Evasion Rating\n+(20-25) to maximum Life",
   "trade": [
-   "explicit.stat_2106365538",
+   "explicit.stat_124859000",
    "explicit.stat_3299347043"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -35844,7 +36022,7 @@
     "id": "local_evasion_rating_+%",
     "max": 32,
     "min": 27,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "base_maximum_life",
@@ -35855,10 +36033,10 @@
   ],
   "text": "(27-32)% increased Evasion Rating\n+(26-32) to maximum Life",
   "trade": [
-   "explicit.stat_2106365538",
+   "explicit.stat_124859000",
    "explicit.stat_3299347043"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -35872,7 +36050,7 @@
     "id": "local_evasion_rating_+%",
     "max": 38,
     "min": 33,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "base_maximum_life",
@@ -35883,10 +36061,10 @@
   ],
   "text": "(33-38)% increased Evasion Rating\n+(33-41) to maximum Life",
   "trade": [
-   "explicit.stat_2106365538",
+   "explicit.stat_124859000",
    "explicit.stat_3299347043"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -35900,7 +36078,7 @@
     "id": "local_evasion_rating_+%",
     "max": 42,
     "min": 39,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "base_maximum_life",
@@ -35911,10 +36089,10 @@
   ],
   "text": "(39-42)% increased Evasion Rating\n+(42-49) to maximum Life",
   "trade": [
-   "explicit.stat_2106365538",
+   "explicit.stat_124859000",
    "explicit.stat_3299347043"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -35928,7 +36106,7 @@
     "id": "local_evasion_rating_+%",
     "max": 13,
     "min": 6,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "base_maximum_mana",
@@ -35939,10 +36117,10 @@
   ],
   "text": "(6-13)% increased Evasion Rating\n+(6-8) to maximum Mana",
   "trade": [
-   "explicit.stat_2106365538",
+   "explicit.stat_124859000",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -35956,7 +36134,7 @@
     "id": "local_evasion_rating_+%",
     "max": 20,
     "min": 14,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "base_maximum_mana",
@@ -35967,10 +36145,10 @@
   ],
   "text": "(14-20)% increased Evasion Rating\n+(9-16) to maximum Mana",
   "trade": [
-   "explicit.stat_2106365538",
+   "explicit.stat_124859000",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -35984,7 +36162,7 @@
     "id": "local_evasion_rating_+%",
     "max": 26,
     "min": 21,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "base_maximum_mana",
@@ -35995,10 +36173,10 @@
   ],
   "text": "(21-26)% increased Evasion Rating\n+(17-20) to maximum Mana",
   "trade": [
-   "explicit.stat_2106365538",
+   "explicit.stat_124859000",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -36012,7 +36190,7 @@
     "id": "local_evasion_rating_+%",
     "max": 32,
     "min": 27,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "base_maximum_mana",
@@ -36023,10 +36201,10 @@
   ],
   "text": "(27-32)% increased Evasion Rating\n+(21-26) to maximum Mana",
   "trade": [
-   "explicit.stat_2106365538",
+   "explicit.stat_124859000",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -36040,7 +36218,7 @@
     "id": "local_evasion_rating_+%",
     "max": 38,
     "min": 33,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "base_maximum_mana",
@@ -36051,10 +36229,10 @@
   ],
   "text": "(33-38)% increased Evasion Rating\n+(27-32) to maximum Mana",
   "trade": [
-   "explicit.stat_2106365538",
+   "explicit.stat_124859000",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -36068,7 +36246,7 @@
     "id": "local_evasion_rating_+%",
     "max": 42,
     "min": 39,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    },
    {
     "id": "base_maximum_mana",
@@ -36079,10 +36257,10 @@
   ],
   "text": "(39-42)% increased Evasion Rating\n+(33-39) to maximum Mana",
   "trade": [
-   "explicit.stat_2106365538",
+   "explicit.stat_124859000",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -36096,14 +36274,14 @@
     "id": "local_base_evasion_rating",
     "max": 18,
     "min": 11,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "+(11-18) to Evasion Rating",
   "trade": [
-   "explicit.stat_2144192055"
+   "explicit.stat_53045048"
   ],
-  "trade_text": "# to Evasion Rating",
+  "trade_text": "# to Evasion Rating (Local)",
   "weight": 1000,
   "zh": "#閃避值"
  },
@@ -36117,14 +36295,14 @@
     "id": "local_base_evasion_rating",
     "max": 261,
     "min": 235,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "+(235-261) to Evasion Rating",
   "trade": [
-   "explicit.stat_2144192055"
+   "explicit.stat_53045048"
   ],
-  "trade_text": "# to Evasion Rating",
+  "trade_text": "# to Evasion Rating (Local)",
   "weight": 1000,
   "zh": "#閃避值"
  },
@@ -36138,14 +36316,14 @@
     "id": "local_base_evasion_rating",
     "max": 300,
     "min": 262,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "+(262-300) to Evasion Rating",
   "trade": [
-   "explicit.stat_2144192055"
+   "explicit.stat_53045048"
   ],
-  "trade_text": "# to Evasion Rating",
+  "trade_text": "# to Evasion Rating (Local)",
   "weight": 1000,
   "zh": "#閃避值"
  },
@@ -36159,14 +36337,14 @@
     "id": "local_base_evasion_rating",
     "max": 46,
     "min": 19,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "+(19-46) to Evasion Rating",
   "trade": [
-   "explicit.stat_2144192055"
+   "explicit.stat_53045048"
   ],
-  "trade_text": "# to Evasion Rating",
+  "trade_text": "# to Evasion Rating (Local)",
   "weight": 1000,
   "zh": "#閃避值"
  },
@@ -36180,14 +36358,14 @@
     "id": "local_base_evasion_rating",
     "max": 66,
     "min": 47,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "+(47-66) to Evasion Rating",
   "trade": [
-   "explicit.stat_2144192055"
+   "explicit.stat_53045048"
   ],
-  "trade_text": "# to Evasion Rating",
+  "trade_text": "# to Evasion Rating (Local)",
   "weight": 1000,
   "zh": "#閃避值"
  },
@@ -36201,14 +36379,14 @@
     "id": "local_base_evasion_rating",
     "max": 87,
     "min": 67,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "+(67-87) to Evasion Rating",
   "trade": [
-   "explicit.stat_2144192055"
+   "explicit.stat_53045048"
   ],
-  "trade_text": "# to Evasion Rating",
+  "trade_text": "# to Evasion Rating (Local)",
   "weight": 1000,
   "zh": "#閃避值"
  },
@@ -36222,14 +36400,14 @@
     "id": "local_base_evasion_rating",
     "max": 116,
     "min": 88,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "+(88-116) to Evasion Rating",
   "trade": [
-   "explicit.stat_2144192055"
+   "explicit.stat_53045048"
   ],
-  "trade_text": "# to Evasion Rating",
+  "trade_text": "# to Evasion Rating (Local)",
   "weight": 1000,
   "zh": "#閃避值"
  },
@@ -36243,14 +36421,14 @@
     "id": "local_base_evasion_rating",
     "max": 146,
     "min": 117,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "+(117-146) to Evasion Rating",
   "trade": [
-   "explicit.stat_2144192055"
+   "explicit.stat_53045048"
   ],
-  "trade_text": "# to Evasion Rating",
+  "trade_text": "# to Evasion Rating (Local)",
   "weight": 1000,
   "zh": "#閃避值"
  },
@@ -36264,14 +36442,14 @@
     "id": "local_base_evasion_rating",
     "max": 176,
     "min": 147,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "+(147-176) to Evasion Rating",
   "trade": [
-   "explicit.stat_2144192055"
+   "explicit.stat_53045048"
   ],
-  "trade_text": "# to Evasion Rating",
+  "trade_text": "# to Evasion Rating (Local)",
   "weight": 1000,
   "zh": "#閃避值"
  },
@@ -36285,14 +36463,14 @@
     "id": "local_base_evasion_rating",
     "max": 207,
     "min": 177,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "+(177-207) to Evasion Rating",
   "trade": [
-   "explicit.stat_2144192055"
+   "explicit.stat_53045048"
   ],
-  "trade_text": "# to Evasion Rating",
+  "trade_text": "# to Evasion Rating (Local)",
   "weight": 1000,
   "zh": "#閃避值"
  },
@@ -36306,14 +36484,14 @@
     "id": "local_base_evasion_rating",
     "max": 234,
     "min": 208,
-    "trade_text": "# to Evasion Rating"
+    "trade_text": "# to Evasion Rating (Local)"
    }
   ],
   "text": "+(208-234) to Evasion Rating",
   "trade": [
-   "explicit.stat_2144192055"
+   "explicit.stat_53045048"
   ],
-  "trade_text": "# to Evasion Rating",
+  "trade_text": "# to Evasion Rating (Local)",
   "weight": 1000,
   "zh": "#閃避值"
  },
@@ -36327,14 +36505,14 @@
     "id": "local_evasion_rating_+%",
     "max": 26,
     "min": 15,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    }
   ],
   "text": "(15-26)% increased Evasion Rating",
   "trade": [
-   "explicit.stat_2106365538"
+   "explicit.stat_124859000"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -36348,14 +36526,14 @@
     "id": "local_evasion_rating_+%",
     "max": 42,
     "min": 27,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    }
   ],
   "text": "(27-42)% increased Evasion Rating",
   "trade": [
-   "explicit.stat_2106365538"
+   "explicit.stat_124859000"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -36369,14 +36547,14 @@
     "id": "local_evasion_rating_+%",
     "max": 55,
     "min": 43,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    }
   ],
   "text": "(43-55)% increased Evasion Rating",
   "trade": [
-   "explicit.stat_2106365538"
+   "explicit.stat_124859000"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -36390,14 +36568,14 @@
     "id": "local_evasion_rating_+%",
     "max": 67,
     "min": 56,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    }
   ],
   "text": "(56-67)% increased Evasion Rating",
   "trade": [
-   "explicit.stat_2106365538"
+   "explicit.stat_124859000"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -36411,14 +36589,14 @@
     "id": "local_evasion_rating_+%",
     "max": 79,
     "min": 68,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    }
   ],
   "text": "(68-79)% increased Evasion Rating",
   "trade": [
-   "explicit.stat_2106365538"
+   "explicit.stat_124859000"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -36432,14 +36610,14 @@
     "id": "local_evasion_rating_+%",
     "max": 91,
     "min": 80,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    }
   ],
   "text": "(80-91)% increased Evasion Rating",
   "trade": [
-   "explicit.stat_2106365538"
+   "explicit.stat_124859000"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -36453,14 +36631,14 @@
     "id": "local_evasion_rating_+%",
     "max": 100,
     "min": 92,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    }
   ],
   "text": "(92-100)% increased Evasion Rating",
   "trade": [
-   "explicit.stat_2106365538"
+   "explicit.stat_124859000"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -36474,14 +36652,14 @@
     "id": "local_evasion_rating_+%",
     "max": 110,
     "min": 101,
-    "trade_text": "#% increased Evasion Rating"
+    "trade_text": "#% increased Evasion Rating (Local)"
    }
   ],
   "text": "(101-110)% increased Evasion Rating",
   "trade": [
-   "explicit.stat_2106365538"
+   "explicit.stat_124859000"
   ],
-  "trade_text": "#% increased Evasion Rating",
+  "trade_text": "#% increased Evasion Rating (Local)",
   "weight": 1000,
   "zh": "增加#%閃避值"
  },
@@ -36669,13 +36847,13 @@
     "id": "local_accuracy_rating",
     "max": 20,
     "min": 16,
-    "trade_text": "# to Accuracy Rating"
+    "trade_text": "# to Accuracy Rating (Local)"
    }
   ],
   "text": "(15-19)% increased Physical Damage\n+(16-20) to Accuracy Rating",
   "trade": [
    "explicit.stat_1509134228",
-   "explicit.stat_803737631"
+   "explicit.stat_691932474"
   ],
   "trade_text": "#% increased Physical Damage",
   "weight": 1000,
@@ -36697,13 +36875,13 @@
     "id": "local_accuracy_rating",
     "max": 46,
     "min": 21,
-    "trade_text": "# to Accuracy Rating"
+    "trade_text": "# to Accuracy Rating (Local)"
    }
   ],
   "text": "(20-24)% increased Physical Damage\n+(21-46) to Accuracy Rating",
   "trade": [
    "explicit.stat_1509134228",
-   "explicit.stat_803737631"
+   "explicit.stat_691932474"
   ],
   "trade_text": "#% increased Physical Damage",
   "weight": 1000,
@@ -36725,13 +36903,13 @@
     "id": "local_accuracy_rating",
     "max": 72,
     "min": 47,
-    "trade_text": "# to Accuracy Rating"
+    "trade_text": "# to Accuracy Rating (Local)"
    }
   ],
   "text": "(25-34)% increased Physical Damage\n+(47-72) to Accuracy Rating",
   "trade": [
    "explicit.stat_1509134228",
-   "explicit.stat_803737631"
+   "explicit.stat_691932474"
   ],
   "trade_text": "#% increased Physical Damage",
   "weight": 1000,
@@ -36753,13 +36931,13 @@
     "id": "local_accuracy_rating",
     "max": 97,
     "min": 73,
-    "trade_text": "# to Accuracy Rating"
+    "trade_text": "# to Accuracy Rating (Local)"
    }
   ],
   "text": "(35-44)% increased Physical Damage\n+(73-97) to Accuracy Rating",
   "trade": [
    "explicit.stat_1509134228",
-   "explicit.stat_803737631"
+   "explicit.stat_691932474"
   ],
   "trade_text": "#% increased Physical Damage",
   "weight": 1000,
@@ -36781,13 +36959,13 @@
     "id": "local_accuracy_rating",
     "max": 123,
     "min": 98,
-    "trade_text": "# to Accuracy Rating"
+    "trade_text": "# to Accuracy Rating (Local)"
    }
   ],
   "text": "(45-54)% increased Physical Damage\n+(98-123) to Accuracy Rating",
   "trade": [
    "explicit.stat_1509134228",
-   "explicit.stat_803737631"
+   "explicit.stat_691932474"
   ],
   "trade_text": "#% increased Physical Damage",
   "weight": 600,
@@ -36809,13 +36987,13 @@
     "id": "local_accuracy_rating",
     "max": 149,
     "min": 124,
-    "trade_text": "# to Accuracy Rating"
+    "trade_text": "# to Accuracy Rating (Local)"
    }
   ],
   "text": "(55-64)% increased Physical Damage\n+(124-149) to Accuracy Rating",
   "trade": [
    "explicit.stat_1509134228",
-   "explicit.stat_803737631"
+   "explicit.stat_691932474"
   ],
   "trade_text": "#% increased Physical Damage",
   "weight": 400,
@@ -36837,13 +37015,13 @@
     "id": "local_accuracy_rating",
     "max": 174,
     "min": 150,
-    "trade_text": "# to Accuracy Rating"
+    "trade_text": "# to Accuracy Rating (Local)"
    }
   ],
   "text": "(65-74)% increased Physical Damage\n+(150-174) to Accuracy Rating",
   "trade": [
    "explicit.stat_1509134228",
-   "explicit.stat_803737631"
+   "explicit.stat_691932474"
   ],
   "trade_text": "#% increased Physical Damage",
   "weight": 200,
@@ -36865,13 +37043,13 @@
     "id": "local_accuracy_rating",
     "max": 200,
     "min": 175,
-    "trade_text": "# to Accuracy Rating"
+    "trade_text": "# to Accuracy Rating (Local)"
    }
   ],
   "text": "(75-79)% increased Physical Damage\n+(175-200) to Accuracy Rating",
   "trade": [
    "explicit.stat_1509134228",
-   "explicit.stat_803737631"
+   "explicit.stat_691932474"
   ],
   "trade_text": "#% increased Physical Damage",
   "weight": 100,
@@ -36887,14 +37065,14 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 27,
     "min": 16,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    }
   ],
   "text": "+(16-27) to Armour",
   "trade": [
-   "explicit.stat_809229260"
+   "explicit.stat_3484657501"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -36908,14 +37086,14 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 277,
     "min": 249,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    }
   ],
   "text": "+(249-277) to Armour",
   "trade": [
-   "explicit.stat_809229260"
+   "explicit.stat_3484657501"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -36929,14 +37107,14 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 310,
     "min": 278,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    }
   ],
   "text": "+(278-310) to Armour",
   "trade": [
-   "explicit.stat_809229260"
+   "explicit.stat_3484657501"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -36950,14 +37128,14 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 56,
     "min": 28,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    }
   ],
   "text": "+(28-56) to Armour",
   "trade": [
-   "explicit.stat_809229260"
+   "explicit.stat_3484657501"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -36971,14 +37149,14 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 77,
     "min": 57,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    }
   ],
   "text": "+(57-77) to Armour",
   "trade": [
-   "explicit.stat_809229260"
+   "explicit.stat_3484657501"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -36992,14 +37170,14 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 98,
     "min": 78,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    }
   ],
   "text": "+(78-98) to Armour",
   "trade": [
-   "explicit.stat_809229260"
+   "explicit.stat_3484657501"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -37013,14 +37191,14 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 127,
     "min": 99,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    }
   ],
   "text": "+(99-127) to Armour",
   "trade": [
-   "explicit.stat_809229260"
+   "explicit.stat_3484657501"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -37034,14 +37212,14 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 159,
     "min": 128,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    }
   ],
   "text": "+(128-159) to Armour",
   "trade": [
-   "explicit.stat_809229260"
+   "explicit.stat_3484657501"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -37055,14 +37233,14 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 190,
     "min": 160,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    }
   ],
   "text": "+(160-190) to Armour",
   "trade": [
-   "explicit.stat_809229260"
+   "explicit.stat_3484657501"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -37076,14 +37254,14 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 221,
     "min": 191,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    }
   ],
   "text": "+(191-221) to Armour",
   "trade": [
-   "explicit.stat_809229260"
+   "explicit.stat_3484657501"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -37097,14 +37275,14 @@
     "id": "local_base_physical_damage_reduction_rating",
     "max": 248,
     "min": 222,
-    "trade_text": "# to Armour"
+    "trade_text": "# to Armour (Local)"
    }
   ],
   "text": "+(222-248) to Armour",
   "trade": [
-   "explicit.stat_809229260"
+   "explicit.stat_3484657501"
   ],
-  "trade_text": "# to Armour",
+  "trade_text": "# to Armour (Local)",
   "weight": 1000,
   "zh": "#護甲值"
  },
@@ -37118,14 +37296,14 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 26,
     "min": 15,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    }
   ],
   "text": "(15-26)% increased Armour",
   "trade": [
-   "explicit.stat_2866361420"
+   "explicit.stat_1062208444"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -37139,14 +37317,14 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 42,
     "min": 27,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    }
   ],
   "text": "(27-42)% increased Armour",
   "trade": [
-   "explicit.stat_2866361420"
+   "explicit.stat_1062208444"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -37160,14 +37338,14 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 55,
     "min": 43,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    }
   ],
   "text": "(43-55)% increased Armour",
   "trade": [
-   "explicit.stat_2866361420"
+   "explicit.stat_1062208444"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -37181,14 +37359,14 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 67,
     "min": 56,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    }
   ],
   "text": "(56-67)% increased Armour",
   "trade": [
-   "explicit.stat_2866361420"
+   "explicit.stat_1062208444"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -37202,14 +37380,14 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 79,
     "min": 68,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    }
   ],
   "text": "(68-79)% increased Armour",
   "trade": [
-   "explicit.stat_2866361420"
+   "explicit.stat_1062208444"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -37223,14 +37401,14 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 91,
     "min": 80,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    }
   ],
   "text": "(80-91)% increased Armour",
   "trade": [
-   "explicit.stat_2866361420"
+   "explicit.stat_1062208444"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -37244,14 +37422,14 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 100,
     "min": 92,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    }
   ],
   "text": "(92-100)% increased Armour",
   "trade": [
-   "explicit.stat_2866361420"
+   "explicit.stat_1062208444"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -37265,14 +37443,14 @@
     "id": "local_physical_damage_reduction_rating_+%",
     "max": 110,
     "min": 101,
-    "trade_text": "#% increased Armour"
+    "trade_text": "#% increased Armour (Local)"
    }
   ],
   "text": "(101-110)% increased Armour",
   "trade": [
-   "explicit.stat_2866361420"
+   "explicit.stat_1062208444"
   ],
-  "trade_text": "#% increased Armour",
+  "trade_text": "#% increased Armour (Local)",
   "weight": 1000,
   "zh": "增加#%護甲值"
  },
@@ -37671,13 +37849,13 @@
     "id": "local_accuracy_rating",
     "max": 20,
     "min": 10,
-    "trade_text": "# to Accuracy Rating"
+    "trade_text": "# to Accuracy Rating (Local)"
    }
   ],
   "text": "5% increased Light Radius\n+(10-20) to Accuracy Rating",
   "trade": [
    "explicit.stat_1263695895",
-   "explicit.stat_803737631"
+   "explicit.stat_691932474"
   ],
   "trade_text": "#% increased Light Radius",
   "weight": 1000,
@@ -37699,13 +37877,13 @@
     "id": "local_accuracy_rating",
     "max": 40,
     "min": 21,
-    "trade_text": "# to Accuracy Rating"
+    "trade_text": "# to Accuracy Rating (Local)"
    }
   ],
   "text": "10% increased Light Radius\n+(21-40) to Accuracy Rating",
   "trade": [
    "explicit.stat_1263695895",
-   "explicit.stat_803737631"
+   "explicit.stat_691932474"
   ],
   "trade_text": "#% increased Light Radius",
   "weight": 1000,
@@ -37727,13 +37905,13 @@
     "id": "local_accuracy_rating",
     "max": 60,
     "min": 41,
-    "trade_text": "# to Accuracy Rating"
+    "trade_text": "# to Accuracy Rating (Local)"
    }
   ],
   "text": "15% increased Light Radius\n+(41-60) to Accuracy Rating",
   "trade": [
    "explicit.stat_1263695895",
-   "explicit.stat_803737631"
+   "explicit.stat_691932474"
   ],
   "trade_text": "#% increased Light Radius",
   "weight": 1000,
@@ -45000,12 +45178,14 @@
     "id": "placing_traps_cooldown_recovery_+%",
     "max": 23,
     "min": 15,
-    "trade_text": null
+    "trade_text": "#% increased Cooldown Recovery Rate for throwing Traps"
    }
   ],
   "text": "(15-23)% increased Cooldown Recovery Rate for throwing Traps",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3417757416"
+  ],
+  "trade_text": "#% increased Cooldown Recovery Rate for throwing Traps",
   "weight": null,
   "zh": null
  },
@@ -45019,12 +45199,14 @@
     "id": "placing_traps_cooldown_recovery_+%",
     "max": 31,
     "min": 24,
-    "trade_text": null
+    "trade_text": "#% increased Cooldown Recovery Rate for throwing Traps"
    }
   ],
   "text": "(24-31)% increased Cooldown Recovery Rate for throwing Traps",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3417757416"
+  ],
+  "trade_text": "#% increased Cooldown Recovery Rate for throwing Traps",
   "weight": null,
   "zh": null
  },
@@ -45038,12 +45220,14 @@
     "id": "placing_traps_cooldown_recovery_+%",
     "max": 38,
     "min": 32,
-    "trade_text": null
+    "trade_text": "#% increased Cooldown Recovery Rate for throwing Traps"
    }
   ],
   "text": "(32-38)% increased Cooldown Recovery Rate for throwing Traps",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3417757416"
+  ],
+  "trade_text": "#% increased Cooldown Recovery Rate for throwing Traps",
   "weight": null,
   "zh": null
  },
@@ -45057,12 +45241,14 @@
     "id": "base_number_of_traps_allowed",
     "max": 1,
     "min": 1,
-    "trade_text": null
+    "trade_text": "# to Trap Limit"
    }
   ],
   "text": "+1 to Trap Limit",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_1010044143"
+  ],
+  "trade_text": "# to Trap Limit",
   "weight": null,
   "zh": null
  },
@@ -45076,12 +45262,14 @@
     "id": "base_number_of_traps_allowed",
     "max": 2,
     "min": 2,
-    "trade_text": null
+    "trade_text": "# to Trap Limit"
    }
   ],
   "text": "+2 to Trap Limit",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_1010044143"
+  ],
+  "trade_text": "# to Trap Limit",
   "weight": null,
   "zh": null
  },

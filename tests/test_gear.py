@@ -1,5 +1,7 @@
 # tests/test_gear.py
+import base64
 import json
+import zlib
 from pathlib import Path
 
 import pytest
@@ -39,6 +41,50 @@ def test_parse_pob_real_sample():
         assert it["rarity"] in ("NORMAL", "MAGIC", "RARE", "UNIQUE")
         assert it["base"] and isinstance(it["explicits"], list)
     assert all(isinstance(it["ilvl"], int) for it in items.values() if it["ilvl"] is not None)
+
+
+def _pob_xml(xml):
+    return base64.urlsafe_b64encode(zlib.compress(xml.encode())).decode().rstrip("=")
+
+
+def test_parse_pob_025_reordered_attributes_and_active_item_set():
+    code = _pob_xml("""<PathOfBuilding><Items activeItemSet="2">
+        <Item variant="1" id="3">Rarity: MAGIC
+Fine Simple Dagger
+Item Level: 10
+Implicits: 0
++4 to Accuracy Rating
+</Item>
+        <Item id="8">Rarity: RARE
+Stone &amp; Steel
+Rusted Cuirass
+Implicits: 0
+</Item>
+        <ItemSet id="1"><Slot name="Weapon 1" itemId="8"/></ItemSet>
+        <ItemSet title="Active" id="2">
+          <Slot itemId="3" itemPbURL="" name="Weapon 1"/>
+          <Slot itemId="8" name="Body Armour"/>
+          <Slot itemId="0" name="Ring 1"/>
+          <Slot itemId="99" name="Ring 2"/>
+          <Slot name="Boots"/>
+        </ItemSet></Items></PathOfBuilding>""")
+    equipped = gear.parse_pob(code, ["Dagger", "Simple Dagger"])
+    assert set(equipped) == {"Weapon 1", "Body Armour"}
+    assert equipped["Weapon 1"]["base"] == "Simple Dagger"
+    assert equipped["Weapon 1"]["ilvl"] == 10
+    assert equipped["Weapon 1"]["explicits"] == ["+4 to Accuracy Rating"]
+    assert equipped["Body Armour"]["name"] == "Stone & Steel"
+
+
+def test_parse_pob_legacy_flat_slots():
+    code = _pob_xml("""<PathOfBuilding><Items>
+        <Item id="1">Rarity: NORMAL
+Rusted Cuirass
+Implicits: 0
+</Item>
+        <Slot name="Body Armour" itemId="1"/>
+    </Items></PathOfBuilding>""")
+    assert gear.parse_pob(code)["Body Armour"]["base"] == "Rusted Cuirass"
 
 
 def test_line_value():

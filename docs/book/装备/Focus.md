@@ -95,7 +95,7 @@
 | T10 | Cobalt | 6 | +(15-24) to maximum Mana | 1000 |
 | T11 | Beryl | 1 | +(10-14) to maximum Mana | 1000 |
 
-#### LocalEnergyShield:# to maximum Energy Shield(交易网站 explicit.stat_3489782002;繁中 #最大能量護盾)
+#### LocalEnergyShield:# to maximum Energy Shield (Local)(交易网站 explicit.stat_4052037485;繁中 #最大能量護盾)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

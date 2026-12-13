@@ -95,7 +95,7 @@
 | T5 | Protector's | 19 | (14-20)% increased Armour and Energy Shield<br>+(14-24) to Stun Threshold | 1000 |
 | T6 | Defender's | 10 | (6-13)% increased Armour and Energy Shield<br>+(8-13) to Stun Threshold | 1000 |
 
-#### LocalBaseArmourAndEnergyShield:# to Armour(交易网站 explicit.stat_809229260, explicit.stat_3489782002;繁中 #護甲值)
+#### LocalBaseArmourAndEnergyShield:# to Armour (Local)(交易网站 explicit.stat_3484657501, explicit.stat_4052037485;繁中 #護甲值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -107,7 +107,7 @@
 | T6 | Anointed | 16 | +(17-46) to Armour<br>+(9-15) to maximum Energy Shield | 1000 |
 | T7 | Blessed | 1 | +(9-16) to Armour<br>+(5-8) to maximum Energy Shield | 1000 |
 
-#### LocalIncreasedBlockPercentage:#% increased Block chance(交易网站 explicit.stat_4147897060;繁中 增加#%格擋率)
+#### LocalIncreasedBlockPercentage:#% increased Block chance (Local)(交易网站 explicit.stat_2481353198;繁中 增加#%格擋率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

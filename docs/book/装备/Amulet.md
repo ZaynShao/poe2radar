@@ -318,7 +318,7 @@
 | T2 | of the Enchanter | 41 | +2 to Level of all Spell Skills | 250 |
 | T3 | of the Mage | 10 | +1 to Level of all Spell Skills | 500 |
 
-#### GlobalIncreaseTrapSkillGemLevel:+3 to Level of all Trap Skills(交易网站 无;繁中 无)
+#### GlobalIncreaseTrapSkillGemLevel:# to Level of all Trap Skills(交易网站 explicit.stat_239953100;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

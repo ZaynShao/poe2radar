@@ -74,3 +74,13 @@ def test_coe_weights_ignore_placeholders():
                      "3": {"10": [{"ilvl": "1", "weighting": "1000"}], "11": [{"ilvl": "1", "weighting": "500"}]}}}
     w = coe_weights(coe)
     assert w["G|1"] == 1000 and w["H|1"] is None
+
+
+def test_zh_falls_back_to_trade_id_for_local_text():
+    src = tiny_src()
+    src["zh_stats"] = {"# to maximum Life": {"ids": {"explicit": ["explicit.stat_3299347043"]}, "zh": [["+# 最大生命", False]]}}
+    for e in src["stat_desc"]:
+        for t in e.get("trade_stats") or []:
+            t["text"] = t["text"] + " (Local)"
+    db = build(src)
+    assert any(m["zh"] == "+# 最大生命" for m in db["mods"].values())

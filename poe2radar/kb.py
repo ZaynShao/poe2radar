@@ -93,10 +93,14 @@ def check(entries: List[Dict], repo: Path) -> List[str]:
         if any(not isinstance(x, dict) for x in ev):
             errs.append(f"{w}: evidence 每项必须是映射(type/ref)")
         for x in ev:
-            if isinstance(x, dict) and x.get("type") == "ref" and \
-                    not (Path(repo) / "data/research/refs" / f"{x.get('ref')}.json").exists():
-                errs.append(f"{w}: 参考 build {x.get('ref')} 不存在(先 refbuild add)")
+            if isinstance(x, dict) and x.get("type") == "ref":
+                if not x.get("ref"):
+                    errs.append(f"{w}: ref 依据缺 ref 编号")
+                elif not (Path(repo) / "data/research/refs" / f"{x.get('ref')}.json").exists():
+                    errs.append(f"{w}: 参考 build {x.get('ref')} 不存在(先 refbuild add)")
         types = [x.get("type") for x in ev if isinstance(x, dict)]
+        if "ref" in types and set(types) <= {"ref", "user"} and c not in ("推算", "传说"):
+            errs.append(f"{w}: 只有参考 build(type: ref)的依据,可信度最高“推算”")
         if c != "传说" and types and all(t == "user" for t in types):
             errs.append(f"{w}: 只有用户说法的依据只能标“传说”")
         if c == "模拟":

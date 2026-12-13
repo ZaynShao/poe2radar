@@ -24,6 +24,7 @@ WORST_DROP, ONE_HIT_DROP, EHP_DROP = 0.05, 0.10, 0.05     # RB-C7:经验值,用�
 SECTIONS = ("提升输出", "补短板", "无提升")
 ATTRS = (("strength", "Str", "力量"), ("dexterity", "Dex", "敏捷"), ("intelligence", "Int", "智力"))
 EPS = 1e-9
+POB_CONFIG = "用户 build 自带的 PoB 设置,本轮未改"
 
 
 class PrecheckError(Exception):
@@ -31,12 +32,17 @@ class PrecheckError(Exception):
 
 
 def precheck_league(build_league: Optional[str], current_league: str) -> None:
+    if not current_league or current_league == "Standard":
+        raise PrecheckError("找不到当前赛季联赛(data/ref/leagues.json 里没有赛季交易联赛),"
+                            "先跑 python -m poe2radar.refdata 更新")
     if build_league != current_league:
         raise PrecheckError(f"你的 build 属于 {build_league or '未知联赛'},不是当前赛季 {current_league}:"
                             "先刷新 build(新赛季角色导入后再跑)")
 
 
 def precheck_engine(patch: Optional[str], game_version: str) -> None:
+    if not patch:
+        raise PrecheckError("引擎没有报告游戏版本,无法确认数据版本")
     if norm_version(patch) != norm_version(game_version):
         raise PrecheckError(f"引擎数据还是 {patch},当前游戏版本 {game_version}:"
                             "等 PoB2 正式版含新版数据并更新引擎后再跑(见 hub「等条件满足再做」)")
@@ -200,7 +206,7 @@ def _today(today: Optional[str]) -> str:
 def _record(kind: str, user_code: str, build_meta: Optional[Dict], ref_id: str, doc: Dict, metrics: Dict,
             today: str, **extra) -> Dict:
     rec = {"id": "", "date": today, "kind": kind, "ref": ref_id, "build": build_block(user_code, build_meta),
-           "metrics": metrics, "warnings": doc.get("warnings") or [], "pob2Version": doc.get("pob2Version"),
+           "metrics": metrics, "pob_config": POB_CONFIG, "warnings": doc.get("warnings") or [], "pob2Version": doc.get("pob2Version"),
            "gamePatch": engine_patch(doc), "tool": "pob4agents"}
     rec.update(extra)
     return rec
@@ -218,9 +224,11 @@ def run_compare(ref: Dict, user_code: str, runner: Optional[Runner] = None, out_
                 today: Optional[str] = None, build_meta: Optional[Dict] = None,
                 game_version: Optional[str] = None) -> Dict:
     today = _today(today)
-    uf = rf = None
+    uf = None
+    rf = None
     try:
-        uf, rf = _tmp(user_code), _tmp(ref["pob_code"])
+        uf = _tmp(user_code)
+        rf = _tmp(ref["pob_code"])
         _load_and_check(uf, runner, game_version)
         doc = run(["compare", "--file", rf], runner)
     finally:
@@ -232,6 +240,8 @@ def run_compare(ref: Dict, user_code: str, runner: Optional[Runner] = None, out_
         raw = {"CombinedDPS": d.get("primaryDps"), "TotalEHP": d.get("totalEhp"), "Life": d.get("life")}
         return {k: v for k, v in raw.items() if v is not None}
     metrics = metric_pairs(side(mine), side(other))
+    if not metrics:
+        raise RuntimeError("对比结果没有可用指标")
     tree = doc.get("treeDiff") or {}
     rec = _record("compare", user_code, build_meta, ref["id"], doc, metrics, today, note=f"对比参考 {ref['id']}",
                   dimensions=doc.get("dimensions") or [],
@@ -283,7 +293,7 @@ def _gem_entries(uxml: str, rxml: str, user_code: str, ref: Dict, baseline: Dict
                 continue
             rec = write_record(_record("skill", user_code, build_meta, ref["id"], doc,
                                        pairs, today,
-                                       gem_in=s.get("nameSpec"), gem_out=u.get("nameSpec"),
+                                       gem_in=s.get("nameSpec"), gem_out=u.get("nameSpec"), requirements=None,
                                        note=f"移植参考 {ref['id']} 的辅助宝石"), Path(out_dir), today)
             e = _entry(label, "skill", rec, baseline, None)
             if best is None or (_dps_gain(e["metrics"]), _worst_gain(e["metrics"])) > \
@@ -304,8 +314,10 @@ def run_transplant(ref: Dict, user_code: str, runner: Optional[Runner] = None, o
     skipped: List[str] = []
     try:
         base_doc = _load_and_check(uf, runner, game_version)        # 引擎版本不对:任何存档之前就停
-        cmp_rec = run_compare(ref, user_code, runner, out_dir, today, build_meta)
         baseline = summary_metrics(base_doc)
+        if not baseline:
+            raise RuntimeError("你的 build 汇总里没有指标(coreStats 为空),停止")
+        cmp_rec = run_compare(ref, user_code, runner, out_dir, today, build_meta)
         core = base_doc.get("coreStats") or {}
         attrs = {k: core.get(k) for k in ("Str", "Dex", "Int")}
         uxml, rxml = pobxml.decode(user_code), pobxml.decode(ref["pob_code"])
@@ -319,9 +331,13 @@ def run_transplant(ref: Dict, user_code: str, runner: Optional[Runner] = None, o
             req = requirement_gap(text, bases or {}, level, attrs)
             try:
                 rec = simulate_equip(Path(uf), slot, text, f"移植参考 {ref['id']}", runner, Path(out_dir), today,
-                                     build_meta, extra={"ref": ref["id"], "requirements": req})
+                                     build_meta, extra={"ref": ref["id"], "requirements": req,
+                                                                    "pob_config": POB_CONFIG})
             except SIM_ERRORS as e:
-                failed.append({"label": label, "error": str(e)[:200]})
+                if "NO-OP" in str(e):
+                    skipped.append(f"装备 {slot}:效果与现有相同,跳过")
+                else:
+                    failed.append({"label": label, "error": str(e)[:200]})
                 continue
             entries.append(_entry(label, "equip", rec, baseline, req))
         entries += _gem_entries(uxml, rxml, user_code, ref, baseline, runner, Path(out_dir), today, build_meta,
@@ -371,7 +387,7 @@ def cli(cmd: str, ref_id: str, build_path: Path) -> int:
         bp = Path("data/ref/book/bases.json")
         bases = json.loads(bp.read_text(encoding="utf-8")) if bp.exists() else {}
         rep = run_transplant(ref, code, build_meta=meta, bases=bases, game_version=gv)
-    except (PrecheckError, ValueError, OSError, KeyError) as e:
+    except (PrecheckError, ValueError, OSError, KeyError, RuntimeError) as e:
         print(f"不能运行:{e}")
         return 1
     n = {s: len(v) for s, v in rep["sections"].items()}

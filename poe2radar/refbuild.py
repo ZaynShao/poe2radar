@@ -14,7 +14,7 @@ import zlib
 from datetime import datetime
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 from xml.etree.ElementTree import ParseError
 
 from poe2radar import pobxml
@@ -31,13 +31,15 @@ def _on(host: str, domain: str) -> bool:
 
 def forbidden_reason(url: str) -> Optional[str]:
     try:
-        parts = urlsplit(url or "")
+        parts = urlsplit((url or "").replace("\\", "/"))
         host = (parts.hostname or "").rstrip(".").lower()
     except ValueError:
-        return None
-    segments = [s for s in parts.path.lower().split("/") if s]
+        return "链接无法解析,拒绝入库"
+    path = unquote(parts.path).replace("\\", "/").lower()
+    segments = [s.split(";")[0] for s in path.split("/")]
+    segments = [s for s in segments if s]
     if _on(host, "poe.ninja"):
-        if any(s in ("builds", "character", "profile") for s in segments):
+        if any(s in ("builds", "character", "profile", "pob") for s in segments):
             return "poe.ninja 的 BD / 角色页面不对第三方开放(poe.ninja/docs/api)"
         if "api" in segments and "economy" not in segments:
             return "poe.ninja 只有物价接口对第三方开放(poe.ninja/docs/api)"

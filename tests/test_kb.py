@@ -294,3 +294,14 @@ def test_ref_evidence_must_exist(tmp_path):
     d.mkdir(parents=True)
     (d / "2026-12-14-001.json").write_text("{}", encoding="utf-8")
     assert kb.check([e], tmp_path) == []
+
+
+def test_ref_only_evidence_max_inferred(tmp_path):
+    d = tmp_path / "data/research/refs"
+    d.mkdir(parents=True)
+    (d / "X.json").write_text("{}", encoding="utf-8")
+    ev = [{"type": "ref", "ref": "X", "n": 3}]
+    assert any("只有参考 build" in x for x in kb.check([E(confidence="实测", evidence=ev)], tmp_path))
+    assert kb.check([E(confidence="推算", evidence=ev)], tmp_path) == []
+    assert any("缺 ref 编号" in x and "None" not in x for x in kb.check([E(evidence=[{"type": "ref"}])], tmp_path))
+    assert any("缺 ref 编号" in x for x in kb.check([E(evidence=[{"type": "ref", "ref": ""}])], tmp_path))

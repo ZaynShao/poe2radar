@@ -197,3 +197,17 @@ def test_simulate_equip_extra_saved(tmp_path):
                                   today="2026-12-14", extra={"ref": "2026-12-14-001", "requirements": None})
     saved = json.loads((tmp_path / "sims" / f"{rec['id']}.json").read_text(encoding="utf-8"))
     assert saved["ref"] == "2026-12-14-001" and "requirements" in saved
+
+
+def test_default_runner_timeout_is_runtime_error(monkeypatch):
+    import subprocess
+
+    def boom(*a, **k):
+        raise subprocess.TimeoutExpired(a[0], 600)
+    monkeypatch.setattr(simulate.subprocess, "run", boom)
+    with pytest.raises(RuntimeError, match="超时"):
+        simulate.run(["summary"])
+
+
+def test_delta_pct_negative_base():
+    assert simulate.metric_pairs({"ChaosResist": -20}, {"ChaosResist": -10})["ChaosResist"]["deltaPct"] == 50.0

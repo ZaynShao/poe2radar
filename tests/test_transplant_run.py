@@ -145,14 +145,18 @@ def test_cli_missing_build_file(tmp_path, capsys):
     assert "不能运行" in capsys.readouterr().out
 
 
+def _recs(d):
+    return [json.loads(p.read_text(encoding="utf-8")) for p in Path(d).glob("*.json")]
+
+
 def test_gem_sim_failure_recorded(tmp_path):
     base_fake = fake([])
-    st = {"heft": True}
+    st = {"heft": False}
 
     def r(cmd):
         if cmd[3] == "load":
             st["heft"] = "SupportHeftPlayer" in pobxml.decode(Path(cmd[5]).read_text(encoding="utf-8"))
-        if cmd[3] == "summary" and not st["heft"]:
+        if cmd[3] == "summary" and st["heft"]:
             d = json.loads(base_fake(cmd))
             d.pop("coreStats")
             return json.dumps(d)
@@ -160,5 +164,105 @@ def test_gem_sim_failure_recorded(tmp_path):
     rep = tp.run_transplant(REF, USER, runner=r, out_dir=tmp_path / "s", reports_dir=tmp_path / "r",
                             today="2026-12-14", game_version="1.0.0")
     assert any(f["label"].startswith("宝石") for f in rep["failed"])
+    assert not any(x["kind"] == "skill" for x in _recs(tmp_path / "s"))
     assert any(e["label"] == "装备 Body Armour" for e in rep["sections"]["提升输出"])
     assert (tmp_path / "r" / "2026-12-14_2026-12-14-001.md").exists()
+
+
+def test_baseline_without_metrics_stops_before_any_record(tmp_path):
+    base_fake = fake([])
+
+    def r(cmd):
+        if cmd[3] == "summary":
+            d = json.loads(base_fake(cmd))
+            d.pop("coreStats")
+            return json.dumps(d)
+        return base_fake(cmd)
+    with pytest.raises(RuntimeError, match="coreStats 为空"):
+        tp.run_transplant(REF, USER, runner=r, out_dir=tmp_path / "s", reports_dir=tmp_path / "r",
+                          today="2026-12-14", game_version="1.0.0")
+    assert not list(tmp_path.rglob("*.json"))
+
+
+def test_pob_config_on_all_record_kinds(tmp_path):
+    tp.run_transplant(REF, USER, runner=fake([]), out_dir=tmp_path / "s", reports_dir=tmp_path / "r",
+                      today="2026-12-14", game_version="1.0.0")
+    recs = _recs(tmp_path / "s")
+    assert {x["kind"] for x in recs} == {"compare", "skill", "equip"}
+    assert all(x["pob_config"] == tp.POB_CONFIG for x in recs)
+    assert next(x for x in recs if x["kind"] == "skill")["requirements"] is None
+
+
+def test_compare_all_empty_metrics_raises(tmp_path):
+    base_fake = fake([])
+
+    def r(cmd):
+        out = base_fake(cmd)
+        if cmd[3] == "compare":
+            return json.dumps(dict(json.loads(out), main={}, ref={}))
+        return out
+    with pytest.raises(RuntimeError, match="没有可用指标"):
+        tp.run_compare(REF, USER, runner=r, out_dir=tmp_path, today="2026-12-14", game_version="1.0.0")
+    assert not list(tmp_path.rglob("*.json"))
+
+
+def test_best_swap_one_row_per_ref_support(tmp_path):
+    user2 = USER_XML.replace('<Gem nameSpec="Close Combat I"',
+                             '<Gem nameSpec="Foo" skillId="SupportFooPlayer" level="1" quality="0" enabled="true"/>\n'
+                             '<Gem nameSpec="Close Combat I"')
+    base_fake = fake([])
+    st = {"x": ""}
+
+    def r(cmd):
+        if cmd[3] == "load":
+            st["x"] = pobxml.decode(Path(cmd[5]).read_text(encoding="utf-8"))
+        if cmd[3] == "summary" and "SupportHeftPlayer" in st["x"]:
+            d = json.loads(base_fake(cmd))
+            d["coreStats"]["CombinedDPS"] = 130.0 if "SupportFooPlayer" not in st["x"] else 110.0
+            return json.dumps(d)
+        return base_fake(cmd)
+    rep = tp.run_transplant(REF, pobxml.encode(user2), runner=r, out_dir=tmp_path / "s", reports_dir=tmp_path / "r",
+                            today="2026-12-14", game_version="1.0.0")
+    rows = [e for sec in rep["sections"].values() for e in sec if e["kind"] == "skill"]
+    assert [e["label"] for e in rows] == ["宝石 Heft 换 Foo"]
+    assert len([x for x in _recs(tmp_path / "s") if x["kind"] == "skill"]) == 2
+
+
+def test_all_user_supports_in_ref_skips(tmp_path):
+    user2 = USER_XML.replace('<Gem nameSpec="Close Combat I" skillId="SupportCloseCombatPlayer" level="1" quality="0" enabled="true"/>', "")
+    rep = tp.run_transplant(REF, pobxml.encode(user2), runner=fake([]), out_dir=tmp_path / "s",
+                            reports_dir=tmp_path / "r", today="2026-12-14", game_version="1.0.0")
+    assert any("你的辅助宝石都在参考组里" in x for x in rep["skipped"])
+
+
+def test_equip_no_op_is_skipped_not_failed(tmp_path):
+    base_fake = fake([])
+
+    def r(cmd):
+        if cmd[3] == "what-if" and "Helmet" in cmd:
+            return json.dumps({"ok": False, "code": "POE2-NO-OP", "error": "no change"})
+        return base_fake(cmd)
+    rep = tp.run_transplant(REF, USER, runner=r, out_dir=tmp_path / "s", reports_dir=tmp_path / "r",
+                            today="2026-12-14", game_version="1.0.0")
+    assert not rep["failed"]
+    assert "装备 Helmet:效果与现有相同,跳过" in rep["skipped"]
+
+
+def test_cli_engine_runtime_error_returns_1(tmp_path, monkeypatch, capsys):
+    import poe2radar.kb, poe2radar.refbuild, poe2radar.sample
+    b = tmp_path / "b.json"
+    b.write_text(json.dumps({"pob_code": USER, "league": "L"}), encoding="utf-8")
+    (tmp_path / "data/ref").mkdir(parents=True)
+    (tmp_path / "data/ref/leagues.json").write_text("[]", encoding="utf-8")
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(poe2radar.kb, "load_game_version", lambda: "1.0.0")
+    monkeypatch.setattr(poe2radar.refbuild, "load_ref", lambda i: REF)
+    monkeypatch.setattr(poe2radar.sample, "pick_trade_league", lambda d: "L")
+
+    def boom(*a, **k):
+        raise RuntimeError("POE2-X: load failed")
+    monkeypatch.setattr(tp, "run_transplant", boom)
+    monkeypatch.setattr(tp, "run_compare", boom)
+    assert tp.cli("transplant", "x", b) == 1
+    assert tp.cli("compare", "x", b) == 1
+    assert "不能运行" in capsys.readouterr().out

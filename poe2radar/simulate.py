@@ -28,7 +28,10 @@ Runner = Callable[[List[str]], str]
 
 
 def _default_runner(cmd: List[str]) -> str:
-    p = subprocess.run(cmd, capture_output=True, text=True, timeout=600)
+    try:
+        p = subprocess.run(cmd, capture_output=True, text=True, timeout=600)
+    except subprocess.TimeoutExpired:
+        raise RuntimeError(f"pob2 超时(>{600} 秒):{cmd[3] if len(cmd) > 3 else ''}")
     if not (p.stdout or "").strip():
         raise RuntimeError(f"pob2 退出码 {p.returncode}: {(p.stderr or '')[:300]}")
     return p.stdout
@@ -95,7 +98,7 @@ def metric_pairs(before: Dict[str, float], after: Dict[str, float]) -> Dict[str,
         if k in before and k in after:
             b, a = before[k], after[k]
             out[k] = {"before": b, "after": a, "delta": a - b,
-                      "deltaPct": round((a - b) / b * 100, 2) if b else 0.0}
+                      "deltaPct": round((a - b) / abs(b) * 100, 2) if b else 0.0}
     return out
 
 

@@ -25,6 +25,11 @@ def test_precheck():
     tp.precheck_engine("1.0.0.3", "1.0.0")
     with pytest.raises(tp.PrecheckError, match="0.5.5"):
         tp.precheck_engine("0.5.5", "1.0.0")
+    with pytest.raises(tp.PrecheckError, match="没有报告游戏版本"):
+        tp.precheck_engine(None, "1.0.0")
+    for cur in ("Standard", "", None):
+        with pytest.raises(tp.PrecheckError, match="找不到当前赛季联赛"):
+            tp.precheck_league("Standard", cur)
     assert tp.engine_patch({"versionStamp": {"gamePatch": "1.0.0"}, "gamePatch": "x"}) == "1.0.0"
     assert tp.engine_patch({"gamePatch": "0.5.5"}) == "0.5.5"
 

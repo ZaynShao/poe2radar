@@ -52,6 +52,17 @@ def test_allowed_url_variants(url):
     assert refbuild.forbidden_reason(url) is None
 
 
+@pytest.mark.parametrize("url", [
+    "https://pobb.in[/a/raw",
+    "https://pobb.in\\a\\raw",
+    "https://pobb.in/a/%72aw",
+    "https://pobb.in/a/raw;x",
+    "https://poe.ninja/pob/abc",
+])
+def test_forbidden_url_evasions(url):
+    assert refbuild.forbidden_reason(url)
+
+
 def test_add_writes_and_dedupes(tmp_path):
     rec, new = refbuild.add(CODE, out_dir=tmp_path, today="2026-12-14", **OK)
     assert new and rec["id"] == "2026-12-14-001"

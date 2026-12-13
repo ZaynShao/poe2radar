@@ -1,131 +1,150 @@
 # TrapTool(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
 | 底子 | 繁中 | 掉落等级 | 需求 | 基础属性 | 固有词条 | 词缀池 |
 |---|---|---|---|---|---|---|
-| Bladed Trap | — | 27 | — | — | — | TrapTool#1 |
-| Clamping Trap | — | 6 | — | — | — | TrapTool#1 |
-| Clay Trap | — | 2 | — | — | — | TrapTool#1 |
-| Lead Trap | — | 49 | — | — | — | TrapTool#1 |
-| Medallion Trap | — | 52 | — | — | — | TrapTool#1 |
-| Refined Trap | — | 65 | — | — | — | TrapTool#1 |
-| Spike Trap | — | 38 | — | — | — | TrapTool#1 |
-| Urn Trap | — | 16 | — | — | — | TrapTool#1 |
+| Amphora Trap | — | 72 | dexterity 79 intelligence 79 level 72 strength 0 | attack_time 571 critical_strike_chance 1000 physical_damage_max 69 physical_damage_min 46 range 120 | — | TrapTool#1 |
+| Arsonist's Trap | — | 75 | dexterity 85 intelligence 85 level 75 strength 0 | attack_time 606 critical_strike_chance 1000 physical_damage_max 98 physical_damage_min 59 range 120 | Ignites you inflict spread to other Enemies that<br>stay within 1.5 metres for 0.5 seconds | TrapTool#1 |
+| Basket Trap | — | 1 | dexterity 0 intelligence 0 level 1 strength 0 | attack_time 556 critical_strike_chance 1000 physical_damage_max 9 physical_damage_min 6 range 120 | — | TrapTool#1 |
+| Bladed Trap | — | 26 | dexterity 28 intelligence 28 level 26 strength 0 | attack_time 571 critical_strike_chance 1400 physical_damage_max 33 physical_damage_min 18 range 120 | — | TrapTool#1 |
+| Brazier Trap | — | 21 | dexterity 23 intelligence 23 level 21 strength 0 | attack_time 606 critical_strike_chance 1000 physical_damage_max 37 physical_damage_min 22 range 120 | Ignites you inflict spread to other Enemies that<br>stay within 1.5 metres for 0.5 seconds | TrapTool#1 |
+| Clamping Trap | — | 11 | dexterity 14 intelligence 14 level 11 strength 0 | attack_time 588 critical_strike_chance 1000 physical_damage_max 20 physical_damage_min 11 range 120 | Physical Damage is Pinning | TrapTool#1 |
+| Clay Trap | — | 5 | dexterity 9 intelligence 9 level 5 strength 0 | attack_time 571 critical_strike_chance 1000 physical_damage_max 14 physical_damage_min 8 range 120 | — | TrapTool#1 |
+| Clockwork Trap | — | 57 | dexterity 56 intelligence 56 level 57 strength 0 | attack_time 556 critical_strike_chance 1000 physical_damage_max 58 physical_damage_min 31 range 120 | Skills which Throw Traps have +1 Cooldown Use | TrapTool#1 |
+| Conduit Trap | — | 38 | dexterity 39 intelligence 39 level 38 strength 0 | attack_time 571 critical_strike_chance 1000 physical_damage_max 59 physical_damage_min 20 range 120 | — | TrapTool#1 |
+| Heavy Trap | — | 77 | dexterity 89 intelligence 89 level 77 strength 0 | attack_time 667 critical_strike_chance 1000 physical_damage_max 88 physical_damage_min 59 range 120 | Traps have 100% Surpassing Chance to Rearm<br>Trap Rearm time is 4 seconds | TrapTool#1 |
+| Hook Trap | — | 76 | dexterity 87 intelligence 87 level 76 strength 0 | attack_time 588 critical_strike_chance 1000 physical_damage_max 67 physical_damage_min 40 range 120 | Snares targets Hit | TrapTool#1 |
+| Jaw Trap | — | 67 | dexterity 67 intelligence 67 level 67 strength 0 | attack_time 588 critical_strike_chance 1000 physical_damage_max 73 physical_damage_min 39 range 120 | Physical Damage is Pinning | TrapTool#1 |
+| Lead Trap | — | 48 | dexterity 48 intelligence 48 level 48 strength 0 | attack_time 667 critical_strike_chance 1000 physical_damage_max 61 physical_damage_min 40 range 120 | Traps have 100% Surpassing Chance to Rearm<br>Trap Rearm time is 4 seconds | TrapTool#1 |
+| Lethal Trap | — | 74 | dexterity 83 intelligence 83 level 74 strength 0 | attack_time 571 critical_strike_chance 1400 physical_damage_max 67 physical_damage_min 36 range 120 | — | TrapTool#1 |
+| Masterwork Trap | — | 78 | dexterity 86 intelligence 100 level 78 strength 0 | attack_time 588 critical_strike_chance 1000 physical_damage_max 71 physical_damage_min 43 range 120 | +1 to Trap Limit | TrapTool#1 |
+| Mechanised Trap | — | 79 | dexterity 93 intelligence 93 level 79 strength 0 | attack_time 571 critical_strike_chance 1000 physical_damage_max 75 physical_damage_min 41 range 120 | Skills which Throw Traps have +1 Cooldown Use | TrapTool#1 |
+| Medallion Trap | — | 54 | dexterity 53 intelligence 53 level 54 strength 0 | attack_time 588 critical_strike_chance 1200 physical_damage_max 56 physical_damage_min 34 range 120 | — | TrapTool#1 |
+| Refined Trap | — | 61 | dexterity 54 intelligence 64 level 61 strength 0 | attack_time 588 critical_strike_chance 1000 physical_damage_max 59 physical_damage_min 36 range 120 | +1 to Trap Limit | TrapTool#1 |
+| Snare Trap | — | 45 | dexterity 45 intelligence 45 level 45 strength 0 | attack_time 588 critical_strike_chance 1000 physical_damage_max 47 physical_damage_min 28 range 120 | Snares targets Hit | TrapTool#1 |
+| Spike Trap | — | 33 | dexterity 34 intelligence 34 level 33 strength 0 | attack_time 588 critical_strike_chance 1000 physical_damage_max 43 physical_damage_min 21 range 120 | Impaling Hits with this Weapon Impale +1 time | TrapTool#1 |
+| Urn Trap | — | 16 | dexterity 19 intelligence 19 level 16 strength 0 | attack_time 571 critical_strike_chance 1000 physical_damage_max 20 physical_damage_min 13 range 120 | — | TrapTool#1 |
+| Voltaic Trap | — | 78 | dexterity 91 intelligence 91 level 78 strength 0 | attack_time 571 critical_strike_chance 1000 physical_damage_max 102 physical_damage_min 34 range 120 | — | TrapTool#1 |
 
 ## 词缀池 TrapTool#1
 
-适用底子:Bladed Trap、Clamping Trap、Clay Trap、Lead Trap、Medallion Trap、Refined Trap、Spike Trap、Urn Trap
+适用底子:Amphora Trap、Arsonist's Trap、Basket Trap、Bladed Trap、Brazier Trap、Clamping Trap、Clay Trap、Clockwork Trap、Conduit Trap、Heavy Trap、Hook Trap、Jaw Trap、Lead Trap、Lethal Trap、Masterwork Trap、Mechanised Trap、Medallion Trap、Refined Trap、Snare Trap、Spike Trap、Urn Trap、Voltaic Trap
 
 ### 前缀
 
-#### ChaosDamageWeaponPrefix:#% increased Chaos Damage(交易网站 explicit.stat_736967255;繁中 增加#%混沌傷害)
+#### IncreasedWeaponElementalDamagePercent:#% increased Elemental Damage with Attacks(交易网站 explicit.stat_387439868;繁中 增加#%攻擊元素傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Malevolent | 81 | (105-119)% increased Chaos Damage | 50 |
-| T2 | Twisted | 70 | (90-104)% increased Chaos Damage | 100 |
-| T3 | Vile | 60 | (75-89)% increased Chaos Damage | 200 |
-| T4 | Malignant | 46 | (65-74)% increased Chaos Damage | 300 |
-| T5 | Darkened | 33 | (55-64)% increased Chaos Damage | 400 |
-| T6 | Clouded | 16 | (45-54)% increased Chaos Damage | 500 |
-| T7 | Tainted | 8 | (35-44)% increased Chaos Damage | 500 |
-| T8 | Impure | 2 | (25-34)% increased Chaos Damage | 500 |
+| T1 | Devastating | 81 | (120-139)% increased Elemental Damage with Attacks | 500 |
+| T2 | Overpowering | 60 | (100-119)% increased Elemental Damage with Attacks | 500 |
+| T3 | Unleashed | 46 | (86-99)% increased Elemental Damage with Attacks | 500 |
+| T4 | Empowering | 33 | (72-85)% increased Elemental Damage with Attacks | 500 |
+| T5 | Infusing | 16 | (48-71)% increased Elemental Damage with Attacks | 500 |
+| T6 | Catalysing | 4 | (34-47)% increased Elemental Damage with Attacks | 500 |
 
-#### ColdDamageWeaponPrefix:#% increased Cold Damage(交易网站 explicit.stat_3291658075;繁中 增加#%冰冷傷害)
+#### LocalAccuracyRating:# to Accuracy Rating(交易网站 explicit.stat_803737631;繁中 #命中值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Cryomancer's | 81 | (105-119)% increased Cold Damage | 50 |
-| T2 | Crystalline | 70 | (90-104)% increased Cold Damage | 100 |
-| T3 | Arctic | 60 | (75-89)% increased Cold Damage | 200 |
-| T4 | Hailing | 46 | (65-74)% increased Cold Damage | 300 |
-| T5 | Snowy | 33 | (55-64)% increased Cold Damage | 400 |
-| T6 | Alpine | 16 | (45-54)% increased Cold Damage | 500 |
-| T7 | Biting | 8 | (35-44)% increased Cold Damage | 500 |
-| T8 | Bitter | 2 | (25-34)% increased Cold Damage | 500 |
+| T1 | Valkyrie's | 82 | +(551-650) to Accuracy Rating | 100 |
+| T2 | Amazon's | 76 | +(451-550) to Accuracy Rating | 200 |
+| T3 | Ranger's | 67 | +(347-450) to Accuracy Rating | 未知 |
+| T4 | Hunter's | 58 | +(237-346) to Accuracy Rating | 未知 |
+| T5 | Steady | 48 | +(168-236) to Accuracy Rating | 未知 |
+| T6 | Consistent | 36 | +(124-167) to Accuracy Rating | 800 |
+| T7 | Deliberate | 26 | +(85-123) to Accuracy Rating | 800 |
+| T8 | Focused | 18 | +(61-84) to Accuracy Rating | 800 |
+| T9 | Reliable | 13 | +(33-60) to Accuracy Rating | 800 |
+| T10 | Precise | 8 | +(11-32) to Accuracy Rating | 800 |
 
-#### FireDamageWeaponPrefix:#% increased Fire Damage(交易网站 explicit.stat_3962278098;繁中 增加#%火焰傷害)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | Pyromancer's | 81 | (105-119)% increased Fire Damage | 50 |
-| T2 | Volcanic | 70 | (90-104)% increased Fire Damage | 100 |
-| T3 | Magmatic | 60 | (75-89)% increased Fire Damage | 200 |
-| T4 | Smoldering | 46 | (65-74)% increased Fire Damage | 300 |
-| T5 | Cauterising | 33 | (55-64)% increased Fire Damage | 400 |
-| T6 | Blistering | 16 | (45-54)% increased Fire Damage | 500 |
-| T7 | Sizzling | 8 | (35-44)% increased Fire Damage | 500 |
-| T8 | Searing | 2 | (25-34)% increased Fire Damage | 500 |
-
-#### IncreasedMana:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
+#### LocalColdDamage:Adds # to # Cold Damage(交易网站 explicit.stat_1037193709;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Blue | 70 | +(150-164) to maximum Mana | 1000 |
-| T2 | Mazarine | 65 | +(125-149) to maximum Mana | 1000 |
-| T3 | Chalybeous | 60 | +(105-124) to maximum Mana | 1000 |
-| T4 | Gentian | 54 | +(90-104) to maximum Mana | 1000 |
-| T5 | Opalescent | 46 | +(80-89) to maximum Mana | 1000 |
-| T6 | Aqua | 38 | +(65-79) to maximum Mana | 1000 |
-| T7 | Cerulean | 33 | +(55-64) to maximum Mana | 1000 |
-| T8 | Teal | 25 | +(35-54) to maximum Mana | 1000 |
-| T9 | Azure | 16 | +(25-34) to maximum Mana | 1000 |
-| T10 | Cobalt | 6 | +(15-24) to maximum Mana | 1000 |
-| T11 | Beryl | 1 | +(10-14) to maximum Mana | 1000 |
+| T1 | Crystalising | 81 | Adds (102-114) to (154-173) Cold Damage | 未知 |
+| T2 | Entombing | 75 | Adds (77-98) to (115-148) Cold Damage | 未知 |
+| T3 | Polar | 65 | Adds (55-74) to (84-111) Cold Damage | 未知 |
+| T4 | Glaciated | 60 | Adds (42-53) to (64-81) Cold Damage | 未知 |
+| T5 | Frozen | 54 | Adds (29-40) to (45-61) Cold Damage | 未知 |
+| T6 | Freezing | 46 | Adds (23-28) to (35-43) Cold Damage | 未知 |
+| T7 | Frigid | 33 | Adds (15-22) to (23-32) Cold Damage | 未知 |
+| T8 | Icy | 16 | Adds (9-13) to (14-22) Cold Damage | 未知 |
+| T9 | Chilled | 8 | Adds (5-8) to (8-13) Cold Damage | 未知 |
+| T10 | Frosted | 1 | Adds (2-3) to (4-6) Cold Damage | 未知 |
 
-#### LightningDamageWeaponPrefix:#% increased Lightning Damage(交易网站 explicit.stat_2231156303;繁中 增加#%閃電傷害)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | Electromancer's | 81 | (105-119)% increased Lightning Damage | 50 |
-| T2 | Ionising | 70 | (90-104)% increased Lightning Damage | 100 |
-| T3 | Smiting | 60 | (75-89)% increased Lightning Damage | 200 |
-| T4 | Striking | 46 | (65-74)% increased Lightning Damage | 300 |
-| T5 | Coursing | 33 | (55-64)% increased Lightning Damage | 400 |
-| T6 | Bolting | 16 | (45-54)% increased Lightning Damage | 500 |
-| T7 | Hissing | 8 | (35-44)% increased Lightning Damage | 500 |
-| T8 | Charged | 2 | (25-34)% increased Lightning Damage | 500 |
-
-#### PhysicalSpellDamageWeaponPrefix:#% increased Spell Physical Damage(交易网站 explicit.stat_2768835289;繁中 增加#%法術物理傷害)
+#### LocalFireDamage:Adds # to # Fire Damage(交易网站 explicit.stat_709508406;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Torturer's | 81 | (105-119)% increased Spell Physical Damage | 50 |
-| T2 | Oppressor's | 70 | (90-104)% increased Spell Physical Damage | 100 |
-| T3 | Agonising | 60 | (75-89)% increased Spell Physical Damage | 200 |
-| T4 | Pitiless | 46 | (65-74)% increased Spell Physical Damage | 300 |
-| T5 | Sadistic | 33 | (55-64)% increased Spell Physical Damage | 400 |
-| T6 | Vengeful | 16 | (45-54)% increased Spell Physical Damage | 500 |
-| T7 | Unforgiving | 8 | (35-44)% increased Spell Physical Damage | 500 |
-| T8 | Punishing | 2 | (25-34)% increased Spell Physical Damage | 500 |
+| T1 | Carbonising | 81 | Adds (123-143) to (187-216) Fire Damage | 未知 |
+| T2 | Cremating | 75 | Adds (93-119) to (142-182) Fire Damage | 未知 |
+| T3 | Blasting | 65 | Adds (67-89) to (102-137) Fire Damage | 未知 |
+| T4 | Incinerating | 60 | Adds (51-64) to (77-98) Fire Damage | 未知 |
+| T5 | Scorching | 54 | Adds (36-49) to (54-74) Fire Damage | 未知 |
+| T6 | Flaming | 46 | Adds (27-34) to (41-52) Fire Damage | 未知 |
+| T7 | Burning | 33 | Adds (17-25) to (27-39) Fire Damage | 未知 |
+| T8 | Smoking | 16 | Adds (10-16) to (17-26) Fire Damage | 未知 |
+| T9 | Smouldering | 8 | Adds (5-9) to (9-15) Fire Damage | 未知 |
+| T10 | Heated | 1 | Adds (2-4) to (5-7) Fire Damage | 未知 |
 
-#### TrapDamageOnWeapon:(105-119)% increased Trap Damage(交易网站 无;繁中 无)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | Shattering | 81 | (105-119)% increased Trap Damage | 未知 |
-| T2 | Obliterating | 70 | (90-104)% increased Trap Damage | 100 |
-| T3 | Demolishing | 60 | (75-89)% increased Trap Damage | 200 |
-| T4 | Decimating | 46 | (65-74)% increased Trap Damage | 400 |
-| T5 | Disabling | 33 | (55-64)% increased Trap Damage | 600 |
-| T6 | Crippling | 16 | (45-54)% increased Trap Damage | 1000 |
-| T7 | Eviscerating | 8 | (35-44)% increased Trap Damage | 1000 |
-| T8 | Explosive | 2 | (25-34)% increased Trap Damage | 未知 |
-
-#### WeaponTrapDamageAndMana:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
+#### LocalIncreasedPhysicalDamagePercentAndAccuracyRating:#% increased Physical Damage(交易网站 explicit.stat_1509134228, explicit.stat_803737631;繁中 增加#%物理傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Artificer's | 78 | (45-49)% increased Trap Damage<br>+(42-45) to maximum Mana | 未知 |
-| T2 | Inventor's | 63 | (40-44)% increased Trap Damage<br>+(38-41) to maximum Mana | 未知 |
-| T3 | Engineer's | 48 | (35-39)% increased Trap Damage<br>+(34-37) to maximum Mana | 未知 |
-| T4 | Mechanic's | 35 | (30-34)% increased Trap Damage<br>+(29-33) to maximum Mana | 未知 |
-| T5 | Tinkerer's | 23 | (25-29)% increased Trap Damage<br>+(25-28) to maximum Mana | 未知 |
-| T6 | Saboteur's | 11 | (20-24)% increased Trap Damage<br>+(21-24) to maximum Mana | 未知 |
-| T7 | Sapper's | 2 | (15-19)% increased Trap Damage<br>+(17-20) to maximum Mana | 未知 |
+| T1 | Dictator's | 81 | (75-79)% increased Physical Damage<br>+(175-200) to Accuracy Rating | 100 |
+| T2 | Emperor's | 70 | (65-74)% increased Physical Damage<br>+(150-174) to Accuracy Rating | 200 |
+| T3 | Conqueror's | 65 | (55-64)% increased Physical Damage<br>+(124-149) to Accuracy Rating | 400 |
+| T4 | Champion's | 54 | (45-54)% increased Physical Damage<br>+(98-123) to Accuracy Rating | 600 |
+| T5 | Mercenary's | 38 | (35-44)% increased Physical Damage<br>+(73-97) to Accuracy Rating | 1000 |
+| T6 | Reaver's | 23 | (25-34)% increased Physical Damage<br>+(47-72) to Accuracy Rating | 1000 |
+| T7 | Journeyman's | 14 | (20-24)% increased Physical Damage<br>+(21-46) to Accuracy Rating | 1000 |
+| T8 | Squire's | 8 | (15-19)% increased Physical Damage<br>+(16-20) to Accuracy Rating | 1000 |
+
+#### LocalLightningDamage:Adds # to # Lightning Damage(交易网站 explicit.stat_3336890334;繁中 无)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Vapourising | 81 | Adds (1-18) to (283-328) Lightning Damage | 未知 |
+| T2 | Electrocuting | 75 | Adds (1-15) to (219-275) Lightning Damage | 未知 |
+| T3 | Discharging | 65 | Adds (1-12) to (154-212) Lightning Damage | 未知 |
+| T4 | Shocking | 60 | Adds (1-8) to (117-149) Lightning Damage | 未知 |
+| T5 | Arcing | 54 | Adds (1-6) to (85-112) Lightning Damage | 未知 |
+| T6 | Sparking | 46 | Adds (1-4) to (73-81) Lightning Damage | 未知 |
+| T7 | Crackling | 33 | Adds (1-4) to (48-70) Lightning Damage | 未知 |
+| T8 | Snapping | 16 | Adds (1-3) to (28-40) Lightning Damage | 未知 |
+| T9 | Buzzing | 8 | Adds (1-2) to (17-25) Lightning Damage | 未知 |
+| T10 | Humming | 1 | Adds 1 to (6-10) Lightning Damage | 未知 |
+
+#### LocalPhysicalDamage:Adds # to # Physical Damage(交易网站 explicit.stat_1940865751;繁中 无)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Flaring | 75 | Adds (34-51) to (58-86) Physical Damage | 未知 |
+| T2 | Tempered | 65 | Adds (27-41) to (46-69) Physical Damage | 未知 |
+| T3 | Razor-sharp | 60 | Adds (21-32) to (36-54) Physical Damage | 未知 |
+| T4 | Annealed | 54 | Adds (17-27) to (30-45) Physical Damage | 未知 |
+| T5 | Gleaming | 46 | Adds (13-20) to (23-34) Physical Damage | 未知 |
+| T6 | Honed | 33 | Adds (10-16) to (18-28) Physical Damage | 未知 |
+| T7 | Polished | 16 | Adds (7-11) to (14-21) Physical Damage | 未知 |
+| T8 | Burnished | 8 | Adds (5-8) to (9-14) Physical Damage | 未知 |
+| T9 | Glinting | 1 | Adds (2-3) to (5-7) Physical Damage | 未知 |
+
+#### LocalPhysicalDamagePercent:#% increased Physical Damage(交易网站 explicit.stat_1509134228;繁中 增加#%物理傷害)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Merciless | 82 | (170-179)% increased Physical Damage | 25 |
+| T2 | Tyrannical | 75 | (155-169)% increased Physical Damage | 50 |
+| T3 | Cruel | 60 | (135-154)% increased Physical Damage | 100 |
+| T4 | Bloodthirsty | 46 | (110-134)% increased Physical Damage | 200 |
+| T5 | Vicious | 33 | (85-109)% increased Physical Damage | 400 |
+| T6 | Wicked | 16 | (65-84)% increased Physical Damage | 1000 |
+| T7 | Serrated | 8 | (50-64)% increased Physical Damage | 1000 |
+| T8 | Heavy | 1 | (40-49)% increased Physical Damage | 1000 |
 
 ### 后缀
 
@@ -142,35 +161,14 @@
 | T7 | of the Lynx | 11 | +(9-12) to Dexterity | 未知 |
 | T8 | of the Mongoose | 1 | +(5-8) to Dexterity | 未知 |
 
-#### FreezeDamageIncrease:#% increased Freeze Buildup(交易网站 explicit.stat_473429811;繁中 增加#%冰凍累積)
+#### GlobalIncreaseTrapSkillGemLevelWeapon:+5 to Level of all Trap Skills(交易网站 无;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of the Arctic | 75 | (71-80)% increased Freeze Buildup | 500 |
-| T2 | of the Hyperboreal | 60 | (61-70)% increased Freeze Buildup | 500 |
-| T3 | of the Glacier | 45 | (51-60)% increased Freeze Buildup | 1000 |
-| T4 | of Bleakness | 30 | (41-50)% increased Freeze Buildup | 1000 |
-| T5 | of Freezing | 15 | (31-40)% increased Freeze Buildup | 1000 |
-
-#### GlobalIncreaseTrapSkillGemLevelWeapon:+5 to Level of all Trap Skill Gems(交易网站 无;繁中 无)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of Pyrotechnics | 81 | +5 to Level of all Trap Skill Gems | 未知 |
-| T2 | of Detonation | 55 | +4 to Level of all Trap Skill Gems | 未知 |
-| T3 | of Sabotage | 36 | +3 to Level of all Trap Skill Gems | 未知 |
-| T4 | of Shrapnel | 18 | +2 to Level of all Trap Skill Gems | 未知 |
-| T5 | of Explosives | 2 | +1 to Level of all Trap Skill Gems | 未知 |
-
-#### IgniteChanceIncrease:#% increased Flammability Magnitude(交易网站 explicit.stat_2968503605;繁中 增加#%易燃幅度)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of Conflagration | 75 | (91-100)% increased Flammability Magnitude | 500 |
-| T2 | of Combustion | 60 | (81-90)% increased Flammability Magnitude | 500 |
-| T3 | of Incineration | 45 | (71-80)% increased Flammability Magnitude | 1000 |
-| T4 | of Scorching | 30 | (61-70)% increased Flammability Magnitude | 1000 |
-| T5 | of Ignition | 15 | (51-60)% increased Flammability Magnitude | 1000 |
+| T1 | of Pyrotechnics | 81 | +5 to Level of all Trap Skills | 未知 |
+| T2 | of Detonation | 55 | +4 to Level of all Trap Skills | 未知 |
+| T3 | of Sabotage | 36 | +3 to Level of all Trap Skills | 未知 |
+| T4 | of Shrapnel | 18 | +2 to Level of all Trap Skills | 未知 |
 
 #### Intelligence:# to Intelligence(交易网站 explicit.stat_328541901;繁中 #點智慧)
 
@@ -185,6 +183,15 @@
 | T7 | of the Student | 11 | +(9-12) to Intelligence | 未知 |
 | T8 | of the Pupil | 1 | +(5-8) to Intelligence | 未知 |
 
+#### LifeGainPerTargetLocal:Grants # Life per Enemy Hit(交易网站 explicit.stat_821021828;繁中 每擊中一名敵人，獲得#生命)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Nourishment | 40 | Grants 5 Life per Enemy Hit | 1000 |
+| T2 | of Regrowth | 30 | Grants 4 Life per Enemy Hit | 1000 |
+| T3 | of Restoration | 20 | Grants 3 Life per Enemy Hit | 1000 |
+| T4 | of Rejuvenation | 8 | Grants 2 Life per Enemy Hit | 1000 |
+
 #### LifeGainedFromEnemyDeath:Gain # Life per enemy killed(交易网站 explicit.stat_3695891184;繁中 每個被擊殺的敵人，獲得#生命)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
@@ -197,6 +204,65 @@
 | T6 | of Triumph | 22 | Gain (10-18) Life per enemy killed | 750 |
 | T7 | of Victory | 11 | Gain (7-9) Life per enemy killed | 750 |
 | T8 | of Success | 1 | Gain (4-6) Life per enemy killed | 750 |
+
+#### LifeLeechLocalPermyriad:Leeches #% of Physical Damage as Life(交易网站 explicit.stat_55876295;繁中 以#%物理傷害偷取生命)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of the Vampire | 65 | Leeches (9-9.9)% of Physical Damage as Life | 1000 |
+| T2 | of the Lamprey | 54 | Leeches (8-8.9)% of Physical Damage as Life | 1000 |
+| T3 | of the Remora | 38 | Leeches (7-7.9)% of Physical Damage as Life | 1000 |
+| T4 | of the Locust | 21 | Leeches (6-6.9)% of Physical Damage as Life | 1000 |
+
+#### LocalAttributeRequirements:#% increased Attribute Requirements(交易网站 explicit.stat_3639275092;繁中 增加#%能力值需求)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of the Proficient | 60 | 35% reduced Attribute Requirements | 未知 |
+| T2 | of the Skilled | 52 | 30% reduced Attribute Requirements | 未知 |
+| T3 | of the Talented | 40 | 25% reduced Attribute Requirements | 未知 |
+| T4 | of the Apt | 32 | 20% reduced Attribute Requirements | 未知 |
+| T5 | of the Worthy | 24 | 15% reduced Attribute Requirements | 未知 |
+
+#### LocalCriticalStrikeChance:#% increased Critical Hit Chance(交易网站 explicit.stat_587431675;繁中 增加#%暴擊率)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Unmaking | 73 | (57-66)% increased Critical Hit Chance | 125 |
+| T2 | of Ruin | 59 | (47-56)% increased Critical Hit Chance | 250 |
+| T3 | of Calamity | 44 | (37-46)% increased Critical Hit Chance | 500 |
+| T4 | of Disaster | 30 | (27-36)% increased Critical Hit Chance | 1000 |
+| T5 | of Havoc | 20 | (17-26)% increased Critical Hit Chance | 1000 |
+| T6 | of Menace | 1 | (10-16)% increased Critical Hit Chance | 未知 |
+
+#### LocalCriticalStrikeMultiplier:#% to Critical Damage Bonus(交易网站 explicit.stat_2694482655;繁中 #%的暴擊傷害加成)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Destruction | 73 | +(23-25)% to Critical Damage Bonus | 125 |
+| T2 | of Ferocity | 59 | +(20-22)% to Critical Damage Bonus | 250 |
+| T3 | of Fury | 44 | +(17-19)% to Critical Damage Bonus | 500 |
+| T4 | of Rage | 30 | +(14-16)% to Critical Damage Bonus | 1000 |
+| T5 | of Anger | 21 | +(12-13)% to Critical Damage Bonus | 1000 |
+| T6 | of Ire | 8 | +(10-11)% to Critical Damage Bonus | 1000 |
+
+#### LocalIncreasedAttackSpeed:#% increased Attack Speed(交易网站 explicit.stat_681332047;繁中 增加#%攻擊速度)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Acclaim | 37 | (17-19)% increased Attack Speed | 未知 |
+| T2 | of Renown | 30 | (14-16)% increased Attack Speed | 未知 |
+| T3 | of Mastery | 22 | (11-13)% increased Attack Speed | 未知 |
+| T4 | of Ease | 11 | (8-10)% increased Attack Speed | 1000 |
+| T5 | of Skill | 1 | (5-7)% increased Attack Speed | 未知 |
+
+#### LocalLightRadiusAndAccuracy:#% increased Light Radius(交易网站 explicit.stat_1263695895, explicit.stat_803737631;繁中 增加#%照亮範圍)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Radiance | 30 | 15% increased Light Radius<br>+(41-60) to Accuracy Rating | 1000 |
+| T2 | of Light | 15 | 10% increased Light Radius<br>+(21-40) to Accuracy Rating | 1000 |
+| T3 | of Shining | 8 | 5% increased Light Radius<br>+(10-20) to Accuracy Rating | 1000 |
 
 #### ManaGainedFromEnemyDeath:Gain # Mana per enemy killed(交易网站 explicit.stat_1368271171;繁中 每個被擊殺的敵人，獲得#魔力)
 
@@ -211,57 +277,26 @@
 | T7 | of Osmosis | 12 | Gain (4-5) Mana per enemy killed | 750 |
 | T8 | of Absorption | 1 | Gain (2-3) Mana per enemy killed | 750 |
 
-#### ManaRegeneration:#% increased Mana Regeneration Rate(交易网站 explicit.stat_789117908;繁中 增加#%魔力回復率)
+#### ManaLeechLocalPermyriad:Leeches #% of Physical Damage as Mana(交易网站 explicit.stat_669069897;繁中 以#%物理傷害偷取魔力)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Nirvana | 79 | (60-69)% increased Mana Regeneration Rate | 1000 |
-| T2 | of Euphoria | 55 | (50-59)% increased Mana Regeneration Rate | 1000 |
-| T3 | of Bliss | 42 | (40-49)% increased Mana Regeneration Rate | 1000 |
-| T4 | of Elation | 29 | (30-39)% increased Mana Regeneration Rate | 1000 |
-| T5 | of Joy | 18 | (20-29)% increased Mana Regeneration Rate | 1000 |
-| T6 | of Excitement | 1 | (10-19)% increased Mana Regeneration Rate | 未知 |
+| T1 | of the Desperate | 65 | Leeches (8-8.9)% of Physical Damage as Mana | 1000 |
+| T2 | of the Drought | 54 | Leeches (7-7.9)% of Physical Damage as Mana | 1000 |
+| T3 | of the Arid | 38 | Leeches (6-6.9)% of Physical Damage as Mana | 1000 |
+| T4 | of the Parched | 21 | Leeches (5-5.9)% of Physical Damage as Mana | 1000 |
 
-#### ShockChanceIncrease:#% increased chance to Shock(交易网站 explicit.stat_293638271;繁中 增加#%感電機率)
+#### TrapCooldownRecoveryWeapon:(32-38)% increased Cooldown Recovery Rate for throwing Traps(交易网站 无;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of the Thunderbolt | 75 | (91-100)% increased chance to Shock | 500 |
-| T2 | of Voltages | 60 | (81-90)% increased chance to Shock | 500 |
-| T3 | of Electrocution | 45 | (71-80)% increased chance to Shock | 1000 |
-| T4 | of Zapping | 30 | (61-70)% increased chance to Shock | 1000 |
-| T5 | of Shocking | 15 | (51-60)% increased chance to Shock | 1000 |
+| T1 | of Improvisation | 80 | (32-38)% increased Cooldown Recovery Rate for throwing Traps | 未知 |
+| T2 | of Recycling | 66 | (24-31)% increased Cooldown Recovery Rate for throwing Traps | 未知 |
+| T3 | of Tinkering | 42 | (15-23)% increased Cooldown Recovery Rate for throwing Traps | 未知 |
 
-#### TrapCriticalStrikeChance:(100-109)% increased Critical Hit Chance with Traps(交易网站 无;繁中 无)
+#### TrapGlobalLimit:+2 to Trap Limit(交易网站 无;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Unmaking | 76 | (100-109)% increased Critical Hit Chance with Traps | 125 |
-| T2 | of Ruin | 59 | (80-99)% increased Critical Hit Chance with Traps | 250 |
-| T3 | of Calamity | 41 | (60-79)% increased Critical Hit Chance with Traps | 500 |
-| T4 | of Disaster | 28 | (40-59)% increased Critical Hit Chance with Traps | 1000 |
-| T5 | of Havoc | 21 | (20-39)% increased Critical Hit Chance with Traps | 1000 |
-| T6 | of Menace | 11 | (10-19)% increased Critical Hit Chance with Traps | 1000 |
-
-#### TrapCriticalStrikeMultiplier:+(35-39)% to Critical Damage Bonus with Traps(交易网站 无;繁中 无)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of Destruction | 73 | +(35-39)% to Critical Damage Bonus with Traps | 125 |
-| T2 | of Ferocity | 59 | +(30-34)% to Critical Damage Bonus with Traps | 250 |
-| T3 | of Fury | 44 | +(25-29)% to Critical Damage Bonus with Traps | 500 |
-| T4 | of Rage | 30 | +(20-24)% to Critical Damage Bonus with Traps | 1000 |
-| T5 | of Anger | 21 | +(15-19)% to Critical Damage Bonus with Traps | 1000 |
-| T6 | of Ire | 8 | +(10-14)% to Critical Damage Bonus with Traps | 1000 |
-
-#### TrapThrowSpeed:None(交易网站 无;繁中 无)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | TBD | 80 | — | 未知 |
-| T2 | TBD | 70 | — | 未知 |
-| T3 | TBD | 60 | — | 未知 |
-| T4 | TBD | 45 | — | 未知 |
-| T5 | TBD | 30 | — | 未知 |
-| T6 | TBD | 15 | — | 未知 |
-| T7 | TBD | 1 | — | 未知 |
+| T1 | of Scheming | 70 | +2 to Trap Limit | 未知 |
+| T2 | of Preparation | 50 | +1 to Trap Limit | 未知 |

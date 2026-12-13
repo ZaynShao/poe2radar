@@ -6,10 +6,10 @@ facts:
     affix: prefix
     trade: explicit.stat_3299347043
     count: 13
-    top: [200, 214]
+    top: [225, 250]
     top_level: 80
-    source: RePoE 0.5.5.10 mods_by_base 与 Craft of Exile「Body Armour (STR)」两源一致
-    checked: 2026-12-11
+    source: RePoE 1.0.0.2.8 mods/mods_by_base(从 1.0 游戏文件导出;0.5.5.10 时为 200–214)。Craft of Exile 尚无 1.0 数据,未交叉核对
+    checked: 2026-12-13
   - id: F2
     kind: tiers
     base: Rusted Cuirass

@@ -1,6 +1,6 @@
 # Wand(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -9,11 +9,12 @@
 | Acrid Wand | 刺鼻法杖 | 33 | dexterity 0 intelligence 60 level 33 strength 0 | — | — | Wand#1 |
 | Attuned Wand | 調和法杖 | 2 | dexterity 0 intelligence 0 level 2 strength 0 | — | — | Wand#1 |
 | Bone Wand | 骸骨法杖 | 2 | dexterity 0 intelligence 0 level 2 strength 0 | — | — | Wand#2 |
-| Dueling Wand | 單挑法杖 | 65 | dexterity 0 intelligence 114 level 65 strength 0 | — | — | Wand#1 |
+| Dueling Wand | 單挑法杖 | 61 | dexterity 0 intelligence 108 level 61 strength 0 | — | — | Wand#1 |
 | Frigid Wand | — | 45 | dexterity 0 intelligence 80 level 45 strength 0 | — | — | Wand#3 |
 | Galvanic Wand | 電能法杖 | 25 | dexterity 0 intelligence 46 level 25 strength 0 | — | — | Wand#4 |
 | Runemastered Runic Fork | 符煉符文尖叉 | 65 | dexterity 0 intelligence 114 level 65 strength 0 | — | (30-50)% chance for Spell Skills to fire 2 additional Projectiles | Wand#1 |
 | Runic Fork | 符文尖叉 | 65 | dexterity 0 intelligence 114 level 65 strength 0 | — | — | Wand#1 |
+| Searing Wand | — | 45 | dexterity 0 intelligence 80 level 45 strength 0 | — | — | Wand#5 |
 | Siphoning Wand | 虹吸法杖 | 11 | dexterity 0 intelligence 23 level 11 strength 0 | — | — | Wand#1 |
 | Twisted Wand | 扭曲法杖 | 65 | dexterity 0 intelligence 114 level 65 strength 0 | — | — | Wand#1 |
 | Volatile Wand | 失衡法杖 | 16 | dexterity 0 intelligence 31 level 16 strength 0 | — | — | Wand#5 |
@@ -24,32 +25,6 @@
 适用底子:Acrid Wand、Attuned Wand、Dueling Wand、Runemastered Runic Fork、Runic Fork、Siphoning Wand、Twisted Wand
 
 ### 前缀
-
-#### ChaosDamageWeaponPrefix:#% increased Chaos Damage(交易网站 explicit.stat_736967255;繁中 增加#%混沌傷害)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | Malevolent | 81 | (105-119)% increased Chaos Damage | 50 |
-| T2 | Twisted | 70 | (90-104)% increased Chaos Damage | 100 |
-| T3 | Vile | 60 | (75-89)% increased Chaos Damage | 200 |
-| T4 | Malignant | 46 | (65-74)% increased Chaos Damage | 300 |
-| T5 | Darkened | 33 | (55-64)% increased Chaos Damage | 400 |
-| T6 | Clouded | 16 | (45-54)% increased Chaos Damage | 500 |
-| T7 | Tainted | 8 | (35-44)% increased Chaos Damage | 500 |
-| T8 | Impure | 2 | (25-34)% increased Chaos Damage | 500 |
-
-#### ColdDamageWeaponPrefix:#% increased Cold Damage(交易网站 explicit.stat_3291658075;繁中 增加#%冰冷傷害)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | Cryomancer's | 81 | (105-119)% increased Cold Damage | 50 |
-| T2 | Crystalline | 70 | (90-104)% increased Cold Damage | 100 |
-| T3 | Arctic | 60 | (75-89)% increased Cold Damage | 200 |
-| T4 | Hailing | 46 | (65-74)% increased Cold Damage | 300 |
-| T5 | Snowy | 33 | (55-64)% increased Cold Damage | 400 |
-| T6 | Alpine | 16 | (45-54)% increased Cold Damage | 500 |
-| T7 | Biting | 8 | (35-44)% increased Cold Damage | 500 |
-| T8 | Bitter | 2 | (25-34)% increased Cold Damage | 500 |
 
 #### DamageGainedAsCold:Gain #% of Damage as Extra Cold Damage(交易网站 explicit.stat_2505884597;繁中 獲得等同於傷害#%的額外冰冷傷害)
 
@@ -84,18 +59,58 @@
 | T5 | Lethal | 16 | Gain (16-18)% of Damage as Extra Lightning Damage | 未知 |
 | T6 | Deadly | 5 | Gain (13-15)% of Damage as Extra Lightning Damage | 500 |
 
-#### FireDamageWeaponPrefix:#% increased Fire Damage(交易网站 explicit.stat_3962278098;繁中 增加#%火焰傷害)
+#### GlobalIncreaseChaosSpellSkillGemLevelWeapon:# to Level of all Chaos Spell Skills(交易网站 explicit.stat_4226189338;繁中 #全部混沌法術技能等級)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Pyromancer's | 81 | (105-119)% increased Fire Damage | 50 |
-| T2 | Volcanic | 70 | (90-104)% increased Fire Damage | 100 |
-| T3 | Magmatic | 60 | (75-89)% increased Fire Damage | 200 |
-| T4 | Smoldering | 46 | (65-74)% increased Fire Damage | 300 |
-| T5 | Cauterising | 33 | (55-64)% increased Fire Damage | 400 |
-| T6 | Blistering | 16 | (45-54)% increased Fire Damage | 500 |
-| T7 | Sizzling | 8 | (35-44)% increased Fire Damage | 500 |
-| T8 | Searing | 2 | (25-34)% increased Fire Damage | 500 |
+| T1 | Annihilating | 75 | +4 to Level of all Chaos Spell Skills | 100 |
+| T2 | Cataclysmic | 48 | +3 to Level of all Chaos Spell Skills | 未知 |
+| T3 | Ruinous | 24 | +2 to Level of all Chaos Spell Skills | 未知 |
+| T4 | Chaotic | 2 | +1 to Level of all Chaos Spell Skills | 未知 |
+
+#### GlobalIncreaseColdSpellSkillGemLevelWeapon:# to Level of all Cold Spell Skills(交易网站 explicit.stat_2254480358;繁中 #全部冰冷法術技能等級)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Glacial | 75 | +4 to Level of all Cold Spell Skills | 100 |
+| T2 | Frostbitten | 48 | +3 to Level of all Cold Spell Skills | 未知 |
+| T3 | Snowing | 24 | +2 to Level of all Cold Spell Skills | 未知 |
+| T4 | Icy | 2 | +1 to Level of all Cold Spell Skills | 未知 |
+
+#### GlobalIncreaseFireSpellSkillGemLevelWeapon:# to Level of all Fire Spell Skills(交易网站 explicit.stat_591105508;繁中 #全部火焰法術技能等級)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Immolating | 75 | +4 to Level of all Fire Spell Skills | 100 |
+| T2 | Blazing | 48 | +3 to Level of all Fire Spell Skills | 未知 |
+| T3 | Searing | 24 | +2 to Level of all Fire Spell Skills | 未知 |
+| T4 | Scorching | 2 | +1 to Level of all Fire Spell Skills | 未知 |
+
+#### GlobalIncreaseLightningSpellSkillGemLevelWeapon:# to Level of all Lightning Spell Skills(交易网站 explicit.stat_1545858329;繁中 #全部閃電法術技能等級)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Storming | 75 | +4 to Level of all Lightning Spell Skills | 100 |
+| T2 | Electric | 48 | +3 to Level of all Lightning Spell Skills | 未知 |
+| T3 | Static | 24 | +2 to Level of all Lightning Spell Skills | 未知 |
+| T4 | Sparking | 2 | +1 to Level of all Lightning Spell Skills | 未知 |
+
+#### GlobalIncreasePhysicalSpellSkillGemLevelWeapon:# to Level of all Physical Spell Skills(交易网站 explicit.stat_1600707273;繁中 #全部物理法術技能等級)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Desolating | 75 | +4 to Level of all Physical Spell Skills | 100 |
+| T2 | Tormenting | 48 | +3 to Level of all Physical Spell Skills | 未知 |
+| T3 | Torturous | 24 | +2 to Level of all Physical Spell Skills | 未知 |
+| T4 | Agonising | 2 | +1 to Level of all Physical Spell Skills | 未知 |
+
+#### GlobalIncreaseSpellSkillGemLevelWeapon:# to Level of all Spell Skills(交易网站 explicit.stat_124131830;繁中 #全部法術技能等級)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Sorceror's | 60 | +3 to Level of all Spell Skills | 未知 |
+| T2 | Enchanter's | 35 | +2 to Level of all Spell Skills | 未知 |
+| T3 | Mage's | 5 | +1 to Level of all Spell Skills | 未知 |
 
 #### IncreasedMana:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
 
@@ -113,58 +128,52 @@
 | T10 | Cobalt | 6 | +(15-24) to maximum Mana | 1000 |
 | T11 | Beryl | 1 | +(10-14) to maximum Mana | 1000 |
 
-#### LightningDamageWeaponPrefix:#% increased Lightning Damage(交易网站 explicit.stat_2231156303;繁中 增加#%閃電傷害)
+#### WandMoreSpellDamage:(52-57)% more Spell Damage(交易网站 无;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Electromancer's | 81 | (105-119)% increased Lightning Damage | 50 |
-| T2 | Ionising | 70 | (90-104)% increased Lightning Damage | 100 |
-| T3 | Smiting | 60 | (75-89)% increased Lightning Damage | 200 |
-| T4 | Striking | 46 | (65-74)% increased Lightning Damage | 300 |
-| T5 | Coursing | 33 | (55-64)% increased Lightning Damage | 400 |
-| T6 | Bolting | 16 | (45-54)% increased Lightning Damage | 500 |
-| T7 | Hissing | 8 | (35-44)% increased Lightning Damage | 500 |
-| T8 | Charged | 2 | (25-34)% increased Lightning Damage | 500 |
+| T1 | Runic | 80 | (52-57)% more Spell Damage | 50 |
+| T2 | Glyphic | 70 | (47-51)% more Spell Damage | 100 |
+| T3 | Incanter's | 60 | (42-46)% more Spell Damage | 200 |
+| T4 | Occultist's | 46 | (37-41)% more Spell Damage | 400 |
+| T5 | Professor's | 33 | (32-36)% more Spell Damage | 600 |
+| T6 | Scholar's | 16 | (27-31)% more Spell Damage | 1000 |
+| T7 | Adept's | 8 | (24-26)% more Spell Damage | 1000 |
+| T8 | Apprentice's | 1 | (20-23)% more Spell Damage | 未知 |
 
-#### PhysicalSpellDamageWeaponPrefix:#% increased Spell Physical Damage(交易网站 explicit.stat_2768835289;繁中 增加#%法術物理傷害)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | Torturer's | 81 | (105-119)% increased Spell Physical Damage | 50 |
-| T2 | Oppressor's | 70 | (90-104)% increased Spell Physical Damage | 100 |
-| T3 | Agonising | 60 | (75-89)% increased Spell Physical Damage | 200 |
-| T4 | Pitiless | 46 | (65-74)% increased Spell Physical Damage | 300 |
-| T5 | Sadistic | 33 | (55-64)% increased Spell Physical Damage | 400 |
-| T6 | Vengeful | 16 | (45-54)% increased Spell Physical Damage | 500 |
-| T7 | Unforgiving | 8 | (35-44)% increased Spell Physical Damage | 500 |
-| T8 | Punishing | 2 | (25-34)% increased Spell Physical Damage | 500 |
-
-#### WeaponSpellDamage:#% increased Spell Damage(交易网站 explicit.stat_2974417149;繁中 增加#%法術傷害)
+#### WandMoreSpellDamageManaHybrid:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Runic | 80 | (105-119)% increased Spell Damage | 50 |
-| T2 | Glyphic | 70 | (90-104)% increased Spell Damage | 100 |
-| T3 | Incanter's | 60 | (75-89)% increased Spell Damage | 200 |
-| T4 | Occultist's | 46 | (65-74)% increased Spell Damage | 400 |
-| T5 | Professor's | 33 | (55-64)% increased Spell Damage | 600 |
-| T6 | Scholar's | 16 | (45-54)% increased Spell Damage | 1000 |
-| T7 | Adept's | 8 | (35-44)% increased Spell Damage | 1000 |
-| T8 | Apprentice's | 1 | (25-34)% increased Spell Damage | 未知 |
-
-#### WeaponSpellDamageAndMana:#% increased Spell Damage(交易网站 explicit.stat_2974417149, explicit.stat_1050105434;繁中 增加#%法術傷害)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | Lich's | 80 | (45-49)% increased Spell Damage<br>+(42-45) to maximum Mana | 100 |
-| T2 | Archmage's | 60 | (40-44)% increased Spell Damage<br>+(38-41) to maximum Mana | 200 |
-| T3 | Mage's | 46 | (35-39)% increased Spell Damage<br>+(34-37) to maximum Mana | 400 |
-| T4 | Warlock's | 38 | (30-34)% increased Spell Damage<br>+(29-33) to maximum Mana | 600 |
-| T5 | Wizard's | 23 | (25-29)% increased Spell Damage<br>+(25-28) to maximum Mana | 1000 |
-| T6 | Conjuror's | 11 | (20-24)% increased Spell Damage<br>+(21-24) to maximum Mana | 1000 |
-| T7 | Caster's | 2 | (15-19)% increased Spell Damage<br>+(17-20) to maximum Mana | 1000 |
+| T1 | Lich's | 80 | (25-28)% more Spell Damage<br>+(42-45) to maximum Mana | 100 |
+| T2 | Archmage's | 60 | (22-24)% more Spell Damage<br>+(38-41) to maximum Mana | 200 |
+| T3 | Mage's | 46 | (19-21)% more Spell Damage<br>+(34-37) to maximum Mana | 400 |
+| T4 | Warlock's | 38 | (16-18)% more Spell Damage<br>+(29-33) to maximum Mana | 600 |
+| T5 | Wizard's | 23 | (13-15)% more Spell Damage<br>+(25-28) to maximum Mana | 1000 |
+| T6 | Conjuror's | 11 | (11-12)% more Spell Damage<br>+(21-24) to maximum Mana | 1000 |
+| T7 | Caster's | 2 | (9-10)% more Spell Damage<br>+(17-20) to maximum Mana | 1000 |
 
 ### 后缀
+
+#### AdditionalPowerChargeChance:#% chance when you gain a Power Charge to gain an additional Power Charge(交易网站 explicit.stat_3537994888;繁中 當你獲得一顆暴擊球時，有#%機率獲得一顆額外的暴擊球)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Power | 50 | (30-50)% chance when you gain a Power Charge to gain an additional Power Charge | 未知 |
+
+#### CurseEffectiveness:#% increased Curse Magnitudes(交易网站 explicit.stat_2353576063;繁中 增加#%詛咒幅度)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Torment | 75 | (19-25)% increased Curse Magnitudes | 未知 |
+| T2 | of Affliction | 45 | (13-18)% increased Curse Magnitudes | 未知 |
+
+#### ElementalExposureEffect:#% increased Exposure Effect(交易网站 explicit.stat_2074866941;繁中 增加#%曝曬效果)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of the Storms | 70 | (41-55)% increased Exposure Effect | 未知 |
+| T2 | of Decline | 40 | (25-40)% increased Exposure Effect | 未知 |
 
 #### FreezeDamageIncrease:#% increased Freeze Buildup(交易网站 explicit.stat_473429811;繁中 增加#%冰凍累積)
 
@@ -175,65 +184,6 @@
 | T3 | of the Glacier | 45 | (51-60)% increased Freeze Buildup | 1000 |
 | T4 | of Bleakness | 30 | (41-50)% increased Freeze Buildup | 1000 |
 | T5 | of Freezing | 15 | (31-40)% increased Freeze Buildup | 1000 |
-
-#### GlobalIncreaseChaosSpellSkillGemLevelWeapon:# to Level of all Chaos Spell Skills(交易网站 explicit.stat_4226189338;繁中 全部混沌法術技能等級#)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of Armageddon | 81 | +5 to Level of all Chaos Spell Skills | 未知 |
-| T2 | of Havoc | 55 | +4 to Level of all Chaos Spell Skills | 未知 |
-| T3 | of Ruin | 36 | +3 to Level of all Chaos Spell Skills | 未知 |
-| T4 | of Turmoil | 18 | +2 to Level of all Chaos Spell Skills | 未知 |
-| T5 | of Anarchy | 2 | +1 to Level of all Chaos Spell Skills | 未知 |
-
-#### GlobalIncreaseColdSpellSkillGemLevelWeapon:# to Level of all Cold Spell Skills(交易网站 explicit.stat_2254480358;繁中 全部冰冷法術技能等級#)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of Frostbite | 81 | +5 to Level of all Cold Spell Skills | 未知 |
-| T2 | of Rime | 55 | +4 to Level of all Cold Spell Skills | 未知 |
-| T3 | of Ice | 36 | +3 to Level of all Cold Spell Skills | 未知 |
-| T4 | of Sleet | 18 | +2 to Level of all Cold Spell Skills | 未知 |
-| T5 | of Snow | 2 | +1 to Level of all Cold Spell Skills | 未知 |
-
-#### GlobalIncreaseFireSpellSkillGemLevelWeapon:# to Level of all Fire Spell Skills(交易网站 explicit.stat_591105508;繁中 全部火焰法術技能等級#)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of Inferno | 81 | +5 to Level of all Fire Spell Skills | 未知 |
-| T2 | of Immolation | 55 | +4 to Level of all Fire Spell Skills | 未知 |
-| T3 | of Flames | 36 | +3 to Level of all Fire Spell Skills | 未知 |
-| T4 | of Cinders | 18 | +2 to Level of all Fire Spell Skills | 未知 |
-| T5 | of Coals | 2 | +1 to Level of all Fire Spell Skills | 未知 |
-
-#### GlobalIncreaseLightningSpellSkillGemLevelWeapon:# to Level of all Lightning Spell Skills(交易网站 explicit.stat_1545858329;繁中 全部閃電法術技能等級#)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of Thunder | 81 | +5 to Level of all Lightning Spell Skills | 未知 |
-| T2 | of Voltage | 55 | +4 to Level of all Lightning Spell Skills | 未知 |
-| T3 | of Electricity | 36 | +3 to Level of all Lightning Spell Skills | 未知 |
-| T4 | of Static | 18 | +2 to Level of all Lightning Spell Skills | 未知 |
-| T5 | of Sparks | 2 | +1 to Level of all Lightning Spell Skills | 未知 |
-
-#### GlobalIncreasePhysicalSpellSkillGemLevelWeapon:# to Level of all Physical Spell Skills(交易网站 explicit.stat_1600707273;繁中 全部物理法術技能等級#)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of Grief | 81 | +5 to Level of all Physical Spell Skills | 未知 |
-| T2 | of Desolation | 55 | +4 to Level of all Physical Spell Skills | 未知 |
-| T3 | of Torment | 36 | +3 to Level of all Physical Spell Skills | 未知 |
-| T4 | of Suffering | 18 | +2 to Level of all Physical Spell Skills | 未知 |
-| T5 | of Agony | 2 | +1 to Level of all Physical Spell Skills | 未知 |
-
-#### GlobalIncreaseSpellSkillGemLevelWeapon:# to Level of all Spell Skills(交易网站 explicit.stat_124131830;繁中 全部法術技能等級#)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of the Wizard | 78 | +4 to Level of all Spell Skills | 未知 |
-| T2 | of the Sorcerer | 55 | +3 to Level of all Spell Skills | 未知 |
-| T3 | of the Enchanter | 25 | +2 to Level of all Spell Skills | 未知 |
-| T4 | of the Mage | 5 | +1 to Level of all Spell Skills | 未知 |
 
 #### IgniteChanceIncrease:#% increased Flammability Magnitude(交易网站 explicit.stat_2968503605;繁中 增加#%易燃幅度)
 
@@ -249,13 +199,20 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Finesse | 80 | (33-35)% increased Cast Speed | 250 |
-| T2 | of Prestidigitation | 70 | (29-32)% increased Cast Speed | 500 |
-| T3 | of Legerdemain | 60 | (25-28)% increased Cast Speed | 未知 |
-| T4 | of Sortilege | 45 | (21-24)% increased Cast Speed | 1000 |
-| T5 | of Expertise | 30 | (17-20)% increased Cast Speed | 1000 |
-| T6 | of Nimbleness | 15 | (13-16)% increased Cast Speed | 1000 |
+| T1 | of Finesse | 80 | (28-30)% increased Cast Speed | 250 |
+| T2 | of Prestidigitation | 70 | (25-27)% increased Cast Speed | 500 |
+| T3 | of Legerdemain | 60 | (22-24)% increased Cast Speed | 未知 |
+| T4 | of Sortilege | 45 | (19-21)% increased Cast Speed | 1000 |
+| T5 | of Expertise | 30 | (16-18)% increased Cast Speed | 1000 |
+| T6 | of Nimbleness | 15 | (13-15)% increased Cast Speed | 1000 |
 | T7 | of Talent | 1 | (9-12)% increased Cast Speed | 未知 |
+
+#### IncreasedDecay:#% increased Decay inflicted(交易网站 explicit.stat_3659499601;繁中 无)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Putrefaction | 75 | (41-57)% increased Decay inflicted | 未知 |
+| T2 | of Rot | 45 | (31-37)% increased Decay inflicted | 未知 |
 
 #### Intelligence:# to Intelligence(交易网站 explicit.stat_328541901;繁中 #點智慧)
 
@@ -325,6 +282,13 @@
 | T5 | of Joy | 18 | (20-29)% increased Mana Regeneration Rate | 1000 |
 | T6 | of Excitement | 1 | (10-19)% increased Mana Regeneration Rate | 未知 |
 
+#### MaximumElementalInfusion:# to maximum number of Elemental Infusions(交易网站 explicit.stat_4097212302;繁中 #最大元素灌注數量)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Hording | 79 | +2 to maximum number of Elemental Infusions | 未知 |
+| T2 | of Collection | 65 | +1 to maximum number of Elemental Infusions | 未知 |
+
 #### ShockChanceIncrease:#% increased chance to Shock(交易网站 explicit.stat_293638271;繁中 增加#%感電機率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
@@ -334,6 +298,13 @@
 | T3 | of Electrocution | 45 | (71-80)% increased chance to Shock | 1000 |
 | T4 | of Zapping | 30 | (61-70)% increased chance to Shock | 1000 |
 | T5 | of Shocking | 15 | (51-60)% increased chance to Shock | 1000 |
+
+#### SpellChanceToFireTwoAdditionalProjectiles:#% chance for Spell Skills to fire 2 additional Projectiles(交易网站 explicit.stat_2910761524;繁中 法術技能有#%機率發射額外2個投射物)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Abundance | 78 | (16-20)% chance for Spell Skills to fire 2 additional Projectiles | 未知 |
+| T2 | of Splintering | 45 | (10-15)% chance for Spell Skills to fire 2 additional Projectiles | 未知 |
 
 #### SpellCriticalStrikeChance:#% increased Critical Hit Chance for Spells(交易网站 explicit.stat_737908626;繁中 增加#%法術暴擊率)
 
@@ -356,6 +327,13 @@
 | T4 | of Rage | 30 | (20-24)% increased Critical Spell Damage Bonus | 1000 |
 | T5 | of Anger | 21 | (15-19)% increased Critical Spell Damage Bonus | 1000 |
 | T6 | of Ire | 8 | (10-14)% increased Critical Spell Damage Bonus | 1000 |
+
+#### WitheredEffect:#% increased Withered Magnitude(交易网站 explicit.stat_3973629633;繁中 增加#%凋零幅度)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Entropy | 78 | (31-37)% increased Withered Magnitude | 未知 |
+| T2 | of Turmoil | 50 | (19-29)% increased Withered Magnitude | 未知 |
 
 ## 词缀池 Wand#2
 
@@ -396,6 +374,23 @@
 | T5 | Lethal | 16 | Gain (16-18)% of Damage as Extra Lightning Damage | 未知 |
 | T6 | Deadly | 5 | Gain (13-15)% of Damage as Extra Lightning Damage | 500 |
 
+#### GlobalIncreasePhysicalSpellSkillGemLevelWeapon:# to Level of all Physical Spell Skills(交易网站 explicit.stat_1600707273;繁中 #全部物理法術技能等級)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Desolating | 75 | +4 to Level of all Physical Spell Skills | 100 |
+| T2 | Tormenting | 48 | +3 to Level of all Physical Spell Skills | 未知 |
+| T3 | Torturous | 24 | +2 to Level of all Physical Spell Skills | 未知 |
+| T4 | Agonising | 2 | +1 to Level of all Physical Spell Skills | 未知 |
+
+#### GlobalIncreaseSpellSkillGemLevelWeapon:# to Level of all Spell Skills(交易网站 explicit.stat_124131830;繁中 #全部法術技能等級)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Sorceror's | 60 | +3 to Level of all Spell Skills | 未知 |
+| T2 | Enchanter's | 35 | +2 to Level of all Spell Skills | 未知 |
+| T3 | Mage's | 5 | +1 to Level of all Spell Skills | 未知 |
+
 #### IncreasedMana:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
@@ -412,75 +407,56 @@
 | T10 | Cobalt | 6 | +(15-24) to maximum Mana | 1000 |
 | T11 | Beryl | 1 | +(10-14) to maximum Mana | 1000 |
 
-#### PhysicalSpellDamageWeaponPrefix:#% increased Spell Physical Damage(交易网站 explicit.stat_2768835289;繁中 增加#%法術物理傷害)
+#### WandMoreSpellDamage:(52-57)% more Spell Damage(交易网站 无;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Torturer's | 81 | (105-119)% increased Spell Physical Damage | 50 |
-| T2 | Oppressor's | 70 | (90-104)% increased Spell Physical Damage | 100 |
-| T3 | Agonising | 60 | (75-89)% increased Spell Physical Damage | 200 |
-| T4 | Pitiless | 46 | (65-74)% increased Spell Physical Damage | 300 |
-| T5 | Sadistic | 33 | (55-64)% increased Spell Physical Damage | 400 |
-| T6 | Vengeful | 16 | (45-54)% increased Spell Physical Damage | 500 |
-| T7 | Unforgiving | 8 | (35-44)% increased Spell Physical Damage | 500 |
-| T8 | Punishing | 2 | (25-34)% increased Spell Physical Damage | 500 |
+| T1 | Runic | 80 | (52-57)% more Spell Damage | 50 |
+| T2 | Glyphic | 70 | (47-51)% more Spell Damage | 100 |
+| T3 | Incanter's | 60 | (42-46)% more Spell Damage | 200 |
+| T4 | Occultist's | 46 | (37-41)% more Spell Damage | 400 |
+| T5 | Professor's | 33 | (32-36)% more Spell Damage | 600 |
+| T6 | Scholar's | 16 | (27-31)% more Spell Damage | 1000 |
+| T7 | Adept's | 8 | (24-26)% more Spell Damage | 1000 |
+| T8 | Apprentice's | 1 | (20-23)% more Spell Damage | 未知 |
 
-#### WeaponSpellDamage:#% increased Spell Damage(交易网站 explicit.stat_2974417149;繁中 增加#%法術傷害)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | Runic | 80 | (105-119)% increased Spell Damage | 50 |
-| T2 | Glyphic | 70 | (90-104)% increased Spell Damage | 100 |
-| T3 | Incanter's | 60 | (75-89)% increased Spell Damage | 200 |
-| T4 | Occultist's | 46 | (65-74)% increased Spell Damage | 400 |
-| T5 | Professor's | 33 | (55-64)% increased Spell Damage | 600 |
-| T6 | Scholar's | 16 | (45-54)% increased Spell Damage | 1000 |
-| T7 | Adept's | 8 | (35-44)% increased Spell Damage | 1000 |
-| T8 | Apprentice's | 1 | (25-34)% increased Spell Damage | 未知 |
-
-#### WeaponSpellDamageAndMana:#% increased Spell Damage(交易网站 explicit.stat_2974417149, explicit.stat_1050105434;繁中 增加#%法術傷害)
+#### WandMoreSpellDamageManaHybrid:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Lich's | 80 | (45-49)% increased Spell Damage<br>+(42-45) to maximum Mana | 100 |
-| T2 | Archmage's | 60 | (40-44)% increased Spell Damage<br>+(38-41) to maximum Mana | 200 |
-| T3 | Mage's | 46 | (35-39)% increased Spell Damage<br>+(34-37) to maximum Mana | 400 |
-| T4 | Warlock's | 38 | (30-34)% increased Spell Damage<br>+(29-33) to maximum Mana | 600 |
-| T5 | Wizard's | 23 | (25-29)% increased Spell Damage<br>+(25-28) to maximum Mana | 1000 |
-| T6 | Conjuror's | 11 | (20-24)% increased Spell Damage<br>+(21-24) to maximum Mana | 1000 |
-| T7 | Caster's | 2 | (15-19)% increased Spell Damage<br>+(17-20) to maximum Mana | 1000 |
+| T1 | Lich's | 80 | (25-28)% more Spell Damage<br>+(42-45) to maximum Mana | 100 |
+| T2 | Archmage's | 60 | (22-24)% more Spell Damage<br>+(38-41) to maximum Mana | 200 |
+| T3 | Mage's | 46 | (19-21)% more Spell Damage<br>+(34-37) to maximum Mana | 400 |
+| T4 | Warlock's | 38 | (16-18)% more Spell Damage<br>+(29-33) to maximum Mana | 600 |
+| T5 | Wizard's | 23 | (13-15)% more Spell Damage<br>+(25-28) to maximum Mana | 1000 |
+| T6 | Conjuror's | 11 | (11-12)% more Spell Damage<br>+(21-24) to maximum Mana | 1000 |
+| T7 | Caster's | 2 | (9-10)% more Spell Damage<br>+(17-20) to maximum Mana | 1000 |
 
 ### 后缀
 
-#### GlobalIncreasePhysicalSpellSkillGemLevelWeapon:# to Level of all Physical Spell Skills(交易网站 explicit.stat_1600707273;繁中 全部物理法術技能等級#)
+#### AdditionalPowerChargeChance:#% chance when you gain a Power Charge to gain an additional Power Charge(交易网站 explicit.stat_3537994888;繁中 當你獲得一顆暴擊球時，有#%機率獲得一顆額外的暴擊球)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Grief | 81 | +5 to Level of all Physical Spell Skills | 未知 |
-| T2 | of Desolation | 55 | +4 to Level of all Physical Spell Skills | 未知 |
-| T3 | of Torment | 36 | +3 to Level of all Physical Spell Skills | 未知 |
-| T4 | of Suffering | 18 | +2 to Level of all Physical Spell Skills | 未知 |
-| T5 | of Agony | 2 | +1 to Level of all Physical Spell Skills | 未知 |
+| T1 | of Power | 50 | (30-50)% chance when you gain a Power Charge to gain an additional Power Charge | 未知 |
 
-#### GlobalIncreaseSpellSkillGemLevelWeapon:# to Level of all Spell Skills(交易网站 explicit.stat_124131830;繁中 全部法術技能等級#)
+#### CurseEffectiveness:#% increased Curse Magnitudes(交易网站 explicit.stat_2353576063;繁中 增加#%詛咒幅度)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of the Wizard | 78 | +4 to Level of all Spell Skills | 未知 |
-| T2 | of the Sorcerer | 55 | +3 to Level of all Spell Skills | 未知 |
-| T3 | of the Enchanter | 25 | +2 to Level of all Spell Skills | 未知 |
-| T4 | of the Mage | 5 | +1 to Level of all Spell Skills | 未知 |
+| T1 | of Torment | 75 | (19-25)% increased Curse Magnitudes | 未知 |
+| T2 | of Affliction | 45 | (13-18)% increased Curse Magnitudes | 未知 |
 
 #### IncreasedCastSpeed:#% increased Cast Speed(交易网站 explicit.stat_2891184298;繁中 增加#%施法速度)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Finesse | 80 | (33-35)% increased Cast Speed | 250 |
-| T2 | of Prestidigitation | 70 | (29-32)% increased Cast Speed | 500 |
-| T3 | of Legerdemain | 60 | (25-28)% increased Cast Speed | 未知 |
-| T4 | of Sortilege | 45 | (21-24)% increased Cast Speed | 1000 |
-| T5 | of Expertise | 30 | (17-20)% increased Cast Speed | 1000 |
-| T6 | of Nimbleness | 15 | (13-16)% increased Cast Speed | 1000 |
+| T1 | of Finesse | 80 | (28-30)% increased Cast Speed | 250 |
+| T2 | of Prestidigitation | 70 | (25-27)% increased Cast Speed | 500 |
+| T3 | of Legerdemain | 60 | (22-24)% increased Cast Speed | 未知 |
+| T4 | of Sortilege | 45 | (19-21)% increased Cast Speed | 1000 |
+| T5 | of Expertise | 30 | (16-18)% increased Cast Speed | 1000 |
+| T6 | of Nimbleness | 15 | (13-15)% increased Cast Speed | 1000 |
 | T7 | of Talent | 1 | (9-12)% increased Cast Speed | 未知 |
 
 #### Intelligence:# to Intelligence(交易网站 explicit.stat_328541901;繁中 #點智慧)
@@ -551,6 +527,13 @@
 | T5 | of Joy | 18 | (20-29)% increased Mana Regeneration Rate | 1000 |
 | T6 | of Excitement | 1 | (10-19)% increased Mana Regeneration Rate | 未知 |
 
+#### SpellChanceToFireTwoAdditionalProjectiles:#% chance for Spell Skills to fire 2 additional Projectiles(交易网站 explicit.stat_2910761524;繁中 法術技能有#%機率發射額外2個投射物)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Abundance | 78 | (16-20)% chance for Spell Skills to fire 2 additional Projectiles | 未知 |
+| T2 | of Splintering | 45 | (10-15)% chance for Spell Skills to fire 2 additional Projectiles | 未知 |
+
 #### SpellCriticalStrikeChance:#% increased Critical Hit Chance for Spells(交易网站 explicit.stat_737908626;繁中 增加#%法術暴擊率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
@@ -578,19 +561,6 @@
 适用底子:Frigid Wand
 
 ### 前缀
-
-#### ColdDamageWeaponPrefix:#% increased Cold Damage(交易网站 explicit.stat_3291658075;繁中 增加#%冰冷傷害)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | Cryomancer's | 81 | (105-119)% increased Cold Damage | 50 |
-| T2 | Crystalline | 70 | (90-104)% increased Cold Damage | 100 |
-| T3 | Arctic | 60 | (75-89)% increased Cold Damage | 200 |
-| T4 | Hailing | 46 | (65-74)% increased Cold Damage | 300 |
-| T5 | Snowy | 33 | (55-64)% increased Cold Damage | 400 |
-| T6 | Alpine | 16 | (45-54)% increased Cold Damage | 500 |
-| T7 | Biting | 8 | (35-44)% increased Cold Damage | 500 |
-| T8 | Bitter | 2 | (25-34)% increased Cold Damage | 500 |
 
 #### DamageGainedAsCold:Gain #% of Damage as Extra Cold Damage(交易网站 explicit.stat_2505884597;繁中 獲得等同於傷害#%的額外冰冷傷害)
 
@@ -625,6 +595,23 @@
 | T5 | Lethal | 16 | Gain (16-18)% of Damage as Extra Lightning Damage | 未知 |
 | T6 | Deadly | 5 | Gain (13-15)% of Damage as Extra Lightning Damage | 500 |
 
+#### GlobalIncreaseColdSpellSkillGemLevelWeapon:# to Level of all Cold Spell Skills(交易网站 explicit.stat_2254480358;繁中 #全部冰冷法術技能等級)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Glacial | 75 | +4 to Level of all Cold Spell Skills | 100 |
+| T2 | Frostbitten | 48 | +3 to Level of all Cold Spell Skills | 未知 |
+| T3 | Snowing | 24 | +2 to Level of all Cold Spell Skills | 未知 |
+| T4 | Icy | 2 | +1 to Level of all Cold Spell Skills | 未知 |
+
+#### GlobalIncreaseSpellSkillGemLevelWeapon:# to Level of all Spell Skills(交易网站 explicit.stat_124131830;繁中 #全部法術技能等級)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Sorceror's | 60 | +3 to Level of all Spell Skills | 未知 |
+| T2 | Enchanter's | 35 | +2 to Level of all Spell Skills | 未知 |
+| T3 | Mage's | 5 | +1 to Level of all Spell Skills | 未知 |
+
 #### IncreasedMana:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
@@ -641,32 +628,46 @@
 | T10 | Cobalt | 6 | +(15-24) to maximum Mana | 1000 |
 | T11 | Beryl | 1 | +(10-14) to maximum Mana | 1000 |
 
-#### WeaponSpellDamage:#% increased Spell Damage(交易网站 explicit.stat_2974417149;繁中 增加#%法術傷害)
+#### WandMoreSpellDamage:(52-57)% more Spell Damage(交易网站 无;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Runic | 80 | (105-119)% increased Spell Damage | 50 |
-| T2 | Glyphic | 70 | (90-104)% increased Spell Damage | 100 |
-| T3 | Incanter's | 60 | (75-89)% increased Spell Damage | 200 |
-| T4 | Occultist's | 46 | (65-74)% increased Spell Damage | 400 |
-| T5 | Professor's | 33 | (55-64)% increased Spell Damage | 600 |
-| T6 | Scholar's | 16 | (45-54)% increased Spell Damage | 1000 |
-| T7 | Adept's | 8 | (35-44)% increased Spell Damage | 1000 |
-| T8 | Apprentice's | 1 | (25-34)% increased Spell Damage | 未知 |
+| T1 | Runic | 80 | (52-57)% more Spell Damage | 50 |
+| T2 | Glyphic | 70 | (47-51)% more Spell Damage | 100 |
+| T3 | Incanter's | 60 | (42-46)% more Spell Damage | 200 |
+| T4 | Occultist's | 46 | (37-41)% more Spell Damage | 400 |
+| T5 | Professor's | 33 | (32-36)% more Spell Damage | 600 |
+| T6 | Scholar's | 16 | (27-31)% more Spell Damage | 1000 |
+| T7 | Adept's | 8 | (24-26)% more Spell Damage | 1000 |
+| T8 | Apprentice's | 1 | (20-23)% more Spell Damage | 未知 |
 
-#### WeaponSpellDamageAndMana:#% increased Spell Damage(交易网站 explicit.stat_2974417149, explicit.stat_1050105434;繁中 增加#%法術傷害)
+#### WandMoreSpellDamageManaHybrid:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Lich's | 80 | (45-49)% increased Spell Damage<br>+(42-45) to maximum Mana | 100 |
-| T2 | Archmage's | 60 | (40-44)% increased Spell Damage<br>+(38-41) to maximum Mana | 200 |
-| T3 | Mage's | 46 | (35-39)% increased Spell Damage<br>+(34-37) to maximum Mana | 400 |
-| T4 | Warlock's | 38 | (30-34)% increased Spell Damage<br>+(29-33) to maximum Mana | 600 |
-| T5 | Wizard's | 23 | (25-29)% increased Spell Damage<br>+(25-28) to maximum Mana | 1000 |
-| T6 | Conjuror's | 11 | (20-24)% increased Spell Damage<br>+(21-24) to maximum Mana | 1000 |
-| T7 | Caster's | 2 | (15-19)% increased Spell Damage<br>+(17-20) to maximum Mana | 1000 |
+| T1 | Lich's | 80 | (25-28)% more Spell Damage<br>+(42-45) to maximum Mana | 100 |
+| T2 | Archmage's | 60 | (22-24)% more Spell Damage<br>+(38-41) to maximum Mana | 200 |
+| T3 | Mage's | 46 | (19-21)% more Spell Damage<br>+(34-37) to maximum Mana | 400 |
+| T4 | Warlock's | 38 | (16-18)% more Spell Damage<br>+(29-33) to maximum Mana | 600 |
+| T5 | Wizard's | 23 | (13-15)% more Spell Damage<br>+(25-28) to maximum Mana | 1000 |
+| T6 | Conjuror's | 11 | (11-12)% more Spell Damage<br>+(21-24) to maximum Mana | 1000 |
+| T7 | Caster's | 2 | (9-10)% more Spell Damage<br>+(17-20) to maximum Mana | 1000 |
 
 ### 后缀
+
+#### CurseEffectiveness:#% increased Curse Magnitudes(交易网站 explicit.stat_2353576063;繁中 增加#%詛咒幅度)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Torment | 75 | (19-25)% increased Curse Magnitudes | 未知 |
+| T2 | of Affliction | 45 | (13-18)% increased Curse Magnitudes | 未知 |
+
+#### ElementalExposureEffect:#% increased Exposure Effect(交易网站 explicit.stat_2074866941;繁中 增加#%曝曬效果)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of the Storms | 70 | (41-55)% increased Exposure Effect | 未知 |
+| T2 | of Decline | 40 | (25-40)% increased Exposure Effect | 未知 |
 
 #### FreezeDamageIncrease:#% increased Freeze Buildup(交易网站 explicit.stat_473429811;繁中 增加#%冰凍累積)
 
@@ -678,35 +679,16 @@
 | T4 | of Bleakness | 30 | (41-50)% increased Freeze Buildup | 1000 |
 | T5 | of Freezing | 15 | (31-40)% increased Freeze Buildup | 1000 |
 
-#### GlobalIncreaseColdSpellSkillGemLevelWeapon:# to Level of all Cold Spell Skills(交易网站 explicit.stat_2254480358;繁中 全部冰冷法術技能等級#)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of Frostbite | 81 | +5 to Level of all Cold Spell Skills | 未知 |
-| T2 | of Rime | 55 | +4 to Level of all Cold Spell Skills | 未知 |
-| T3 | of Ice | 36 | +3 to Level of all Cold Spell Skills | 未知 |
-| T4 | of Sleet | 18 | +2 to Level of all Cold Spell Skills | 未知 |
-| T5 | of Snow | 2 | +1 to Level of all Cold Spell Skills | 未知 |
-
-#### GlobalIncreaseSpellSkillGemLevelWeapon:# to Level of all Spell Skills(交易网站 explicit.stat_124131830;繁中 全部法術技能等級#)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of the Wizard | 78 | +4 to Level of all Spell Skills | 未知 |
-| T2 | of the Sorcerer | 55 | +3 to Level of all Spell Skills | 未知 |
-| T3 | of the Enchanter | 25 | +2 to Level of all Spell Skills | 未知 |
-| T4 | of the Mage | 5 | +1 to Level of all Spell Skills | 未知 |
-
 #### IncreasedCastSpeed:#% increased Cast Speed(交易网站 explicit.stat_2891184298;繁中 增加#%施法速度)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Finesse | 80 | (33-35)% increased Cast Speed | 250 |
-| T2 | of Prestidigitation | 70 | (29-32)% increased Cast Speed | 500 |
-| T3 | of Legerdemain | 60 | (25-28)% increased Cast Speed | 未知 |
-| T4 | of Sortilege | 45 | (21-24)% increased Cast Speed | 1000 |
-| T5 | of Expertise | 30 | (17-20)% increased Cast Speed | 1000 |
-| T6 | of Nimbleness | 15 | (13-16)% increased Cast Speed | 1000 |
+| T1 | of Finesse | 80 | (28-30)% increased Cast Speed | 250 |
+| T2 | of Prestidigitation | 70 | (25-27)% increased Cast Speed | 500 |
+| T3 | of Legerdemain | 60 | (22-24)% increased Cast Speed | 未知 |
+| T4 | of Sortilege | 45 | (19-21)% increased Cast Speed | 1000 |
+| T5 | of Expertise | 30 | (16-18)% increased Cast Speed | 1000 |
+| T6 | of Nimbleness | 15 | (13-15)% increased Cast Speed | 1000 |
 | T7 | of Talent | 1 | (9-12)% increased Cast Speed | 未知 |
 
 #### Intelligence:# to Intelligence(交易网站 explicit.stat_328541901;繁中 #點智慧)
@@ -776,6 +758,20 @@
 | T4 | of Elation | 29 | (30-39)% increased Mana Regeneration Rate | 1000 |
 | T5 | of Joy | 18 | (20-29)% increased Mana Regeneration Rate | 1000 |
 | T6 | of Excitement | 1 | (10-19)% increased Mana Regeneration Rate | 未知 |
+
+#### MaximumElementalInfusion:# to maximum number of Elemental Infusions(交易网站 explicit.stat_4097212302;繁中 #最大元素灌注數量)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Hording | 79 | +2 to maximum number of Elemental Infusions | 未知 |
+| T2 | of Collection | 65 | +1 to maximum number of Elemental Infusions | 未知 |
+
+#### SpellChanceToFireTwoAdditionalProjectiles:#% chance for Spell Skills to fire 2 additional Projectiles(交易网站 explicit.stat_2910761524;繁中 法術技能有#%機率發射額外2個投射物)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Abundance | 78 | (16-20)% chance for Spell Skills to fire 2 additional Projectiles | 未知 |
+| T2 | of Splintering | 45 | (10-15)% chance for Spell Skills to fire 2 additional Projectiles | 未知 |
 
 #### SpellCriticalStrikeChance:#% increased Critical Hit Chance for Spells(交易网站 explicit.stat_737908626;繁中 增加#%法術暴擊率)
 
@@ -838,6 +834,23 @@
 | T5 | Lethal | 16 | Gain (16-18)% of Damage as Extra Lightning Damage | 未知 |
 | T6 | Deadly | 5 | Gain (13-15)% of Damage as Extra Lightning Damage | 500 |
 
+#### GlobalIncreaseLightningSpellSkillGemLevelWeapon:# to Level of all Lightning Spell Skills(交易网站 explicit.stat_1545858329;繁中 #全部閃電法術技能等級)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Storming | 75 | +4 to Level of all Lightning Spell Skills | 100 |
+| T2 | Electric | 48 | +3 to Level of all Lightning Spell Skills | 未知 |
+| T3 | Static | 24 | +2 to Level of all Lightning Spell Skills | 未知 |
+| T4 | Sparking | 2 | +1 to Level of all Lightning Spell Skills | 未知 |
+
+#### GlobalIncreaseSpellSkillGemLevelWeapon:# to Level of all Spell Skills(交易网站 explicit.stat_124131830;繁中 #全部法術技能等級)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Sorceror's | 60 | +3 to Level of all Spell Skills | 未知 |
+| T2 | Enchanter's | 35 | +2 to Level of all Spell Skills | 未知 |
+| T3 | Mage's | 5 | +1 to Level of all Spell Skills | 未知 |
+
 #### IncreasedMana:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
@@ -854,75 +867,57 @@
 | T10 | Cobalt | 6 | +(15-24) to maximum Mana | 1000 |
 | T11 | Beryl | 1 | +(10-14) to maximum Mana | 1000 |
 
-#### LightningDamageWeaponPrefix:#% increased Lightning Damage(交易网站 explicit.stat_2231156303;繁中 增加#%閃電傷害)
+#### WandMoreSpellDamage:(52-57)% more Spell Damage(交易网站 无;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Electromancer's | 81 | (105-119)% increased Lightning Damage | 50 |
-| T2 | Ionising | 70 | (90-104)% increased Lightning Damage | 100 |
-| T3 | Smiting | 60 | (75-89)% increased Lightning Damage | 200 |
-| T4 | Striking | 46 | (65-74)% increased Lightning Damage | 300 |
-| T5 | Coursing | 33 | (55-64)% increased Lightning Damage | 400 |
-| T6 | Bolting | 16 | (45-54)% increased Lightning Damage | 500 |
-| T7 | Hissing | 8 | (35-44)% increased Lightning Damage | 500 |
-| T8 | Charged | 2 | (25-34)% increased Lightning Damage | 500 |
+| T1 | Runic | 80 | (52-57)% more Spell Damage | 50 |
+| T2 | Glyphic | 70 | (47-51)% more Spell Damage | 100 |
+| T3 | Incanter's | 60 | (42-46)% more Spell Damage | 200 |
+| T4 | Occultist's | 46 | (37-41)% more Spell Damage | 400 |
+| T5 | Professor's | 33 | (32-36)% more Spell Damage | 600 |
+| T6 | Scholar's | 16 | (27-31)% more Spell Damage | 1000 |
+| T7 | Adept's | 8 | (24-26)% more Spell Damage | 1000 |
+| T8 | Apprentice's | 1 | (20-23)% more Spell Damage | 未知 |
 
-#### WeaponSpellDamage:#% increased Spell Damage(交易网站 explicit.stat_2974417149;繁中 增加#%法術傷害)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | Runic | 80 | (105-119)% increased Spell Damage | 50 |
-| T2 | Glyphic | 70 | (90-104)% increased Spell Damage | 100 |
-| T3 | Incanter's | 60 | (75-89)% increased Spell Damage | 200 |
-| T4 | Occultist's | 46 | (65-74)% increased Spell Damage | 400 |
-| T5 | Professor's | 33 | (55-64)% increased Spell Damage | 600 |
-| T6 | Scholar's | 16 | (45-54)% increased Spell Damage | 1000 |
-| T7 | Adept's | 8 | (35-44)% increased Spell Damage | 1000 |
-| T8 | Apprentice's | 1 | (25-34)% increased Spell Damage | 未知 |
-
-#### WeaponSpellDamageAndMana:#% increased Spell Damage(交易网站 explicit.stat_2974417149, explicit.stat_1050105434;繁中 增加#%法術傷害)
+#### WandMoreSpellDamageManaHybrid:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Lich's | 80 | (45-49)% increased Spell Damage<br>+(42-45) to maximum Mana | 100 |
-| T2 | Archmage's | 60 | (40-44)% increased Spell Damage<br>+(38-41) to maximum Mana | 200 |
-| T3 | Mage's | 46 | (35-39)% increased Spell Damage<br>+(34-37) to maximum Mana | 400 |
-| T4 | Warlock's | 38 | (30-34)% increased Spell Damage<br>+(29-33) to maximum Mana | 600 |
-| T5 | Wizard's | 23 | (25-29)% increased Spell Damage<br>+(25-28) to maximum Mana | 1000 |
-| T6 | Conjuror's | 11 | (20-24)% increased Spell Damage<br>+(21-24) to maximum Mana | 1000 |
-| T7 | Caster's | 2 | (15-19)% increased Spell Damage<br>+(17-20) to maximum Mana | 1000 |
+| T1 | Lich's | 80 | (25-28)% more Spell Damage<br>+(42-45) to maximum Mana | 100 |
+| T2 | Archmage's | 60 | (22-24)% more Spell Damage<br>+(38-41) to maximum Mana | 200 |
+| T3 | Mage's | 46 | (19-21)% more Spell Damage<br>+(34-37) to maximum Mana | 400 |
+| T4 | Warlock's | 38 | (16-18)% more Spell Damage<br>+(29-33) to maximum Mana | 600 |
+| T5 | Wizard's | 23 | (13-15)% more Spell Damage<br>+(25-28) to maximum Mana | 1000 |
+| T6 | Conjuror's | 11 | (11-12)% more Spell Damage<br>+(21-24) to maximum Mana | 1000 |
+| T7 | Caster's | 2 | (9-10)% more Spell Damage<br>+(17-20) to maximum Mana | 1000 |
 
 ### 后缀
 
-#### GlobalIncreaseLightningSpellSkillGemLevelWeapon:# to Level of all Lightning Spell Skills(交易网站 explicit.stat_1545858329;繁中 全部閃電法術技能等級#)
+#### CurseEffectiveness:#% increased Curse Magnitudes(交易网站 explicit.stat_2353576063;繁中 增加#%詛咒幅度)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Thunder | 81 | +5 to Level of all Lightning Spell Skills | 未知 |
-| T2 | of Voltage | 55 | +4 to Level of all Lightning Spell Skills | 未知 |
-| T3 | of Electricity | 36 | +3 to Level of all Lightning Spell Skills | 未知 |
-| T4 | of Static | 18 | +2 to Level of all Lightning Spell Skills | 未知 |
-| T5 | of Sparks | 2 | +1 to Level of all Lightning Spell Skills | 未知 |
+| T1 | of Torment | 75 | (19-25)% increased Curse Magnitudes | 未知 |
+| T2 | of Affliction | 45 | (13-18)% increased Curse Magnitudes | 未知 |
 
-#### GlobalIncreaseSpellSkillGemLevelWeapon:# to Level of all Spell Skills(交易网站 explicit.stat_124131830;繁中 全部法術技能等級#)
+#### ElementalExposureEffect:#% increased Exposure Effect(交易网站 explicit.stat_2074866941;繁中 增加#%曝曬效果)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of the Wizard | 78 | +4 to Level of all Spell Skills | 未知 |
-| T2 | of the Sorcerer | 55 | +3 to Level of all Spell Skills | 未知 |
-| T3 | of the Enchanter | 25 | +2 to Level of all Spell Skills | 未知 |
-| T4 | of the Mage | 5 | +1 to Level of all Spell Skills | 未知 |
+| T1 | of the Storms | 70 | (41-55)% increased Exposure Effect | 未知 |
+| T2 | of Decline | 40 | (25-40)% increased Exposure Effect | 未知 |
 
 #### IncreasedCastSpeed:#% increased Cast Speed(交易网站 explicit.stat_2891184298;繁中 增加#%施法速度)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Finesse | 80 | (33-35)% increased Cast Speed | 250 |
-| T2 | of Prestidigitation | 70 | (29-32)% increased Cast Speed | 500 |
-| T3 | of Legerdemain | 60 | (25-28)% increased Cast Speed | 未知 |
-| T4 | of Sortilege | 45 | (21-24)% increased Cast Speed | 1000 |
-| T5 | of Expertise | 30 | (17-20)% increased Cast Speed | 1000 |
-| T6 | of Nimbleness | 15 | (13-16)% increased Cast Speed | 1000 |
+| T1 | of Finesse | 80 | (28-30)% increased Cast Speed | 250 |
+| T2 | of Prestidigitation | 70 | (25-27)% increased Cast Speed | 500 |
+| T3 | of Legerdemain | 60 | (22-24)% increased Cast Speed | 未知 |
+| T4 | of Sortilege | 45 | (19-21)% increased Cast Speed | 1000 |
+| T5 | of Expertise | 30 | (16-18)% increased Cast Speed | 1000 |
+| T6 | of Nimbleness | 15 | (13-15)% increased Cast Speed | 1000 |
 | T7 | of Talent | 1 | (9-12)% increased Cast Speed | 未知 |
 
 #### Intelligence:# to Intelligence(交易网站 explicit.stat_328541901;繁中 #點智慧)
@@ -993,6 +988,13 @@
 | T5 | of Joy | 18 | (20-29)% increased Mana Regeneration Rate | 1000 |
 | T6 | of Excitement | 1 | (10-19)% increased Mana Regeneration Rate | 未知 |
 
+#### MaximumElementalInfusion:# to maximum number of Elemental Infusions(交易网站 explicit.stat_4097212302;繁中 #最大元素灌注數量)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Hording | 79 | +2 to maximum number of Elemental Infusions | 未知 |
+| T2 | of Collection | 65 | +1 to maximum number of Elemental Infusions | 未知 |
+
 #### ShockChanceIncrease:#% increased chance to Shock(交易网站 explicit.stat_293638271;繁中 增加#%感電機率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
@@ -1002,6 +1004,13 @@
 | T3 | of Electrocution | 45 | (71-80)% increased chance to Shock | 1000 |
 | T4 | of Zapping | 30 | (61-70)% increased chance to Shock | 1000 |
 | T5 | of Shocking | 15 | (51-60)% increased chance to Shock | 1000 |
+
+#### SpellChanceToFireTwoAdditionalProjectiles:#% chance for Spell Skills to fire 2 additional Projectiles(交易网站 explicit.stat_2910761524;繁中 法術技能有#%機率發射額外2個投射物)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Abundance | 78 | (16-20)% chance for Spell Skills to fire 2 additional Projectiles | 未知 |
+| T2 | of Splintering | 45 | (10-15)% chance for Spell Skills to fire 2 additional Projectiles | 未知 |
 
 #### SpellCriticalStrikeChance:#% increased Critical Hit Chance for Spells(交易网站 explicit.stat_737908626;繁中 增加#%法術暴擊率)
 
@@ -1027,7 +1036,7 @@
 
 ## 词缀池 Wand#5
 
-适用底子:Volatile Wand
+适用底子:Searing Wand、Volatile Wand
 
 ### 前缀
 
@@ -1064,18 +1073,22 @@
 | T5 | Lethal | 16 | Gain (16-18)% of Damage as Extra Lightning Damage | 未知 |
 | T6 | Deadly | 5 | Gain (13-15)% of Damage as Extra Lightning Damage | 500 |
 
-#### FireDamageWeaponPrefix:#% increased Fire Damage(交易网站 explicit.stat_3962278098;繁中 增加#%火焰傷害)
+#### GlobalIncreaseFireSpellSkillGemLevelWeapon:# to Level of all Fire Spell Skills(交易网站 explicit.stat_591105508;繁中 #全部火焰法術技能等級)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Pyromancer's | 81 | (105-119)% increased Fire Damage | 50 |
-| T2 | Volcanic | 70 | (90-104)% increased Fire Damage | 100 |
-| T3 | Magmatic | 60 | (75-89)% increased Fire Damage | 200 |
-| T4 | Smoldering | 46 | (65-74)% increased Fire Damage | 300 |
-| T5 | Cauterising | 33 | (55-64)% increased Fire Damage | 400 |
-| T6 | Blistering | 16 | (45-54)% increased Fire Damage | 500 |
-| T7 | Sizzling | 8 | (35-44)% increased Fire Damage | 500 |
-| T8 | Searing | 2 | (25-34)% increased Fire Damage | 500 |
+| T1 | Immolating | 75 | +4 to Level of all Fire Spell Skills | 100 |
+| T2 | Blazing | 48 | +3 to Level of all Fire Spell Skills | 未知 |
+| T3 | Searing | 24 | +2 to Level of all Fire Spell Skills | 未知 |
+| T4 | Scorching | 2 | +1 to Level of all Fire Spell Skills | 未知 |
+
+#### GlobalIncreaseSpellSkillGemLevelWeapon:# to Level of all Spell Skills(交易网站 explicit.stat_124131830;繁中 #全部法術技能等級)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Sorceror's | 60 | +3 to Level of all Spell Skills | 未知 |
+| T2 | Enchanter's | 35 | +2 to Level of all Spell Skills | 未知 |
+| T3 | Mage's | 5 | +1 to Level of all Spell Skills | 未知 |
 
 #### IncreasedMana:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
 
@@ -1093,51 +1106,46 @@
 | T10 | Cobalt | 6 | +(15-24) to maximum Mana | 1000 |
 | T11 | Beryl | 1 | +(10-14) to maximum Mana | 1000 |
 
-#### WeaponSpellDamage:#% increased Spell Damage(交易网站 explicit.stat_2974417149;繁中 增加#%法術傷害)
+#### WandMoreSpellDamage:(52-57)% more Spell Damage(交易网站 无;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Runic | 80 | (105-119)% increased Spell Damage | 50 |
-| T2 | Glyphic | 70 | (90-104)% increased Spell Damage | 100 |
-| T3 | Incanter's | 60 | (75-89)% increased Spell Damage | 200 |
-| T4 | Occultist's | 46 | (65-74)% increased Spell Damage | 400 |
-| T5 | Professor's | 33 | (55-64)% increased Spell Damage | 600 |
-| T6 | Scholar's | 16 | (45-54)% increased Spell Damage | 1000 |
-| T7 | Adept's | 8 | (35-44)% increased Spell Damage | 1000 |
-| T8 | Apprentice's | 1 | (25-34)% increased Spell Damage | 未知 |
+| T1 | Runic | 80 | (52-57)% more Spell Damage | 50 |
+| T2 | Glyphic | 70 | (47-51)% more Spell Damage | 100 |
+| T3 | Incanter's | 60 | (42-46)% more Spell Damage | 200 |
+| T4 | Occultist's | 46 | (37-41)% more Spell Damage | 400 |
+| T5 | Professor's | 33 | (32-36)% more Spell Damage | 600 |
+| T6 | Scholar's | 16 | (27-31)% more Spell Damage | 1000 |
+| T7 | Adept's | 8 | (24-26)% more Spell Damage | 1000 |
+| T8 | Apprentice's | 1 | (20-23)% more Spell Damage | 未知 |
 
-#### WeaponSpellDamageAndMana:#% increased Spell Damage(交易网站 explicit.stat_2974417149, explicit.stat_1050105434;繁中 增加#%法術傷害)
+#### WandMoreSpellDamageManaHybrid:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Lich's | 80 | (45-49)% increased Spell Damage<br>+(42-45) to maximum Mana | 100 |
-| T2 | Archmage's | 60 | (40-44)% increased Spell Damage<br>+(38-41) to maximum Mana | 200 |
-| T3 | Mage's | 46 | (35-39)% increased Spell Damage<br>+(34-37) to maximum Mana | 400 |
-| T4 | Warlock's | 38 | (30-34)% increased Spell Damage<br>+(29-33) to maximum Mana | 600 |
-| T5 | Wizard's | 23 | (25-29)% increased Spell Damage<br>+(25-28) to maximum Mana | 1000 |
-| T6 | Conjuror's | 11 | (20-24)% increased Spell Damage<br>+(21-24) to maximum Mana | 1000 |
-| T7 | Caster's | 2 | (15-19)% increased Spell Damage<br>+(17-20) to maximum Mana | 1000 |
+| T1 | Lich's | 80 | (25-28)% more Spell Damage<br>+(42-45) to maximum Mana | 100 |
+| T2 | Archmage's | 60 | (22-24)% more Spell Damage<br>+(38-41) to maximum Mana | 200 |
+| T3 | Mage's | 46 | (19-21)% more Spell Damage<br>+(34-37) to maximum Mana | 400 |
+| T4 | Warlock's | 38 | (16-18)% more Spell Damage<br>+(29-33) to maximum Mana | 600 |
+| T5 | Wizard's | 23 | (13-15)% more Spell Damage<br>+(25-28) to maximum Mana | 1000 |
+| T6 | Conjuror's | 11 | (11-12)% more Spell Damage<br>+(21-24) to maximum Mana | 1000 |
+| T7 | Caster's | 2 | (9-10)% more Spell Damage<br>+(17-20) to maximum Mana | 1000 |
 
 ### 后缀
 
-#### GlobalIncreaseFireSpellSkillGemLevelWeapon:# to Level of all Fire Spell Skills(交易网站 explicit.stat_591105508;繁中 全部火焰法術技能等級#)
+#### CurseEffectiveness:#% increased Curse Magnitudes(交易网站 explicit.stat_2353576063;繁中 增加#%詛咒幅度)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Inferno | 81 | +5 to Level of all Fire Spell Skills | 未知 |
-| T2 | of Immolation | 55 | +4 to Level of all Fire Spell Skills | 未知 |
-| T3 | of Flames | 36 | +3 to Level of all Fire Spell Skills | 未知 |
-| T4 | of Cinders | 18 | +2 to Level of all Fire Spell Skills | 未知 |
-| T5 | of Coals | 2 | +1 to Level of all Fire Spell Skills | 未知 |
+| T1 | of Torment | 75 | (19-25)% increased Curse Magnitudes | 未知 |
+| T2 | of Affliction | 45 | (13-18)% increased Curse Magnitudes | 未知 |
 
-#### GlobalIncreaseSpellSkillGemLevelWeapon:# to Level of all Spell Skills(交易网站 explicit.stat_124131830;繁中 全部法術技能等級#)
+#### ElementalExposureEffect:#% increased Exposure Effect(交易网站 explicit.stat_2074866941;繁中 增加#%曝曬效果)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of the Wizard | 78 | +4 to Level of all Spell Skills | 未知 |
-| T2 | of the Sorcerer | 55 | +3 to Level of all Spell Skills | 未知 |
-| T3 | of the Enchanter | 25 | +2 to Level of all Spell Skills | 未知 |
-| T4 | of the Mage | 5 | +1 to Level of all Spell Skills | 未知 |
+| T1 | of the Storms | 70 | (41-55)% increased Exposure Effect | 未知 |
+| T2 | of Decline | 40 | (25-40)% increased Exposure Effect | 未知 |
 
 #### IgniteChanceIncrease:#% increased Flammability Magnitude(交易网站 explicit.stat_2968503605;繁中 增加#%易燃幅度)
 
@@ -1153,12 +1161,12 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Finesse | 80 | (33-35)% increased Cast Speed | 250 |
-| T2 | of Prestidigitation | 70 | (29-32)% increased Cast Speed | 500 |
-| T3 | of Legerdemain | 60 | (25-28)% increased Cast Speed | 未知 |
-| T4 | of Sortilege | 45 | (21-24)% increased Cast Speed | 1000 |
-| T5 | of Expertise | 30 | (17-20)% increased Cast Speed | 1000 |
-| T6 | of Nimbleness | 15 | (13-16)% increased Cast Speed | 1000 |
+| T1 | of Finesse | 80 | (28-30)% increased Cast Speed | 250 |
+| T2 | of Prestidigitation | 70 | (25-27)% increased Cast Speed | 500 |
+| T3 | of Legerdemain | 60 | (22-24)% increased Cast Speed | 未知 |
+| T4 | of Sortilege | 45 | (19-21)% increased Cast Speed | 1000 |
+| T5 | of Expertise | 30 | (16-18)% increased Cast Speed | 1000 |
+| T6 | of Nimbleness | 15 | (13-15)% increased Cast Speed | 1000 |
 | T7 | of Talent | 1 | (9-12)% increased Cast Speed | 未知 |
 
 #### Intelligence:# to Intelligence(交易网站 explicit.stat_328541901;繁中 #點智慧)
@@ -1228,6 +1236,20 @@
 | T4 | of Elation | 29 | (30-39)% increased Mana Regeneration Rate | 1000 |
 | T5 | of Joy | 18 | (20-29)% increased Mana Regeneration Rate | 1000 |
 | T6 | of Excitement | 1 | (10-19)% increased Mana Regeneration Rate | 未知 |
+
+#### MaximumElementalInfusion:# to maximum number of Elemental Infusions(交易网站 explicit.stat_4097212302;繁中 #最大元素灌注數量)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Hording | 79 | +2 to maximum number of Elemental Infusions | 未知 |
+| T2 | of Collection | 65 | +1 to maximum number of Elemental Infusions | 未知 |
+
+#### SpellChanceToFireTwoAdditionalProjectiles:#% chance for Spell Skills to fire 2 additional Projectiles(交易网站 explicit.stat_2910761524;繁中 法術技能有#%機率發射額外2個投射物)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Abundance | 78 | (16-20)% chance for Spell Skills to fire 2 additional Projectiles | 未知 |
+| T2 | of Splintering | 45 | (10-15)% chance for Spell Skills to fire 2 additional Projectiles | 未知 |
 
 #### SpellCriticalStrikeChance:#% increased Critical Hit Chance for Spells(交易网站 explicit.stat_737908626;繁中 增加#%法術暴擊率)
 
@@ -1257,19 +1279,6 @@
 
 ### 前缀
 
-#### ChaosDamageWeaponPrefix:#% increased Chaos Damage(交易网站 explicit.stat_736967255;繁中 增加#%混沌傷害)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | Malevolent | 81 | (105-119)% increased Chaos Damage | 50 |
-| T2 | Twisted | 70 | (90-104)% increased Chaos Damage | 100 |
-| T3 | Vile | 60 | (75-89)% increased Chaos Damage | 200 |
-| T4 | Malignant | 46 | (65-74)% increased Chaos Damage | 300 |
-| T5 | Darkened | 33 | (55-64)% increased Chaos Damage | 400 |
-| T6 | Clouded | 16 | (45-54)% increased Chaos Damage | 500 |
-| T7 | Tainted | 8 | (35-44)% increased Chaos Damage | 500 |
-| T8 | Impure | 2 | (25-34)% increased Chaos Damage | 500 |
-
 #### DamageGainedAsCold:Gain #% of Damage as Extra Cold Damage(交易网站 explicit.stat_2505884597;繁中 獲得等同於傷害#%的額外冰冷傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
@@ -1303,6 +1312,23 @@
 | T5 | Lethal | 16 | Gain (16-18)% of Damage as Extra Lightning Damage | 未知 |
 | T6 | Deadly | 5 | Gain (13-15)% of Damage as Extra Lightning Damage | 500 |
 
+#### GlobalIncreaseChaosSpellSkillGemLevelWeapon:# to Level of all Chaos Spell Skills(交易网站 explicit.stat_4226189338;繁中 #全部混沌法術技能等級)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Annihilating | 75 | +4 to Level of all Chaos Spell Skills | 100 |
+| T2 | Cataclysmic | 48 | +3 to Level of all Chaos Spell Skills | 未知 |
+| T3 | Ruinous | 24 | +2 to Level of all Chaos Spell Skills | 未知 |
+| T4 | Chaotic | 2 | +1 to Level of all Chaos Spell Skills | 未知 |
+
+#### GlobalIncreaseSpellSkillGemLevelWeapon:# to Level of all Spell Skills(交易网站 explicit.stat_124131830;繁中 #全部法術技能等級)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Sorceror's | 60 | +3 to Level of all Spell Skills | 未知 |
+| T2 | Enchanter's | 35 | +2 to Level of all Spell Skills | 未知 |
+| T3 | Mage's | 5 | +1 to Level of all Spell Skills | 未知 |
+
 #### IncreasedMana:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
@@ -1319,63 +1345,58 @@
 | T10 | Cobalt | 6 | +(15-24) to maximum Mana | 1000 |
 | T11 | Beryl | 1 | +(10-14) to maximum Mana | 1000 |
 
-#### WeaponSpellDamage:#% increased Spell Damage(交易网站 explicit.stat_2974417149;繁中 增加#%法術傷害)
+#### WandMoreSpellDamage:(52-57)% more Spell Damage(交易网站 无;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Runic | 80 | (105-119)% increased Spell Damage | 50 |
-| T2 | Glyphic | 70 | (90-104)% increased Spell Damage | 100 |
-| T3 | Incanter's | 60 | (75-89)% increased Spell Damage | 200 |
-| T4 | Occultist's | 46 | (65-74)% increased Spell Damage | 400 |
-| T5 | Professor's | 33 | (55-64)% increased Spell Damage | 600 |
-| T6 | Scholar's | 16 | (45-54)% increased Spell Damage | 1000 |
-| T7 | Adept's | 8 | (35-44)% increased Spell Damage | 1000 |
-| T8 | Apprentice's | 1 | (25-34)% increased Spell Damage | 未知 |
+| T1 | Runic | 80 | (52-57)% more Spell Damage | 50 |
+| T2 | Glyphic | 70 | (47-51)% more Spell Damage | 100 |
+| T3 | Incanter's | 60 | (42-46)% more Spell Damage | 200 |
+| T4 | Occultist's | 46 | (37-41)% more Spell Damage | 400 |
+| T5 | Professor's | 33 | (32-36)% more Spell Damage | 600 |
+| T6 | Scholar's | 16 | (27-31)% more Spell Damage | 1000 |
+| T7 | Adept's | 8 | (24-26)% more Spell Damage | 1000 |
+| T8 | Apprentice's | 1 | (20-23)% more Spell Damage | 未知 |
 
-#### WeaponSpellDamageAndMana:#% increased Spell Damage(交易网站 explicit.stat_2974417149, explicit.stat_1050105434;繁中 增加#%法術傷害)
+#### WandMoreSpellDamageManaHybrid:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Lich's | 80 | (45-49)% increased Spell Damage<br>+(42-45) to maximum Mana | 100 |
-| T2 | Archmage's | 60 | (40-44)% increased Spell Damage<br>+(38-41) to maximum Mana | 200 |
-| T3 | Mage's | 46 | (35-39)% increased Spell Damage<br>+(34-37) to maximum Mana | 400 |
-| T4 | Warlock's | 38 | (30-34)% increased Spell Damage<br>+(29-33) to maximum Mana | 600 |
-| T5 | Wizard's | 23 | (25-29)% increased Spell Damage<br>+(25-28) to maximum Mana | 1000 |
-| T6 | Conjuror's | 11 | (20-24)% increased Spell Damage<br>+(21-24) to maximum Mana | 1000 |
-| T7 | Caster's | 2 | (15-19)% increased Spell Damage<br>+(17-20) to maximum Mana | 1000 |
+| T1 | Lich's | 80 | (25-28)% more Spell Damage<br>+(42-45) to maximum Mana | 100 |
+| T2 | Archmage's | 60 | (22-24)% more Spell Damage<br>+(38-41) to maximum Mana | 200 |
+| T3 | Mage's | 46 | (19-21)% more Spell Damage<br>+(34-37) to maximum Mana | 400 |
+| T4 | Warlock's | 38 | (16-18)% more Spell Damage<br>+(29-33) to maximum Mana | 600 |
+| T5 | Wizard's | 23 | (13-15)% more Spell Damage<br>+(25-28) to maximum Mana | 1000 |
+| T6 | Conjuror's | 11 | (11-12)% more Spell Damage<br>+(21-24) to maximum Mana | 1000 |
+| T7 | Caster's | 2 | (9-10)% more Spell Damage<br>+(17-20) to maximum Mana | 1000 |
 
 ### 后缀
 
-#### GlobalIncreaseChaosSpellSkillGemLevelWeapon:# to Level of all Chaos Spell Skills(交易网站 explicit.stat_4226189338;繁中 全部混沌法術技能等級#)
+#### CurseEffectiveness:#% increased Curse Magnitudes(交易网站 explicit.stat_2353576063;繁中 增加#%詛咒幅度)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Armageddon | 81 | +5 to Level of all Chaos Spell Skills | 未知 |
-| T2 | of Havoc | 55 | +4 to Level of all Chaos Spell Skills | 未知 |
-| T3 | of Ruin | 36 | +3 to Level of all Chaos Spell Skills | 未知 |
-| T4 | of Turmoil | 18 | +2 to Level of all Chaos Spell Skills | 未知 |
-| T5 | of Anarchy | 2 | +1 to Level of all Chaos Spell Skills | 未知 |
-
-#### GlobalIncreaseSpellSkillGemLevelWeapon:# to Level of all Spell Skills(交易网站 explicit.stat_124131830;繁中 全部法術技能等級#)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of the Wizard | 78 | +4 to Level of all Spell Skills | 未知 |
-| T2 | of the Sorcerer | 55 | +3 to Level of all Spell Skills | 未知 |
-| T3 | of the Enchanter | 25 | +2 to Level of all Spell Skills | 未知 |
-| T4 | of the Mage | 5 | +1 to Level of all Spell Skills | 未知 |
+| T1 | of Torment | 75 | (19-25)% increased Curse Magnitudes | 未知 |
+| T2 | of Affliction | 45 | (13-18)% increased Curse Magnitudes | 未知 |
 
 #### IncreasedCastSpeed:#% increased Cast Speed(交易网站 explicit.stat_2891184298;繁中 增加#%施法速度)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Finesse | 80 | (33-35)% increased Cast Speed | 250 |
-| T2 | of Prestidigitation | 70 | (29-32)% increased Cast Speed | 500 |
-| T3 | of Legerdemain | 60 | (25-28)% increased Cast Speed | 未知 |
-| T4 | of Sortilege | 45 | (21-24)% increased Cast Speed | 1000 |
-| T5 | of Expertise | 30 | (17-20)% increased Cast Speed | 1000 |
-| T6 | of Nimbleness | 15 | (13-16)% increased Cast Speed | 1000 |
+| T1 | of Finesse | 80 | (28-30)% increased Cast Speed | 250 |
+| T2 | of Prestidigitation | 70 | (25-27)% increased Cast Speed | 500 |
+| T3 | of Legerdemain | 60 | (22-24)% increased Cast Speed | 未知 |
+| T4 | of Sortilege | 45 | (19-21)% increased Cast Speed | 1000 |
+| T5 | of Expertise | 30 | (16-18)% increased Cast Speed | 1000 |
+| T6 | of Nimbleness | 15 | (13-15)% increased Cast Speed | 1000 |
 | T7 | of Talent | 1 | (9-12)% increased Cast Speed | 未知 |
+
+#### IncreasedDecay:#% increased Decay inflicted(交易网站 explicit.stat_3659499601;繁中 无)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Putrefaction | 75 | (41-57)% increased Decay inflicted | 未知 |
+| T2 | of Rot | 45 | (31-37)% increased Decay inflicted | 未知 |
 
 #### Intelligence:# to Intelligence(交易网站 explicit.stat_328541901;繁中 #點智慧)
 
@@ -1445,6 +1466,13 @@
 | T5 | of Joy | 18 | (20-29)% increased Mana Regeneration Rate | 1000 |
 | T6 | of Excitement | 1 | (10-19)% increased Mana Regeneration Rate | 未知 |
 
+#### SpellChanceToFireTwoAdditionalProjectiles:#% chance for Spell Skills to fire 2 additional Projectiles(交易网站 explicit.stat_2910761524;繁中 法術技能有#%機率發射額外2個投射物)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Abundance | 78 | (16-20)% chance for Spell Skills to fire 2 additional Projectiles | 未知 |
+| T2 | of Splintering | 45 | (10-15)% chance for Spell Skills to fire 2 additional Projectiles | 未知 |
+
 #### SpellCriticalStrikeChance:#% increased Critical Hit Chance for Spells(交易网站 explicit.stat_737908626;繁中 增加#%法術暴擊率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
@@ -1466,3 +1494,10 @@
 | T4 | of Rage | 30 | (20-24)% increased Critical Spell Damage Bonus | 1000 |
 | T5 | of Anger | 21 | (15-19)% increased Critical Spell Damage Bonus | 1000 |
 | T6 | of Ire | 8 | (10-14)% increased Critical Spell Damage Bonus | 1000 |
+
+#### WitheredEffect:#% increased Withered Magnitude(交易网站 explicit.stat_3973629633;繁中 增加#%凋零幅度)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Entropy | 78 | (31-37)% increased Withered Magnitude | 未知 |
+| T2 | of Turmoil | 50 | (19-29)% increased Withered Magnitude | 未知 |

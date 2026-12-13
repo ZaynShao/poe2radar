@@ -1,26 +1,26 @@
 # Belt(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
 | 底子 | 繁中 | 掉落等级 | 需求 | 基础属性 | 固有词条 | 词缀池 |
 |---|---|---|---|---|---|---|
 | Double Belt | 雙層腰帶 | 44 | — | — | (20-30)% increased Charm Charges gained | Belt#1 |
-| Fine Belt | 精良腰帶 | 62 | — | — | Flasks gain 0.17 charges per Second | Belt#1 |
+| Fine Belt | 精良腰帶 | 61 | — | — | Flasks gain (0.25-0.33) charges per Second | Belt#1 |
 | Forking Belt | 歧路腰帶 | 32 | — | — | Has 1 Charm Slot<br>Adds 1 to (20-30) Lightning damage to Attacks | Belt#1 |
 | Heavy Belt | 重革腰帶 | 50 | — | — | (20-30)% increased Stun Threshold | Belt#1 |
 | Invoking Belt | 祈喚腰帶 | 32 | — | — | Has 1 Charm Slot<br>(8-12)% increased Cast Speed | Belt#1 |
-| Linen Belt | 麻布腰帶 | 1 | — | — | (20-30)% increased Mana Recovery from Flasks | Belt#1 |
+| Linen Belt | 麻布腰帶 | 1 | — | — | (30-40)% increased Mana Recovery from Flasks | Belt#1 |
 | Long Belt | 長腰帶 | 20 | — | — | (15-20)% increased Charm Effect Duration | Belt#1 |
 | Mail Belt | 鎖甲腰帶 | 40 | — | — | (15-10)% reduced Flask Charges used | Belt#1 |
 | Ornate Belt | 華麗腰帶 | 31 | — | — | (15-10)% reduced Charm Charges used | Belt#1 |
 | Plate Belt | 板甲腰帶 | 25 | — | — | +(140-180) to Armour | Belt#1 |
-| Rawhide Belt | 生皮腰帶 | 1 | — | — | (20-30)% increased Life Recovery from Flasks | Belt#1 |
+| Rawhide Belt | 生皮腰帶 | 1 | — | — | (30-40)% increased Life Recovery from Flasks | Belt#1 |
 | Runemastered Heavy Belt | 符煉重革腰帶 | 65 | — | — | (20-30)% increased Stun Threshold<br>(15-25)% Life Recovery from Flasks also applies to Runic Ward | Belt#1 |
 | Sinew Belt | 韌筋腰帶 | 32 | — | — | Has 1 Charm Slot<br>+(15-20) to Strength | Belt#1 |
 | Stalking Belt | 獵跡腰帶 | 50 | — | — | Has 1 Charm Slot<br>This item gains bonuses from Socketed Items as though it was Boots | Belt#1 |
-| Utility Belt | 實用腰帶 | 55 | — | — | 20% of Flask Recovery applied Instantly | Belt#1 |
+| Utility Belt | 實用腰帶 | 54 | — | — | 20% of Flask Recovery applied Instantly | Belt#1 |
 | Wide Belt | 寬大腰帶 | 14 | — | — | (20-30)% increased Flask Charges gained | Belt#1 |
 
 ## 词缀池 Belt#1
@@ -28,6 +28,16 @@
 适用底子:Double Belt、Fine Belt、Forking Belt、Heavy Belt、Invoking Belt、Linen Belt、Long Belt、Mail Belt、Ornate Belt、Plate Belt、Rawhide Belt、Runemastered Heavy Belt、Sinew Belt、Stalking Belt、Utility Belt、Wide Belt
 
 ### 前缀
+
+#### AllFlaskChargeGeneration:Flasks gain # charges per Second(交易网站 explicit.stat_731781020;繁中 藥劑每秒獲得#充能)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Sylvan | 75 | Flasks gain (0.57-0.62) charges per Second | 未知 |
+| T2 | Verdant | 55 | Flasks gain (0.5-0.55) charges per Second | 未知 |
+| T3 | Fecund | 32 | Flasks gain (0.43-0.48) charges per Second | 未知 |
+| T4 | Flourishing | 16 | Flasks gain (0.37-0.42) charges per Second | 未知 |
+| T5 | Lush | 1 | Flasks gain (0.3-0.35) charges per Second | 未知 |
 
 #### BeltFlaskLifeRecoveryRate:#% increased Flask Life Recovery rate(交易网站 explicit.stat_51994685;繁中 增加#%藥劑生命恢復率)
 
@@ -45,7 +55,7 @@
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | Inspiring | 63 | (35-40)% increased Flask Mana Recovery rate | 800 |
-| T2 | Galvanizing | 54 | (29-34)% increased Flask Mana Recovery rate | 800 |
+| T2 | Galvanising | 54 | (29-34)% increased Flask Mana Recovery rate | 800 |
 | T3 | Exciting | 36 | (23-28)% increased Flask Mana Recovery rate | 800 |
 | T4 | Heartening | 26 | (17-22)% increased Flask Mana Recovery rate | 800 |
 | T5 | Stirring | 11 | (11-16)% increased Flask Mana Recovery rate | 800 |
@@ -65,12 +75,12 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Fecund | 65 | +(150-174) to maximum Life | 1000 |
-| T2 | Athlete's | 60 | +(120-149) to maximum Life | 1000 |
-| T3 | Virile | 54 | +(100-119) to maximum Life | 1000 |
-| T4 | Rotund | 46 | +(85-99) to maximum Life | 1000 |
-| T5 | Robust | 38 | +(70-84) to maximum Life | 1000 |
-| T6 | Stout | 33 | +(60-69) to maximum Life | 1000 |
+| T1 | Fecund | 65 | +(160-179) to maximum Life | 1000 |
+| T2 | Athlete's | 60 | +(140-159) to maximum Life | 1000 |
+| T3 | Virile | 54 | +(120-139) to maximum Life | 1000 |
+| T4 | Rotund | 46 | +(100-119) to maximum Life | 1000 |
+| T5 | Robust | 38 | +(80-99) to maximum Life | 1000 |
+| T6 | Stout | 33 | +(60-79) to maximum Life | 1000 |
 | T7 | Stalwart | 24 | +(40-59) to maximum Life | 1000 |
 | T8 | Sanguine | 16 | +(30-39) to maximum Life | 1000 |
 | T9 | Healthy | 6 | +(20-29) to maximum Life | 1000 |

@@ -148,7 +148,7 @@
  },
  "Ancient Potent Liquid Contempt": {
   "class": "StackableCurrency",
-  "description": "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\nnew guaranteed Crafted modifier",
+  "description": "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\nnew guaranteed Crafted Fractured modifier",
   "directions": "Right click this item then left click a Rare Time-Lost Jewel to apply it.",
   "stack": 10,
   "zh": "遠古增幅液態怨恨"
@@ -180,6 +180,13 @@
   "directions": "",
   "stack": 10,
   "zh": "遠古敵意符文"
+ },
+ "Ancient Rune of Blades": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Sword to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": null
  },
  "Ancient Rune of Control": {
   "class": "SoulCore",
@@ -215,6 +222,20 @@
   "directions": "",
   "stack": 10,
   "zh": "遠古決鬥符文"
+ },
+ "Ancient Rune of Extraction": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Dagger to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": null
+ },
+ "Ancient Rune of Mechanism": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Trap or Spear to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
+  "zh": null
  },
  "Ancient Rune of Prowess": {
   "class": "SoulCore",
@@ -342,6 +363,13 @@
   "stack": 10,
   "zh": "阿茲里的活力靈魂核心"
  },
+ "Auric Gold": {
+  "class": "StackableCurrency",
+  "description": "Applies a Greater Forgemark in place of a modifier of your choice\non an Amulet or Ring",
+  "directions": "Right click this item then left click an amulet or ring to apply it.",
+  "stack": 20,
+  "zh": null
+ },
  "Azmeri Reliquary Key": {
   "class": "VaultKey",
   "description": null,
@@ -379,10 +407,31 @@
  },
  "Blazing Flux": {
   "class": "StackableCurrency",
-  "description": "Transforms all Cold and Lightning Resistance modifiers on an item to equivalent Fire Resistance modifiers",
+  "description": "Transforms a random Cold or Lightning Resistance modifier on an item to\nan equivalent Fire Resistance modifier",
   "directions": "Right click this item then left click on a magic or rare item to apply it.",
   "stack": 10,
   "zh": "烈火熔劑"
+ },
+ "Bloodvial of Eldra": {
+  "class": "StackableCurrency",
+  "description": "Applies a Bloodmark in place of a suffix modifier of your choice\non an Armour Item",
+  "directions": "Right click this item then left click an armour or belt to apply it.",
+  "stack": 20,
+  "zh": null
+ },
+ "Bloodvial of Komaki": {
+  "class": "StackableCurrency",
+  "description": "Applies a Bloodmark in place of a suffix modifier of your choice\non a Weapon",
+  "directions": "Right click this item then left click a weapon or quiver to apply it.",
+  "stack": 20,
+  "zh": null
+ },
+ "Bloodvial of Rithva": {
+  "class": "StackableCurrency",
+  "description": "Applies a Bloodmark in place of a suffix modifier of your choice\non an Amulet or Ring",
+  "directions": "Right click this item then left click an amulet or ring to apply it.",
+  "stack": 20,
+  "zh": null
  },
  "Boar Idol": {
   "class": "SoulCore",
@@ -505,7 +554,7 @@
  },
  "Chilling Flux": {
   "class": "StackableCurrency",
-  "description": "Transforms all Fire and Lightning Resistance modifiers on an item to equivalent Cold Resistance modifiers",
+  "description": "Transforms a random Fire or Lightning Resistance modifier on an item to\nan equivalent Cold Resistance modifier",
   "directions": "Right click this item then left click on a magic or rare item to apply it.",
   "stack": 10,
   "zh": "冰寒熔劑"
@@ -575,7 +624,7 @@
  },
  "Crackling Flux": {
   "class": "StackableCurrency",
-  "description": "Transforms all Fire and Cold Resistance modifiers on an item to equivalent Lightning Resistance modifiers",
+  "description": "Transforms a random Fire or Cold Resistance modifier on an item to\nan equivalent Lightning Resistance modifier",
   "directions": "Right click this item then left click on a magic or rare item to apply it.",
   "stack": 10,
   "zh": "碎雷熔劑"
@@ -595,31 +644,31 @@
   "zh": "奎爾珊的守護符文"
  },
  "Crimson Copper": {
-  "class": null,
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "class": "StackableCurrency",
+  "description": "Apply an Upgrading Forgemark to a modifier of your choice on a Weapon or Quiver, allowing you to upgrade the tier of the modifier at the Reforging Bench",
+  "directions": "Right click this item then left click a weapon or quiver to apply it.",
+  "stack": 1,
   "zh": null
  },
  "Crimson Iron": {
-  "class": null,
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "class": "StackableCurrency",
+  "description": "Applies a Forgemark in place of a modifier of your choice\non a Weapon or Quiver",
+  "directions": "Right click this item then left click a weapon or quiver to apply it.",
+  "stack": 20,
   "zh": null
  },
  "Crimson Leather": {
-  "class": null,
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "class": "StackableCurrency",
+  "description": "Apply an Upgrading Forgemark to a modifier of your choice on an Armour or Belt, allowing you to upgrade the tier of the modifier at the Reforging Bench",
+  "directions": "Right click this item then left click an armour or belt to apply it.",
+  "stack": 20,
   "zh": null
  },
  "Crimson Silver": {
-  "class": null,
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "class": "StackableCurrency",
+  "description": "Apply an Upgrading Forgemark to a modifier of your choice on an Amulet or Ring, allowing you to upgrade the tier of the modifier at the Reforging Bench",
+  "directions": "Right click this item then left click an amulet or ring to apply it.",
+  "stack": 20,
   "zh": null
  },
  "Cryptic Key": {
@@ -869,7 +918,7 @@
  },
  "Essence of the Breach": {
   "class": "StackableCurrency",
-  "description": "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+  "description": "Removes a random modifier and augments a Rare item with a\nnew guaranteed Fractured Crafted modifier",
   "directions": "Right click this item then left click a Rare item to apply it.",
   "stack": 10,
   "zh": "裂痕精髓"
@@ -981,7 +1030,7 @@
  },
  "Fracturing Orb": {
   "class": "StackableCurrency",
-  "description": "Fracture a random modifier on a rare item with at least 4 modifiers, locking it in place.",
+  "description": "Fracture a random modifier on a rare item with at least 4 Fracturable modifiers, \nlocking it in place.",
   "directions": "Right click this item then left click a rare item to apply it. Cannot be used on Fractured items.",
   "stack": 20,
   "zh": "破裂石"
@@ -1497,6 +1546,13 @@
   "stack": 10,
   "zh": "奉承魔偶"
  },
+ "Incurable Hide": {
+  "class": "StackableCurrency",
+  "description": "Applies a Greater Forgemark in place of a modifier of your choice\non an Armour or Belt",
+  "directions": "Right click this item then left click an armour or belt to apply it.",
+  "stack": 20,
+  "zh": null
+ },
  "Inspiration Rune": {
   "class": "SoulCore",
   "description": "",
@@ -1660,245 +1716,252 @@
  },
  "Legacy of Adonia's Ego": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Wand to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Wand to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．艾多尼亞的自負"
  },
  "Legacy of Alkem Eira": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．神諭"
  },
  "Legacy of Amor Mandragora": {
   "class": "SoulCore",
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "description": "Place into an empty Augment Socket in a Talisman to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
   "zh": "傳承．阿莫爾．曼德拉戈拉"
  },
  "Legacy of Ashrend": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．拂燼"
  },
  "Legacy of Blackbraid": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．黑辮"
  },
  "Legacy of Brain Rattler": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Two Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Two Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．腦亂者"
  },
  "Legacy of Bramblejack": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．刺棘寶甲"
  },
  "Legacy of Briarpatch": {
   "class": "SoulCore",
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
   "zh": "傳承．薔薇眼罩"
  },
  "Legacy of Briskwrap": {
   "class": "SoulCore",
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
   "zh": "傳承．荒途"
  },
  "Legacy of Bristleboar": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．鬃豬"
  },
  "Legacy of Brynhand's Mark": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a One Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a One Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．布林漢的印記"
  },
  "Legacy of Bushwhack": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．突襲"
  },
  "Legacy of Candlemaker": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．製燭者"
  },
  "Legacy of Chernobog's Pillar": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．五芒屏障"
  },
  "Legacy of Crown of Thorns": {
   "class": "SoulCore",
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
   "zh": "傳承．刺棘之冠"
  },
  "Legacy of Cursecarver": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Wand to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Wand to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．咒刻者"
  },
  "Legacy of Deathblow": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．致命一擊"
  },
  "Legacy of Deidbell": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．喪鐘"
  },
  "Legacy of Dionadair": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．捍衛者"
  },
  "Legacy of Duality": {
   "class": "SoulCore",
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "description": "Place into an empty Augment Socket in a  Quarterstaff to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
   "zh": "傳承．二元性"
  },
  "Legacy of Dunkelhalt": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Buckler to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Buckler to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．唐克哈特"
  },
  "Legacy of Dusk Vigil": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Staff to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Staff to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．暗暮守夜"
  },
  "Legacy of Edyrn's Tusks": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．埃狄恩的曲牙"
  },
  "Legacy of Elevore": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．愛勒弗"
  },
  "Legacy of Erian's Cobble": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．埃里安的鵝卵石"
  },
  "Legacy of Eyes of the Runefather": {
-  "class": null,
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
   "zh": "傳承．符文之父的視界"
  },
  "Legacy of Ezomyte Peak": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．艾茲麥的榮光"
  },
  "Legacy of Facebreaker": {
   "class": "SoulCore",
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "description": "Place into an empty Augment Socket in a pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
   "zh": "傳承．毀面者"
  },
  "Legacy of Foxshade": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．狐毛鎧"
  },
+ "Legacy of Gatecrasher": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Crossbow to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
+  "zh": null
+ },
  "Legacy of Greymake": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．灰製"
  },
  "Legacy of Hoghunt": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Two Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Two Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．獵豬"
  },
  "Legacy of Horns of Brynden": {
-  "class": null,
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
   "zh": "傳承．賓登之角"
  },
  "Legacy of Hrimnor's Hymn": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Two Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Two Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．雷姆諾的奪命樂具"
  },
  "Legacy of Ironbound": {
   "class": "SoulCore",
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "description": "Place into an empty Augment Socket in a Bow to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
   "zh": "傳承．鐵縛者"
  },
  "Legacy of Keeper of the Arc": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．弧之守護者"
@@ -1912,189 +1975,196 @@
  },
  "Legacy of Legionstride": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．帝國之靴"
  },
  "Legacy of Lifesprig": {
   "class": "SoulCore",
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "description": "Place into an empty Augment Socket in a Wand to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
   "zh": "傳承．生機之記"
  },
  "Legacy of Mjölner": {
   "class": "SoulCore",
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "description": "Place into an empty Augment Socket in a One Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
   "zh": "傳承．沉默之雷"
  },
  "Legacy of Northpaw": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a pair of Gloves to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．北方之爪"
  },
  "Legacy of Oaksworn": {
   "class": "SoulCore",
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
   "zh": "傳承．橡誓者"
  },
  "Legacy of Obern's Bastion": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．歐伯恩的壁壘"
  },
  "Legacy of Olrovasara": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a One Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a One Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．歐洛瓦沙拉"
  },
  "Legacy of Quill Rain": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Bow to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Bow to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．驟雨之弦"
  },
  "Legacy of Rondel de Ezo": {
   "class": "SoulCore",
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "description": "Place into an empty Augment Socket in a Buckler to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
   "zh": "傳承．隆德爾．德．艾佐"
  },
  "Legacy of Runeseeker's Call": {
   "class": "SoulCore",
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "description": "Place into an empty Augment Socket in a Wand to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
   "zh": "傳承．符文探求者之喚"
  },
  "Legacy of Serle's Grit": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a One Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a One Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．瑟雷之握"
  },
+ "Legacy of Shiversting": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Two Hand Sword to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
+  "zh": null
+ },
  "Legacy of Spiteful Floret": {
   "class": "SoulCore",
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "description": "Place into an empty Augment Socket in a Talisman to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
   "zh": "傳承．怨毒花蕊"
  },
  "Legacy of Starkonja's Head": {
   "class": "SoulCore",
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
   "zh": "傳承．斯塔空加之首"
  },
  "Legacy of Svalinn": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．史瓦林"
  },
  "Legacy of The Blood Thorn": {
   "class": "SoulCore",
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "description": "Place into an empty Augment Socket in a  Quarterstaff to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
   "zh": "傳承．血棘"
  },
  "Legacy of The Knight-errant": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．漂泊騎士"
  },
  "Legacy of The Sentry": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a  Quarterstaff to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a  Quarterstaff to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．哨兵"
  },
  "Legacy of The Smiling Knight": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．微笑騎士"
  },
  "Legacy of The Unleashed": {
   "class": "SoulCore",
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
   "zh": "傳承．束縛"
  },
  "Legacy of The Vile Knight": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．惡劣騎士"
  },
  "Legacy of Trampletoe": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．踐踏之鞋"
  },
  "Legacy of Trenchtimbre": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a One Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a One Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．壕溝之音"
  },
  "Legacy of Twisted Empyrean": {
   "class": "SoulCore",
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "description": "Place into an empty Augment Socket in a Two Hand Mace to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
   "zh": "傳承．畸變星穹"
  },
  "Legacy of Tyranny's Grip": {
   "class": "SoulCore",
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "description": "Place into an empty Augment Socket in a  Quarterstaff to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
   "zh": "傳承．暴政之握"
  },
  "Legacy of Wanderlust": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．苦行之履"
  },
  "Legacy of Wings of Caelyn": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．凱林之翼"
  },
  "Legacy of Wulfsbane": {
   "class": "SoulCore",
-  "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
   "zh": "傳承．狼之禍"
@@ -2465,7 +2535,7 @@
  },
  "Omen of Amelioration": {
   "class": "Omen",
-  "description": "While this item is active in your inventory will\nprevent 75% of Experience loss when you die",
+  "description": "While this item is active in your inventory\nprevent 75% of Experience loss when you die",
   "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered. Only one Omen can be triggered from combat in each instance.",
   "stack": 10,
   "zh": "改善之兆"
@@ -2556,7 +2626,7 @@
  },
  "Omen of Dextral Crystallisation": {
   "class": "Omen",
-  "description": "While this item is active in your inventory your next\nPerfect or Corrupted Essence will remove only Suffix modifiers",
+  "description": "While this item is active in your inventory your next \nAlloy, Perfect or Corrupted Essence will remove only Suffix modifiers",
   "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
   "stack": 10,
   "zh": "右旋結晶之兆"
@@ -2640,7 +2710,7 @@
  },
  "Omen of Refreshment": {
   "class": "Omen",
-  "description": "While this item is active in your inventory will\nfully recover your flask and charm charges when you reach Low Life",
+  "description": "While this item is active in your inventory\nfully recover your flask and charm charges when you reach Low Life",
   "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered. Only one Omen can be triggered from combat in each instance.",
   "stack": 10,
   "zh": "刷新之兆"
@@ -2696,7 +2766,7 @@
  },
  "Omen of Sinistral Crystallisation": {
   "class": "Omen",
-  "description": "While this item is active in your inventory your next\nPerfect or Corrupted Essence will remove only Prefix modifiers",
+  "description": "While this item is active in your inventory your next \nAlloy, Perfect or Corrupted Essence will remove only Prefix modifiers",
   "directions": "Right click this item in your inventory to set it to be active. This item is consumed when triggered.",
   "stack": 10,
   "zh": "左旋結晶之兆"
@@ -3151,7 +3221,7 @@
  },
  "Potent Liquid Contempt": {
   "class": "StackableCurrency",
-  "description": "Removes a random modifer and Augments a Rare Basic Jewel with a\nnew guaranteed Crafted modifier",
+  "description": "Removes a random modifer and Augments a Rare Basic Jewel with a\nnew guaranteed Crafted Fractured modifier",
   "directions": "Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill.\r\nRight click this item then left click a Rare Jewel to apply it.",
   "stack": 10,
   "zh": "增幅液態怨恨"
@@ -3253,6 +3323,13 @@
   "directions": "",
   "stack": 10,
   "zh": "渡鴉碎片"
+ },
+ "Raw Bloodstone": {
+  "class": "StackableCurrency",
+  "description": "Applies a Forgemark in place of a modifier of your choice\non a Jewel",
+  "directions": "Right click this item then left click a rare jewel to apply it.",
+  "stack": 20,
+  "zh": null
  },
  "Reaver Catalyst": {
   "class": "StackableCurrency",
@@ -3444,10 +3521,10 @@
   "zh": "崇敬基準符文"
  },
  "Rune of Liberation": {
-  "class": null,
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a weapon or pair of Boots to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
+  "directions": "",
+  "stack": 10,
   "zh": "崇敬解放符文"
  },
  "Rune of Reach": {
@@ -3520,6 +3597,13 @@
   "stack": 1,
   "zh": "聖綻之花"
  },
+ "Sanguine Iron": {
+  "class": "StackableCurrency",
+  "description": "Applies a Greater Forgemark in place of a modifier of your choice\non a Weapon or Quiver",
+  "directions": "Right click this item then left click a weapon or quiver to apply it.",
+  "stack": 20,
+  "zh": null
+ },
  "Saqawal's Rune of Erosion": {
   "class": "SoulCore",
   "description": "Place into an empty Augment Socket in a Helmet to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
@@ -3542,10 +3626,10 @@
   "zh": "斯卡沃的天空符文"
  },
  "Scarlet Hide": {
-  "class": null,
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "class": "StackableCurrency",
+  "description": "Applies a Forgemark in place of a modifier of your choice\non an Armour or Belt",
+  "directions": "Right click this item then left click an armour or belt to apply it.",
+  "stack": 20,
   "zh": null
  },
  "Scroll of Wisdom": {
@@ -3715,6 +3799,13 @@
   "directions": "Right click this item then left click a Rare item to apply it.",
   "stack": 10,
   "zh": "君主合金"
+ },
+ "Sovereign Iron": {
+  "class": "StackableCurrency",
+  "description": "Applies a Perfect Forgemark in place of a modifier of your choice\non a Weapon or Quiver",
+  "directions": "Right click this item then left click a weapon or quiver to apply it.",
+  "stack": 20,
+  "zh": null
  },
  "Stag Idol": {
   "class": "SoulCore",
@@ -4102,10 +4193,10 @@
   "zh": "維里西姆"
  },
  "Vermilion Gold": {
-  "class": null,
-  "description": null,
-  "directions": null,
-  "stack": null,
+  "class": "StackableCurrency",
+  "description": "Applies a Forgemark in place of a modifier of your choice\non an Amulet or Ring",
+  "directions": "Right click this item then left click an amulet or ring to apply it.",
+  "stack": 20,
   "zh": null
  },
  "Vision Rune": {
@@ -4117,7 +4208,7 @@
  },
  "Void Flux": {
   "class": "StackableCurrency",
-  "description": "Transforms all Fire, Cold and Lightning Resistance modifiers on an item to equivalent Chaos resistance modifiers",
+  "description": "Transforms a random Fire, Cold or Lightning Resistance modifier on an item to\nan equivalent Chaos resistance modifier",
   "directions": "Right click this item then left click on a magic or rare item to apply it.",
   "stack": 10,
   "zh": "虛空熔劑"

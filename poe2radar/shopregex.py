@@ -334,7 +334,7 @@ def render(gear_out: Dict, db: Dict, zh: Dict) -> str:
     book = gear_out.get("book") or {}
     out = ["# 开荒商店正则", "",
            f"> 按装备门槛表 strategy/gear_targets.yaml(updated {gear_out.get('updated') or '-'})自动生成,门槛表一改这里跟着变。"
-           f"繁中词条写法来自 EE2 {book.get('ee2', '-')}(1.0 开服前的数据),底子与分档来自说明书(RePoE {book.get('repoe', '-')})。", "",
+           f"繁中词条写法来自 EE2 {book.get('ee2', '-')}(1.0 当天版,部分 1.0 新词条还没有繁中),底子与分档来自说明书(RePoE {book.get('repoe', '-')})。", "",
            "用法:整行复制(含引号)粘进 NPC 商店的搜索框,发亮的就是符合当前门槛的装备。繁中客户端用“繁中”那条,英文客户端用“英文”那条。"
            "每个换装点先给一条**全品类合并版**(一条扫全身:任一条命中就亮,比严格版宽),再给**各部位严格版**(底子和每条门槛都要满足)。", "",
            "**全部未经游戏核对**:1.0 商店框认不认正则、空格是不是“都要满足”、| 是不是“任一”、长度上限、繁中实际字面,都还没在游戏里试过,"
@@ -352,7 +352,8 @@ def render(gear_out: Dict, db: Dict, zh: Dict) -> str:
             lv = [x["level"] for x in g["bases"] if x["level"]]
             lvs = (f"{min(lv)}–{max(lv)}" if min(lv) != max(lv) else str(lv[0])) if lv else ""
             req = ";".join(_spec_cond(m) for m in g["mods"])
-            extra = f"底子需求等级 {lvs}(说明书 {book.get('repoe', '-')} 数据,1.0 可能不同)。" if lvs else ""
+            note = "" if str(book.get("repoe", "")).startswith("1.") else ",1.0 可能不同"
+            extra = f"底子需求等级 {lvs}(说明书 {book.get('repoe', '-')} 数据{note})。" if lvs else ""
             out += [f"**{_group_title(g)}**", "",
                     f"{extra}要同时满足:" + ("底子是上面之一;" if g["bases"] else "") + req + "。", ""]
             out += _block("繁中", g["zh"]) + _block("英文", g["en"])

@@ -1,13 +1,13 @@
 # Gloves(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
 | 底子 | 繁中 | 掉落等级 | 需求 | 基础属性 | 固有词条 | 词缀池 |
 |---|---|---|---|---|---|---|
 | Adherent Cuffs | 追隨者腕帶 | 80 | dexterity 0 intelligence 55 level 80 strength 55 | armour 98-98 energy_shield 27-27 | — | Gloves#1 |
-| Adorned Gloves | — | 65 | dexterity 0 intelligence 80 level 65 strength 0 | energy_shield 45-45 | — | Gloves#2 |
+| Adorned Gloves | — | 61 | dexterity 0 intelligence 76 level 61 strength 0 | energy_shield 43-43 | — | Gloves#2 |
 | Adorned Wraps | 裝飾裹手 | 59 | dexterity 41 intelligence 41 level 59 strength 0 | energy_shield 23-23 evasion 74-74 | — | Gloves#3 |
 | Aged Cuffs | 陳舊腕帶 | 16 | dexterity 0 intelligence 13 level 16 strength 13 | armour 27-27 energy_shield 10-10 | — | Gloves#1 |
 | Ancient Cuffs | 遠古腕帶 | 70 | dexterity 0 intelligence 48 level 70 strength 48 | armour 89-89 energy_shield 25-25 | — | Gloves#1 |
@@ -21,22 +21,23 @@
 | Bound Cuffs | 綑綁腕帶 | 65 | dexterity 0 intelligence 44 level 65 strength 44 | armour 89-89 energy_shield 25-25 | — | Gloves#1 |
 | Braided Cuffs | 編織腕帶 | 45 | dexterity 0 intelligence 32 level 45 strength 32 | armour 64-64 energy_shield 19-19 | — | Gloves#1 |
 | Buckled Wraps | 帶扣裹手 | 45 | dexterity 32 intelligence 32 level 45 strength 0 | energy_shield 19-19 evasion 58-58 | — | Gloves#3 |
-| Burnished Gauntlets | 拋光護手 | 52 | dexterity 36 intelligence 0 level 52 strength 36 | armour 73-73 evasion 66-66 | — | Gloves#6 |
+| Burnished Gauntlets | 拋光護手 | 54 | dexterity 37 intelligence 0 level 54 strength 37 | armour 75-75 evasion 68-68 | — | Gloves#6 |
 | Cambric Wraps | 棉布裹手 | 51 | dexterity 35 intelligence 35 level 51 strength 0 | energy_shield 21-21 evasion 65-65 | — | Gloves#3 |
 | Captain Gauntlets | 隊長護手 | 51 | dexterity 35 intelligence 0 level 51 strength 35 | armour 72-72 evasion 65-65 | — | Gloves#6 |
 | Commander Gauntlets | 指揮官護手 | 70 | dexterity 48 intelligence 0 level 70 strength 48 | armour 94-94 evasion 85-85 | — | Gloves#6 |
 | Cultist Gauntlets | 教徒護手 | 75 | dexterity 52 intelligence 0 level 75 strength 52 | armour 98-98 evasion 90-90 | — | Gloves#6 |
+| Destroyer Mitts | — | 61 | dexterity 0 intelligence 0 level 61 strength 76 | armour 153-153 | — | Gloves#4 |
 | Detailed Mitts | 精細長手套 | 45 | dexterity 0 intelligence 0 level 45 strength 56 | armour 116-116 | — | Gloves#4 |
 | Doubled Gauntlets | 雙層護手 | 33 | dexterity 24 intelligence 0 level 33 strength 24 | armour 49-49 evasion 43-43 | — | Gloves#6 |
 | Elegant Mitts | 優雅長手套 | 51 | dexterity 0 intelligence 0 level 51 strength 64 | armour 130-130 | — | Gloves#4 |
 | Elegant Wraps | 優雅裹手 | 70 | dexterity 48 intelligence 48 level 70 strength 0 | energy_shield 26-26 evasion 85-85 | — | Gloves#3 |
 | Embellished Gloves | 點綴手套 | 51 | dexterity 0 intelligence 64 level 51 strength 0 | energy_shield 37-37 | — | Gloves#2 |
-| Embroidered Gloves | 刺繡手套 | 52 | dexterity 0 intelligence 64 level 52 strength 0 | energy_shield 38-38 | — | Gloves#2 |
-| Engraved Bracers | 紋刻護腕 | 65 | dexterity 80 intelligence 0 level 65 strength 0 | evasion 148-148 | — | Gloves#5 |
+| Embroidered Gloves | 刺繡手套 | 54 | dexterity 0 intelligence 67 level 54 strength 0 | energy_shield 39-39 | — | Gloves#2 |
+| Engraved Bracers | 紋刻護腕 | 61 | dexterity 76 intelligence 0 level 61 strength 0 | evasion 139-139 | — | Gloves#5 |
 | Feathered Mitts | 羽毛長手套 | 59 | dexterity 0 intelligence 0 level 59 strength 73 | armour 149-149 | — | Gloves#4 |
 | Fine Bracers | 精良護腕 | 45 | dexterity 56 intelligence 0 level 45 strength 0 | evasion 105-105 | — | Gloves#5 |
 | Firm Bracers | 穩固護腕 | 11 | dexterity 16 intelligence 0 level 11 strength 0 | evasion 31-31 | — | Gloves#5 |
-| Furtive Wraps | 隱秘裹手 | 52 | dexterity 36 intelligence 36 level 52 strength 0 | energy_shield 21-21 evasion 66-66 | — | Gloves#3 |
+| Furtive Wraps | 隱秘裹手 | 54 | dexterity 37 intelligence 37 level 54 strength 0 | energy_shield 21-21 evasion 68-68 | — | Gloves#3 |
 | Gauze Wraps | 紗布裹手 | 4 | dexterity 6 intelligence 6 level 4 strength 0 | energy_shield 6-6 evasion 9-9 | — | Gloves#3 |
 | Gleaming Cuffs | 輝光腕帶 | 75 | dexterity 0 intelligence 52 level 75 strength 52 | armour 94-94 energy_shield 26-26 | — | Gloves#1 |
 | Gold Gloves | 黃金手套 | 59 | dexterity 0 intelligence 73 level 59 strength 0 | energy_shield 42-42 | — | Gloves#2 |
@@ -44,7 +45,7 @@
 | Grand Bracers | 宏偉護腕 | 70 | dexterity 87 intelligence 0 level 70 strength 0 | evasion 155-155 | — | Gloves#5 |
 | Grand Manchettes | 宏偉手鐲 | 65 | dexterity 32 intelligence 32 level 65 strength 32 | armour 60-60 energy_shield 17-17 evasion 54-54 | — | Gloves#7 |
 | Grim Gloves | 冷酷手套 | 65 | dexterity 0 intelligence 80 level 65 strength 0 | energy_shield 45-45 | — | Gloves#2 |
-| Hardened Bracers | — | 52 | dexterity 64 intelligence 0 level 52 strength 0 | evasion 120-120 | — | Gloves#5 |
+| Hardened Bracers | — | 54 | dexterity 67 intelligence 0 level 54 strength 0 | evasion 124-124 | — | Gloves#5 |
 | Heirloom Cuffs | 家傳腕帶 | 51 | dexterity 0 intelligence 35 level 51 strength 35 | armour 72-72 energy_shield 21-21 | — | Gloves#1 |
 | Hunting Bracers | 狩獵護腕 | 45 | dexterity 56 intelligence 0 level 45 strength 0 | evasion 105-105 | — | Gloves#5 |
 | Intricate Gloves | 精妙手套 | 33 | dexterity 0 intelligence 42 level 33 strength 0 | energy_shield 27-27 | — | Gloves#2 |
@@ -59,18 +60,19 @@
 | Ominous Gloves | 惡兆手套 | 45 | dexterity 0 intelligence 56 level 45 strength 0 | energy_shield 34-34 | — | Gloves#2 |
 | Opulent Gloves | 奢靡手套 | 70 | dexterity 0 intelligence 87 level 70 strength 0 | energy_shield 48-48 | — | Gloves#2 |
 | Ornate Cuffs | 華麗腕帶 | 59 | dexterity 0 intelligence 41 level 59 strength 41 | armour 82-82 energy_shield 23-23 | — | Gloves#1 |
-| Ornate Gauntlets | 華麗護手 | 65 | dexterity 44 intelligence 0 level 65 strength 44 | armour 89-89 evasion 81-81 | — | Gloves#6 |
+| Ornate Gauntlets | 華麗護手 | 61 | dexterity 42 intelligence 0 level 61 strength 42 | armour 84-84 evasion 77-77 | — | Gloves#6 |
 | Ornate Mitts | 華麗長手套 | 70 | dexterity 0 intelligence 0 level 70 strength 87 | armour 171-171 | — | Gloves#4 |
 | Pauascale Gloves | 海靈鱗手套 | 45 | dexterity 0 intelligence 56 level 45 strength 0 | energy_shield 34-34 | — | Gloves#2 |
 | Plate Gauntlets | 鎧甲護手 | 45 | dexterity 32 intelligence 0 level 45 strength 32 | armour 64-64 evasion 58-58 | — | Gloves#6 |
 | Plated Mitts | 鎧甲長手套 | 45 | dexterity 0 intelligence 0 level 45 strength 56 | armour 116-116 | — | Gloves#4 |
 | Polished Bracers | 亮澤護腕 | 80 | dexterity 101 intelligence 0 level 80 strength 0 | evasion 170-170 | — | Gloves#5 |
 | Refined Bracers | 精製護腕 | 54 | dexterity 67 intelligence 0 level 54 strength 0 | evasion 124-124 | — | Gloves#5 |
-| Righteous Cuffs | — | 52 | dexterity 0 intelligence 36 level 52 strength 36 | armour 73-73 energy_shield 21-21 | — | Gloves#1 |
+| Righteous Cuffs | — | 54 | dexterity 0 intelligence 37 level 54 strength 37 | armour 75-75 energy_shield 21-21 | — | Gloves#1 |
 | Ringmail Gauntlets | 環鎖護手 | 6 | dexterity 6 intelligence 0 level 6 strength 6 | armour 14-14 evasion 11-11 | — | Gloves#6 |
 | Riveted Mitts | 鉚接長手套 | 11 | dexterity 0 intelligence 0 level 11 strength 16 | armour 38-38 | — | Gloves#4 |
 | Rope Cuffs | 繩索腕帶 | 5 | dexterity 0 intelligence 6 level 5 strength 6 | armour 13-13 energy_shield 6-6 | — | Gloves#1 |
 | Runeforged Adherent Cuffs | 符鍛追隨者腕帶 | 80 | dexterity 0 intelligence 55 level 80 strength 55 | armour 39-39 energy_shield 11-11 | — | Gloves#1 |
+| Runeforged Adorned Gloves | — | 61 | dexterity 0 intelligence 76 level 61 strength 0 | energy_shield 39-39 | — | Gloves#2 |
 | Runeforged Adorned Wraps | 符鍛裝飾裹手 | 59 | dexterity 41 intelligence 41 level 59 strength 0 | energy_shield 20-20 evasion 65-65 | — | Gloves#3 |
 | Runeforged Aged Cuffs | 符鍛陳舊腕帶 | 16 | dexterity 0 intelligence 13 level 16 strength 13 | armour 27-27 energy_shield 10-10 | — | Gloves#1 |
 | Runeforged Ancient Cuffs | 符鍛遠古腕帶 | 70 | dexterity 0 intelligence 48 level 70 strength 48 | armour 66-66 energy_shield 18-18 | — | Gloves#1 |
@@ -82,20 +84,26 @@
 | Runeforged Bound Bracers | 符鍛緊縛護腕 | 16 | dexterity 22 intelligence 0 level 16 strength 0 | evasion 42-42 | — | Gloves#5 |
 | Runeforged Bound Cuffs | 符鍛綑綁腕帶 | 65 | dexterity 0 intelligence 44 level 65 strength 44 | armour 84-84 energy_shield 23-23 | — | Gloves#1 |
 | Runeforged Buckled Wraps | 符鍛帶扣裹手 | 45 | dexterity 32 intelligence 32 level 45 strength 0 | energy_shield 19-19 evasion 58-58 | — | Gloves#3 |
+| Runeforged Burnished Gauntlets | — | 54 | dexterity 37 intelligence 0 level 54 strength 37 | armour 75-75 evasion 68-68 | — | Gloves#6 |
 | Runeforged Commander Gauntlets | 符鍛指揮官護手 | 70 | dexterity 48 intelligence 0 level 70 strength 48 | armour 66-66 evasion 60-60 | — | Gloves#6 |
 | Runeforged Cultist Gauntlets | 符鍛教徒護手 | 75 | dexterity 52 intelligence 0 level 75 strength 52 | armour 89-89 evasion 81-81 | — | Gloves#6 |
+| Runeforged Destroyer Mitts | — | 61 | dexterity 0 intelligence 0 level 61 strength 76 | armour 141-141 | — | Gloves#4 |
 | Runeforged Detailed Mitts | 符鍛精細長手套 | 45 | dexterity 0 intelligence 0 level 45 strength 56 | armour 116-116 | — | Gloves#4 |
 | Runeforged Doubled Gauntlets | 符鍛雙層護手 | 33 | dexterity 24 intelligence 0 level 33 strength 24 | armour 49-49 evasion 43-43 | — | Gloves#6 |
 | Runeforged Elegant Wraps | 符鍛優雅裹手 | 70 | dexterity 48 intelligence 48 level 70 strength 0 | energy_shield 18-18 evasion 60-60 | — | Gloves#3 |
+| Runeforged Embroidered Gloves | — | 54 | dexterity 0 intelligence 67 level 54 strength 0 | energy_shield 39-39 | — | Gloves#2 |
+| Runeforged Engraved Bracers | — | 61 | dexterity 76 intelligence 0 level 61 strength 0 | evasion 128-128 | — | Gloves#5 |
 | Runeforged Feathered Mitts | 符鍛羽毛長手套 | 59 | dexterity 0 intelligence 0 level 59 strength 73 | armour 137-137 | — | Gloves#4 |
 | Runeforged Fine Bracers | 符鍛精良護腕 | 45 | dexterity 56 intelligence 0 level 45 strength 0 | evasion 105-105 | — | Gloves#5 |
 | Runeforged Firm Bracers | 符鍛穩固護腕 | 11 | dexterity 16 intelligence 0 level 11 strength 0 | evasion 31-31 | — | Gloves#5 |
+| Runeforged Furtive Wraps | — | 54 | dexterity 37 intelligence 37 level 54 strength 0 | energy_shield 21-21 evasion 68-68 | — | Gloves#3 |
 | Runeforged Gauze Wraps | 符鍛紗布裹手 | 4 | dexterity 6 intelligence 6 level 4 strength 0 | energy_shield 6-6 evasion 9-9 | — | Gloves#3 |
 | Runeforged Gleaming Cuffs | 符鍛輝光腕帶 | 75 | dexterity 0 intelligence 52 level 75 strength 52 | armour 93-93 energy_shield 26-26 | — | Gloves#1 |
 | Runeforged Gold Gloves | 符鍛黃金手套 | 59 | dexterity 0 intelligence 73 level 59 strength 0 | energy_shield 33-33 | — | Gloves#2 |
 | Runeforged Goldcast Cuffs | 符鍛金鑄腕帶 | 33 | dexterity 0 intelligence 24 level 33 strength 24 | armour 49-49 energy_shield 15-15 | — | Gloves#1 |
 | Runeforged Grand Bracers | 符鍛宏偉護腕 | 70 | dexterity 87 intelligence 0 level 70 strength 0 | evasion 109-109 | — | Gloves#5 |
 | Runeforged Grim Gloves | 符鍛冷酷手套 | 65 | dexterity 0 intelligence 80 level 65 strength 0 | energy_shield 42-42 | — | Gloves#2 |
+| Runeforged Hardened Bracers | — | 54 | dexterity 67 intelligence 0 level 54 strength 0 | evasion 124-124 | — | Gloves#5 |
 | Runeforged Intricate Gloves | 符鍛精妙手套 | 33 | dexterity 0 intelligence 42 level 33 strength 0 | energy_shield 27-27 | — | Gloves#2 |
 | Runeforged Jewelled Gloves | 符鍛寶石手套 | 26 | dexterity 0 intelligence 34 level 26 strength 0 | energy_shield 23-23 | — | Gloves#2 |
 | Runeforged Kalguuran Cuffs | 符鍛卡爾葛腕帶 | 45 | dexterity 0 intelligence 32 level 45 strength 32 | armour 64-64 energy_shield 19-19 | — | Gloves#1 |
@@ -106,16 +114,19 @@
 | Runeforged Moulded Mitts | 符鍛鑄模長手套 | 33 | dexterity 0 intelligence 0 level 33 strength 42 | armour 89-89 | — | Gloves#4 |
 | Runeforged Opulent Gloves | 符鍛奢靡手套 | 70 | dexterity 0 intelligence 87 level 70 strength 0 | energy_shield 33-33 | — | Gloves#2 |
 | Runeforged Ornate Cuffs | 符鍛華麗腕帶 | 59 | dexterity 0 intelligence 41 level 59 strength 41 | armour 69-69 energy_shield 19-19 | — | Gloves#1 |
+| Runeforged Ornate Gauntlets | — | 61 | dexterity 42 intelligence 0 level 61 strength 42 | armour 78-78 evasion 70-70 | — | Gloves#6 |
 | Runeforged Ornate Mitts | 符鍛華麗長手套 | 70 | dexterity 0 intelligence 0 level 70 strength 87 | armour 120-120 | — | Gloves#4 |
 | Runeforged Pauascale Gloves | 符鍛海靈鱗手套 | 45 | dexterity 0 intelligence 56 level 45 strength 0 | energy_shield 34-34 | — | Gloves#2 |
 | Runeforged Plate Gauntlets | 符鍛鎧甲護手 | 45 | dexterity 32 intelligence 0 level 45 strength 32 | armour 64-64 evasion 58-58 | — | Gloves#6 |
 | Runeforged Polished Bracers | 符鍛亮澤護腕 | 80 | dexterity 101 intelligence 0 level 80 strength 0 | evasion 77-77 | — | Gloves#5 |
 | Runeforged Refined Bracers | 符鍛精製護腕 | 54 | dexterity 67 intelligence 0 level 54 strength 0 | evasion 119-119 | — | Gloves#5 |
+| Runeforged Righteous Cuffs | — | 54 | dexterity 0 intelligence 37 level 54 strength 37 | armour 75-75 energy_shield 21-21 | — | Gloves#1 |
 | Runeforged Ringmail Gauntlets | 符鍛環鎖護手 | 6 | dexterity 6 intelligence 0 level 6 strength 6 | armour 14-14 evasion 11-11 | — | Gloves#6 |
 | Runeforged Riveted Mitts | 符鍛鉚接長手套 | 11 | dexterity 0 intelligence 0 level 11 strength 16 | armour 38-38 | — | Gloves#4 |
 | Runeforged Rope Cuffs | 符鍛繩索腕帶 | 5 | dexterity 0 intelligence 6 level 5 strength 6 | armour 13-13 energy_shield 6-6 | — | Gloves#1 |
 | Runeforged Sectioned Bracers | 符鍛分段護腕 | 28 | dexterity 36 intelligence 0 level 28 strength 0 | evasion 68-68 | — | Gloves#5 |
 | Runeforged Secured Wraps | 符鍛牢固裹手 | 80 | dexterity 55 intelligence 55 level 80 strength 0 | energy_shield 10-10 evasion 34-34 | — | Gloves#3 |
+| Runeforged Signet Cuffs | — | 61 | dexterity 0 intelligence 42 level 61 strength 42 | armour 78-78 energy_shield 22-22 | — | Gloves#1 |
 | Runeforged Sirenscale Gloves | 符鍛海妖鱗手套 | 80 | dexterity 0 intelligence 101 level 80 strength 0 | energy_shield 21-21 | — | Gloves#2 |
 | Runeforged Sombre Gloves | 符鍛暗淡手套 | 12 | dexterity 0 intelligence 17 level 12 strength 0 | energy_shield 15-15 | — | Gloves#2 |
 | Runeforged Spiked Bracers | 符鍛尖刺護腕 | 59 | dexterity 73 intelligence 0 level 59 strength 0 | evasion 113-113 | — | Gloves#5 |
@@ -127,7 +138,9 @@
 | Runeforged Stocky Mitts | 符鍛結實長手套 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | armour 15-15 | — | Gloves#4 |
 | Runeforged Suede Bracers | 符鍛麂皮護腕 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | evasion 10-10 | — | Gloves#5 |
 | Runeforged Tempered Mitts | 符鍛淬鍊長手套 | 16 | dexterity 0 intelligence 0 level 16 strength 22 | armour 49-49 | — | Gloves#4 |
+| Runeforged Titan Mitts | — | 54 | dexterity 0 intelligence 0 level 54 strength 67 | armour 137-137 | — | Gloves#4 |
 | Runeforged Torn Gloves | 符鍛撕裂手套 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | energy_shield 9-9 | — | Gloves#2 |
+| Runeforged Utility Wraps | — | 61 | dexterity 42 intelligence 42 level 61 strength 0 | energy_shield 22-22 evasion 70-70 | — | Gloves#3 |
 | Runeforged Vaal Gloves | 符鍛瓦爾手套 | 75 | dexterity 0 intelligence 94 level 75 strength 0 | energy_shield 49-49 | — | Gloves#2 |
 | Runeforged Vaal Mitts | 符鍛瓦爾長手套 | 75 | dexterity 0 intelligence 0 level 75 strength 94 | armour 169-169 | — | Gloves#4 |
 | Runeforged Vaal Wraps | 符鍛瓦爾裹手 | 75 | dexterity 52 intelligence 52 level 75 strength 0 | energy_shield 26-26 evasion 85-85 | — | Gloves#3 |
@@ -168,7 +181,7 @@
 | Runemastered Verisium Cuffs | 符煉維里西姆腕帶 | 55 | dexterity 0 intelligence 38 level 55 strength 38 | armour 73-73 energy_shield 21-21 | — | Gloves#1 |
 | Sectioned Bracers | 分段護腕 | 28 | dexterity 36 intelligence 0 level 28 strength 0 | evasion 68-68 | — | Gloves#5 |
 | Secured Wraps | 牢固裹手 | 80 | dexterity 55 intelligence 55 level 80 strength 0 | energy_shield 29-29 evasion 94-94 | — | Gloves#3 |
-| Signet Cuffs | — | 65 | dexterity 0 intelligence 44 level 65 strength 44 | armour 89-89 energy_shield 25-25 | — | Gloves#1 |
+| Signet Cuffs | — | 61 | dexterity 0 intelligence 42 level 61 strength 42 | armour 84-84 energy_shield 24-24 | — | Gloves#1 |
 | Sirenscale Gloves | 海妖鱗手套 | 80 | dexterity 0 intelligence 101 level 80 strength 0 | energy_shield 54-54 | — | Gloves#2 |
 | Sombre Gloves | 暗淡手套 | 12 | dexterity 0 intelligence 17 level 12 strength 0 | energy_shield 15-15 | — | Gloves#2 |
 | Spiked Bracers | 尖刺護腕 | 59 | dexterity 73 intelligence 0 level 59 strength 0 | evasion 135-135 | — | Gloves#5 |
@@ -182,9 +195,9 @@
 | Swift Bracers | 迅疾護腕 | 51 | dexterity 64 intelligence 0 level 51 strength 0 | evasion 118-118 | — | Gloves#5 |
 | Tempered Mitts | 淬鍊長手套 | 16 | dexterity 0 intelligence 0 level 16 strength 22 | armour 49-49 | — | Gloves#4 |
 | Tethering Bands | 解脫纏帶 | 65 | dexterity 0 intelligence 55 level 65 strength 55 | armour 98-98 energy_shield 27-27 | — | Gloves#1 |
-| Titan Mitts | 泰坦長手套 | 52 | dexterity 0 intelligence 0 level 52 strength 64 | armour 132-132 | — | Gloves#4 |
+| Titan Mitts | 泰坦長手套 | 54 | dexterity 0 intelligence 0 level 54 strength 67 | armour 137-137 | — | Gloves#4 |
 | Torn Gloves | 撕裂手套 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | energy_shield 9-9 | — | Gloves#2 |
-| Utility Wraps | 實用裹手 | 65 | dexterity 44 intelligence 44 level 65 strength 0 | energy_shield 25-25 evasion 81-81 | — | Gloves#3 |
+| Utility Wraps | 實用裹手 | 61 | dexterity 42 intelligence 42 level 61 strength 0 | energy_shield 24-24 evasion 77-77 | — | Gloves#3 |
 | Vaal Gloves | 瓦爾手套 | 75 | dexterity 0 intelligence 94 level 75 strength 0 | energy_shield 51-51 | — | Gloves#2 |
 | Vaal Mitts | 瓦爾長手套 | 75 | dexterity 0 intelligence 0 level 75 strength 94 | armour 179-179 | — | Gloves#4 |
 | Vaal Wraps | 瓦爾裹手 | 75 | dexterity 52 intelligence 52 level 75 strength 0 | energy_shield 27-27 evasion 90-90 | — | Gloves#3 |
@@ -193,7 +206,7 @@
 
 ## 词缀池 Gloves#1
 
-适用底子:Adherent Cuffs、Aged Cuffs、Ancient Cuffs、Bound Cuffs、Braided Cuffs、Gleaming Cuffs、Goldcast Cuffs、Heirloom Cuffs、Kalguuran Cuffs、Ornate Cuffs、Righteous Cuffs、Rope Cuffs、Runeforged Adherent Cuffs、Runeforged Aged Cuffs、Runeforged Ancient Cuffs、Runeforged Bound Cuffs、Runeforged Gleaming Cuffs、Runeforged Goldcast Cuffs、Runeforged Kalguuran Cuffs、Runeforged Ornate Cuffs、Runeforged Rope Cuffs、Runemastered Aged Cuffs、Runemastered Goldcast Cuffs、Runemastered Rope Cuffs、Runemastered Verisium Cuffs、Signet Cuffs、Tethering Bands
+适用底子:Adherent Cuffs、Aged Cuffs、Ancient Cuffs、Bound Cuffs、Braided Cuffs、Gleaming Cuffs、Goldcast Cuffs、Heirloom Cuffs、Kalguuran Cuffs、Ornate Cuffs、Righteous Cuffs、Rope Cuffs、Runeforged Adherent Cuffs、Runeforged Aged Cuffs、Runeforged Ancient Cuffs、Runeforged Bound Cuffs、Runeforged Gleaming Cuffs、Runeforged Goldcast Cuffs、Runeforged Kalguuran Cuffs、Runeforged Ornate Cuffs、Runeforged Righteous Cuffs、Runeforged Rope Cuffs、Runeforged Signet Cuffs、Runemastered Aged Cuffs、Runemastered Goldcast Cuffs、Runemastered Rope Cuffs、Runemastered Verisium Cuffs、Signet Cuffs、Tethering Bands
 
 ### 前缀
 
@@ -243,11 +256,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Athlete's | 60 | +(120-149) to maximum Life | 1000 |
-| T2 | Virile | 54 | +(100-119) to maximum Life | 1000 |
-| T3 | Rotund | 46 | +(85-99) to maximum Life | 1000 |
-| T4 | Robust | 38 | +(70-84) to maximum Life | 1000 |
-| T5 | Stout | 33 | +(60-69) to maximum Life | 1000 |
+| T1 | Athlete's | 60 | +(140-159) to maximum Life | 1000 |
+| T2 | Virile | 54 | +(120-139) to maximum Life | 1000 |
+| T3 | Rotund | 46 | +(100-119) to maximum Life | 1000 |
+| T4 | Robust | 38 | +(80-99) to maximum Life | 1000 |
+| T5 | Stout | 33 | +(60-79) to maximum Life | 1000 |
 | T6 | Stalwart | 24 | +(40-59) to maximum Life | 1000 |
 | T7 | Sanguine | 16 | +(30-39) to maximum Life | 1000 |
 | T8 | Healthy | 6 | +(20-29) to maximum Life | 1000 |
@@ -363,15 +376,15 @@
 | T7 | of the Penguin | 14 | +(11-15)% to Cold Resistance | 1000 |
 | T8 | of the Seal | 1 | +(6-10)% to Cold Resistance | 1000 |
 
-#### CriticalStrikeMultiplier:#% increased Critical Damage Bonus(交易网站 explicit.stat_3556824919;繁中 增加#%暴擊傷害加成)
+#### CriticalStrikeChance:#% increased Critical Hit Chance(交易网站 explicit.stat_587431675;繁中 增加#%暴擊率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ferocity | 59 | (30-34)% increased Critical Damage Bonus | 250 |
-| T2 | of Fury | 45 | (25-29)% increased Critical Damage Bonus | 500 |
-| T3 | of Rage | 31 | (20-24)% increased Critical Damage Bonus | 1000 |
-| T4 | of Anger | 21 | (15-19)% increased Critical Damage Bonus | 1000 |
-| T5 | of Ire | 8 | (10-14)% increased Critical Damage Bonus | 1000 |
+| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
+| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
+| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
+| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
+| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
@@ -534,7 +547,7 @@
 
 ## 词缀池 Gloves#2
 
-适用底子:Adorned Gloves、Baroque Gloves、Embellished Gloves、Embroidered Gloves、Gold Gloves、Grim Gloves、Intricate Gloves、Jewelled Gloves、Ominous Gloves、Opulent Gloves、Pauascale Gloves、Runeforged Baroque Gloves、Runeforged Gold Gloves、Runeforged Grim Gloves、Runeforged Intricate Gloves、Runeforged Jewelled Gloves、Runeforged Opulent Gloves、Runeforged Pauascale Gloves、Runeforged Sirenscale Gloves、Runeforged Sombre Gloves、Runeforged Stitched Gloves、Runeforged Torn Gloves、Runeforged Vaal Gloves、Runemastered Embroidered Gloves、Runemastered Intricate Gloves、Runemastered Jewelled Gloves、Runemastered Pauascale Gloves、Runemastered Sombre Gloves、Runemastered Stitched Gloves、Runemastered Torn Gloves、Sirenscale Gloves、Sombre Gloves、Stitched Gloves、Torn Gloves、Vaal Gloves
+适用底子:Adorned Gloves、Baroque Gloves、Embellished Gloves、Embroidered Gloves、Gold Gloves、Grim Gloves、Intricate Gloves、Jewelled Gloves、Ominous Gloves、Opulent Gloves、Pauascale Gloves、Runeforged Adorned Gloves、Runeforged Baroque Gloves、Runeforged Embroidered Gloves、Runeforged Gold Gloves、Runeforged Grim Gloves、Runeforged Intricate Gloves、Runeforged Jewelled Gloves、Runeforged Opulent Gloves、Runeforged Pauascale Gloves、Runeforged Sirenscale Gloves、Runeforged Sombre Gloves、Runeforged Stitched Gloves、Runeforged Torn Gloves、Runeforged Vaal Gloves、Runemastered Embroidered Gloves、Runemastered Intricate Gloves、Runemastered Jewelled Gloves、Runemastered Pauascale Gloves、Runemastered Sombre Gloves、Runemastered Stitched Gloves、Runemastered Torn Gloves、Sirenscale Gloves、Sombre Gloves、Stitched Gloves、Torn Gloves、Vaal Gloves
 
 ### 前缀
 
@@ -584,11 +597,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Athlete's | 60 | +(120-149) to maximum Life | 1000 |
-| T2 | Virile | 54 | +(100-119) to maximum Life | 1000 |
-| T3 | Rotund | 46 | +(85-99) to maximum Life | 1000 |
-| T4 | Robust | 38 | +(70-84) to maximum Life | 1000 |
-| T5 | Stout | 33 | +(60-69) to maximum Life | 1000 |
+| T1 | Athlete's | 60 | +(140-159) to maximum Life | 1000 |
+| T2 | Virile | 54 | +(120-139) to maximum Life | 1000 |
+| T3 | Rotund | 46 | +(100-119) to maximum Life | 1000 |
+| T4 | Robust | 38 | +(80-99) to maximum Life | 1000 |
+| T5 | Stout | 33 | +(60-79) to maximum Life | 1000 |
 | T6 | Stalwart | 24 | +(40-59) to maximum Life | 1000 |
 | T7 | Sanguine | 16 | +(30-39) to maximum Life | 1000 |
 | T8 | Healthy | 6 | +(20-29) to maximum Life | 1000 |
@@ -697,15 +710,15 @@
 | T7 | of the Penguin | 14 | +(11-15)% to Cold Resistance | 1000 |
 | T8 | of the Seal | 1 | +(6-10)% to Cold Resistance | 1000 |
 
-#### CriticalStrikeMultiplier:#% increased Critical Damage Bonus(交易网站 explicit.stat_3556824919;繁中 增加#%暴擊傷害加成)
+#### CriticalStrikeChance:#% increased Critical Hit Chance(交易网站 explicit.stat_587431675;繁中 增加#%暴擊率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ferocity | 59 | (30-34)% increased Critical Damage Bonus | 250 |
-| T2 | of Fury | 45 | (25-29)% increased Critical Damage Bonus | 500 |
-| T3 | of Rage | 31 | (20-24)% increased Critical Damage Bonus | 1000 |
-| T4 | of Anger | 21 | (15-19)% increased Critical Damage Bonus | 1000 |
-| T5 | of Ire | 8 | (10-14)% increased Critical Damage Bonus | 1000 |
+| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
+| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
+| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
+| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
+| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
@@ -855,7 +868,7 @@
 
 ## 词缀池 Gloves#3
 
-适用底子:Adorned Wraps、Bandage Wraps、Buckled Wraps、Cambric Wraps、Elegant Wraps、Furtive Wraps、Gauze Wraps、Linen Wraps、Runeforged Adorned Wraps、Runeforged Buckled Wraps、Runeforged Elegant Wraps、Runeforged Gauze Wraps、Runeforged Linen Wraps、Runeforged Secured Wraps、Runeforged Spiral Wraps、Runeforged Vaal Wraps、Runeforged War Wraps、Runemastered Furtive Wraps、Runemastered Gauze Wraps、Runemastered Linen Wraps、Runemastered Spiral Wraps、Runemastered Utility Wraps、Secured Wraps、Spiral Wraps、Utility Wraps、Vaal Wraps、War Wraps
+适用底子:Adorned Wraps、Bandage Wraps、Buckled Wraps、Cambric Wraps、Elegant Wraps、Furtive Wraps、Gauze Wraps、Linen Wraps、Runeforged Adorned Wraps、Runeforged Buckled Wraps、Runeforged Elegant Wraps、Runeforged Furtive Wraps、Runeforged Gauze Wraps、Runeforged Linen Wraps、Runeforged Secured Wraps、Runeforged Spiral Wraps、Runeforged Utility Wraps、Runeforged Vaal Wraps、Runeforged War Wraps、Runemastered Furtive Wraps、Runemastered Gauze Wraps、Runemastered Linen Wraps、Runemastered Spiral Wraps、Runemastered Utility Wraps、Secured Wraps、Spiral Wraps、Utility Wraps、Vaal Wraps、War Wraps
 
 ### 前缀
 
@@ -905,11 +918,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Athlete's | 60 | +(120-149) to maximum Life | 1000 |
-| T2 | Virile | 54 | +(100-119) to maximum Life | 1000 |
-| T3 | Rotund | 46 | +(85-99) to maximum Life | 1000 |
-| T4 | Robust | 38 | +(70-84) to maximum Life | 1000 |
-| T5 | Stout | 33 | +(60-69) to maximum Life | 1000 |
+| T1 | Athlete's | 60 | +(140-159) to maximum Life | 1000 |
+| T2 | Virile | 54 | +(120-139) to maximum Life | 1000 |
+| T3 | Rotund | 46 | +(100-119) to maximum Life | 1000 |
+| T4 | Robust | 38 | +(80-99) to maximum Life | 1000 |
+| T5 | Stout | 33 | +(60-79) to maximum Life | 1000 |
 | T6 | Stalwart | 24 | +(40-59) to maximum Life | 1000 |
 | T7 | Sanguine | 16 | +(30-39) to maximum Life | 1000 |
 | T8 | Healthy | 6 | +(20-29) to maximum Life | 1000 |
@@ -1015,15 +1028,15 @@
 | T7 | of the Penguin | 14 | +(11-15)% to Cold Resistance | 1000 |
 | T8 | of the Seal | 1 | +(6-10)% to Cold Resistance | 1000 |
 
-#### CriticalStrikeMultiplier:#% increased Critical Damage Bonus(交易网站 explicit.stat_3556824919;繁中 增加#%暴擊傷害加成)
+#### CriticalStrikeChance:#% increased Critical Hit Chance(交易网站 explicit.stat_587431675;繁中 增加#%暴擊率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ferocity | 59 | (30-34)% increased Critical Damage Bonus | 250 |
-| T2 | of Fury | 45 | (25-29)% increased Critical Damage Bonus | 500 |
-| T3 | of Rage | 31 | (20-24)% increased Critical Damage Bonus | 1000 |
-| T4 | of Anger | 21 | (15-19)% increased Critical Damage Bonus | 1000 |
-| T5 | of Ire | 8 | (10-14)% increased Critical Damage Bonus | 1000 |
+| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
+| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
+| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
+| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
+| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
@@ -1183,7 +1196,7 @@
 
 ## 词缀池 Gloves#4
 
-适用底子:Ancient Mitts、Bolstered Mitts、Detailed Mitts、Elegant Mitts、Feathered Mitts、Knightly Mitts、Massive Mitts、Moulded Mitts、Ornate Mitts、Plated Mitts、Riveted Mitts、Runeforged Ancient Mitts、Runeforged Bolstered Mitts、Runeforged Detailed Mitts、Runeforged Feathered Mitts、Runeforged Knightly Mitts、Runeforged Massive Mitts、Runeforged Moulded Mitts、Runeforged Ornate Mitts、Runeforged Riveted Mitts、Runeforged Stocky Mitts、Runeforged Tempered Mitts、Runeforged Vaal Mitts、Runemastered Bolstered Mitts、Runemastered Moulded Mitts、Runemastered Riveted Mitts、Runemastered Stocky Mitts、Runemastered Tempered Mitts、Runemastered Titan Mitts、Stocky Mitts、Tempered Mitts、Titan Mitts、Vaal Mitts
+适用底子:Ancient Mitts、Bolstered Mitts、Destroyer Mitts、Detailed Mitts、Elegant Mitts、Feathered Mitts、Knightly Mitts、Massive Mitts、Moulded Mitts、Ornate Mitts、Plated Mitts、Riveted Mitts、Runeforged Ancient Mitts、Runeforged Bolstered Mitts、Runeforged Destroyer Mitts、Runeforged Detailed Mitts、Runeforged Feathered Mitts、Runeforged Knightly Mitts、Runeforged Massive Mitts、Runeforged Moulded Mitts、Runeforged Ornate Mitts、Runeforged Riveted Mitts、Runeforged Stocky Mitts、Runeforged Tempered Mitts、Runeforged Titan Mitts、Runeforged Vaal Mitts、Runemastered Bolstered Mitts、Runemastered Moulded Mitts、Runemastered Riveted Mitts、Runemastered Stocky Mitts、Runemastered Tempered Mitts、Runemastered Titan Mitts、Stocky Mitts、Tempered Mitts、Titan Mitts、Vaal Mitts
 
 ### 前缀
 
@@ -1233,11 +1246,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Athlete's | 60 | +(120-149) to maximum Life | 1000 |
-| T2 | Virile | 54 | +(100-119) to maximum Life | 1000 |
-| T3 | Rotund | 46 | +(85-99) to maximum Life | 1000 |
-| T4 | Robust | 38 | +(70-84) to maximum Life | 1000 |
-| T5 | Stout | 33 | +(60-69) to maximum Life | 1000 |
+| T1 | Athlete's | 60 | +(140-159) to maximum Life | 1000 |
+| T2 | Virile | 54 | +(120-139) to maximum Life | 1000 |
+| T3 | Rotund | 46 | +(100-119) to maximum Life | 1000 |
+| T4 | Robust | 38 | +(80-99) to maximum Life | 1000 |
+| T5 | Stout | 33 | +(60-79) to maximum Life | 1000 |
 | T6 | Stalwart | 24 | +(40-59) to maximum Life | 1000 |
 | T7 | Sanguine | 16 | +(30-39) to maximum Life | 1000 |
 | T8 | Healthy | 6 | +(20-29) to maximum Life | 1000 |
@@ -1356,15 +1369,15 @@
 | T7 | of the Penguin | 14 | +(11-15)% to Cold Resistance | 1000 |
 | T8 | of the Seal | 1 | +(6-10)% to Cold Resistance | 1000 |
 
-#### CriticalStrikeMultiplier:#% increased Critical Damage Bonus(交易网站 explicit.stat_3556824919;繁中 增加#%暴擊傷害加成)
+#### CriticalStrikeChance:#% increased Critical Hit Chance(交易网站 explicit.stat_587431675;繁中 增加#%暴擊率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ferocity | 59 | (30-34)% increased Critical Damage Bonus | 250 |
-| T2 | of Fury | 45 | (25-29)% increased Critical Damage Bonus | 500 |
-| T3 | of Rage | 31 | (20-24)% increased Critical Damage Bonus | 1000 |
-| T4 | of Anger | 21 | (15-19)% increased Critical Damage Bonus | 1000 |
-| T5 | of Ire | 8 | (10-14)% increased Critical Damage Bonus | 1000 |
+| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
+| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
+| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
+| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
+| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
@@ -1508,7 +1521,7 @@
 
 ## 词缀池 Gloves#5
 
-适用底子:Barbed Bracers、Bound Bracers、Engraved Bracers、Fine Bracers、Firm Bracers、Grand Bracers、Hardened Bracers、Hunting Bracers、Polished Bracers、Refined Bracers、Runeforged Barbed Bracers、Runeforged Bound Bracers、Runeforged Fine Bracers、Runeforged Firm Bracers、Runeforged Grand Bracers、Runeforged Polished Bracers、Runeforged Refined Bracers、Runeforged Sectioned Bracers、Runeforged Spiked Bracers、Runeforged Spined Bracers、Runeforged Stalking Bracers、Runeforged Suede Bracers、Runemastered Fine Bracers、Runemastered Firm Bracers、Runemastered Sectioned Bracers、Runemastered Spined Bracers、Runemastered Suede Bracers、Sectioned Bracers、Spiked Bracers、Spined Bracers、Stalking Bracers、Suede Bracers、Swift Bracers
+适用底子:Barbed Bracers、Bound Bracers、Engraved Bracers、Fine Bracers、Firm Bracers、Grand Bracers、Hardened Bracers、Hunting Bracers、Polished Bracers、Refined Bracers、Runeforged Barbed Bracers、Runeforged Bound Bracers、Runeforged Engraved Bracers、Runeforged Fine Bracers、Runeforged Firm Bracers、Runeforged Grand Bracers、Runeforged Hardened Bracers、Runeforged Polished Bracers、Runeforged Refined Bracers、Runeforged Sectioned Bracers、Runeforged Spiked Bracers、Runeforged Spined Bracers、Runeforged Stalking Bracers、Runeforged Suede Bracers、Runemastered Fine Bracers、Runemastered Firm Bracers、Runemastered Sectioned Bracers、Runemastered Spined Bracers、Runemastered Suede Bracers、Sectioned Bracers、Spiked Bracers、Spined Bracers、Stalking Bracers、Suede Bracers、Swift Bracers
 
 ### 前缀
 
@@ -1558,11 +1571,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Athlete's | 60 | +(120-149) to maximum Life | 1000 |
-| T2 | Virile | 54 | +(100-119) to maximum Life | 1000 |
-| T3 | Rotund | 46 | +(85-99) to maximum Life | 1000 |
-| T4 | Robust | 38 | +(70-84) to maximum Life | 1000 |
-| T5 | Stout | 33 | +(60-69) to maximum Life | 1000 |
+| T1 | Athlete's | 60 | +(140-159) to maximum Life | 1000 |
+| T2 | Virile | 54 | +(120-139) to maximum Life | 1000 |
+| T3 | Rotund | 46 | +(100-119) to maximum Life | 1000 |
+| T4 | Robust | 38 | +(80-99) to maximum Life | 1000 |
+| T5 | Stout | 33 | +(60-79) to maximum Life | 1000 |
 | T6 | Stalwart | 24 | +(40-59) to maximum Life | 1000 |
 | T7 | Sanguine | 16 | +(30-39) to maximum Life | 1000 |
 | T8 | Healthy | 6 | +(20-29) to maximum Life | 1000 |
@@ -1671,15 +1684,15 @@
 | T7 | of the Penguin | 14 | +(11-15)% to Cold Resistance | 1000 |
 | T8 | of the Seal | 1 | +(6-10)% to Cold Resistance | 1000 |
 
-#### CriticalStrikeMultiplier:#% increased Critical Damage Bonus(交易网站 explicit.stat_3556824919;繁中 增加#%暴擊傷害加成)
+#### CriticalStrikeChance:#% increased Critical Hit Chance(交易网站 explicit.stat_587431675;繁中 增加#%暴擊率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ferocity | 59 | (30-34)% increased Critical Damage Bonus | 250 |
-| T2 | of Fury | 45 | (25-29)% increased Critical Damage Bonus | 500 |
-| T3 | of Rage | 31 | (20-24)% increased Critical Damage Bonus | 1000 |
-| T4 | of Anger | 21 | (15-19)% increased Critical Damage Bonus | 1000 |
-| T5 | of Ire | 8 | (10-14)% increased Critical Damage Bonus | 1000 |
+| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
+| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
+| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
+| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
+| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
@@ -1820,7 +1833,7 @@
 
 ## 词缀池 Gloves#6
 
-适用底子:Blacksteel Gauntlets、Burnished Gauntlets、Captain Gauntlets、Commander Gauntlets、Cultist Gauntlets、Doubled Gauntlets、Ironmail Gauntlets、Layered Gauntlets、Ornate Gauntlets、Plate Gauntlets、Ringmail Gauntlets、Runeforged Blacksteel Gauntlets、Runeforged Commander Gauntlets、Runeforged Cultist Gauntlets、Runeforged Doubled Gauntlets、Runeforged Layered Gauntlets、Runeforged Plate Gauntlets、Runeforged Ringmail Gauntlets、Runeforged Steelmail Gauntlets、Runeforged Zealot Gauntlets、Runemastered Burnished Gauntlets、Runemastered Doubled Gauntlets、Runemastered Layered Gauntlets、Runemastered Plate Gauntlets、Runemastered Ringmail Gauntlets、Steelmail Gauntlets、Zealot Gauntlets
+适用底子:Blacksteel Gauntlets、Burnished Gauntlets、Captain Gauntlets、Commander Gauntlets、Cultist Gauntlets、Doubled Gauntlets、Ironmail Gauntlets、Layered Gauntlets、Ornate Gauntlets、Plate Gauntlets、Ringmail Gauntlets、Runeforged Blacksteel Gauntlets、Runeforged Burnished Gauntlets、Runeforged Commander Gauntlets、Runeforged Cultist Gauntlets、Runeforged Doubled Gauntlets、Runeforged Layered Gauntlets、Runeforged Ornate Gauntlets、Runeforged Plate Gauntlets、Runeforged Ringmail Gauntlets、Runeforged Steelmail Gauntlets、Runeforged Zealot Gauntlets、Runemastered Burnished Gauntlets、Runemastered Doubled Gauntlets、Runemastered Layered Gauntlets、Runemastered Plate Gauntlets、Runemastered Ringmail Gauntlets、Steelmail Gauntlets、Zealot Gauntlets
 
 ### 前缀
 
@@ -1870,11 +1883,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Athlete's | 60 | +(120-149) to maximum Life | 1000 |
-| T2 | Virile | 54 | +(100-119) to maximum Life | 1000 |
-| T3 | Rotund | 46 | +(85-99) to maximum Life | 1000 |
-| T4 | Robust | 38 | +(70-84) to maximum Life | 1000 |
-| T5 | Stout | 33 | +(60-69) to maximum Life | 1000 |
+| T1 | Athlete's | 60 | +(140-159) to maximum Life | 1000 |
+| T2 | Virile | 54 | +(120-139) to maximum Life | 1000 |
+| T3 | Rotund | 46 | +(100-119) to maximum Life | 1000 |
+| T4 | Robust | 38 | +(80-99) to maximum Life | 1000 |
+| T5 | Stout | 33 | +(60-79) to maximum Life | 1000 |
 | T6 | Stalwart | 24 | +(40-59) to maximum Life | 1000 |
 | T7 | Sanguine | 16 | +(30-39) to maximum Life | 1000 |
 | T8 | Healthy | 6 | +(20-29) to maximum Life | 1000 |
@@ -1990,15 +2003,15 @@
 | T7 | of the Penguin | 14 | +(11-15)% to Cold Resistance | 1000 |
 | T8 | of the Seal | 1 | +(6-10)% to Cold Resistance | 1000 |
 
-#### CriticalStrikeMultiplier:#% increased Critical Damage Bonus(交易网站 explicit.stat_3556824919;繁中 增加#%暴擊傷害加成)
+#### CriticalStrikeChance:#% increased Critical Hit Chance(交易网站 explicit.stat_587431675;繁中 增加#%暴擊率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ferocity | 59 | (30-34)% increased Critical Damage Bonus | 250 |
-| T2 | of Fury | 45 | (25-29)% increased Critical Damage Bonus | 500 |
-| T3 | of Rage | 31 | (20-24)% increased Critical Damage Bonus | 1000 |
-| T4 | of Anger | 21 | (15-19)% increased Critical Damage Bonus | 1000 |
-| T5 | of Ire | 8 | (10-14)% increased Critical Damage Bonus | 1000 |
+| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
+| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
+| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
+| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
+| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
@@ -2202,11 +2215,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Athlete's | 60 | +(120-149) to maximum Life | 1000 |
-| T2 | Virile | 54 | +(100-119) to maximum Life | 1000 |
-| T3 | Rotund | 46 | +(85-99) to maximum Life | 1000 |
-| T4 | Robust | 38 | +(70-84) to maximum Life | 1000 |
-| T5 | Stout | 33 | +(60-69) to maximum Life | 1000 |
+| T1 | Athlete's | 60 | +(140-159) to maximum Life | 1000 |
+| T2 | Virile | 54 | +(120-139) to maximum Life | 1000 |
+| T3 | Rotund | 46 | +(100-119) to maximum Life | 1000 |
+| T4 | Robust | 38 | +(80-99) to maximum Life | 1000 |
+| T5 | Stout | 33 | +(60-79) to maximum Life | 1000 |
 | T6 | Stalwart | 24 | +(40-59) to maximum Life | 1000 |
 | T7 | Sanguine | 16 | +(30-39) to maximum Life | 1000 |
 | T8 | Healthy | 6 | +(20-29) to maximum Life | 1000 |
@@ -2240,7 +2253,7 @@
 | T8 | Buzzing | 8 | Adds 1 to (10-15) Lightning damage to Attacks | 未知 |
 | T9 | Humming | 1 | Adds 1 to (4-6) Lightning damage to Attacks | 未知 |
 
-#### LocalArmourAndEvasionAndEnergyShield:#% increased Armour, Evasion and Energy Shield(交易网站 explicit.stat_3523867985;繁中 增加#%護甲、閃避、和能量護盾)
+#### LocalArmourAndEvasionAndEnergyShield:#% increased Armour, Evasion and Energy Shield(交易网站 explicit.stat_3523867985;繁中 增加#%護甲值、閃避和能量護盾)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -2366,15 +2379,15 @@
 | T7 | of the Penguin | 14 | +(11-15)% to Cold Resistance | 1000 |
 | T8 | of the Seal | 1 | +(6-10)% to Cold Resistance | 1000 |
 
-#### CriticalStrikeMultiplier:#% increased Critical Damage Bonus(交易网站 explicit.stat_3556824919;繁中 增加#%暴擊傷害加成)
+#### CriticalStrikeChance:#% increased Critical Hit Chance(交易网站 explicit.stat_587431675;繁中 增加#%暴擊率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ferocity | 59 | (30-34)% increased Critical Damage Bonus | 250 |
-| T2 | of Fury | 45 | (25-29)% increased Critical Damage Bonus | 500 |
-| T3 | of Rage | 31 | (20-24)% increased Critical Damage Bonus | 1000 |
-| T4 | of Anger | 21 | (15-19)% increased Critical Damage Bonus | 1000 |
-| T5 | of Ire | 8 | (10-14)% increased Critical Damage Bonus | 1000 |
+| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
+| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
+| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
+| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
+| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 

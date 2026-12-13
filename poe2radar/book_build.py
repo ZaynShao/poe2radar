@@ -13,8 +13,10 @@ EQUIP_GROUPS = ("accessory", "armour", "weapon", "flask", "jewel")
 PROP_KEYS = ("armour", "evasion", "energy_shield", "block", "movement_speed", "attack_time",
              "critical_strike_chance", "physical_damage_min", "physical_damage_max", "range")
 # 对不上的比例上限;超过即测试失败(test_book_facts),调整门槛须在数据说明卡写明理由
-MAX_MISSING = {"mods_no_trade": 0.10, "mods_no_zh": 0.15, "bases_no_zh": 0.05,
-               "items_no_zh": 0.15, "uniques_no_zh": 0.10, "gems_no_zh": 0.10}
+# 2026-12-13 临时放宽繁中三项和 mods_no_zh:EE2 v0.16.5(1.0 当天版,截至 12-13 仍是最新)缺不少 1.0 新底子、
+# 新宝石、新传奇和新词条的繁中。EE2 补齐后改回 mods_no_zh 0.15、bases_no_zh 0.05、uniques_no_zh 0.10、gems_no_zh 0.10。
+MAX_MISSING = {"mods_no_trade": 0.10, "mods_no_zh": 0.20, "bases_no_zh": 0.13,
+               "items_no_zh": 0.15, "uniques_no_zh": 0.14, "gems_no_zh": 0.14}
 _MARKUP = re.compile(r"\[([^\]|]+)\|([^\]]+)\]|\[([^\]]+)\]")
 
 

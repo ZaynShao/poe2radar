@@ -1,6 +1,6 @@
 # 传奇装备:weapon
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 注意:本期没有传奇词条文字的数据源(见数据说明卡),这里只有名字和底子。
 
@@ -10,9 +10,11 @@
 | Agnar | — | Vampiric Longsword | 吸血長劍 |
 | Ako's Answer | — | Barrier Quarterstaff | 屏障細杖 |
 | Amor Mandragora | 阿莫爾．曼德拉戈拉 | Changeling Talisman | 變形魔符 |
+| Ancestral Arbalest | — | Piercing Crossbow | 穿刺十字弓 |
 | Ashcaller | — | Searing Wand | — |
 | Atziri's Contempt | 阿茲里的輕視 | Pronged Spear | 尖叉長矛 |
 | Atziri's Rule | 阿茲里的統御 | Reflecting Staff | 映像長杖 |
+| Benevolence | — | Commander Sword | 指揮官劍 |
 | Bluetongue | 藍舌 | Shortsword | 短劍 |
 | Brain Rattler | 腦亂者 | Studded Greatclub | 鑲釘巨棍棒 |
 | Brutus' Lead Sprinkler | 布魯特斯的刑具 | Morning Star | 晨星 |
@@ -60,6 +62,7 @@
 | Nazir's Judgement | 納齊爾的審判 | Steelpoint Quarterstaff | 鋼尖細杖 |
 | Nebuloch | 銀河眾星 | Execratus Hammer | 詛咒之錘 |
 | Olrovasara | 歐洛瓦沙拉 | Torment Club | 磨難棍棒 |
+| Oro's Sacrifice | — | Twilight Longsword | 暮光長劍 |
 | Palm of the Dreamer | 幻夢者之掌 | Shrine Sceptre | 神殿權杖 |
 | Periphery | 邊陲 | Heartwood Shortbow | 赤木之弓 |
 | Pillar of the Caged God | 囚神杵 | Long Quarterstaff | 加長細杖 |
@@ -79,6 +82,7 @@
 | Seeing Stars | 見證群星 | Marching Mace | 行軍之錘 |
 | Serle's Grit | 瑟雷的毅力 | Kalguuran Forgehammer | 卡爾葛鍛造錘 |
 | Seske's Spoon | — | Crone Knife | 巫婆小刀 |
+| Shattered Moon | — | Frigid Wand | — |
 | Shiversting | — | Bastard Sword | 半手劍 |
 | Shyaba | 沙阿巴 | Temple Maul | 神殿重錘 |
 | Sire of Shards | 破碎傳承者 | Chiming Staff | 鳴響長杖 |
@@ -103,9 +107,11 @@
 | The Last Lament | 臨終悲歌 | Desolate Crossbow | 蒼涼十字弓 |
 | The Ordained | 神授命使 | Grand Spear | 宏偉長矛 |
 | The Raven's Flock | 渡鴉集束 | Perching Staff | 棲羽長杖 |
+| The Sands of Time | — | Chronal Sceptre | — |
 | The Searing Touch | 熾炎之使 | Pyrophyte Staff | 炎植長杖 |
 | The Sentry | 哨兵 | Gothic Quarterstaff | 歌德細杖 |
 | The Unborn Lich | 未誕生的巫妖 | Ravenous Staff | 貪婪長杖 |
+| The Watcher in the Dark | — | Rotwood Oar | — |
 | The Whispering Ice | 冰點低語 | Permafrost Staff | 永凍長杖 |
 | The Wicked Quill | 邪惡羽毛 | Withered Wand | 凋零法杖 |
 | Tidebreaker | 破浪者 | Pointed Maul | 尖銳重錘 |
@@ -116,5 +122,6 @@
 | Viper's Pledge | — | Bloodletting Dagger | 出血匕首 |
 | Voltaxic Rift | 魔暴之痕 | Fanatic Bow | 盲信之弓 |
 | Widowhail | 鰥寡之托 | Crude Bow | 粗製弓 |
+| Windripper | — | Greatbow | — |
 | Winter's Bite | 寒冬嚙蝕 | Glass Shank | 玻璃利片 |
 | Wylund's Stake | 威倫德的木樁 | Smithing Hammer | 鍛造錘 |

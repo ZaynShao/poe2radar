@@ -1,6 +1,6 @@
 # Quiver(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -9,14 +9,14 @@
 | Blunt Quiver | 鈍箭袋 | 33 | — | — | (25-40)% increased Stun Buildup | Quiver#1 |
 | Broadhead Quiver | 寬頭箭袋 | 1 | — | — | Adds 1 to 3 Physical Damage to Attacks | Quiver#1 |
 | Fire Quiver | 火焰箭袋 | 8 | — | — | Adds 3 to 5 Fire damage to Attacks | Quiver#1 |
-| Penetrating Quiver | 穿透箭袋 | 55 | — | — | 100% chance to Pierce an Enemy | Quiver#1 |
+| Penetrating Quiver | 穿透箭袋 | 54 | — | — | +100% Surpassing chance to Pierce a target | Quiver#1 |
 | Primed Quiver | 灌注箭袋 | 51 | — | — | (7-10)% increased Attack Speed | Quiver#1 |
 | Sacral Quiver | 聖禮箭袋 | 16 | — | — | Gain (2-3) Life per Enemy Hit with Attacks | Quiver#1 |
-| Serrated Quiver | 鋸齒箭袋 | 44 | — | — | Attacks have (20-30)% chance to cause Bleeding | Quiver#1 |
-| Toxic Quiver | 劇毒箭袋 | 39 | — | — | (20-30)% chance to Poison on Hit with Attacks | Quiver#1 |
+| Serrated Quiver | 鋸齒箭袋 | 44 | — | — | Attacks have (15-20)% chance to Maim on Hit | Quiver#1 |
+| Toxic Quiver | 劇毒箭袋 | 39 | — | — | (15-25)% increased Magnitude of Poison you inflict | Quiver#1 |
 | Two-Point Quiver | 雙尖箭袋 | 24 | — | — | (20-30)% increased Accuracy Rating | Quiver#1 |
-| Visceral Quiver | 內臟箭袋 | 65 | — | — | (20-30)% increased Critical Hit Chance for Attacks | Quiver#1 |
-| Volant Quiver | 速射箭袋 | 61 | — | — | (20-30)% increased Arrow Speed | Quiver#1 |
+| Visceral Quiver | 內臟箭袋 | 61 | — | — | (20-30)% increased Critical Hit Chance for Attacks | Quiver#1 |
+| Volant Quiver | 速射箭袋 | 58 | — | — | (20-30)% increased Arrow Speed | Quiver#1 |
 
 ## 词缀池 Quiver#1
 
@@ -28,40 +28,38 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Entombing | 75 | Adds (21-24) to (32-37) Cold damage to Attacks | 未知 |
-| T2 | Polar | 65 | Adds (16-20) to (25-31) Cold damage to Attacks | 未知 |
-| T3 | Glaciated | 60 | Adds (14-15) to (22-24) Cold damage to Attacks | 未知 |
-| T4 | Frozen | 54 | Adds (11-13) to (18-21) Cold damage to Attacks | 未知 |
-| T5 | Freezing | 46 | Adds (9-10) to (15-17) Cold damage to Attacks | 未知 |
-| T6 | Frigid | 33 | Adds (7-8) to (12-14) Cold damage to Attacks | 未知 |
-| T7 | Icy | 16 | Adds (5-6) to (9-11) Cold damage to Attacks | 未知 |
-| T8 | Chilled | 8 | Adds (3-4) to (5-8) Cold damage to Attacks | 未知 |
-| T9 | Frosted | 1 | Adds 1 to (2-3) Cold damage to Attacks | 未知 |
+| T1 | Polar | 65 | Adds (16-20) to (25-31) Cold damage to Attacks | 未知 |
+| T2 | Glaciated | 60 | Adds (14-15) to (22-24) Cold damage to Attacks | 未知 |
+| T3 | Frozen | 54 | Adds (11-13) to (18-21) Cold damage to Attacks | 未知 |
+| T4 | Freezing | 46 | Adds (9-10) to (15-17) Cold damage to Attacks | 未知 |
+| T5 | Frigid | 33 | Adds (7-8) to (12-14) Cold damage to Attacks | 未知 |
+| T6 | Icy | 16 | Adds (5-6) to (9-11) Cold damage to Attacks | 未知 |
+| T7 | Chilled | 8 | Adds (3-4) to (5-8) Cold damage to Attacks | 未知 |
+| T8 | Frosted | 1 | Adds 1 to (2-3) Cold damage to Attacks | 未知 |
 
 #### DamageWithBowSkills:#% increased Damage with Bow Skills(交易网站 explicit.stat_1241625305;繁中 增加#%弓技能的傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Impaling | 81 | (51-59)% increased Damage with Bow Skills | 500 |
-| T2 | Lacerating | 60 | (43-50)% increased Damage with Bow Skills | 500 |
-| T3 | Incisive | 46 | (37-42)% increased Damage with Bow Skills | 500 |
-| T4 | Perforating | 33 | (31-36)% increased Damage with Bow Skills | 500 |
-| T5 | Trenchant | 16 | (21-30)% increased Damage with Bow Skills | 500 |
+| T1 | Impaling | 81 | (41-45)% increased Damage with Bow Skills | 500 |
+| T2 | Lacerating | 60 | (36-40)% increased Damage with Bow Skills | 500 |
+| T3 | Incisive | 46 | (31-35)% increased Damage with Bow Skills | 500 |
+| T4 | Perforating | 33 | (26-30)% increased Damage with Bow Skills | 500 |
+| T5 | Trenchant | 16 | (21-25)% increased Damage with Bow Skills | 500 |
 | T6 | Acute | 1 | (11-20)% increased Damage with Bow Skills | 500 |
 
 #### FireDamage:Adds # to # Fire damage to Attacks(交易网站 explicit.stat_1573130764;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Cremating | 75 | Adds (25-29) to (37-45) Fire damage to Attacks | 未知 |
-| T2 | Blasting | 65 | Adds (20-24) to (33-36) Fire damage to Attacks | 未知 |
-| T3 | Incinerating | 60 | Adds (13-19) to (27-32) Fire damage to Attacks | 未知 |
-| T4 | Scorching | 54 | Adds (11-16) to (21-26) Fire damage to Attacks | 未知 |
-| T5 | Flaming | 46 | Adds (12-13) to (18-20) Fire damage to Attacks | 未知 |
-| T6 | Burning | 33 | Adds (9-11) to (14-17) Fire damage to Attacks | 未知 |
-| T7 | Smoking | 16 | Adds (6-8) to (10-13) Fire damage to Attacks | 未知 |
-| T8 | Smouldering | 8 | Adds (3-5) to (6-9) Fire damage to Attacks | 未知 |
-| T9 | Heated | 1 | Adds (1-2) to 3 Fire damage to Attacks | 未知 |
+| T1 | Blasting | 65 | Adds (20-24) to (33-36) Fire damage to Attacks | 未知 |
+| T2 | Incinerating | 60 | Adds (13-19) to (27-32) Fire damage to Attacks | 未知 |
+| T3 | Scorching | 54 | Adds (11-16) to (21-26) Fire damage to Attacks | 未知 |
+| T4 | Flaming | 46 | Adds (12-13) to (18-20) Fire damage to Attacks | 未知 |
+| T5 | Burning | 33 | Adds (9-11) to (14-17) Fire damage to Attacks | 未知 |
+| T6 | Smoking | 16 | Adds (6-8) to (10-13) Fire damage to Attacks | 未知 |
+| T7 | Smouldering | 8 | Adds (3-5) to (6-9) Fire damage to Attacks | 未知 |
+| T8 | Heated | 1 | Adds (1-2) to 3 Fire damage to Attacks | 未知 |
 
 #### IncreasedAccuracy:# to Accuracy Rating(交易网站 explicit.stat_803737631;繁中 #命中值)
 
@@ -81,15 +79,14 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Electrocuting | 75 | Adds (1-4) to (60-71) Lightning damage to Attacks | 未知 |
-| T2 | Discharging | 65 | Adds (1-3) to (48-59) Lightning damage to Attacks | 未知 |
-| T3 | Shocking | 60 | Adds (1-2) to (41-47) Lightning damage to Attacks | 未知 |
-| T4 | Arcing | 54 | Adds (1-2) to (33-40) Lightning damage to Attacks | 未知 |
-| T5 | Sparking | 46 | Adds 1 to (28-32) Lightning damage to Attacks | 未知 |
-| T6 | Crackling | 33 | Adds 1 to (23-27) Lightning damage to Attacks | 未知 |
-| T7 | Snapping | 16 | Adds 1 to (16-22) Lightning damage to Attacks | 未知 |
-| T8 | Buzzing | 8 | Adds 1 to (10-15) Lightning damage to Attacks | 未知 |
-| T9 | Humming | 1 | Adds 1 to (4-6) Lightning damage to Attacks | 未知 |
+| T1 | Discharging | 65 | Adds (1-3) to (48-59) Lightning damage to Attacks | 未知 |
+| T2 | Shocking | 60 | Adds (1-2) to (41-47) Lightning damage to Attacks | 未知 |
+| T3 | Arcing | 54 | Adds (1-2) to (33-40) Lightning damage to Attacks | 未知 |
+| T4 | Sparking | 46 | Adds 1 to (28-32) Lightning damage to Attacks | 未知 |
+| T5 | Crackling | 33 | Adds 1 to (23-27) Lightning damage to Attacks | 未知 |
+| T6 | Snapping | 16 | Adds 1 to (16-22) Lightning damage to Attacks | 未知 |
+| T7 | Buzzing | 8 | Adds 1 to (10-15) Lightning damage to Attacks | 未知 |
+| T8 | Humming | 1 | Adds 1 to (4-6) Lightning damage to Attacks | 未知 |
 
 #### PhysicalDamage:Adds # to # Physical Damage to Attacks(交易网站 explicit.stat_3032590688;繁中 无)
 
@@ -109,20 +106,20 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Nimble | 82 | (42-46)% increased Projectile Speed | 1000 |
-| T2 | Rapid | 55 | (34-41)% increased Projectile Speed | 1000 |
-| T3 | Quick | 41 | (26-33)% increased Projectile Speed | 1000 |
+| T1 | Nimble | 82 | (36-40)% increased Projectile Speed | 1000 |
+| T2 | Rapid | 55 | (31-35)% increased Projectile Speed | 1000 |
+| T3 | Quick | 41 | (26-30)% increased Projectile Speed | 1000 |
 | T4 | Brisk | 27 | (18-25)% increased Projectile Speed | 1000 |
 | T5 | Darting | 14 | (10-17)% increased Projectile Speed | 1000 |
 
 ### 后缀
 
-#### AdditionalArrowChanceCanExceed100%:#% Surpassing chance to fire an additional Arrow(交易网站 explicit.stat_2463230181;繁中 #%滿溢機率發射額外一枚箭矢)
+#### AdditionalArrowChanceCanExceed100%:Bow Attacks have #% Surpassing chance to fire an additional Projectile(交易网站 explicit.stat_2463230181;繁中 弓攻擊擁有#%滿溢機率發射一個額外投射物)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Splintering | 80 | +(41-60)% Surpassing chance to fire an additional Arrow | 250 |
-| T2 | of Surplus | 46 | +(25-40)% Surpassing chance to fire an additional Arrow | 未知 |
+| T1 | of Splintering | 80 | Bow Attacks have +(41-60)% Surpassing chance to fire an additional Projectile | 250 |
+| T2 | of Surplus | 46 | Bow Attacks have +(25-40)% Surpassing chance to fire an additional Projectile | 未知 |
 
 #### AttackCriticalStrikeChance:#% increased Critical Hit Chance for Attacks(交易网站 explicit.stat_2194114101;繁中 增加#%攻擊暴擊率)
 
@@ -146,15 +143,15 @@
 | T5 | of Anger | 21 | (15-19)% increased Critical Damage Bonus for Attack Damage | 1000 |
 | T6 | of Ire | 8 | (10-14)% increased Critical Damage Bonus for Attack Damage | 1000 |
 
-#### ChanceToPierce:#% chance to Pierce an Enemy(交易网站 explicit.stat_2321178454;繁中 有#%機率穿透一個敵人)
+#### ChanceToPierce:#% Surpassing chance to Pierce a target(交易网站 explicit.stat_2321178454;繁中 #% Surpassing chance to Pierce a target)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Penetrating | 77 | (24-26)% chance to Pierce an Enemy | 500 |
-| T2 | of Skewering | 61 | (21-23)% chance to Pierce an Enemy | 500 |
-| T3 | of Puncturing | 44 | (18-20)% chance to Pierce an Enemy | 500 |
-| T4 | of Drilling | 26 | (15-17)% chance to Pierce an Enemy | 500 |
-| T5 | of Piercing | 11 | (12-14)% chance to Pierce an Enemy | 500 |
+| T1 | of Penetrating | 77 | +(24-26)% Surpassing chance to Pierce a target | 500 |
+| T2 | of Skewering | 61 | +(21-23)% Surpassing chance to Pierce a target | 500 |
+| T3 | of Puncturing | 44 | +(18-20)% Surpassing chance to Pierce a target | 500 |
+| T4 | of Drilling | 26 | +(15-17)% Surpassing chance to Pierce a target | 500 |
+| T5 | of Piercing | 11 | +(12-14)% Surpassing chance to Pierce a target | 500 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
@@ -169,7 +166,7 @@
 | T7 | of the Lynx | 11 | +(9-12) to Dexterity | 未知 |
 | T8 | of the Mongoose | 1 | +(5-8) to Dexterity | 未知 |
 
-#### GlobalIncreaseProjectileSkillGemLevel:# to Level of all Projectile Skills(交易网站 explicit.stat_1202301673;繁中 全部投射物技能等級#)
+#### GlobalIncreaseProjectileSkillGemLevel:# to Level of all Projectile Skills(交易网站 explicit.stat_1202301673;繁中 #全部投射物技能等級)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

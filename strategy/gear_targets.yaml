@@ -1,11 +1,43 @@
 # 装备门槛目标清单。由 Duet 维护(规则见 AGENTS.md「装备门槛」),走 duet/gear-<日期> PR,用户合并后生效。
 # 每个槽位与每条获取途径都要写 evidence(出处 + 日期);mods 只写单一词条的交易网站编号,用 min_tier 或 min_value。
 #
-# 2026-12-13:双匕刺客(用户的 1.0 新角色),从开荒到进图前。
-# 写法:同一个槽位按换装点写多条,priority 是先后顺序(1 最先);主手和副手门槛相同,副手那条用 <<: 复用主手的内容。
+# 2026-12-13:双匕刺客(用户的 1.0 新角色),从开荒到进图前,4 个换装点的全身装备。
+# 写法:
+#   - 同一个槽位按换装点写多条,priority 就是换装点(1 最先);主副手、两个戒指门槛相同,第二条用 <<: 复用第一条。
+#   - 匕首、药剂写 bases(指定底子,进过滤器“我的装备”);防具和饰品写 classes(整个品类,不挑底子,不进过滤器):
+#     知识库对它们只有词条门槛,护甲系还是闪避系两派相反(KN-0069)还没定,写底子会把一个底子的所有掉落都高亮。
+#   - any_of:几条里任一条达标即可(抗性任一、进图前手套的攻速或生命、项链的近战技能等级或生命)。
+#   - 每个槽位第一条 mods 是它的“核心词条”,商店正则每个换装点的全品类合并版只看这一条(见 poe2radar/shopregex.py)。
+#   - shop_base_alone:合并版里只要是这个底子就亮(药剂按等级换底子本身就是目的,KN-0038、KN-0098)。
+#   - in_filter: false:这个槽位的底子不进物品过滤器(药剂底子太常见,NeverSink 已经管着,亮出来只会吵)。
 # slots 里只写两条路线(暗影突袭 + Shade / 转毒)都用得上的东西。
 #
+# 数值怎么来的:知识库给了数的照抄(KN-0094 的生命 ≥50 / ≥60、鞋移速 ≥10% / ≥20%;KN-0041 商店正则的抗性 20% 起);
+# 没给数的,按“这个换装点开始时的等级能出的最高一档的下限”(说明书 0.5.5 分档)定,是我推的,写在各条 note 里。
+#
 # 等约 30 点天赋选路(KN-0100)以后再加,现在不写进 slots:
+#   - 走暗影突袭 + Shade:55 级起找带后缀“+1 to Shade Limit”的匕首,两把都带时持续输出约 +35%(KN-0109、KN-0116,推算)。
+#     这条路上附加闪电和物理接近,可以当匕首、戒指、手套的第二词条(KN-0113、KN-0102)。
+#   - 转毒:匕首、戒指、手套只认物理。附加闪电不进中毒,不要为它和 Shade 上限付钱(KN-0101、KN-0102、KN-0116)。
+#
+# 知识库有门槛、但这份清单写不进去的,列在下面 notes 里(商店正则报告会照抄)。
+updated: "2026-12-13"   # 要加引号:不加会被读成日期类型,gear 程序写 JSON 时会报错
+stages:
+  1: "第 1 章(约 5–15 级)"
+  2: "16 级(第 2 章)"
+  3: "第 3–4 章(27–33 级起)"
+  4: "进图前(约 54–65 级)"
+notes:
+  - "Phantom Kris(49 级)、Charged Dirk(58 级):说明书数据还是 0.5.5,没有这两个 1.0 底子,校验不过。它们和第 3–4 章、进图前的匕首同门槛(KN-0094),价格看 dagger-* 模板。"
+  - "匕首后缀“+1 to Shade Limit”(55 级,KN-0109):说明书的匕首词缀池里没有这条;而且只对暗影突袭路线有用,等选路后再加。"
+  - "护符(Charm 1–3):知识库没有护符的门槛(KN-0098 只读了生命药剂),没写。"
+  - "项链的精魂:小波排在近战技能等级之后(KN-0113),但说明书里精魂词缀挂两个交易编号,门槛表暂不支持,没写进项链。"
+  - "生命药剂的“即时回复比例”(Fubgun 首选,KN-0039)同样挂两个交易编号,写不进;生命药剂先用作者角色上的回复速度和击杀回充(KN-0098)。"
+  - "魔力药剂的底子等级取自说明书 0.5.5(和生命药剂同一档),知识库只核过生命药剂的等级(KN-0098)。"
+  - "防具走护甲系还是闪避系两派相反(KN-0069),所以头、胸、手、鞋都不挑底子;你定了再改成具体底子。"
+  - "鞋子在第 3–4 章、防具和项链的生命抗性数、进图前手套的生命数,知识库没给数,是我按“换装点开始等级能出的最高档”定的(推算)。"
+  - "说明书底子和分档是 0.5.5.10 的数据,1.0 可能不同;繁中写法来自 EE2 v0.16.5(开服前)。"
+slots:
 #   - 走暗影突袭 + Shade:55 级起找带后缀“+1 to Shade Limit”的匕首,两把都带时持续输出约 +35%(KN-0109、KN-0116,推算)。
 #     这条路上附加闪电和物理接近,可以当匕首、戒指、手套的第二词条(KN-0113、KN-0102)。
 #   - 转毒:匕首、戒指、手套只认物理。附加闪电不进中毒,不要为它和 Shade 上限付钱(KN-0101、KN-0102、KN-0116)。
@@ -77,3 +109,398 @@ slots:
     note: "两条路通用。进图前:Parrying Dagger(1.0 是 54 级),每把物理伤害提高 ≥75% 加附加物理伤害,或者单把面板 DPS ≥160。副手攻速不能明显慢于主手(KN-0065)。Charged Dirk(58 级,要敏 66 / 智 47,KN-0097)和 Phantom Kris 同门槛,说明书没有这两个底子。"
     evidence: "KN-0094(推算)、KN-0093(三位作者 65–69 级时的匕首)、KN-0065、KN-0097 2026-12-13"
   - {<<: *dagger_premap, slot: Weapon 2}
+
+  # ======== 换装点 1:第 1 章(防具、饰品、药剂)========
+  - slot: Helmet
+    priority: 1
+    classes: [Helmet]
+    mods:
+      - {stat: explicit.stat_3299347043, min_value: 10}
+      - {any_of: [{stat: explicit.stat_3372524247, min_value: 6}, {stat: explicit.stat_4220027924, min_value: 6}, {stat: explicit.stat_1671376347, min_value: 6}]}
+    acquire:
+      - {way: drop, note: "开荒防具够用就行,钱留给两把匕首", evidence: "KN-0093、KN-0067 2026-12-13"}
+      - {way: buy, note: "商店每次升级刷新,带正则扫一眼", evidence: "KN-0083、KN-0041 2026-12-13"}
+    note: "两条路通用。生命 ≥10 加任一抗性:Fubgun 的开荒门槛(KN-0033)就是有生命有抗性,小波和 Fubgun 都是生命排在抗性前(KN-0113、KN-0029)。"
+    evidence: "KN-0033(Fubgun 头 / 腰带 生命 ≥10 加抗性)、KN-0029、KN-0113 2026-12-13"
+  - slot: Body Armour
+    priority: 1
+    classes: [Body Armour]
+    mods:
+      - {stat: explicit.stat_3299347043, min_value: 10}
+      - {any_of: [{stat: explicit.stat_3372524247, min_value: 6}, {stat: explicit.stat_4220027924, min_value: 6}, {stat: explicit.stat_1671376347, min_value: 6}]}
+    acquire:
+      - {way: drop, note: "开荒防具够用就行,钱留给两把匕首", evidence: "KN-0093、KN-0067 2026-12-13"}
+      - {way: buy, note: "商店每次升级刷新,带正则扫一眼", evidence: "KN-0083、KN-0041 2026-12-13"}
+    note: "两条路通用。生命 ≥10 加任一抗性:Fubgun 的开荒门槛(KN-0033)就是有生命有抗性,小波和 Fubgun 都是生命排在抗性前(KN-0113、KN-0029)。胸甲 Fubgun 还看闪避与能量护盾 %(KN-0033),那是闪避系的说法,系别没定(KN-0069),不写。"
+    evidence: "KN-0033(Fubgun 头 / 腰带 生命 ≥10 加抗性)、KN-0029、KN-0113 2026-12-13"
+  - slot: Belt
+    priority: 1
+    classes: [Belt]
+    mods:
+      - {stat: explicit.stat_3299347043, min_value: 10}
+      - {any_of: [{stat: explicit.stat_3372524247, min_value: 6}, {stat: explicit.stat_4220027924, min_value: 6}, {stat: explicit.stat_1671376347, min_value: 6}]}
+    acquire:
+      - {way: drop, note: "开荒防具够用就行,钱留给两把匕首", evidence: "KN-0093、KN-0067 2026-12-13"}
+      - {way: buy, note: "商店每次升级刷新,带正则扫一眼", evidence: "KN-0083、KN-0041 2026-12-13"}
+    note: "两条路通用。生命 ≥10 加任一抗性:Fubgun 的开荒门槛(KN-0033)就是有生命有抗性,小波和 Fubgun 都是生命排在抗性前(KN-0113、KN-0029)。腰带 SiahZ 还看力量(KN-0064),双匕刺客力量要得少(KN-0097),不写进门槛。"
+    evidence: "KN-0033(Fubgun 头 / 腰带 生命 ≥10 加抗性)、KN-0029、KN-0113 2026-12-13"
+  - slot: Gloves
+    priority: 1
+    classes: [Gloves]
+    mods:
+      - {stat: explicit.stat_3032590688, min_tier: 9}
+    acquire:
+      - {way: drop, note: "捡到带攻击附加物理的就换", evidence: "KN-0094 2026-12-13"}
+      - {way: buy, note: "商店带正则扫", evidence: "KN-0083 2026-12-13"}
+    note: "两条路通用。攻击附加物理伤害(有就行),手套第一词条(KN-0094、KN-0113、KN-0064;Fubgun 也说第一章它最重要,KN-0028)。"
+    evidence: "KN-0094(推算)、KN-0113、KN-0064、KN-0028 2026-12-13"
+  - slot: Boots
+    priority: 1
+    classes: [Boots]
+    mods:
+      - {stat: explicit.stat_2250533757, min_value: 10}
+    acquire:
+      - {way: buy, note: "商店每次升级刷新,移速鞋优先", evidence: "KN-0030 2026-12-13"}
+    note: "两条路通用。开荒鞋必须带移速,带移速的蓝鞋好过没移速的稀有鞋,每升 1–2 级回商店看(KN-0030);移速 ≥10%(KN-0094 前两章的数)。"
+    evidence: "KN-0094、KN-0030、KN-0113、KN-0064 2026-12-13"
+  - &ring_1
+    slot: Ring 1
+    priority: 1
+    classes: [Ring]
+    mods:
+      - {stat: explicit.stat_3032590688, min_tier: 9}
+    acquire:
+      - {way: drop, note: "捡到带攻击附加物理的就换", evidence: "KN-0094 2026-12-13"}
+      - {way: buy, note: "商店带正则扫", evidence: "KN-0083 2026-12-13"}
+    note: "两条路通用。攻击附加物理伤害(有就行),戒指第一词条(KN-0094、KN-0113;毒路线别把附加闪电当同等,KN-0102)。武器和戒指差是第二章掉队的原因(KN-0082)。Iron Ring 的底子自带“攻击附加 1–4 物理”,这一档的正则会让所有 Iron Ring 都亮。"
+    evidence: "KN-0094(推算)、KN-0113、KN-0102、KN-0082、KN-0032 2026-12-13"
+  - {<<: *ring_1, slot: Ring 2}
+  - slot: Amulet
+    priority: 1
+    classes: [Amulet]
+    mods:
+      - {any_of: [{stat: explicit.stat_9187492, min_value: 1}, {stat: explicit.stat_3299347043, min_value: 10}]}
+    acquire:
+      - {way: drop, note: "剧情里稀有项链很少(陷阱流作者说第 1–6 章只有 2–3 条)", evidence: "KN-0031 2026-12-13"}
+      - {way: buy, note: "商店带正则扫", evidence: "KN-0083 2026-12-13"}
+    note: "两条路通用。+1 全部近战技能等级优先(KN-0113、KN-0064),没有就看生命 ≥10(和同阶段防具一样,我定的;小波的排序是近战等级 > 精魂 > 生命 > 抗性)。精魂写不进门槛表,见 notes。"
+    evidence: "KN-0113、KN-0064、KN-0031、KN-0033 2026-12-13"
+  - slot: Flask 1
+    priority: 1
+    bases: [Medium Life Flask, Greater Life Flask]
+    shop_base_alone: true
+    in_filter: false
+    mods:
+      - {any_of: [{stat: explicit.stat_173226756, min_tier: 6}, {stat: explicit.stat_828533480, min_tier: 3}]}
+    acquire:
+      - {way: buy, note: "到 10 / 16 / 23 / 30 / 40 / 50 / 60 级回商店换药剂底子", evidence: "KN-0038、KN-0098 2026-12-13"}
+    note: "两条路通用。生命药剂按等级换底子(4 级、10 级,KN-0098);First Blood 的击杀回血加药剂是开荒主要回血(KN-0098)。词条看回复速度或击杀回充,有就行(作者 65–69 级的药剂带这两条,KN-0098);Fubgun 首选的即时回复比例写不进(见 notes)。"
+    evidence: "KN-0098、KN-0038、KN-0039 2026-12-13"
+  - slot: Flask 2
+    priority: 1
+    bases: [Medium Mana Flask, Greater Mana Flask]
+    shop_base_alone: true
+    in_filter: false
+    mods:
+      - {any_of: [{stat: explicit.stat_700317374, min_tier: 8}, {stat: explicit.stat_1873752457, min_tier: 3}]}
+    acquire:
+      - {way: buy, note: "和生命药剂同一批等级回商店换", evidence: "KN-0038 2026-12-13"}
+    note: "两条路通用。魔力药剂词条选回复量提高或每秒获得充能,有就行(KN-0039)。底子等级(4 级、10 级)取自说明书 0.5.5,知识库只核过生命药剂(KN-0098)。"
+    evidence: "KN-0039、KN-0038 2026-12-13"
+
+  # ======== 换装点 2:16 级(防具、饰品、药剂)========
+  - slot: Helmet
+    priority: 2
+    classes: [Helmet]
+    mods:
+      - {stat: explicit.stat_3299347043, min_value: 30}
+      - {any_of: [{stat: explicit.stat_3372524247, min_value: 11}, {stat: explicit.stat_4220027924, min_value: 11}, {stat: explicit.stat_1671376347, min_value: 11}]}
+    acquire:
+      - {way: drop, note: "开荒防具够用就行,钱留给两把匕首", evidence: "KN-0093、KN-0067 2026-12-13"}
+      - {way: buy, note: "商店每次升级刷新,带正则扫一眼", evidence: "KN-0083、KN-0041 2026-12-13"}
+    note: "两条路通用。生命 ≥30 加任一抗性 ≥11:16 级能出的最高档的下限(说明书 0.5.5,我定的,推算),往 KN-0094 进图前的 ≥60 过渡。"
+    evidence: "KN-0094、KN-0113、KN-0029 2026-12-13"
+  - slot: Body Armour
+    priority: 2
+    classes: [Body Armour]
+    mods:
+      - {stat: explicit.stat_3299347043, min_value: 30}
+      - {any_of: [{stat: explicit.stat_3372524247, min_value: 11}, {stat: explicit.stat_4220027924, min_value: 11}, {stat: explicit.stat_1671376347, min_value: 11}]}
+    acquire:
+      - {way: drop, note: "开荒防具够用就行,钱留给两把匕首", evidence: "KN-0093、KN-0067 2026-12-13"}
+      - {way: buy, note: "商店每次升级刷新,带正则扫一眼", evidence: "KN-0083、KN-0041 2026-12-13"}
+    note: "两条路通用。生命 ≥30 加任一抗性 ≥11:16 级能出的最高档的下限(说明书 0.5.5,我定的,推算),往 KN-0094 进图前的 ≥60 过渡。胸甲 Fubgun 还看闪避与能量护盾 %(KN-0033),那是闪避系的说法,系别没定(KN-0069),不写。"
+    evidence: "KN-0094、KN-0113、KN-0029 2026-12-13"
+  - slot: Belt
+    priority: 2
+    classes: [Belt]
+    mods:
+      - {stat: explicit.stat_3299347043, min_value: 30}
+      - {any_of: [{stat: explicit.stat_3372524247, min_value: 11}, {stat: explicit.stat_4220027924, min_value: 11}, {stat: explicit.stat_1671376347, min_value: 11}]}
+    acquire:
+      - {way: drop, note: "开荒防具够用就行,钱留给两把匕首", evidence: "KN-0093、KN-0067 2026-12-13"}
+      - {way: buy, note: "商店每次升级刷新,带正则扫一眼", evidence: "KN-0083、KN-0041 2026-12-13"}
+    note: "两条路通用。生命 ≥30 加任一抗性 ≥11:16 级能出的最高档的下限(说明书 0.5.5,我定的,推算),往 KN-0094 进图前的 ≥60 过渡。腰带 SiahZ 还看力量(KN-0064),双匕刺客力量要得少(KN-0097),不写进门槛。"
+    evidence: "KN-0094、KN-0113、KN-0029 2026-12-13"
+  - slot: Gloves
+    priority: 2
+    classes: [Gloves]
+    mods:
+      - {stat: explicit.stat_3032590688, min_tier: 7}
+    acquire:
+      - {way: drop, note: "捡到带攻击附加物理的就换", evidence: "KN-0094 2026-12-13"}
+      - {way: buy, note: "商店带正则扫", evidence: "KN-0083 2026-12-13"}
+    note: "两条路通用。攻击附加物理伤害(T7,第一个数 ≥2),手套第一词条(KN-0094、KN-0113、KN-0064;Fubgun 也说第一章它最重要,KN-0028)。"
+    evidence: "KN-0094(推算)、KN-0113、KN-0064、KN-0028 2026-12-13"
+  - slot: Boots
+    priority: 2
+    classes: [Boots]
+    mods:
+      - {stat: explicit.stat_2250533757, min_value: 10}
+    acquire:
+      - {way: buy, note: "商店每次升级刷新,移速鞋优先", evidence: "KN-0030 2026-12-13"}
+    note: "两条路通用。开荒鞋必须带移速,带移速的蓝鞋好过没移速的稀有鞋,每升 1–2 级回商店看(KN-0030);移速 ≥10%(KN-0094 前两章的数)。"
+    evidence: "KN-0094、KN-0030、KN-0113、KN-0064 2026-12-13"
+  - &ring_2
+    slot: Ring 1
+    priority: 2
+    classes: [Ring]
+    mods:
+      - {stat: explicit.stat_3032590688, min_tier: 7}
+    acquire:
+      - {way: drop, note: "捡到带攻击附加物理的就换", evidence: "KN-0094 2026-12-13"}
+      - {way: buy, note: "商店带正则扫", evidence: "KN-0083 2026-12-13"}
+    note: "两条路通用。攻击附加物理伤害(T7,第一个数 ≥2),戒指第一词条(KN-0094、KN-0113;毒路线别把附加闪电当同等,KN-0102)。武器和戒指差是第二章掉队的原因(KN-0082)。"
+    evidence: "KN-0094(推算)、KN-0113、KN-0102、KN-0082、KN-0032 2026-12-13"
+  - {<<: *ring_2, slot: Ring 2}
+  - slot: Amulet
+    priority: 2
+    classes: [Amulet]
+    mods:
+      - {any_of: [{stat: explicit.stat_9187492, min_value: 1}, {stat: explicit.stat_3299347043, min_value: 30}]}
+    acquire:
+      - {way: drop, note: "剧情里稀有项链很少(陷阱流作者说第 1–6 章只有 2–3 条)", evidence: "KN-0031 2026-12-13"}
+      - {way: buy, note: "商店带正则扫", evidence: "KN-0083 2026-12-13"}
+    note: "两条路通用。+1 全部近战技能等级优先(KN-0113、KN-0064),没有就看生命 ≥30(和同阶段防具一样,我定的;小波的排序是近战等级 > 精魂 > 生命 > 抗性)。精魂写不进门槛表,见 notes。"
+    evidence: "KN-0113、KN-0064、KN-0031、KN-0033 2026-12-13"
+  - slot: Flask 1
+    priority: 2
+    bases: [Grand Life Flask, Giant Life Flask]
+    shop_base_alone: true
+    in_filter: false
+    mods:
+      - {any_of: [{stat: explicit.stat_173226756, min_tier: 6}, {stat: explicit.stat_828533480, min_tier: 3}]}
+    acquire:
+      - {way: buy, note: "到 10 / 16 / 23 / 30 / 40 / 50 / 60 级回商店换药剂底子", evidence: "KN-0038、KN-0098 2026-12-13"}
+    note: "两条路通用。生命药剂按等级换底子(16 级、23 级,KN-0098);First Blood 的击杀回血加药剂是开荒主要回血(KN-0098)。词条看回复速度或击杀回充,有就行(作者 65–69 级的药剂带这两条,KN-0098);Fubgun 首选的即时回复比例写不进(见 notes)。"
+    evidence: "KN-0098、KN-0038、KN-0039 2026-12-13"
+  - slot: Flask 2
+    priority: 2
+    bases: [Grand Mana Flask, Giant Mana Flask]
+    shop_base_alone: true
+    in_filter: false
+    mods:
+      - {any_of: [{stat: explicit.stat_700317374, min_tier: 8}, {stat: explicit.stat_1873752457, min_tier: 3}]}
+    acquire:
+      - {way: buy, note: "和生命药剂同一批等级回商店换", evidence: "KN-0038 2026-12-13"}
+    note: "两条路通用。魔力药剂词条选回复量提高或每秒获得充能,有就行(KN-0039)。底子等级(16 级、23 级)取自说明书 0.5.5,知识库只核过生命药剂(KN-0098)。"
+    evidence: "KN-0039、KN-0038 2026-12-13"
+
+  # ======== 换装点 3:第 3–4 章(防具、饰品、药剂)========
+  - slot: Helmet
+    priority: 3
+    classes: [Helmet]
+    mods:
+      - {stat: explicit.stat_3299347043, min_value: 40}
+      - {any_of: [{stat: explicit.stat_3372524247, min_value: 16}, {stat: explicit.stat_4220027924, min_value: 16}, {stat: explicit.stat_1671376347, min_value: 16}]}
+    acquire:
+      - {way: drop, note: "开荒防具够用就行,钱留给两把匕首", evidence: "KN-0093、KN-0067 2026-12-13"}
+      - {way: buy, note: "商店每次升级刷新,带正则扫一眼", evidence: "KN-0083、KN-0041 2026-12-13"}
+    note: "两条路通用。生命 ≥40 加任一抗性 ≥16:27 级时能出的最高档的下限(说明书 0.5.5,我定的,推算)。"
+    evidence: "KN-0094、KN-0113、KN-0029 2026-12-13"
+  - slot: Body Armour
+    priority: 3
+    classes: [Body Armour]
+    mods:
+      - {stat: explicit.stat_3299347043, min_value: 40}
+      - {any_of: [{stat: explicit.stat_3372524247, min_value: 16}, {stat: explicit.stat_4220027924, min_value: 16}, {stat: explicit.stat_1671376347, min_value: 16}]}
+    acquire:
+      - {way: drop, note: "开荒防具够用就行,钱留给两把匕首", evidence: "KN-0093、KN-0067 2026-12-13"}
+      - {way: buy, note: "商店每次升级刷新,带正则扫一眼", evidence: "KN-0083、KN-0041 2026-12-13"}
+    note: "两条路通用。生命 ≥40 加任一抗性 ≥16:27 级时能出的最高档的下限(说明书 0.5.5,我定的,推算)。胸甲 Fubgun 还看闪避与能量护盾 %(KN-0033),那是闪避系的说法,系别没定(KN-0069),不写。"
+    evidence: "KN-0094、KN-0113、KN-0029 2026-12-13"
+  - slot: Belt
+    priority: 3
+    classes: [Belt]
+    mods:
+      - {stat: explicit.stat_3299347043, min_value: 40}
+      - {any_of: [{stat: explicit.stat_3372524247, min_value: 16}, {stat: explicit.stat_4220027924, min_value: 16}, {stat: explicit.stat_1671376347, min_value: 16}]}
+    acquire:
+      - {way: drop, note: "开荒防具够用就行,钱留给两把匕首", evidence: "KN-0093、KN-0067 2026-12-13"}
+      - {way: buy, note: "商店每次升级刷新,带正则扫一眼", evidence: "KN-0083、KN-0041 2026-12-13"}
+    note: "两条路通用。生命 ≥40 加任一抗性 ≥16:27 级时能出的最高档的下限(说明书 0.5.5,我定的,推算)。腰带 SiahZ 还看力量(KN-0064),双匕刺客力量要得少(KN-0097),不写进门槛。"
+    evidence: "KN-0094、KN-0113、KN-0029 2026-12-13"
+  - slot: Gloves
+    priority: 3
+    classes: [Gloves]
+    mods:
+      - {stat: explicit.stat_3032590688, min_tier: 7}
+    acquire:
+      - {way: drop, note: "捡到带攻击附加物理的就换", evidence: "KN-0094 2026-12-13"}
+      - {way: buy, note: "商店带正则扫", evidence: "KN-0083 2026-12-13"}
+    note: "两条路通用。攻击附加物理伤害(T7,第一个数 ≥2;T6 要 33 级),手套第一词条(KN-0094、KN-0113、KN-0064;Fubgun 也说第一章它最重要,KN-0028)。"
+    evidence: "KN-0094(推算)、KN-0113、KN-0064、KN-0028 2026-12-13"
+  - slot: Boots
+    priority: 3
+    classes: [Boots]
+    mods:
+      - {stat: explicit.stat_2250533757, min_value: 10}
+    acquire:
+      - {way: buy, note: "商店每次升级刷新,移速鞋优先", evidence: "KN-0030 2026-12-13"}
+    note: "两条路通用。开荒鞋必须带移速,带移速的蓝鞋好过没移速的稀有鞋,每升 1–2 级回商店看(KN-0030);移速 ≥10%(KN-0094 只给了前两章 ≥10、进图前 ≥20,第 3–4 章沿用 ≥10)。"
+    evidence: "KN-0094、KN-0030、KN-0113、KN-0064 2026-12-13"
+  - &ring_3
+    slot: Ring 1
+    priority: 3
+    classes: [Ring]
+    mods:
+      - {stat: explicit.stat_3032590688, min_tier: 7}
+    acquire:
+      - {way: drop, note: "捡到带攻击附加物理的就换", evidence: "KN-0094 2026-12-13"}
+      - {way: buy, note: "商店带正则扫", evidence: "KN-0083 2026-12-13"}
+    note: "两条路通用。攻击附加物理伤害(T7,第一个数 ≥2;T6 要 33 级),戒指第一词条(KN-0094、KN-0113;毒路线别把附加闪电当同等,KN-0102)。武器和戒指差是第二章掉队的原因(KN-0082)。"
+    evidence: "KN-0094(推算)、KN-0113、KN-0102、KN-0082、KN-0032 2026-12-13"
+  - {<<: *ring_3, slot: Ring 2}
+  - slot: Amulet
+    priority: 3
+    classes: [Amulet]
+    mods:
+      - {any_of: [{stat: explicit.stat_9187492, min_value: 1}, {stat: explicit.stat_3299347043, min_value: 40}]}
+    acquire:
+      - {way: drop, note: "剧情里稀有项链很少(陷阱流作者说第 1–6 章只有 2–3 条)", evidence: "KN-0031 2026-12-13"}
+      - {way: buy, note: "商店带正则扫", evidence: "KN-0083 2026-12-13"}
+    note: "两条路通用。+1 全部近战技能等级优先(KN-0113、KN-0064),没有就看生命 ≥40(和同阶段防具一样,我定的;小波的排序是近战等级 > 精魂 > 生命 > 抗性)。精魂写不进门槛表,见 notes。"
+    evidence: "KN-0113、KN-0064、KN-0031、KN-0033 2026-12-13"
+  - slot: Flask 1
+    priority: 3
+    bases: [Colossal Life Flask, Gargantuan Life Flask]
+    shop_base_alone: true
+    in_filter: false
+    mods:
+      - {any_of: [{stat: explicit.stat_173226756, min_tier: 6}, {stat: explicit.stat_828533480, min_tier: 3}]}
+    acquire:
+      - {way: buy, note: "到 10 / 16 / 23 / 30 / 40 / 50 / 60 级回商店换药剂底子", evidence: "KN-0038、KN-0098 2026-12-13"}
+    note: "两条路通用。生命药剂按等级换底子(30 级、40 级,KN-0098);First Blood 的击杀回血加药剂是开荒主要回血(KN-0098)。词条看回复速度或击杀回充,有就行(作者 65–69 级的药剂带这两条,KN-0098);Fubgun 首选的即时回复比例写不进(见 notes)。"
+    evidence: "KN-0098、KN-0038、KN-0039 2026-12-13"
+  - slot: Flask 2
+    priority: 3
+    bases: [Colossal Mana Flask, Gargantuan Mana Flask]
+    shop_base_alone: true
+    in_filter: false
+    mods:
+      - {any_of: [{stat: explicit.stat_700317374, min_tier: 8}, {stat: explicit.stat_1873752457, min_tier: 3}]}
+    acquire:
+      - {way: buy, note: "和生命药剂同一批等级回商店换", evidence: "KN-0038 2026-12-13"}
+    note: "两条路通用。魔力药剂词条选回复量提高或每秒获得充能,有就行(KN-0039)。底子等级(30 级、40 级)取自说明书 0.5.5,知识库只核过生命药剂(KN-0098)。"
+    evidence: "KN-0039、KN-0038 2026-12-13"
+
+  # ======== 换装点 4:进图前(防具、饰品、药剂)========
+  - slot: Helmet
+    priority: 4
+    classes: [Helmet]
+    mods:
+      - {stat: explicit.stat_3299347043, min_value: 60}
+      - {any_of: [{stat: explicit.stat_3372524247, min_value: 20}, {stat: explicit.stat_4220027924, min_value: 20}, {stat: explicit.stat_1671376347, min_value: 20}]}
+    acquire:
+      - {way: drop, note: "开荒防具够用就行,钱留给两把匕首", evidence: "KN-0093、KN-0067 2026-12-13"}
+      - {way: buy, note: "商店每次升级刷新,带正则扫一眼", evidence: "KN-0083、KN-0041 2026-12-13"}
+    note: "两条路通用。生命 ≥60 加抗性(KN-0094 原话,目标是火冰电抗打满);抗性单条 ≥20 取自 Fubgun 商店正则的 20–49%(KN-0041)。"
+    evidence: "KN-0094、KN-0041、KN-0113 2026-12-13"
+  - slot: Body Armour
+    priority: 4
+    classes: [Body Armour]
+    mods:
+      - {stat: explicit.stat_3299347043, min_value: 60}
+      - {any_of: [{stat: explicit.stat_3372524247, min_value: 20}, {stat: explicit.stat_4220027924, min_value: 20}, {stat: explicit.stat_1671376347, min_value: 20}]}
+    acquire:
+      - {way: drop, note: "开荒防具够用就行,钱留给两把匕首", evidence: "KN-0093、KN-0067 2026-12-13"}
+      - {way: buy, note: "商店每次升级刷新,带正则扫一眼", evidence: "KN-0083、KN-0041 2026-12-13"}
+    note: "两条路通用。生命 ≥60 加抗性(KN-0094 原话,目标是火冰电抗打满);抗性单条 ≥20 取自 Fubgun 商店正则的 20–49%(KN-0041)。胸甲 Fubgun 还看闪避与能量护盾 %(KN-0033),那是闪避系的说法,系别没定(KN-0069),不写。"
+    evidence: "KN-0094、KN-0041、KN-0113 2026-12-13"
+  - slot: Belt
+    priority: 4
+    classes: [Belt]
+    mods:
+      - {stat: explicit.stat_3299347043, min_value: 60}
+      - {any_of: [{stat: explicit.stat_3372524247, min_value: 20}, {stat: explicit.stat_4220027924, min_value: 20}, {stat: explicit.stat_1671376347, min_value: 20}]}
+    acquire:
+      - {way: drop, note: "开荒防具够用就行,钱留给两把匕首", evidence: "KN-0093、KN-0067 2026-12-13"}
+      - {way: buy, note: "商店每次升级刷新,带正则扫一眼", evidence: "KN-0083、KN-0041 2026-12-13"}
+    note: "两条路通用。生命 ≥60 加抗性(KN-0094 原话,目标是火冰电抗打满);抗性单条 ≥20 取自 Fubgun 商店正则的 20–49%(KN-0041)。腰带 SiahZ 还看力量(KN-0064),双匕刺客力量要得少(KN-0097),不写进门槛。"
+    evidence: "KN-0094、KN-0041、KN-0113 2026-12-13"
+  - slot: Gloves
+    priority: 4
+    classes: [Gloves]
+    mods:
+      - {stat: explicit.stat_3032590688, min_tier: 7}
+      - {any_of: [{stat: explicit.stat_681332047, min_value: 5}, {stat: explicit.stat_3299347043, min_value: 50}]}
+    acquire:
+      - {way: drop, note: "捡到带攻击附加物理的就换", evidence: "KN-0094 2026-12-13"}
+      - {way: buy, note: "商店带正则扫", evidence: "KN-0083 2026-12-13"}
+    note: "两条路通用。攻击附加物理伤害(T7,第一个数 ≥2),手套第一词条(KN-0094、KN-0113、KN-0064;Fubgun 也说第一章它最重要,KN-0028)。进图前再加攻速或生命(KN-0094);生命数 KN-0094 没给,和戒指一样取 ≥50(我定的)。攻速是全局攻速那条(stat_681332047),KN-0028 写的 210067635 是武器本地攻速。"
+    evidence: "KN-0094(推算)、KN-0113、KN-0064、KN-0028 2026-12-13"
+  - slot: Boots
+    priority: 4
+    classes: [Boots]
+    mods:
+      - {stat: explicit.stat_2250533757, min_value: 20}
+    acquire:
+      - {way: buy, note: "商店每次升级刷新,移速鞋优先", evidence: "KN-0030 2026-12-13"}
+    note: "两条路通用。开荒鞋必须带移速,带移速的蓝鞋好过没移速的稀有鞋,每升 1–2 级回商店看(KN-0030);移速 ≥20%(KN-0094 进图前的数)。"
+    evidence: "KN-0094、KN-0030、KN-0113、KN-0064 2026-12-13"
+  - &ring_4
+    slot: Ring 1
+    priority: 4
+    classes: [Ring]
+    mods:
+      - {stat: explicit.stat_3032590688, min_tier: 7}
+      - {stat: explicit.stat_3299347043, min_value: 50}
+      - {any_of: [{stat: explicit.stat_3372524247, min_value: 20}, {stat: explicit.stat_4220027924, min_value: 20}, {stat: explicit.stat_1671376347, min_value: 20}]}
+    acquire:
+      - {way: drop, note: "捡到带攻击附加物理的就换", evidence: "KN-0094 2026-12-13"}
+      - {way: buy, note: "商店带正则扫", evidence: "KN-0083 2026-12-13"}
+    note: "两条路通用。攻击附加物理伤害(T7,第一个数 ≥2),戒指第一词条(KN-0094、KN-0113;毒路线别把附加闪电当同等,KN-0102)。武器和戒指差是第二章掉队的原因(KN-0082)。进图前再要生命 ≥50 和抗性(KN-0094);抗性单条 ≥20 取自 KN-0041。剧情期不用堆满抗性,可以备单抗戒指打对应 BOSS(KN-0032)。"
+    evidence: "KN-0094(推算)、KN-0113、KN-0102、KN-0082、KN-0032 2026-12-13"
+  - {<<: *ring_4, slot: Ring 2}
+  - slot: Amulet
+    priority: 4
+    classes: [Amulet]
+    mods:
+      - {any_of: [{stat: explicit.stat_9187492, min_value: 1}, {stat: explicit.stat_3299347043, min_value: 60}]}
+    acquire:
+      - {way: drop, note: "剧情里稀有项链很少(陷阱流作者说第 1–6 章只有 2–3 条)", evidence: "KN-0031 2026-12-13"}
+      - {way: buy, note: "商店带正则扫", evidence: "KN-0083 2026-12-13"}
+    note: "两条路通用。+1 全部近战技能等级优先(KN-0113、KN-0064),没有就看生命 ≥60(和同阶段防具一样,我定的;小波的排序是近战等级 > 精魂 > 生命 > 抗性)。精魂写不进门槛表,见 notes。"
+    evidence: "KN-0113、KN-0064、KN-0031、KN-0033 2026-12-13"
+  - slot: Flask 1
+    priority: 4
+    bases: [Transcendent Life Flask, Ultimate Life Flask]
+    shop_base_alone: true
+    in_filter: false
+    mods:
+      - {any_of: [{stat: explicit.stat_173226756, min_tier: 6}, {stat: explicit.stat_828533480, min_tier: 3}]}
+    acquire:
+      - {way: buy, note: "到 10 / 16 / 23 / 30 / 40 / 50 / 60 级回商店换药剂底子", evidence: "KN-0038、KN-0098 2026-12-13"}
+    note: "两条路通用。生命药剂按等级换底子(50 级、60 级,KN-0098);First Blood 的击杀回血加药剂是开荒主要回血(KN-0098)。词条看回复速度或击杀回充,有就行(作者 65–69 级的药剂带这两条,KN-0098);Fubgun 首选的即时回复比例写不进(见 notes)。"
+    evidence: "KN-0098、KN-0038、KN-0039 2026-12-13"
+  - slot: Flask 2
+    priority: 4
+    bases: [Transcendent Mana Flask, Ultimate Mana Flask]
+    shop_base_alone: true
+    in_filter: false
+    mods:
+      - {any_of: [{stat: explicit.stat_700317374, min_tier: 8}, {stat: explicit.stat_1873752457, min_tier: 3}]}
+    acquire:
+      - {way: buy, note: "和生命药剂同一批等级回商店换", evidence: "KN-0038 2026-12-13"}
+    note: "两条路通用。魔力药剂词条选回复量提高或每秒获得充能,有就行(KN-0039)。底子等级(50 级、60 级)取自说明书 0.5.5,知识库只核过生命药剂(KN-0098)。"
+    evidence: "KN-0039、KN-0038 2026-12-13"

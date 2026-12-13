@@ -164,3 +164,54 @@ def test_parse_pob_uses_active_item_set():
     xml2 = xml.replace('activeItemSet="2"', 'activeItemSet="1"')
     code = base64.urlsafe_b64encode(zlib.compress(xml2.encode())).decode()
     assert gear.parse_pob(code)["Helmet"]["name"] == "A"
+
+
+LIFE, FIRE = "explicit.stat_3299347043", "explicit.stat_3372524247"
+
+
+def test_classes_any_of_and_top_level_fields():
+    db = _db()
+    slot = _doc(bases=None, classes=["Body Armour"],
+                mods=[{"stat": LIFE, "min_value": 10},
+                      {"any_of": [{"stat": FIRE, "min_value": 6}, {"stat": LIFE, "min_tier": 1}]}])
+    del slot["slots"][0]["bases"]
+    slot["stages"] = {1: "第 1 章"}
+    slot["notes"] = ["护符知识库没有"]
+    assert gear.validate_targets(slot, db) == []
+    out = gear.compute(slot, db, {}, STATS, None)
+    t = out["targets"][0]
+    assert t["bases"] == [] and out["filter"] == []                    # 按品类的不进过滤器
+    c = t["classes"][0]
+    assert c["class"] == "Body Armour" and c["zh"] == "胸甲"
+    life, anyof = c["mods"]
+    assert life["need"] == "≥10" and anyof["need"] == "任一" and anyof["stat"] is None
+    assert [a["stat"] for a in anyof["any_of"]] == [FIRE, LIFE]
+    assert out["stages"] == {1: "第 1 章"} and out["notes"] == ["护符知识库没有"]
+
+
+def test_classes_and_any_of_errors():
+    db = _db()
+    both = _doc(classes=["Body Armour"])
+    assert any("classes" in e for e in gear.validate_targets(both, db))
+    nope = _doc(classes=["Starship"])
+    del nope["slots"][0]["bases"]
+    assert any("Starship" in e for e in gear.validate_targets(nope, db))
+    one = _doc(mods=[{"any_of": [{"stat": LIFE, "min_value": 1}]}])
+    assert any("any_of" in e for e in gear.validate_targets(one, db))
+    badalt = _doc(mods=[{"any_of": [{"stat": LIFE, "min_value": 1}, {"stat": "explicit.stat_999", "min_value": 1}]}])
+    assert any("stat_999" in e for e in gear.validate_targets(badalt, db))
+    alone = _doc(classes=["Body Armour"], shop_base_alone=True)
+    del alone["slots"][0]["bases"]
+    assert any("shop_base_alone" in e for e in gear.validate_targets(alone, db))
+    assert gear.validate_targets(_doc(shop_base_alone=True), db) == []
+    assert any("stages" in e for e in gear.validate_targets({**_doc(), "stages": {"x": 1}}, db))
+    assert any("notes" in e for e in gear.validate_targets({**_doc(), "notes": [1]}, db))
+
+
+def test_in_filter_false_keeps_base_out_of_filter():
+    db = _db()
+    doc = _doc(in_filter=False)
+    assert gear.validate_targets(doc, db) == []
+    out = gear.compute(doc, db, {}, STATS, None)
+    assert out["filter"] == [] and out["targets"][0]["bases"][0]["base"] == "Rusted Cuirass"
+    assert any("in_filter" in e for e in gear.validate_targets(_doc(in_filter="no"), db))

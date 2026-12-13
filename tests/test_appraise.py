@@ -217,6 +217,15 @@ def test_gear_notes():
     assert gear_notes(item2, gear, {"stats": {}, "bases": {}})[0].endswith("+# 最大生命 没有✗,目标 T1;物品等级 82 够")
     item3 = {**item, "mods": [{"id": "explicit.stat_3299347043", "value": 205, "source": "explicit"}]}
     assert "+# 最大生命 T1(205)✓" in gear_notes(item3, gear, {"stats": {}, "bases": {}})[0]
+    anyg = {"targets": [{"slot": "Body Armour", "bases": [{"base": "Rusted Cuirass", "ilvl_min": 1, "mods": [
+        {"stat": None, "need": "任一", "any_of": [
+            {"stat": "explicit.stat_3372524247", "zh": "火焰抗性", "trade_text": "#% to Fire Resistance",
+             "need": "≥10", "tiers": []},
+            {"stat": "explicit.stat_3299347043", "zh": "+# 最大生命", "trade_text": "# to maximum Life",
+             "need": "≥100", "tiers": []}]}]}]}]}
+    assert "任一(火焰抗性 / +# 最大生命) 195✓" in gear_notes(item, anyg, {"stats": {}, "bases": {}})[0]
+    low = {**item, "mods": [{"id": "explicit.stat_3299347043", "value": 50, "source": "explicit"}]}
+    assert "任一(火焰抗性 / +# 最大生命)✗" in gear_notes(low, anyg, {"stats": {}, "bases": {}})[0]
     tip = format_tip({"base": "x", "ilvl": 82, "verdict": "不在查价范围", "notes": [], "flags": [],
                       "gear": ["后续有用:A"]}, {"stats": {}, "bases": {}})
     assert "后续有用:A" in tip

@@ -28,6 +28,30 @@ def test_allowed_urls(url):
     assert refbuild.forbidden_reason(url) is None
 
 
+@pytest.mark.parametrize("url", [
+    "https://m.pobb.in/a/raw",
+    "https://pobb.in:443/a/raw",
+    "https://pobb.in./a/raw",
+    "https://user@pobb.in/api/x",
+    "https://POBB.IN/a/RAW",
+    "https://pobb.in/a/raw/",
+    "https://poe.ninja/builds",
+    "https://www.poe.ninja/poe2/builds/x",
+    "https://poe.ninja/api/x/economy-foo",
+    "https://poe.ninja/poe2/api/data/character/x",
+])
+def test_forbidden_url_variants(url):
+    assert refbuild.forbidden_reason(url)
+
+
+@pytest.mark.parametrize("url", [
+    "https://pobb.in/abc123", "https://pobb.in/pobXYZ", "https://maxroll.gg/poe2/build-guides/x",
+    "https://poe.ninja/poe2/economy/currency", "https://poe.ninja/poe2/api/economy/exchange/current/overview?league=x",
+])
+def test_allowed_url_variants(url):
+    assert refbuild.forbidden_reason(url) is None
+
+
 def test_add_writes_and_dedupes(tmp_path):
     rec, new = refbuild.add(CODE, out_dir=tmp_path, today="2026-12-14", **OK)
     assert new and rec["id"] == "2026-12-14-001"

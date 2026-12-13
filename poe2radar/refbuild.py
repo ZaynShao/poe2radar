@@ -14,6 +14,7 @@ import zlib
 from datetime import datetime
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
+from urllib.parse import urlsplit
 from xml.etree.ElementTree import ParseError
 
 from poe2radar import pobxml
@@ -21,22 +22,30 @@ from poe2radar.simulate import write_record
 
 REFS = Path("data/research/refs")
 BY = ("claude-browser", "user")
-FORBIDDEN = (
-    (re.compile(r"^https?://(www\.)?poe\.ninja/[^?#]*/(builds|character|profile)", re.I),
-     "poe.ninja 的 BD / 角色页面不对第三方开放(poe.ninja/docs/api)"),
-    (re.compile(r"^https?://(www\.)?poe\.ninja/api/(?![^?#]*economy)", re.I),
-     "poe.ninja 只有物价接口对第三方开放(poe.ninja/docs/api)"),
-    (re.compile(r"^https?://(www\.)?pobb\.in/(api|pob)(/|$)", re.I), "pobb.in 的 robots.txt 禁止自动访问该路径"),
-    (re.compile(r"^https?://(www\.)?pobb\.in/[^?#]*/(raw|json|xml)/?([?#]|$)", re.I),
-     "pobb.in 的 robots.txt 禁止自动访问 PoB 码原文"),
-)
 VERSION_RE = re.compile(r"^\d+\.\d+(\.\d+)*$")
 
 
+def _on(host: str, domain: str) -> bool:
+    return host == domain or host.endswith("." + domain)
+
+
 def forbidden_reason(url: str) -> Optional[str]:
-    for pat, why in FORBIDDEN:
-        if pat.search(url or ""):
-            return why
+    try:
+        parts = urlsplit(url or "")
+        host = (parts.hostname or "").rstrip(".").lower()
+    except ValueError:
+        return None
+    segments = [s for s in parts.path.lower().split("/") if s]
+    if _on(host, "poe.ninja"):
+        if any(s in ("builds", "character", "profile") for s in segments):
+            return "poe.ninja 的 BD / 角色页面不对第三方开放(poe.ninja/docs/api)"
+        if "api" in segments and "economy" not in segments:
+            return "poe.ninja 只有物价接口对第三方开放(poe.ninja/docs/api)"
+    if _on(host, "pobb.in"):
+        if segments and segments[0] in ("api", "pob"):
+            return "pobb.in 的 robots.txt 禁止自动访问该路径"
+        if segments and segments[-1] in ("raw", "json", "xml"):
+            return "pobb.in 的 robots.txt 禁止自动访问 PoB 码原文"
     return None
 
 
@@ -94,7 +103,7 @@ def main(argv=None) -> int:
     a = ap.parse_args(argv)
     if a.cmd == "list":
         for r in list_refs():
-            print(f"{r['id']}  {r['title']}({r['author']},{r['game_version']})  {r.get('ascendancy')} · {r.get('main_skill')}")
+            print(f"{r['id']}  {r.get('title')}({r.get('author')},{r.get('game_version')})  {r.get('ascendancy')} · {r.get('main_skill')}")
         return 0
     try:
         rec, new = add(Path(a.code_file).read_text(encoding="utf-8"), a.url, a.title, a.author, a.game_version,

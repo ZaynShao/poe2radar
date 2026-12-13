@@ -3,6 +3,9 @@
 
 2026-12-13 起，天赋点规划是输入：Plan（主天赋点 + 两套武器组天赋点 + 装备给的 Shade 上限）
 决定 Shade 上限和持续时间、各技能吃到的“伤害提高”、攻速、中毒强度和层数。
+同日补：默认输出末尾多一段“武器组分开点值多少”（小波视频里武器组 I 只放暗影突袭、其他技能放武器组 II），
+并加了“从潜行出手的一下夜刃伏击”这个量，用来看武器组 II 的伏击点；再多一段“按小波视频里的宝石算暗影突袭”
+（渐入佳境 I / Crescendo I：终结击连做两次，没有 II 的攻速那条）。前面三个阶段的表没变。
   python3 assassin_dmg_model.py                 三个阶段 × 几套天赋规划的对比（默认）
   python3 assassin_dmg_model.py --legacy        2026-12-12 的两张表（不带天赋规划，结果应和当时一样）
   python3 assassin_dmg_model.py --plan 文件.json  评估你自己的规划（格式见 --help）
@@ -29,6 +32,8 @@
             （PathOfBuildingCommunity/PathOfBuilding-PoE2，src/TreeData/1_0/tree.lua，commit 868135a）
   小波的规划 ksc小波《暗影/刺客匕首开荒教程》里的三张天赋图（https://www.bilibili.com/opus/1280254039317020672），
             我把截图按连线颜色对到树数据上得到节点；是我对的，不是作者给的节点表
+  小波的视频 BV1NNyNznEXF（https://www.bilibili.com/video/BV1NNyNznEXF/），逐字稿在
+            docs/knowledge/2026-12-13-ksc小波-刺客匕首.md；武器组怎么分见 04:55–05:33
 
 没核实、按假设处理的地方见同目录 assassin_dmg_model_假设.md。
 """
@@ -92,6 +97,7 @@ SUP = {
     "RA1": dict(inc_as=.15),
     "RA2": dict(inc_as=.20),
     "HS": dict(melee_phys_more=1.35, as_more=.90),
+    "Cres1": dict(cres1=True),           # 终结击可连做两次（小波视频 00:51 的提示框；没有攻速那条）
     "Cres2": dict(cres2=True),           # 终结击可连做两次；非终结击攻速 +25%（增加）
     "CC2": dict(hit_more=1.30),          # 假设贴身 1 米内
     "Delib": dict(hit_more=1.20),
@@ -328,7 +334,7 @@ def shade_limit(s: Setup, pm) -> int:
 
 def mods(s: Setup, skill: str):
     m = dict(hit_more=1.0, poison_more=1.0, dur_more=1.0, extra_poison=0, extra_phys=0.0,
-             inc_as=0.0, as_more=1.0, melee_phys_more=1.0, proj_more=1.0, cres2=False)
+             inc_as=0.0, as_more=1.0, melee_phys_more=1.0, proj_more=1.0, cres1=False, cres2=False)
     for name in s.supports.get(skill, []):
         for k, v in SUP[name].items():
             if k in ("hit_more", "poison_more", "dur_more", "as_more", "melee_phys_more", "proj_more"):
@@ -472,6 +478,17 @@ def bon_route(s: Setup, eclipse=False, shades=None):
     return dict(hit=rate * per, uses=rate, shades=sh)
 
 
+def bon_ambush_once(s: Setup, shades=1):
+    """从潜行出手的一下夜刃伏击（Eclipse 以外；清图时 Shroud 进潜行后接的那一下），单位 H / 次，打在一个目标上。
+    Darkness 按满算（伏击花光 Darkness，每点总增 2%）；Shroud 进潜行时自己造 1 个 Shade，所以默认 1 个 Shade 回响。
+    不算 Grasp of Darkness 的爆炸、打到几只怪、潜行有没有被识破。"""
+    m = mods(s, "BoN")
+    pm = plan_mods(s, "BoN")
+    phys = (1 + m["extra_phys"] + pm["extra"]) * m["melee_phys_more"] * m["hit_more"] * hit_inc(pm, ambush=True)
+    dark = 1 + DARK_PER * (s.darkness + pm["dark_max"])
+    return 2 * BON[s.gem] * BON_AMB_DUAL_LESS * phys * dark * (1 + shades * ECHO_LESS)
+
+
 def sa_route(s: Setup, eclipse=False, horizon=70.0, warm=10.0):
     """暗影突袭单体。终结击生成 1 个 Shade 冲刺，场上其他 Shade 传送过来重复冲刺。
     Shade 数由上限、持续时间、出手节奏和（可选）被打死的时间一起决定。"""
@@ -492,7 +509,7 @@ def sa_route(s: Setup, eclipse=False, horizon=70.0, warm=10.0):
         per = (2 * strike + dash1 * (1 + (n - 1) * k)) * dark   # 每次都是终结击；Darkness 只乘一次（假设）
         return dict(hit=per / t_final, combo_time=t_final, shades=n, limit=limit)
     t_nf = 1 / aps(s, SA_AS, m, extra_inc=.25 if m["cres2"] else 0.0, pm=pm)
-    finals = 2 if m["cres2"] else 1
+    finals = 2 if m["cres2"] or m["cres1"] else 1
     seq = [(2, t_nf), (1, t_nf)] + [(0, t_final)] * finals   # (普通打击命中数, 耗时)；0 = 终结击
     combo = 2 * t_nf + finals * t_final
     life = dur if s.shade_survive_s is None else min(dur, s.shade_survive_s)
@@ -555,7 +572,7 @@ def clear_scores(s: Setup):
     sa = sa_route(s)
     ms = mods(s, "SA")
     phys_s = (1 + ms["extra_phys"]) * ms["melee_phys_more"] * ms["hit_more"]
-    finals = 2 if ms["cres2"] else 1
+    finals = 2 if ms["cres2"] or ms["cres1"] else 1
     strikes = (3 + 2 * finals) * SA_STRIKE[s.gem] * phys_s * PACK_TARGETS["SA_strike"]
     dashes = finals * 2 * SA_DASH[s.gem] * phys_s * min(SHADE_LIMIT, s.shades_alive or SHADE_LIMIT) * PACK_TARGETS["SA_dash"]
     out["暗影突袭"] = (strikes + dashes) / sa["combo_time"]
@@ -831,6 +848,83 @@ def plan_tables(out: dict):
         out[name] = rows
 
 
+def weapon_set_tables(out: dict):
+    """武器组天赋分开点值多少（2026-12-13，小波视频 04:55–05:33：武器组 I 只放暗影突袭，其他技能都放武器组 II；
+    组 I 点攻速和对致盲目标的伤害，组 II 点伏击）。武器组点是主天赋以外另给的点，每点两套武器组各能点一个；
+    两套也可以点成一样。这里把同一份主天赋配上几种武器组点法比一比。"""
+    res = {}
+    for i, (name, s, pts, ws) in enumerate(PLAN_STAGES):
+        if i != 1:
+            continue        # 只比第三章末：小波只给了 10 / 10 这一档的武器组点法，进图 20 / 20 怎么点不知道
+        base = KSC_PLANS["act3"]
+        variants = [
+            ("原样：组 1 单体 / 组 2 伏击", base),
+            ("组 1 不点", replace(base, ws1=[])),
+            ("组 2 不点", replace(base, ws2=[])),
+            ("不分开：两组都点组 1 那套", replace(base, ws2=list(base.ws1))),
+            ("不分开：两组都点组 2 那套", replace(base, ws1=list(base.ws2))),
+        ]
+        ecl = s.gem >= 13
+        print(f"\n== 武器组分开点值多少：{name}")
+        print(f"  主天赋用“{base.name}”，武器组 {len(base.ws1)} / {len(base.ws2)} 点。暗影突袭、毒在组 1；夜刃、虚空匕首在组 2。")
+        print(f"  {'武器组点法':<24s} {'暗影突袭 实战':>9s} | {'夜刃伏击一下':>8s} {'目标没致盲':>7s} {'夜刃普通':>7s} {'虚空匕首':>7s}"
+              + ("  Eclipse 夜刃伏击" if ecl else ""))
+        rows = []
+        for vn, plan in variants:
+            errs = plan.problems()
+            if errs:
+                raise SystemExit(f"武器组点法 {vn} 点不出来：{errs[:3]}")
+            sp = with_(s, plan=plan)
+            row = dict(variant=vn, ws1=plan.ws1, ws2=plan.ws2,
+                       sa_real=sa_route(with_(sp, **REAL))["hit"],
+                       bon_ambush=bon_ambush_once(sp),
+                       bon_ambush_unblinded=bon_ambush_once(with_(sp, cond={**s.cond, "blinded": 0.0})),
+                       bon=bon_route(sp)["hit"], ek=ek_route(sp)["hit"])
+            line = (f"  {vn:<24s} {row['sa_real']:9.1f} | {row['bon_ambush']:8.1f} {row['bon_ambush_unblinded']:7.1f} "
+                    f"{row['bon']:7.1f} {row['ek']:7.1f}")
+            if ecl:
+                row["ecl_bon"] = bon_route(sp, eclipse=True)["hit"]
+                line += f"  {row['ecl_bon']:8.0f}"
+            print(line)
+            rows.append(row)
+        b = rows[0]
+        print(f"  组 1 的点给暗影突袭 {_pct(b['sa_real'] / rows[1]['sa_real'] - 1)}；组 2 的点给夜刃伏击 {_pct(b['bon_ambush'] / rows[2]['bon_ambush'] - 1)}"
+              f"（目标没致盲时 {_pct(b['bon_ambush_unblinded'] / rows[2]['bon_ambush_unblinded'] - 1)}）。")
+        print(f"  不分开、两组都点组 1 那套：夜刃伏击 {_pct(rows[3]['bon_ambush'] / b['bon_ambush'] - 1)}"
+              f"（目标没致盲时 {_pct(rows[3]['bon_ambush_unblinded'] / b['bon_ambush_unblinded'] - 1)}），"
+              f"夜刃普通 {_pct(rows[3]['bon'] / b['bon'] - 1)}，虚空匕首 {_pct(rows[3]['ek'] / b['ek'] - 1)}；"
+              f"两组都点组 2 那套：暗影突袭 {_pct(rows[4]['sa_real'] / b['sa_real'] - 1)}。")
+        res[name] = rows
+    print("  注：只比伤害提高。组 2 那套里的击退、眩晕积蓄、闪避、潜行移速不算；“对 High Alert 敌人伤害提高”的触发条件没查到，按 0 算；"
+          "致盲默认按 70% 时间算（假设）；“两组点成同一套”在 1.0 里能不能这么点没核实。进图 20 / 20 那一档小波没给点法，没比。")
+    out["weapon_sets"] = res
+
+
+def ksc_gem_tables(out: dict):
+    """按小波视频里的宝石算暗影突袭（2026-12-13）。视频 00:51 的提示框：渐入佳境 I（Crescendo I）让终结击连做两次，
+    消耗倍率 120%，没有 II 的“非终结击攻速 +25%”。小波的连法是 暗影突袭 + Crescendo I + Concentrated Area，后加 Brutality II；
+    Concentrated Area 的数值没读到，不算，所以第三个辅助给两种算法：空着，或按 Rapid Attacks 算。"""
+    res = {}
+    for i, (name, s, pts, ws) in enumerate(PLAN_STAGES[:2]):
+        plan = KSC_PLANS["act2" if i == 0 else "act3"]
+        brut, ra = ("Brut1", "RA1") if i == 0 else ("Brut2", "RA2")
+        cands = [("表里原来的辅助（" + " + ".join(s.supports["SA"]) + "）", s.supports["SA"]),
+                 ("Crescendo I + Brutality（第三个辅助空着）", ["Cres1", brut]),
+                 ("Crescendo I + Brutality + Rapid Attacks", ["Cres1", brut, ra])]
+        late = s.gem >= 9
+        po = poison_route(with_(s, plan=greedy_plan(with_(s, **REAL), "poison", pts, ws), **REAL), use_vb=late)
+        print(f"\n== 按小波视频里的宝石算暗影突袭：{name}")
+        print(f"  天赋用“{plan.name}”。对照：中毒贪心配点的毒 实战 {po['hit'] + po['dot']:.1f}。")
+        rows = []
+        for cn, sup in cands:
+            sp = with_(s, plan=plan, supports={**s.supports, "SA": sup})
+            d, r = sa_route(sp), sa_route(with_(sp, **REAL))
+            rows.append(dict(supports=sup, sa_dummy=d["hit"], sa_real=r["hit"], combo_time=d["combo_time"]))
+            print(f"  {cn:<44s} 木桩 {d['hit']:7.1f}  实战 {r['hit']:7.1f}  一套连段 {d['combo_time']:.2f} 秒")
+        res[name] = dict(rows=rows, poison_real=po["hit"] + po["dot"])
+    out["ksc_gems"] = res
+
+
 def shade_sources():
     """树上和 Shade 数量、时间、伤害有关的点，各自从暗影起点最少要几点。"""
     nodes = tree()["nodes"]
@@ -873,6 +967,8 @@ def main():
         print(f"  两个“Shade 上限 +1”都拿：最少 {min_points('19206')[0]} + {both} = {min_points('19206')[0] + both} 点")
         out["shade_notables"] = src
         plan_tables(out)
+        weapon_set_tables(out)
+        ksc_gem_tables(out)
     if a.json:
         with open(a.json, "w", encoding="utf-8") as f:
             json.dump(out, f, ensure_ascii=False, indent=1)

@@ -33,22 +33,31 @@ def _slot_cell(slot: str, it: Dict, targeted: bool) -> str:
     return f'<div class="{cls}" style="grid-area:{AREA[slot]}"><b>{_e(slot)}</b>{body}</div>'
 
 
+def _mods_table(mods: List[Dict]) -> str:
+    out = ["<table><tr><th>指标</th><th>繁中</th><th>要求</th><th>该档范围</th><th>要求物品等级</th><th>当前</th></tr>"]
+    for m in mods:
+        k = next((x for x in m["tiers"] if f'T{x["tier"]}' == m["need"]), None)
+        rng = f'{k["min"]}–{k["max"]}' if k else "—"
+        cur = f'当前 {m["current"]:g}' if m.get("current") is not None else "当前没有"
+        out.append(f'<tr><td>{_e(m["trade_text"])}</td><td>{_e(m.get("zh"))}</td><td>{_e(m["need"])}</td>'
+                   f'<td>{rng}</td><td>{_e(m["need_level"])}</td><td>{cur}</td></tr>')
+    out.append("</table>")
+    return "".join(out)
+
+
 def _target(t: Dict, trade_url: str = "") -> str:
     out = [f'<div class="card"><h3>{_e(t["slot"])} · 优先级 {_e(t["priority"])}</h3>',
            f'<p>{_e(t.get("note"))} <span class="muted">(依据:{_e(t.get("evidence"))})</span></p>']
+    for c in t.get("classes") or []:
+        out.append(f'<p><b>任何{_e(c["zh"])}</b>({_e(c["class"])},不挑底子) · <b>物品等级 ≥ {c["ilvl_min"]}</b> · '
+                   f'参考价:需人工查价</p>')
+        out.append(_mods_table(c["mods"]))
     for b in t["bases"]:
         price = (f'参考价:白板快卖 {b["price"]["white_qf_div"]:.2f} Div({_e(b["price"]["source"])})'
                  if b.get("price") else "参考价:需人工查价(交易网站按下面条件搜)"
                  + (f' <a href="{_e(trade_url)}">打开交易网站</a>' if trade_url else ""))
         out.append(f'<p><b>{_e(b["base"])}</b>({_e(b.get("zh"))}) · <b>物品等级 ≥ {b["ilvl_min"]}</b> · {price}</p>')
-        out.append("<table><tr><th>指标</th><th>繁中</th><th>要求</th><th>该档范围</th><th>要求物品等级</th><th>当前</th></tr>")
-        for m in b["mods"]:
-            k = next((x for x in m["tiers"] if f'T{x["tier"]}' == m["need"]), None)
-            rng = f'{k["min"]}–{k["max"]}' if k else "—"
-            cur = f'当前 {m["current"]:g}' if m.get("current") is not None else "当前没有"
-            out.append(f'<tr><td>{_e(m["trade_text"])}</td><td>{_e(m.get("zh"))}</td><td>{_e(m["need"])}</td>'
-                       f'<td>{rng}</td><td>{_e(m["need_level"])}</td><td>{cur}</td></tr>')
-        out.append("</table>")
+        out.append(_mods_table(b["mods"]))
     acq = "".join(f'<li>{WAY.get(a["way"], a["way"])}:{_e(a.get("note"))} <span class="muted">({_e(a.get("evidence"))})</span></li>'
                   for a in t.get("acquire") or [])
     out.append(f"<p>获取途径:</p><ul>{acq}</ul></div>")

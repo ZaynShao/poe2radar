@@ -46,3 +46,13 @@ def test_trade_link_plain():
     assert 'href="https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal"' in h and "打开交易网站" in h
     h = render({**LATEST, "build": {}})
     assert 'href="https://www.pathofexile.com/trade2/search/poe2"' in h and "需人工查价" in h
+
+
+def test_render_class_target_without_base():
+    t = {"slot": "Helmet", "priority": 1, "note": "", "evidence": "KN-0113", "acquire": [], "bases": [],
+         "classes": [{"class": "Helmet", "zh": "头盔", "ilvl_min": 1,
+                      "mods": [{"stat": None, "any_of": [], "trade_text": "#% to Fire Resistance / #% to Cold Resistance",
+                                "zh": "火焰抗性 / 冰冷抗性", "need": "任一", "need_level": 1, "current": None,
+                                "tiers": []}]}]}
+    html = render({**LATEST, "targets": [t]})
+    assert "任何头盔" in html and "不挑底子" in html and "任一" in html

@@ -3,6 +3,8 @@
 
 只算不想:门槛 = 所需各词缀达到要求档位的物品等级要求的最大值;价格只引用 active 白装底子模板(G3),
 没有就留空,由页面写“需人工查价”。不调用交易网站任何接口。
+槽位写 bases(指定底子,进过滤器“我的装备”)或 classes(该品类任何底子,如 Ring、Boots;不挑底子,所以不进过滤器)。
+mods 每条是单一词条 {stat, min_tier|min_value},或 {any_of: [单一词条, ...]}(任一条达标即可,用于“抗性任一”这类门槛)。
 用法:python -m poe2radar.gear [--targets strategy/gear_targets.yaml] [--out data/gear/latest.json]
                               [--page reports/gear/index.html|none]
 """
@@ -22,6 +24,8 @@ WAYS = ("buy", "craft", "drop")
 SLOTS = ("Weapon 1", "Weapon 2", "Helmet", "Body Armour", "Gloves", "Boots", "Amulet", "Ring 1", "Ring 2",
          "Belt", "Flask 1", "Flask 2", "Charm 1", "Charm 2", "Charm 3")
 SLOT_NAMES = SLOTS + ("Weapon 1 Swap", "Weapon 2 Swap")
+CLASS_ZH = {"Ring": "戒指", "Amulet": "项链", "Belt": "腰带", "Gloves": "手套", "Boots": "鞋", "Helmet": "头盔",
+            "Body Armour": "胸甲", "LifeFlask": "生命药剂", "ManaFlask": "魔力药剂", "Dagger": "匕首"}
 NUM = re.compile(r"[+-]?\d+(?:\.\d+)?")
 KV = re.compile(r"^[A-Za-z][A-Za-z ]*: ")
 
@@ -126,6 +130,16 @@ def _need(req: Dict, tiers: List[Dict]) -> Tuple[Optional[str], Optional[int], O
     return None, None, "要写 min_tier 或 min_value"
 
 
+def class_pools(db: Dict, cls: str) -> List[str]:
+    """品类里所有底子的词缀池(按名字排序,去重)。"""
+    return sorted({b["pool"] for b in db["bases"].values() if b.get("class") == cls and b.get("pool") in db["pools"]})
+
+
+def class_pool_for(db: Dict, cls: str, stat: str) -> Optional[str]:
+    """品类里第一个能出这条词条的词缀池(同品类各池的分档一样,取一个当代表)。"""
+    return next((p for p in class_pools(db, cls) if _group_for(db, p, stat)), None)
+
+
 def validate_targets(doc: Dict, db: Dict) -> List[str]:
     if doc is None:
         doc = {}
@@ -137,6 +151,13 @@ def validate_targets(doc: Dict, db: Dict) -> List[str]:
     if not isinstance(slots, list):
         return ["slots 必须是列表"]
     errs = []
+    st = doc.get("stages")
+    if st is not None and (not isinstance(st, dict) or not all(isinstance(k, int) and not isinstance(k, bool)
+                                                              and isinstance(v, str) for k, v in st.items())):
+        errs.append("stages 必须是 {priority 整数: 换装点名字}")
+    nt = doc.get("notes")
+    if nt is not None and (not isinstance(nt, list) or not all(isinstance(x, str) for x in nt)):
+        errs.append("notes 必须是文字列表")
     for i, t in enumerate(slots):
         if not isinstance(t, dict):
             errs.append(f"slots[{i}]: 条目必须是对象")
@@ -164,18 +185,35 @@ def validate_targets(doc: Dict, db: Dict) -> List[str]:
                 errs.append(f"{where}: acquire.way 只能是 {WAYS}")
             if not str(a.get("evidence") or "").strip():
                 errs.append(f"{where}: acquire 缺 evidence")
-        if not t.get("bases"):
-            errs.append(f"{where}: bases 至少一个")
+        has_b, has_c = bool(t.get("bases")), bool(t.get("classes"))
+        if has_b == has_c:
+            errs.append(f"{where}: bases(指定底子)和 classes(整个品类)二选一,必须写其中一个")
+        if t.get("shop_base_alone") is not None and not isinstance(t.get("shop_base_alone"), bool):
+            errs.append(f"{where}: shop_base_alone 只能是 true / false")
+        if t.get("shop_base_alone") and not has_b:
+            errs.append(f"{where}: shop_base_alone 只能和 bases 一起用")
+        if t.get("in_filter") is not None and not isinstance(t.get("in_filter"), bool):
+            errs.append(f"{where}: in_filter 只能是 true / false")
+        reqs = []
+        for req in t.get("mods") or []:
+            if not isinstance(req, dict):
+                errs.append(f"{where}: mods 条目必须是对象")
+                continue
+            if "any_of" in req:
+                alts = req["any_of"]
+                if not isinstance(alts, list) or len(alts) < 2 or not all(isinstance(a, dict) for a in alts):
+                    errs.append(f"{where}: any_of 至少写两条单一词条")
+                    continue
+                reqs += alts
+            else:
+                reqs.append(req)
         for b in t.get("bases") or []:
             name = find_base(db, b)
             if not name:
                 errs.append(f"{where}: 说明书里没有底子 {b}")
                 continue
             pid = db["bases"][name]["pool"]
-            for req in t.get("mods") or []:
-                if not isinstance(req, dict):
-                    errs.append(f"{where}: mods 条目必须是对象")
-                    continue
+            for req in reqs:
                 tiers = _tiers(db, pid, req.get("stat", ""))
                 if tiers is None:
                     errs.append(f"{where}: {name} 出不了 {req.get('stat')}(或它只在混合词缀里,暂不支持)")
@@ -183,6 +221,18 @@ def validate_targets(doc: Dict, db: Dict) -> List[str]:
                 _, _, e = _need(req, tiers)
                 if e:
                     errs.append(f"{where}: {name} {req.get('stat')}: {e}")
+        for c in t.get("classes") or []:
+            if not class_pools(db, c):
+                errs.append(f"{where}: 说明书里没有品类 {c}(写说明书的英文品类名,如 Ring、Body Armour、LifeFlask)")
+                continue
+            for req in reqs:
+                pid = class_pool_for(db, c, req.get("stat", ""))
+                if pid is None:
+                    errs.append(f"{where}: {c} 品类的底子都出不了 {req.get('stat')}(或它只在混合词缀里,暂不支持)")
+                    continue
+                _, _, e = _need(req, _tiers(db, pid, req["stat"]))
+                if e:
+                    errs.append(f"{where}: {c} {req.get('stat')}: {e}")
     return errs
 
 
@@ -194,6 +244,29 @@ def _price(templates_latest: Optional[Dict], base: str) -> Optional[Dict]:
     return None
 
 
+def _one_mod(db: Dict, pid: str, req: Dict, texts: Dict[str, str], cur: Dict) -> Dict:
+    tiers = _tiers(db, pid, req["stat"])
+    need, need_level, _ = _need(req, tiers)
+    affix, group = _group_for(db, pid, req["stat"])
+    top = db["mods"][db["pools"][pid][affix][group][0]]
+    tt = texts.get(req["stat"]) or top["trade_text"]
+    cv = next((v for v in (line_value(l, tt) for l in cur.get("explicits") or []) if v is not None), None)
+    return {"stat": req["stat"], "trade_text": tt, "zh": top["zh"], "need": need,
+            "need_level": need_level, "tiers": tiers, "current": cv}
+
+
+def _mod_out(db: Dict, pool_of, req: Dict, texts: Dict[str, str], cur: Dict) -> Dict:
+    """一条门槛 → 输出;any_of 输出 {any_of: [...]},要求物品等级取各条里最低的(任一条达标即可)。"""
+    if "any_of" not in req:
+        return _one_mod(db, pool_of(req["stat"]), req, texts, cur)
+    alts = [_one_mod(db, pool_of(a["stat"]), a, texts, cur) for a in req["any_of"]]
+    return {"any_of": alts, "stat": None, "need": "任一",
+            "trade_text": " / ".join(f"{a['trade_text']} {a['need']}" for a in alts),
+            "zh": " / ".join(a["zh"] or a["trade_text"] for a in alts),
+            "need_level": min(a["need_level"] for a in alts), "tiers": [],
+            "current": next((a["current"] for a in alts if a["current"] is not None), None)}
+
+
 def compute(doc: Dict, db: Dict, build: Dict, stats_json: Dict, templates_latest: Optional[Dict]) -> Dict:
     known = set(db["bases"]) | set(db.get("items", {}))
     current = parse_pob(build["pob_code"], known) if build.get("pob_code") else {}
@@ -201,27 +274,25 @@ def compute(doc: Dict, db: Dict, build: Dict, stats_json: Dict, templates_latest
     targets, flt = [], {}
     for t in sorted((doc or {}).get("slots") or [], key=lambda x: (x.get("priority", 99), x.get("slot", ""))):
         cur = current.get(t["slot"]) or {}
-        bases = []
-        for b in t["bases"]:
+        bases, classes = [], []
+        for b in t.get("bases") or []:
             name = find_base(db, b)
             pid = db["bases"][name]["pool"]
-            mods, lvl = [], 1
-            for req in t.get("mods") or []:
-                tiers = _tiers(db, pid, req["stat"])
-                need, need_level, _ = _need(req, tiers)
-                top = db["mods"][db["pools"][pid][_group_for(db, pid, req["stat"])[0]]
-                                [_group_for(db, pid, req["stat"])[1]][0]]
-                tt = texts.get(req["stat"]) or top["trade_text"]
-                cv = next((v for v in (line_value(l, tt) for l in cur.get("explicits") or []) if v is not None), None)
-                mods.append({"stat": req["stat"], "trade_text": tt, "zh": top["zh"], "need": need,
-                             "need_level": need_level, "tiers": tiers, "current": cv})
-                lvl = max(lvl, need_level)
+            mods = [_mod_out(db, lambda st: pid, req, texts, cur) for req in t.get("mods") or []]
+            lvl = max([1] + [m["need_level"] for m in mods])
             bases.append({"base": name, "zh": db["bases"][name]["zh"], "ilvl_min": lvl, "mods": mods,
                           "price": _price(templates_latest, name)})
-            flt[name] = max(flt.get(name, 0), lvl)
+            if t.get("in_filter", True):
+                flt[name] = max(flt.get(name, 0), lvl)
+        for c in t.get("classes") or []:
+            mods = [_mod_out(db, lambda st, c=c: class_pool_for(db, c, st), req, texts, cur) for req in t.get("mods") or []]
+            classes.append({"class": c, "zh": CLASS_ZH.get(c, c), "ilvl_min": max([1] + [m["need_level"] for m in mods]),
+                            "mods": mods})
         targets.append({"slot": t["slot"], "priority": t.get("priority", 99), "note": t.get("note"),
-                        "evidence": t.get("evidence"), "acquire": t.get("acquire") or [], "bases": bases})
-    return {"updated": (doc or {}).get("updated"), "build": {k: build.get(k) for k in
+                        "evidence": t.get("evidence"), "acquire": t.get("acquire") or [], "bases": bases,
+                        "classes": classes, "shop_base_alone": bool(t.get("shop_base_alone"))})
+    return {"updated": (doc or {}).get("updated"), "stages": (doc or {}).get("stages") or {},
+            "notes": (doc or {}).get("notes") or [], "build": {k: build.get(k) for k in
                                                            ("character", "class", "ascendancy", "level", "league")},
             "book": db.get("sources") or {}, "current": current, "targets": targets,
             "filter": [{"base": b, "ilvl_min": lv} for b, lv in sorted(flt.items())]}

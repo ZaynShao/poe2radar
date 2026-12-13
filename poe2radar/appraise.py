@@ -383,6 +383,15 @@ def load_context(repo: Path) -> Dict:
     return {"zh": zh, "latest": latest, "gear": gear}
 
 
+def _tier_of(m: Dict, v: float) -> Optional[int]:
+    return next((x["tier"] for x in m["tiers"] if min(x["min"], x["max"]) <= abs(v) <= max(x["min"], x["max"])), None)
+
+
+def _need_ok(m: Dict, v: float) -> bool:
+    n, tier = m["need"], _tier_of(m, v)
+    return (tier is not None and tier <= int(n[1:])) if n.startswith("T") else abs(v) >= float(n[1:])
+
+
 def gear_notes(item: Dict, gear: Optional[Dict], zh: Dict) -> List[str]:
     """装备门槛:物品底子是目标底子时,说明哪些词缀后续有用、到第几档、物品等级够不够。"""
     out = []
@@ -395,13 +404,18 @@ def gear_notes(item: Dict, gear: Optional[Dict], zh: Dict) -> List[str]:
                 continue
             parts = []
             for m in b["mods"]:
+                if m.get("any_of"):
+                    sub = [(a, vals.get(a["stat"])) for a in m["any_of"]]
+                    hit = [(a, v) for a, v in sub if v is not None and _need_ok(a, v)]
+                    parts.append("任一(" + " / ".join(a.get("zh") or a["trade_text"] for a in m["any_of"]) + ")"
+                                 + (f" {hit[0][1]:g}✓" if hit else "✗"))
+                    continue
                 v = vals.get(m["stat"])
                 if v is None:
                     parts.append(f"{m.get('zh') or m['trade_text']} 没有✗")
                     continue
-                tier = next((x["tier"] for x in m["tiers"] if min(x["min"], x["max"]) <= abs(v) <= max(x["min"], x["max"])), None)
-                n = m["need"]
-                ok = (tier is not None and tier <= int(n[1:])) if n.startswith("T") else abs(v) >= float(n[1:])
+                tier = _tier_of(m, v)
+                ok = _need_ok(m, v)
                 parts.append(f"{m.get('zh') or m['trade_text']} " + (f"T{tier}" if tier else "档外") + f"({v:g})"
                              + ("✓" if ok else "✗"))
             need = "、".join(m["need"] for m in b["mods"])

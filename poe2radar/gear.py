@@ -10,11 +10,11 @@ mods 每条是单一词条 {stat, min_tier|min_value},或 {any_of: [单一词条
 """
 import argparse
 import base64
-import html
 import json
 import re
 import sys
 import zlib
+from xml.etree import ElementTree as ET
 from pathlib import Path
 from typing import Dict, Iterable, List, Optional, Tuple
 
@@ -59,25 +59,30 @@ def _parse_item(text: str) -> Dict:
 
 
 def parse_pob(code: str, known_bases: Optional[Iterable[str]] = None) -> Dict[str, Dict]:
-    xml = _xml(code)
+    root = ET.fromstring(_xml(code))
+    inventory = root if root.tag == "Items" else root.find("Items")
+    if inventory is None:
+        inventory = root  # also accept legacy flat exports
     items = {}
-    for m in re.finditer(r'<Item id="(\d+)"[^>]*>(.*?)</Item>', xml, re.S):
-        it = _parse_item(html.unescape(re.sub(r"<[^>]+>", "", m.group(2))))
+    for node in inventory.iter("Item"):
+        iid = node.get("id")
+        if not iid or not iid.isdecimal():
+            continue
+        it = _parse_item("".join(node.itertext()))
         if it["rarity"] == "MAGIC" and known_bases and it["name"]:
             hit = [b for b in known_bases if b in it["name"]]
             if hit:
                 it["base"] = max(hit, key=len)
-        items[m.group(1)] = it
+        items[iid] = it
+    scope = root  # legacy exports may place Slot elements beside, not inside, Items
+    active = inventory.get("activeItemSet")
+    if active:
+        scope = next((node for node in inventory.findall("ItemSet") if node.get("id") == active), scope)
     out: Dict[str, Dict] = {}
-    scope = xml
-    act = re.search(r'<Items\b[^>]*\bactiveItemSet="(\d+)"', xml)
-    if act and re.search(r'<ItemSet\b', xml):
-        blk = re.search(r'<ItemSet\b[^>]*\bid="%s"[^>]*>(.*?)</ItemSet>' % act.group(1), xml, re.S)
-        if blk:
-            scope = blk.group(1)
-    for m in re.finditer(r'<Slot name="([^"]+)"[^>]*itemId="(\d+)"', scope):
-        name, iid = m.group(1), m.group(2)
-        if iid != "0" and iid in items and name not in out:
+    # PoB's XML serializer can emit itemId before name (and with other attributes in between).
+    for node in scope.iter("Slot"):
+        name, iid = node.get("name"), node.get("itemId")
+        if name and iid != "0" and iid in items and name not in out:
             out[name] = items[iid]
     return out
 

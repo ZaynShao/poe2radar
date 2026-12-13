@@ -126,6 +126,9 @@
      "type": "Forking Belt"
     },
     {
+     "type": "Loaded Belt"
+    },
+    {
      "type": "Iron Ring"
     },
     {
@@ -226,6 +229,14 @@
      "name": "Beacon of Azis",
      "text": "Beacon of Azis Solar Amulet",
      "type": "Solar Amulet"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
+     "name": "Belmund's Bandolier",
+     "text": "Belmund's Bandolier Loaded Belt",
+     "type": "Loaded Belt"
     },
     {
      "flags": {
@@ -4505,6 +4516,9 @@
      "type": "Mosaic Targe"
     },
     {
+     "type": "Runeforged Mosaic Targe"
+    },
+    {
      "type": "Venerable Defender"
     },
     {
@@ -4521,6 +4535,9 @@
     },
     {
      "type": "Deified Crest Shield"
+    },
+    {
+     "type": "Runeforged Deified Crest Shield"
     },
     {
      "type": "Painted Crest Shield"
@@ -4638,6 +4655,9 @@
     },
     {
      "type": "Stoic Crest Shield"
+    },
+    {
+     "type": "Runeforged Stoic Crest Shield"
     },
     {
      "type": "Glacial Fortress"
@@ -8568,6 +8588,9 @@
      "type": "Incurable Hide"
     },
     {
+     "type": "Undying Hide"
+    },
+    {
      "type": "Scarlet Hide"
     },
     {
@@ -9831,6 +9854,9 @@
      "type": "Legacy of Adonia's Ego"
     },
     {
+     "type": "Legacy of Aegis Aurora"
+    },
+    {
      "type": "Legacy of Alkem Eira"
     },
     {
@@ -10548,6 +10574,9 @@
      "type": "Ultimate Mana Flask"
     },
     {
+     "type": "Anemic Flask"
+    },
+    {
      "flags": {
       "unique": true
      },
@@ -10578,6 +10607,14 @@
      "name": "Breath of the Mountains",
      "text": "Breath of the Mountains Sapphire Charm",
      "type": "Sapphire Charm"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
+     "name": "Cradle of Blood",
+     "text": "Cradle of Blood Anemic Flask",
+     "type": "Anemic Flask"
     },
     {
      "flags": {
@@ -12090,6 +12127,9 @@
      "type": "Dismember I"
     },
     {
+     "type": "Dismember II"
+    },
+    {
      "type": "Drain Ailments"
     },
     {
@@ -12145,6 +12185,9 @@
     },
     {
      "type": "Eroding Sands"
+    },
+    {
+     "type": "Escalating Totems"
     },
     {
      "type": "Essence Harvest"
@@ -12211,6 +12254,9 @@
     },
     {
      "type": "Fiery Death"
+    },
+    {
+     "type": "Ancestral Inferno"
     },
     {
      "type": "Fire Exposure"
@@ -12717,6 +12763,9 @@
      "type": "Spectral Staggershot"
     },
     {
+     "type": "Spectral Twinshot"
+    },
+    {
      "type": "Spell Echo"
     },
     {
@@ -13003,6 +13052,9 @@
     },
     {
      "type": "Clash"
+    },
+    {
+     "type": "Cold Inhibitor"
     },
     {
      "type": "Ratha's Assault"
@@ -13967,6 +14019,9 @@
      "type": "Breachlord Sac"
     },
     {
+     "type": "Sevira's Third Signet"
+    },
+    {
      "type": "Raven's Reflection"
     },
     {
@@ -14891,6 +14946,9 @@
     },
     {
      "type": "Infernal Crossbow"
+    },
+    {
+     "type": "Conscripted Instrument"
     },
     {
      "type": "Runeforged Makeshift Crossbow"
@@ -15973,16 +16031,16 @@
       "unique": true
      },
      "name": "Hrimnor's Hymn",
-     "text": "Hrimnor's Hymn Runemastered Oak Greathammer",
-     "type": "Runemastered Oak Greathammer"
+     "text": "Hrimnor's Hymn Runeforged Oak Greathammer",
+     "type": "Runeforged Oak Greathammer"
     },
     {
      "flags": {
       "unique": true
      },
      "name": "Hrimnor's Hymn",
-     "text": "Hrimnor's Hymn Runeforged Oak Greathammer",
-     "type": "Runeforged Oak Greathammer"
+     "text": "Hrimnor's Hymn Runemastered Oak Greathammer",
+     "type": "Runemastered Oak Greathammer"
     },
     {
      "flags": {
@@ -16401,6 +16459,14 @@
      "name": "Palm of the Dreamer",
      "text": "Palm of the Dreamer Shrine Sceptre",
      "type": "Shrine Sceptre"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
+     "name": "Penance",
+     "text": "Penance Conscripted Instrument",
+     "type": "Conscripted Instrument"
     },
     {
      "flags": {

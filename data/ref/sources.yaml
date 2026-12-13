@@ -42,13 +42,22 @@ sources:
     upstream: {kind: url_text, url: "https://raw.githubusercontent.com/repoe-fork/poe2/master/version.txt", pattern: '^\s*(\S+)'}
     refresh: 按 scripts/book_interim/README.md 的过渡做法刷新说明书(退役后改回 python -m poe2radar.book refresh),开 duet/book-<日期> PR。
     interim:
-      what: RePoE 1.0 的词条翻译导出是空的,说明书沿用 0.5.5.10 的交易编号、按文字补 1.0 新词条(scripts/book_interim)。
+      what: RePoE 1.0 的词条翻译导出是空的,说明书的交易编号改用 PoB2 dev 的 1.0 英文词条表按文字匹配,对不上的才用 0.5.5.10 表(scripts/book_interim)。
       retire_when:
         upstream: {kind: url_json_count, url: "https://raw.githubusercontent.com/repoe-fork/poe2/master/data/stat_translations/stat_descriptions.json", field: English}
         when: nonzero
       retire_steps: >-
         回到 python -m poe2radar.book refresh;删掉 scripts/book_interim;
         把 poe2radar/book_build.py 里临时放宽的覆盖率门槛改回(见 scripts/book_interim/README.md)。
+
+  - id: pob2-statdesc
+    name: 说明书过渡做法用的 PoB2 词条表
+    used_by: [scripts/book_interim/sd_build.py, data/ref/book(交易编号)]
+    current: {value: 8b7f8153c5a62ab415156e9d3baa06f858e46e012d4fb946571845b645ec36cf}
+    upstream: {kind: url_sha256, url: "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/Data/StatDescriptions/stat_descriptions.lua"}
+    refresh: >-
+      PoB2 dev 的主词条表变了:把 scripts/book_interim/README.md 第 2 步钉的提交换成 dev 最新,按过渡做法重新生成说明书,
+      看“无交易编号的词缀”数有没有下降;然后把这里的 current 改成新文件的 sha256(钉在 868135a 时的值见 git 历史)。
 
   - id: coe
     name: 说明书词缀权重(Craft of Exile)
@@ -71,7 +80,7 @@ sources:
     waiting:
       while_current: v0.16.5
       reason: >-
-        EE2 v0.16.5 是开服前的数据,缺 1.0 新底子、大部分新宝石和幽影词缀;book_build.py 的繁中覆盖门槛临时放宽,
+        EE2 v0.16.5 是 1.0 开服当天(12-11)的版本,缺 1.0 新底子、大部分新宝石和幽影词缀;book_build.py 的繁中覆盖门槛临时放宽,
         EE2 出新版后刷新说明书并把门槛改回。
 
   - id: zh-hant

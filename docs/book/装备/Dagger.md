@@ -1,26 +1,37 @@
 # Dagger(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
 | 底子 | 繁中 | 掉落等级 | 需求 | 基础属性 | 固有词条 | 词缀池 |
 |---|---|---|---|---|---|---|
-| Bloodletting Dagger | 出血匕首 | 39 | dexterity 39 intelligence 39 level 39 strength 0 | attack_time 667 critical_strike_chance 1500 physical_damage_max 42 physical_damage_min 18 range 10 | 25% of Spell Mana Cost Converted to Life Cost | Dagger#1 |
-| Cinquedea | 五指短劍 | 65 | dexterity 63 intelligence 63 level 65 strength 0 | attack_time 645 critical_strike_chance 1500 physical_damage_max 62 physical_damage_min 21 range 10 | — | Dagger#1 |
-| Crone Knife | 巫婆小刀 | 6 | dexterity 9 intelligence 9 level 6 strength 0 | attack_time 645 critical_strike_chance 1500 physical_damage_max 15 physical_damage_min 4 range 10 | Leeches 4% of Physical Damage as Mana | Dagger#1 |
-| Engraved Knife | 紋刻小刀 | 27 | dexterity 29 intelligence 29 level 27 strength 0 | attack_time 645 critical_strike_chance 1350 physical_damage_max 34 physical_damage_min 11 range 10 | — | Dagger#1 |
-| Glass Shank | 玻璃利片 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | attack_time 645 critical_strike_chance 1500 physical_damage_max 10 physical_damage_min 3 range 10 | — | Dagger#1 |
-| Mail Breaker | 鎖甲破壞者 | 45 | dexterity 45 intelligence 45 level 45 strength 0 | attack_time 667 critical_strike_chance 1500 physical_damage_max 44 physical_damage_min 19 range 10 | Breaks (400-500) Armour on Critical Hit | Dagger#1 |
-| Moon Dagger | 月之匕首 | 20 | dexterity 22 intelligence 22 level 20 strength 0 | attack_time 645 critical_strike_chance 1500 physical_damage_max 26 physical_damage_min 11 range 10 | — | Dagger#1 |
-| Obsidian Dagger | 黑曜石匕首 | 33 | dexterity 34 intelligence 34 level 33 strength 0 | attack_time 645 critical_strike_chance 1500 physical_damage_max 39 physical_damage_min 13 range 10 | — | Dagger#1 |
-| Parrying Dagger | 格擋匕首 | 52 | dexterity 51 intelligence 51 level 52 strength 0 | attack_time 645 critical_strike_chance 1500 physical_damage_max 55 physical_damage_min 16 range 10 | — | Dagger#1 |
-| Simple Dagger | 簡易匕首 | 12 | dexterity 15 intelligence 15 level 12 strength 0 | attack_time 645 critical_strike_chance 1500 physical_damage_max 19 physical_damage_min 8 range 10 | — | Dagger#1 |
-| Skinning Knife | 剝皮刀 | 16 | dexterity 19 intelligence 19 level 16 strength 0 | attack_time 606 critical_strike_chance 1350 physical_damage_max 22 physical_damage_min 8 range 10 | — | Dagger#1 |
+| Bloodletting Dagger | 出血匕首 | 39 | dexterity 46 intelligence 33 level 39 strength 0 | attack_time 588 critical_strike_chance 1500 physical_damage_max 34 physical_damage_min 13 range 14 | Ambushing Hits with this Weapon inflict Corrupted Blood on<br>Hit equal to (21-37)% of Damage dealt | Dagger#1 |
+| Charged Dirk | 充能短劍 | 58 | dexterity 66 intelligence 47 level 58 strength 0 | attack_time 588 critical_strike_chance 1500 physical_damage_max 71 physical_damage_min 13 range 14 | Impales inflicted with this Weapon are Electrified | Dagger#1 |
+| Cinquedea | 五指短劍 | 61 | dexterity 69 intelligence 49 level 61 strength 0 | attack_time 571 critical_strike_chance 1500 physical_damage_max 45 physical_damage_min 15 range 14 | Extracts an additional Impale on Hit | Dagger#1 |
+| Crescent Dagger | — | 79 | dexterity 102 intelligence 82 level 79 strength 0 | attack_time 556 critical_strike_chance 1500 physical_damage_max 50 physical_damage_min 22 range 14 | Ambushing Strikes are Lunaris Boosted | Dagger#1 |
+| Crone Knife | 巫婆小刀 | 5 | dexterity 9 intelligence 8 level 5 strength 0 | attack_time 556 critical_strike_chance 1700 physical_damage_max 13 physical_damage_min 6 range 14 | — | Dagger#1 |
+| Engraved Knife | 紋刻小刀 | 27 | dexterity 33 intelligence 24 level 27 strength 0 | attack_time 625 critical_strike_chance 1500 physical_damage_max 33 physical_damage_min 8 range 14 | Damage of Ambushing Hits with this weapon is Lucky | Dagger#1 |
+| Glass Shank | 玻璃利片 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | attack_time 541 critical_strike_chance 1500 physical_damage_max 7 physical_damage_min 4 range 14 | — | Dagger#1 |
+| Hexed Blade | — | 67 | dexterity 78 intelligence 57 level 67 strength 0 | attack_time 556 critical_strike_chance 1750 physical_damage_max 56 physical_damage_min 27 range 14 | — | Dagger#1 |
+| Honed Dagger | — | 72 | dexterity 88 intelligence 67 level 72 strength 0 | attack_time 526 critical_strike_chance 1500 physical_damage_max 51 physical_damage_min 22 range 14 | — | Dagger#1 |
+| Mail Breaker | 鎖甲破壞者 | 45 | dexterity 52 intelligence 37 level 45 strength 0 | attack_time 556 critical_strike_chance 1500 physical_damage_max 35 physical_damage_min 17 range 14 | Ambushing Hits with this weapon Break (400-500) Armour | Dagger#1 |
+| Midnight Dirk | — | 74 | dexterity 92 intelligence 72 level 74 strength 0 | attack_time 556 critical_strike_chance 1700 physical_damage_max 49 physical_damage_min 16 range 14 | Ambushing Hits with this weapon inflict Bleeding | Dagger#1 |
+| Moon Dagger | 月之匕首 | 20 | dexterity 25 intelligence 19 level 20 strength 0 | attack_time 556 critical_strike_chance 1500 physical_damage_max 20 physical_damage_min 9 range 14 | Ambushing Strikes are Lunaris Boosted | Dagger#1 |
+| Obsidian Dagger | 黑曜石匕首 | 33 | dexterity 39 intelligence 29 level 33 strength 0 | attack_time 556 critical_strike_chance 1600 physical_damage_max 29 physical_damage_min 10 range 14 | Ambushing Hits with this weapon inflict Bleeding | Dagger#1 |
+| Ornate Knife | — | 77 | dexterity 98 intelligence 78 level 77 strength 0 | attack_time 625 critical_strike_chance 1500 physical_damage_max 68 physical_damage_min 17 range 14 | Damage of Ambushing Hits with this weapon is Lucky | Dagger#1 |
+| Parrying Dagger | 格擋匕首 | 54 | dexterity 62 intelligence 44 level 54 strength 0 | attack_time 556 critical_strike_chance 1500 physical_damage_max 49 physical_damage_min 14 range 14 | — | Dagger#1 |
+| Phantom Kris | 幻影曲刃 | 49 | dexterity 57 intelligence 40 level 49 strength 0 | attack_time 571 critical_strike_chance 1500 physical_damage_max 43 physical_damage_min 14 range 14 | +(5-7) to Maximum Darkness | Dagger#1 |
+| Plate Piercer | — | 75 | dexterity 94 intelligence 74 level 75 strength 0 | attack_time 556 critical_strike_chance 1500 physical_damage_max 50 physical_damage_min 24 range 14 | Ambushing Hits with this weapon Break (1500-2000) Armour | Dagger#1 |
+| Ritual Dagger | — | 78 | dexterity 100 intelligence 80 level 78 strength 0 | attack_time 588 critical_strike_chance 1600 physical_damage_max 53 physical_damage_min 20 range 14 | Ambushing Hits with this Weapon inflict Corrupted Blood on<br>Hit equal to (21-37)% of Damage dealt | Dagger#1 |
+| Simple Dagger | 簡易匕首 | 10 | dexterity 15 intelligence 11 level 10 strength 0 | attack_time 526 critical_strike_chance 1500 physical_damage_max 14 physical_damage_min 6 range 14 | — | Dagger#1 |
+| Skinning Knife | 剝皮刀 | 16 | dexterity 21 intelligence 16 level 16 strength 0 | attack_time 588 critical_strike_chance 1400 physical_damage_max 21 physical_damage_min 8 range 14 | Gain (8-12) Life per enemy killed | Dagger#1 |
+| Spectral Kris | — | 76 | dexterity 96 intelligence 76 level 76 strength 0 | attack_time 571 critical_strike_chance 1500 physical_damage_max 55 physical_damage_min 18 range 14 | +(5-7) to Maximum Darkness | Dagger#1 |
+| Storm Dagger | — | 77 | dexterity 98 intelligence 78 level 77 strength 0 | attack_time 588 critical_strike_chance 1500 physical_damage_max 86 physical_damage_min 15 range 14 | Impales inflicted with this Weapon are Electrified | Dagger#1 |
 
 ## 词缀池 Dagger#1
 
-适用底子:Bloodletting Dagger、Cinquedea、Crone Knife、Engraved Knife、Glass Shank、Mail Breaker、Moon Dagger、Obsidian Dagger、Parrying Dagger、Simple Dagger、Skinning Knife
+适用底子:Bloodletting Dagger、Charged Dirk、Cinquedea、Crescent Dagger、Crone Knife、Engraved Knife、Glass Shank、Hexed Blade、Honed Dagger、Mail Breaker、Midnight Dirk、Moon Dagger、Obsidian Dagger、Ornate Knife、Parrying Dagger、Phantom Kris、Plate Piercer、Ritual Dagger、Simple Dagger、Skinning Knife、Spectral Kris、Storm Dagger
 
 ### 前缀
 
@@ -136,6 +147,19 @@
 
 ### 后缀
 
+#### AdditionalShadeLimit:# to Shade Limit(交易网站 explicit.stat_4085211790;繁中 无)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Nightfall | 55 | +1 to Shade Limit | 未知 |
+
+#### DamagingAilmentEffect:#% increased Magnitude of Damaging Ailments you inflict(交易网站 explicit.stat_1381474422;繁中 增加#%你所施加之傷害型異常狀態的幅度)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Degeneration | 70 | (31-45)% increased Magnitude of Damaging Ailments you inflict | 未知 |
+| T2 | of Slow Demise | 55 | (20-30)% increased Magnitude of Damaging Ailments you inflict | 未知 |
+
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
@@ -212,16 +236,16 @@
 | T4 | of the Apt | 32 | 20% reduced Attribute Requirements | 未知 |
 | T5 | of the Worthy | 24 | 15% reduced Attribute Requirements | 未知 |
 
-#### LocalBaseCriticalStrikeChance:#% to Critical Hit Chance(交易网站 explicit.stat_518292764;繁中 #%暴擊率)
+#### LocalCriticalStrikeChance:#% increased Critical Hit Chance(交易网站 explicit.stat_587431675;繁中 增加#%暴擊率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Unmaking | 73 | +(4.41-5)% to Critical Hit Chance | 125 |
-| T2 | of Ruin | 59 | +(3.81-4.4)% to Critical Hit Chance | 250 |
-| T3 | of Calamity | 44 | +(3.11-3.8)% to Critical Hit Chance | 500 |
-| T4 | of Disaster | 30 | +(2.11-2.7)% to Critical Hit Chance | 1000 |
-| T5 | of Havoc | 20 | +(1.51-2.1)% to Critical Hit Chance | 1000 |
-| T6 | of Menace | 1 | +(1.01-1.5)% to Critical Hit Chance | 未知 |
+| T1 | of Unmaking | 73 | (57-66)% increased Critical Hit Chance | 125 |
+| T2 | of Ruin | 59 | (47-56)% increased Critical Hit Chance | 250 |
+| T3 | of Calamity | 44 | (37-46)% increased Critical Hit Chance | 500 |
+| T4 | of Disaster | 30 | (27-36)% increased Critical Hit Chance | 1000 |
+| T5 | of Havoc | 20 | (17-26)% increased Critical Hit Chance | 1000 |
+| T6 | of Menace | 1 | (10-16)% increased Critical Hit Chance | 未知 |
 
 #### LocalCriticalStrikeMultiplier:#% to Critical Damage Bonus(交易网站 explicit.stat_2694482655;繁中 #%的暴擊傷害加成)
 
@@ -255,7 +279,7 @@
 | T2 | of Light | 15 | 10% increased Light Radius<br>+(21-40) to Accuracy Rating | 1000 |
 | T3 | of Shining | 8 | 5% increased Light Radius<br>+(10-20) to Accuracy Rating | 1000 |
 
-#### LocalStunDamageIncrease:Causes #% increased Stun Buildup(交易网站 explicit.stat_791928121;繁中 无)
+#### LocalStunDamageIncrease:Causes #% increased Stun Buildup(交易网站 explicit.stat_791928121;繁中 增加#%暈眩累積)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -265,17 +289,6 @@
 | T4 | of the Boxer | 30 | Causes (41-50)% increased Stun Buildup | 1000 |
 | T5 | of the Brawler | 20 | Causes (31-40)% increased Stun Buildup | 1000 |
 | T6 | of the Pugilist | 5 | Causes (21-30)% increased Stun Buildup | 1000 |
-
-#### LocalStunDuration:#% increased Stun Duration(交易网站 explicit.stat_748522257;繁中 增加#%暈眩持續時間)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of the Concussion | 71 | (27-30)% increased Stun Duration | 1000 |
-| T2 | of Staggering | 58 | (23-26)% increased Stun Duration | 1000 |
-| T3 | of Slamming | 44 | (20-22)% increased Stun Duration | 1000 |
-| T4 | of Stunning | 30 | (17-19)% increased Stun Duration | 1000 |
-| T5 | of Dazing | 18 | (14-16)% increased Stun Duration | 1000 |
-| T6 | of Impact | 5 | (11-13)% increased Stun Duration | 1000 |
 
 #### ManaGainedFromEnemyDeath:Gain # Mana per enemy killed(交易网站 explicit.stat_1368271171;繁中 每個被擊殺的敵人，獲得#魔力)
 
@@ -298,3 +311,10 @@
 | T2 | of the Drought | 54 | Leeches (7-7.9)% of Physical Damage as Mana | 1000 |
 | T3 | of the Arid | 38 | Leeches (6-6.9)% of Physical Damage as Mana | 1000 |
 | T4 | of the Parched | 21 | Leeches (5-5.9)% of Physical Damage as Mana | 1000 |
+
+#### MaximumDarkness:# to Maximum Darkness(交易网站 explicit.stat_1953405407;繁中 无)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of the Eclipse | 75 | +(7-10) to Maximum Darkness | 未知 |
+| T2 | of Dusk | 50 | +(3-6) to Maximum Darkness | 未知 |

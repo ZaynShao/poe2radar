@@ -1,6 +1,6 @@
 # 开荒商店正则
 
-> 按装备门槛表 strategy/gear_targets.yaml(updated 2026-12-13)自动生成,门槛表一改这里跟着变。繁中词条写法来自 EE2 v0.16.5(1.0 开服前的数据),底子与分档来自说明书(RePoE 0.5.5.10)。
+> 按装备门槛表 strategy/gear_targets.yaml(updated 2026-12-13)自动生成,门槛表一改这里跟着变。繁中词条写法来自 EE2 v0.16.5(1.0 当天版,部分 1.0 新词条还没有繁中),底子与分档来自说明书(RePoE 1.0.0.2.8)。
 
 用法:整行复制(含引号)粘进 NPC 商店的搜索框,发亮的就是符合当前门槛的装备。繁中客户端用“繁中”那条,英文客户端用“英文”那条。每个换装点先给一条**全品类合并版**(一条扫全身:任一条命中就亮,比严格版宽),再给**各部位严格版**(底子和每条门槛都要满足)。
 
@@ -76,7 +76,7 @@
 
 **Flask 1:中型生命藥劑(Medium Life Flask)、良質生命藥劑(Greater Life Flask)**
 
-底子需求等级 4–10(说明书 0.5.5.10 数据,1.0 可能不同)。要同时满足:底子是上面之一;#% increased Recovery rate(≥41,门槛 T6) 或 #% Chance to gain a charge when you kill an enemy(≥21,门槛 T3)。
+底子需求等级 4–10(说明书 1.0.0.2.8 数据)。要同时满足:底子是上面之一;#% increased Recovery rate(≥41,门槛 T6) 或 #% Chance to gain a charge when you kill an enemy(≥21,门槛 T3)。
 
 繁中(86 字):
 
@@ -92,7 +92,7 @@
 
 **Flask 2:中型魔力藥劑(Medium Mana Flask)、良質魔力藥劑(Greater Mana Flask)**
 
-底子需求等级 4–10(说明书 0.5.5.10 数据,1.0 可能不同)。要同时满足:底子是上面之一;#% increased Amount Recovered(≥41,门槛 T8) 或 Gains # Charges per Second(≥9,门槛 T3)。
+底子需求等级 4–10(说明书 1.0.0.2.8 数据)。要同时满足:底子是上面之一;#% increased Amount Recovered(≥41,门槛 T8) 或 Gains # Charges per Second(≥9,门槛 T3)。
 
 繁中(70 字):
 
@@ -124,7 +124,7 @@
 
 **Weapon 1 / Weapon 2:巫婆小刀(Crone Knife)、簡易匕首(Simple Dagger)**
 
-底子需求等级 6–12(说明书 0.5.5.10 数据,1.0 可能不同)。要同时满足:底子是上面之一;Adds # to # Physical Damage(有就行,门槛 T9)。
+底子需求等级 5–10(说明书 1.0.0.2.8 数据)。要同时满足:底子是上面之一;Adds # to # Physical Damage(有就行,门槛 T9)。
 
 繁中(35 字):
 
@@ -208,7 +208,7 @@
 
 **Flask 1:優質生命藥劑(Grand Life Flask)、巨型生命藥劑(Giant Life Flask)**
 
-底子需求等级 16–23(说明书 0.5.5.10 数据,1.0 可能不同)。要同时满足:底子是上面之一;#% increased Recovery rate(≥41,门槛 T6) 或 #% Chance to gain a charge when you kill an enemy(≥21,门槛 T3)。
+底子需求等级 16–23(说明书 1.0.0.2.8 数据)。要同时满足:底子是上面之一;#% increased Recovery rate(≥41,门槛 T6) 或 #% Chance to gain a charge when you kill an enemy(≥21,门槛 T3)。
 
 繁中(86 字):
 
@@ -224,7 +224,7 @@
 
 **Flask 2:優質魔力藥劑(Grand Mana Flask)、巨型魔力藥劑(Giant Mana Flask)**
 
-底子需求等级 16–23(说明书 0.5.5.10 数据,1.0 可能不同)。要同时满足:底子是上面之一;#% increased Amount Recovered(≥41,门槛 T8) 或 Gains # Charges per Second(≥9,门槛 T3)。
+底子需求等级 16–23(说明书 1.0.0.2.8 数据)。要同时满足:底子是上面之一;#% increased Amount Recovered(≥41,门槛 T8) 或 Gains # Charges per Second(≥9,门槛 T3)。
 
 繁中(70 字):
 
@@ -256,7 +256,7 @@
 
 **Weapon 1 / Weapon 2:剝皮刀(Skinning Knife)**
 
-底子需求等级 16(说明书 0.5.5.10 数据,1.0 可能不同)。要同时满足:底子是上面之一;Adds # to # Physical Damage(第一个数 ≥6,门槛 T7)。
+底子需求等级 16(说明书 1.0.0.2.8 数据)。要同时满足:底子是上面之一;Adds # to # Physical Damage(第一个数 ≥6,门槛 T7)。
 
 繁中(40 字):
 
@@ -340,7 +340,7 @@
 
 **Flask 1:高階生命藥劑(Colossal Life Flask)、巨大生命藥劑(Gargantuan Life Flask)**
 
-底子需求等级 30–40(说明书 0.5.5.10 数据,1.0 可能不同)。要同时满足:底子是上面之一;#% increased Recovery rate(≥41,门槛 T6) 或 #% Chance to gain a charge when you kill an enemy(≥21,门槛 T3)。
+底子需求等级 30–40(说明书 1.0.0.2.8 数据)。要同时满足:底子是上面之一;#% increased Recovery rate(≥41,门槛 T6) 或 #% Chance to gain a charge when you kill an enemy(≥21,门槛 T3)。
 
 繁中(86 字):
 
@@ -356,7 +356,7 @@
 
 **Flask 2:高階魔力藥劑(Colossal Mana Flask)、巨大魔力藥劑(Gargantuan Mana Flask)**
 
-底子需求等级 30–40(说明书 0.5.5.10 数据,1.0 可能不同)。要同时满足:底子是上面之一;#% increased Amount Recovered(≥41,门槛 T8) 或 Gains # Charges per Second(≥9,门槛 T3)。
+底子需求等级 30–40(说明书 1.0.0.2.8 数据)。要同时满足:底子是上面之一;#% increased Amount Recovered(≥41,门槛 T8) 或 Gains # Charges per Second(≥9,门槛 T3)。
 
 繁中(70 字):
 
@@ -388,7 +388,7 @@
 
 **Weapon 1 / Weapon 2:紋刻小刀(Engraved Knife)、黑曜石匕首(Obsidian Dagger)**
 
-底子需求等级 27–33(说明书 0.5.5.10 数据,1.0 可能不同)。要同时满足:底子是上面之一;#% increased Physical Damage(≥50,门槛 ≥50);Adds # to # Physical Damage(第一个数 ≥6,门槛 T7)。
+底子需求等级 27–33(说明书 1.0.0.2.8 数据)。要同时满足:底子是上面之一;#% increased Physical Damage(≥50,门槛 ≥50);Adds # to # Physical Damage(第一个数 ≥6,门槛 T7)。
 
 繁中(77 字):
 
@@ -472,7 +472,7 @@
 
 **Flask 1:卓越生命藥劑(Transcendent Life Flask)、終極生命藥劑(Ultimate Life Flask)**
 
-底子需求等级 50–60(说明书 0.5.5.10 数据,1.0 可能不同)。要同时满足:底子是上面之一;#% increased Recovery rate(≥41,门槛 T6) 或 #% Chance to gain a charge when you kill an enemy(≥21,门槛 T3)。
+底子需求等级 50–60(说明书 1.0.0.2.8 数据)。要同时满足:底子是上面之一;#% increased Recovery rate(≥41,门槛 T6) 或 #% Chance to gain a charge when you kill an enemy(≥21,门槛 T3)。
 
 繁中(86 字):
 
@@ -488,7 +488,7 @@
 
 **Flask 2:卓越魔力藥劑(Transcendent Mana Flask)、終極魔力藥劑(Ultimate Mana Flask)**
 
-底子需求等级 50–60(说明书 0.5.5.10 数据,1.0 可能不同)。要同时满足:底子是上面之一;#% increased Amount Recovered(≥41,门槛 T8) 或 Gains # Charges per Second(≥9,门槛 T3)。
+底子需求等级 50–60(说明书 1.0.0.2.8 数据)。要同时满足:底子是上面之一;#% increased Amount Recovered(≥41,门槛 T8) 或 Gains # Charges per Second(≥9,门槛 T3)。
 
 繁中(70 字):
 
@@ -536,7 +536,7 @@
 
 **Weapon 1 / Weapon 2:格擋匕首(Parrying Dagger)**
 
-底子需求等级 52(说明书 0.5.5.10 数据,1.0 可能不同)。要同时满足:底子是上面之一;#% increased Physical Damage(≥75,门槛 ≥75);Adds # to # Physical Damage(第一个数 ≥6,门槛 T7)。
+底子需求等级 54(说明书 1.0.0.2.8 数据)。要同时满足:底子是上面之一;#% increased Physical Damage(≥75,门槛 ≥75);Adds # to # Physical Damage(第一个数 ≥6,门槛 T7)。
 
 繁中(78 字):
 

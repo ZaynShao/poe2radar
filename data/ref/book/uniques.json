@@ -5,11 +5,23 @@
   "category": "armour",
   "zh": "源於永恆"
  },
+ "Abyssus": {
+  "base": "Goliath Greathelm",
+  "base_zh": null,
+  "category": "armour",
+  "zh": null
+ },
  "Adonia's Ego": {
   "base": "Siphoning Wand",
   "base_zh": "虹吸法杖",
   "category": "weapon",
   "zh": "艾多尼亞的自負"
+ },
+ "Aegis Aurora": {
+  "base": "Deified Crest Shield",
+  "base_zh": null,
+  "category": "armour",
+  "zh": null
  },
  "Against the Darkness": {
   "base": "Time-Lost Diamond",
@@ -46,6 +58,12 @@
   "base_zh": "變形魔符",
   "category": "weapon",
   "zh": "阿莫爾．曼德拉戈拉"
+ },
+ "Ancestral Arbalest": {
+  "base": "Piercing Crossbow",
+  "base_zh": "穿刺十字弓",
+  "category": "weapon",
+  "zh": null
  },
  "Andvarius": {
   "base": "Gold Ring",
@@ -178,6 +196,12 @@
   "base_zh": "探索者護甲",
   "category": "armour",
   "zh": "獸腹"
+ },
+ "Benevolence": {
+  "base": "Commander Sword",
+  "base_zh": "指揮官劍",
+  "category": "weapon",
+  "zh": null
  },
  "Berek's Grip": {
   "base": "Two-Stone Ring",
@@ -761,6 +785,12 @@
   "category": "weapon",
   "zh": "暗暮守夜"
  },
+ "Duskblight": {
+  "base": "Bold Sabatons",
+  "base_zh": null,
+  "category": "armour",
+  "zh": null
+ },
  "Dustbloom": {
   "base": "Studded Vest",
   "base_zh": "鑲釘背心",
@@ -897,6 +927,12 @@
   "base": "Stellar Amulet",
   "base_zh": "恆星項鍊",
   "category": "accessory",
+  "zh": null
+ },
+ "Fidelio": {
+  "base": "Shaded Mask",
+  "base_zh": null,
+  "category": "armour",
   "zh": null
  },
  "Fireflower": {
@@ -1169,6 +1205,12 @@
   "category": "accessory",
   "zh": "悉妮蔻拉之眼"
  },
+ "Hinekora's Will": {
+  "base": "Stellar Amulet",
+  "base_zh": "恆星項鍊",
+  "category": "accessory",
+  "zh": null
+ },
  "Hoghunt": {
   "base": "Felled Greatclub",
   "base_zh": "伐倒巨棍棒",
@@ -1306,6 +1348,12 @@
   "base_zh": "征服者鎧甲",
   "category": "armour",
   "zh": "岡姆的壯志"
+ },
+ "Kaom's Roots": {
+  "base": "Monument Greaves",
+  "base_zh": null,
+  "category": "armour",
+  "zh": null
  },
  "Keelhaul": {
   "base": "Linen Belt",
@@ -1637,11 +1685,23 @@
   "category": "accessory",
   "zh": "原罪"
  },
+ "Oro's Sacrifice": {
+  "base": "Twilight Longsword",
+  "base_zh": "暮光長劍",
+  "category": "weapon",
+  "zh": null
+ },
  "Painter's Servant": {
   "base": "Torn Gloves",
   "base_zh": "撕裂手套",
   "category": "armour",
   "zh": "畫家的侍從"
+ },
+ "Pale Sovereign's Demand": {
+  "base": "Diamond",
+  "base_zh": "鑽石",
+  "category": "jewel",
+  "zh": null
  },
  "Palm of the Dreamer": {
   "base": "Shrine Sceptre",
@@ -1973,6 +2033,12 @@
   "category": "weapon",
   "zh": null
  },
+ "Seven-League Step": {
+  "base": "Featherweight Boots",
+  "base_zh": null,
+  "category": "armour",
+  "zh": null
+ },
  "Shackles of the Wretched": {
   "base": "Aged Cuffs",
   "base_zh": "陳舊腕帶",
@@ -1984,6 +2050,12 @@
   "base_zh": "遮蓋鎧靴",
   "category": "armour",
   "zh": "香克戈涅"
+ },
+ "Shattered Moon": {
+  "base": "Frigid Wand",
+  "base_zh": null,
+  "category": "weapon",
+  "zh": null
  },
  "Shavronne's Satchel": {
   "base": "Fine Belt",
@@ -2098,6 +2170,12 @@
   "base_zh": "長腰帶",
   "category": "accessory",
   "zh": "靈魂束縛"
+ },
+ "Spinehail": {
+  "base": "Penetrating Quiver",
+  "base_zh": "穿透箭袋",
+  "category": "armour",
+  "zh": null
  },
  "Spire of Ire": {
   "base": "Helix Spear",
@@ -2291,6 +2369,12 @@
   "category": "accessory",
   "zh": "掘地者"
  },
+ "The Celestial Brace": {
+  "base": "Destroyer Mitts",
+  "base_zh": null,
+  "category": "armour",
+  "zh": null
+ },
  "The Coming Calamity": {
   "base": "Heroic Armour",
   "base_zh": "英雄護甲",
@@ -2375,6 +2459,12 @@
   "category": "accessory",
   "zh": "憤恨飾帶"
  },
+ "The Hallowed Monarch": {
+  "base": "Lavish Crown",
+  "base_zh": null,
+  "category": "armour",
+  "zh": null
+ },
  "The Hammer of Faith": {
   "base": "Giant Maul",
   "base_zh": "巨型重錘",
@@ -2416,6 +2506,12 @@
   "base_zh": "聖禮箭袋",
   "category": "armour",
   "zh": "致命抽取"
+ },
+ "The Leviathan": {
+  "base": "Chieftain Cuirass",
+  "base_zh": "酋長胸甲",
+  "category": "armour",
+  "zh": null
  },
  "The Master's Reach": {
   "base": "Tethering Bands",
@@ -2465,6 +2561,12 @@
   "category": "armour",
   "zh": null
  },
+ "The Sands of Time": {
+  "base": "Chronal Sceptre",
+  "base_zh": null,
+  "category": "weapon",
+  "zh": null
+ },
  "The Searing Touch": {
   "base": "Pyrophyte Staff",
   "base_zh": "炎植長杖",
@@ -2501,6 +2603,12 @@
   "category": "accessory",
   "zh": "元素之章"
  },
+ "The Thaumic Draw": {
+  "base": "Volant Quiver",
+  "base_zh": "速射箭袋",
+  "category": "armour",
+  "zh": null
+ },
  "The Three Dragons": {
   "base": "Solid Mask",
   "base_zh": "堅固之面",
@@ -2536,6 +2644,18 @@
   "base_zh": "靈像塔盾",
   "category": "armour",
   "zh": "哀嚎之牆"
+ },
+ "The Wanderer": {
+  "base": "Leather Vest",
+  "base_zh": "皮革背心",
+  "category": "armour",
+  "zh": null
+ },
+ "The Watcher in the Dark": {
+  "base": "Rotwood Oar",
+  "base_zh": null,
+  "category": "weapon",
+  "zh": null
  },
  "The Whispering Ice": {
   "base": "Permafrost Staff",
@@ -2705,6 +2825,12 @@
   "category": "accessory",
   "zh": "警戒之視"
  },
+ "Vile Communion": {
+  "base": "Lapis Amulet",
+  "base_zh": "海玉護身符",
+  "category": "accessory",
+  "zh": null
+ },
  "Viper's Pledge": {
   "base": "Bloodletting Dagger",
   "base_zh": "出血匕首",
@@ -2801,6 +2927,12 @@
   "category": "armour",
   "zh": "通往天堂之窗"
  },
+ "Windripper": {
+  "base": "Greatbow",
+  "base_zh": null,
+  "category": "weapon",
+  "zh": null
+ },
  "Windscream": {
   "base": "Feathered Sandals",
   "base_zh": "羽毛便鞋",
@@ -2868,8 +3000,8 @@
   "zh": "澤佛伊的創世紀"
  },
  "Zerphi's Serape": {
-  "base": "Scalper's Jacket",
-  "base_zh": "投機者外衣",
+  "base": "Reckoner Jacket",
+  "base_zh": null,
   "category": "armour",
   "zh": "澤佛伊披肩"
  }

@@ -1,6 +1,6 @@
 # 传奇装备:jewel
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 注意:本期没有传奇词条文字的数据源(见数据说明卡),这里只有名字和底子。
 
@@ -14,6 +14,7 @@
 | Heart of the Well | 水井之心 | Diamond | 鑽石 |
 | Heroic Tragedy | 英雄悲劇 | Timeless Jewel | 永恆珠寶 |
 | Megalomaniac | 妄想症 | Diamond | 鑽石 |
+| Pale Sovereign's Demand | — | Diamond | 鑽石 |
 | Prism of Belief | 信仰棱鏡 | Diamond | 鑽石 |
 | Split Personality | 人格分裂 | Ruby | 紅寶石 |
 | The Adorned | 朝氣之靈 | Diamond | 鑽石 |

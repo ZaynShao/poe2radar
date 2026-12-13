@@ -1,6 +1,6 @@
 # UtilityFlask(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -74,13 +74,13 @@
 
 ### 后缀
 
-#### FlaskChanceRechargeOnKill:#% Chance to gain a Charge when you kill an enemy(交易网站 explicit.stat_828533480;繁中 殺死敵人時有#%機率獲得一顆充能)
+#### FlaskChanceRechargeOnKill:#% Chance to gain a charge when you kill an enemy(交易网站 explicit.stat_828533480;繁中 擊殺一名敵人時有#%機率獲得一個充能)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of the Surgeon | 45 | (31-35)% Chance to gain a Charge when you kill an enemy | 1000 |
-| T2 | of the Doctor | 26 | (26-30)% Chance to gain a Charge when you kill an enemy | 1000 |
-| T3 | of the Medic | 8 | (21-25)% Chance to gain a Charge when you kill an enemy | 1000 |
+| T1 | of the Surgeon | 45 | (31-35)% Chance to gain a charge when you kill an enemy | 1000 |
+| T2 | of the Doctor | 26 | (26-30)% Chance to gain a charge when you kill an enemy | 1000 |
+| T3 | of the Medic | 8 | (21-25)% Chance to gain a charge when you kill an enemy | 1000 |
 
 #### FlaskChargesUsed:#% increased Charges per use(交易网站 explicit.stat_388617051;繁中 每次使用增加#%充能)
 
@@ -112,13 +112,13 @@
 | T5 | of the Continuous | 13 | (31-38)% increased Charges gained | 未知 |
 | T6 | of the Constant | 1 | (23-30)% increased Charges gained | 未知 |
 
-#### FlaskIncreasedMaxCharges:#% increased Charges(交易网站 explicit.stat_1366840608;繁中 增加#%充能)
+#### FlaskIncreasedMaxCharges:#% increased maximum Charges(交易网站 explicit.stat_1366840608;繁中 增加#%最大充能)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of the Ample | 81 | (63-70)% increased Charges | 未知 |
-| T2 | of the Abundant | 62 | (55-62)% increased Charges | 未知 |
-| T3 | of the Bountiful | 47 | (47-54)% increased Charges | 未知 |
-| T4 | of the Plentiful | 32 | (39-46)% increased Charges | 未知 |
-| T5 | of the Copious | 12 | (31-38)% increased Charges | 未知 |
-| T6 | of the Wide | 1 | (23-30)% increased Charges | 未知 |
+| T1 | of the Ample | 81 | (63-70)% increased maximum Charges | 未知 |
+| T2 | of the Abundant | 62 | (55-62)% increased maximum Charges | 未知 |
+| T3 | of the Bountiful | 47 | (47-54)% increased maximum Charges | 未知 |
+| T4 | of the Plentiful | 32 | (39-46)% increased maximum Charges | 未知 |
+| T5 | of the Copious | 12 | (31-38)% increased maximum Charges | 未知 |
+| T6 | of the Wide | 1 | (23-30)% increased maximum Charges | 未知 |

@@ -1,28 +1,28 @@
 # One Hand Axe(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
 | 底子 | 繁中 | 掉落等级 | 需求 | 基础属性 | 固有词条 | 词缀池 |
 |---|---|---|---|---|---|---|
 | Bandit Hatchet | 強盜斧 | 20 | dexterity 14 intelligence 0 level 20 strength 30 | attack_time 667 critical_strike_chance 500 physical_damage_max 31 physical_damage_min 13 range 13 | — | One Hand Axe#1 |
-| Battle Axe | 戰斧 | 52 | dexterity 29 intelligence 0 level 52 strength 72 | attack_time 667 critical_strike_chance 500 physical_damage_max 65 physical_damage_min 28 range 13 | — | One Hand Axe#1 |
+| Battle Axe | 戰斧 | 54 | dexterity 30 intelligence 0 level 54 strength 75 | attack_time 667 critical_strike_chance 500 physical_damage_max 67 physical_damage_min 29 range 13 | — | One Hand Axe#1 |
 | Bearded Axe | 鉤刺斧 | 10 | dexterity 9 intelligence 0 level 10 strength 17 | attack_time 690 critical_strike_chance 500 physical_damage_max 21 physical_damage_min 8 range 13 | — | One Hand Axe#1 |
 | Boarding Hatchet | 登船斧 | 45 | dexterity 26 intelligence 0 level 45 strength 63 | attack_time 645 critical_strike_chance 500 physical_damage_max 55 physical_damage_min 24 range 13 | — | One Hand Axe#1 |
 | Carving Hatchet | 雕刻斧 | 33 | dexterity 20 intelligence 0 level 33 strength 47 | attack_time 667 critical_strike_chance 500 physical_damage_max 44 physical_damage_min 19 range 13 | — | One Hand Axe#1 |
 | Crescent Axe | 新月斧 | 26 | dexterity 17 intelligence 0 level 26 strength 38 | attack_time 714 critical_strike_chance 650 physical_damage_max 37 physical_damage_min 18 range 13 | — | One Hand Axe#1 |
-| Dread Hatchet | 驚懼符文 | 65 | dexterity 36 intelligence 0 level 65 strength 89 | attack_time 667 critical_strike_chance 500 physical_damage_max 79 physical_damage_min 34 range 13 | — | One Hand Axe#1 |
+| Dread Hatchet | 驚懼符文 | 61 | dexterity 34 intelligence 0 level 61 strength 84 | attack_time 667 critical_strike_chance 500 physical_damage_max 74 physical_damage_min 32 range 13 | — | One Hand Axe#1 |
 | Dull Hatchet | 鈍斧 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | attack_time 667 critical_strike_chance 500 physical_damage_max 10 physical_damage_min 4 range 13 | — | One Hand Axe#1 |
 | Extended Cleaver | 加長砍斧 | 16 | dexterity 12 intelligence 0 level 16 strength 25 | attack_time 667 critical_strike_chance 500 physical_damage_max 25 physical_damage_min 8 range 13 | Has no Accuracy Penalty from Range | One Hand Axe#1 |
 | Fury Cleaver | 狂怒砍斧 | 48 | dexterity 27 intelligence 0 level 48 strength 67 | attack_time 645 critical_strike_chance 500 physical_damage_max 62 physical_damage_min 30 range 13 | 10% increased Damage taken | One Hand Axe#1 |
 | Hook Axe | 鉤斧 | 4 | dexterity 0 intelligence 0 level 4 strength 9 | attack_time 690 critical_strike_chance 500 physical_damage_max 14 physical_damage_min 5 range 13 | Grants 1 Rage on Hit | One Hand Axe#1 |
-| Profane Cleaver | 粗劣砍斧 | 54 | dexterity 30 intelligence 0 level 54 strength 75 | attack_time 667 critical_strike_chance 500 physical_damage_max 69 physical_damage_min 26 range 13 | — | One Hand Axe#1 |
+| Profane Cleaver | 粗劣砍斧 | 57 | dexterity 32 intelligence 0 level 57 strength 79 | attack_time 667 critical_strike_chance 500 physical_damage_max 73 physical_damage_min 28 range 13 | — | One Hand Axe#1 |
 | Sacrificial Axe | 獻祭斧 | 37 | dexterity 22 intelligence 0 level 37 strength 52 | attack_time 667 critical_strike_chance 500 physical_damage_max 42 physical_damage_min 20 range 13 | Gain (28-35) Mana per enemy killed | One Hand Axe#1 |
 
 ## 词缀池 One Hand Axe#1
 
-适用底子:Akoyan Club、Bandit Hatchet、Bandit Mace、Battle Axe、Battle Pick、Bearded Axe、Boarding Hatchet、Brigand Mace、Calescent Hammer、Carving Hatchet、Construct Hammer、Crescent Axe、Crown Mace、Dread Hatchet、Dull Hatchet、Execratus Hammer、Extended Cleaver、Flanged Mace、Flared Mace、Fortified Hammer、Fury Cleaver、Hook Axe、Jade Club、Kalguuran Forgehammer、Lumen Mace、Marauding Mace、Marching Mace、Molten Hammer、Morning Star、Plated Mace、Profane Cleaver、Runeforged Kalguuran Forgehammer、Runeforged Marching Mace、Runeforged Morning Star、Runeforged Slim Mace、Runeforged Spiked Club、Runeforged Warpick、Runeforged Wooden Club、Runemastered Torment Club、Runemastered Wooden Club、Sacrificial Axe、Slim Mace、Smithing Hammer、Spiked Club、Strife Pick、Structured Hammer、Torment Club、Warpick、Wooden Club
+适用底子:Bandit Hatchet、Battle Axe、Bearded Axe、Boarding Hatchet、Carving Hatchet、Crescent Axe、Dread Hatchet、Dull Hatchet、Extended Cleaver、Fury Cleaver、Hook Axe、Profane Cleaver、Sacrificial Axe
 
 ### 前缀
 
@@ -188,16 +188,16 @@
 | T4 | of the Apt | 32 | 20% reduced Attribute Requirements | 未知 |
 | T5 | of the Worthy | 24 | 15% reduced Attribute Requirements | 未知 |
 
-#### LocalBaseCriticalStrikeChance:#% to Critical Hit Chance(交易网站 explicit.stat_518292764;繁中 #%暴擊率)
+#### LocalCriticalStrikeChance:#% increased Critical Hit Chance(交易网站 explicit.stat_587431675;繁中 增加#%暴擊率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Unmaking | 73 | +(4.41-5)% to Critical Hit Chance | 125 |
-| T2 | of Ruin | 59 | +(3.81-4.4)% to Critical Hit Chance | 250 |
-| T3 | of Calamity | 44 | +(3.11-3.8)% to Critical Hit Chance | 500 |
-| T4 | of Disaster | 30 | +(2.11-2.7)% to Critical Hit Chance | 1000 |
-| T5 | of Havoc | 20 | +(1.51-2.1)% to Critical Hit Chance | 1000 |
-| T6 | of Menace | 1 | +(1.01-1.5)% to Critical Hit Chance | 未知 |
+| T1 | of Unmaking | 73 | (57-66)% increased Critical Hit Chance | 125 |
+| T2 | of Ruin | 59 | (47-56)% increased Critical Hit Chance | 250 |
+| T3 | of Calamity | 44 | (37-46)% increased Critical Hit Chance | 500 |
+| T4 | of Disaster | 30 | (27-36)% increased Critical Hit Chance | 1000 |
+| T5 | of Havoc | 20 | (17-26)% increased Critical Hit Chance | 1000 |
+| T6 | of Menace | 1 | (10-16)% increased Critical Hit Chance | 未知 |
 
 #### LocalCriticalStrikeMultiplier:#% to Critical Damage Bonus(交易网站 explicit.stat_2694482655;繁中 #%的暴擊傷害加成)
 
@@ -231,7 +231,7 @@
 | T2 | of Light | 15 | 10% increased Light Radius<br>+(21-40) to Accuracy Rating | 1000 |
 | T3 | of Shining | 8 | 5% increased Light Radius<br>+(10-20) to Accuracy Rating | 1000 |
 
-#### LocalStunDamageIncrease:Causes #% increased Stun Buildup(交易网站 explicit.stat_791928121;繁中 无)
+#### LocalStunDamageIncrease:Causes #% increased Stun Buildup(交易网站 explicit.stat_791928121;繁中 增加#%暈眩累積)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -241,17 +241,6 @@
 | T4 | of the Boxer | 30 | Causes (41-50)% increased Stun Buildup | 1000 |
 | T5 | of the Brawler | 20 | Causes (31-40)% increased Stun Buildup | 1000 |
 | T6 | of the Pugilist | 5 | Causes (21-30)% increased Stun Buildup | 1000 |
-
-#### LocalStunDuration:#% increased Stun Duration(交易网站 explicit.stat_748522257;繁中 增加#%暈眩持續時間)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of the Concussion | 71 | (27-30)% increased Stun Duration | 1000 |
-| T2 | of Staggering | 58 | (23-26)% increased Stun Duration | 1000 |
-| T3 | of Slamming | 44 | (20-22)% increased Stun Duration | 1000 |
-| T4 | of Stunning | 30 | (17-19)% increased Stun Duration | 1000 |
-| T5 | of Dazing | 18 | (14-16)% increased Stun Duration | 1000 |
-| T6 | of Impact | 5 | (11-13)% increased Stun Duration | 1000 |
 
 #### ManaGainedFromEnemyDeath:Gain # Mana per enemy killed(交易网站 explicit.stat_1368271171;繁中 每個被擊殺的敵人，獲得#魔力)
 

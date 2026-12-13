@@ -1,6 +1,6 @@
 # Focus(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|---|
 | Antler Focus | 靈鹿法器 | 10 | dexterity 0 intelligence 17 level 10 strength 0 | energy_shield 18-18 | — | Focus#1 |
 | Arrayed Focus | 陣列法器 | 54 | dexterity 0 intelligence 77 level 54 strength 0 | energy_shield 49-49 | — | Focus#1 |
-| Attuned Focus | — | 57 | dexterity 0 intelligence 81 level 57 strength 0 | energy_shield 51-51 | — | Focus#1 |
+| Attuned Focus | — | 54 | dexterity 0 intelligence 77 level 54 strength 0 | energy_shield 49-49 | — | Focus#1 |
 | Crystal Focus | 水晶法器 | 26 | dexterity 0 intelligence 38 level 26 strength 0 | energy_shield 29-29 | — | Focus#1 |
 | Cultist Focus | 教徒法器 | 59 | dexterity 0 intelligence 83 level 59 strength 0 | energy_shield 52-52 | — | Focus#1 |
 | Druidic Focus | 德魯伊法器 | 65 | dexterity 0 intelligence 91 level 65 strength 0 | energy_shield 62-62 | — | Focus#1 |
@@ -16,13 +16,17 @@
 | Hallowed Focus | 聖潔法器 | 61 | dexterity 0 intelligence 86 level 61 strength 0 | energy_shield 57-57 | — | Focus#1 |
 | Jingling Focus | 響聲法器 | 51 | dexterity 0 intelligence 73 level 51 strength 0 | energy_shield 47-47 | — | Focus#1 |
 | Leyline Focus | 地脈法器 | 70 | dexterity 0 intelligence 99 level 70 strength 0 | energy_shield 71-71 | — | Focus#1 |
+| Oracular Focus | — | 61 | dexterity 0 intelligence 86 level 61 strength 0 | energy_shield 54-54 | — | Focus#1 |
 | Plumed Focus | 羽飾法器 | 36 | dexterity 0 intelligence 52 level 36 strength 0 | energy_shield 36-36 | — | Focus#1 |
+| Radiant Focus | — | 57 | dexterity 0 intelligence 81 level 57 strength 0 | energy_shield 51-51 | — | Focus#1 |
 | Runed Focus | 符文法器 | 45 | dexterity 0 intelligence 64 level 45 strength 0 | energy_shield 42-42 | — | Focus#1 |
 | Runeforged Antler Focus | 符鍛靈鹿法器 | 10 | dexterity 0 intelligence 17 level 10 strength 0 | energy_shield 18-18 | — | Focus#1 |
 | Runeforged Arrayed Focus | 符鍛陣列法器 | 54 | dexterity 0 intelligence 77 level 54 strength 0 | energy_shield 43-43 | — | Focus#1 |
+| Runeforged Attuned Focus | — | 57 | dexterity 0 intelligence 81 level 57 strength 0 | energy_shield 46-46 | — | Focus#1 |
 | Runeforged Crystal Focus | 符鍛水晶法器 | 26 | dexterity 0 intelligence 38 level 26 strength 0 | energy_shield 29-29 | — | Focus#1 |
 | Runeforged Cultist Focus | 符鍛教徒法器 | 59 | dexterity 0 intelligence 83 level 59 strength 0 | energy_shield 50-50 | — | Focus#1 |
 | Runeforged Druidic Focus | 符鍛德魯伊法器 | 65 | dexterity 0 intelligence 91 level 65 strength 0 | energy_shield 55-55 | — | Focus#1 |
+| Runeforged Elegant Focus | — | 54 | dexterity 0 intelligence 77 level 54 strength 0 | energy_shield 49-49 | — | Focus#1 |
 | Runeforged Engraved Focus | 符鍛紋刻法器 | 16 | dexterity 0 intelligence 25 level 16 strength 0 | energy_shield 22-22 | — | Focus#1 |
 | Runeforged Hallowed Focus | 符鍛聖潔法器 | 61 | dexterity 0 intelligence 86 level 61 strength 0 | energy_shield 43-43 | — | Focus#1 |
 | Runeforged Leyline Focus | 符鍛地脈法器 | 70 | dexterity 0 intelligence 99 level 70 strength 0 | energy_shield 47-47 | — | Focus#1 |
@@ -55,42 +59,25 @@
 
 ## 词缀池 Focus#1
 
-适用底子:Antler Focus、Arrayed Focus、Attuned Focus、Crystal Focus、Cultist Focus、Druidic Focus、Engraved Focus、Hallowed Focus、Jingling Focus、Leyline Focus、Plumed Focus、Runed Focus、Runeforged Antler Focus、Runeforged Arrayed Focus、Runeforged Crystal Focus、Runeforged Cultist Focus、Runeforged Druidic Focus、Runeforged Engraved Focus、Runeforged Hallowed Focus、Runeforged Leyline Focus、Runeforged Plumed Focus、Runeforged Runed Focus、Runeforged Sacred Focus、Runeforged Tasalian Focus、Runeforged Tonal Focus、Runeforged Twig Focus、Runeforged Voodoo Focus、Runeforged Whorl Focus、Runeforged Woven Focus、Runemastered Antler Focus、Runemastered Crystal Focus、Runemastered Engraved Focus、Runemastered Plumed Focus、Runemastered Tonal Focus、Runemastered Twig Focus、Runemastered Voodoo Focus、Runemastered Woven Focus、Sacred Focus、Staghorn Focus、Tasalian Focus、Tonal Focus、Twig Focus、Voodoo Focus、Whorl Focus、Woven Focus、Wreath Focus
+适用底子:Antler Focus、Arrayed Focus、Attuned Focus、Crystal Focus、Cultist Focus、Druidic Focus、Engraved Focus、Hallowed Focus、Jingling Focus、Leyline Focus、Oracular Focus、Plumed Focus、Radiant Focus、Runed Focus、Runeforged Antler Focus、Runeforged Arrayed Focus、Runeforged Attuned Focus、Runeforged Crystal Focus、Runeforged Cultist Focus、Runeforged Druidic Focus、Runeforged Elegant Focus、Runeforged Engraved Focus、Runeforged Hallowed Focus、Runeforged Leyline Focus、Runeforged Plumed Focus、Runeforged Runed Focus、Runeforged Sacred Focus、Runeforged Tasalian Focus、Runeforged Tonal Focus、Runeforged Twig Focus、Runeforged Voodoo Focus、Runeforged Whorl Focus、Runeforged Woven Focus、Runemastered Antler Focus、Runemastered Crystal Focus、Runemastered Engraved Focus、Runemastered Plumed Focus、Runemastered Tonal Focus、Runemastered Twig Focus、Runemastered Voodoo Focus、Runemastered Woven Focus、Sacred Focus、Staghorn Focus、Tasalian Focus、Tonal Focus、Twig Focus、Voodoo Focus、Whorl Focus、Woven Focus、Wreath Focus
 
 ### 前缀
 
-#### ChaosDamageWeaponPrefix:#% increased Chaos Damage(交易网站 explicit.stat_736967255;繁中 增加#%混沌傷害)
+#### FocusMoreSpellDamage:(20-21)% more Spell Damage(交易网站 无;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Vile | 60 | (75-89)% increased Chaos Damage | 200 |
-| T2 | Malignant | 46 | (65-74)% increased Chaos Damage | 300 |
-| T3 | Darkened | 33 | (55-64)% increased Chaos Damage | 400 |
-| T4 | Clouded | 16 | (45-54)% increased Chaos Damage | 500 |
-| T5 | Tainted | 8 | (35-44)% increased Chaos Damage | 500 |
-| T6 | Impure | 2 | (25-34)% increased Chaos Damage | 500 |
+| T1 | Occultist's | 55 | (20-21)% more Spell Damage | 未知 |
+| T2 | Professor's | 40 | (18-19)% more Spell Damage | 未知 |
+| T3 | Scholar's | 25 | (16-17)% more Spell Damage | 未知 |
+| T4 | Adept's | 12 | (13-15)% more Spell Damage | 未知 |
+| T5 | Apprentice's | 1 | (10-12)% more Spell Damage | 未知 |
 
-#### ColdDamageWeaponPrefix:#% increased Cold Damage(交易网站 explicit.stat_3291658075;繁中 增加#%冰冷傷害)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | Arctic | 60 | (75-89)% increased Cold Damage | 200 |
-| T2 | Hailing | 46 | (65-74)% increased Cold Damage | 300 |
-| T3 | Snowy | 33 | (55-64)% increased Cold Damage | 400 |
-| T4 | Alpine | 16 | (45-54)% increased Cold Damage | 500 |
-| T5 | Biting | 8 | (35-44)% increased Cold Damage | 500 |
-| T6 | Bitter | 2 | (25-34)% increased Cold Damage | 500 |
-
-#### FireDamageWeaponPrefix:#% increased Fire Damage(交易网站 explicit.stat_3962278098;繁中 增加#%火焰傷害)
+#### GlobalIncreaseSpellSkillGemLevel:# to Level of all Spell Skills(交易网站 explicit.stat_124131830;繁中 #全部法術技能等級)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Magmatic | 60 | (75-89)% increased Fire Damage | 200 |
-| T2 | Smoldering | 46 | (65-74)% increased Fire Damage | 300 |
-| T3 | Cauterising | 33 | (55-64)% increased Fire Damage | 400 |
-| T4 | Blistering | 16 | (45-54)% increased Fire Damage | 500 |
-| T5 | Sizzling | 8 | (35-44)% increased Fire Damage | 500 |
-| T6 | Searing | 2 | (25-34)% increased Fire Damage | 500 |
+| T1 | Mage's | 33 | +1 to Level of all Spell Skills | 未知 |
 
 #### IncreasedMana:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
 
@@ -107,17 +94,6 @@
 | T9 | Azure | 16 | +(25-34) to maximum Mana | 1000 |
 | T10 | Cobalt | 6 | +(15-24) to maximum Mana | 1000 |
 | T11 | Beryl | 1 | +(10-14) to maximum Mana | 1000 |
-
-#### LightningDamageWeaponPrefix:#% increased Lightning Damage(交易网站 explicit.stat_2231156303;繁中 增加#%閃電傷害)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | Smiting | 60 | (75-89)% increased Lightning Damage | 200 |
-| T2 | Striking | 46 | (65-74)% increased Lightning Damage | 300 |
-| T3 | Coursing | 33 | (55-64)% increased Lightning Damage | 400 |
-| T4 | Bolting | 16 | (45-54)% increased Lightning Damage | 500 |
-| T5 | Hissing | 8 | (35-44)% increased Lightning Damage | 500 |
-| T6 | Charged | 2 | (25-34)% increased Lightning Damage | 500 |
 
 #### LocalEnergyShield:# to maximum Energy Shield(交易网站 explicit.stat_3489782002;繁中 #最大能量護盾)
 
@@ -156,28 +132,6 @@
 | T4 | Sacred | 33 | (21-26)% increased Energy Shield<br>+(17-20) to maximum Mana | 1000 |
 | T5 | Serene | 16 | (14-20)% increased Energy Shield<br>+(9-16) to maximum Mana | 1000 |
 | T6 | Imbued | 8 | (6-13)% increased Energy Shield<br>+(6-8) to maximum Mana | 1000 |
-
-#### PhysicalSpellDamageWeaponPrefix:#% increased Spell Physical Damage(交易网站 explicit.stat_2768835289;繁中 增加#%法術物理傷害)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | Agonising | 60 | (75-89)% increased Spell Physical Damage | 200 |
-| T2 | Pitiless | 46 | (65-74)% increased Spell Physical Damage | 300 |
-| T3 | Sadistic | 33 | (55-64)% increased Spell Physical Damage | 400 |
-| T4 | Vengeful | 16 | (45-54)% increased Spell Physical Damage | 500 |
-| T5 | Unforgiving | 8 | (35-44)% increased Spell Physical Damage | 500 |
-| T6 | Punishing | 2 | (25-34)% increased Spell Physical Damage | 500 |
-
-#### WeaponSpellDamage:#% increased Spell Damage(交易网站 explicit.stat_2974417149;繁中 增加#%法術傷害)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | Incanter's | 60 | (75-89)% increased Spell Damage | 200 |
-| T2 | Occultist's | 46 | (65-74)% increased Spell Damage | 400 |
-| T3 | Professor's | 33 | (55-64)% increased Spell Damage | 600 |
-| T4 | Scholar's | 16 | (45-54)% increased Spell Damage | 1000 |
-| T5 | Adept's | 8 | (35-44)% increased Spell Damage | 1000 |
-| T6 | Apprentice's | 1 | (25-34)% increased Spell Damage | 未知 |
 
 ### 后缀
 
@@ -226,22 +180,15 @@
 | T7 | of the Salamander | 12 | +(11-15)% to Fire Resistance | 1000 |
 | T8 | of the Whelpling | 1 | +(6-10)% to Fire Resistance | 1000 |
 
-#### GlobalIncreaseSpellSkillGemLevel:# to Level of all Spell Skills(交易网站 explicit.stat_124131830;繁中 全部法術技能等級#)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of the Enchanter | 41 | +2 to Level of all Spell Skills | 250 |
-| T2 | of the Mage | 10 | +1 to Level of all Spell Skills | 500 |
-
 #### IncreasedCastSpeed:#% increased Cast Speed(交易网站 explicit.stat_2891184298;繁中 增加#%施法速度)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Prestidigitation | 70 | (29-32)% increased Cast Speed | 500 |
-| T2 | of Legerdemain | 60 | (25-28)% increased Cast Speed | 未知 |
-| T3 | of Sortilege | 45 | (21-24)% increased Cast Speed | 1000 |
-| T4 | of Expertise | 30 | (17-20)% increased Cast Speed | 1000 |
-| T5 | of Nimbleness | 15 | (13-16)% increased Cast Speed | 1000 |
+| T1 | of Prestidigitation | 70 | (25-27)% increased Cast Speed | 500 |
+| T2 | of Legerdemain | 60 | (22-24)% increased Cast Speed | 未知 |
+| T3 | of Sortilege | 45 | (19-21)% increased Cast Speed | 1000 |
+| T4 | of Expertise | 30 | (16-18)% increased Cast Speed | 1000 |
+| T5 | of Nimbleness | 15 | (13-15)% increased Cast Speed | 1000 |
 | T6 | of Talent | 1 | (9-12)% increased Cast Speed | 未知 |
 
 #### Intelligence:# to Intelligence(交易网站 explicit.stat_328541901;繁中 #點智慧)

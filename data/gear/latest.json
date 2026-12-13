@@ -2,8 +2,8 @@
  "book": {
   "coe": "1781640702",
   "ee2": "v0.16.5",
-  "repoe": "0.5.5.10",
-  "trade2": "88ab7d469124"
+  "repoe": "1.0.0.2.8",
+  "trade2": "7b984ec1ccce"
  },
  "build": {
   "ascendancy": null,
@@ -373,31 +373,31 @@
          "tiers": [
           {
            "level": 60,
-           "max": 149,
-           "min": 120,
+           "max": 159,
+           "min": 140,
            "tier": 1
           },
           {
            "level": 54,
-           "max": 119,
-           "min": 100,
+           "max": 139,
+           "min": 120,
            "tier": 2
           },
           {
            "level": 46,
-           "max": 99,
-           "min": 85,
+           "max": 119,
+           "min": 100,
            "tier": 3
           },
           {
            "level": 38,
-           "max": 84,
-           "min": 70,
+           "max": 99,
+           "min": 80,
            "tier": 4
           },
           {
            "level": 33,
-           "max": 69,
+           "max": 79,
            "min": 60,
            "tier": 5
           },
@@ -475,37 +475,37 @@
        "tiers": [
         {
          "level": 65,
-         "max": 174,
-         "min": 150,
+         "max": 179,
+         "min": 160,
          "tier": 1
         },
         {
          "level": 60,
-         "max": 149,
-         "min": 120,
+         "max": 159,
+         "min": 140,
          "tier": 2
         },
         {
          "level": 54,
-         "max": 119,
-         "min": 100,
+         "max": 139,
+         "min": 120,
          "tier": 3
         },
         {
          "level": 46,
-         "max": 99,
-         "min": 85,
+         "max": 119,
+         "min": 100,
          "tier": 4
         },
         {
          "level": 38,
-         "max": 84,
-         "min": 70,
+         "max": 99,
+         "min": 80,
          "tier": 5
         },
         {
          "level": 33,
-         "max": 69,
+         "max": 79,
          "min": 60,
          "tier": 6
         },
@@ -759,55 +759,55 @@
        "tiers": [
         {
          "level": 80,
-         "max": 214,
-         "min": 200,
+         "max": 250,
+         "min": 225,
          "tier": 1
         },
         {
          "level": 75,
-         "max": 199,
-         "min": 190,
+         "max": 224,
+         "min": 200,
          "tier": 2
         },
         {
          "level": 70,
-         "max": 189,
-         "min": 175,
+         "max": 199,
+         "min": 180,
          "tier": 3
         },
         {
          "level": 65,
-         "max": 174,
-         "min": 150,
+         "max": 179,
+         "min": 160,
          "tier": 4
         },
         {
          "level": 60,
-         "max": 149,
-         "min": 120,
+         "max": 159,
+         "min": 140,
          "tier": 5
         },
         {
          "level": 54,
-         "max": 119,
-         "min": 100,
+         "max": 139,
+         "min": 120,
          "tier": 6
         },
         {
          "level": 46,
-         "max": 99,
-         "min": 85,
+         "max": 119,
+         "min": 100,
          "tier": 7
         },
         {
          "level": 38,
-         "max": 84,
-         "min": 70,
+         "max": 99,
+         "min": 80,
          "tier": 8
         },
         {
          "level": 33,
-         "max": 69,
+         "max": 79,
          "min": 60,
          "tier": 9
         },
@@ -1191,7 +1191,7 @@
           }
          ],
          "trade_text": "#% Chance to gain a charge when you kill an enemy",
-         "zh": "殺死敵人時有#%機率獲得一顆充能"
+         "zh": "擊殺一名敵人時有#%機率獲得一個充能"
         }
        ],
        "current": null,
@@ -1200,7 +1200,7 @@
        "stat": null,
        "tiers": [],
        "trade_text": "#% increased Recovery rate T6 / #% Chance to gain a charge when you kill an enemy T3",
-       "zh": "增加#%恢復率 / 殺死敵人時有#%機率獲得一顆充能"
+       "zh": "增加#%恢復率 / 擊殺一名敵人時有#%機率獲得一個充能"
       }
      ],
      "price": null,
@@ -1284,7 +1284,7 @@
           }
          ],
          "trade_text": "#% Chance to gain a charge when you kill an enemy",
-         "zh": "殺死敵人時有#%機率獲得一顆充能"
+         "zh": "擊殺一名敵人時有#%機率獲得一個充能"
         }
        ],
        "current": null,
@@ -1293,7 +1293,7 @@
        "stat": null,
        "tiers": [],
        "trade_text": "#% increased Recovery rate T6 / #% Chance to gain a charge when you kill an enemy T3",
-       "zh": "增加#%恢復率 / 殺死敵人時有#%機率獲得一顆充能"
+       "zh": "增加#%恢復率 / 擊殺一名敵人時有#%機率獲得一個充能"
       }
      ],
      "price": null,
@@ -1654,37 +1654,37 @@
        "tiers": [
         {
          "level": 65,
-         "max": 174,
-         "min": 150,
+         "max": 179,
+         "min": 160,
          "tier": 1
         },
         {
          "level": 60,
-         "max": 149,
-         "min": 120,
+         "max": 159,
+         "min": 140,
          "tier": 2
         },
         {
          "level": 54,
-         "max": 119,
-         "min": 100,
+         "max": 139,
+         "min": 120,
          "tier": 3
         },
         {
          "level": 46,
-         "max": 99,
-         "min": 85,
+         "max": 119,
+         "min": 100,
          "tier": 4
         },
         {
          "level": 38,
-         "max": 84,
-         "min": 70,
+         "max": 99,
+         "min": 80,
          "tier": 5
         },
         {
          "level": 33,
-         "max": 69,
+         "max": 79,
          "min": 60,
          "tier": 6
         },
@@ -2476,31 +2476,31 @@
          "tiers": [
           {
            "level": 60,
-           "max": 149,
-           "min": 120,
+           "max": 159,
+           "min": 140,
            "tier": 1
           },
           {
            "level": 54,
-           "max": 119,
-           "min": 100,
+           "max": 139,
+           "min": 120,
            "tier": 2
           },
           {
            "level": 46,
-           "max": 99,
-           "min": 85,
+           "max": 119,
+           "min": 100,
            "tier": 3
           },
           {
            "level": 38,
-           "max": 84,
-           "min": 70,
+           "max": 99,
+           "min": 80,
            "tier": 4
           },
           {
            "level": 33,
-           "max": 69,
+           "max": 79,
            "min": 60,
            "tier": 5
           },
@@ -2578,37 +2578,37 @@
        "tiers": [
         {
          "level": 65,
-         "max": 174,
-         "min": 150,
+         "max": 179,
+         "min": 160,
          "tier": 1
         },
         {
          "level": 60,
-         "max": 149,
-         "min": 120,
+         "max": 159,
+         "min": 140,
          "tier": 2
         },
         {
          "level": 54,
-         "max": 119,
-         "min": 100,
+         "max": 139,
+         "min": 120,
          "tier": 3
         },
         {
          "level": 46,
-         "max": 99,
-         "min": 85,
+         "max": 119,
+         "min": 100,
          "tier": 4
         },
         {
          "level": 38,
-         "max": 84,
-         "min": 70,
+         "max": 99,
+         "min": 80,
          "tier": 5
         },
         {
          "level": 33,
-         "max": 69,
+         "max": 79,
          "min": 60,
          "tier": 6
         },
@@ -2862,55 +2862,55 @@
        "tiers": [
         {
          "level": 80,
-         "max": 214,
-         "min": 200,
+         "max": 250,
+         "min": 225,
          "tier": 1
         },
         {
          "level": 75,
-         "max": 199,
-         "min": 190,
+         "max": 224,
+         "min": 200,
          "tier": 2
         },
         {
          "level": 70,
-         "max": 189,
-         "min": 175,
+         "max": 199,
+         "min": 180,
          "tier": 3
         },
         {
          "level": 65,
-         "max": 174,
-         "min": 150,
+         "max": 179,
+         "min": 160,
          "tier": 4
         },
         {
          "level": 60,
-         "max": 149,
-         "min": 120,
+         "max": 159,
+         "min": 140,
          "tier": 5
         },
         {
          "level": 54,
-         "max": 119,
-         "min": 100,
+         "max": 139,
+         "min": 120,
          "tier": 6
         },
         {
          "level": 46,
-         "max": 99,
-         "min": 85,
+         "max": 119,
+         "min": 100,
          "tier": 7
         },
         {
          "level": 38,
-         "max": 84,
-         "min": 70,
+         "max": 99,
+         "min": 80,
          "tier": 8
         },
         {
          "level": 33,
-         "max": 69,
+         "max": 79,
          "min": 60,
          "tier": 9
         },
@@ -3294,7 +3294,7 @@
           }
          ],
          "trade_text": "#% Chance to gain a charge when you kill an enemy",
-         "zh": "殺死敵人時有#%機率獲得一顆充能"
+         "zh": "擊殺一名敵人時有#%機率獲得一個充能"
         }
        ],
        "current": null,
@@ -3303,7 +3303,7 @@
        "stat": null,
        "tiers": [],
        "trade_text": "#% increased Recovery rate T6 / #% Chance to gain a charge when you kill an enemy T3",
-       "zh": "增加#%恢復率 / 殺死敵人時有#%機率獲得一顆充能"
+       "zh": "增加#%恢復率 / 擊殺一名敵人時有#%機率獲得一個充能"
       }
      ],
      "price": null,
@@ -3387,7 +3387,7 @@
           }
          ],
          "trade_text": "#% Chance to gain a charge when you kill an enemy",
-         "zh": "殺死敵人時有#%機率獲得一顆充能"
+         "zh": "擊殺一名敵人時有#%機率獲得一個充能"
         }
        ],
        "current": null,
@@ -3396,7 +3396,7 @@
        "stat": null,
        "tiers": [],
        "trade_text": "#% increased Recovery rate T6 / #% Chance to gain a charge when you kill an enemy T3",
-       "zh": "增加#%恢復率 / 殺死敵人時有#%機率獲得一顆充能"
+       "zh": "增加#%恢復率 / 擊殺一名敵人時有#%機率獲得一個充能"
       }
      ],
      "price": null,
@@ -3757,37 +3757,37 @@
        "tiers": [
         {
          "level": 65,
-         "max": 174,
-         "min": 150,
+         "max": 179,
+         "min": 160,
          "tier": 1
         },
         {
          "level": 60,
-         "max": 149,
-         "min": 120,
+         "max": 159,
+         "min": 140,
          "tier": 2
         },
         {
          "level": 54,
-         "max": 119,
-         "min": 100,
+         "max": 139,
+         "min": 120,
          "tier": 3
         },
         {
          "level": 46,
-         "max": 99,
-         "min": 85,
+         "max": 119,
+         "min": 100,
          "tier": 4
         },
         {
          "level": 38,
-         "max": 84,
-         "min": 70,
+         "max": 99,
+         "min": 80,
          "tier": 5
         },
         {
          "level": 33,
-         "max": 69,
+         "max": 79,
          "min": 60,
          "tier": 6
         },
@@ -4445,31 +4445,31 @@
          "tiers": [
           {
            "level": 60,
-           "max": 149,
-           "min": 120,
+           "max": 159,
+           "min": 140,
            "tier": 1
           },
           {
            "level": 54,
-           "max": 119,
-           "min": 100,
+           "max": 139,
+           "min": 120,
            "tier": 2
           },
           {
            "level": 46,
-           "max": 99,
-           "min": 85,
+           "max": 119,
+           "min": 100,
            "tier": 3
           },
           {
            "level": 38,
-           "max": 84,
-           "min": 70,
+           "max": 99,
+           "min": 80,
            "tier": 4
           },
           {
            "level": 33,
-           "max": 69,
+           "max": 79,
            "min": 60,
            "tier": 5
           },
@@ -4547,37 +4547,37 @@
        "tiers": [
         {
          "level": 65,
-         "max": 174,
-         "min": 150,
+         "max": 179,
+         "min": 160,
          "tier": 1
         },
         {
          "level": 60,
-         "max": 149,
-         "min": 120,
+         "max": 159,
+         "min": 140,
          "tier": 2
         },
         {
          "level": 54,
-         "max": 119,
-         "min": 100,
+         "max": 139,
+         "min": 120,
          "tier": 3
         },
         {
          "level": 46,
-         "max": 99,
-         "min": 85,
+         "max": 119,
+         "min": 100,
          "tier": 4
         },
         {
          "level": 38,
-         "max": 84,
-         "min": 70,
+         "max": 99,
+         "min": 80,
          "tier": 5
         },
         {
          "level": 33,
-         "max": 69,
+         "max": 79,
          "min": 60,
          "tier": 6
         },
@@ -4831,55 +4831,55 @@
        "tiers": [
         {
          "level": 80,
-         "max": 214,
-         "min": 200,
+         "max": 250,
+         "min": 225,
          "tier": 1
         },
         {
          "level": 75,
-         "max": 199,
-         "min": 190,
+         "max": 224,
+         "min": 200,
          "tier": 2
         },
         {
          "level": 70,
-         "max": 189,
-         "min": 175,
+         "max": 199,
+         "min": 180,
          "tier": 3
         },
         {
          "level": 65,
-         "max": 174,
-         "min": 150,
+         "max": 179,
+         "min": 160,
          "tier": 4
         },
         {
          "level": 60,
-         "max": 149,
-         "min": 120,
+         "max": 159,
+         "min": 140,
          "tier": 5
         },
         {
          "level": 54,
-         "max": 119,
-         "min": 100,
+         "max": 139,
+         "min": 120,
          "tier": 6
         },
         {
          "level": 46,
-         "max": 99,
-         "min": 85,
+         "max": 119,
+         "min": 100,
          "tier": 7
         },
         {
          "level": 38,
-         "max": 84,
-         "min": 70,
+         "max": 99,
+         "min": 80,
          "tier": 8
         },
         {
          "level": 33,
-         "max": 69,
+         "max": 79,
          "min": 60,
          "tier": 9
         },
@@ -5263,7 +5263,7 @@
           }
          ],
          "trade_text": "#% Chance to gain a charge when you kill an enemy",
-         "zh": "殺死敵人時有#%機率獲得一顆充能"
+         "zh": "擊殺一名敵人時有#%機率獲得一個充能"
         }
        ],
        "current": null,
@@ -5272,7 +5272,7 @@
        "stat": null,
        "tiers": [],
        "trade_text": "#% increased Recovery rate T6 / #% Chance to gain a charge when you kill an enemy T3",
-       "zh": "增加#%恢復率 / 殺死敵人時有#%機率獲得一顆充能"
+       "zh": "增加#%恢復率 / 擊殺一名敵人時有#%機率獲得一個充能"
       }
      ],
      "price": null,
@@ -5356,7 +5356,7 @@
           }
          ],
          "trade_text": "#% Chance to gain a charge when you kill an enemy",
-         "zh": "殺死敵人時有#%機率獲得一顆充能"
+         "zh": "擊殺一名敵人時有#%機率獲得一個充能"
         }
        ],
        "current": null,
@@ -5365,7 +5365,7 @@
        "stat": null,
        "tiers": [],
        "trade_text": "#% increased Recovery rate T6 / #% Chance to gain a charge when you kill an enemy T3",
-       "zh": "增加#%恢復率 / 殺死敵人時有#%機率獲得一顆充能"
+       "zh": "增加#%恢復率 / 擊殺一名敵人時有#%機率獲得一個充能"
       }
      ],
      "price": null,
@@ -5726,37 +5726,37 @@
        "tiers": [
         {
          "level": 65,
-         "max": 174,
-         "min": 150,
+         "max": 179,
+         "min": 160,
          "tier": 1
         },
         {
          "level": 60,
-         "max": 149,
-         "min": 120,
+         "max": 159,
+         "min": 140,
          "tier": 2
         },
         {
          "level": 54,
-         "max": 119,
-         "min": 100,
+         "max": 139,
+         "min": 120,
          "tier": 3
         },
         {
          "level": 46,
-         "max": 99,
-         "min": 85,
+         "max": 119,
+         "min": 100,
          "tier": 4
         },
         {
          "level": 38,
-         "max": 84,
-         "min": 70,
+         "max": 99,
+         "min": 80,
          "tier": 5
         },
         {
          "level": 33,
-         "max": 69,
+         "max": 79,
          "min": 60,
          "tier": 6
         },
@@ -6780,31 +6780,31 @@
          "tiers": [
           {
            "level": 60,
-           "max": 149,
-           "min": 120,
+           "max": 159,
+           "min": 140,
            "tier": 1
           },
           {
            "level": 54,
-           "max": 119,
-           "min": 100,
+           "max": 139,
+           "min": 120,
            "tier": 2
           },
           {
            "level": 46,
-           "max": 99,
-           "min": 85,
+           "max": 119,
+           "min": 100,
            "tier": 3
           },
           {
            "level": 38,
-           "max": 84,
-           "min": 70,
+           "max": 99,
+           "min": 80,
            "tier": 4
           },
           {
            "level": 33,
-           "max": 69,
+           "max": 79,
            "min": 60,
            "tier": 5
           },
@@ -6882,37 +6882,37 @@
        "tiers": [
         {
          "level": 65,
-         "max": 174,
-         "min": 150,
+         "max": 179,
+         "min": 160,
          "tier": 1
         },
         {
          "level": 60,
-         "max": 149,
-         "min": 120,
+         "max": 159,
+         "min": 140,
          "tier": 2
         },
         {
          "level": 54,
-         "max": 119,
-         "min": 100,
+         "max": 139,
+         "min": 120,
          "tier": 3
         },
         {
          "level": 46,
-         "max": 99,
-         "min": 85,
+         "max": 119,
+         "min": 100,
          "tier": 4
         },
         {
          "level": 38,
-         "max": 84,
-         "min": 70,
+         "max": 99,
+         "min": 80,
          "tier": 5
         },
         {
          "level": 33,
-         "max": 69,
+         "max": 79,
          "min": 60,
          "tier": 6
         },
@@ -7166,55 +7166,55 @@
        "tiers": [
         {
          "level": 80,
-         "max": 214,
-         "min": 200,
+         "max": 250,
+         "min": 225,
          "tier": 1
         },
         {
          "level": 75,
-         "max": 199,
-         "min": 190,
+         "max": 224,
+         "min": 200,
          "tier": 2
         },
         {
          "level": 70,
-         "max": 189,
-         "min": 175,
+         "max": 199,
+         "min": 180,
          "tier": 3
         },
         {
          "level": 65,
-         "max": 174,
-         "min": 150,
+         "max": 179,
+         "min": 160,
          "tier": 4
         },
         {
          "level": 60,
-         "max": 149,
-         "min": 120,
+         "max": 159,
+         "min": 140,
          "tier": 5
         },
         {
          "level": 54,
-         "max": 119,
-         "min": 100,
+         "max": 139,
+         "min": 120,
          "tier": 6
         },
         {
          "level": 46,
-         "max": 99,
-         "min": 85,
+         "max": 119,
+         "min": 100,
          "tier": 7
         },
         {
          "level": 38,
-         "max": 84,
-         "min": 70,
+         "max": 99,
+         "min": 80,
          "tier": 8
         },
         {
          "level": 33,
-         "max": 69,
+         "max": 79,
          "min": 60,
          "tier": 9
         },
@@ -7598,7 +7598,7 @@
           }
          ],
          "trade_text": "#% Chance to gain a charge when you kill an enemy",
-         "zh": "殺死敵人時有#%機率獲得一顆充能"
+         "zh": "擊殺一名敵人時有#%機率獲得一個充能"
         }
        ],
        "current": null,
@@ -7607,7 +7607,7 @@
        "stat": null,
        "tiers": [],
        "trade_text": "#% increased Recovery rate T6 / #% Chance to gain a charge when you kill an enemy T3",
-       "zh": "增加#%恢復率 / 殺死敵人時有#%機率獲得一顆充能"
+       "zh": "增加#%恢復率 / 擊殺一名敵人時有#%機率獲得一個充能"
       }
      ],
      "price": null,
@@ -7691,7 +7691,7 @@
           }
          ],
          "trade_text": "#% Chance to gain a charge when you kill an enemy",
-         "zh": "殺死敵人時有#%機率獲得一顆充能"
+         "zh": "擊殺一名敵人時有#%機率獲得一個充能"
         }
        ],
        "current": null,
@@ -7700,7 +7700,7 @@
        "stat": null,
        "tiers": [],
        "trade_text": "#% increased Recovery rate T6 / #% Chance to gain a charge when you kill an enemy T3",
-       "zh": "增加#%恢復率 / 殺死敵人時有#%機率獲得一顆充能"
+       "zh": "增加#%恢復率 / 擊殺一名敵人時有#%機率獲得一個充能"
       }
      ],
      "price": null,
@@ -8068,31 +8068,31 @@
          "tiers": [
           {
            "level": 60,
-           "max": 149,
-           "min": 120,
+           "max": 159,
+           "min": 140,
            "tier": 1
           },
           {
            "level": 54,
-           "max": 119,
-           "min": 100,
+           "max": 139,
+           "min": 120,
            "tier": 2
           },
           {
            "level": 46,
-           "max": 99,
-           "min": 85,
+           "max": 119,
+           "min": 100,
            "tier": 3
           },
           {
            "level": 38,
-           "max": 84,
-           "min": 70,
+           "max": 99,
+           "min": 80,
            "tier": 4
           },
           {
            "level": 33,
-           "max": 69,
+           "max": 79,
            "min": 60,
            "tier": 5
           },
@@ -8170,37 +8170,37 @@
        "tiers": [
         {
          "level": 65,
-         "max": 174,
-         "min": 150,
+         "max": 179,
+         "min": 160,
          "tier": 1
         },
         {
          "level": 60,
-         "max": 149,
-         "min": 120,
+         "max": 159,
+         "min": 140,
          "tier": 2
         },
         {
          "level": 54,
-         "max": 119,
-         "min": 100,
+         "max": 139,
+         "min": 120,
          "tier": 3
         },
         {
          "level": 46,
-         "max": 99,
-         "min": 85,
+         "max": 119,
+         "min": 100,
          "tier": 4
         },
         {
          "level": 38,
-         "max": 84,
-         "min": 70,
+         "max": 99,
+         "min": 80,
          "tier": 5
         },
         {
          "level": 33,
-         "max": 69,
+         "max": 79,
          "min": 60,
          "tier": 6
         },
@@ -8518,25 +8518,25 @@
        "tiers": [
         {
          "level": 54,
-         "max": 119,
-         "min": 100,
+         "max": 139,
+         "min": 120,
          "tier": 1
         },
         {
          "level": 46,
-         "max": 99,
-         "min": 85,
+         "max": 119,
+         "min": 100,
          "tier": 2
         },
         {
          "level": 38,
-         "max": 84,
-         "min": 70,
+         "max": 99,
+         "min": 80,
          "tier": 3
         },
         {
          "level": 33,
-         "max": 69,
+         "max": 79,
          "min": 60,
          "tier": 4
         },
@@ -8854,25 +8854,25 @@
        "tiers": [
         {
          "level": 54,
-         "max": 119,
-         "min": 100,
+         "max": 139,
+         "min": 120,
          "tier": 1
         },
         {
          "level": 46,
-         "max": 99,
-         "min": 85,
+         "max": 119,
+         "min": 100,
          "tier": 2
         },
         {
          "level": 38,
-         "max": 84,
-         "min": 70,
+         "max": 99,
+         "min": 80,
          "tier": 3
         },
         {
          "level": 33,
-         "max": 69,
+         "max": 79,
          "min": 60,
          "tier": 4
         },

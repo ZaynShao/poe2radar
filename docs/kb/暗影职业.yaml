@@ -5,6 +5,7 @@
 # KN-0101..0106 是刺客各流派伤害对比:中毒公式、伤害模型(research/assassin_dmg_model.py,推算)、增伤层、poe.ninja 不算匕首技能伤害。
 # KN-0107..0116 是 2026-12-13 学 ksc小波 的刺客匕首开荒文档和天赋图:哪些天赋点改 Shade 数量(树数据在 research/data/)、小波的循环和天赋规划、带天赋规划重算的伤害对比。同时改了 KN-0084、0095、0096、0100、0103、0104、0106。
 # KN-0117..0128 是 2026-12-13 吸收小波视频(BV1NNyNznEXF)的口述和画面:逐字稿在 docs/knowledge/2026-12-13-ksc小波-刺客匕首.md。KN-0117..0126 是视频说的(传说),KN-0127、0128 是伤害模型重算(推算)。同时给 KN-0085、0096、0100、0104、0107、0108、0111、0112、0113、0115 补了视频时间点或交叉引用。
+# KN-0129 是 1.0.0 Hotfix 4 对 Shroud 的临时改动(不能用击中杀怪、不能上伤害型异常),到 Hotfix 6 仍未恢复。
 # 没读到的:YouTube 视频内容、Maxroll、Fubgun 终局装备、稀有装备价格(官方交易站拒绝访问)、1.0 赛季玩法(升词缀)的说明。规则见 docs/kb/README.md。
 entries:
 - id: KN-0060
@@ -1857,5 +1858,23 @@ entries:
   - Crescendo I
   - Viper Strike
   - Viper's Bite
+  applies_to:
+  - qa
+- id: KN-0129
+  claim: 1.0.0 Hotfix 4(2026-12-12)起,Shroud(中文客户端“迷雾斗篷”)暂时不能用击中杀死敌人,也不能施加伤害型异常(中毒、流血、点燃等);截至 Hotfix 6(12-13)没有恢复。对匕首刺客清图的影响(我的推算):Shroud 本来是冲进潜行、造 Shade 的起手,击杀靠后面的夜刃或暗影突袭(KN-0111、KN-0120),所以影响小;少的是 Shroud 冲刺那一下补死残血怪和上毒。
+  why: 官方补丁说明 1.0.0 Hotfix 4 原文“Shroud is temporarily not able to kill enemies with Hits, and cannot inflict damaging ailments.”官方帖要 JS 才能打开,我读的是 poe2k 热修汇总里带官方帖链接的原文转载,和 poe-vault 热修汇总一致;原因补丁没写。补丁没提 Shroud 造 Shade、潜行和击杀后刷新(KN-0047),影响那句按字面推,待他进游戏看一眼。以后的热修恢复时把本条改成已推翻,写新条目。
+  confidence: 官方
+  evidence:
+  - type: url
+    ref: https://pathofexile2.com/community/post/2895
+    date: '2026-12-13'
+  - type: url
+    ref: https://poe2k.com/db/patch-notes/hotfixes
+    date: '2026-12-13'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - Shroud
   applies_to:
   - qa

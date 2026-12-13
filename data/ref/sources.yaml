@@ -20,6 +20,7 @@
 #   url_sha256     url                                                → 文件内容的 sha256
 #   url_json_count url、field                                         → JSON 列表里 field 非空的条数
 #   local_trade2   (无参数)                                           → data/ref/items.json+stats.json 的规范化哈希
+# upstream 也可以写成列表(几个上游取版本最高的,compare 必须是 version);读不到的那个写进说明,不挡住其余的。
 # compare:equal(默认,字符串相同)/ version(我们 ≥ 上游即可)/ commit(提交号前缀相同)
 # age:{json_glob: <路径通配>, key: <时间键>} 或 {mac_fact: <键>},max_hours 超过即落后
 
@@ -28,8 +29,13 @@ sources:
     name: 游戏版本(含热修号)
     used_by: [data/ref/game_version.json, docs/kb(知识库“版本落后”提醒)]
     current: {json: data/ref/game_version.json, key: patch}
-    upstream: {kind: url_text, url: "https://poepatchnotes.com/poe2", strip_html: true, pick: max,
-               pattern: '(\d+\.\d+\.\d+[a-z]?(?:\s+Hotfix\s+\d+)?)'}
+    # 两个补丁汇总站,取较新的:poepatchnotes 12-13 06:19Z 还停在 Hotfix 5,poe2k 04:00Z 前已列出 Hotfix 6。
+    # 官方补丁帖要 JS 才能打开,所以不直接读官方站;poe2k 每条热修都链到官方帖。
+    upstream:
+      - {kind: url_text, url: "https://poepatchnotes.com/poe2", strip_html: true, pick: max,
+         pattern: '(\d+\.\d+\.\d+[a-z]?(?:\s+Hotfix\s+\d+)?)'}
+      - {kind: url_text, url: "https://poe2k.com/db/patch-notes/hotfixes", strip_html: true, pick: max,
+         pattern: '(\d+\.\d+\.\d+[a-z]?(?:\s+Hotfix\s+\d+)?)'}
     compare: version
     refresh: >-
       读官方补丁说明,改 data/ref/game_version.json:version 写三段(热修不升三段号),patch 写完整热修号

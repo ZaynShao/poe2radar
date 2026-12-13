@@ -218,13 +218,13 @@ def test_best_swap_one_row_per_ref_support(tmp_path):
             st["x"] = pobxml.decode(Path(cmd[5]).read_text(encoding="utf-8"))
         if cmd[3] == "summary" and "SupportHeftPlayer" in st["x"]:
             d = json.loads(base_fake(cmd))
-            d["coreStats"]["CombinedDPS"] = 130.0 if "SupportFooPlayer" not in st["x"] else 110.0
+            d["coreStats"]["CombinedDPS"] = 110.0 if "SupportFooPlayer" not in st["x"] else 130.0
             return json.dumps(d)
         return base_fake(cmd)
     rep = tp.run_transplant(REF, pobxml.encode(user2), runner=r, out_dir=tmp_path / "s", reports_dir=tmp_path / "r",
                             today="2026-12-14", game_version="1.0.0")
     rows = [e for sec in rep["sections"].values() for e in sec if e["kind"] == "skill"]
-    assert [e["label"] for e in rows] == ["宝石 Heft 换 Foo"]
+    assert [e["label"] for e in rows] == ["宝石 Heft 换 Close Combat I"]
     assert len([x for x in _recs(tmp_path / "s") if x["kind"] == "skill"]) == 2
 
 

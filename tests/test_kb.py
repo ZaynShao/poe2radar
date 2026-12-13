@@ -224,6 +224,15 @@ def test_measured_n_must_be_on_non_user_evidence(tmp_path):
     assert kb.check([ok], tmp_path) == []
 
 
+def test_measured_n_not_satisfied_by_ref_evidence(tmp_path):
+    from poe2radar import kb
+    d = tmp_path / "data/research/refs"
+    d.mkdir(parents=True)
+    (d / "X.json").write_text("{}", encoding="utf-8")
+    e = E(confidence="实测", evidence=[{"type": "ref", "ref": "X", "n": 3}, {"type": "doc", "ref": "docs/x.md"}])
+    assert any("实测" in x for x in kb.check([e], tmp_path))
+
+
 def test_applies_to_required_and_valid(tmp_path):
     bad = E()
     del bad["applies_to"]

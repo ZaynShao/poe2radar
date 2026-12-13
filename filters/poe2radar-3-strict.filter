@@ -1,9 +1,81 @@
 #==============================================================================
 # poe2radar 规则层(自动生成,勿手改;改 strategy/ 下的 YAML)
-# strategy-version: 4d152c4f567a  rules: 22
+# strategy-version: 47e6796e5c78  rules: 28
 # prices: Conquerors of Wraeclast @ 2026-12-13T02:05:36Z(poe.ninja)
 # 样式 = 类别主色 × 价位档(S/A/B/C,T1/T2/T3 同 S/A/B);图例 reports/filter-legend.html;其余样式来自下方 NeverSink
 #==============================================================================
+Show # poe2radar:gear-crone-knife tier=S cat=gear conf=high
+	Rarity Normal Magic Rare
+	BaseType == "Crone Knife"
+	ItemLevel >= 1
+	SetFontSize 45
+	SetTextColor 20 16 10 255
+	SetBackgroundColor 94 240 138 255
+	SetBorderColor 255 255 255 255
+	PlayEffect Green
+	MinimapIcon 0 Green Cross
+	PlayAlertSound 12 300
+
+Show # poe2radar:gear-engraved-knife tier=S cat=gear conf=high
+	Rarity Normal Magic Rare
+	BaseType == "Engraved Knife"
+	ItemLevel >= 16
+	SetFontSize 45
+	SetTextColor 20 16 10 255
+	SetBackgroundColor 94 240 138 255
+	SetBorderColor 255 255 255 255
+	PlayEffect Green
+	MinimapIcon 0 Green Cross
+	PlayAlertSound 12 300
+
+Show # poe2radar:gear-obsidian-dagger tier=S cat=gear conf=high
+	Rarity Normal Magic Rare
+	BaseType == "Obsidian Dagger"
+	ItemLevel >= 16
+	SetFontSize 45
+	SetTextColor 20 16 10 255
+	SetBackgroundColor 94 240 138 255
+	SetBorderColor 255 255 255 255
+	PlayEffect Green
+	MinimapIcon 0 Green Cross
+	PlayAlertSound 12 300
+
+Show # poe2radar:gear-parrying-dagger tier=S cat=gear conf=high
+	Rarity Normal Magic Rare
+	BaseType == "Parrying Dagger"
+	ItemLevel >= 16
+	SetFontSize 45
+	SetTextColor 20 16 10 255
+	SetBackgroundColor 94 240 138 255
+	SetBorderColor 255 255 255 255
+	PlayEffect Green
+	MinimapIcon 0 Green Cross
+	PlayAlertSound 12 300
+
+Show # poe2radar:gear-simple-dagger tier=S cat=gear conf=high
+	Rarity Normal Magic Rare
+	BaseType == "Simple Dagger"
+	ItemLevel >= 1
+	SetFontSize 45
+	SetTextColor 20 16 10 255
+	SetBackgroundColor 94 240 138 255
+	SetBorderColor 255 255 255 255
+	PlayEffect Green
+	MinimapIcon 0 Green Cross
+	PlayAlertSound 12 300
+
+Show # poe2radar:gear-skinning-knife tier=S cat=gear conf=high
+	Rarity Normal Magic Rare
+	BaseType == "Skinning Knife"
+	ItemLevel >= 16
+	SetFontSize 45
+	SetTextColor 20 16 10 255
+	SetBackgroundColor 94 240 138 255
+	SetBorderColor 255 255 255 255
+	PlayEffect Green
+	MinimapIcon 0 Green Cross
+	PlayAlertSound 12 300
+
 Show # poe2radar:p0-verify-rare-boots tier=T2 cat=rare conf=high
 	Rarity Rare
 	Class == "Boots"

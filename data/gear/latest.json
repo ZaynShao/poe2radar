@@ -272,7 +272,1375 @@
    "rarity": "RARE"
   }
  },
- "filter": [],
- "targets": [],
- "updated": null
+ "filter": [
+  {
+   "base": "Crone Knife",
+   "ilvl_min": 1
+  },
+  {
+   "base": "Engraved Knife",
+   "ilvl_min": 16
+  },
+  {
+   "base": "Obsidian Dagger",
+   "ilvl_min": 16
+  },
+  {
+   "base": "Parrying Dagger",
+   "ilvl_min": 16
+  },
+  {
+   "base": "Simple Dagger",
+   "ilvl_min": 1
+  },
+  {
+   "base": "Skinning Knife",
+   "ilvl_min": 16
+  }
+ ],
+ "targets": [
+  {
+   "acquire": [
+    {
+     "evidence": "KN-0094、KN-0066 2026-12-13",
+     "note": "捡到带附加物理伤害的就换,底子跟等级走(1.0:Crone Knife 5 级、Simple Dagger 10 级)",
+     "way": "drop"
+    }
+   ],
+   "bases": [
+    {
+     "base": "Crone Knife",
+     "ilvl_min": 1,
+     "mods": [
+      {
+       "current": 21.0,
+       "need": "T9",
+       "need_level": 1,
+       "stat": "explicit.stat_1940865751",
+       "tiers": [
+        {
+         "level": 75,
+         "max": 39,
+         "min": 26,
+         "tier": 1
+        },
+        {
+         "level": 65,
+         "max": 31,
+         "min": 21,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 24,
+         "min": 16,
+         "tier": 3
+        },
+        {
+         "level": 54,
+         "max": 20,
+         "min": 13,
+         "tier": 4
+        },
+        {
+         "level": 46,
+         "max": 15,
+         "min": 10,
+         "tier": 5
+        },
+        {
+         "level": 33,
+         "max": 12,
+         "min": 8,
+         "tier": 6
+        },
+        {
+         "level": 16,
+         "max": 9,
+         "min": 6,
+         "tier": 7
+        },
+        {
+         "level": 8,
+         "max": 6,
+         "min": 4,
+         "tier": 8
+        },
+        {
+         "level": 1,
+         "max": 2,
+         "min": 1,
+         "tier": 9
+        }
+       ],
+       "trade_text": "Adds # to # Physical Damage",
+       "zh": null
+      }
+     ],
+     "price": null,
+     "zh": "巫婆小刀"
+    },
+    {
+     "base": "Simple Dagger",
+     "ilvl_min": 1,
+     "mods": [
+      {
+       "current": 21.0,
+       "need": "T9",
+       "need_level": 1,
+       "stat": "explicit.stat_1940865751",
+       "tiers": [
+        {
+         "level": 75,
+         "max": 39,
+         "min": 26,
+         "tier": 1
+        },
+        {
+         "level": 65,
+         "max": 31,
+         "min": 21,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 24,
+         "min": 16,
+         "tier": 3
+        },
+        {
+         "level": 54,
+         "max": 20,
+         "min": 13,
+         "tier": 4
+        },
+        {
+         "level": 46,
+         "max": 15,
+         "min": 10,
+         "tier": 5
+        },
+        {
+         "level": 33,
+         "max": 12,
+         "min": 8,
+         "tier": 6
+        },
+        {
+         "level": 16,
+         "max": 9,
+         "min": 6,
+         "tier": 7
+        },
+        {
+         "level": 8,
+         "max": 6,
+         "min": 4,
+         "tier": 8
+        },
+        {
+         "level": 1,
+         "max": 2,
+         "min": 1,
+         "tier": 9
+        }
+       ],
+       "trade_text": "Adds # to # Physical Damage",
+       "zh": null
+      }
+     ],
+     "price": null,
+     "zh": "簡易匕首"
+    }
+   ],
+   "evidence": "KN-0094(推算)、KN-0063、KN-0066、KN-0067 2026-12-13",
+   "note": "两条路通用。第 1 章两把匕首只看附加物理伤害,有就行。通货先留着,16 级再花(KN-0067)。",
+   "priority": 1,
+   "slot": "Weapon 1"
+  },
+  {
+   "acquire": [
+    {
+     "evidence": "KN-0094、KN-0066 2026-12-13",
+     "note": "捡到带附加物理伤害的就换,底子跟等级走(1.0:Crone Knife 5 级、Simple Dagger 10 级)",
+     "way": "drop"
+    }
+   ],
+   "bases": [
+    {
+     "base": "Crone Knife",
+     "ilvl_min": 1,
+     "mods": [
+      {
+       "current": null,
+       "need": "T9",
+       "need_level": 1,
+       "stat": "explicit.stat_1940865751",
+       "tiers": [
+        {
+         "level": 75,
+         "max": 39,
+         "min": 26,
+         "tier": 1
+        },
+        {
+         "level": 65,
+         "max": 31,
+         "min": 21,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 24,
+         "min": 16,
+         "tier": 3
+        },
+        {
+         "level": 54,
+         "max": 20,
+         "min": 13,
+         "tier": 4
+        },
+        {
+         "level": 46,
+         "max": 15,
+         "min": 10,
+         "tier": 5
+        },
+        {
+         "level": 33,
+         "max": 12,
+         "min": 8,
+         "tier": 6
+        },
+        {
+         "level": 16,
+         "max": 9,
+         "min": 6,
+         "tier": 7
+        },
+        {
+         "level": 8,
+         "max": 6,
+         "min": 4,
+         "tier": 8
+        },
+        {
+         "level": 1,
+         "max": 2,
+         "min": 1,
+         "tier": 9
+        }
+       ],
+       "trade_text": "Adds # to # Physical Damage",
+       "zh": null
+      }
+     ],
+     "price": null,
+     "zh": "巫婆小刀"
+    },
+    {
+     "base": "Simple Dagger",
+     "ilvl_min": 1,
+     "mods": [
+      {
+       "current": null,
+       "need": "T9",
+       "need_level": 1,
+       "stat": "explicit.stat_1940865751",
+       "tiers": [
+        {
+         "level": 75,
+         "max": 39,
+         "min": 26,
+         "tier": 1
+        },
+        {
+         "level": 65,
+         "max": 31,
+         "min": 21,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 24,
+         "min": 16,
+         "tier": 3
+        },
+        {
+         "level": 54,
+         "max": 20,
+         "min": 13,
+         "tier": 4
+        },
+        {
+         "level": 46,
+         "max": 15,
+         "min": 10,
+         "tier": 5
+        },
+        {
+         "level": 33,
+         "max": 12,
+         "min": 8,
+         "tier": 6
+        },
+        {
+         "level": 16,
+         "max": 9,
+         "min": 6,
+         "tier": 7
+        },
+        {
+         "level": 8,
+         "max": 6,
+         "min": 4,
+         "tier": 8
+        },
+        {
+         "level": 1,
+         "max": 2,
+         "min": 1,
+         "tier": 9
+        }
+       ],
+       "trade_text": "Adds # to # Physical Damage",
+       "zh": null
+      }
+     ],
+     "price": null,
+     "zh": "簡易匕首"
+    }
+   ],
+   "evidence": "KN-0094(推算)、KN-0063、KN-0066、KN-0067 2026-12-13",
+   "note": "两条路通用。第 1 章两把匕首只看附加物理伤害,有就行。通货先留着,16 级再花(KN-0067)。",
+   "priority": 1,
+   "slot": "Weapon 2"
+  },
+  {
+   "acquire": [
+    {
+     "evidence": "KN-0067、KN-0094 2026-12-13",
+     "note": "16 级是第一个值得花通货换武器的点",
+     "way": "buy"
+    },
+    {
+     "evidence": "KN-0067 2026-12-13",
+     "note": "在 16 级的匕首上用崇高石和巧匠石(Lazy Exile 的做法)",
+     "way": "craft"
+    }
+   ],
+   "bases": [
+    {
+     "base": "Skinning Knife",
+     "ilvl_min": 16,
+     "mods": [
+      {
+       "current": 21.0,
+       "need": "T7",
+       "need_level": 16,
+       "stat": "explicit.stat_1940865751",
+       "tiers": [
+        {
+         "level": 75,
+         "max": 39,
+         "min": 26,
+         "tier": 1
+        },
+        {
+         "level": 65,
+         "max": 31,
+         "min": 21,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 24,
+         "min": 16,
+         "tier": 3
+        },
+        {
+         "level": 54,
+         "max": 20,
+         "min": 13,
+         "tier": 4
+        },
+        {
+         "level": 46,
+         "max": 15,
+         "min": 10,
+         "tier": 5
+        },
+        {
+         "level": 33,
+         "max": 12,
+         "min": 8,
+         "tier": 6
+        },
+        {
+         "level": 16,
+         "max": 9,
+         "min": 6,
+         "tier": 7
+        },
+        {
+         "level": 8,
+         "max": 6,
+         "min": 4,
+         "tier": 8
+        },
+        {
+         "level": 1,
+         "max": 2,
+         "min": 1,
+         "tier": 9
+        }
+       ],
+       "trade_text": "Adds # to # Physical Damage",
+       "zh": null
+      }
+     ],
+     "price": null,
+     "zh": "剝皮刀"
+    }
+   ],
+   "evidence": "KN-0094(推算)、KN-0067、KN-0063、KN-0082、KN-0065 2026-12-13",
+   "note": "两条路通用。16 级换 Skinning Knife,看附加物理伤害。T7 是 16 级物品能出的最高一档;知识库只说“看附加物理”,这个档位是我定的。第二章中段容易掉队,武器别拖(KN-0082)。副手攻速不能明显慢于主手(KN-0065)。",
+   "priority": 2,
+   "slot": "Weapon 1"
+  },
+  {
+   "acquire": [
+    {
+     "evidence": "KN-0067、KN-0094 2026-12-13",
+     "note": "16 级是第一个值得花通货换武器的点",
+     "way": "buy"
+    },
+    {
+     "evidence": "KN-0067 2026-12-13",
+     "note": "在 16 级的匕首上用崇高石和巧匠石(Lazy Exile 的做法)",
+     "way": "craft"
+    }
+   ],
+   "bases": [
+    {
+     "base": "Skinning Knife",
+     "ilvl_min": 16,
+     "mods": [
+      {
+       "current": null,
+       "need": "T7",
+       "need_level": 16,
+       "stat": "explicit.stat_1940865751",
+       "tiers": [
+        {
+         "level": 75,
+         "max": 39,
+         "min": 26,
+         "tier": 1
+        },
+        {
+         "level": 65,
+         "max": 31,
+         "min": 21,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 24,
+         "min": 16,
+         "tier": 3
+        },
+        {
+         "level": 54,
+         "max": 20,
+         "min": 13,
+         "tier": 4
+        },
+        {
+         "level": 46,
+         "max": 15,
+         "min": 10,
+         "tier": 5
+        },
+        {
+         "level": 33,
+         "max": 12,
+         "min": 8,
+         "tier": 6
+        },
+        {
+         "level": 16,
+         "max": 9,
+         "min": 6,
+         "tier": 7
+        },
+        {
+         "level": 8,
+         "max": 6,
+         "min": 4,
+         "tier": 8
+        },
+        {
+         "level": 1,
+         "max": 2,
+         "min": 1,
+         "tier": 9
+        }
+       ],
+       "trade_text": "Adds # to # Physical Damage",
+       "zh": null
+      }
+     ],
+     "price": null,
+     "zh": "剝皮刀"
+    }
+   ],
+   "evidence": "KN-0094(推算)、KN-0067、KN-0063、KN-0082、KN-0065 2026-12-13",
+   "note": "两条路通用。16 级换 Skinning Knife,看附加物理伤害。T7 是 16 级物品能出的最高一档;知识库只说“看附加物理”,这个档位是我定的。第二章中段容易掉队,武器别拖(KN-0082)。副手攻速不能明显慢于主手(KN-0065)。",
+   "priority": 2,
+   "slot": "Weapon 2"
+  },
+  {
+   "acquire": [
+    {
+     "evidence": "KN-0067、KN-0094、KN-0082 2026-12-13",
+     "note": "28 级和 33 级各换一次武器,通货花在这里",
+     "way": "buy"
+    }
+   ],
+   "bases": [
+    {
+     "base": "Engraved Knife",
+     "ilvl_min": 16,
+     "mods": [
+      {
+       "current": 108.0,
+       "need": "≥50",
+       "need_level": 8,
+       "stat": "explicit.stat_1509134228",
+       "tiers": [
+        {
+         "level": 82,
+         "max": 179,
+         "min": 170,
+         "tier": 1
+        },
+        {
+         "level": 75,
+         "max": 169,
+         "min": 155,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 154,
+         "min": 135,
+         "tier": 3
+        },
+        {
+         "level": 46,
+         "max": 134,
+         "min": 110,
+         "tier": 4
+        },
+        {
+         "level": 33,
+         "max": 109,
+         "min": 85,
+         "tier": 5
+        },
+        {
+         "level": 16,
+         "max": 84,
+         "min": 65,
+         "tier": 6
+        },
+        {
+         "level": 8,
+         "max": 64,
+         "min": 50,
+         "tier": 7
+        },
+        {
+         "level": 1,
+         "max": 49,
+         "min": 40,
+         "tier": 8
+        }
+       ],
+       "trade_text": "#% increased Physical Damage",
+       "zh": "增加#%物理傷害"
+      },
+      {
+       "current": 21.0,
+       "need": "T7",
+       "need_level": 16,
+       "stat": "explicit.stat_1940865751",
+       "tiers": [
+        {
+         "level": 75,
+         "max": 39,
+         "min": 26,
+         "tier": 1
+        },
+        {
+         "level": 65,
+         "max": 31,
+         "min": 21,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 24,
+         "min": 16,
+         "tier": 3
+        },
+        {
+         "level": 54,
+         "max": 20,
+         "min": 13,
+         "tier": 4
+        },
+        {
+         "level": 46,
+         "max": 15,
+         "min": 10,
+         "tier": 5
+        },
+        {
+         "level": 33,
+         "max": 12,
+         "min": 8,
+         "tier": 6
+        },
+        {
+         "level": 16,
+         "max": 9,
+         "min": 6,
+         "tier": 7
+        },
+        {
+         "level": 8,
+         "max": 6,
+         "min": 4,
+         "tier": 8
+        },
+        {
+         "level": 1,
+         "max": 2,
+         "min": 1,
+         "tier": 9
+        }
+       ],
+       "trade_text": "Adds # to # Physical Damage",
+       "zh": null
+      }
+     ],
+     "price": null,
+     "zh": "紋刻小刀"
+    },
+    {
+     "base": "Obsidian Dagger",
+     "ilvl_min": 16,
+     "mods": [
+      {
+       "current": 108.0,
+       "need": "≥50",
+       "need_level": 8,
+       "stat": "explicit.stat_1509134228",
+       "tiers": [
+        {
+         "level": 82,
+         "max": 179,
+         "min": 170,
+         "tier": 1
+        },
+        {
+         "level": 75,
+         "max": 169,
+         "min": 155,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 154,
+         "min": 135,
+         "tier": 3
+        },
+        {
+         "level": 46,
+         "max": 134,
+         "min": 110,
+         "tier": 4
+        },
+        {
+         "level": 33,
+         "max": 109,
+         "min": 85,
+         "tier": 5
+        },
+        {
+         "level": 16,
+         "max": 84,
+         "min": 65,
+         "tier": 6
+        },
+        {
+         "level": 8,
+         "max": 64,
+         "min": 50,
+         "tier": 7
+        },
+        {
+         "level": 1,
+         "max": 49,
+         "min": 40,
+         "tier": 8
+        }
+       ],
+       "trade_text": "#% increased Physical Damage",
+       "zh": "增加#%物理傷害"
+      },
+      {
+       "current": 21.0,
+       "need": "T7",
+       "need_level": 16,
+       "stat": "explicit.stat_1940865751",
+       "tiers": [
+        {
+         "level": 75,
+         "max": 39,
+         "min": 26,
+         "tier": 1
+        },
+        {
+         "level": 65,
+         "max": 31,
+         "min": 21,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 24,
+         "min": 16,
+         "tier": 3
+        },
+        {
+         "level": 54,
+         "max": 20,
+         "min": 13,
+         "tier": 4
+        },
+        {
+         "level": 46,
+         "max": 15,
+         "min": 10,
+         "tier": 5
+        },
+        {
+         "level": 33,
+         "max": 12,
+         "min": 8,
+         "tier": 6
+        },
+        {
+         "level": 16,
+         "max": 9,
+         "min": 6,
+         "tier": 7
+        },
+        {
+         "level": 8,
+         "max": 6,
+         "min": 4,
+         "tier": 8
+        },
+        {
+         "level": 1,
+         "max": 2,
+         "min": 1,
+         "tier": 9
+        }
+       ],
+       "trade_text": "Adds # to # Physical Damage",
+       "zh": null
+      }
+     ],
+     "price": null,
+     "zh": "黑曜石匕首"
+    }
+   ],
+   "evidence": "KN-0094(推算)、KN-0093、KN-0067、KN-0063、KN-0065 2026-12-13",
+   "note": "两条路通用。第 3–4 章:Engraved Knife(27 级)或 Obsidian Dagger(33 级),每把物理伤害提高 ≥50% 加附加物理伤害。附加物理按 T7 起算,这是三位作者匕首上的最低档(KN-0093),KN-0094 没给数。副手攻速不能明显慢于主手(KN-0065)。Phantom Kris(49 级)同门槛,说明书没有这个底子。",
+   "priority": 3,
+   "slot": "Weapon 1"
+  },
+  {
+   "acquire": [
+    {
+     "evidence": "KN-0067、KN-0094、KN-0082 2026-12-13",
+     "note": "28 级和 33 级各换一次武器,通货花在这里",
+     "way": "buy"
+    }
+   ],
+   "bases": [
+    {
+     "base": "Engraved Knife",
+     "ilvl_min": 16,
+     "mods": [
+      {
+       "current": null,
+       "need": "≥50",
+       "need_level": 8,
+       "stat": "explicit.stat_1509134228",
+       "tiers": [
+        {
+         "level": 82,
+         "max": 179,
+         "min": 170,
+         "tier": 1
+        },
+        {
+         "level": 75,
+         "max": 169,
+         "min": 155,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 154,
+         "min": 135,
+         "tier": 3
+        },
+        {
+         "level": 46,
+         "max": 134,
+         "min": 110,
+         "tier": 4
+        },
+        {
+         "level": 33,
+         "max": 109,
+         "min": 85,
+         "tier": 5
+        },
+        {
+         "level": 16,
+         "max": 84,
+         "min": 65,
+         "tier": 6
+        },
+        {
+         "level": 8,
+         "max": 64,
+         "min": 50,
+         "tier": 7
+        },
+        {
+         "level": 1,
+         "max": 49,
+         "min": 40,
+         "tier": 8
+        }
+       ],
+       "trade_text": "#% increased Physical Damage",
+       "zh": "增加#%物理傷害"
+      },
+      {
+       "current": null,
+       "need": "T7",
+       "need_level": 16,
+       "stat": "explicit.stat_1940865751",
+       "tiers": [
+        {
+         "level": 75,
+         "max": 39,
+         "min": 26,
+         "tier": 1
+        },
+        {
+         "level": 65,
+         "max": 31,
+         "min": 21,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 24,
+         "min": 16,
+         "tier": 3
+        },
+        {
+         "level": 54,
+         "max": 20,
+         "min": 13,
+         "tier": 4
+        },
+        {
+         "level": 46,
+         "max": 15,
+         "min": 10,
+         "tier": 5
+        },
+        {
+         "level": 33,
+         "max": 12,
+         "min": 8,
+         "tier": 6
+        },
+        {
+         "level": 16,
+         "max": 9,
+         "min": 6,
+         "tier": 7
+        },
+        {
+         "level": 8,
+         "max": 6,
+         "min": 4,
+         "tier": 8
+        },
+        {
+         "level": 1,
+         "max": 2,
+         "min": 1,
+         "tier": 9
+        }
+       ],
+       "trade_text": "Adds # to # Physical Damage",
+       "zh": null
+      }
+     ],
+     "price": null,
+     "zh": "紋刻小刀"
+    },
+    {
+     "base": "Obsidian Dagger",
+     "ilvl_min": 16,
+     "mods": [
+      {
+       "current": null,
+       "need": "≥50",
+       "need_level": 8,
+       "stat": "explicit.stat_1509134228",
+       "tiers": [
+        {
+         "level": 82,
+         "max": 179,
+         "min": 170,
+         "tier": 1
+        },
+        {
+         "level": 75,
+         "max": 169,
+         "min": 155,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 154,
+         "min": 135,
+         "tier": 3
+        },
+        {
+         "level": 46,
+         "max": 134,
+         "min": 110,
+         "tier": 4
+        },
+        {
+         "level": 33,
+         "max": 109,
+         "min": 85,
+         "tier": 5
+        },
+        {
+         "level": 16,
+         "max": 84,
+         "min": 65,
+         "tier": 6
+        },
+        {
+         "level": 8,
+         "max": 64,
+         "min": 50,
+         "tier": 7
+        },
+        {
+         "level": 1,
+         "max": 49,
+         "min": 40,
+         "tier": 8
+        }
+       ],
+       "trade_text": "#% increased Physical Damage",
+       "zh": "增加#%物理傷害"
+      },
+      {
+       "current": null,
+       "need": "T7",
+       "need_level": 16,
+       "stat": "explicit.stat_1940865751",
+       "tiers": [
+        {
+         "level": 75,
+         "max": 39,
+         "min": 26,
+         "tier": 1
+        },
+        {
+         "level": 65,
+         "max": 31,
+         "min": 21,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 24,
+         "min": 16,
+         "tier": 3
+        },
+        {
+         "level": 54,
+         "max": 20,
+         "min": 13,
+         "tier": 4
+        },
+        {
+         "level": 46,
+         "max": 15,
+         "min": 10,
+         "tier": 5
+        },
+        {
+         "level": 33,
+         "max": 12,
+         "min": 8,
+         "tier": 6
+        },
+        {
+         "level": 16,
+         "max": 9,
+         "min": 6,
+         "tier": 7
+        },
+        {
+         "level": 8,
+         "max": 6,
+         "min": 4,
+         "tier": 8
+        },
+        {
+         "level": 1,
+         "max": 2,
+         "min": 1,
+         "tier": 9
+        }
+       ],
+       "trade_text": "Adds # to # Physical Damage",
+       "zh": null
+      }
+     ],
+     "price": null,
+     "zh": "黑曜石匕首"
+    }
+   ],
+   "evidence": "KN-0094(推算)、KN-0093、KN-0067、KN-0063、KN-0065 2026-12-13",
+   "note": "两条路通用。第 3–4 章:Engraved Knife(27 级)或 Obsidian Dagger(33 级),每把物理伤害提高 ≥50% 加附加物理伤害。附加物理按 T7 起算,这是三位作者匕首上的最低档(KN-0093),KN-0094 没给数。副手攻速不能明显慢于主手(KN-0065)。Phantom Kris(49 级)同门槛,说明书没有这个底子。",
+   "priority": 3,
+   "slot": "Weapon 2"
+  },
+  {
+   "acquire": [
+    {
+     "evidence": "KN-0094、KN-0093 2026-12-13",
+     "note": "进图前买两把 54–60 级底子的匕首",
+     "way": "buy"
+    }
+   ],
+   "bases": [
+    {
+     "base": "Parrying Dagger",
+     "ilvl_min": 16,
+     "mods": [
+      {
+       "current": 108.0,
+       "need": "≥75",
+       "need_level": 16,
+       "stat": "explicit.stat_1509134228",
+       "tiers": [
+        {
+         "level": 82,
+         "max": 179,
+         "min": 170,
+         "tier": 1
+        },
+        {
+         "level": 75,
+         "max": 169,
+         "min": 155,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 154,
+         "min": 135,
+         "tier": 3
+        },
+        {
+         "level": 46,
+         "max": 134,
+         "min": 110,
+         "tier": 4
+        },
+        {
+         "level": 33,
+         "max": 109,
+         "min": 85,
+         "tier": 5
+        },
+        {
+         "level": 16,
+         "max": 84,
+         "min": 65,
+         "tier": 6
+        },
+        {
+         "level": 8,
+         "max": 64,
+         "min": 50,
+         "tier": 7
+        },
+        {
+         "level": 1,
+         "max": 49,
+         "min": 40,
+         "tier": 8
+        }
+       ],
+       "trade_text": "#% increased Physical Damage",
+       "zh": "增加#%物理傷害"
+      },
+      {
+       "current": 21.0,
+       "need": "T7",
+       "need_level": 16,
+       "stat": "explicit.stat_1940865751",
+       "tiers": [
+        {
+         "level": 75,
+         "max": 39,
+         "min": 26,
+         "tier": 1
+        },
+        {
+         "level": 65,
+         "max": 31,
+         "min": 21,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 24,
+         "min": 16,
+         "tier": 3
+        },
+        {
+         "level": 54,
+         "max": 20,
+         "min": 13,
+         "tier": 4
+        },
+        {
+         "level": 46,
+         "max": 15,
+         "min": 10,
+         "tier": 5
+        },
+        {
+         "level": 33,
+         "max": 12,
+         "min": 8,
+         "tier": 6
+        },
+        {
+         "level": 16,
+         "max": 9,
+         "min": 6,
+         "tier": 7
+        },
+        {
+         "level": 8,
+         "max": 6,
+         "min": 4,
+         "tier": 8
+        },
+        {
+         "level": 1,
+         "max": 2,
+         "min": 1,
+         "tier": 9
+        }
+       ],
+       "trade_text": "Adds # to # Physical Damage",
+       "zh": null
+      }
+     ],
+     "price": null,
+     "zh": "格擋匕首"
+    }
+   ],
+   "evidence": "KN-0094(推算)、KN-0093(三位作者 65–69 级时的匕首)、KN-0065、KN-0097 2026-12-13",
+   "note": "两条路通用。进图前:Parrying Dagger(1.0 是 54 级),每把物理伤害提高 ≥75% 加附加物理伤害,或者单把面板 DPS ≥160。副手攻速不能明显慢于主手(KN-0065)。Charged Dirk(58 级,要敏 66 / 智 47,KN-0097)和 Phantom Kris 同门槛,说明书没有这两个底子。",
+   "priority": 4,
+   "slot": "Weapon 1"
+  },
+  {
+   "acquire": [
+    {
+     "evidence": "KN-0094、KN-0093 2026-12-13",
+     "note": "进图前买两把 54–60 级底子的匕首",
+     "way": "buy"
+    }
+   ],
+   "bases": [
+    {
+     "base": "Parrying Dagger",
+     "ilvl_min": 16,
+     "mods": [
+      {
+       "current": null,
+       "need": "≥75",
+       "need_level": 16,
+       "stat": "explicit.stat_1509134228",
+       "tiers": [
+        {
+         "level": 82,
+         "max": 179,
+         "min": 170,
+         "tier": 1
+        },
+        {
+         "level": 75,
+         "max": 169,
+         "min": 155,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 154,
+         "min": 135,
+         "tier": 3
+        },
+        {
+         "level": 46,
+         "max": 134,
+         "min": 110,
+         "tier": 4
+        },
+        {
+         "level": 33,
+         "max": 109,
+         "min": 85,
+         "tier": 5
+        },
+        {
+         "level": 16,
+         "max": 84,
+         "min": 65,
+         "tier": 6
+        },
+        {
+         "level": 8,
+         "max": 64,
+         "min": 50,
+         "tier": 7
+        },
+        {
+         "level": 1,
+         "max": 49,
+         "min": 40,
+         "tier": 8
+        }
+       ],
+       "trade_text": "#% increased Physical Damage",
+       "zh": "增加#%物理傷害"
+      },
+      {
+       "current": null,
+       "need": "T7",
+       "need_level": 16,
+       "stat": "explicit.stat_1940865751",
+       "tiers": [
+        {
+         "level": 75,
+         "max": 39,
+         "min": 26,
+         "tier": 1
+        },
+        {
+         "level": 65,
+         "max": 31,
+         "min": 21,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 24,
+         "min": 16,
+         "tier": 3
+        },
+        {
+         "level": 54,
+         "max": 20,
+         "min": 13,
+         "tier": 4
+        },
+        {
+         "level": 46,
+         "max": 15,
+         "min": 10,
+         "tier": 5
+        },
+        {
+         "level": 33,
+         "max": 12,
+         "min": 8,
+         "tier": 6
+        },
+        {
+         "level": 16,
+         "max": 9,
+         "min": 6,
+         "tier": 7
+        },
+        {
+         "level": 8,
+         "max": 6,
+         "min": 4,
+         "tier": 8
+        },
+        {
+         "level": 1,
+         "max": 2,
+         "min": 1,
+         "tier": 9
+        }
+       ],
+       "trade_text": "Adds # to # Physical Damage",
+       "zh": null
+      }
+     ],
+     "price": null,
+     "zh": "格擋匕首"
+    }
+   ],
+   "evidence": "KN-0094(推算)、KN-0093(三位作者 65–69 级时的匕首)、KN-0065、KN-0097 2026-12-13",
+   "note": "两条路通用。进图前:Parrying Dagger(1.0 是 54 级),每把物理伤害提高 ≥75% 加附加物理伤害,或者单把面板 DPS ≥160。副手攻速不能明显慢于主手(KN-0065)。Charged Dirk(58 级,要敏 66 / 智 47,KN-0097)和 Phantom Kris 同门槛,说明书没有这两个底子。",
+   "priority": 4,
+   "slot": "Weapon 2"
+  }
+ ],
+ "updated": "2026-12-13"
 }

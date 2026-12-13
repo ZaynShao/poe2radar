@@ -3,21 +3,99 @@
 # 改完后由生成器校验并生成 filters/poe2radar.filter;校验不过不会发布。
 version: 1
 rules:
-  - id: p0-verify-rare-boots
-    tier: T2
-    confidence: high
-    action: highlight
-    match: {rarity: [Rare], class: [Boots]}
-    note: P0 闭环验证用。开荒期常见掉落,用来确认紫色样式在游戏里生效。验证后删除或改成真实规则。
-  - id: p0-verify-rare-jewellery
-    tier: T3
-    confidence: high
-    action: highlight
-    match: {rarity: [Rare], class: [Rings, Amulets]}
-    note: P0 闭环验证用。
+  # Standard 角色快照演示：只匹配同底材掉落，不判定词缀、市场价值或升级。
   - id: p0-example-endgame-bow
     tier: T1
     confidence: low
     action: highlight
     match: {rarity: [Rare], base_type: [Gemini Bow], item_level_min: 79}
     note: 示例。高物品等级的顶级弓基底。置信度低,所以只能高亮、不能隐藏(G4)。
+
+  - id: demo-standard-quivers
+    tier: T3
+    confidence: medium
+    action: highlight
+    match:
+      rarity: [Rare]
+      base_type: ["Blunt Quiver", "Volant Quiver"]
+      item_level_min: 79
+    note: "Standard 锐眼快照演示。主副箭袋的同类掉落，不检查弓技能伤害、腐化或投射物等级。"
+
+  - id: demo-standard-helmet
+    tier: T3
+    confidence: medium
+    action: highlight
+    match:
+      rarity: [Rare]
+      base_type: ["Soaring Mask"]
+      item_level_min: 82
+    note: "Standard 锐眼快照演示。同底头盔，不检查三抗。"
+
+  - id: demo-standard-body-armour
+    tier: T2
+    confidence: medium
+    action: highlight
+    match:
+      rarity: [Rare]
+      base_type: ["Wyrmscale Coat"]
+      item_level_min: 81
+    note: "Standard 锐眼快照演示。同底闪避胸甲，不检查精魂、闪避数值或三孔。"
+
+  - id: demo-standard-unique-gloves
+    tier: T2
+    confidence: medium
+    action: highlight
+    match:
+      rarity: [Unique]
+      base_type: ["Furtive Wraps"]
+    note: "Standard 锐眼快照演示。对应暗金手套底材；此规则只识别暗金稀有度和底材，不识别暗金名称与数值。"
+
+  - id: demo-standard-boots
+    tier: T2
+    confidence: medium
+    action: highlight
+    match:
+      rarity: [Rare]
+      base_type: ["Cinched Boots"]
+      item_level_min: 83
+    note: "Standard 锐眼快照演示。同底鞋，不检查 35% 移速。"
+
+  - id: demo-standard-breach-ring
+    tier: T3
+    confidence: medium
+    action: highlight
+    match:
+      rarity: [Rare]
+      base_type: ["Breach Ring"]
+      item_level_min: 80
+    note: "Standard 锐眼快照演示。主戒指同底掉落，不判断具体词条。"
+
+  - id: demo-standard-prismatic-ring
+    tier: T3
+    confidence: medium
+    action: highlight
+    match:
+      rarity: [Rare]
+      base_type: ["Prismatic Ring"]
+      item_level_min: 77
+    note: "Standard 锐眼快照演示。副戒指同底掉落，不判断具体词条。"
+
+  - id: demo-standard-amulet
+    tier: T3
+    confidence: medium
+    action: highlight
+    match:
+      rarity: [Rare]
+      base_type: ["Gold Amulet"]
+      item_level_min: 80
+    note: "Standard 锐眼快照演示。同底项链，不检查生命、精魂或涂油。"
+
+  - id: demo-standard-belt
+    tier: T3
+    confidence: medium
+    action: highlight
+    match:
+      rarity: [Rare]
+      base_type: ["Utility Belt"]
+      item_level_min: 81
+    note: "Standard 锐眼快照演示。同底腰带，不检查生命、抗性或护符槽。"

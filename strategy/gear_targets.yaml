@@ -1,15 +1,79 @@
 # 装备门槛目标清单。由 Duet 维护(规则见 AGENTS.md「装备门槛」),走 duet/gear-<日期> PR,用户合并后生效。
 # 每个槽位与每条获取途径都要写 evidence(出处 + 日期);mods 只写单一词条的交易网站编号,用 min_tier 或 min_value。
-# 示例(取消注释后按实际填写):
-# slots:
-#   - slot: Body Armour
-#     priority: 1
-#     bases: [Rusted Cuirass]
-#     mods:
-#       - {stat: explicit.stat_3299347043, min_tier: 2}
-#     acquire:
-#       - {way: craft, note: "精华 + 崇高石", evidence: "docs/book/机制.md 2026-12-11"}
-#     note: "胸甲生命太低"
-#     evidence: "poe.ninja 同类 BD 统计 2026-12-11"
-updated: null
-slots: []
+#
+# 2026-12-13:双匕刺客(用户的 1.0 新角色),从开荒到进图前。
+# 写法:同一个槽位按换装点写多条,priority 是先后顺序(1 最先);主手和副手门槛相同,副手那条用 <<: 复用主手的内容。
+# slots 里只写两条路线(暗影突袭 + Shade / 转毒)都用得上的东西。
+#
+# 等约 30 点天赋选路(KN-0100)以后再加,现在不写进 slots:
+#   - 走暗影突袭 + Shade:55 级起找带后缀“+1 to Shade Limit”的匕首,两把都带时持续输出约 +35%(KN-0109、KN-0116,推算)。
+#     这条路上附加闪电和物理接近,可以当匕首、戒指、手套的第二词条(KN-0113、KN-0102)。
+#   - 转毒:匕首、戒指、手套只认物理。附加闪电不进中毒,不要为它和 Shade 上限付钱(KN-0101、KN-0102、KN-0116)。
+#
+# 知识库有门槛、但这份清单现在写不进去的:
+#   - Phantom Kris(49 级)、Charged Dirk(58 级):说明书数据还是 0.5.5,没有这两个 1.0 底子,校验不过。
+#     它们和下面第 3–4 章、进图前的底子同门槛(KN-0094),价格看 strategy/templates.yaml 里的 dagger-* 模板。
+#   - “+1 to Shade Limit”:说明书的匕首词缀池里没有这条,写不成 mods。
+#   - 戒指、手套、鞋、头 / 胸 / 腰带、项链:知识库只有词条门槛,不挑底子,而这里每条必须写底子,
+#     写了以后过滤器会把那个底子的所有掉落都当“我的装备”高亮。所以先不写,门槛记在这里:
+#       戒指:前两章带攻击附加物理伤害;进图前再加生命 ≥50 和抗性(KN-0094、KN-0113;武器和戒指差是第二章掉队的原因,KN-0082)。
+#       手套:带攻击附加物理伤害,进图前再加攻速或生命(KN-0094、KN-0113、KN-0064)。
+#       鞋:移速前两章 ≥10%,进图前 ≥20%(KN-0094)。头 / 胸 / 腰带:生命 ≥60 + 抗性(KN-0094)。项链:+近战技能等级(KN-0113、KN-0064)。
+#     防具底子走护甲系还是闪避系,两派说法相反(KN-0069),也还没定。
+#   - 生命药剂:底子按等级换(KN-0098),没有词条门槛可写。
+updated: "2026-12-13"   # 要加引号:不加会被读成日期类型,gear 程序写 JSON 时会报错
+slots:
+  # ---- 匕首:第 1 章(约 5–15 级)----
+  - &dagger_act1
+    slot: Weapon 1
+    priority: 1
+    bases: [Crone Knife, Simple Dagger]
+    mods:
+      - {stat: explicit.stat_1940865751, min_tier: 9}
+    acquire:
+      - {way: drop, note: "捡到带附加物理伤害的就换,底子跟等级走(1.0:Crone Knife 5 级、Simple Dagger 10 级)", evidence: "KN-0094、KN-0066 2026-12-13"}
+    note: "两条路通用。第 1 章两把匕首只看附加物理伤害,有就行。通货先留着,16 级再花(KN-0067)。"
+    evidence: "KN-0094(推算)、KN-0063、KN-0066、KN-0067 2026-12-13"
+  - {<<: *dagger_act1, slot: Weapon 2}
+
+  # ---- 匕首:16 级 ----
+  - &dagger_16
+    slot: Weapon 1
+    priority: 2
+    bases: [Skinning Knife]
+    mods:
+      - {stat: explicit.stat_1940865751, min_tier: 7}
+    acquire:
+      - {way: buy, note: "16 级是第一个值得花通货换武器的点", evidence: "KN-0067、KN-0094 2026-12-13"}
+      - {way: craft, note: "在 16 级的匕首上用崇高石和巧匠石(Lazy Exile 的做法)", evidence: "KN-0067 2026-12-13"}
+    note: "两条路通用。16 级换 Skinning Knife,看附加物理伤害。T7 是 16 级物品能出的最高一档;知识库只说“看附加物理”,这个档位是我定的。第二章中段容易掉队,武器别拖(KN-0082)。副手攻速不能明显慢于主手(KN-0065)。"
+    evidence: "KN-0094(推算)、KN-0067、KN-0063、KN-0082、KN-0065 2026-12-13"
+  - {<<: *dagger_16, slot: Weapon 2}
+
+  # ---- 匕首:第 3–4 章(27–33 级)----
+  - &dagger_act3
+    slot: Weapon 1
+    priority: 3
+    bases: [Engraved Knife, Obsidian Dagger]
+    mods:
+      - {stat: explicit.stat_1509134228, min_value: 50}
+      - {stat: explicit.stat_1940865751, min_tier: 7}
+    acquire:
+      - {way: buy, note: "28 级和 33 级各换一次武器,通货花在这里", evidence: "KN-0067、KN-0094、KN-0082 2026-12-13"}
+    note: "两条路通用。第 3–4 章:Engraved Knife(27 级)或 Obsidian Dagger(33 级),每把物理伤害提高 ≥50% 加附加物理伤害。附加物理按 T7 起算,这是三位作者匕首上的最低档(KN-0093),KN-0094 没给数。副手攻速不能明显慢于主手(KN-0065)。Phantom Kris(49 级)同门槛,说明书没有这个底子。"
+    evidence: "KN-0094(推算)、KN-0093、KN-0067、KN-0063、KN-0065 2026-12-13"
+  - {<<: *dagger_act3, slot: Weapon 2}
+
+  # ---- 匕首:进图前(约 54–65 级)----
+  - &dagger_premap
+    slot: Weapon 1
+    priority: 4
+    bases: [Parrying Dagger]
+    mods:
+      - {stat: explicit.stat_1509134228, min_value: 75}
+      - {stat: explicit.stat_1940865751, min_tier: 7}
+    acquire:
+      - {way: buy, note: "进图前买两把 54–60 级底子的匕首", evidence: "KN-0094、KN-0093 2026-12-13"}
+    note: "两条路通用。进图前:Parrying Dagger(1.0 是 54 级),每把物理伤害提高 ≥75% 加附加物理伤害,或者单把面板 DPS ≥160。副手攻速不能明显慢于主手(KN-0065)。Charged Dirk(58 级,要敏 66 / 智 47,KN-0097)和 Phantom Kris 同门槛,说明书没有这两个底子。"
+    evidence: "KN-0094(推算)、KN-0093(三位作者 65–69 级时的匕首)、KN-0065、KN-0097 2026-12-13"
+  - {<<: *dagger_premap, slot: Weapon 2}

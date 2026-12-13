@@ -4,7 +4,8 @@
 # KN-0088..0100 是只针对刺客升华(双匕)的补充:poe.ninja 分布、三位作者开服当天的角色、主技能数据、分阶段宝石和装备门槛、升华顺序、价格。
 # KN-0101..0106 是刺客各流派伤害对比:中毒公式、伤害模型(research/assassin_dmg_model.py,推算)、增伤层、poe.ninja 不算匕首技能伤害。
 # KN-0107..0116 是 2026-12-13 学 ksc小波 的刺客匕首开荒文档和天赋图:哪些天赋点改 Shade 数量(树数据在 research/data/)、小波的循环和天赋规划、带天赋规划重算的伤害对比。同时改了 KN-0084、0095、0096、0100、0103、0104、0106。
-# 没读到的:YouTube 视频内容、小波视频的口述(没有字幕,等转写稿)、Maxroll、Fubgun 终局装备、稀有装备价格(官方交易站拒绝访问)。规则见 docs/kb/README.md。
+# KN-0117..0128 是 2026-12-13 吸收小波视频(BV1NNyNznEXF)的口述和画面:逐字稿在 docs/knowledge/2026-12-13-ksc小波-刺客匕首.md。KN-0117..0126 是视频说的(传说),KN-0127、0128 是伤害模型重算(推算)。同时给 KN-0085、0096、0100、0104、0107、0108、0111、0112、0113、0115 补了视频时间点或交叉引用。
+# 没读到的:YouTube 视频内容、Maxroll、Fubgun 终局装备、稀有装备价格(官方交易站拒绝访问)、1.0 赛季玩法(升词缀)的说明。规则见 docs/kb/README.md。
 entries:
 - id: KN-0060
   claim: 国际服繁中客户端里"暗影刺客"是职业 Shadow 的名字,两个升华是 刺客(Assassin)和 潛伏者(Infiltrator);国服简中叫
@@ -561,10 +562,8 @@ entries:
   applies_to:
   - qa
 - id: KN-0085
-  claim: 开服当天论坛反馈的暗影手感问题:Shroud 朝鼠标方向冲刺,常冲进怪堆打断潜行,WASD 操作别扭;带常驻伤害(Ravenous Swarm、Jagged
-    Edge)时潜行约 90% 会被打断,伏击打不出来(bug 报告,GGG 未确认);也有人嫌每个技能都要配一堆别的技能才有用。
-  why: 官方论坛开服后约 1–6 小时的帖子(存档 2026-12-11 20:33 至 2026-12-12 01:31 UTC)。Jagged Edge
-    在两份匕首攻略里都是第一章精魂(KN-0070),要留意这个 bug。
+  claim: 开服当天论坛反馈的暗影手感问题:Shroud 朝鼠标方向冲刺,常冲进怪堆打断潜行,WASD 操作别扭;带常驻伤害(Ravenous Swarm、Jagged Edge)时潜行约 90% 会被打断,伏击打不出来(bug 报告,GGG 未确认);也有人嫌每个技能都要配一堆别的技能才有用。
+  why: 官方论坛开服后约 1–6 小时的帖子(存档 2026-12-11 20:33 至 2026-12-12 01:31 UTC)。Jagged Edge 在两份匕首攻略里都是第一章精魂(KN-0070),要留意这个 bug。12-13:小波视频同样说 Shroud 往怪堆正前方冲会被识破,解法是从背后或侧面进(KN-0120)。
   confidence: 传说
   evidence:
   - type: url
@@ -901,7 +900,8 @@ entries:
   claim: 刺客升华建议顺序:第一次点 First Blood(给 Bloodstalker:冷却 9 秒,击杀回复 15% 生命);第二、三次点 Reaper's Touch(对稀有和传奇怪伤害总增 15%,击杀稀有/传奇怪叠层)和 Prospero's Blade(传奇 BOSS 掉 Prospero's Coins,最多装
     2 个);第四次按路线:夜刃 + Eclipse 点 Dark Fortune(每秒回 3 点 Darkness,残迹给 5 Shadowcloak),小波的文档第四个点的是 Soul Collector(KN-0111),毒路线待定。Lethal Venom(中毒伤害快 30%,过期的普通中毒有几率转成 16 秒坏死中毒)看起来配毒,但它同时让已中普通毒的目标不能再上普通毒,要实测。
   why: First Blood 第一:三位作者开服当天都先点它(KN-0089),Lazy Exile 开服前计划是"First Blood → Dark Fortune → Reaper's Touch",攻略摘要把 First Blood 叫稳妥的选择。Reaper's Touch 和 Prospero's Blade
-    是 70 级以上角色点得最多的两个(64% / 57%,KN-0088)。Lethal Venom 只有 9% 的刺客点,GuyThatDies 69 级还没点第二个节点;poe2db 写转换几率 50%、kami-labs(开服前)写 20%,按 poe2db。这是在 KN-0072"没有共识"之上的取舍,不是实测。12-13:小波的文档前三个顺序和这条一样。
+    是 70 级以上角色点得最多的两个(64% / 57%,KN-0088)。Lethal Venom 只有 9% 的刺客点,GuyThatDies 69 级还没点第二个节点;poe2db 写转换几率 50%、kami-labs(开服前)写 20%,按 poe2db。这是在 KN-0072"没有共识"之上的取舍,不是实测。12-13:小波的文档前三个顺序和这条一样。12-13:小波视频里第一个升华点也是
+    First Blood;它给的技能中文客户端叫“猎血潜行”,提示框和清图连招见 KN-0121。
   confidence: 推算
   evidence:
   - type: url
@@ -922,6 +922,9 @@ entries:
   - type: url
     ref: https://poebuilds.app/builds/eclipse-assassin/
     date: '2026-12-12'
+  - type: url
+    ref: https://www.bilibili.com/video/BV1NNyNznEXF/
+    date: '2026-12-13'
   game_version: 1.0.0
   checked: '2026-12-13'
   status: 有效
@@ -1031,7 +1034,7 @@ entries:
     / 夜刃 + Shade(52 级接 Eclipse 和梦魇),或转毒(毒蛇打击 + 毒蛇之咬,天赋去点中毒强度、持续和层数,KN-0110)。两条各自点满后单体接近,天赋不能两头兼顾。默认继续暗影突袭这条;如果游戏里 Shade 在 BOSS 战里活不住(KN-0115),转毒。
   why: 12-13 改写。12-12 的结论是“主线选毒、备选夜刃”,依据是 70 级以上 14 个刺客多数走毒(KN-0088)和作者角色(KN-0089),当时的伤害模型不带天赋。带天赋规划重算后(KN-0114):开荒段暗影突袭明显强,小波给了完整的分级循环和天赋图,所以开荒先走这条;进图后两条路单体接近(毒
     602 对 暗影突袭 476–641),高等级多数走毒和模型不矛盾,毒仍是可行的终点。暗影突袭这条的风险:Shade 在 BOSS 战里活不活得住、重复冲刺是否全额没核实(KN-0115);Eclipse 开服前被削(KN-0078);按键多。毒的风险:坏死中毒叠得慢(KN-0092),转过去要洗点。共同风险不变:两把匕首都要好(KN-0065);第二章中段容易掉队(KN-0082);Shroud
-    手感(KN-0085)。清图没法用模型比。这是整理攻略、统计和模型后的判断,不是实测。
+    手感(KN-0085)。清图没法用模型比。这是整理攻略、统计和模型后的判断,不是实测。12-13 学完小波视频的口述(KN-0117..0128)后结论不变:视频讲的 Shade 上限天赋、终结击连做两次、武器组分开点,模型原来就算了;武器组点先点满单体那组(KN-0127)。
   confidence: 推算
   evidence:
   - type: url
@@ -1201,10 +1204,12 @@ entries:
   claim: 开荒阶段(宝石 8 级、每个技能 2 个辅助、还没有毒蛇之咬和 Eclipse)毒蛇打击单用的单体伤害只有暗影突袭的约 1/4 到 1/2(看 Shade 活几个),和夜刃普通攻击差不多;所以 31 级拿到毒蛇之咬前,毒路线打 BOSS 也靠暗影突袭(14 级起可用,第二章 Leitis 给,KN-0095)。12-13
     带天赋规划重算仍成立:29 点时不管怎么点,暗影突袭实战约 28–30、毒蛇打击 6–8(KN-0114)。
   why: research/assassin_dmg_model.py 开荒档:毒蛇打击(Deadly Poison I + Swift Affliction I)3.1,夜刃 2.5,暗影突袭(Brutality I + Rapid Attacks I)6.1–11.8,虚空匕首 5.2(H/秒)。Crescendo
-    I 数值没读到,所以暗影突袭开荒档没算它。和 KN-0100 记的"前期打 BOSS 慢"一致。
+    I 数值没读到,所以暗影突袭开荒档没算它。和 KN-0100 记的"前期打 BOSS 慢"一致。12-13:视频提示框读到了 Crescendo I(终结击连做两次),按它算 29 点时暗影突袭实战 34.8、毒蛇打击 7.7(KN-0128),结论不变。
   confidence: 推算
   evidence:
-  - *id001
+  - type: script
+    ref: research/assassin_dmg_model.py
+    date: '2026-12-12'
   - type: url
     ref: https://poe2db.tw/us/Viper_Strike
     date: '2026-12-12'
@@ -1301,7 +1306,8 @@ entries:
   claim: 1.0 天赋树上改 Shade(幽影)数量上限的点只有两个大点:Deceptive Coin(+1 Shade 上限)和 Dissimulation(+1 Shade 上限,Shade 生命 +25%);刺客升华里没有加上限的点。默认上限 3,两个都点是 5。从暗影起点最少 17 点能到其中任意一个,24
     点拿齐(两条路在第 10 点附近分开)。按“主天赋点 = 等级 - 1 + 任务点”估,最早约 16 级能有 4 个、约 21 级能有 5 个;小波的开荒图是第二章末 29 点拿到第一个、第三章末 41 点拿齐(KN-0112)。
   why: 取自 Path of Building PoE2 的 1.0 树数据(commit 868135a,2026-12-12),暗影起点 22 点范围内的节点另存在 research/data/shadow_passive_tree_1_0.json;最少点数是脚本按连线算的最短路(research/assassin_dmg_model.py
-    的 min_points),已排除要别的升华才能点的节点。12-12 我在 KN-0084 记过这两个点“在 1.0 数据里查不到”,是当时没读到树数据,已改。各章给几个任务点没核实,所以等级是估的。
+    的 min_points),已排除要别的升华才能点的节点。12-12 我在 KN-0084 记过这两个点“在 1.0 数据里查不到”,是当时没读到树数据,已改。各章给几个任务点没核实,所以等级是估的。12-13:小波视频 [00:58–01:09] 口述“点了两个影子上限……同时五个影子一起攻击”;画面里两个天赋的提示框(中文客户端叫
+    欺诈钱币、欺诈伪装)词条和树数据逐条一致,buff 栏显示 5。默认上限 3 视频没直接说,来自 poe2db 和树数据。
   confidence: 数据
   evidence:
   - type: data
@@ -1313,6 +1319,12 @@ entries:
     date: '2026-12-13'
   - type: script
     ref: research/assassin_dmg_model.py
+    date: '2026-12-13'
+  - type: url
+    ref: https://www.bilibili.com/video/BV1NNyNznEXF/
+    date: '2026-12-13'
+  - type: data
+    ref: docs/knowledge/2026-12-13-ksc小波-刺客匕首.md
     date: '2026-12-13'
   game_version: 1.0.0
   checked: '2026-12-13'
@@ -1327,7 +1339,8 @@ entries:
   claim: 1.0 天赋树上其他和 Shade 有关的点:Shade 持续时间小点 7 个(各 15%)和 A Debt to Darkness(Shade 持续 +20%、Darkness 上限 +5,最少 16 点);“Shade 伤害提高 12%”小点 5 个;Whispers from the Dark(Shade
     2 米内的敌人 Haunted,15 点);Veil Beyond Death(Your Shades are Spectral,19 点);Substitution(Shade 受到伤害的 10% 回复成你的生命,Shade 生命 +25%,15 点);Shade 生命小点若干;涂油专属的 Prospero's
     Due(每消耗一个暴击球多造一个 Shade)。Shade 默认持续 6 秒,吃“技能效果持续时间”。
-  why: 同 KN-0107 的树数据。Haunted 和 Spectral 的具体效果在 poe2db 的 Shade 页(储存副本 2026-12-12)没有定义,待核。Shade 生命的点对“BOSS 战里 Shade 活不活得住”有用,但 Shade 基础生命没查到,模型没算。
+  why: 同 KN-0107 的树数据。Haunted 和 Spectral 的具体效果在 poe2db 的 Shade 页(储存副本 2026-12-12)没有定义,待核。Shade 生命的点对“BOSS 战里 Shade 活不活得住”有用,但 Shade 基础生命没查到,模型没算。12-13:视频里 Bloodstalker
+    11 级的提示框写“幽影生命上限为 586”(KN-0122),是第一个读到的 Shade 血量数。
   confidence: 数据
   evidence:
   - type: data
@@ -1406,8 +1419,8 @@ entries:
     → Shroud → 虚空匕首两次 → 毒蛇打击,14–51 级把毒蛇打击换成暗影突袭(潜行中用暗影突袭直接打终结击,出潜行后打完整连段,终结击让场上的 Shade 跟着冲刺);52 级上 Eclipse 和梦魇(Nightmare):清图开 Eclipse 连按夜刃,单体贴身 夜刃 → Shroud → 连按暗影突袭
     → Shade 满了开梦魇,Eclipse 好了就开;52 级后不再用毒蛇打击和虚空匕首。宝石:Shroud + Conceal;夜刃 + Lightning Attunement + Innervate(6 级),后加 Brutality II、Vampirism、Rapid Attacks I;暗影突袭 + Crescendo
     I + Concentrated Area(14 级),后加 Brutality II;精魂 Jagged Edge(10 级)。升华顺序 First Blood → Reaper's Touch → Prospero's Blade → Soul Collector。
-  why: 作者文档的文字,不是视频口述:视频(BV1NNyNznEXF,6 分 20 秒,2026-12-12 发)没有字幕,口述内容等转写稿,还没读到。这是一位作者开服第二天的开荒路线,没有实测对比。和 KN-0095 的差别:暗影突袭 14 级起就顶掉毒蛇打击当单体主技能,带 Concentrated Area;和
-    KN-0096 的差别:第四个升华点 Soul Collector。梦魇的数值没查到,模型没算(KN-0114)。
+  why: 作者文档的文字。视频(BV1NNyNznEXF,6 分 19 秒,2026-12-12 发)没有字幕,口述 12-13 在 Mac 上转写并对过(docs/knowledge/2026-12-13-ksc小波-刺客匕首.md):打法和这条一致,视频多讲的记在 KN-0117..0126,分章节的宝石细节在 KN-0125。这是一位作者开服第二天的开荒路线,没有实测对比。和
+    KN-0095 的差别:暗影突袭 14 级起就顶掉毒蛇打击当单体主技能,带 Concentrated Area;和 KN-0096 的差别:第四个升华点 Soul Collector。梦魇的数值没查到,模型没算(KN-0114)。
   confidence: 传说
   evidence:
   - type: url
@@ -1415,6 +1428,9 @@ entries:
     date: '2026-12-13'
   - type: url
     ref: https://www.bilibili.com/video/BV1NNyNznEXF/
+    date: '2026-12-13'
+  - type: data
+    ref: docs/knowledge/2026-12-13-ksc小波-刺客匕首.md
     date: '2026-12-13'
   game_version: 1.0.0
   checked: '2026-12-13'
@@ -1435,7 +1451,7 @@ entries:
     上限 4)和两个 Shade 持续小点;第三章 41 点,加 Dissimulation(上限 5)、A Debt to Darkness、再两个 Shade 持续小点(合计 Shade 持续 +80%,6 秒变 10.8 秒)、伏击伤害和 Darkness 上限 +10。第三章起两套武器组各 10 点:组 1 标“单体伤害”(Distracted
     Target、Tenfold Attacks、Staggering Palm),组 2 标“伏击伤害”(From the Shadows、Eye for Trouble、Forcewave)。也就是这条路线从约 17 点起一直往 Shade 上限和持续时间上点,不点中毒。
   why: 文档只给图,没有节点表;我把截图里点亮的连线按颜色对到树数据的坐标上(三张图都过了连通检查:从暗影起点能点出来),节点编号写在 research/assassin_dmg_model.py 的 KSC_PLANS。个别小点可能对错,大点都放大核过。第三章那张图还给了 Maxroll 的树链接,Maxroll
-    不让程序读,没看。文档正文没写 Shade 数量,数量是从图里的两个大点读出来的(KN-0107)。
+    不让程序读,没看。文档正文没写 Shade 数量,数量是从图里的两个大点读出来的(KN-0107)。12-13:视频 [04:55–05:33] 口述了武器组的分法(组 I 只放暗影突袭,点攻速和对致盲目标的伤害;组 II 放其他技能,点伏击),和这里对出来的节点一致(KN-0119);分开点值多少见 KN-0127。
   confidence: 推算
   evidence:
   - type: url
@@ -1447,6 +1463,9 @@ entries:
     date: '2026-12-13'
   - type: script
     ref: research/assassin_dmg_model.py
+    date: '2026-12-13'
+  - type: url
+    ref: https://www.bilibili.com/video/BV1NNyNznEXF/
     date: '2026-12-13'
   game_version: 1.0.0
   checked: '2026-12-13'
@@ -1461,12 +1480,15 @@ entries:
   applies_to:
   - qa
 - id: KN-0113
-  claim: ksc小波开荒文档的装备词条优先级(夜刃 / 暗影突袭路线):武器 物理 > 闪电 > 冰火 = 近战技能等级;手套和戒指 物理 > 闪电 > 冰火 > 抗性 ≥ 生命;鞋子 移速;项链 近战技能等级 > 精魂。
-  why: 作者文档原文的排序。和 KN-0102 不冲突:命中路线闪电伤害有用(夜刃带 Lightning Attunement),毒路线闪电不进中毒,所以毒路线只认物理。附加物理两条路都排第一。
+  claim: ksc小波开荒文档的装备词条优先级(夜刃 / 暗影突袭路线,文档标的是 90 级之前):武器 物理 > 闪电 > 冰火 = 近战技能等级;手套和戒指 物理 > 闪电 > 冰火 > 抗性 ≥ 生命;鞋子 移速 > 生命 > 抗性;项链 近战技能等级 > 精魂 > 生命 > 抗性;其他防御装 生命 > 抗性。开荒初期对暴击需求低。
+  why: 作者文档原文的排序。和 KN-0102 不冲突:命中路线闪电伤害有用(夜刃带 Lightning Attunement),毒路线闪电不进中毒,所以毒路线只认物理。附加物理两条路都排第一。12-13:视频画面 [04:44] 的文档截图顺序相同,补上了鞋子、项链后半段和其他防御装;武器那行“冰火”和“近战技能等级”之间的符号在视频里被鼠标挡住,我直接读文档时记的是并列。
   confidence: 传说
   evidence:
   - type: url
     ref: https://www.bilibili.com/opus/1280254039317020672
+    date: '2026-12-13'
+  - type: url
+    ref: https://www.bilibili.com/video/BV1NNyNznEXF/
     date: '2026-12-13'
   game_version: 1.0.0
   checked: '2026-12-13'
@@ -1510,7 +1532,8 @@ entries:
   claim: 小波天赋图里 Shade 那些点值多少(伤害模型,实战):两个 Shade 上限大点合计约占暗影突袭伤害的 1/3(去掉后第二章末 -20%,第三章末和进图 -33% 到 -35%);Shade 持续时间的点在第三章末值 16%(打 2 秒躲 3 秒的 BOSS 值 33%),进图后攻速够快、6 秒也叠得满,只在上限
     7 且 BOSS 难打时还值约 19%。和模型自己配的纯伤害树比,小波的 29 点低 6%、41 点低 9%,开打头 20 秒低 19%(5 个 Shade 要叠一会儿);换来的是 Eclipse 和梦魇里更多的 Shade。这笔投入赌两件没核实的事:其他 Shade 重复冲刺若按回响降半,小波规划 -29% 到
     -35%;Shade 若只活 2 秒就被打死,-46%(第二章末)/ -55%(第三章末)/ -35%(进图),这时纯伤害树更好。结论:开荒照小波的树点到 29 点不亏;要不要继续点到 5 个上限,等游戏里看到 Shade 在 BOSS 战里活得住再定。
-  why: research/assassin_dmg_model.py 2026-12-13 版的“拆开看”和“开打头 20 秒”两段。待核(游戏里看):暗影突袭终结击时其他 Shade 的冲刺伤害是不是和新 Shade 一样;打章节 BOSS 时 Shade 能不能活到下一次终结击。
+  why: research/assassin_dmg_model.py 2026-12-13 版的“拆开看”和“开打头 20 秒”两段。待核(游戏里看):暗影突袭终结击时其他 Shade 的冲刺伤害是不是和新 Shade 一样;打章节 BOSS 时 Shade 能不能活到下一次终结击。12-13:小波视频确认 Shade
+    有血量(Bloodstalker 提示框写 586,Dissimulation 加 Shade 生命,KN-0122),但没有能核实这两点的数,仍待游戏里看。
   confidence: 推算
   evidence:
   - type: script
@@ -1552,3 +1575,287 @@ entries:
   applies_to:
   - gear_targets
   - templates
+- id: KN-0117
+  claim: ksc小波视频(BV1NNyNznEXF,2026-12-12 发,录制时约 42 级、在第三章)口述的总评:纯攻击、不用毒;前三章用了 6 小时十几分钟;打 BOSS 就是按住暗影突袭,第一、二章的 BOSS 都这样过;单体很强,清图很差,要靠 Shroud 走位和 Bloodstalker(KN-0120、KN-0121);想冲第一集团或专门刷异界的不适合,想试新职业的可以;35
+    级左右靠赛季玩法做武器容易有强度(KN-0124);52 级是质变点,“获得双荣耀技能”(存疑)。
+  why: 视频口述 [00:00–00:30]、[02:05]、[05:38–06:11];逐字稿在 docs/knowledge/2026-12-13-ksc小波-刺客匕首.md(Mac 上按画面字幕和 Whisper 转写)。一位作者开服第二天的体感,没有对照。和文档(KN-0111)一致。“双荣耀技能”视频没解释;文档
+    52 级上的是 Eclipse 和梦魇,Eclipse 要 100 Glory(KN-0078),我的理解是指这两个,待核。清图差这一点伤害模型比不了(KN-0103),这里是作者自己说的。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://www.bilibili.com/video/BV1NNyNznEXF/
+    date: '2026-12-13'
+  - type: data
+    ref: docs/knowledge/2026-12-13-ksc小波-刺客匕首.md
+    date: '2026-12-13'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - Shadow Assault
+  - Eclipse
+  applies_to:
+  - qa
+- id: KN-0118
+  claim: 小波视频讲的单体机制:暗影突袭三连击的第三下(终结击)放出一个 Shade 去攻击;辅助 Crescendo I(中文客户端“渐入佳境 I”)让终结击连做两次,Shade 也就打两下;边打边叠 Shade,到上限后一起攻击;小波点了两个 Shade 上限天赋,打 BOSS 时“同时五个影子一起攻击”。画面里
+    Crescendo I 的提示框:消耗倍率 120%,智慧需求 +5,被辅助技能的终结击可以连续施展两次;没有 Crescendo II 那条“非终结击攻速 +25%”。约 42 级的技能面板:暗影突袭 10 级每秒伤害 1,150(3 个辅助),夜刃 9 级 1,227,虚空匕首 10 级 358,“幽影”9 级伤害
+    179。
+  why: 视频 [00:34–01:08] 口述,[00:51] 提示框,[01:04] 技能面板和 buff 栏的 5。和 KN-0107(两个大点各 +1,上限 5)、KN-0111(文档写终结击让场上的 Shade 跟着冲刺)一致。视频没说其他 Shade 跟着打的那一下是不是全额伤害,这一点仍没核实(KN-0115)。Crescendo
+    I 的数值 12-12 没读到(KN-0104),现在按提示框进了模型(KN-0128)。面板上的每秒伤害是游戏面板数,和模型的单位 H 不通用,只说明约 42 级的量级。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://www.bilibili.com/video/BV1NNyNznEXF/
+    date: '2026-12-13'
+  - type: data
+    ref: docs/knowledge/2026-12-13-ksc小波-刺客匕首.md
+    date: '2026-12-13'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - Crescendo I
+  - Shadow Assault
+  - Deceptive Coin
+  - Dissimulation
+  applies_to:
+  - qa
+- id: KN-0119
+  claim: 小波的武器组用法:只用一套物理武器,把它同时设成武器组 I 和 II(视频说“在武器组二上用右键点一下”);武器组 I 只放暗影突袭(小波唯一的单体技能),其他技能全放武器组 II;天赋按武器组分开点:组 I 点攻击速度、对致盲目标的伤害这类单体能力,组 II 点各种伏击效果,用来刷图。约 42 级时天赋面板上两套武器组各
+    12 点(各剩 2 点没点),文档第三章写各 10 点。
+  why: 视频 [04:55–05:33] 口述和天赋面板,文档截图 [04:41]。和我从文档天赋图对出来的节点一致(KN-0112:组 1 Distracted Target、Tenfold Attacks、Staggering Palm,组 2 From the Shadows、Eye for Trouble、Forcewave)。伤害模型
+    12-13 起就把两套武器组天赋当作规划的输入,技能归属也是这样分的(组 1 单体技能,组 2 夜刃和虚空匕首);分开点值多少见 KN-0127。“右键点一下”具体怎么操作视频没演示清楚,待核(游戏里试)。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://www.bilibili.com/video/BV1NNyNznEXF/
+    date: '2026-12-13'
+  - type: data
+    ref: docs/knowledge/2026-12-13-ksc小波-刺客匕首.md
+    date: '2026-12-13'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - Shadow Assault
+  - Blade of Night
+  applies_to:
+  - qa
+- id: KN-0120
+  claim: 小波视频讲的清图手法:Shroud(中文客户端“迷雾斗篷”)往怪堆正前方冲会“被识破”,伏击就没伤害了;要往敌人身后或侧面冲,再接攻击;击杀敌人后 Shroud 刷新;小波说这要从第一章就练。暗影突袭看着范围大、实际很小,后排的怪打不到,所以不拿它清图。
+  why: 视频 [02:05–02:53]。和开服当天论坛的反馈是一回事(KN-0085:Shroud 朝鼠标方向冲,常冲进怪堆打断潜行),这里多了解法:从背后或侧面进。和 KN-0047(击杀后 Shroud 重置)、KN-0111(文档写“从怪群边上潜行冲进去”)一致。天赋树上有“对 High Alert 敌人伤害提高”的点(小波组
+    2 的 Eye for Trouble);“被识破”是不是就是敌人进入 High Alert 没查到,待核。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://www.bilibili.com/video/BV1NNyNznEXF/
+    date: '2026-12-13'
+  - type: data
+    ref: docs/knowledge/2026-12-13-ksc小波-刺客匕首.md
+    date: '2026-12-13'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - Shroud
+  - Shadow Assault
+  applies_to:
+  - qa
+- id: KN-0121
+  claim: 刺客升华 First Blood 给的技能(中文客户端“猎血潜行”,即 Bloodstalker)在视频里的提示框(技能 11 级):消耗 44 魔力,冷却 9 秒,施放 0.6 秒,需求 41 级;进入潜行并创造 1 个 Shade;随机选附近一名敌人作猎物(锁定 8 秒),其余附近敌人受到“死亡之触”(范围
+    10 米)、侦测范围缩小;击杀猎物回复 15% 生命,并触发一把染血匕首在受影响的敌人之间连锁;潜行时移速 +10%;没有可用次数且不在潜行时,击败敌人会重置冷却;可以挂辅助。小波的清图连招:放它 → 马上打周围的怪 → 被标记的怪一死,连锁匕首清掉一片(小波说伤害“已经到 580”)→ 第一下没打死就手动补一个
+    Shroud → 怪多时放一次清一片,冷却又被重置。弱点:猎物是随机选的,选偏了就接不上。
+  why: 视频 [02:53–04:31],提示框 [02:59]。小波第一个升华点就是 First Blood,和 KN-0096 的建议、三位英文作者(KN-0089)一致。“猎血潜行 = Bloodstalker”是我对的:KN-0096 从 poe2db 记的“冷却 9 秒、击杀回复 15% 生命”和提示框一致。提示框还写“幽影生命上限为
+    586”,说明 Shade 有血量(KN-0122)。“580”是口述的数,没说是哪一级、打什么怪。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://www.bilibili.com/video/BV1NNyNznEXF/
+    date: '2026-12-13'
+  - type: data
+    ref: docs/knowledge/2026-12-13-ksc小波-刺客匕首.md
+    date: '2026-12-13'
+  - type: url
+    ref: https://poe2db.tw/us/Bloodstalker
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - Bloodstalker
+  - Shroud
+  applies_to:
+  - qa
+- id: KN-0122
+  claim: 视频里 Shade(中文客户端“幽影”)有三个来源:暗影突袭的终结击;Shroud(提示框:创造 1 个幽影,然后冲刺并进入潜行;武器组 II,消耗 48 魔力,攻击时间 0.56 秒,冷却 6.21 秒);Bloodstalker(进入潜行并创造 1 个幽影)。Shade 有血量:Bloodstalker
+    11 级的提示框写“幽影生命上限为 586”,天赋 Dissimulation 给 Shade 生命 +25%。中文客户端(国际服繁中加汉化补丁后的简体名)对照:幽影 = Shade,幽影上限 = Shade Limit,迷雾斗篷 = Shroud,欺诈钱币 = Deceptive Coin,欺诈伪装 = Dissimulation,渐入佳境
+    = Crescendo,锯齿锋刃 = Jagged Edge,猎血潜行 = Bloodstalker,第一滴血 = First Blood,暗影突袭 = Shadow Assault,暗夜之刃 = Blade of Night。
+  why: 视频 [00:38]、[01:05–01:09]、[02:40]、[02:59] 的口述和提示框。两个天赋的中文提示框(“+1 幽影上限;敌人击中你的伤害有 25% 的几率不幸”和“照亮范围提高 15%;+1 幽影上限;幽影生命上限提高 25%”)和树数据里 Deceptive Coin、Dissimulation
+    的词条逐条对得上,所以 幽影 = Shade 可以确定;迷雾斗篷 = Shroud、猎血潜行 = Bloodstalker 是按技能描述和数值对的。小波文档有一处写“幽影(Shroud)”,是文档自己混用;技能面板上那颗叫“幽影”、9 级、伤害 179 的是什么没弄清,存疑。Shade 有血量对 KN-0115 的没核实项有用:Shade
+    会被打死是真的,586 点血在约 42 级的 BOSS 面前够不够还得游戏里看。模型没算 Shroud 和 Bloodstalker 造的 Shade。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://www.bilibili.com/video/BV1NNyNznEXF/
+    date: '2026-12-13'
+  - type: data
+    ref: docs/knowledge/2026-12-13-ksc小波-刺客匕首.md
+    date: '2026-12-13'
+  - type: data
+    ref: research/data/shadow_passive_tree_1_0.json
+    n: 2386
+    date: '2026-12-13'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - Shroud
+  - Bloodstalker
+  - Dissimulation
+  - Deceptive Coin
+  - Shadow Assault
+  applies_to:
+  - qa
+- id: KN-0123
+  claim: 精魂技能 Jagged Edge(中文客户端“锯齿锋刃”)在视频里的提示框(宝石 10 级):保留 30 精魂;需求 36 级、37 敏捷、37 智慧;激活期间抽取穿刺时在近战武器上附着碎片,每块碎片给近战攻击附加 1–3 点物理伤害,碎片持续 8 秒,最多 11 块。小波口述“拔 11 个加 33 点物理点伤”,33
+    是上限,平均 22(我算的)。小波的文档写角色 10 级、4 级精魂宝石就能用,和提示框的需求 36 级不一样,多半是宝石等级不同,存疑。
+  why: 视频 [01:11–01:24],提示框 [01:13]。是加在近战攻击上的固定点伤:暗影突袭和毒蛇打击都吃,虚空匕首(投射物)不吃;匕首面板低的前期占比大,武器越好占比越小。伤害模型没算它(模型以一把匕首一次命中为单位,固定点伤要知道匕首面板才能折算);两条路都吃,不改两条路的对比。KN-0085 记过带
+    Jagged Edge 时潜行容易被打断的 bug 报告,小波开着它清图,视频里没提这个问题。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://www.bilibili.com/video/BV1NNyNznEXF/
+    date: '2026-12-13'
+  - type: data
+    ref: docs/knowledge/2026-12-13-ksc小波-刺客匕首.md
+    date: '2026-12-13'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - Jagged Edge
+  applies_to:
+  - qa
+- id: KN-0124
+  claim: 小波视频说 35 级以前武器很好做:靠“这赛季玩法”把词缀升一阶(例子:匕首上选两条加攻击的词缀一起升级,T8 变 T7),小波一把 18 级的匕首和一把 40 级的匕首伤害差不多;35 级左右做武器容易拿到好强度。用的是哪种通货或玩法视频没点名,文档目录里有一节“低等工匠石优先顺序”,存疑。
+  why: 视频 [01:24–01:46]、[05:53]。对装备门槛的含义:开荒段的两把匕首可以靠升阶多撑一段,不一定每个换武器等级都买新的(KN-0067 记的是把通货留给 16、28、33 级换武器)。1.0 赛季玩法怎么升词缀、要什么材料,知识库里还没有,待核:读到赛季玩法的说明后补条目,核实了再把这条的用途改成
+    gear_targets。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://www.bilibili.com/video/BV1NNyNznEXF/
+    date: '2026-12-13'
+  - type: data
+    ref: docs/knowledge/2026-12-13-ksc小波-刺客匕首.md
+    date: '2026-12-13'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  applies_to:
+  - qa
+- id: KN-0125
+  claim: 小波文档在视频画面里多出的分章节宝石细节(KN-0111 的补充):6 级后 毒蛇打击 + Brutality I + Concentrated Area,虚空匕首 + Brutality I + Retreat I,可选 Pestilent Volley,开局可以用 Shrapnel Trap 过渡;14
+    级 暗影突袭 + Crescendo I + Concentrated Area 顶掉毒蛇打击,夜刃继续刷图;第二章 Shroud 加 Second Wind I(打 BOSS 时卸下),暗影突袭和虚空匕首的 Brutality 换成 II;第二章结束时:武器组 1 暗影突袭 + Crescendo I + Concentrated
+    Area + Brutality II(有第三个孔再加,也可以用 Close Combat I);武器组 2 夜刃 + Lightning Attunement + Innervate(第三孔 Vampirism,存疑)、虚空匕首 + Brutality II + Retreat I(第三孔 Deliberation,存疑)、Shroud
+    + Conceal + Second Wind I(3 级辅助解锁后打单体换成 Cooldown Recovery I)、Whispers of the Damned(辅助待定);精魂 Jagged Edge。
+  why: 视频画面里的文档截图 [04:39–04:45]、[05:40–05:44],转写稿照抄。和我 12-13 直接读文档记的 KN-0111 一致,这里是分章节的细节;文档后来可能改过,以作者文档的当前版本为准。两处存疑是画面糊。小波的暗影突袭带 Concentrated Area,数值没读到,模型里没算(KN-0128)。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://www.bilibili.com/video/BV1NNyNznEXF/
+    date: '2026-12-13'
+  - type: data
+    ref: docs/knowledge/2026-12-13-ksc小波-刺客匕首.md
+    date: '2026-12-13'
+  - type: url
+    ref: https://www.bilibili.com/opus/1280254039317020672
+    date: '2026-12-13'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - Shadow Assault
+  - Crescendo I
+  - Concentrated Area
+  - Blade of Night
+  - Ethereal Knives
+  - Shroud
+  applies_to:
+  - qa
+- id: KN-0126
+  claim: 小波约 42 级(第三章)时的角色面板:生命约 843–855,能量护盾约 148–164,魔力 312–316,精魂 60(开着 Jagged Edge 时显示 0 / 60)。技能魔力消耗:Shroud 48,Bloodstalker 44(11 级)。
+  why: 视频画面里多处读到,转写稿汇总。只是一个角色某一刻的读数,用来估量级:一次 Shroud 约占魔力池的 15%。Jagged Edge 提示框写保留 30 精魂,另外 30 被什么占了没看到。暗影突袭、夜刃的魔力消耗视频里没读到;要算“蓝够不够用”还差这两个数和回蓝。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://www.bilibili.com/video/BV1NNyNznEXF/
+    date: '2026-12-13'
+  - type: data
+    ref: docs/knowledge/2026-12-13-ksc小波-刺客匕首.md
+    date: '2026-12-13'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - Shroud
+  - Bloodstalker
+  - Jagged Edge
+  applies_to:
+  - qa
+- id: KN-0127
+  claim: 小波第三章规划(41 点 + 武器组 10 / 10)里武器组天赋值多少(伤害模型):组 1 那 10 点给暗影突袭 +44%(实战 52.5 → 75.8),是这套规划里单体最值的一笔;组 2 那 10 点给从潜行出手的一下夜刃伏击 +34%。如果不分开、两套都点组 1 那 10 点:暗影突袭不变,夜刃伏击
+    +8%(目标没被致盲时 -4%),夜刃普通攻击 +40%,虚空匕首 +42%。也就是只按伤害算,组 2 专门点伏击并不比照抄组 1 强,分开点的好处在模型里看不出来。结论:武器组点一拿到先把组 1 点满;组 2 先照小波点,进游戏看清图手感再定,要改只动武器组点。
+  why: research/assassin_dmg_model.py 2026-12-13 版默认输出的“武器组分开点值多少”一段。模型只比“伤害提高”:组 2 那套里的击退、眩晕积蓄、闪避、潜行移速不算;“对 High Alert 敌人伤害提高 30%”(Eye for Trouble)的触发条件没查到,按 0 算,要是清图时常生效,组
+    2 会比表里高;致盲按 70% 时间算(假设);清图到底有几成伤害是伏击打的没法算。“两套点成同一批节点”在 1.0 里能不能这么点没核实,待核(游戏里看)。进图后 20 / 20 那一档小波没给点法,没比。小波选伏击的理由是“无限刷图时伏击很爽”(KN-0119),是体感。
+  confidence: 推算
+  evidence:
+  - type: script
+    ref: research/assassin_dmg_model.py
+    date: '2026-12-13'
+  - type: data
+    ref: research/data/shadow_passive_tree_1_0.json
+    n: 2386
+    date: '2026-12-13'
+  - type: url
+    ref: https://www.bilibili.com/video/BV1NNyNznEXF/
+    date: '2026-12-13'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - Shadow Assault
+  - Blade of Night
+  - Distracted Target
+  - From the Shadows
+  - Eye for Trouble
+  applies_to:
+  - qa
+- id: KN-0128
+  claim: 学完小波视频后重算,刺客两条路的结论不变(KN-0100、KN-0114):视频讲的 Shade 上限天赋、终结击连做两次、武器组分开点,模型 12-13 上午那版都已经算进去了(武器组天赋本来就是规划的输入)。新补一处:开荒段的暗影突袭改按视频里的 Crescendo I 算(原来用 Brutality
+    + Rapid Attacks 代替)。第二章末 29 点:Crescendo I + Brutality I 实战 34.8(原 28.0),毒蛇打击 7.7,差距从约 4 倍变成约 4.5 倍。第三章末 41 + 10 点:Crescendo I + Brutality II 实战 73.7(原 75.8),第三个辅助按
+    Rapid Attacks 算是 96.5;各自点满的毒是 93.3,仍是两条路接近。
+  why: research/assassin_dmg_model.py 2026-12-13 版默认输出的“按小波视频里的宝石算暗影突袭”一段;前面三个阶段的表没变,12-12 的两张表(--legacy)也没变。小波实际的第三个辅助是 Concentrated Area,数值没读到,所以给了“空着”和“按 Rapid
+    Attacks”两种算法,真实值在这附近,待核(poe2db 的 Concentrated Area 页)。没算的还是那些:Jagged Edge 的点伤(KN-0123)、Shroud 和 Bloodstalker 造的 Shade(KN-0122)、梦魇、暴击、减伤、清图。没核实的两件事也没变:其他 Shade
+    的重复冲刺是否全额、BOSS 战里 Shade 活多久(KN-0115);视频只说“五个影子一起攻击”,没有能核实这两点的数。
+  confidence: 推算
+  evidence:
+  - type: script
+    ref: research/assassin_dmg_model.py
+    date: '2026-12-13'
+  - type: data
+    ref: research/data/shadow_passive_tree_1_0.json
+    n: 2386
+    date: '2026-12-13'
+  - type: url
+    ref: https://www.bilibili.com/video/BV1NNyNznEXF/
+    date: '2026-12-13'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - Shadow Assault
+  - Crescendo I
+  - Viper Strike
+  - Viper's Bite
+  applies_to:
+  - qa

@@ -15,7 +15,8 @@ PROP_KEYS = ("armour", "evasion", "energy_shield", "block", "movement_speed", "a
 # 对不上的比例上限;超过即测试失败(test_book_facts),调整门槛须在数据说明卡写明理由
 # 2026-12-13 临时放宽繁中三项和 mods_no_zh:EE2 v0.16.5(1.0 当天版,截至 12-13 仍是最新)缺不少 1.0 新底子、
 # 新宝石、新传奇和新词条的繁中。EE2 补齐后改回 mods_no_zh 0.15、bases_no_zh 0.05、uniques_no_zh 0.10、gems_no_zh 0.10。
-MAX_MISSING = {"mods_no_trade": 0.10, "mods_no_zh": 0.20, "bases_no_zh": 0.13,
+# mods_no_trade 2026-12-13 由 0.10 收紧到 0.05:改用 PoB2 词条表后实际 0.0166(34/2044),收紧以免退回。
+MAX_MISSING = {"mods_no_trade": 0.05, "mods_no_zh": 0.20, "bases_no_zh": 0.13,
                "items_no_zh": 0.15, "uniques_no_zh": 0.14, "gems_no_zh": 0.14}
 _MARKUP = re.compile(r"\[([^\]|]+)\|([^\]]+)\]|\[([^\]]+)\]")
 
@@ -72,7 +73,16 @@ def _trade_types(trade_items: Dict, groups, unique: bool) -> Dict[str, Dict]:
     return out
 
 
-def _mod_record(m: Dict, tidx, zh_stats, weights) -> Dict:
+def zh_by_trade_id(zh_stats: Dict) -> Dict[str, Dict]:
+    """繁中表按交易编号索引:同一英文键下列着全局和本地两个编号,交易网站写法带“(Local)”时英文键对不上。"""
+    idx: Dict[str, Dict] = {}
+    for v in zh_stats.values():
+        for tid in ((v or {}).get("ids") or {}).get("explicit") or []:
+            idx.setdefault(tid, v)
+    return idx
+
+
+def _mod_record(m: Dict, tidx, zh_stats, weights, zh_ids: Optional[Dict] = None) -> Dict:
     trade, stats, ttext = [], [], None
     for s in m.get("stats") or []:
         ts = tidx.get(s["id"], [])
@@ -82,6 +92,8 @@ def _mod_record(m: Dict, tidx, zh_stats, weights) -> Dict:
                 trade.append(t["id"])
                 ttext = ttext or t["text"]
     zh = (zh_stats.get(ttext) or {}).get("zh") if ttext else None
+    if not zh and zh_ids:
+        zh = next((zh_ids[t]["zh"] for t in trade if (zh_ids.get(t) or {}).get("zh")), None)
     group = (m.get("groups") or [m.get("type")])[0]
     return {"name": m.get("name"), "affix": m.get("generation_type"), "group": group, "level": m.get("required_level"),
             "text": strip_markup(m.get("text")), "stats": stats, "trade": trade, "trade_text": ttext,
@@ -105,6 +117,7 @@ def _equipment(src, tidx, zh_item, weights):
             p = content.setdefault(sig, {"class": bi[keep[0]]["item_class"], "ids": [], **aff})
             p["ids"] += keep
     pools, bases, mods, counter = {}, {}, {}, {}
+    zh_ids = zh_by_trade_id(src["zh_stats"])
     ordered = sorted(content.values(), key=lambda p: (p["class"], min(bi[b]["name"] for b in p["ids"])))
     for p in ordered:
         counter[p["class"]] = counter.get(p["class"], 0) + 1
@@ -126,7 +139,7 @@ def _equipment(src, tidx, zh_item, weights):
         for a in ("prefix", "suffix"):
             for ids in p[a].values():
                 for mid in ids:
-                    mods.setdefault(mid, _mod_record(raw_mods[mid], tidx, src["zh_stats"], weights))
+                    mods.setdefault(mid, _mod_record(raw_mods[mid], tidx, src["zh_stats"], weights, zh_ids))
     return pools, bases, mods
 
 

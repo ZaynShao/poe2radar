@@ -251,7 +251,7 @@
 | T5 | Protector's | 19 | (14-20)% increased Armour and Energy Shield<br>+(14-24) to Stun Threshold | 1000 |
 | T6 | Defender's | 10 | (6-13)% increased Armour and Energy Shield<br>+(8-13) to Stun Threshold | 1000 |
 
-#### LocalBaseArmourAndEnergyShield:# to Armour(交易网站 explicit.stat_809229260, explicit.stat_3489782002;繁中 #護甲值)
+#### LocalBaseArmourAndEnergyShield:# to Armour (Local)(交易网站 explicit.stat_3484657501, explicit.stat_4052037485;繁中 #護甲值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -476,7 +476,7 @@
 | T8 | Cobalt | 6 | +(15-24) to maximum Mana | 1000 |
 | T9 | Beryl | 1 | +(10-14) to maximum Mana | 1000 |
 
-#### LocalEnergyShield:# to maximum Energy Shield(交易网站 explicit.stat_3489782002;繁中 #最大能量護盾)
+#### LocalEnergyShield:# to maximum Energy Shield (Local)(交易网站 explicit.stat_4052037485;繁中 #最大能量護盾)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -727,7 +727,7 @@
 | T5 | Commander's | 19 | (14-20)% increased Armour and Evasion<br>+(14-24) to Stun Threshold | 1000 |
 | T6 | Captain's | 10 | (6-13)% increased Armour and Evasion<br>+(8-13) to Stun Threshold | 1000 |
 
-#### LocalBaseArmourAndEvasionRating:# to Armour(交易网站 explicit.stat_809229260, explicit.stat_2144192055;繁中 #護甲值)
+#### LocalBaseArmourAndEvasionRating:# to Armour (Local)(交易网站 explicit.stat_3484657501, explicit.stat_53045048;繁中 #護甲值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -956,7 +956,7 @@
 | T8 | Cobalt | 6 | +(15-24) to maximum Mana | 1000 |
 | T9 | Beryl | 1 | +(10-14) to maximum Mana | 1000 |
 
-#### LocalBaseEvasionRatingAndEnergyShield:# to Evasion Rating(交易网站 explicit.stat_2144192055, explicit.stat_3489782002;繁中 #閃避值)
+#### LocalBaseEvasionRatingAndEnergyShield:# to Evasion Rating (Local)(交易网站 explicit.stat_53045048, explicit.stat_4052037485;繁中 #閃避值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1204,7 +1204,7 @@
 | T8 | Cobalt | 6 | +(15-24) to maximum Mana | 1000 |
 | T9 | Beryl | 1 | +(10-14) to maximum Mana | 1000 |
 
-#### LocalEvasionAndStunThreshold:#% increased Evasion Rating(交易网站 explicit.stat_2106365538, explicit.stat_915769802;繁中 增加#%閃避值)
+#### LocalEvasionAndStunThreshold:#% increased Evasion Rating (Local)(交易网站 explicit.stat_124859000, explicit.stat_915769802;繁中 增加#%閃避值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1215,7 +1215,7 @@
 | T5 | Moth's | 19 | (14-20)% increased Evasion Rating<br>+(14-24) to Stun Threshold | 1000 |
 | T6 | Mosquito's | 10 | (6-13)% increased Evasion Rating<br>+(8-13) to Stun Threshold | 1000 |
 
-#### LocalEvasionRating:# to Evasion Rating(交易网站 explicit.stat_2144192055;繁中 #閃避值)
+#### LocalEvasionRating:# to Evasion Rating (Local)(交易网站 explicit.stat_53045048;繁中 #閃避值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1227,7 +1227,7 @@
 | T6 | Dancer's | 8 | +(19-46) to Evasion Rating | 1000 |
 | T7 | Agile | 1 | +(11-18) to Evasion Rating | 1000 |
 
-#### LocalEvasionRatingIncreasePercent:#% increased Evasion Rating(交易网站 explicit.stat_2106365538;繁中 增加#%閃避值)
+#### LocalEvasionRatingIncreasePercent:#% increased Evasion Rating (Local)(交易网站 explicit.stat_124859000;繁中 增加#%閃避值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1436,7 +1436,7 @@
 | T8 | Cobalt | 6 | +(15-24) to maximum Mana | 1000 |
 | T9 | Beryl | 1 | +(10-14) to maximum Mana | 1000 |
 
-#### LocalArmourAndStunThreshold:#% increased Armour(交易网站 explicit.stat_2866361420, explicit.stat_915769802;繁中 增加#%護甲值)
+#### LocalArmourAndStunThreshold:#% increased Armour (Local)(交易网站 explicit.stat_1062208444, explicit.stat_915769802;繁中 增加#%護甲值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1447,7 +1447,7 @@
 | T5 | Crab's | 19 | (14-20)% increased Armour<br>+(14-24) to Stun Threshold | 1000 |
 | T6 | Beetle's | 10 | (6-13)% increased Armour<br>+(8-13) to Stun Threshold | 1000 |
 
-#### LocalPhysicalDamageReductionRating:# to Armour(交易网站 explicit.stat_809229260;繁中 #護甲值)
+#### LocalPhysicalDamageReductionRating:# to Armour (Local)(交易网站 explicit.stat_3484657501;繁中 #護甲值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1459,7 +1459,7 @@
 | T6 | Studded | 8 | +(28-56) to Armour | 1000 |
 | T7 | Lacquered | 1 | +(16-27) to Armour | 1000 |
 
-#### LocalPhysicalDamageReductionRatingPercent:#% increased Armour(交易网站 explicit.stat_2866361420;繁中 增加#%護甲值)
+#### LocalPhysicalDamageReductionRatingPercent:#% increased Armour (Local)(交易网站 explicit.stat_1062208444;繁中 增加#%護甲值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1681,7 +1681,7 @@
 | T7 | Ethereal | 16 | (27-42)% increased Armour, Evasion and Energy Shield | 1000 |
 | T8 | Shadowy | 2 | (15-26)% increased Armour, Evasion and Energy Shield | 1000 |
 
-#### LocalBaseArmourAndEnergyShield:# to Armour(交易网站 explicit.stat_809229260, explicit.stat_3489782002;繁中 #護甲值)
+#### LocalBaseArmourAndEnergyShield:# to Armour (Local)(交易网站 explicit.stat_3484657501, explicit.stat_4052037485;繁中 #護甲值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1690,7 +1690,7 @@
 | T3 | Anointed | 16 | +(17-46) to Armour<br>+(9-15) to maximum Energy Shield | 1000 |
 | T4 | Blessed | 1 | +(9-16) to Armour<br>+(5-8) to maximum Energy Shield | 1000 |
 
-#### LocalBaseArmourAndEvasionRating:# to Armour(交易网站 explicit.stat_809229260, explicit.stat_2144192055;繁中 #護甲值)
+#### LocalBaseArmourAndEvasionRating:# to Armour (Local)(交易网站 explicit.stat_3484657501, explicit.stat_53045048;繁中 #護甲值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1699,7 +1699,7 @@
 | T3 | Pliant | 16 | +(17-46) to Armour<br>+(11-41) to Evasion Rating | 1000 |
 | T4 | Supple | 1 | +(9-16) to Armour<br>+(6-10) to Evasion Rating | 1000 |
 
-#### LocalBaseEvasionRatingAndEnergyShield:# to Evasion Rating(交易网站 explicit.stat_2144192055, explicit.stat_3489782002;繁中 #閃避值)
+#### LocalBaseEvasionRatingAndEnergyShield:# to Evasion Rating (Local)(交易网站 explicit.stat_53045048, explicit.stat_4052037485;繁中 #閃避值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1708,7 +1708,7 @@
 | T3 | Nymph's | 16 | +(11-41) to Evasion Rating<br>+(9-15) to maximum Energy Shield | 1000 |
 | T4 | Will-o-wisp's | 1 | +(6-10) to Evasion Rating<br>+(5-8) to maximum Energy Shield | 1000 |
 
-#### LocalEnergyShield:# to maximum Energy Shield(交易网站 explicit.stat_3489782002;繁中 #最大能量護盾)
+#### LocalEnergyShield:# to maximum Energy Shield (Local)(交易网站 explicit.stat_4052037485;繁中 #最大能量護盾)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1720,7 +1720,7 @@
 | T6 | Glimmering | 8 | +(18-24) to maximum Energy Shield | 1000 |
 | T7 | Shining | 1 | +(10-17) to maximum Energy Shield | 1000 |
 
-#### LocalEvasionRating:# to Evasion Rating(交易网站 explicit.stat_2144192055;繁中 #閃避值)
+#### LocalEvasionRating:# to Evasion Rating (Local)(交易网站 explicit.stat_53045048;繁中 #閃避值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1732,7 +1732,7 @@
 | T6 | Dancer's | 8 | +(19-46) to Evasion Rating | 1000 |
 | T7 | Agile | 1 | +(11-18) to Evasion Rating | 1000 |
 
-#### LocalPhysicalDamageReductionRating:# to Armour(交易网站 explicit.stat_809229260;繁中 #護甲值)
+#### LocalPhysicalDamageReductionRating:# to Armour (Local)(交易网站 explicit.stat_3484657501;繁中 #護甲值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

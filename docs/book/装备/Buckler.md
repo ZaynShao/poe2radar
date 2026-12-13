@@ -76,7 +76,7 @@
 | T10 | Healthy | 6 | +(20-29) to maximum Life | 1000 |
 | T11 | Hale | 1 | +(10-19) to maximum Life | 1000 |
 
-#### LocalEvasionAndStunThreshold:#% increased Evasion Rating(交易网站 explicit.stat_2106365538, explicit.stat_915769802;繁中 增加#%閃避值)
+#### LocalEvasionAndStunThreshold:#% increased Evasion Rating (Local)(交易网站 explicit.stat_124859000, explicit.stat_915769802;繁中 增加#%閃避值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -87,7 +87,7 @@
 | T5 | Moth's | 19 | (14-20)% increased Evasion Rating<br>+(14-24) to Stun Threshold | 1000 |
 | T6 | Mosquito's | 10 | (6-13)% increased Evasion Rating<br>+(8-13) to Stun Threshold | 1000 |
 
-#### LocalEvasionRating:# to Evasion Rating(交易网站 explicit.stat_2144192055;繁中 #閃避值)
+#### LocalEvasionRating:# to Evasion Rating (Local)(交易网站 explicit.stat_53045048;繁中 #閃避值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -102,7 +102,7 @@
 | T9 | Dancer's | 8 | +(19-46) to Evasion Rating | 1000 |
 | T10 | Agile | 1 | +(11-18) to Evasion Rating | 1000 |
 
-#### LocalEvasionRatingIncreasePercent:#% increased Evasion Rating(交易网站 explicit.stat_2106365538;繁中 增加#%閃避值)
+#### LocalEvasionRatingIncreasePercent:#% increased Evasion Rating (Local)(交易网站 explicit.stat_124859000;繁中 增加#%閃避值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -115,7 +115,7 @@
 | T7 | Ghost's | 16 | (27-42)% increased Evasion Rating | 1000 |
 | T8 | Shade's | 2 | (15-26)% increased Evasion Rating | 1000 |
 
-#### LocalIncreasedBlockPercentage:#% increased Block chance(交易网站 explicit.stat_4147897060;繁中 增加#%格擋率)
+#### LocalIncreasedBlockPercentage:#% increased Block chance (Local)(交易网站 explicit.stat_2481353198;繁中 增加#%格擋率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

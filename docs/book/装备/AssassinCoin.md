@@ -161,7 +161,7 @@
 | T1 | — | 0 | +(10-20) to Dexterity | 未知 |
 | T2 | — | 0 | +(15-25) to Dexterity | 未知 |
 
-#### ElectrocuteDamageIncrease:(15-25)% increased Electrocute Buildup(交易网站 无;繁中 无)
+#### ElectrocuteDamageIncrease:#% increased Electrocute Buildup(交易网站 explicit.stat_997712883;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -273,7 +273,7 @@
 | T1 | — | 0 | (15-25)% increased Glory generation | 未知 |
 | T2 | — | 0 | (20-35)% increased Glory generation | 未知 |
 
-#### ImpaleEffect:(12-18)% increased Impale Magnitude(交易网站 无;繁中 无)
+#### ImpaleEffect:#% increased Impale Magnitude(交易网站 explicit.stat_859094198;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -434,7 +434,7 @@
 | T1 | — | 0 | (15-25)% increased Pin Buildup | 未知 |
 | T2 | — | 0 | (20-35)% increased Pin Buildup | 未知 |
 
-#### PinDuration:(5-10)% increased Pin Duration(交易网站 无;繁中 无)
+#### PinDuration:#% increased Pin Duration(交易网站 explicit.stat_3985867204;繁中 增加#%釘身持續時間)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -513,13 +513,13 @@
 
 ### 后缀
 
-#### AdditionalChainChance:Projectiles have (30-50)% additional chance to Chain(交易网站 无;繁中 无)
+#### AdditionalChainChance:Projectiles have #% additional chance to Chain(交易网站 explicit.stat_3919642001;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Weapon Mastery: Bombardment | 1 | Projectiles have (30-50)% additional chance to Chain | 未知 |
 
-#### AdditionalFrenzyChargeChance:(20-30)% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge(交易网站 无;繁中 无)
+#### AdditionalFrenzyChargeChance:#% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge(交易网站 explicit.stat_2916861134;繁中 當你獲得一顆狂怒球時，有#%機率獲得一顆額外的狂怒球)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -537,7 +537,7 @@
 |---|---|---|---|---|
 | T1 | - Shademaster | 0 | +1 to Shade Limit | 未知 |
 
-#### AdditionalTotemAndCostEfficiency:# to maximum number of Summoned Totems(交易网站 explicit.stat_429867172;繁中 #召喚圖騰最大數量)
+#### AdditionalTotemAndCostEfficiency:# to maximum number of Summoned Totems(交易网站 explicit.stat_429867172, explicit.stat_1397301201;繁中 #召喚圖騰最大數量)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -549,7 +549,7 @@
 |---|---|---|---|---|
 | T1 | - Unnamed Heartwood | 0 | +1 to maximum number of Summoned Totems | 未知 |
 
-#### AftershockAreaOfEffect:Slam Skills you use yourself have (15-25)% increased Aftershock Area of Effect(交易网站 无;繁中 无)
+#### AftershockAreaOfEffect:Slam Skills you use yourself have #% increased Aftershock Area of Effect(交易网站 explicit.stat_4236459278;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -579,13 +579,13 @@
 |---|---|---|---|---|
 | T1 | - Coal Stoker | 0 | +(10-12)% to all Elemental Resistances | 未知 |
 
-#### AllResistancesPerSocketedRune:+(1-2)% to all Elemental Resistances per Rune in your Equipment(交易网站 无;繁中 无)
+#### AllResistancesPerSocketedRune:#% to all Elemental Resistances per Rune in your Equipment(交易网站 explicit.stat_2136270435;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Runic Meridians | 0 | +(1-2)% to all Elemental Resistances per Rune in your Equipment | 未知 |
 
-#### AncestralBoostDamage:Ancestrally Boosted Attacks deal (40-60)% increased Damage(交易网站 无;繁中 无)
+#### AncestralBoostDamage:Ancestrally Boosted Attacks deal #% increased Damage(交易网站 explicit.stat_3248534916;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -615,7 +615,7 @@
 |---|---|---|---|---|
 | T1 | - Apex of the Moment | 0 | Enemies in your Presence are Slowed by 10% | 未知 |
 
-#### AssassinCoinBullseye:Apply (2-3) Critical Weakness to Enemies when Consuming a Mark on them(交易网站 无;繁中 无)
+#### AssassinCoinBullseye:Apply # Critical Weakness to Enemies when Consuming a Mark on them(交易网站 explicit.stat_2280697754;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -627,13 +627,13 @@
 |---|---|---|---|---|
 | T1 | - The Catha's Balance | 0 | Companions gain added Attack damage equal to (20-25)% of your main hand Weapon's damage | 未知 |
 
-#### AssassinCoinCrimsonPower:Gain additional maximum Life equal to (15-30)% of the Item Energy Shield on Equipped Body Armour(交易网站 无;繁中 无)
+#### AssassinCoinCrimsonPower:Gain additional maximum Life equal to #% of the Item Energy Shield on Equipped Body Armour(交易网站 explicit.stat_1428343098;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Crimson Power | 0 | Gain additional maximum Life equal to (15-30)% of the Item Energy Shield on Equipped Body Armour | 未知 |
 
-#### AssassinCoinFarShot:Projectiles deal (7-10)% more Hit damage to targets in the first 3.5 metres of their movement, scaling down with distance travelled to reach 0% after 7 metres(交易网站 无;繁中 无)
+#### AssassinCoinFarShot:Projectiles deal #% more Hit damage to targets in the first 3.5 metres of their movement, scaling down with distance travelled to reach 0% after 7 metres(交易网站 explicit.stat_1799386149;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -651,7 +651,7 @@
 |---|---|---|---|---|
 | T1 | - Force of Will | 0 | — | 未知 |
 
-#### AssassinCoinGraspingWounds:(6-10)% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead(交易网站 无;繁中 无)
+#### AssassinCoinGraspingWounds:#% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead(交易网站 explicit.stat_2694936384;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -669,13 +669,13 @@
 |---|---|---|---|---|
 | T1 | - Now and Again | 0 | Cascadable Spells have (12-15)% chance to Echo | 未知 |
 
-#### AssassinCoinNowandAgainRepeat:Cascadable Spells have #% chance to Echo(交易网站 explicit.stat_4015291326;繁中 无)
+#### AssassinCoinNowandAgainRepeat:Cascadable Spells have #% chance to Echo(交易网站 explicit.stat_4015291326, explicit.stat_3813829651;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Now and Again | 76 | Cascadable Spells have (8-10)% chance to Echo<br>Repeatable Spells have (8-10)% chance to Repeat an additional time | 未知 |
 
-#### AssassinCoinOverwhelmingToxicity:Targets can be affected by # of your Poisons at the same time(交易网站 explicit.stat_1755296234;繁中 目標可同時受到你的#個中毒影響)
+#### AssassinCoinOverwhelmingToxicity:Targets can be affected by # of your Poisons at the same time(交易网站 explicit.stat_1755296234, explicit.stat_785351631;繁中 目標可同時受到你的#個中毒影響)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -700,8 +700,7 @@ to (8-11)% of the Accuracy Rating on the Weapon(交易网站 无;繁中 无)
 |---|---|---|---|---|
 | T1 | - Pyromantic Pact | 0 | — | 未知 |
 
-#### AssassinCoinReactiveGrowth:Adapt to the highest Elemental Damage Type of each Hit you take
-(5-4)% less Damage taken of each Elemental Damage Type per matching Adaptation(交易网站 无;繁中 无)
+#### AssassinCoinReactiveGrowth:Adapt to the highest Elemental Damage Type of each Hit you take(交易网站 explicit.stat_356428267, explicit.stat_130984807;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -719,13 +718,13 @@ to (8-11)% of the Accuracy Rating on the Weapon(交易网站 无;繁中 无)
 |---|---|---|---|---|
 | T1 | - Refracted Infusion | 0 | (30-50)% chance when collecting an Elemental Infusion to gain another different Elemental Infusion | 未知 |
 
-#### AssassinCoinRupturetheSoul:Cursed Enemies killed by you, or by Allies in your Presence, have a 6% chance to explode, dealing a quarter of their maximum Life as Chaos damage(交易网站 无;繁中 无)
+#### AssassinCoinRupturetheSoul:Cursed Enemies you kill have a #% chance to explode, dealing a quarter of their maximum Life as Chaos damage(交易网站 explicit.stat_939568070;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Rupture the Soul | 0 | Cursed Enemies killed by you, or by Allies in your Presence, have a 6% chance to explode, dealing a quarter of their maximum Life as Chaos damage | 未知 |
 
-#### AssassinCoinSacredFlow:+(12-18) to Spirit for each of your empty Charm slots(交易网站 无;繁中 无)
+#### AssassinCoinSacredFlow:# to Spirit for each of your empty Charm slots(交易网站 explicit.stat_187400278;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -744,26 +743,25 @@ determining your Physical Damage Reduction from Armour(交易网站 无;繁中 �
 |---|---|---|---|---|
 | T1 | - Sanguine Tides | 0 | 50% increased amount of Life Leeched<br>Leech Life 30% slower | 未知 |
 
-#### AssassinCoinSoullessFormManaRecoveryBasedOnLife:Regenerate Mana equal to 0.3% of maximum Life per second(交易网站 无;繁中 无)
+#### AssassinCoinSoullessFormManaRecoveryBasedOnLife:Regenerate Mana equal to #% of maximum Life per second(交易网站 explicit.stat_469662523;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Soulless Form | 0 | Regenerate Mana equal to 0.3% of maximum Life per second | 未知 |
 
-#### AssassinCoinSunderTheFlesh:+(1.5-3)% to Spell Critical Hit Chance
-Maximum base Critical Hit Chance for Spells is 15%(交易网站 无;繁中 无)
+#### AssassinCoinSunderTheFlesh:#% to Spell Critical Hit Chance(交易网站 explicit.stat_791835907, explicit.stat_1853099731;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Sunder the Flesh | 0 | +(1.5-3)% to Spell Critical Hit Chance<br>Maximum base Critical Hit Chance for Spells is 15% | 未知 |
 
-#### AssassinCoinSustainablePractices:(15-20)% of Evasion Rating also grants Elemental Damage reduction(交易网站 无;繁中 无)
+#### AssassinCoinSustainablePractices:#% of Evasion Rating also grants Elemental Damage reduction(交易网站 explicit.stat_2733471571;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Sustainable Practices | 0 | (15-20)% of Evasion Rating also grants Elemental Damage reduction | 未知 |
 
-#### AssassinCoinTheFourthTeachingBaseRechargeTime:-0.3 seconds to base Energy Shield Recharge delay(交易网站 无;繁中 无)
+#### AssassinCoinTheFourthTeachingBaseRechargeTime:-# second to base Energy Shield Recharge delay(交易网站 explicit.stat_4231559485;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -775,7 +773,7 @@ Maximum base Critical Hit Chance for Spells is 15%(交易网站 无;繁中 无)
 |---|---|---|---|---|
 | T1 | - The Fourth Teaching | 0 | (14-20)% more Energy Shield Recharge Rate while on Low Energy Shield | 未知 |
 
-#### AssassinCoinThrillingChase:Benefits from consuming Frenzy Charges for your Skills have (15-20)% chance to be doubled(交易网站 无;繁中 无)
+#### AssassinCoinThrillingChase:Benefits from consuming Frenzy Charges for your Skills have #% chance to be doubled(交易网站 explicit.stat_4193188499;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -787,13 +785,13 @@ Maximum base Critical Hit Chance for Spells is 15%(交易网站 无;繁中 无)
 |---|---|---|---|---|
 | T1 | - Vitality Siphon | 0 | (5-7.5)% of Spell Damage Leeched as Life | 未知 |
 
-#### AssassinCoinWhispersoftheFlesh:Targets Cursed by you have (100-50)% reduced Life Regeneration Rate(交易网站 无;繁中 无)
+#### AssassinCoinWhispersoftheFlesh:Targets Cursed by you have #% increased Life Regeneration Rate(交易网站 explicit.stat_3679978192;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Whispers of the Flesh | 0 | Targets Cursed by you have (100-50)% reduced Life Regeneration Rate | 未知 |
 
-#### AssassinDeadeyePointBlank:Projectiles deal 0% more Hit damage to targets in the first 3.5 metres of their movement, scaling up with distance travelled to reach (7-10)% after 7 metres(交易网站 无;繁中 无)
+#### AssassinDeadeyePointBlank:Projectiles deal 0% more Hit damage to targets in the first 3.5 metres of their movement, scaling up with distance travelled to reach #% after 7 metres(交易网站 explicit.stat_4097623660;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -805,79 +803,79 @@ Maximum base Critical Hit Chance for Spells is 15%(交易网站 无;繁中 无)
 |---|---|---|---|---|
 | T1 | - Weapon Mastery: Determination | 1 | Your Strikes are Vampirically Boosted once every 6 seconds | 未知 |
 
-#### AssassinIntegratedEfficiencyDamage:Skills deal (10-12)% increased Damage per Connected Red Support Gem(交易网站 无;繁中 无)
+#### AssassinIntegratedEfficiencyDamage:Skills deal #% increased Damage per Connected Red Support Gem(交易网站 explicit.stat_3947148752;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Integrated Efficiency | 0 | Skills deal (10-12)% increased Damage per Connected Red Support Gem | 未知 |
 
-#### AssassinIntegratedEfficiencyMovementSpeed:Skills have (6-8)% increased Critical Hit Chance per Connected Blue Support Gem(交易网站 无;繁中 无)
+#### AssassinIntegratedEfficiencyMovementSpeed:Skills have #% increased Critical Hit Chance per Connected Blue Support Gem(交易网站 explicit.stat_610095670;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Integrated Efficiency | 0 | Skills have (6-8)% increased Critical Hit Chance per Connected Blue Support Gem | 未知 |
 
-#### AssassinIntegratedEfficiencySkillSpeed:Skills have (3-4)% increased Skill Speed per Connected Green Support Gem(交易网站 无;繁中 无)
+#### AssassinIntegratedEfficiencySkillSpeed:Skills have #% increased Skill Speed per Connected Green Support Gem(交易网站 explicit.stat_1943936136;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Integrated Efficiency | 0 | Skills have (3-4)% increased Skill Speed per Connected Green Support Gem | 未知 |
 
-#### AssassinRingEffect:(10-12)% increased bonuses gained from Equipped Rings and Amulets(交易网站 无;繁中 无)
+#### AssassinRingEffect:#% increased bonuses gained from Equipped Rings and Amulets(交易网站 explicit.stat_3129377932;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Mystic Attunement | 0 | (10-12)% increased bonuses gained from Equipped Rings and Amulets | 未知 |
 
-#### AssassinTacticianPolishThatGear:Gain (50-60)% of Evasion Rating as extra Ailment Threshold(交易网站 无;繁中 无)
+#### AssassinTacticianPolishThatGear:Gain #% of Evasion Rating as extra Ailment Threshold(交易网站 explicit.stat_3846708615;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Polish That Gear | 0 | Gain (50-60)% of Evasion Rating as extra Ailment Threshold | 未知 |
 
-#### AssassinTacticianRightWhereWeWantThem:Pinned enemies cannot perform actions(交易网站 无;繁中 无)
+#### AssassinTacticianRightWhereWeWantThem:Pinned enemies cannot perform actions(交易网站 explicit.stat_451088309;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Right Where We Want Them | 0 | Pinned enemies cannot perform actions | 未知 |
 
-#### AssassinTacticianSupressingFire:(15-18)% more Immobilisation buildup(交易网站 无;繁中 无)
+#### AssassinTacticianSupressingFire:Cannot cause Immobilisation buildup(交易网站 explicit.stat_266106022;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Suppressing Fire | 0 | (15-18)% more Immobilisation buildup | 未知 |
 
-#### AssassinThaumaturgicalInfusionCold:+1% to Maximum Lightning Resistance per 3 Green Support Gems Socketed(交易网站 无;繁中 无)
+#### AssassinThaumaturgicalInfusionCold:+1% to Maximum Lightning Resistance per Green Support Gem Socketed(交易网站 explicit.stat_4155166839;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Thaumaturgical Infusion | 76 | +1% to Maximum Lightning Resistance per 3 Green Support Gems Socketed | 未知 |
 
-#### AssassinThaumaturgicalInfusionFire:+1% to Maximum Fire Resistance per 3 Red Support Gems Socketed(交易网站 无;繁中 无)
+#### AssassinThaumaturgicalInfusionFire:+1% to Maximum Fire Resistance per Red Support Gem Socketed(交易网站 explicit.stat_3810671395;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Thaumaturgical Infusion | 76 | +1% to Maximum Fire Resistance per 3 Red Support Gems Socketed | 未知 |
 
-#### AssassinThaumaturgicalInfusionLightning:+1% to Maximum Cold Resistance per 3 Blue Support Gems Socketed(交易网站 无;繁中 无)
+#### AssassinThaumaturgicalInfusionLightning:+1% to Maximum Cold Resistance per Blue Support Gem Socketed(交易网站 explicit.stat_3481131474;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Thaumaturgical Infusion | 76 | +1% to Maximum Cold Resistance per 3 Blue Support Gems Socketed | 未知 |
 
-#### AssassinTitanBodyArmourFinal:(16-24)% more Armour from Equipped Body Armour(交易网站 无;繁中 无)
+#### AssassinTitanBodyArmourFinal:#% more Armour from Equipped Body Armour(交易网站 explicit.stat_964903593;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Stone Skin | 0 | (16-24)% more Armour from Equipped Body Armour | 未知 |
 
-#### AssassinTitanCrushingImpacts:(7-10)% more Damage against Heavy Stunned Enemies(交易网站 无;繁中 无)
+#### AssassinTitanCrushingImpacts:#% more Damage against Heavy Stunned Enemies(交易网站 explicit.stat_1264234372;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Crushing Impacts | 0 | (7-10)% more Damage against Heavy Stunned Enemies | 未知 |
 
-#### AssassinTitanSmallPassiveEffect:(10-14)% increased effect of Small Passive Skills(交易网站 无;繁中 无)
+#### AssassinTitanSmallPassiveEffect:#% increased effect of Small Passive Skills(交易网站 explicit.stat_1292410993;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -889,7 +887,7 @@ Maximum base Critical Hit Chance for Spells is 15%(交易网站 无;繁中 无)
 |---|---|---|---|---|
 | T1 | - Weapon Mastery: Bombardment | 76 | Repeatable Attacks have (10-15)% chance to Repeat an additional time | 未知 |
 
-#### BannersGainGlory:Banners gain 4 Glory per second(交易网站 无;繁中 无)
+#### BannersGainGlory:Banners gain # Glory per second(交易网站 explicit.stat_4149302743;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -919,7 +917,7 @@ Maximum base Critical Hit Chance for Spells is 15%(交易网站 无;繁中 无)
 |---|---|---|---|---|
 | T1 | - Smith's Masterwork | 0 | (60-80)% increased Armour from Equipped Body Armour | 未知 |
 
-#### CanGainComboFromAnyAttackHit:Gain Combo from all Attack Hits(交易网站 无;繁中 无)
+#### CanGainComboFromAnyAttackHit:Gain Combo from all Attack Hits(交易网站 explicit.stat_2274473678;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -949,13 +947,13 @@ Maximum base Critical Hit Chance for Spells is 15%(交易网站 无;繁中 无)
 |---|---|---|---|---|
 | T1 | - Heavy Snows | 0 | (30-40)% increased Magnitude of Chill you inflict | 未知 |
 
-#### ChilledGroundOnFreeze:On Freezing Enemies create Chilled Ground(交易网站 无;繁中 无)
+#### ChilledGroundOnFreeze:On Freezing Enemies create Chilled Ground(交易网站 explicit.stat_2606784727;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - I am the Blizzard | 0 | On Freezing Enemies create Chilled Ground | 未知 |
 
-#### ColdDamageTakenAsFire:(18-30)% of Cold Damage from Hits taken as Fire Damage(交易网站 无;繁中 无)
+#### ColdDamageTakenAsFire:#% of Cold Damage from Hits taken as Fire Damage(交易网站 explicit.stat_1189760108;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -979,19 +977,19 @@ Maximum base Critical Hit Chance for Spells is 15%(交易网站 无;繁中 无)
 |---|---|---|---|---|
 | T1 | - Keeper of the Flame | 0 | Companions deal (40-60)% increased Damage | 未知 |
 
-#### CompanionDamagePerIdol:Companions deal (6-8)% increased damage per Idol in your Equipment(交易网站 无;繁中 无)
+#### CompanionDamagePerIdol:Companions deal #% increased damage per Idol in your Equipment(交易网站 explicit.stat_2472650718;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Idolatry | 0 | Companions deal (6-8)% increased damage per Idol in your Equipment | 未知 |
 
-#### CompanionReviveSpeedIfOnlyCompanions:Minions Revive (25-35)% faster if all your Minions are Companions(交易网站 无;繁中 无)
+#### CompanionReviveSpeedIfOnlyCompanions:Minions Revive #% faster if all your Minions are Companions(交易网站 explicit.stat_3634268666;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Dreamer's Path | 0 | Minions Revive (25-35)% faster if all your Minions are Companions | 未知 |
 
-#### CorruptedBloodFromAmbushGlobal:Ambushing Hits inflict Corrupted Blood equal to (15-25)% of Damage(交易网站 无;繁中 无)
+#### CorruptedBloodFromAmbushGlobal:Ambushing Hits are Corrupting(交易网站 explicit.stat_2530234429;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1009,7 +1007,7 @@ Maximum base Critical Hit Chance for Spells is 15%(交易网站 无;繁中 无)
 |---|---|---|---|---|
 | T1 | - The Lesser Harm | 0 | — | 未知 |
 
-#### CriticalStrikesAllElementalPenetration:Critical Hits ignore non-negative Enemy Monster Elemental Resistances(交易网站 无;繁中 无)
+#### CriticalStrikesAllElementalPenetration:Critical Hits ignore non-negative Enemy Monster Elemental Resistances(交易网站 explicit.stat_2550130596;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1027,7 +1025,7 @@ Maximum base Critical Hit Chance for Spells is 15%(交易网站 无;繁中 无)
 |---|---|---|---|---|
 | T1 | - Enter the Dark | 0 | Inflict 1 Critical Weakness on Enemies within 3 metres of Shades you create | 未知 |
 
-#### CurseDuration:Curse Skills have 100% increased Skill Effect Duration(交易网站 无;繁中 无)
+#### CurseDuration:Curse Skills have #% increased Skill Effect Duration(交易网站 explicit.stat_1435748744;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1039,7 +1037,7 @@ Maximum base Critical Hit Chance for Spells is 15%(交易网站 无;繁中 无)
 |---|---|---|---|---|
 | T1 | - Turning of the Seasons | 0 | Gain (10-15)% of Physical Damage as Extra Damage of a random Element | 未知 |
 
-#### DamageAsExtraRandomElementAndExposureEffect:Gain #% of Physical Damage as Extra Damage of a random Element(交易网站 explicit.stat_915546383, explicit.stat_2074866941;繁中 无)
+#### DamageAsExtraRandomElementAndExposureEffect:Gain #% of Physical Damage as Extra Damage of a random Element(交易网站 explicit.stat_915546383, explicit.stat_2074866941;繁中 增加#%曝曬效果)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1075,7 +1073,7 @@ Maximum base Critical Hit Chance for Spells is 15%(交易网站 无;繁中 无)
 |---|---|---|---|---|
 | T1 | - Harmony Within | 0 | (15-30)% of Damage is taken from Mana before Life | 未知 |
 
-#### DamageWhileChanneling:(40-50)% increased Damage while Channelling(交易网站 无;繁中 无)
+#### DamageWhileChanneling:#% increased Damage while Channelling(交易网站 explicit.stat_3117350999;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1184,13 +1182,13 @@ Maximum base Critical Hit Chance for Spells is 15%(交易网站 无;繁中 无)
 | T1 | - Weapon Mastery: Pinpoint | 1 | (15-20)% increased Cooldown Recovery Rate | 100 |
 | T2 | - Grasp of the Void | 0 | (20-30)% increased Cooldown Recovery Rate | 未知 |
 
-#### GlobalDexterityGemLevel:+1 to Level of all Skills with a Dexterity requirement(交易网站 无;繁中 无)
+#### GlobalDexterityGemLevel:# to Level of all Skills with a Dexterity requirement(交易网站 explicit.stat_146924886;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Neurological Implants | 0 | +1 to Level of all Skills with a Dexterity requirement | 未知 |
 
-#### GlobalIntelligenceGemLevel:+1 to Level of all Skills with an Intelligence requirement(交易网站 无;繁中 无)
+#### GlobalIntelligenceGemLevel:# to Level of all Skills with an Intelligence requirement(交易网站 explicit.stat_493812998;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1208,7 +1206,7 @@ Maximum base Critical Hit Chance for Spells is 15%(交易网站 无;繁中 无)
 |---|---|---|---|---|
 | T1 | - Advanced Thaumaturgy | 0 | +(6-10)% to Quality of all Skills | 未知 |
 
-#### GlobalStrengthGemLevel:+1 to Level of all Skills with a Strength requirement(交易网站 无;繁中 无)
+#### GlobalStrengthGemLevel:# to Level of all Skills with a Strength requirement(交易网站 explicit.stat_2339012908;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1232,7 +1230,7 @@ Maximum base Critical Hit Chance for Spells is 15%(交易网站 无;繁中 无)
 |---|---|---|---|---|
 | T1 | - Herald of the Dreamer | 0 | Herald Skills deal (40-60)% increased Damage | 未知 |
 
-#### IgnoreArmourChance:Hits have (35-50)% chance to ignore Enemy Monster Physical Damage Reduction(交易网站 无;繁中 无)
+#### IgnoreArmourChance:Hits have #% chance to ignore Enemy Monster Physical Damage Reduction(交易网站 explicit.stat_2839577586;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1244,7 +1242,7 @@ Maximum base Critical Hit Chance for Spells is 15%(交易网站 无;繁中 无)
 |---|---|---|---|---|
 | T1 | - Way of the Mountain | 0 | (35-45)% increased Immobilisation Buildup | 未知 |
 
-#### IntimidateOnKillChance:Intimidate enemies in your Presence on kill(交易网站 无;繁中 无)
+#### IntimidateOnKillChance:#% chance to Intimidate enemies in your Presence on kill(交易网站 explicit.stat_3645995347;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1274,19 +1272,19 @@ Maximum base Critical Hit Chance for Spells is 15%(交易网站 无;繁中 无)
 |---|---|---|---|---|
 | T1 | - Sap of Nightmares | 0 | (30-40)% increased amount of Life Leeched | 未知 |
 
-#### LifeRecoveryPerMissingLife:(5-6)% increased Life Recovery rate per 5% missing Unreserved Life(交易网站 无;繁中 无)
+#### LifeRecoveryPerMissingLife:#% increased Life Recovery rate per 5% missing Unreserved Life(交易网站 explicit.stat_3193713651;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Wildwood Persistence | 0 | (5-6)% increased Life Recovery rate per 5% missing Unreserved Life | 未知 |
 
-#### LightningDamageElectrocuteAndCannotShock:Lightning damage from Hits Contributes to Electrocution Buildup(交易网站 explicit.stat_1017648537;繁中 无)
+#### LightningDamageElectrocuteAndCannotShock:Lightning damage from Hits does not Contribute to Shock Chance(交易网站 explicit.stat_960127487, explicit.stat_1017648537;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - The Storm Lord | 76 | Lightning damage from Hits does not Contribute to Shock Chance<br>Lightning damage from Hits Contributes to Electrocution Buildup | 未知 |
 
-#### LightningDamageTakenAsFire:(18-30)% of Lightning Damage from Hits taken as Fire Damage(交易网站 无;繁中 无)
+#### LightningDamageTakenAsFire:#% of Lightning Damage from Hits taken as Fire Damage(交易网站 explicit.stat_3375859421;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1378,13 +1376,13 @@ to (10-12)% of your main hand Weapon's damage(交易网站 无;繁中 无)
 |---|---|---|---|---|
 | T1 | - Weapon Mastery: Ruin | 0 | Strikes deal Splash Damage | 未知 |
 
-#### MetaReservationEfficiency:Meta Skills have (20-30)% increased Reservation Efficiency(交易网站 无;繁中 无)
+#### MetaReservationEfficiency:Meta Skills have #% increased Reservation Efficiency(交易网站 explicit.stat_1672384027;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - The Soul Springs Eternal | 0 | Meta Skills have (20-30)% increased Reservation Efficiency | 未知 |
 
-#### MinionStunBuildup:Minions cause (50-100)% increased Stun Buildup(交易网站 无;繁中 无)
+#### MinionStunBuildup:Minions cause #% increased Stun Buildup(交易网站 explicit.stat_2528874562;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1426,13 +1424,13 @@ to (10-12)% of your main hand Weapon's damage(交易网站 无;繁中 无)
 |---|---|---|---|---|
 | T1 | - Elemental Expression | 0 | (7-10)% increased Strength | 未知 |
 
-#### PhysicalDamageCanChill:Physical Damage from Hits also Contributes to Chill Magnitude(交易网站 无;繁中 无)
+#### PhysicalDamageCanChill:Physical Damage from Hits also Contributes to Chill Magnitude(交易网站 explicit.stat_2227042420;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Shaper of Winter | 0 | Physical Damage from Hits also Contributes to Chill Magnitude | 未知 |
 
-#### PhysicalDamageCanShock:Physical Damage from Hits also Contributes to Shock Chance(交易网站 无;繁中 无)
+#### PhysicalDamageCanShock:Physical Damage from Hits also Contributes to Shock Chance(交易网站 explicit.stat_3848047105;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1450,13 +1448,13 @@ to (10-12)% of your main hand Weapon's damage(交易网站 无;繁中 无)
 |---|---|---|---|---|
 | T1 | - Right Where We Want Them | 0 | Physical Damage is Pinning | 未知 |
 
-#### PhysicalDamageTakenAsFirePercent:(6-10)% of Physical Damage from Hits taken as Fire Damage(交易网站 无;繁中 无)
+#### PhysicalDamageTakenAsFirePercent:#% of Physical Damage from Hits taken as Fire Damage(交易网站 explicit.stat_3342989455;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Altered Flesh | 1 | (6-10)% of Physical Damage from Hits taken as Fire Damage | 未知 |
 
-#### PhysicalHitAndDoTDamageTakenAsPhyical:(5-10)% of Physical Damage taken as Chaos Damage(交易网站 无;繁中 无)
+#### PhysicalHitAndDoTDamageTakenAsPhyical:#% of Physical Damage taken as Chaos Damage(交易网站 explicit.stat_4228756144;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1487,13 +1485,13 @@ to (10-12)% of your main hand Weapon's damage(交易网站 无;繁中 无)
 |---|---|---|---|---|
 | T1 | - Storm's Recollection | 0 | Remnants can be collected from 50% further away<br>Remnants you create have (20-30)% increased effect | 未知 |
 
-#### ReservationEfficiency:(30-40)% increased Reservation Efficiency of Skills(交易网站 无;繁中 无)
+#### ReservationEfficiency:#% increased Reservation Efficiency of Skills(交易网站 explicit.stat_2587176568;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - A Solid Plan | 0 | (30-40)% increased Reservation Efficiency of Skills | 未知 |
 
-#### ReservationEfficiencyPerIdol:(1-2)% increased Reservation Efficiency of Skills per Idol in your Equipment(交易网站 无;繁中 无)
+#### ReservationEfficiencyPerIdol:#% increased Reservation Efficiency of Skills per Idol in your Equipment(交易网站 explicit.stat_49738426;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1506,7 +1504,7 @@ stay within 1.5 metres for 0.5 seconds(交易网站 explicit.stat_3314057862;繁
 |---|---|---|---|---|
 | T1 | - From the Ashes | 76 | Ignites you inflict spread to other Enemies that<br>stay within 1.5 metres for 0.5 seconds | 未知 |
 
-#### ShareComboAcrossWeaponSetsAndTypes:Skills can build and retain Combo regardless of Weapon Set(交易网站 无;繁中 无)
+#### ShareComboAcrossWeaponSetsAndTypes:Skills can build and retain Combo regardless of Weapon Set(交易网站 explicit.stat_650991853;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1518,7 +1516,7 @@ stay within 1.5 metres for 0.5 seconds(交易网站 explicit.stat_3314057862;繁
 |---|---|---|---|---|
 | T1 | - Strike Twice | 0 | (30-40)% increased Magnitude of Shock you inflict | 未知 |
 
-#### ShockedGroundOnShockChance:(5-7)% chance on Shocking Enemies to created Shocked Ground(交易网站 无;繁中 无)
+#### ShockedGroundOnShockChance:#% chance on Shocking Enemies to created Shocked Ground(交易网站 explicit.stat_3578019404;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1554,13 +1552,13 @@ stay within 1.5 metres for 0.5 seconds(交易网站 explicit.stat_3314057862;繁
 |---|---|---|---|---|
 | T1 | - Unnamed Heartwood | 0 | (50-100)% increased Mana Cost Efficiency of Skills used by Totems | 未知 |
 
-#### TotemTakeDamageBeforeYou:(8-12)% of Damage from Hits is taken from your nearest Totem's Life before you(交易网站 无;繁中 无)
+#### TotemTakeDamageBeforeYou:#% of Damage from Hits is taken from your nearest Totem's Life before you(交易网站 explicit.stat_2762445213;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Wooden Wall | 0 | (8-12)% of Damage from Hits is taken from your nearest Totem's Life before you | 未知 |
 
-#### UnarmedDamage:(40-60)% increased Damage with Unarmed Attacks(交易网站 无;繁中 无)
+#### UnarmedDamage:#% increased Damage with Unarmed Attacks(交易网站 explicit.stat_2037855018;繁中 无)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

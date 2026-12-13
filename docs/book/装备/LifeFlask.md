@@ -32,7 +32,7 @@
 | T4 | Dizzying | 30 | (69-76)% increased Life Recovered<br>Removes 15% of Life Recovered from Mana when used | 未知 |
 | T5 | Impairing | 13 | (61-68)% increased Life Recovered<br>Removes 15% of Life Recovered from Mana when used | 未知 |
 
-#### FlaskFullInstantRecovery:Instant Recovery(交易网站 explicit.stat_1526933524, explicit.stat_700317374;繁中 无)
+#### FlaskFullInstantRecovery:Instant Recovery(交易网站 explicit.stat_1526933524, explicit.stat_700317374;繁中 增加#%恢復量)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

@@ -171,6 +171,17 @@ def book_watch_section(path: Path) -> str:
     return "\n## 说明书数据源有更新\n\n" + text.split("\n", 1)[1].strip() + "\n"
 
 
+def upstream_sections(freshness_json: Path = Path("reports/freshness.json"),
+                      neversink: Path = Path("reports/neversink.md"),
+                      book_watch: Path = Path("reports/book-watch.md")) -> str:
+    """数据源是否落后:有数据新鲜度检查结果(reports/freshness.json)时只出「数据新鲜度」一节,
+    它已经包含 NeverSink 和说明书各数据源;还没有时退回旧的两节。"""
+    if Path(freshness_json).exists():
+        from poe2radar.freshness import digest_section
+        return digest_section(Path(freshness_json))
+    return neversink_section(Path(neversink)) + book_watch_section(Path(book_watch))
+
+
 def neversink_section(path: Path) -> str:
     if path.exists() and "待处理" in path.read_text(encoding="utf-8"):
         return "\n## 上游更新\n\n" + path.read_text(encoding="utf-8").split("\n", 1)[1].strip() + "\n"
@@ -232,8 +243,7 @@ def main(argv=None) -> int:
                 r = hist[-1]
                 md += "\n" + "\n".join(last_round_section({"ts": r["ts"], "results": len(r.get("results") or []),
                                                              "stopped": r.get("stopped"), "errors": r.get("errors")}))
-        md += (neversink_section(Path("reports/neversink.md")) + book_watch_section(Path("reports/book-watch.md"))
-               + kb_section(Path("docs/kb")))
+        md += upstream_sections() + kb_section(Path("docs/kb"))
         out = Path(a.out) / f"{a.date}.md"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(md + "\n", encoding="utf-8")
@@ -251,8 +261,7 @@ def main(argv=None) -> int:
     md = render_digest(a.date, latest, anchor_for(league), listings, load_stat_texts(Path("data/ref/stats.json")), x6)
     from poe2radar.anchor import _recent_cx, currency_trend
     md += "\n" + trend_section(currency_trend(_recent_cx(Path("data/cx"), s, 24 * 3 + 6)))
-    md += neversink_section(Path("reports/neversink.md"))
-    md += book_watch_section(Path("reports/book-watch.md"))
+    md += upstream_sections()
     md += kb_section(Path("docs/kb"))
     out = Path(a.out) / f"{a.date}.md"
     out.parent.mkdir(parents=True, exist_ok=True)

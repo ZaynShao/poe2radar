@@ -4,7 +4,7 @@
 
 | 文件 | 作用 |
 |---|---|
-| `run_daily.sh` | 拉代码 → 模板抽样(trade2 匿名直连,不走本机代理)→ 你的挂单(需 `state/account.txt`)→ 每日摘要 → 提交推送 |
+| `run_daily.sh` | 拉代码 → 触发价格采集和数据新鲜度检查 → 刷新交易元数据并记下本机事实(`data/ref/mac_facts.json`)→ 模板抽样(trade2 匿名直连,不走本机代理)→ 你的挂单(需 `state/account.txt`)→ 每日摘要 → 提交推送 |
 | `install.sh` | 安装 launchd 任务 `com.poe2radar.daily`,每天 10:05、16:05、22:05;睡眠错过时醒来补跑一次;关机期间不跑 |
 | `uninstall.sh` | 卸载 |
 

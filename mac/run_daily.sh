@@ -12,7 +12,11 @@ git pull --rebase --autostash -q || echo "git pull 失败,继续用本地数据"
 # GitHub 定时触发对新仓库很不可靠(12-10 到 12-12 只触发过 1 次):每次顺手手动触发价格采集,保证每天至少 3 次
 GH="$(command -v gh || echo /opt/homebrew/bin/gh)"
 "$GH" workflow run collect-prices || echo "触发价格采集失败(gh 未登录或无网络),不影响其余步骤"
-"$PY" -m poe2radar.refdata || echo "元数据刷新失败,沿用旧的 data/ref"
+# 数据新鲜度检查在 GitHub Actions 上跑(能连上游),定时触发不可靠,这里每轮顺手触发一次
+"$GH" workflow run freshness || echo "触发数据新鲜度检查失败,不影响其余步骤"
+if "$PY" -m poe2radar.refdata; then REFDATA_OK=1; else REFDATA_OK=0; echo "元数据刷新失败,沿用旧的 data/ref"; fi
+# 记下只有 Mac 知道的事(元数据最后刷新成功的时间、本机 pob2 程序),新鲜度检查据此判断 data/ref 有没有过时
+"$PY" -m poe2radar.freshness mac-facts --refdata-ok "$REFDATA_OK" || echo "记录本机事实失败"
 "$PY" -m poe2radar.templates || echo "!! 模板校验未通过(开服后 stat 表可能变了),出错的模板会在抽样时被跳过,请让 Duet 按报错修"
 "$PY" -m poe2radar.sample --league auto || echo "抽样中途停止(见上方原因)"
 "$PY" -m poe2radar.stashregex --league auto || echo "仓库正则生成失败"

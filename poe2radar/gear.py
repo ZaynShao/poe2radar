@@ -9,16 +9,14 @@ mods 每条是单一词条 {stat, min_tier|min_value},或 {any_of: [单一词条
                               [--page reports/gear/index.html|none]
 """
 import argparse
-import base64
-import html
 import json
 import re
 import sys
-import zlib
 from pathlib import Path
 from typing import Dict, Iterable, List, Optional, Tuple
 
 from poe2radar.book_db import find_base, group_tiers, load_db
+from poe2radar.pobxml import decode, slot_items
 
 WAYS = ("buy", "craft", "drop")
 SLOTS = ("Weapon 1", "Weapon 2", "Helmet", "Body Armour", "Gloves", "Boots", "Amulet", "Ring 1", "Ring 2",
@@ -28,10 +26,6 @@ CLASS_ZH = {"Ring": "戒指", "Amulet": "项链", "Belt": "腰带", "Gloves": "�
             "Body Armour": "胸甲", "LifeFlask": "生命药剂", "ManaFlask": "魔力药剂", "Dagger": "匕首"}
 NUM = re.compile(r"[+-]?\d+(?:\.\d+)?")
 KV = re.compile(r"^[A-Za-z][A-Za-z ]*: ")
-
-
-def _xml(code: str) -> str:
-    return zlib.decompress(base64.urlsafe_b64decode(code + "=" * (-len(code) % 4))).decode("utf-8")
 
 
 def _parse_item(text: str) -> Dict:
@@ -59,26 +53,14 @@ def _parse_item(text: str) -> Dict:
 
 
 def parse_pob(code: str, known_bases: Optional[Iterable[str]] = None) -> Dict[str, Dict]:
-    xml = _xml(code)
-    items = {}
-    for m in re.finditer(r'<Item id="(\d+)"[^>]*>(.*?)</Item>', xml, re.S):
-        it = _parse_item(html.unescape(re.sub(r"<[^>]+>", "", m.group(2))))
+    out: Dict[str, Dict] = {}
+    for name, text in slot_items(decode(code)).items():
+        it = _parse_item(text)
         if it["rarity"] == "MAGIC" and known_bases and it["name"]:
             hit = [b for b in known_bases if b in it["name"]]
             if hit:
                 it["base"] = max(hit, key=len)
-        items[m.group(1)] = it
-    out: Dict[str, Dict] = {}
-    scope = xml
-    act = re.search(r'<Items\b[^>]*\bactiveItemSet="(\d+)"', xml)
-    if act and re.search(r'<ItemSet\b', xml):
-        blk = re.search(r'<ItemSet\b[^>]*\bid="%s"[^>]*>(.*?)</ItemSet>' % act.group(1), xml, re.S)
-        if blk:
-            scope = blk.group(1)
-    for m in re.finditer(r'<Slot name="([^"]+)"[^>]*itemId="(\d+)"', scope):
-        name, iid = m.group(1), m.group(2)
-        if iid != "0" and iid in items and name not in out:
-            out[name] = items[iid]
+        out[name] = it
     return out
 
 

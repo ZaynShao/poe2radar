@@ -72,6 +72,9 @@
      "type": "Runemastered Veridical Chain"
     },
     {
+     "type": "Scarlet Pendant"
+    },
+    {
      "type": "Prospero's Coin"
     },
     {
@@ -688,6 +691,14 @@
      "name": "Prized Pain",
      "text": "Prized Pain Iron Ring",
      "type": "Iron Ring"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
+     "name": "Reins of the Lord",
+     "text": "Reins of the Lord Scarlet Pendant",
+     "type": "Scarlet Pendant"
     },
     {
      "flags": {
@@ -1359,10 +1370,16 @@
      "type": "Arcane Raiment"
     },
     {
+     "type": "Runeforged Arcane Raiment"
+    },
+    {
      "type": "Runemastered Arcane Raiment"
     },
     {
      "type": "Enlightened Robe"
+    },
+    {
+     "type": "Runeforged Enlightened Robe"
     },
     {
      "type": "Runeforged Tattered Robe"
@@ -1653,6 +1670,9 @@
      "type": "Gladiator Armour"
     },
     {
+     "type": "Runeforged Gladiator Armour"
+    },
+    {
      "type": "Heroic Armour"
     },
     {
@@ -1852,6 +1872,9 @@
     },
     {
      "type": "Corvus Mantle"
+    },
+    {
+     "type": "Runeforged Corvus Mantle"
     },
     {
      "type": "Runemastered Corvus Mantle"
@@ -2590,6 +2613,9 @@
     },
     {
      "type": "Oracular Focus"
+    },
+    {
+     "type": "Runeforged Magus Focus"
     },
     {
      "type": "Runeforged Twig Focus"
@@ -4080,6 +4106,9 @@
      "type": "Ornate Buckler"
     },
     {
+     "type": "Runeforged Ornate Buckler"
+    },
+    {
      "type": "Runemastered Ornate Buckler"
     },
     {
@@ -4114,9 +4143,6 @@
     },
     {
      "type": "Painted Buckler"
-    },
-    {
-     "type": "Runeforged Ornate Buckler"
     },
     {
      "type": "Runeforged Plated Buckler"
@@ -4233,7 +4259,13 @@
      "type": "Defiant Tower Shield"
     },
     {
+     "type": "Runeforged Defiant Tower Shield"
+    },
+    {
      "type": "Blacksteel Tower Shield"
+    },
+    {
+     "type": "Runeforged Blacksteel Tower Shield"
     },
     {
      "type": "Runemastered Blacksteel Tower Shield"
@@ -4483,6 +4515,9 @@
     },
     {
      "type": "Empyreal Crest Shield"
+    },
+    {
+     "type": "Runeforged Empyreal Crest Shield"
     },
     {
      "type": "Deified Crest Shield"
@@ -8548,6 +8583,9 @@
      "type": "Auric Gold"
     },
     {
+     "type": "Eternal Gold"
+    },
+    {
      "type": "Vermilion Gold"
     },
     {
@@ -8558,6 +8596,9 @@
     },
     {
      "type": "Bloodvial of Rithva"
+    },
+    {
+     "type": "Bloodvial of Sevira"
     },
     {
      "type": "Sanguine Iron"
@@ -9922,6 +9963,9 @@
      "type": "Legacy of Quill Rain"
     },
     {
+     "type": "Legacy of Redbeak"
+    },
+    {
      "type": "Legacy of Rondel de Ezo"
     },
     {
@@ -9944,6 +9988,9 @@
     },
     {
      "type": "Legacy of The Blood Thorn"
+    },
+    {
+     "type": "Legacy of The Fallen Formation"
     },
     {
      "type": "Legacy of The Knight-errant"
@@ -9977,6 +10024,9 @@
     },
     {
      "type": "Legacy of Wings of Caelyn"
+    },
+    {
+     "type": "Legacy of Winter's Bite"
     },
     {
      "type": "Legacy of Wulfsbane"
@@ -12280,6 +12330,9 @@
      "type": "Impaling Blade I"
     },
     {
+     "type": "Impaling Blade III"
+    },
+    {
      "type": "Impaling Blade II"
     },
     {
@@ -12442,6 +12495,9 @@
      "type": "Neural Overload"
     },
     {
+     "type": "Ngamahu's Fire"
+    },
+    {
      "type": "Nova Projectiles"
     },
     {
@@ -12584,6 +12640,9 @@
     },
     {
      "type": "Resilient Shades I"
+    },
+    {
+     "type": "Resilient Shades II"
     },
     {
      "type": "Rising Tempest"
@@ -12982,6 +13041,9 @@
      "type": "Crazed Minions"
     },
     {
+     "type": "From the Icy Brink"
+    },
+    {
      "type": "Crystalline Shards"
     },
     {
@@ -13004,6 +13066,9 @@
     },
     {
      "type": "Daresso's Passion"
+    },
+    {
+     "type": "Darktongue's Reproach"
     },
     {
      "type": "Dauntless"
@@ -15395,6 +15460,9 @@
      "type": "Arming Longsword"
     },
     {
+     "type": "Cursed Blade"
+    },
+    {
      "type": "Runeforged Bastard Sword"
     },
     {
@@ -15905,16 +15973,16 @@
       "unique": true
      },
      "name": "Hrimnor's Hymn",
-     "text": "Hrimnor's Hymn Runeforged Oak Greathammer",
-     "type": "Runeforged Oak Greathammer"
+     "text": "Hrimnor's Hymn Runemastered Oak Greathammer",
+     "type": "Runemastered Oak Greathammer"
     },
     {
      "flags": {
       "unique": true
      },
      "name": "Hrimnor's Hymn",
-     "text": "Hrimnor's Hymn Runemastered Oak Greathammer",
-     "type": "Runemastered Oak Greathammer"
+     "text": "Hrimnor's Hymn Runeforged Oak Greathammer",
+     "type": "Runeforged Oak Greathammer"
     },
     {
      "flags": {
@@ -16213,6 +16281,14 @@
      "name": "Lioneye's Glare",
      "text": "Lioneye's Glare Heavy Bow",
      "type": "Heavy Bow"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
+     "name": "Makoto",
+     "text": "Makoto Cursed Blade",
+     "type": "Cursed Blade"
     },
     {
      "flags": {

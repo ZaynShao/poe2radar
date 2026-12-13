@@ -1,0 +1,150 @@
+# 数据源登记表(数据新鲜度检查读它:python -m poe2radar.freshness check)
+#
+# 每个数据源一条:我们现在用的版本(current)、在哪里用(used_by)、上游最新版本去哪读(upstream)、
+# 落后时怎么刷新(refresh)。按时间判断的数据(Mac 每轮刷新、每 3 小时采集)用 age 代替 upstream。
+# 过渡做法(interim)写清退役条件(retire_when),条件满足时报告会写“可退役”和退役步骤。
+# 上游还没跟上 1.0 等情况用 waiting 说明;while_current 写明“我们还停在这个版本时这条说明才成立”。
+#
+# 谁改这个文件:Duet。刷新了某个数据源,current 是从文件里读的就不用改;current 是 value(写死的)
+# 就在同一个 PR 里改掉。新增数据源 = 加一条,tests/test_freshness.py 会校验字段。
+#
+# current 的写法:
+#   {json: <路径>, key: <a.b>}       读 JSON 文件某个键
+#   {text: <路径>}                   读文本文件全文(去空白)
+#   {regex: <路径>, pattern: <正则>}  读文件里第一个匹配的第 1 组
+#   {value: <值>}                    写死(Mac 本机的东西云端读不到,升级时手动改)
+# upstream 的写法(kind):
+#   github_tag     repo、match(标签正则,第 1 组为版本;默认整个标签)  → 最高版本的标签和它指向的提交(git ls-remote,不用 API)
+#   github_branch  repo、branch                                       → 分支最新提交
+#   url_text       url、pattern(第 1 组)、可选 detail(第 1 组作说明)、strip_html、pick: max(取页面上最高版本)
+#   url_sha256     url                                                → 文件内容的 sha256
+#   url_json_count url、field                                         → JSON 列表里 field 非空的条数
+#   local_trade2   (无参数)                                           → data/ref/items.json+stats.json 的规范化哈希
+# compare:equal(默认,字符串相同)/ version(我们 ≥ 上游即可)/ commit(提交号前缀相同)
+# age:{json_glob: <路径通配>, key: <时间键>} 或 {mac_fact: <键>},max_hours 超过即落后
+
+sources:
+  - id: game-version
+    name: 游戏版本(含热修号)
+    used_by: [data/ref/game_version.json, docs/kb(知识库“版本落后”提醒)]
+    current: {json: data/ref/game_version.json, key: patch}
+    upstream: {kind: url_text, url: "https://poepatchnotes.com/poe2", strip_html: true, pick: max,
+               pattern: '(\d+\.\d+\.\d+[a-z]?(?:\s+Hotfix\s+\d+)?)'}
+    compare: version
+    refresh: >-
+      读官方补丁说明,改 data/ref/game_version.json:version 写三段(热修不升三段号),patch 写完整热修号
+      (如“1.0.0 Hotfix 5”);补丁改到数值的,把相关 KN 标“可能过期”。三段号变了,摘要的知识库版本落后提醒会自动列出要复核的条目。
+
+  - id: repoe
+    name: 说明书底子/词缀/宝石(RePoE)
+    used_by: [data/ref/book, docs/book, poe2radar.ask]
+    current: {json: data/ref/book/sources.json, key: repoe}
+    upstream: {kind: url_text, url: "https://raw.githubusercontent.com/repoe-fork/poe2/master/version.txt", pattern: '^\s*(\S+)'}
+    refresh: 按 scripts/book_interim/README.md 的过渡做法刷新说明书(退役后改回 python -m poe2radar.book refresh),开 duet/book-<日期> PR。
+    interim:
+      what: RePoE 1.0 的词条翻译导出是空的,说明书的交易编号改用 PoB2 dev 的 1.0 英文词条表按文字匹配,对不上的才用 0.5.5.10 表(scripts/book_interim)。
+      retire_when:
+        upstream: {kind: url_json_count, url: "https://raw.githubusercontent.com/repoe-fork/poe2/master/data/stat_translations/stat_descriptions.json", field: English}
+        when: nonzero
+      retire_steps: >-
+        回到 python -m poe2radar.book refresh;删掉 scripts/book_interim;
+        把 poe2radar/book_build.py 里临时放宽的覆盖率门槛改回(见 scripts/book_interim/README.md)。
+
+  - id: pob2-statdesc
+    name: 说明书过渡做法用的 PoB2 词条表
+    used_by: [scripts/book_interim/sd_build.py, data/ref/book(交易编号)]
+    current: {value: 8b7f8153c5a62ab415156e9d3baa06f858e46e012d4fb946571845b645ec36cf}
+    upstream: {kind: url_sha256, url: "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/Data/StatDescriptions/stat_descriptions.lua"}
+    refresh: >-
+      PoB2 dev 的主词条表变了:把 scripts/book_interim/README.md 第 2 步钉的提交换成 dev 最新,按过渡做法重新生成说明书,
+      看“无交易编号的词缀”数有没有下降;然后把这里的 current 改成新文件的 sha256(钉在 868135a 时的值见 git 历史)。
+
+  - id: coe
+    name: 说明书词缀权重(Craft of Exile)
+    used_by: [data/ref/book/pools.json, docs/book(权重)]
+    current: {json: data/ref/book/sources.json, key: coe}
+    upstream: {kind: url_text, url: "https://www.craftofexile.com/?game=poe2", pattern: 'poec_data\.json\?v=(\d+)',
+               detail: 'up to date for the\s+(.+?)\s+patch', strip_html: false}
+    refresh: 按 docs/book/维护.md 刷新说明书(新版本的权重表会变;过渡期 scripts/book_interim/coe_from_book.py 只能沿用同一版本)。
+    waiting:
+      while_current: "1781640702"
+      reason: Craft of Exile 还停在 0.5(Forbidden Rites),没有 1.0 权重;说明书权重沿用 0.5,概率类结论要打折。
+
+  - id: ee2-book
+    name: 说明书繁中名称(Exiled Exchange 2)
+    used_by: [data/ref/book, docs/book(繁中名)]
+    current: {json: data/ref/book/sources.json, key: ee2}
+    upstream: {kind: github_tag, repo: Kvan7/Exiled-Exchange-2, match: '^(v\d.*)$'}
+    compare: version
+    refresh: 按 docs/book/维护.md 刷新说明书(ee2 版本号随之更新)。
+    waiting:
+      while_current: v0.16.5
+      reason: >-
+        EE2 v0.16.5 是 1.0 开服当天(12-11)的版本,缺 1.0 新底子、大部分新宝石和幽影词缀;book_build.py 的繁中覆盖门槛临时放宽,
+        EE2 出新版后刷新说明书并把门槛改回。
+
+  - id: zh-hant
+    name: 繁中识别对照表(查价、商店/仓库正则)
+    used_by: [data/ref/zh-Hant.json, poe2radar.appraise, poe2radar.shopregex, poe2radar.stashregex, poe2radar.listings]
+    current: {regex: data/ref/zh-Hant.json, pattern: '@\s*([0-9a-f]{40})'}
+    upstream: {kind: github_tag, repo: Kvan7/Exiled-Exchange-2, match: '^(v\d.*)$'}
+    compare: commit
+    refresh: python -m poe2radar.zhdata --commit <上游新标签的提交号>(顺手改 zhdata.py 的 EE2_COMMIT),再跑 pytest 和 python -m poe2radar.shopregex。
+    waiting:
+      while_current: ea5ef6ea9db83d4248b4e77a8c8f4f6b91f505b5
+      reason: 同上:EE2 还没出 1.0 后的版本,繁中商店正则暂时写不出幽影上限等 1.0 新词条。
+
+  - id: trade2-book
+    name: 说明书里的交易网站编号
+    used_by: [data/ref/book, docs/book]
+    current: {json: data/ref/book/sources.json, key: trade2}
+    upstream: {kind: local_trade2}
+    refresh: 交易网站元数据变了(Mac 每轮刷新 data/ref),按 docs/book/维护.md 刷新说明书。
+
+  - id: trade-meta
+    name: 交易网站元数据(items/stats/filters/leagues/static)
+    used_by: [data/ref/items.json, data/ref/stats.json, poe2radar.templates, poe2radar.filtergen, poe2radar.sample]
+    age: {mac_fact: refdata_ok_at, max_hours: 30}
+    refresh: Mac 每轮(约 10:05/16:05/22:05)自动跑 python -m poe2radar.refdata;超时说明 Mac 没跑或刷新失败,看 Mac 上 state/logs/daily-*.log。
+
+  - id: prices
+    name: poe.ninja 价格快照
+    used_by: [data/prices, 过滤器价位档, 摘要 Divine 锚]
+    age: {json_glob: "data/prices/*/latest.json", key: fetched_at, max_hours: 9}
+    refresh: collect-prices 工作流(每 3 小时;Mac 每轮也会手动触发);超时看 GitHub Actions 页面 collect-prices 有没有跑、报什么错。
+
+  - id: neversink
+    name: NeverSink 基础过滤器
+    used_by: [scripts/neversink.ref, filters/, strategy/bases.yaml]
+    current: {text: scripts/neversink.ref}
+    upstream: {kind: github_tag, repo: NeverSinkDev/NeverSink-Filter-for-PoE2, match: '^(\d.*)$'}
+    compare: version
+    refresh: neversink-watch 会自动开 bot/neversink-<版本> 分支和 PR;审核白装底子增减后合并。没开就从该分支开 PR(AGENTS.md 第 4 条)。
+
+  - id: pob4agents
+    name: Mac 模拟引擎 pob4agents
+    used_by: [poe2radar.simulate(Mac 本机), mac/]
+    current: {value: "0.2.3"}
+    upstream: {kind: github_tag, repo: Path-of-Agents/pob4agents, match: '^poe2-v(\d.*)$'}
+    compare: version
+    refresh: >-
+      在 Mac 上按 nas/README.md「pob4agents 安装与升级」装新版(先验签名和 SHA256),
+      装在 ~/.local/share/pob4agents2;然后把这里的 current 和下面 pob2-engine 的 current 改成新版本。
+
+  - id: pob2-engine
+    name: Mac 模拟引擎里的 PoB2 数据(dev 提交)
+    used_by: [poe2radar.simulate(Mac 本机)]
+    current: {value: 3a815eba}
+    upstream: {kind: github_branch, repo: PathOfBuildingCommunity/PathOfBuilding-PoE2, branch: dev}
+    compare: commit
+    lag_is_waiting: PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。
+    refresh: 随 pob4agents 升级。
+
+  - id: passive-tree
+    name: 暗影天赋树数据(伤害模型用)
+    used_by: [research/data/shadow_passive_tree_1_0.json, research/assassin_dmg_model.py]
+    current: {value: 95be1a7d40147d3c8fab7ebed05458d4340882ba8b81c246952d1b03e603b135}
+    upstream: {kind: url_sha256, url: "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/TreeData/1_0/tree.lua"}
+    refresh: >-
+      从 PoB2 dev 新的 src/TreeData/1_0/tree.lua 重新生成 research/data/shadow_passive_tree_1_0.json(_meta 写新提交号),
+      重跑 research/assassin_dmg_model.py 看结论变没变,再把这里的 current 改成新文件的 sha256。

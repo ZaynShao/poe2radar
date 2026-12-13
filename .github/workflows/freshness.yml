@@ -1,0 +1,41 @@
+# 数据新鲜度:按 data/ref/sources.yaml 逐个比对上游最新版本(RePoE、Craft of Exile、EE2、NeverSink、
+# pob4agents、PoB2 dev、天赋树、游戏热修号,以及价格/元数据的时效),写 reports/freshness.md 和 .json。
+# 每日摘要的「数据新鲜度」一节读它;落后的由 Duet 按每条的“怎么办”处理。连不上的上游写“读取失败”,不会当成最新。
+# GitHub 定时触发不可靠,Mac 每轮(mac/run_daily.sh)也会手动触发一次。结果没变时不提交(至少每 20 小时重写一次作心跳)。
+name: freshness
+
+on:
+  schedule:
+    - cron: "47 1,7,13,19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 安装依赖
+        run: pip install -q -r requirements.txt
+      - name: 比对上游
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -m poe2radar.freshness check --where "GitHub Actions"
+      - name: 记录到 main(结果有变化才提交)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/freshness.md reports/freshness.json 2>/dev/null || true
+          git diff --cached --quiet || { git commit -q -m "reports: 数据新鲜度 $(date -u +%Y-%m-%dT%H:%MZ)"; git pull -q --rebase; git push -q; }

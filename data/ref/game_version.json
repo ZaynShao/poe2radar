@@ -1,6 +1,7 @@
 {
  "version": "1.0.0",
+ "patch": "1.0.0 Hotfix 5",
  "source": "https://pathofexile2.com/community/post/683",
- "note": "1.0.0 于 2026-12-11 上线;12-11 至 12-12 有 Hotfix 1–3(只修崩溃与 bug),仍记 1.0.0",
- "updated": "2026-12-12"
+ "note": "1.0.0 于 2026-12-11 上线;12-11 至 12-12 有 Hotfix 1–5,仍记 1.0.0。12-12 的热修里有数值/机制改动:Lumerius 二阶段几个技能降伤害、Shroud 暂时不能用击中杀怪或施加伤害型异常、Igniferis 回血临时改回;其余是崩溃与 bug 修复(据 poe-vault 热修汇总)。数据新鲜度检查比对 patch(上游 poepatchnotes.com/poe2)。",
+ "updated": "2026-12-13"
 }

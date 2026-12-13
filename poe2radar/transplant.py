@@ -183,7 +183,7 @@ def render_md(r: Dict) -> str:
 
 
 REPORTS = Path("data/research/transplant")
-SIM_ERRORS = (RuntimeError, ValueError, OSError)
+SIM_ERRORS = (RuntimeError, ValueError, OSError, KeyError, TypeError)
 
 
 def _tmp(text: str) -> str:
@@ -218,17 +218,20 @@ def run_compare(ref: Dict, user_code: str, runner: Optional[Runner] = None, out_
                 today: Optional[str] = None, build_meta: Optional[Dict] = None,
                 game_version: Optional[str] = None) -> Dict:
     today = _today(today)
-    uf, rf = _tmp(user_code), _tmp(ref["pob_code"])
+    uf = rf = None
     try:
+        uf, rf = _tmp(user_code), _tmp(ref["pob_code"])
         _load_and_check(uf, runner, game_version)
         doc = run(["compare", "--file", rf], runner)
     finally:
-        os.unlink(uf)
-        os.unlink(rf)
+        for f in (uf, rf):
+            if f:
+                os.unlink(f)
     mine, other = doc.get("main") or {}, doc.get("ref") or {}
-    metrics = metric_pairs({"CombinedDPS": mine.get("primaryDps"), "TotalEHP": mine.get("totalEhp"), "Life": mine.get("life")},
-                           {"CombinedDPS": other.get("primaryDps"), "TotalEHP": other.get("totalEhp"), "Life": other.get("life")})
-    metrics = {k: v for k, v in metrics.items() if v["before"] is not None and v["after"] is not None}
+    def side(d: Dict) -> Dict:
+        raw = {"CombinedDPS": d.get("primaryDps"), "TotalEHP": d.get("totalEhp"), "Life": d.get("life")}
+        return {k: v for k, v in raw.items() if v is not None}
+    metrics = metric_pairs(side(mine), side(other))
     tree = doc.get("treeDiff") or {}
     rec = _record("compare", user_code, build_meta, ref["id"], doc, metrics, today, note=f"对比参考 {ref['id']}",
                   dimensions=doc.get("dimensions") or [],
@@ -259,6 +262,9 @@ def _gem_entries(uxml: str, rxml: str, user_code: str, ref: Dict, baseline: Dict
     for s in ins:
         best = None
         for u in outs:
+            if not u.get("skillId"):
+                failed.append({"label": f"宝石 {s.get('nameSpec')} 换 {u.get('nameSpec')}", "error": "缺 skillId"})
+                continue
             label = f"宝石 {s.get('nameSpec')} 换 {u.get('nameSpec')}"
             f = None
             try:
@@ -271,8 +277,12 @@ def _gem_entries(uxml: str, rxml: str, user_code: str, ref: Dict, baseline: Dict
             finally:
                 if f:
                     os.unlink(f)
+            pairs = metric_pairs(baseline, summary_metrics(doc))
+            if not pairs:
+                failed.append({"label": label, "error": "模拟结果缺指标(summary 无 coreStats)"})
+                continue
             rec = write_record(_record("skill", user_code, build_meta, ref["id"], doc,
-                                       metric_pairs(baseline, summary_metrics(doc)), today,
+                                       pairs, today,
                                        gem_in=s.get("nameSpec"), gem_out=u.get("nameSpec"),
                                        note=f"移植参考 {ref['id']} 的辅助宝石"), Path(out_dir), today)
             e = _entry(label, "skill", rec, baseline, None)
@@ -344,21 +354,24 @@ def cli(cmd: str, ref_id: str, build_path: Path) -> int:
     from poe2radar.refbuild import load_ref
     from poe2radar.sample import pick_trade_league
 
-    build = json.loads(Path(build_path).read_text(encoding="utf-8"))
-    meta = {"source": str(build_path), "fetched_at": build.get("fetched_at"), "character": build.get("character")}
     try:
+        build = json.loads(Path(build_path).read_text(encoding="utf-8"))
+        code = build["pob_code"]
+        meta = {"source": str(build_path), "fetched_at": build.get("fetched_at"), "character": build.get("character")}
         ref = load_ref(ref_id)
         precheck_league(build.get("league"),
                         pick_trade_league(json.loads(Path("data/ref/leagues.json").read_text(encoding="utf-8"))))
         gv = load_game_version()
+        if not gv:
+            raise PrecheckError("缺 data/ref/game_version.json(当前游戏版本),先补上再跑")
         if cmd == "compare":
-            rec = run_compare(ref, build["pob_code"], build_meta=meta, game_version=gv)
+            rec = run_compare(ref, code, build_meta=meta, game_version=gv)
             print(f"对比存档 {rec['id']}:" + ",".join(f"{k} {v['deltaPct']:+.1f}%" for k, v in rec["metrics"].items()))
             return 0
         bp = Path("data/ref/book/bases.json")
         bases = json.loads(bp.read_text(encoding="utf-8")) if bp.exists() else {}
-        rep = run_transplant(ref, build["pob_code"], build_meta=meta, bases=bases, game_version=gv)
-    except (PrecheckError, ValueError) as e:
+        rep = run_transplant(ref, code, build_meta=meta, bases=bases, game_version=gv)
+    except (PrecheckError, ValueError, OSError, KeyError) as e:
         print(f"不能运行:{e}")
         return 1
     n = {s: len(v) for s, v in rep["sections"].items()}

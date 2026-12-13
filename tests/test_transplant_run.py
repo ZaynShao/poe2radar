@@ -108,3 +108,57 @@ def test_failed_item_recorded_not_fatal(tmp_path):
                             today="2026-12-14", game_version="1.0.0")
     assert rep["failed"] and rep["failed"][0]["label"] == "装备 Helmet" and "helmet broke" in rep["failed"][0]["error"]
     assert any(e["label"] == "装备 Body Armour" for e in rep["sections"]["提升输出"])
+
+
+def test_compare_missing_metric_skipped(tmp_path):
+    base_fake = fake([])
+
+    def r(cmd):
+        out = base_fake(cmd)
+        if cmd[3] == "compare":
+            d = json.loads(out)
+            d["main"].pop("life"); d["ref"].pop("life")
+            return json.dumps(d)
+        return out
+    rec = tp.run_compare(REF, USER, runner=r, out_dir=tmp_path, today="2026-12-14", game_version="1.0.0")
+    assert "Life" not in rec["metrics"] and "CombinedDPS" in rec["metrics"]
+
+
+def test_cli_missing_game_version_blocks(tmp_path, monkeypatch, capsys):
+    import poe2radar.kb, poe2radar.refbuild, poe2radar.sample
+    b = tmp_path / "b.json"
+    b.write_text(json.dumps({"pob_code": USER, "league": "L"}), encoding="utf-8")
+    (tmp_path / "data/ref").mkdir(parents=True)
+    (tmp_path / "data/ref/leagues.json").write_text("[]", encoding="utf-8")
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(poe2radar.kb, "load_game_version", lambda: None)
+    monkeypatch.setattr(poe2radar.refbuild, "load_ref", lambda i: REF)
+    monkeypatch.setattr(poe2radar.sample, "pick_trade_league", lambda d: "L")
+    called = []
+    monkeypatch.setattr(tp, "run", lambda *a, **k: called.append(a))
+    assert tp.cli("transplant", "x", b) == 1
+    assert "不能运行" in capsys.readouterr().out and not called
+
+
+def test_cli_missing_build_file(tmp_path, capsys):
+    assert tp.cli("compare", "x", tmp_path / "nope.json") == 1
+    assert "不能运行" in capsys.readouterr().out
+
+
+def test_gem_sim_failure_recorded(tmp_path):
+    base_fake = fake([])
+    st = {"heft": True}
+
+    def r(cmd):
+        if cmd[3] == "load":
+            st["heft"] = "SupportHeftPlayer" in pobxml.decode(Path(cmd[5]).read_text(encoding="utf-8"))
+        if cmd[3] == "summary" and not st["heft"]:
+            d = json.loads(base_fake(cmd))
+            d.pop("coreStats")
+            return json.dumps(d)
+        return base_fake(cmd)
+    rep = tp.run_transplant(REF, USER, runner=r, out_dir=tmp_path / "s", reports_dir=tmp_path / "r",
+                            today="2026-12-14", game_version="1.0.0")
+    assert any(f["label"].startswith("宝石") for f in rep["failed"])
+    assert any(e["label"] == "装备 Body Armour" for e in rep["sections"]["提升输出"])
+    assert (tmp_path / "r" / "2026-12-14_2026-12-14-001.md").exists()

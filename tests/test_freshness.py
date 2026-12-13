@@ -216,3 +216,30 @@ def test_digest_uses_freshness_instead_of_old_sections(tmp_path):
     fr.write_reports(RESULTS, datetime.now(timezone.utc), "ci", repo=tmp_path)
     s = upstream_sections(tmp_path / fr.REPORT_JSON, ns, tmp_path / "bw.md")
     assert "## 数据新鲜度" in s and "## 上游更新" not in s
+
+
+def test_multiple_upstreams_take_newest_and_tolerate_one_failure(tmp_path):
+    pat = r"(\d+\.\d+\.\d+[a-z]?(?:\s+Hotfix\s+\d+)?)"
+    s = src(current={"value": "1.0.0 Hotfix 5"}, compare="version",
+            upstream=[{"kind": "url_text", "url": "https://a.example/poe2", "pattern": pat, "pick": "max"},
+                      {"kind": "url_text", "url": "https://b.example/hotfixes", "pattern": pat, "pick": "max"}])
+    pages = {"https://a.example/poe2": b"1.0.0 Hotfix 5", "https://b.example/hotfixes": b"1.0.0 Hotfix 6 1.0.0 Hotfix 5"}
+    r = check(tmp_path, s, get=lambda u: pages[u])
+    assert r["status"] == "落后" and r["upstream"] == "1.0.0 Hotfix 6"
+    assert "a.example 1.0.0 Hotfix 5" in r["note"] and "b.example 1.0.0 Hotfix 6" in r["note"]
+
+    def one_down(u):                     # 较新的那个站读不到:按另一个判断,并写明谁失败了
+        if "b.example" in u:
+            raise OSError("down")
+        return pages[u]
+    r = check(tmp_path, s, get=one_down)
+    assert r["status"] == "最新" and "b.example 读取失败" in r["note"]
+
+    r = check(tmp_path, s, get=no_net)   # 都读不到才算读取失败
+    assert r["status"] == "读取失败" and "a.example" in r["error"] and "b.example" in r["error"]
+
+
+def test_multiple_upstreams_require_version_compare(tmp_path):
+    registry(tmp_path, [src(current={"value": "1"}, upstream=[{"kind": "local_trade2"}, {"kind": "local_trade2"}])])
+    with pytest.raises(fr.RegistryError):
+        fr.load_registry(tmp_path / "data/ref/sources.yaml")

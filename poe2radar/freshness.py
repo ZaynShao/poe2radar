@@ -17,6 +17,7 @@ import re
 import subprocess
 import sys
 import urllib.request
+from urllib.parse import urlparse
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Callable, Dict, List, Optional
@@ -101,10 +102,16 @@ def load_registry(path: Path = REGISTRY) -> List[Dict]:
             cur = s.get("current") or {}
             if not any(k in cur for k in CURRENT_KINDS):
                 raise RegistryError(f"{sid}:current 要写 {'/'.join(CURRENT_KINDS)} 之一")
-            if s["upstream"].get("kind") not in UPSTREAM_KINDS:
-                raise RegistryError(f"{sid}:upstream.kind 只能是 {'/'.join(UPSTREAM_KINDS)}")
+            ups = s["upstream"] if isinstance(s["upstream"], list) else [s["upstream"]]
+            for u in ups:
+                if not isinstance(u, dict) or u.get("kind") not in UPSTREAM_KINDS:
+                    raise RegistryError(f"{sid}:upstream.kind 只能是 {'/'.join(UPSTREAM_KINDS)}")
             if s.get("compare", "equal") not in ("equal", "version", "commit"):
                 raise RegistryError(f"{sid}:compare 只能是 equal/version/commit")
+            if isinstance(s["upstream"], list) and s.get("compare") != "version":
+                raise RegistryError(f"{sid}:upstream 写多个时 compare 必须是 version(取几个上游里最高的版本)")
+            if isinstance(s["upstream"], list) and s.get("lag_is_waiting"):
+                raise RegistryError(f"{sid}:upstream 写多个时不支持 lag_is_waiting")
         else:
             a = s["age"]
             if not (a.get("mac_fact") or (a.get("json_glob") and a.get("key"))) or not a.get("max_hours"):
@@ -268,6 +275,12 @@ def _short(v) -> str:
     return v[:12] if re.fullmatch(r"[0-9a-f]{20,}", v) else v
 
 
+def _upstream_label(spec: Dict) -> str:
+    if spec.get("url"):
+        return urlparse(spec["url"]).netloc or spec["url"]
+    return spec.get("repo") or spec["kind"]
+
+
 def check_source(src: Dict, repo: Path, get: Getter, ls_remote: LsRemote, now: datetime) -> Dict:
     if src.get("age"):
         return check_age(src, repo, now)
@@ -279,16 +292,32 @@ def check_source(src: Dict, repo: Path, get: Getter, ls_remote: LsRemote, now: d
                 "error": f"读不到我们现在的版本:{ex}", "action": "修 data/ref/sources.yaml 里这条的 current"}
     res["current"] = _short(cur)
     up_spec = src["upstream"]
-    try:
-        up = read_upstream(up_spec, repo, get, ls_remote)
-    except Exception as ex:
-        return {**res, "status": "读取失败", "upstream": "-", "error": f"{type(ex).__name__}: {str(ex)[:200]}",
-                "action": "下次检查会再试;连续几天失败要查上游地址是不是变了"}
+    notes: List[str] = []
+    if isinstance(up_spec, list):
+        # 多个上游(如两个补丁汇总站):各读各的,取版本最高的;读不到的写进说明,不挡住其余的。
+        got, failed = [], []
+        for spec in up_spec:
+            label = _upstream_label(spec)
+            try:
+                got.append((label, read_upstream(spec, repo, get, ls_remote)))
+            except Exception as ex:
+                failed.append(f"{label} 读取失败({type(ex).__name__}: {str(ex)[:120]})")
+        if not got:
+            return {**res, "status": "读取失败", "upstream": "-", "error": ";".join(failed),
+                    "action": "下次检查会再试;连续几天失败要查上游地址是不是变了"}
+        up = max((u for _, u in got), key=lambda u: version_key(u["version"]))
+        notes.append("各上游:" + ";".join(f"{lb} {_short(u['version'])}" for lb, u in got)
+                     + ("" if not failed else ";" + ";".join(failed)) + "。")
+    else:
+        try:
+            up = read_upstream(up_spec, repo, get, ls_remote)
+        except Exception as ex:
+            return {**res, "status": "读取失败", "upstream": "-", "error": f"{type(ex).__name__}: {str(ex)[:200]}",
+                    "action": "下次检查会再试;连续几天失败要查上游地址是不是变了"}
     compare = src.get("compare", "equal")
     res["upstream"] = _short(up["tag"] if compare == "commit" and up.get("tag") else up["version"])
     if up.get("detail"):
         res["detail"] = up["detail"]
-    notes: List[str] = []
     if is_current(cur, up, compare):
         status = "最新"
     elif src.get("lag_is_waiting"):

@@ -3,7 +3,8 @@
 # 陷阱潜伏者的 Fubgun 攻略已在 暗影陷阱.yaml(KN-0026..0059),这里只引用不重复。完整中文笔记在频道文件 2026-12-12-暗影刺客职业调研.md。
 # KN-0088..0100 是只针对刺客升华(双匕)的补充:poe.ninja 分布、三位作者开服当天的角色、主技能数据、分阶段宝石和装备门槛、升华顺序、价格。
 # KN-0101..0106 是刺客各流派伤害对比:中毒公式、伤害模型(research/assassin_dmg_model.py,推算)、增伤层、poe.ninja 不算匕首技能伤害。
-# 没读到的:YouTube 视频内容、Maxroll、Fubgun 终局装备、稀有装备价格(官方交易站拒绝访问)、天赋树具体路线。规则见 docs/kb/README.md。
+# KN-0107..0116 是 2026-12-13 学 ksc小波 的刺客匕首开荒文档和天赋图:哪些天赋点改 Shade 数量(树数据在 research/data/)、小波的循环和天赋规划、带天赋规划重算的伤害对比。同时改了 KN-0084、0095、0096、0100、0103、0104、0106。
+# 没读到的:YouTube 视频内容、小波视频的口述(没有字幕,等转写稿)、Maxroll、Fubgun 终局装备、稀有装备价格(官方交易站拒绝访问)。规则见 docs/kb/README.md。
 entries:
 - id: KN-0060
   claim: 国际服繁中客户端里"暗影刺客"是职业 Shadow 的名字,两个升华是 刺客(Assassin)和 潛伏者(Infiltrator);国服简中叫
@@ -537,14 +538,11 @@ entries:
   applies_to:
   - qa
 - id: KN-0084
-  claim: Peuget2 的夜刃潜伏者(匕首走潜伏者):升华 Stolen Sight → Perfect Crime → Cadigan's Forge
-    / Masterwork;早期进图 Blade of Night + Innervate + Lightning Attunement + Rapid Attacks
-    I、Shroud + Conceal、Ethereal Knives + Brutality I + Retreat I + Deliberation、Herald
-    of Thunder + Concentrated Area + Elemental Armament I、Shadow Assault + Innervate
-    + Lightning Attunement + Deliberation、Shadow Extraction,早期进图加 Eclipse;精魂 90;辅助属性
-    力 10 / 敏 40 / 智 5;蓝耗用 Conservative Casting 解决。作者写明没实测、前期脆、可能贵。
-  why: Peuget2 Mobalytics 攻略(2026-12-12,Creator 标签、非 Verified)。天赋里写的 Dissimulation、Deceptive
-    Coin 在 1.0 数据里查不到,天赋部分可能是旧的。poe.ninja 上潜伏者只有约 1% 用夜刃当主技能。
+  claim: Peuget2 的夜刃潜伏者(匕首走潜伏者):升华 Stolen Sight → Perfect Crime → Cadigan's Forge / Masterwork;早期进图 Blade of Night + Innervate + Lightning Attunement + Rapid Attacks
+    I、Shroud + Conceal、Ethereal Knives + Brutality I + Retreat I + Deliberation、Herald of Thunder + Concentrated Area + Elemental Armament I、Shadow Assault + Innervate
+    + Lightning Attunement + Deliberation、Shadow Extraction,早期进图加 Eclipse;精魂 90;辅助属性 力 10 / 敏 40 / 智 5;蓝耗用 Conservative Casting 解决。作者写明没实测、前期脆、可能贵。
+  why: Peuget2 Mobalytics 攻略(2026-12-12,Creator 标签、非 Verified)。天赋里写的 Dissimulation、Deceptive Coin 是 1.0 主天赋树上的两个大点,各 +1 Shade 上限(KN-0107);12-12 这里记过“在 1.0 数据里查不到”,是我当时没读到树数据,12-13
+    改正。poe.ninja 上潜伏者只有约 1% 用夜刃当主技能。
   confidence: 传说
   evidence:
   - type: url
@@ -554,7 +552,7 @@ entries:
     ref: https://poe.ninja/poe2/builds
     date: '2026-12-12'
   game_version: 1.0.0
-  checked: '2026-12-12'
+  checked: '2026-12-13'
   status: 有效
   refs:
   - Blade of Night
@@ -854,19 +852,14 @@ entries:
   applies_to:
   - gear_targets
 - id: KN-0095
-  claim: 双匕刺客分阶段宝石(我把 SiahZ、Lazy Exile 的分章节路线和 GuyThatDies 69 级角色合起来整理):第 1 章 海滩捡的匕首先别装备,回存档点再拿一把;Shroud
-    + Conceal;毒蛇打击(Renly 给)+ Escalating Poison 或 Corrosion;虚空匕首(Clearfell 的废弃藏匿处)+
-    Brutality I + Retreat I;第二武器组放陷阱武器,用 Shrapnel Trap 打早期 BOSS;Red Vale 打 Rust King
-    拿夜刃。第 2 章 Shroud 加 Second Wind I;暗影突袭(Leitis 给)+ Crescendo I 打 BOSS;Shadow Extraction(Zarka
-    给)。第 3 章起分路:毒路线 31 级拿毒蛇之咬,配 Deadly Poison II / Bursting Plague / Swift Affliction
-    II,毒蛇打击换 Deadly Poison II / Swift Affliction II / Excision,精魂上 Herald of Plague;夜刃路线用
-    Azak Bog 的精魂开 Grim Bargain,夜刃和暗影突袭配 Rapid Attacks II + Brutality II,52 级用第一颗 13
-    阶宝石开 Eclipse + Glorious Carnage。两条路都留虚空匕首 + Brutality II / Deliberation 叠穿刺,以及
-    Bloodstalker + Retreat II。换匕首在 5 / 10 / 16 / 27 / 33 / 49 / 54 / 58 级。
-  why: 第 1–2 章两条路技能一样,来自 SiahZ 分区路线和 Lazy Exile 分章节表(都经 poebuilds.app 转述,存档 2026-12-11);第
-    3 章后的毒路线是从 GuyThatDies 69 级角色的宝石页倒推的,他的攻略文字只读到 1–5 级那段;宝石阶数和角色等级来自 poe2db(夜刃 3
-    阶 6 级、毒蛇之咬 9 阶 31 级、Eclipse 13 阶 52 级)。匕首底子等级来自 poe2db,Simple Dagger poe2db 写
-    10 级、Lazy 写 12 级。1.0 删了间章(KN-0081),任务地点要实地对一下。Lazy 路线 22 级左右就不用毒蛇打击了。
+  claim: 双匕刺客分阶段宝石(我把 SiahZ、Lazy Exile 的分章节路线和 GuyThatDies 69 级角色合起来整理):第 1 章 海滩捡的匕首先别装备,回存档点再拿一把;Shroud + Conceal;毒蛇打击(Renly 给)+ Escalating Poison 或 Corrosion;虚空匕首(Clearfell
+    的废弃藏匿处)+ Brutality I + Retreat I;第二武器组放陷阱武器,用 Shrapnel Trap 打早期 BOSS;Red Vale 打 Rust King 拿夜刃。第 2 章 Shroud 加 Second Wind I;暗影突袭(Leitis 给)+ Crescendo I 打 BOSS;Shadow
+    Extraction(Zarka 给)。第 3 章起分路:毒路线 31 级拿毒蛇之咬,配 Deadly Poison II / Bursting Plague / Swift Affliction II,毒蛇打击换 Deadly Poison II / Swift Affliction II / Excision,精魂上
+    Herald of Plague;夜刃路线用 Azak Bog 的精魂开 Grim Bargain,夜刃和暗影突袭配 Rapid Attacks II + Brutality II,52 级用第一颗 13 阶宝石开 Eclipse + Glorious Carnage。两条路都留虚空匕首 + Brutality II
+    / Deliberation 叠穿刺,以及 Bloodstalker + Retreat II。换匕首在 5 / 10 / 16 / 27 / 33 / 49 / 54 / 58 级。小波的文档(KN-0111)同一条夜刃 / 暗影突袭路线有两处不同:14 级起暗影突袭配 Crescendo I + Concentrated
+    Area 顶掉毒蛇打击当单体主技能;52 级上 Eclipse 和梦魇后不再用毒蛇打击和虚空匕首。
+  why: 第 1–2 章两条路技能一样,来自 SiahZ 分区路线和 Lazy Exile 分章节表(都经 poebuilds.app 转述,存档 2026-12-11);第 3 章后的毒路线是从 GuyThatDies 69 级角色的宝石页倒推的,他的攻略文字只读到 1–5 级那段;宝石阶数和角色等级来自 poe2db(夜刃
+    3 阶 6 级、毒蛇之咬 9 阶 31 级、Eclipse 13 阶 52 级)。匕首底子等级来自 poe2db,Simple Dagger poe2db 写 10 级、Lazy 写 12 级。1.0 删了间章(KN-0081),任务地点要实地对一下。Lazy 路线 22 级左右就不用毒蛇打击了。
   confidence: 推算
   evidence:
   - type: url
@@ -888,7 +881,7 @@ entries:
     ref: https://poe2db.tw/us/Support_Gems
     date: '2026-12-12'
   game_version: 1.0.0
-  checked: '2026-12-12'
+  checked: '2026-12-13'
   status: 有效
   refs:
   - Viper Strike
@@ -905,14 +898,10 @@ entries:
   applies_to:
   - qa
 - id: KN-0096
-  claim: 刺客升华建议顺序:第一次点 First Blood(给 Bloodstalker:冷却 9 秒,击杀回复 15% 生命);第二、三次点 Reaper's
-    Touch(对稀有和传奇怪伤害总增 15%,击杀稀有/传奇怪叠层)和 Prospero's Blade(传奇 BOSS 掉 Prospero's Coins,最多装
-    2 个);第四次按路线:夜刃 + Eclipse 点 Dark Fortune(每秒回 3 点 Darkness,残迹给 5 Shadowcloak),毒路线待定。Lethal
-    Venom(中毒伤害快 30%,过期的普通中毒有几率转成 16 秒坏死中毒)看起来配毒,但它同时让已中普通毒的目标不能再上普通毒,要实测。
-  why: First Blood 第一:三位作者开服当天都先点它(KN-0089),Lazy Exile 开服前计划是"First Blood → Dark Fortune
-    → Reaper's Touch",攻略摘要把 First Blood 叫稳妥的选择。Reaper's Touch 和 Prospero's Blade 是
-    70 级以上角色点得最多的两个(64% / 57%,KN-0088)。Lethal Venom 只有 9% 的刺客点,GuyThatDies 69 级还没点第二个节点;poe2db
-    写转换几率 50%、kami-labs(开服前)写 20%,按 poe2db。这是在 KN-0072"没有共识"之上的取舍,不是实测。
+  claim: 刺客升华建议顺序:第一次点 First Blood(给 Bloodstalker:冷却 9 秒,击杀回复 15% 生命);第二、三次点 Reaper's Touch(对稀有和传奇怪伤害总增 15%,击杀稀有/传奇怪叠层)和 Prospero's Blade(传奇 BOSS 掉 Prospero's Coins,最多装
+    2 个);第四次按路线:夜刃 + Eclipse 点 Dark Fortune(每秒回 3 点 Darkness,残迹给 5 Shadowcloak),小波的文档第四个点的是 Soul Collector(KN-0111),毒路线待定。Lethal Venom(中毒伤害快 30%,过期的普通中毒有几率转成 16 秒坏死中毒)看起来配毒,但它同时让已中普通毒的目标不能再上普通毒,要实测。
+  why: First Blood 第一:三位作者开服当天都先点它(KN-0089),Lazy Exile 开服前计划是"First Blood → Dark Fortune → Reaper's Touch",攻略摘要把 First Blood 叫稳妥的选择。Reaper's Touch 和 Prospero's Blade
+    是 70 级以上角色点得最多的两个(64% / 57%,KN-0088)。Lethal Venom 只有 9% 的刺客点,GuyThatDies 69 级还没点第二个节点;poe2db 写转换几率 50%、kami-labs(开服前)写 20%,按 poe2db。这是在 KN-0072"没有共识"之上的取舍,不是实测。12-13:小波的文档前三个顺序和这条一样。
   confidence: 推算
   evidence:
   - type: url
@@ -934,7 +923,7 @@ entries:
     ref: https://poebuilds.app/builds/eclipse-assassin/
     date: '2026-12-12'
   game_version: 1.0.0
-  checked: '2026-12-12'
+  checked: '2026-12-13'
   status: 有效
   refs:
   - Bloodstalker
@@ -1038,13 +1027,11 @@ entries:
   applies_to:
   - pricing
 - id: KN-0100
-  claim: 如果玩刺客(双匕),1.0 开荒主线选毒:毒蛇打击 + 毒蛇之咬 + 虚空匕首(GuyThatDies 本人角色的打法);备选夜刃 + 暗影突袭
-    + Eclipse(Lazy Exile、SiahZ)。两条路打 BOSS 都带暗影突袭(伤害模型见 KN-0103、KN-0104)。
-  why: 毒的理由:70 级以上 14 个刺客里毒蛇打击 71%、毒蛇之咬 57%、Herald of Plague 64%,夜刃 29%、Eclipse 7%(KN-0088);攻略作者里走毒的
-    GuyThatDies 本人 69 级留在毒,没为 Eclipse 洗点(KN-0089);毒不靠暴击攒 Darkness,1.0 天赋树拿掉了暴击率来源(KN-0080);不受
-    Eclipse 削弱影响(KN-0078)。夜刃的理由:全等级玩的人略多(39% 对 37%)、清图快、分章节攻略更全(KN-0095)。毒的风险:坏死中毒要约
-    20 秒才叠起来(KN-0092),前期打 BOSS 慢;14 个是小样本;GuyThatDies 攻略文字只读到 1–5 级。共同风险:双持每把伤害降 30–35%,两把匕首都要好(KN-0065);第二章中段容易掉队(KN-0082);Shroud
-    手感问题(KN-0085)。这是整理统计和作者角色后的判断,不是实测。伤害模型(KN-0103)里毒蛇打击 + 毒蛇之咬单体只有暗影突袭的约一半到持平,毒没有伤害上的优势;毒仍作主线靠的是高等级玩家的选择和模型算不到的清图,这一点变弱了,上手后按清图手感再定。
+  claim: 如果玩刺客(双匕),1.0 开荒先按暗影突袭 + 夜刃走(小波的文档和天赋图,KN-0111、KN-0112):31 级拿到毒蛇之咬前,不管以后走哪条,暗影突袭单体都是毒蛇打击的约 4 倍,前 29 点天赋各路线几乎一样(KN-0114)。约 30 点天赋以后分岔,选一条并把天赋点到那条上:继续暗影突袭
+    / 夜刃 + Shade(52 级接 Eclipse 和梦魇),或转毒(毒蛇打击 + 毒蛇之咬,天赋去点中毒强度、持续和层数,KN-0110)。两条各自点满后单体接近,天赋不能两头兼顾。默认继续暗影突袭这条;如果游戏里 Shade 在 BOSS 战里活不住(KN-0115),转毒。
+  why: 12-13 改写。12-12 的结论是“主线选毒、备选夜刃”,依据是 70 级以上 14 个刺客多数走毒(KN-0088)和作者角色(KN-0089),当时的伤害模型不带天赋。带天赋规划重算后(KN-0114):开荒段暗影突袭明显强,小波给了完整的分级循环和天赋图,所以开荒先走这条;进图后两条路单体接近(毒
+    602 对 暗影突袭 476–641),高等级多数走毒和模型不矛盾,毒仍是可行的终点。暗影突袭这条的风险:Shade 在 BOSS 战里活不活得住、重复冲刺是否全额没核实(KN-0115);Eclipse 开服前被削(KN-0078);按键多。毒的风险:坏死中毒叠得慢(KN-0092),转过去要洗点。共同风险不变:两把匕首都要好(KN-0065);第二章中段容易掉队(KN-0082);Shroud
+    手感(KN-0085)。清图没法用模型比。这是整理攻略、统计和模型后的判断,不是实测。
   confidence: 推算
   evidence:
   - type: url
@@ -1062,8 +1049,14 @@ entries:
   - type: url
     ref: https://mobalytics.gg/poe-2/tier-list
     date: '2026-12-12'
+  - type: script
+    ref: research/assassin_dmg_model.py
+    date: '2026-12-13'
+  - type: url
+    ref: https://www.bilibili.com/opus/1280254039317020672
+    date: '2026-12-13'
   game_version: 1.0.0
-  checked: '2026-12-12'
+  checked: '2026-12-13'
   status: 有效
   refs:
   - Viper Strike
@@ -1072,17 +1065,18 @@ entries:
   - Blade of Night
   - Shadow Assault
   - Eclipse
+  - Deceptive Coin
+  - Dissimulation
   applies_to:
   - qa
   question: 刺客(双匕)1.0 开荒主技能走哪条?
   candidates:
-  - option: 毒:毒蛇打击 + 毒蛇之咬
+  - option: 暗影突袭 + 夜刃 + Shade(52 级接 Eclipse)
     verdict: 首选
-    reason: 高等级角色多数走这条、作者本人在用、不靠暴击、不受 Eclipse 削弱;代价是坏死中毒叠得慢,单体不如暗影突袭(KN-0103),打 BOSS
-      换暗影突袭
-  - option: 夜刃 + 暗影突袭 + Eclipse
+    reason: 31 级前单体是毒蛇打击的约 4 倍;小波有完整的分级循环和天赋图;Eclipse 开着时是毒的 1.4–2.3 倍。代价:赌 Shade 在 BOSS 战里活得住,按键多
+  - option: 毒:毒蛇打击 + 毒蛇之咬
     verdict: 备选
-    reason: 全等级最多、清图快、攻略最全;Eclipse 开服前被削,要管理 Darkness 和 Glory,按键多
+    reason: 天赋点满后持续输出略高于暗影突袭,高等级角色多数走这条,不靠 Shade;代价是 31 级前弱、坏死中毒叠得慢、从暗影突袭树转过来要洗点
 - id: KN-0101
   claim: 1.0 中毒:每秒造成混沌伤害 = 造成它的那次命中的物理 + 混沌伤害(减伤前)× 20%,默认持续 4 秒,之后不再吃任何伤害加成;闪电、火、冰伤害不进中毒。坏死中毒和普通中毒一样掉血,但不占同时中毒层数上限,也不能被扩散。默认层数上限
     poe2db 没写,EA 时期论坛玩家说默认只有 1 层、超出时只算最强的。加层数的有:双持毒蛇打击 +1、Escalating Poison +1(持续时间总降
@@ -1141,17 +1135,13 @@ entries:
   applies_to:
   - gear_targets
 - id: KN-0103
-  claim: 刺客各主技能单体伤害(伤害模型:同样两把匕首,进图、宝石 16 级、攻速提高 30%、各 4 个辅助):暗影突袭最高;毒蛇打击 + 毒蛇之咬轮换约为它的一半(Shade
-    活 3 个、其他 Shade 重复冲刺按全额算时),重复冲刺若按回响降半约为 3/5 到 3/4,BOSS 打死 Shade 只剩 1 个时两者持平;夜刃普通攻击和虚空匕首(不算穿刺)只有暗影突袭的约
-    1/5 到 1/4,不是单体技能。Eclipse 开着时暗影突袭约是毒的 3 倍。差距在技能不在流派:暗影突袭第二章就有,哪条路都能带,所以不存在"某流派缺一层增伤、追不上"的硬伤;毒路线打
-    BOSS 也该带暗影突袭。
-  why: research/assassin_dmg_model.py(poe2db 逐级数值和辅助数值;假设写在频道文件 assassin_dmg_model_假设.md)。合计(H/秒,H
-    = 一把匕首一次命中):暗影突袭 42.9(挑辅助后 48.8),回响降半 31.5,只活 1 个 Shade 20.2;毒蛇打击 + 毒蛇之咬 19.3(挑辅助后
-    25.8),毒蛇打击单用 9.1;虚空匕首 11.5;夜刃普通 7.9;Eclipse 开着 暗影突袭 116 / 夜刃伏击 44 / 毒 38。结论最依赖两条没核实的机制:暗影突袭其他
-    Shade 重复冲刺是否全额、BOSS 战里 Shade 能活几个。没算:减伤、Ancestral Call、Concentrated Area、穿刺、毒蛇之咬的蛇、Plague
-    Bearer;Eclipse 能开多久不知道;清图没法用这个模型比。和统计的张力:70 级以上 14 个刺客多数走毒,暗影突袭作主技能只占 21%(全部等级
-    22%,KN-0088),可能因为 Shade 在 BOSS 战里活不住、三连击要站桩,或模型漏了东西;poe.ninja 不算匕首技能的伤害(KN-0105),没法用真实角色核对。待核:用户上手后在同一个
-    BOSS 上比暗影突袭和毒的击杀时间。
+  claim: 刺客各主技能单体伤害(伤害模型:同样两把匕首,进图、宝石 16 级、攻速提高 30%、各 4 个辅助):暗影突袭最高;毒蛇打击 + 毒蛇之咬轮换约为它的一半(Shade 活 3 个、其他 Shade 重复冲刺按全额算时),重复冲刺若按回响降半约为 3/5 到 3/4,BOSS 打死 Shade 只剩 1
+    个时两者持平;夜刃普通攻击和虚空匕首(不算穿刺)只有暗影突袭的约 1/5 到 1/4,不是单体技能。Eclipse 开着时暗影突袭约是毒的 3 倍。这组数不带天赋树(12-12 的口径)。12-13 带天赋规划重算(KN-0114)后:31 级前暗影突袭最强不变;约 30 点天赋以后看天赋点在哪条路上,各自点满时毒和暗影突袭单体接近,“毒只有一半”不再成立;“毒路线打
+    BOSS 也带暗影突袭”只在分岔前成立,中毒树上的暗影突袭只有毒的约 1/3。没有哪条路缺一层增伤追不上,这一点不变。
+  why: research/assassin_dmg_model.py(poe2db 逐级数值和辅助数值;假设写在频道文件 assassin_dmg_model_假设.md)。合计(H/秒,H = 一把匕首一次命中):暗影突袭 42.9(挑辅助后 48.8),回响降半 31.5,只活 1 个 Shade 20.2;毒蛇打击
+    + 毒蛇之咬 19.3(挑辅助后 25.8),毒蛇打击单用 9.1;虚空匕首 11.5;夜刃普通 7.9;Eclipse 开着 暗影突袭 116 / 夜刃伏击 44 / 毒 38。结论最依赖两条没核实的机制:暗影突袭其他 Shade 重复冲刺是否全额、BOSS 战里 Shade 能活几个。没算:减伤、Ancestral
+    Call、Concentrated Area、穿刺、毒蛇之咬的蛇、Plague Bearer;Eclipse 能开多久不知道;清图没法用这个模型比。和统计的张力:70 级以上 14 个刺客多数走毒,暗影突袭作主技能只占 21%(全部等级 22%,KN-0088),可能因为 Shade 在 BOSS 战里活不住、三连击要站桩,或模型漏了东西;poe.ninja
+    不算匕首技能的伤害(KN-0105),没法用真实角色核对。待核:用户上手后在同一个 BOSS 上比暗影突袭和毒的击杀时间。12-13:下面“和统计的张力”有了解释,模型当时漏的是天赋树:毒从树上吃到命中伤害、中毒强度、持续时间三层相乘(KN-0110)。
   confidence: 推算
   evidence:
   - *id001
@@ -1176,8 +1166,11 @@ entries:
   - type: url
     ref: https://poe2db.tw/us/Shade
     date: '2026-12-12'
+  - type: script
+    ref: research/assassin_dmg_model.py
+    date: '2026-12-13'
   game_version: 1.0.0
-  checked: '2026-12-12'
+  checked: '2026-12-13'
   status: 有效
   refs:
   - Shadow Assault
@@ -1205,10 +1198,9 @@ entries:
     verdict: 不作单体
     reason: 只有暗影突袭的 1/5 到 1/4,是清图和叠穿刺用的
 - id: KN-0104
-  claim: 开荒阶段(宝石 8 级、每个技能 2 个辅助、还没有毒蛇之咬和 Eclipse)毒蛇打击单用的单体伤害只有暗影突袭的约 1/4 到 1/2(看 Shade
-    活几个),和夜刃普通攻击差不多;所以 31 级拿到毒蛇之咬前,毒路线打 BOSS 也靠暗影突袭(14 级起可用,第二章 Leitis 给,KN-0095)。
-  why: research/assassin_dmg_model.py 开荒档:毒蛇打击(Deadly Poison I + Swift Affliction
-    I)3.1,夜刃 2.5,暗影突袭(Brutality I + Rapid Attacks I)6.1–11.8,虚空匕首 5.2(H/秒)。Crescendo
+  claim: 开荒阶段(宝石 8 级、每个技能 2 个辅助、还没有毒蛇之咬和 Eclipse)毒蛇打击单用的单体伤害只有暗影突袭的约 1/4 到 1/2(看 Shade 活几个),和夜刃普通攻击差不多;所以 31 级拿到毒蛇之咬前,毒路线打 BOSS 也靠暗影突袭(14 级起可用,第二章 Leitis 给,KN-0095)。12-13
+    带天赋规划重算仍成立:29 点时不管怎么点,暗影突袭实战约 28–30、毒蛇打击 6–8(KN-0114)。
+  why: research/assassin_dmg_model.py 开荒档:毒蛇打击(Deadly Poison I + Swift Affliction I)3.1,夜刃 2.5,暗影突袭(Brutality I + Rapid Attacks I)6.1–11.8,虚空匕首 5.2(H/秒)。Crescendo
     I 数值没读到,所以暗影突袭开荒档没算它。和 KN-0100 记的"前期打 BOSS 慢"一致。
   confidence: 推算
   evidence:
@@ -1219,8 +1211,11 @@ entries:
   - type: url
     ref: https://poe2db.tw/us/Shadow_Assault
     date: '2026-12-12'
+  - type: script
+    ref: research/assassin_dmg_model.py
+    date: '2026-12-13'
   game_version: 1.0.0
-  checked: '2026-12-12'
+  checked: '2026-12-13'
   status: 有效
   refs:
   - Viper Strike
@@ -1256,12 +1251,10 @@ entries:
   applies_to:
   - qa
 - id: KN-0106
-  claim: 1.0 双匕刺客各流派还能吃到的增伤层:都能吃 武器物理、宝石等级、伤害提高、攻速、Brutality 额外物理、Darkness 伏击和 Eclipse、Reaper's
-    Touch;天赋树拿掉暴击率后暴击只剩匕首自带约 15%,对命中和中毒一样。毒路线独有:中毒强度(Deadly Poison 总增 75–100%、Swift
-    Affliction 30%、升华小点 12%)、层数(双持 +1、Escalating Poison +1、几件传奇 +1)、坏死中毒绕过上限(毒蛇之咬、Lethal
-    Venom),但闪电火冰不进中毒。命中路线独有:Shade(暗影突袭的冲刺次数随 Shade 数增加,"+1 Shade 上限""Shade 伤害提高"词条)、Eclipse
-    里 Shade 回响、附加闪电和 Lightning Attunement。虚空匕首的穿刺:1.0 上限降到 20 层,天赋树穿刺来源被拿掉,会上穿刺的命中不能引爆穿刺,要别的技能来引爆。没有哪条路缺一层让它追不上,差距来自暗影突袭的
-    Shade 冲刺(KN-0103)。
+  claim: 1.0 双匕刺客各流派还能吃到的增伤层:都能吃 武器物理、宝石等级、伤害提高、攻速、Brutality 额外物理、Darkness 伏击和 Eclipse、Reaper's Touch;天赋树拿掉暴击率后暴击只剩匕首自带约 15%,对命中和中毒一样。毒路线独有:中毒强度(Deadly Poison 总增
+    75–100%、Swift Affliction 30%、升华小点 12%)、层数(双持 +1、Escalating Poison +1、几件传奇 +1)、坏死中毒绕过上限(毒蛇之咬、Lethal Venom),但闪电火冰不进中毒。命中路线独有:Shade(暗影突袭的冲刺次数随 Shade 数增加,"+1 Shade
+    上限""Shade 伤害提高"词条)、Eclipse 里 Shade 回响、附加闪电和 Lightning Attunement。虚空匕首的穿刺:1.0 上限降到 20 层,天赋树穿刺来源被拿掉,会上穿刺的命中不能引爆穿刺,要别的技能来引爆。12-13 补:天赋树上命中路线有两个 Shade 上限 +1 大点和 Shade
+    持续时间点(KN-0107、KN-0108),毒路线有两个中毒层数 +1 大点和中毒强度、持续点(KN-0110),匕首还有 Shade 上限后缀(KN-0109);这些互不通用,两条路共用的只有前约 30 点通用攻击伤害。没有哪条路缺一层让它追不上;带天赋规划后两条路单体接近(KN-0114)。
   why: KN-0080(天赋树改动)、KN-0101(中毒公式)、poe2db Shade / Darkness / Impale / Assassin 页和辅助宝石页。是把读到的规则按流派归类,不是实测。
   confidence: 推算
   evidence:
@@ -1283,8 +1276,12 @@ entries:
   - type: url
     ref: https://poe2db.tw/us/Escalating_Poison
     date: '2026-12-12'
+  - type: data
+    ref: research/data/shadow_passive_tree_1_0.json
+    n: 2386
+    date: '2026-12-13'
   game_version: 1.0.0
-  checked: '2026-12-12'
+  checked: '2026-12-13'
   status: 有效
   refs:
   - Deadly Poison II
@@ -1294,5 +1291,264 @@ entries:
   - Ethereal Knives
   - Brutality II
   - Eclipse
+  - Deceptive Coin
+  - Dissimulation
+  - Stacking Toxins
+  - Building Toxins
   applies_to:
   - qa
+- id: KN-0107
+  claim: 1.0 天赋树上改 Shade(幽影)数量上限的点只有两个大点:Deceptive Coin(+1 Shade 上限)和 Dissimulation(+1 Shade 上限,Shade 生命 +25%);刺客升华里没有加上限的点。默认上限 3,两个都点是 5。从暗影起点最少 17 点能到其中任意一个,24
+    点拿齐(两条路在第 10 点附近分开)。按“主天赋点 = 等级 - 1 + 任务点”估,最早约 16 级能有 4 个、约 21 级能有 5 个;小波的开荒图是第二章末 29 点拿到第一个、第三章末 41 点拿齐(KN-0112)。
+  why: 取自 Path of Building PoE2 的 1.0 树数据(commit 868135a,2026-12-12),暗影起点 22 点范围内的节点另存在 research/data/shadow_passive_tree_1_0.json;最少点数是脚本按连线算的最短路(research/assassin_dmg_model.py
+    的 min_points),已排除要别的升华才能点的节点。12-12 我在 KN-0084 记过这两个点“在 1.0 数据里查不到”,是当时没读到树数据,已改。各章给几个任务点没核实,所以等级是估的。
+  confidence: 数据
+  evidence:
+  - type: data
+    ref: research/data/shadow_passive_tree_1_0.json
+    n: 2386
+    date: '2026-12-13'
+  - type: url
+    ref: https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/868135ae474ee4014a32e3bd6a4a1d7a6e1ad4e9/src/TreeData/1_0/tree.lua
+    date: '2026-12-13'
+  - type: script
+    ref: research/assassin_dmg_model.py
+    date: '2026-12-13'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - Deceptive Coin
+  - Dissimulation
+  - Shadow Assault
+  applies_to:
+  - qa
+- id: KN-0108
+  claim: 1.0 天赋树上其他和 Shade 有关的点:Shade 持续时间小点 7 个(各 15%)和 A Debt to Darkness(Shade 持续 +20%、Darkness 上限 +5,最少 16 点);“Shade 伤害提高 12%”小点 5 个;Whispers from the Dark(Shade
+    2 米内的敌人 Haunted,15 点);Veil Beyond Death(Your Shades are Spectral,19 点);Substitution(Shade 受到伤害的 10% 回复成你的生命,Shade 生命 +25%,15 点);Shade 生命小点若干;涂油专属的 Prospero's
+    Due(每消耗一个暴击球多造一个 Shade)。Shade 默认持续 6 秒,吃“技能效果持续时间”。
+  why: 同 KN-0107 的树数据。Haunted 和 Spectral 的具体效果在 poe2db 的 Shade 页(储存副本 2026-12-12)没有定义,待核。Shade 生命的点对“BOSS 战里 Shade 活不活得住”有用,但 Shade 基础生命没查到,模型没算。
+  confidence: 数据
+  evidence:
+  - type: data
+    ref: research/data/shadow_passive_tree_1_0.json
+    n: 2386
+    date: '2026-12-13'
+  - type: url
+    ref: https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/868135ae474ee4014a32e3bd6a4a1d7a6e1ad4e9/src/TreeData/1_0/tree.lua
+    date: '2026-12-13'
+  - type: url
+    ref: https://poe2db.tw/us/Shade
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - A Debt to Darkness
+  - Veil Beyond Death
+  - Whispers from the Dark
+  - Substitution
+  applies_to:
+  - qa
+- id: KN-0109
+  claim: 天赋树以外能加 Shade 上限或持续时间的来源(poe2db):匕首后缀 of Nightfall(55 级)+1 Shade 上限;深渊后缀 of Kurgal(65 级)+1 Shade 上限,或 Shade 持续 20–30%;深渊前缀 Kurgal's:Shade 伤害提高 60–79%;珠宝后缀
+    of Night:Shade 持续 10–15%;暗影突袭品质:Shade 持续 0–20%。所以两把匕首各带一条 +1,加上两个天赋大点(KN-0107),上限是 7。匕首底子本身不加 Shade 上限:poe2db 匕首页没有 Kris Knife 这个底子,Phantom Kris(49 级)和 Spectral
+    Kris(76 级)给的是 Darkness 上限 +5–7。
+  why: poe2db 的 Shade 页(储存副本 2026-12-12 03:05 UTC)和匕首页(储存副本 2026-12-12 13:32 UTC)。一篇英文攻略(MasterT)说“Kris Knife 底子每把 +1 Shade 上限、树 + 两把 = 7”,和 poe2db 的底子表对不上,按 poe2db;7
+    这个数两边一致,只是来源不同(后缀,不是底子)。Shade 页还列了辅助 Overabundance I / II / III(提高上限、缩短持续,III 上限翻倍),能不能作用到 Shade 上限没核实,待核。这条决定暗影突袭路线买匕首时要不要找 Shade 上限后缀(价值见 KN-0116)。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://poe2db.tw/us/Shade
+    date: '2026-12-12'
+  - type: url
+    ref: https://poe2db.tw/us/Daggers
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - Phantom Kris
+  - Spectral Kris
+  - Shadow Assault
+  applies_to:
+  - gear_targets
+  - templates
+- id: KN-0110
+  claim: 1.0 天赋树上暗影够得着的中毒点:Stacking Toxins(可同时多中 1 层毒,中毒强度降 20%,最少 17 点)、Building Toxins(多 1 层,中毒持续降 20%,20 点)、Crippling Toxins(中毒强度 +25%,14 点)、Leeching Toxins(+30%,17
+    点)、Low Tolerance(对没中毒的目标强度 +60%,13 点)、Lasting Toxins(中毒持续 +40%,技能效果持续 +10%,16 点)、Escalating Toxins(近期每上一层毒持续 +10%,最多 100%,19 点),另有一批中毒强度 / 伤害型异常持续 / “中毒伤害更快”的小点;额外混沌:Madness
+    in the Bones(物理的 8% 作为额外混沌,16 点)、Pure Chaos(伤害的 11% 作为额外混沌,21 点)。暗影附近没有“暴击率提高”的点,只有暴击伤害。
+  why: 同 KN-0107 的树数据。这改了 KN-0106 里“中毒层数只来自双持、Escalating Poison 和传奇”的说法:树上还有两个 +1 层的大点。中毒按命中算(KN-0101),所以树上的命中伤害、中毒强度、持续时间三层是相乘的,毒路线吃天赋比命中路线多一层(KN-0114)。
+  confidence: 数据
+  evidence:
+  - type: data
+    ref: research/data/shadow_passive_tree_1_0.json
+    n: 2386
+    date: '2026-12-13'
+  - type: url
+    ref: https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/868135ae474ee4014a32e3bd6a4a1d7a6e1ad4e9/src/TreeData/1_0/tree.lua
+    date: '2026-12-13'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - Stacking Toxins
+  - Building Toxins
+  - Crippling Toxins
+  - Leeching Toxins
+  - Lasting Toxins
+  - Viper Strike
+  - Viper's Bite
+  applies_to:
+  - qa
+- id: KN-0111
+  claim: ksc小波《暗影/刺客匕首开荒教程》(B 站文档,2026-12-13 00:15 版)的打法:1–5 级 Shroud → 毒蛇打击;6–51 级清图 Shroud → 夜刃(从怪群边上潜行冲进去,潜行中击杀会重置 Shroud),怪硬时 Shroud → 虚空匕首 → 夜刃;单体 6–13 级 夜刃
+    → Shroud → 虚空匕首两次 → 毒蛇打击,14–51 级把毒蛇打击换成暗影突袭(潜行中用暗影突袭直接打终结击,出潜行后打完整连段,终结击让场上的 Shade 跟着冲刺);52 级上 Eclipse 和梦魇(Nightmare):清图开 Eclipse 连按夜刃,单体贴身 夜刃 → Shroud → 连按暗影突袭
+    → Shade 满了开梦魇,Eclipse 好了就开;52 级后不再用毒蛇打击和虚空匕首。宝石:Shroud + Conceal;夜刃 + Lightning Attunement + Innervate(6 级),后加 Brutality II、Vampirism、Rapid Attacks I;暗影突袭 + Crescendo
+    I + Concentrated Area(14 级),后加 Brutality II;精魂 Jagged Edge(10 级)。升华顺序 First Blood → Reaper's Touch → Prospero's Blade → Soul Collector。
+  why: 作者文档的文字,不是视频口述:视频(BV1NNyNznEXF,6 分 20 秒,2026-12-12 发)没有字幕,口述内容等转写稿,还没读到。这是一位作者开服第二天的开荒路线,没有实测对比。和 KN-0095 的差别:暗影突袭 14 级起就顶掉毒蛇打击当单体主技能,带 Concentrated Area;和
+    KN-0096 的差别:第四个升华点 Soul Collector。梦魇的数值没查到,模型没算(KN-0114)。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://www.bilibili.com/opus/1280254039317020672
+    date: '2026-12-13'
+  - type: url
+    ref: https://www.bilibili.com/video/BV1NNyNznEXF/
+    date: '2026-12-13'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - Shadow Assault
+  - Blade of Night
+  - Shroud
+  - Ethereal Knives
+  - Viper Strike
+  - Eclipse
+  - Crescendo I
+  - Concentrated Area
+  applies_to:
+  - qa
+- id: KN-0112
+  claim: ksc小波开荒文档的三张天赋图(我对到树数据上的结果):第一章 16 点,全是攻击伤害和技能速度(Nimble Hands、Weak Points、Concussive Attack、Careful Planning);第二章 29 点,加 Killer Instinct、Deceptive Coin(Shade
+    上限 4)和两个 Shade 持续小点;第三章 41 点,加 Dissimulation(上限 5)、A Debt to Darkness、再两个 Shade 持续小点(合计 Shade 持续 +80%,6 秒变 10.8 秒)、伏击伤害和 Darkness 上限 +10。第三章起两套武器组各 10 点:组 1 标“单体伤害”(Distracted
+    Target、Tenfold Attacks、Staggering Palm),组 2 标“伏击伤害”(From the Shadows、Eye for Trouble、Forcewave)。也就是这条路线从约 17 点起一直往 Shade 上限和持续时间上点,不点中毒。
+  why: 文档只给图,没有节点表;我把截图里点亮的连线按颜色对到树数据的坐标上(三张图都过了连通检查:从暗影起点能点出来),节点编号写在 research/assassin_dmg_model.py 的 KSC_PLANS。个别小点可能对错,大点都放大核过。第三章那张图还给了 Maxroll 的树链接,Maxroll
+    不让程序读,没看。文档正文没写 Shade 数量,数量是从图里的两个大点读出来的(KN-0107)。
+  confidence: 推算
+  evidence:
+  - type: url
+    ref: https://www.bilibili.com/opus/1280254039317020672
+    date: '2026-12-13'
+  - type: data
+    ref: research/data/shadow_passive_tree_1_0.json
+    n: 2386
+    date: '2026-12-13'
+  - type: script
+    ref: research/assassin_dmg_model.py
+    date: '2026-12-13'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - Deceptive Coin
+  - Dissimulation
+  - A Debt to Darkness
+  - Killer Instinct
+  - Distracted Target
+  - From the Shadows
+  applies_to:
+  - qa
+- id: KN-0113
+  claim: ksc小波开荒文档的装备词条优先级(夜刃 / 暗影突袭路线):武器 物理 > 闪电 > 冰火 = 近战技能等级;手套和戒指 物理 > 闪电 > 冰火 > 抗性 ≥ 生命;鞋子 移速;项链 近战技能等级 > 精魂。
+  why: 作者文档原文的排序。和 KN-0102 不冲突:命中路线闪电伤害有用(夜刃带 Lightning Attunement),毒路线闪电不进中毒,所以毒路线只认物理。附加物理两条路都排第一。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://www.bilibili.com/opus/1280254039317020672
+    date: '2026-12-13'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - Blade of Night
+  - Shadow Assault
+  - Lightning Attunement
+  applies_to:
+  - gear_targets
+- id: KN-0114
+  claim: 带天赋规划重算刺客单体伤害(天赋点是模型的输入;实战 = 每打 3 秒躲 2 秒):(1) 天赋点在哪条路上比选哪条路影响大。进图时暗影突袭树上的毒只有中毒树的约 1/4,中毒树上的暗影突袭只有暗影突袭树的约 2/5,不能两头兼顾。(2) 31 级拿到毒蛇之咬前,不管怎么点,暗影突袭都是毒蛇打击的约 4
+    倍(29 点时 28–30 对 6–8);前 29 点各规划几乎一样,都是通用攻击伤害。(3) 约 30 点以后分岔。各自点满:第三章末(41 + 10 点)毒 93 对 暗影突袭 76–84;进图(89 + 20 点)毒 602 对 暗影突袭 476,两把匕首各带 Shade 上限 +1 时 641。也就是持续输出两条路接近,毒略高。(4)
+    Eclipse 开着时暗影突袭是毒的 1.4–1.7 倍,带 Shade 匕首 2.3 倍。(5) 开打头 20 秒:进图 毒 527 对 暗影突袭 437–470(带 Shade 匕首 563),差距比持续输出小。
+  why: research/assassin_dmg_model.py(2026-12-13 版,默认输出;假设见同目录 assassin_dmg_model_假设.md)。规划:小波的三张图(KN-0112),以及模型自己贪心配的暗影突袭树和中毒树(所有点都花在伤害上,不留生命防御,所以绝对数偏高,只比倍数)。这改了
+    KN-0103 的“毒只有暗影突袭一半”:那是不带天赋算的。毒从树上吃到命中伤害、中毒强度、持续时间三层相乘(KN-0110),所以高等级角色多数走毒(KN-0088)解释得通。没核实的地方和 KN-0103 一样:其他 Shade 重复冲刺是否全额、BOSS 战里 Shade 活多久(影响见 KN-0115),加上坏死中毒有没有层数上限(中毒树的高数字靠毒蛇之咬把毒转成坏死、再靠持续时间叠层)。没算:梦魇(Shade
+    上限越高越值,52 级后暗影突袭这边少算)、暴击、减伤、清图。条件词条的生效比例(致盲 70%、满血 50% 等)是假设。
+  confidence: 推算
+  evidence:
+  - type: script
+    ref: research/assassin_dmg_model.py
+    date: '2026-12-13'
+  - type: data
+    ref: research/data/shadow_passive_tree_1_0.json
+    n: 2386
+    date: '2026-12-13'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - Shadow Assault
+  - Viper Strike
+  - Viper's Bite
+  - Deceptive Coin
+  - Dissimulation
+  - Stacking Toxins
+  - Eclipse
+  applies_to:
+  - qa
+- id: KN-0115
+  claim: 小波天赋图里 Shade 那些点值多少(伤害模型,实战):两个 Shade 上限大点合计约占暗影突袭伤害的 1/3(去掉后第二章末 -20%,第三章末和进图 -33% 到 -35%);Shade 持续时间的点在第三章末值 16%(打 2 秒躲 3 秒的 BOSS 值 33%),进图后攻速够快、6 秒也叠得满,只在上限
+    7 且 BOSS 难打时还值约 19%。和模型自己配的纯伤害树比,小波的 29 点低 6%、41 点低 9%,开打头 20 秒低 19%(5 个 Shade 要叠一会儿);换来的是 Eclipse 和梦魇里更多的 Shade。这笔投入赌两件没核实的事:其他 Shade 重复冲刺若按回响降半,小波规划 -29% 到
+    -35%;Shade 若只活 2 秒就被打死,-46%(第二章末)/ -55%(第三章末)/ -35%(进图),这时纯伤害树更好。结论:开荒照小波的树点到 29 点不亏;要不要继续点到 5 个上限,等游戏里看到 Shade 在 BOSS 战里活得住再定。
+  why: research/assassin_dmg_model.py 2026-12-13 版的“拆开看”和“开打头 20 秒”两段。待核(游戏里看):暗影突袭终结击时其他 Shade 的冲刺伤害是不是和新 Shade 一样;打章节 BOSS 时 Shade 能不能活到下一次终结击。
+  confidence: 推算
+  evidence:
+  - type: script
+    ref: research/assassin_dmg_model.py
+    date: '2026-12-13'
+  - type: data
+    ref: research/data/shadow_passive_tree_1_0.json
+    n: 2386
+    date: '2026-12-13'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - Deceptive Coin
+  - Dissimulation
+  - A Debt to Darkness
+  - Shadow Assault
+  applies_to:
+  - qa
+- id: KN-0116
+  claim: 暗影突袭路线买匕首:55 级起找带后缀“+1 to Shade Limit”的匕首。两把都带时 Shade 上限从 5 到 7,模型里暗影突袭持续输出 +35%(进图 476 → 641),Eclipse 开着 +37%;折到每把约 +16%。这条后缀只对暗影突袭 / Shade 路线有用,毒路线不要为它付钱。前提和
+    KN-0115 一样:Shade 在 BOSS 战里活得住、重复冲刺是全额。
+  why: 后缀来源见 KN-0109(poe2db);数值来自 research/assassin_dmg_model.py 2026-12-13 版进图档“两把匕首各带 Shade 上限 +1”那一行。和物理词条怎么取舍没算(要知道同价位能买到多少物理),待核:有价格抽样后按“每 D 提高多少”比。
+  confidence: 推算
+  evidence:
+  - type: script
+    ref: research/assassin_dmg_model.py
+    date: '2026-12-13'
+  - type: url
+    ref: https://poe2db.tw/us/Shade
+    date: '2026-12-12'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - Shadow Assault
+  - Deceptive Coin
+  - Dissimulation
+  applies_to:
+  - gear_targets
+  - templates

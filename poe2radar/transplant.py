@@ -52,6 +52,11 @@ def engine_patch(doc: Dict) -> Optional[str]:
     return (doc.get("versionStamp") or {}).get("gamePatch") or doc.get("gamePatch")
 
 
+def engine_data_patch(doc: Dict) -> Optional[str]:
+    """引擎数据版本(targetGamePatch);旧引擎没有时退回 gamePatch。"""
+    return (doc.get("versionStamp") or {}).get("targetGamePatch") or engine_patch(doc)
+
+
 def full_metrics(partial: Dict[str, Dict], baseline: Dict[str, float]) -> Dict[str, Dict]:
     out = {k: {"before": v, "after": v, "delta": 0, "deltaPct": 0.0} for k, v in baseline.items()}
     out.update(partial)
@@ -216,7 +221,11 @@ def _load_and_check(code_file: str, runner: Optional[Runner], game_version: Opti
     run(["load", "--file", code_file], runner)
     doc = run(["summary"], runner)
     if game_version:
-        precheck_engine(engine_patch(doc), game_version)
+        precheck_engine(engine_data_patch(doc), game_version)
+        vs = doc.get("versionStamp") or {}
+        if vs.get("patchMismatch"):
+            raise PrecheckError(f"你的 build 用的是 {vs.get('gamePatch')} 版数据,引擎是 {vs.get('targetGamePatch')}:"
+                                "先导入新赛季角色再跑")
     return doc
 
 

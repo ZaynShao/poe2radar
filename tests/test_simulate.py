@@ -1,4 +1,5 @@
 import json
+import os
 import shutil
 
 import pytest
@@ -114,6 +115,18 @@ def test_run_load_only_file_form(args):
         simulate.run(args, runner=lambda c: '{"ok": true}')
 
 
+def test_default_engine_path(monkeypatch):
+    import importlib
+    monkeypatch.delenv("POB2_BIN", raising=False)
+    try:
+        importlib.reload(simulate)
+        assert str(simulate.POB2_BIN).endswith(".local/share/pob4agents2/bin/pob2")
+    finally:
+        monkeypatch.undo()
+        importlib.reload(simulate)
+
+
+@pytest.mark.skipif(os.environ.get("POE2RADAR_REAL_POB") != "1", reason="真引擎冒烟默认关;POE2RADAR_REAL_POB=1 开启")
 @pytest.mark.skipif(not shutil.which(str(simulate.POB2_BIN)) and not simulate.POB2_BIN.exists(),
                     reason="本机没有 pob4agents")
 def test_smoke_real_tool(tmp_path):
@@ -126,7 +139,13 @@ def test_smoke_real_tool(tmp_path):
                     encoding="utf-8")
     item = "Rarity: RARE\nTest Shell\nWyrmscale Coat\nItem Level: 82\nImplicits: 0\n+190 to maximum Life\n"
     rec = simulate.simulate_equip(code, "Body Armour", item, "冒烟", out_dir=tmp_path / "sims", today="2026-12-12")
-    assert "TotalEHP" in rec["metrics"] and "CombinedDPS" in rec["metrics"]
+    try:
+        assert "TotalEHP" in rec["metrics"] and "CombinedDPS" in rec["metrics"]
+    finally:
+        try:
+            simulate.run(["stop"])
+        except Exception:
+            pass
 
 
 def test_record_build_traceability(tmp_path):

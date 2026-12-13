@@ -206,6 +206,11 @@ def test_yaml_error_is_readable(tmp_path, monkeypatch, capsys):
     assert "entries.yaml: YAML 格式错(第" in err and "Traceback" not in err
 
 
+def test_norm_version_pads_to_three():
+    assert kb.norm_version("1.0") == "1.0.0" and kb.norm_version("0.5") == "0.5.0"
+    assert kb.norm_version("0.5.5.10") == "0.5.5" and kb.norm_version(None) == "None"
+
+
 def test_norm_version_used_for_lag_and_sim(tmp_path):
     assert kb.norm_version("0.5.5.10") == "0.5.5" and kb.norm_version("0.5.5") == "0.5.5"
     assert kb.version_lag([E(game_version="0.5.5")], "0.5.5.10") == []

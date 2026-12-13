@@ -20,13 +20,14 @@ def core(dps, phys=1000.0):
     return c
 
 
-def fake(calls, patch="1.0.0"):
+def fake(calls, patch="1.0", target="1.0.0", mismatch=False):
     state = {"xml": None}
 
     def r(cmd):
         calls.append(cmd)
         sub = cmd[3]
-        base = {"ok": True, "pob2Version": "0.25.0", "gamePatch": patch, "versionStamp": {"gamePatch": patch}}
+        base = {"ok": True, "pob2Version": "0.25.0", "gamePatch": patch,
+                "versionStamp": {"gamePatch": patch, "targetGamePatch": target, "patchMismatch": mismatch}}
         if sub == "load":
             state["xml"] = pobxml.decode(Path(cmd[5]).read_text(encoding="utf-8"))
             return json.dumps(dict(base, loaded=True))
@@ -59,9 +60,16 @@ def test_run_compare_record(tmp_path):
     assert cmp_call[4] == "--file" and not cmp_call[5].startswith("http")
 
 
+def test_patch_mismatch_blocks_before_any_record(tmp_path):
+    with pytest.raises(tp.PrecheckError, match="先导入新赛季角色"):
+        tp.run_transplant(REF, USER, runner=fake([], patch="0.5", target="1.0.0", mismatch=True), out_dir=tmp_path / "s",
+                          reports_dir=tmp_path / "r", today="2026-12-14", game_version="1.0.0")
+    assert not list(tmp_path.rglob("*.json"))
+
+
 def test_engine_precheck_blocks_before_any_record(tmp_path):
-    with pytest.raises(tp.PrecheckError):
-        tp.run_transplant(REF, USER, runner=fake([], patch="0.5.5"), out_dir=tmp_path / "s",
+    with pytest.raises(tp.PrecheckError, match="引擎数据"):
+        tp.run_transplant(REF, USER, runner=fake([], patch="0.5.5", target="0.5.5"), out_dir=tmp_path / "s",
                           reports_dir=tmp_path / "r", today="2026-12-14", game_version="1.0.0")
     assert not list(tmp_path.rglob("*.json"))
 

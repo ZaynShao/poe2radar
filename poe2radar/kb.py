@@ -139,8 +139,11 @@ def check(entries: List[Dict], repo: Path) -> List[str]:
 
 
 def norm_version(v) -> str:
-    """游戏版本只比前三段:0.5.5.10 -> 0.5.5。"""
-    return ".".join(str(v).split(".")[:3])
+    """游戏版本只比前三段,不足补 0:0.5.5.10 -> 0.5.5,1.0 -> 1.0.0。"""
+    parts = str(v).split(".")[:3]
+    if v is None:
+        return "None"
+    return ".".join(parts + ["0"] * (3 - len(parts)))
 
 
 def _sim_problem(path: Path, stem: str, game_version):

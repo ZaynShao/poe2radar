@@ -17,7 +17,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Callable, Dict, List, Optional
 
-POB2_BIN = Path(os.environ.get("POB2_BIN", str(Path.home() / "tools/pob4agents/poe2-v0.1.18/pob2")))
+POB2_BIN = Path(os.environ.get("POB2_BIN", str(Path.home() / ".local/share/pob4agents2/bin/pob2")))
 ALLOWED = ("load", "what-if", "summary", "compare", "export", "status", "stop")
 METRICS = ("CombinedDPS", "TotalEHP", "Life", "Spirit", "FireResist", "ColdResist", "LightningResist",
            "ChaosResist", "Evasion", "Armour", "EnergyShield",

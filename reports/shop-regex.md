@@ -24,7 +24,7 @@
 
 ## 换装点 1:巫婆小刀(Crone Knife)、簡易匕首(Simple Dagger)
 
-底子需求等级 6–12(说明书数据);Weapon 1 / Weapon 2。要同时满足:底子是上面之一;Adds # to # Physical Damage(有就行,门槛 T9)。
+底子需求等级 6–12(说明书 0.5.5.10 数据,1.0 可能不同);Weapon 1 / Weapon 2。要同时满足:底子是上面之一;Adds # to # Physical Damage(有就行,门槛 T9)。
 
 繁中(35 字):
 
@@ -40,7 +40,7 @@
 
 ## 换装点 2:剝皮刀(Skinning Knife)
 
-底子需求等级 16(说明书数据);Weapon 1 / Weapon 2。要同时满足:底子是上面之一;Adds # to # Physical Damage(第一个数 ≥6,门槛 T7)。
+底子需求等级 16(说明书 0.5.5.10 数据,1.0 可能不同);Weapon 1 / Weapon 2。要同时满足:底子是上面之一;Adds # to # Physical Damage(第一个数 ≥6,门槛 T7)。
 
 繁中(40 字):
 
@@ -56,7 +56,7 @@
 
 ## 换装点 3:紋刻小刀(Engraved Knife)、黑曜石匕首(Obsidian Dagger)
 
-底子需求等级 27–33(说明书数据);Weapon 1 / Weapon 2。要同时满足:底子是上面之一;#% increased Physical Damage(≥50,门槛 ≥50);Adds # to # Physical Damage(第一个数 ≥6,门槛 T7)。
+底子需求等级 27–33(说明书 0.5.5.10 数据,1.0 可能不同);Weapon 1 / Weapon 2。要同时满足:底子是上面之一;#% increased Physical Damage(≥50,门槛 ≥50);Adds # to # Physical Damage(第一个数 ≥6,门槛 T7)。
 
 繁中(84 字):
 
@@ -72,7 +72,7 @@
 
 ## 换装点 4:格擋匕首(Parrying Dagger)
 
-底子需求等级 52(说明书数据);Weapon 1 / Weapon 2。要同时满足:底子是上面之一;#% increased Physical Damage(≥75,门槛 ≥75);Adds # to # Physical Damage(第一个数 ≥6,门槛 T7)。
+底子需求等级 52(说明书 0.5.5.10 数据,1.0 可能不同);Weapon 1 / Weapon 2。要同时满足:底子是上面之一;#% increased Physical Damage(≥75,门槛 ≥75);Adds # to # Physical Damage(第一个数 ≥6,门槛 T7)。
 
 繁中(78 字):
 

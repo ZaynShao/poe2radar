@@ -19,7 +19,9 @@ from typing import Callable, Dict, List, Optional
 POB2_BIN = Path(os.environ.get("POB2_BIN", str(Path.home() / "tools/pob4agents/poe2-v0.1.18/pob2")))
 ALLOWED = ("load", "what-if", "summary", "compare", "export", "status", "stop")
 METRICS = ("CombinedDPS", "TotalEHP", "Life", "Spirit", "FireResist", "ColdResist", "LightningResist",
-           "ChaosResist", "Evasion", "Armour", "EnergyShield")
+           "ChaosResist", "Evasion", "Armour", "EnergyShield",
+           "PhysicalMaximumHitTaken", "FireMaximumHitTaken", "ColdMaximumHitTaken", "LightningMaximumHitTaken",
+           "ChaosMaximumHitTaken", "DeflectChance", "EffectiveBlockChance")
 SIMS = Path("data/research/sims")
 Runner = Callable[[List[str]], str]
 
@@ -61,9 +63,44 @@ def _next_id(out_dir: Path, today: str) -> str:
     return f"{today}-{n:03d}"
 
 
+def build_block(code: str, meta: Optional[Dict]) -> Dict:
+    b = {"sha": hashlib.sha256(code.strip().encode()).hexdigest()[:12]}
+    b.update({k: v for k, v in (meta or {}).items() if v is not None})
+    return b
+
+
+def write_record(rec: Dict, out_dir: Path, today: str) -> Dict:
+    """给 rec 分配 <today>-NNN 编号并独占写入 out_dir/<id>.json(并发时自动顺延)。"""
+    out_dir = Path(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    while True:
+        rec["id"] = _next_id(out_dir, today)
+        try:
+            with open(out_dir / f"{rec['id']}.json", "x", encoding="utf-8") as fh:
+                fh.write(json.dumps(rec, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+            return rec
+        except FileExistsError:
+            continue
+
+
+def summary_metrics(doc: Dict) -> Dict[str, float]:
+    core = doc.get("coreStats") or {}
+    return {k: core[k] for k in METRICS if isinstance(core.get(k), (int, float))}
+
+
+def metric_pairs(before: Dict[str, float], after: Dict[str, float]) -> Dict[str, Dict]:
+    out = {}
+    for k in METRICS:
+        if k in before and k in after:
+            b, a = before[k], after[k]
+            out[k] = {"before": b, "after": a, "delta": a - b,
+                      "deltaPct": round((a - b) / b * 100, 2) if b else 0.0}
+    return out
+
+
 def simulate_equip(build_code_file: Path, slot: str, item_text: str, note: str, runner: Optional[Runner] = None,
                    out_dir: Path = SIMS, today: Optional[str] = None,
-                   build_meta: Optional[Dict] = None) -> Dict:
+                   build_meta: Optional[Dict] = None, extra: Optional[Dict] = None) -> Dict:
     today = today or datetime.now().strftime("%Y-%m-%d")
     code = Path(build_code_file).read_text(encoding="utf-8").strip()
     run(["load", "--file", str(build_code_file)], runner)
@@ -77,23 +114,13 @@ def simulate_equip(build_code_file: Path, slot: str, item_text: str, note: str, 
     delta = res.get("delta") or {}
     out_dir = Path(out_dir)
     rec = {"id": "", "date": today, "kind": "equip", "slot": slot, "item_text": item_text,
-           "note": note, "build": {"sha": hashlib.sha256(code.encode()).hexdigest()[:12],
-                                   "source": str(build_code_file)},
+           "note": note, "build": build_block(code, {"source": str(build_code_file), **(build_meta or {})}),
            "metrics": {k: {f: delta[k][f] for f in ("before", "after", "delta", "deltaPct")}
                        for k in METRICS if k in delta},
            "warnings": res.get("warnings") or [], "pob2Version": res.get("pob2Version"),
            "gamePatch": res.get("gamePatch"), "tool": "pob4agents"}
-    rec["build"].update({k: v for k, v in (build_meta or {}).items() if v is not None})
-    out_dir.mkdir(parents=True, exist_ok=True)
-    while True:
-        rec["id"] = _next_id(out_dir, today)
-        try:
-            with open(out_dir / f"{rec['id']}.json", "x", encoding="utf-8") as fh:
-                fh.write(json.dumps(rec, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
-            break
-        except FileExistsError:
-            continue
-    return rec
+    rec.update(extra or {})
+    return write_record(rec, out_dir, today)
 
 
 def _summary(rec: Dict) -> str:

@@ -168,3 +168,32 @@ def test_run_allows_compare_file():
     calls = []
     simulate.run(["compare", "--file", "x.txt"], runner=lambda c: (calls.append(c), '{"ok": true}')[1])
     assert calls[0][-3:] == ["compare", "--file", "x.txt"]
+
+
+def test_write_record_and_build_block(tmp_path):
+    r1 = simulate.write_record({"id": "", "x": 1}, tmp_path, "2026-12-14")
+    r2 = simulate.write_record({"id": "", "x": 2}, tmp_path, "2026-12-14")
+    assert (r1["id"], r2["id"]) == ("2026-12-14-001", "2026-12-14-002")
+    assert json.loads((tmp_path / "2026-12-14-002.json").read_text(encoding="utf-8"))["x"] == 2
+    b = simulate.build_block(" CODE \n", {"source": "s", "character": None})
+    assert b == {"sha": simulate.build_block("CODE", None)["sha"], "source": "s"} and len(b["sha"]) == 12
+
+
+def test_summary_metrics_and_pairs():
+    doc = {"coreStats": {"CombinedDPS": 100.0, "TotalEHP": 2000.0, "ChaosMaximumHitTaken": 1000,
+                         "Str": 30, "ManaCost": 5, "FireResist": 75}}
+    m = simulate.summary_metrics(doc)
+    assert m == {"CombinedDPS": 100.0, "TotalEHP": 2000.0, "ChaosMaximumHitTaken": 1000, "FireResist": 75}
+    p = simulate.metric_pairs(m, dict(m, CombinedDPS=110.0, FireResist=70))
+    assert p["CombinedDPS"] == {"before": 100.0, "after": 110.0, "delta": 10.0, "deltaPct": 10.0}
+    assert p["FireResist"]["deltaPct"] == -6.67
+    assert simulate.metric_pairs({"Life": 0}, {"Life": 5})["Life"]["deltaPct"] == 0.0
+
+
+def test_simulate_equip_extra_saved(tmp_path):
+    code = tmp_path / "b.txt"
+    code.write_text("CODE123", encoding="utf-8")
+    rec = simulate.simulate_equip(code, "Helmet", "x", "n", runner=fake_runner([]), out_dir=tmp_path / "sims",
+                                  today="2026-12-14", extra={"ref": "2026-12-14-001", "requirements": None})
+    saved = json.loads((tmp_path / "sims" / f"{rec['id']}.json").read_text(encoding="utf-8"))
+    assert saved["ref"] == "2026-12-14-001" and "requirements" in saved

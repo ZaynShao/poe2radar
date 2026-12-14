@@ -1,0 +1,44 @@
+{
+  "game_version": "1.0.0",
+  "checked": "2026-12-14",
+  "provenance": "4 条游戏资料表记录，各为单条数据，不是实战或市场抽样。",
+  "records": {
+    "Nightmare": {
+      "source": "https://poe2db.tw/us/Nightmare",
+      "glory_cost": 100,
+      "glory_per_creation": 10,
+      "demon_duration_seconds": 15,
+      "tier": 13,
+      "level": 52,
+      "dexterity": 51,
+      "intelligence": 51,
+      "demons_copy_player_skills": false
+    },
+    "Eclipse": {
+      "source": "https://poe2db.tw/us/Eclipse",
+      "glory_cost": 100,
+      "grace_seconds": 3,
+      "drain_per_second_level_13": 8,
+      "drain_increase_pct_per_second": 100,
+      "less_darkness_gained_pct": 80,
+      "quality_20_extra_grace_seconds": 2,
+      "quality_20_extra_drain_per_second": 2,
+      "quality_20_retention_chance_pct": 25,
+      "retained_glory_pct": 40,
+      "glory_rules": "https://poe2db.tw/us/Glory"
+    },
+    "Sorrowshroud": {
+      "source": "https://poe2db.tw/us/Sorrowshroud",
+      "normal_shades_do_not_expire": true,
+      "enemy_damage_immunity_requires_empty_helmet_slot": true
+    },
+    "Quipolatl's Thesis": {
+      "source": "https://poe2db.tw/us/Quipolatls_Thesis",
+      "level": 60,
+      "slot_for_glory": "Helmet",
+      "trigger": "mark activates",
+      "selection": "random eligible skill",
+      "grant_pct": 50
+    }
+  }
+}

@@ -1,6 +1,6 @@
 #==============================================================================
 # poe2radar 规则层(自动生成,勿手改;改 strategy/ 下的 YAML)
-# strategy-version: 5afb57483173  rules: 29
+# strategy-version: 480b1894ace4  rules: 29
 # prices: Conquerors of Wraeclast @ 2026-12-14T02:05:43Z(poe.ninja)
 # 样式 = 类别主色 × 价位档(S/A/B/C,T1/T2/T3 同 S/A/B);图例 reports/filter-legend.html;其余样式来自下方 NeverSink
 #==============================================================================
@@ -139,7 +139,7 @@ Show # poe2radar:price-socketable-s tier=S cat=socketable conf=price
 	PlayAlertSound 6 300
 
 Show # poe2radar:price-gem-s tier=S cat=gem conf=price
-	BaseType == "Atalui's Bloodletting" "Atziri's Communion" "Breachlord's Amalgam" "Breachlord's Rift" "Dialla's Desire" "Esh's Radiance" "Garukhan's Resolve" "Her Declaration" "Khatal's Rejuvenation" "Mórrigan's Insight" "Rakiata's Flow" "Rigwald's Ferocity" "Seraph's Heart" "Styrn's Ferocity" "Trickster's Shard" "Tul's Stillness" "Uhtred's Exodus" "Uul-Netol's Embrace" "Vorana's Siege" "Xoph's Pyre"
+	BaseType == "Atalui's Bloodletting" "Atziri's Communion" "Breachlord's Amalgam" "Breachlord's Rift" "Dialla's Desire" "Esh's Radiance" "Garukhan's Resolve" "Her Declaration" "Khatal's Rejuvenation" "Mórrigan's Insight" "Rakiata's Flow" "Rigwald's Ferocity" "Seraph's Heart" "Sevira's Devotion" "Styrn's Ferocity" "Trickster's Shard" "Tul's Stillness" "Uhtred's Exodus" "Uul-Netol's Embrace" "Vorana's Siege" "Xoph's Pyre"
 	SetFontSize 45
 	SetTextColor 20 16 10 255
 	SetBackgroundColor 96 206 190 255
@@ -235,7 +235,7 @@ Show # poe2radar:price-socketable-b tier=B cat=socketable conf=price
 	MinimapIcon 2 Blue Kite
 
 Show # poe2radar:price-gem-b tier=B cat=gem conf=price
-	BaseType == "Ailith's Chimes" "Arbiter's Reach" "Daresso's Passion" "Dominus' Grasp" "Hayoxi's Fulmination" "Ixchel's Torment" "Ngamahu's Fire" "Olroth's Hubris" "Prototype Seventeen" "Sione's Temper" "Uhtred's Constellation" "Uhtred's Rite" "Uncut Skill Gem (Level 19)" "Uncut Spirit Gem (Level 20)" "Uncut Spirit Gem (Level 8)" "Uruk's Smelting" "Zerphi's Infamy"
+	BaseType == "Ailith's Chimes" "Arbiter's Reach" "Daresso's Passion" "Dominus' Grasp" "Hayoxi's Fulmination" "Ixchel's Torment" "Meginord's Pride" "Ngamahu's Fire" "Olroth's Hubris" "Prototype Seventeen" "Sione's Temper" "Solerai's Spite" "Uhtred's Constellation" "Uhtred's Rite" "Uncut Skill Gem (Level 19)" "Uncut Spirit Gem (Level 20)" "Uncut Spirit Gem (Level 8)" "Uruk's Smelting" "Zerphi's Infamy"
 	SetFontSize 38
 	SetTextColor 96 206 190 255
 	SetBackgroundColor 24 20 17 230
@@ -273,7 +273,7 @@ Show # poe2radar:price-socketable-c tier=C cat=socketable conf=price
 	SetBorderColor 24 20 17 200
 
 Show # poe2radar:price-gem-c tier=C cat=gem conf=price
-	BaseType == "Amanamu's Tithe" "Arakaali's Lust" "Atziri's Allure" "Atziri's Impatience" "Einhar's Beastrite" "Eonyr's Thunder" "Guatelitzi's Ablation" "Morgana's Tempest" "Oisín's Oath" "Romira's Requital" "Styrn's Mountain" "Tacati's Ire" "Tasalio's Rhythm" "Tul's Avalanche" "Uncut Skill Gem (Level 5)" "Uncut Skill Gem (Level 7)" "Uncut Spirit Gem (Level 10)" "Uncut Spirit Gem (Level 11)" "Uncut Spirit Gem (Level 13)" "Uncut Spirit Gem (Level 14)" "Uncut Spirit Gem (Level 15)" "Uncut Spirit Gem (Level 16)" "Uncut Spirit Gem (Level 17)" "Uncut Spirit Gem (Level 18)" "Uncut Spirit Gem (Level 19)" "Uncut Spirit Gem (Level 4)" "Uncut Spirit Gem (Level 7)" "Uncut Spirit Gem (Level 9)" "Uncut Support Gem (Level 3)" "Uncut Support Gem (Level 4)" "Uncut Support Gem (Level 5)" "Vilenta's Propulsion" "Zarokh's Revolt"
+	BaseType == "Amanamu's Tithe" "Arakaali's Lust" "Atziri's Allure" "Atziri's Impatience" "Einhar's Beastrite" "Eonyr's Thunder" "Guatelitzi's Ablation" "Morgana's Tempest" "Oisín's Oath" "Romira's Requital" "Styrn's Mountain" "Tacati's Ire" "Tasalio's Rhythm" "Tul's Avalanche" "Uncut Skill Gem (Level 5)" "Uncut Skill Gem (Level 7)" "Uncut Spirit Gem (Level 10)" "Uncut Spirit Gem (Level 11)" "Uncut Spirit Gem (Level 13)" "Uncut Spirit Gem (Level 14)" "Uncut Spirit Gem (Level 15)" "Uncut Spirit Gem (Level 16)" "Uncut Spirit Gem (Level 17)" "Uncut Spirit Gem (Level 18)" "Uncut Spirit Gem (Level 19)" "Uncut Spirit Gem (Level 4)" "Uncut Spirit Gem (Level 7)" "Uncut Spirit Gem (Level 9)" "Uncut Support Gem (Level 3)" "Uncut Support Gem (Level 4)" "Uncut Support Gem (Level 5)" "Vilenta's Propulsion" "Viridi's Lead" "Zarokh's Revolt"
 	SetFontSize 34
 	SetTextColor 76 164 152 230
 	SetBackgroundColor 24 20 17 200

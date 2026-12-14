@@ -83,12 +83,7 @@ sources:
     current: {json: data/ref/book/sources.json, key: ee2}
     upstream: {kind: github_tag, repo: Kvan7/Exiled-Exchange-2, match: '^(v\d.*)$'}
     compare: version
-    refresh: 按 docs/book/维护.md 刷新说明书(ee2 版本号随之更新)。
-    waiting:
-      while_current: v0.16.5
-      reason: >-
-        EE2 v0.16.5 是 1.0 开服当天(12-11)的版本,缺 1.0 新底子、大部分新宝石和幽影词缀;book_build.py 的繁中覆盖门槛临时放宽,
-        EE2 出新版后刷新说明书并把门槛改回。
+    refresh: 仅更新繁中时用 scripts/book_interim/refresh_ee2_locale.py;其他数据更新见 docs/book/维护.md。
 
   - id: zh-hant
     name: 繁中识别对照表(查价、商店/仓库正则)
@@ -97,9 +92,6 @@ sources:
     upstream: {kind: github_tag, repo: Kvan7/Exiled-Exchange-2, match: '^(v\d.*)$'}
     compare: commit
     refresh: python -m poe2radar.zhdata --commit <上游新标签的提交号>(顺手改 zhdata.py 的 EE2_COMMIT),再跑 pytest 和 python -m poe2radar.shopregex。
-    waiting:
-      while_current: ea5ef6ea9db83d4248b4e77a8c8f4f6b91f505b5
-      reason: 同上:EE2 还没出 1.0 后的版本,繁中商店正则暂时写不出幽影上限等 1.0 新词条。
 
   - id: trade2-book
     name: 说明书里的交易网站编号

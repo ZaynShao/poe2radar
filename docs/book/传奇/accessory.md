@@ -1,6 +1,6 @@
 # 传奇装备:accessory
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 注意:本期没有传奇词条文字的数据源(见数据说明卡),这里只有名字和底子。
 
@@ -17,7 +17,7 @@
 | Blackflame | 黯炎 | Amethyst Ring | 紫晶戒指 |
 | Blackheart | 幽暗之語 | Iron Ring | 鍛鐵戒指 |
 | Blistering Bond | 極熱護環 | Ruby Ring | 紅玉戒指 |
-| Bonemeld | — | Gold Amulet | 帝金護身符 |
+| Bonemeld | 骨融 | Gold Amulet | 帝金護身符 |
 | Bursting Decay | 爆發腐蝕 | Unset Ring | 潛能之戒 |
 | Byrnabas | — | Wide Belt | 寬大腰帶 |
 | Call of the Brotherhood | 意志呼喚 | Topaz Ring | 黃玉戒指 |
@@ -30,13 +30,13 @@
 | Death Rush | 亡者呼喚 | Emerald Ring | 綠寶石戒指 |
 | Defiance of Destiny | 拒絕命運 | Jade Amulet | 翠玉護身符 |
 | Doedre's Damning | 德瑞的魔具 | Lazuli Ring | 青金石戒指 |
-| Dreadroar | — | Bloodstone Amulet | 血石項鍊 |
+| Dreadroar | 懼吼 | Bloodstone Amulet | 血石項鍊 |
 | Dream Fragments | 夢語之痕 | Sapphire Ring | 藍玉戒指 |
 | Eshtera's Path | — | Ring | 戒指 |
 | Eventide Petals | 暮色瓣落 | Veridical Chain | 幻象鎖鏈 |
 | Evergrasping Ring | 永恆之握戒指 | Pearl Ring | 珍珠戒指 |
 | Eye of Chayula | 夏烏拉之眼 | Gold Amulet | 帝金護身符 |
-| Fellflight | — | Stellar Amulet | 恆星項鍊 |
+| Fellflight | 邪掠 | Stellar Amulet | 恆星項鍊 |
 | Fireflower | 火焰之花 | Solar Amulet | 日耀項鍊 |
 | Fixation of Yix | 伊克斯的依戀 | Stellar Amulet | 恆星項鍊 |
 | Gifts from Above | 神賜 | Prismatic Ring | 三相戒指 |
@@ -46,7 +46,7 @@
 | Headhunter | 獵首 | Heavy Belt | 重革腰帶 |
 | Heartbound Loop | 結魂之環 | Pearl Ring | 珍珠戒指 |
 | Hinekora's Sight | 悉妮蔻拉之眼 | Stellar Amulet | 恆星項鍊 |
-| Hinekora's Will | — | Stellar Amulet | 恆星項鍊 |
+| Hinekora's Will | 悉妮蔻拉之志 | Stellar Amulet | 恆星項鍊 |
 | Icefang Orbit | 冰風軌跡 | Iron Ring | 鍛鐵戒指 |
 | Idol of Uldurn | 奧敦塑像 | Crimson Amulet | 赤紅項鍊 |
 | Igniferis | 烈焰之擊 | Crimson Amulet | 赤紅項鍊 |
@@ -61,7 +61,7 @@
 | Midnight Braid | 午夜護鏈 | Linen Belt | 麻布腰帶 |
 | Ming's Heart | 明恩的慧心 | Amethyst Ring | 紫晶戒指 |
 | Molten Tenet | — | Plate Belt | 板甲腰帶 |
-| Nighthowl | — | Lunar Amulet | 月神項鍊 |
+| Nighthowl | 夜嚎 | Lunar Amulet | 月神項鍊 |
 | Original Sin | 原罪 | Amethyst Ring | 紫晶戒指 |
 | Perandus Seal | 普蘭德斯之印 | Gold Ring | 金光戒指 |
 | Polcirkeln | 極圈 | Sapphire Ring | 藍玉戒指 |
@@ -73,9 +73,9 @@
 | Seed of Cataclysm | 浩劫種子 | Lazuli Ring | 青金石戒指 |
 | Serpent's Egg | 毒蛇之卵 | Gold Amulet | 帝金護身符 |
 | Shavronne's Satchel | 薛朗的背包 | Fine Belt | 精良腰帶 |
-| Siegebreaker | — | Ornate Belt | 華麗腰帶 |
+| Siegebreaker | 突圍 | Ornate Belt | 華麗腰帶 |
 | Snakepit | 蛇巢 | Pearl Ring | 珍珠戒指 |
-| Solerai's Radiance | — | Plate Belt | 板甲腰帶 |
+| Solerai's Radiance | 索拉萊的輝耀 | Plate Belt | 板甲腰帶 |
 | Soul Tether | 靈魂束縛 | Long Belt | 長腰帶 |
 | Stone of Lazhwar | 拉茲瓦的靈石 | Lapis Amulet | 海玉護身符 |
 | Strugglescream | 掙扎吶喊 | Stellar Amulet | 恆星項鍊 |
@@ -93,7 +93,7 @@
 | Venopuncture | 脈絡針刺 | Iron Ring | 鍛鐵戒指 |
 | Ventor's Gamble | 賭神芬多 | Gold Ring | 金光戒指 |
 | Vigilant View | 警戒之視 | Emerald Ring | 綠寶石戒指 |
-| Vile Communion | — | Lapis Amulet | 海玉護身符 |
+| Vile Communion | 穢惡聖餐 | Lapis Amulet | 海玉護身符 |
 | Waistgate | 腰閥 | Heavy Belt | 重革腰帶 |
 | Whisper of the Brotherhood | 意志低語 | Sapphire Ring | 藍玉戒指 |
 | Xoph's Blood | 索伏之血 | Amber Amulet | 琥珀護身符 |

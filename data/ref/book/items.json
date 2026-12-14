@@ -186,7 +186,7 @@
   "description": "Place into an empty Augment Socket in a Sword to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
   "directions": "",
   "stack": 10,
-  "zh": null
+  "zh": "遠古刀刃符文"
  },
  "Ancient Rune of Control": {
   "class": "SoulCore",
@@ -228,14 +228,14 @@
   "description": "Place into an empty Augment Socket in a Dagger to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
   "directions": "",
   "stack": 10,
-  "zh": null
+  "zh": "遠古榨取符文"
  },
  "Ancient Rune of Mechanism": {
   "class": "SoulCore",
   "description": "Place into an empty Augment Socket in a Trap or Spear to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
   "directions": "",
   "stack": 10,
-  "zh": null
+  "zh": "遠古機關符文"
  },
  "Ancient Rune of Prowess": {
   "class": "SoulCore",
@@ -368,7 +368,7 @@
   "description": "Applies a Greater Forgemark in place of a modifier of your choice\non an Amulet or Ring",
   "directions": "Right click this item then left click an amulet or ring to apply it.",
   "stack": 20,
-  "zh": null
+  "zh": "燦燿金錠"
  },
  "Azmeri Reliquary Key": {
   "class": "VaultKey",
@@ -417,21 +417,21 @@
   "description": "Applies a Bloodmark in place of a suffix modifier of your choice\non an Armour Item",
   "directions": "Right click this item then left click an armour or belt to apply it.",
   "stack": 20,
-  "zh": null
+  "zh": "艾爾德拉的血瓶"
  },
  "Bloodvial of Komaki": {
   "class": "StackableCurrency",
   "description": "Applies a Bloodmark in place of a suffix modifier of your choice\non a Weapon",
   "directions": "Right click this item then left click a weapon or quiver to apply it.",
   "stack": 20,
-  "zh": null
+  "zh": "科馬凱的血瓶"
  },
  "Bloodvial of Rithva": {
   "class": "StackableCurrency",
   "description": "Applies a Bloodmark in place of a suffix modifier of your choice\non an Amulet or Ring",
   "directions": "Right click this item then left click an amulet or ring to apply it.",
   "stack": 20,
-  "zh": null
+  "zh": "瑞瑟瓦的血瓶"
  },
  "Boar Idol": {
   "class": "SoulCore",
@@ -648,28 +648,28 @@
   "description": "Apply an Upgrading Forgemark to a modifier of your choice on a Weapon or Quiver, allowing you to upgrade the tier of the modifier at the Reforging Bench",
   "directions": "Right click this item then left click a weapon or quiver to apply it.",
   "stack": 1,
-  "zh": null
+  "zh": "腥紅銅錠"
  },
  "Crimson Iron": {
   "class": "StackableCurrency",
   "description": "Applies a Forgemark in place of a modifier of your choice\non a Weapon or Quiver",
   "directions": "Right click this item then left click a weapon or quiver to apply it.",
   "stack": 20,
-  "zh": null
+  "zh": "腥紅鐵錠"
  },
  "Crimson Leather": {
   "class": "StackableCurrency",
   "description": "Apply an Upgrading Forgemark to a modifier of your choice on an Armour or Belt, allowing you to upgrade the tier of the modifier at the Reforging Bench",
   "directions": "Right click this item then left click an armour or belt to apply it.",
   "stack": 20,
-  "zh": null
+  "zh": "腥紅皮革"
  },
  "Crimson Silver": {
   "class": "StackableCurrency",
   "description": "Apply an Upgrading Forgemark to a modifier of your choice on an Amulet or Ring, allowing you to upgrade the tier of the modifier at the Reforging Bench",
   "directions": "Right click this item then left click an amulet or ring to apply it.",
   "stack": 20,
-  "zh": null
+  "zh": "腥紅銀錠"
  },
  "Cryptic Key": {
   "class": "StackableCurrency",
@@ -1551,7 +1551,7 @@
   "description": "Applies a Greater Forgemark in place of a modifier of your choice\non an Armour or Belt",
   "directions": "Right click this item then left click an armour or belt to apply it.",
   "stack": 20,
-  "zh": null
+  "zh": "無救皮革"
  },
  "Inspiration Rune": {
   "class": "SoulCore",
@@ -1922,7 +1922,7 @@
   "description": "Place into an empty Augment Socket in a Crossbow to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
-  "zh": null
+  "zh": "傳承．破門者"
  },
  "Legacy of Greymake": {
   "class": "SoulCore",
@@ -2055,7 +2055,7 @@
   "description": "Place into an empty Augment Socket in a Two Hand Sword to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
   "directions": "",
   "stack": 1,
-  "zh": null
+  "zh": "傳承．寒光劍"
  },
  "Legacy of Spiteful Floret": {
   "class": "SoulCore",
@@ -3329,7 +3329,7 @@
   "description": "Applies a Forgemark in place of a modifier of your choice\non a Jewel",
   "directions": "Right click this item then left click a rare jewel to apply it.",
   "stack": 20,
-  "zh": null
+  "zh": "粗劣血石"
  },
  "Reaver Catalyst": {
   "class": "StackableCurrency",
@@ -3602,7 +3602,7 @@
   "description": "Applies a Greater Forgemark in place of a modifier of your choice\non a Weapon or Quiver",
   "directions": "Right click this item then left click a weapon or quiver to apply it.",
   "stack": 20,
-  "zh": null
+  "zh": "緋紅鐵錠"
  },
  "Saqawal's Rune of Erosion": {
   "class": "SoulCore",
@@ -3630,7 +3630,7 @@
   "description": "Applies a Forgemark in place of a modifier of your choice\non an Armour or Belt",
   "directions": "Right click this item then left click an armour or belt to apply it.",
   "stack": 20,
-  "zh": null
+  "zh": "鮮紅皮革"
  },
  "Scroll of Wisdom": {
   "class": "StackableCurrency",
@@ -3805,7 +3805,7 @@
   "description": "Applies a Perfect Forgemark in place of a modifier of your choice\non a Weapon or Quiver",
   "directions": "Right click this item then left click a weapon or quiver to apply it.",
   "stack": 20,
-  "zh": null
+  "zh": "君王鐵錠"
  },
  "Stag Idol": {
   "class": "SoulCore",
@@ -4197,7 +4197,7 @@
   "description": "Applies a Forgemark in place of a modifier of your choice\non an Amulet or Ring",
   "directions": "Right click this item then left click an amulet or ring to apply it.",
   "stack": 20,
-  "zh": null
+  "zh": "朱紅金錠"
  },
  "Vision Rune": {
   "class": "SoulCore",

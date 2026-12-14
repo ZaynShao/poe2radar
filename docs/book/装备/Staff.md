@@ -1,6 +1,6 @@
 # Staff(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|---|
 | Ashen Staff | 灰燼長杖 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | — | — | Staff#1 |
 | Chiming Staff | 鳴響長杖 | 25 | dexterity 0 intelligence 46 level 25 strength 0 | — | — | Staff#2 |
-| Druidic Staff | — | 11 | dexterity 0 intelligence 23 level 11 strength 0 | — | — | Staff#3 |
+| Druidic Staff | 德魯伊長杖 | 11 | dexterity 0 intelligence 23 level 11 strength 0 | — | — | Staff#3 |
 | Gelid Staff | 極寒長杖 | 2 | dexterity 0 intelligence 0 level 2 strength 0 | — | — | Staff#4 |
 | Paralysing Staff | 麻木長杖 | 54 | dexterity 0 intelligence 96 level 54 strength 0 | — | — | Staff#5 |
 | Perching Staff | 棲羽長杖 | 65 | dexterity 0 intelligence 114 level 65 strength 0 | — | — | Staff#2 |
@@ -17,9 +17,9 @@
 | Ravenous Staff | 貪婪長杖 | 65 | dexterity 0 intelligence 114 level 65 strength 0 | — | — | Staff#2 |
 | Reaping Staff | 死神長杖 | 38 | dexterity 0 intelligence 68 level 38 strength 0 | — | — | Staff#3 |
 | Reflecting Staff | 映像長杖 | 70 | dexterity 0 intelligence 114 level 70 strength 0 | — | — | Staff#2 |
-| Rending Staff | — | 33 | dexterity 0 intelligence 60 level 33 strength 0 | — | — | Staff#6 |
+| Rending Staff | 撕裂長杖 | 33 | dexterity 0 intelligence 60 level 33 strength 0 | — | — | Staff#6 |
 | Roaring Staff | 咆哮長杖 | 49 | dexterity 0 intelligence 87 level 49 strength 0 | — | — | Staff#2 |
-| Rotwood Oar | — | 65 | dexterity 0 intelligence 114 level 65 strength 0 | — | — | Staff#2 |
+| Rotwood Oar | 腐木槳 | 65 | dexterity 0 intelligence 114 level 65 strength 0 | — | — | Staff#2 |
 | Sanctified Staff | 神化長杖 | 58 | dexterity 0 intelligence 102 level 58 strength 0 | — | — | Staff#2 |
 | Voltaic Staff | 電流長杖 | 2 | dexterity 0 intelligence 0 level 2 strength 0 | — | — | Staff#5 |
 
@@ -457,7 +457,7 @@
 | T6 | of Nimbleness | 15 | (19-23)% increased Cast Speed | 1000 |
 | T7 | of Talent | 1 | (14-18)% increased Cast Speed | 未知 |
 
-#### IncreasedDecay:#% increased Decay inflicted(交易网站 explicit.stat_3659499601;繁中 无)
+#### IncreasedDecay:#% increased Decay inflicted(交易网站 explicit.stat_3659499601;繁中 增加#%施加的腐蝕)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1410,7 +1410,7 @@
 | T6 | of Nimbleness | 15 | (19-23)% increased Cast Speed | 1000 |
 | T7 | of Talent | 1 | (14-18)% increased Cast Speed | 未知 |
 
-#### IncreasedDecay:#% increased Decay inflicted(交易网站 explicit.stat_3659499601;繁中 无)
+#### IncreasedDecay:#% increased Decay inflicted(交易网站 explicit.stat_3659499601;繁中 增加#%施加的腐蝕)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

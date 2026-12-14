@@ -1,14 +1,14 @@
 # 传奇装备:armour
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 注意:本期没有传奇词条文字的数据源(见数据说明卡),这里只有名字和底子。
 
 | 名称 | 繁中 | 底子 | 底子繁中 |
 |---|---|---|---|
 | Ab Aeterno | 源於永恆 | Grand Cuisses | 宏偉腿甲 |
-| Abyssus | — | Goliath Greathelm | — |
-| Aegis Aurora | — | Deified Crest Shield | — |
+| Abyssus | 深淵之喚 | Goliath Greathelm | 巨靈巨盔 |
+| Aegis Aurora | 幻芒聖盾 | Deified Crest Shield | 神化紋章盾 |
 | Alkem Eira | 神諭 | Blazon Crest Shield | 家徽紋章盾 |
 | Alpha's Howl | 極地之嗥 | Plumed Cap | 羽毛便帽 |
 | Apep's Supremacy | 艾普霸權 | Voodoo Focus | 巫毒法器 |
@@ -62,7 +62,7 @@
 | Crown of Thorns | 刺棘之冠 | Twig Circlet | 嫩枝頭環 |
 | Crown of the Pale King | 殞皇之冠 | Cultist Crown | 教徒之冠 |
 | Crown of the Victor | 勝者之冠 | Iron Crown | 鍛鐵之冠 |
-| Daresso's Defiance | — | Gladiator Armour | — |
+| Daresso's Defiance | 德瑞索的衛衣 | Gladiator Armour | 衛士護甲 |
 | Darkray Vectors | 暗雷 | Braced Sabatons | 加固鎧靴 |
 | Death Articulated | 死亡之聲 | Ornate Gauntlets | 華麗護手 |
 | Deathblow | 致命一擊 | Doubled Gauntlets | 雙層護手 |
@@ -78,10 +78,10 @@
 | Doomgate | 末日之門 | Braced Tower Shield | 加固塔盾 |
 | Doryani's Prototype | 多里亞尼之型 | Scale Mail | 鱗片鎖甲 |
 | Dreadfist | 驚懼之拳 | Bolstered Mitts | 加固長手套 |
-| Dreamer's Benediction | — | Spiral Wraps | 盤繞裹手 |
+| Dreamer's Benediction | 幻夢者之賜福 | Spiral Wraps | 盤繞裹手 |
 | Drillneck | 穿心 | Penetrating Quiver | 穿透箭袋 |
 | Dunkelhalt | 唐克哈特 | Leather Buckler | 皮革輕盾 |
-| Duskblight | — | Bold Sabatons | — |
+| Duskblight | 日落破滅 | Bold Sabatons | 醒目鎧靴 |
 | Dustbloom | 塵土之花 | Studded Vest | 鑲釘背心 |
 | Edyrn's Tusks | 埃狄恩的曲牙 | Iron Cuirass | 鍛鐵胸甲 |
 | Effigy of Cruelty | 殘酷塑像 | Antler Focus | 靈鹿法器 |
@@ -94,7 +94,7 @@
 | Ezomyte Peak | 艾茲麥的榮光 | Soldier Greathelm | 士兵巨盔 |
 | Facebreaker | 毀面者 | Stocky Mitts | 結實長手套 |
 | Feathered Fortress | 羽毛堡壘 | Crescent Targe | 新月圓盾 |
-| Fidelio | — | Shaded Mask | — |
+| Fidelio | 費德里歐 | Shaded Mask | 陰影之面 |
 | Forbidden Gaze | 禁忌凝視 | Chain Tiara | 鎖鍊頭冠 |
 | Forgotten Warden | 遺忘看守 | Primal Markings | 野性標記 |
 | Foxshade | 狐毛鎧 | Quilted Vest | 襯墊背心 |
@@ -125,7 +125,7 @@
 | Jarngreipr | 雅恩格利佩爾 | Ringmail Gauntlets | 環鎖護手 |
 | Kaltenhalt | 冰霜之鏡 | Ridged Buckler | 脊狀輕盾 |
 | Kaom's Heart | 岡姆的壯志 | Conqueror Plate | 征服者鎧甲 |
-| Kaom's Roots | — | Monument Greaves | — |
+| Kaom's Roots | 岡姆的穩重之靴 | Monument Greaves | 豐碑脛甲 |
 | Keeper of the Arc | 弧之守護者 | Spiritbone Crown | 魂骨之冠 |
 | Killjoy | 掃興之人 | Buckled Wraps | 帶扣裹手 |
 | Kitoko's Current | 奇多可之流 | Jewelled Gloves | 寶石手套 |
@@ -149,7 +149,7 @@
 | Necromantle | 亡者披肩 | Bone Raiment | 骸骨之衣 |
 | Nightfall | 夜墜 | Glacial Fortress | 冰川堡壘 |
 | Nightscale | 夜鱗 | Pauascale Gloves | 海靈鱗手套 |
-| Nightwalker | — | Frayed Shoes | 磨損輕鞋 |
+| Nightwalker | 夜行者 | Frayed Shoes | 磨損輕鞋 |
 | Nocturne | 夜曲 | Wooden Buckler | 木頭輕盾 |
 | Northpaw | 北方之爪 | Suede Bracers | 麂皮護腕 |
 | Oaksworn | 橡誓者 | Sigil Crest Shield | 符印紋章盾 |
@@ -179,7 +179,7 @@
 | Sandstorm Visage | 沙瀑面紗 | Chain Tiara | 鎖鍊頭冠 |
 | Scold's Bridle | 禁語 | Jade Tiara | 翠玉頭冠 |
 | Serpent's Lesson | 巨蛇教誨 | Tonal Focus | 音調法器 |
-| Seven-League Step | — | Featherweight Boots | — |
+| Seven-League Step | 盟誓之跡 | Featherweight Boots | 羽翼輕鞋 |
 | Shackles of the Wretched | 悲運之縛 | Aged Cuffs | 陳舊腕帶 |
 | Shankgonne | 香克戈涅 | Covered Sabatons | 遮蓋鎧靴 |
 | Sierran Inheritance | 錫耶拉的遺產 | Marabout Garb | 修士裝束 |
@@ -189,10 +189,10 @@
 | Skin of the Loyal | 忠誠之膚 | Garment | 服裝 |
 | Snakebite | 蝮吻 | Spined Bracers | 棘刺護腕 |
 | Solus Ipse | 唯我論 | Grand Visage | 宏偉面紗 |
-| Sorrowshroud | — | Ascetic Garb | 苦行者裝束 |
+| Sorrowshroud | 哀傷幽影 | Ascetic Garb | 苦行者裝束 |
 | Soul Mantle | 祖靈之約 | Sacrificial Mantle | 獻祭披肩 |
-| Spinehail | — | Penetrating Quiver | 穿透箭袋 |
-| Stalwart Ode | — | Laminate Buckler | 層壓輕盾 |
+| Spinehail | 脊雹 | Penetrating Quiver | 穿透箭袋 |
+| Stalwart Ode | 堅毅頌歌 | Laminate Buckler | 層壓輕盾 |
 | Starkonja's Head | 斯塔空加之首 | Leatherbound Hood | 皮革兜帽 |
 | Sunsplinter | 烈日碎片 | Array Buckler | 排列輕盾 |
 | Svalinn | 史瓦林 | Crucible Tower Shield | 磨煉塔盾 |
@@ -206,20 +206,20 @@
 | The Black Insignia | 漆黑徽章 | Corsair Cap | 海盜便帽 |
 | The Brass Dome | 堅銅戰罩 | Champion Cuirass | 冠軍胸甲 |
 | The Bringer of Rain | 祭禮之雨 | Decorated Helm | 裝飾之盔 |
-| The Celestial Brace | — | Destroyer Mitts | — |
+| The Celestial Brace | 眾星援護 | Destroyer Mitts | 殘毀手套 |
 | The Coming Calamity | 災難臨頭 | Heroic Armour | 英雄護甲 |
 | The Covenant | 血誓 | Altar Robe | 祭壇長袍 |
 | The Deepest Tower | 深邃尖塔 | Spiritbone Crown | 魂骨之冠 |
 | The Devouring Diadem | 吞噬之冠 | Wicker Tiara | 枝條頭冠 |
 | The Eternal Spark | 永恆火花 | Crystal Focus | 水晶法器 |
 | The Fallen Formation | 殞落之形 | Lamellar Mail | 分層鎖甲 |
-| The Hallowed Monarch | — | Lavish Crown | — |
+| The Hallowed Monarch | 受祈聖君 | Lavish Crown | 奢華之冠 |
 | The Hollow Mask | 聖潔面具 | Hewn Mask | 粗製之面 |
-| The Honoured Dead | — | Closed Helm | 緊閉之盔 |
+| The Honoured Dead | 光榮死者 | Closed Helm | 緊閉之盔 |
 | The Infinite Pursuit | 無盡之距 | Bronze Greaves | 青銅脛甲 |
 | The Knight-errant | 漂泊騎士 | Mail Sabatons | 鎖甲鎧靴 |
 | The Lethal Draw | 致命抽取 | Sacral Quiver | 聖禮箭袋 |
-| The Leviathan | — | Chieftain Cuirass | 酋長胸甲 |
+| The Leviathan | 利維坦 | Chieftain Cuirass | 酋長胸甲 |
 | The Master's Reach | 主宰之觸 | Tethering Bands | 解脫纏帶 |
 | The Mutable Star | 多變之星 | Cleric Vestments | 教士法衣 |
 | The Prisoner's Manacles | 囚犯的鐐銬 | Kalguuran Cuffs | 卡爾葛腕帶 |
@@ -228,19 +228,19 @@
 | The Smiling Knight | 微笑騎士 | Cowled Helm | 斗篷之盔 |
 | The Sunken Vessel | 沉船 | Knight Armour | 騎士護甲 |
 | The Surrender | 降伏 | Vaal Tower Shield | 瓦爾塔盾 |
-| The Thaumic Draw | — | Volant Quiver | 速射箭袋 |
+| The Thaumic Draw | 奇術凝矢 | Volant Quiver | 速射箭袋 |
 | The Three Dragons | 三龍戰紀 | Solid Mask | 堅固之面 |
 | The Unleashed | 釋放者 | Revered Vestments | 尊敬法衣 |
 | The Vertex | 謎容 | Tribal Mask | 部落之面 |
 | The Vile Knight | 惡劣騎士 | Shielded Helm | 庇護之盔 |
 | The Wailing Wall | 哀嚎之牆 | Effigial Tower Shield | 靈像塔盾 |
-| The Wanderer | — | Leather Vest | 皮革背心 |
+| The Wanderer | 漂泊旅者 | Leather Vest | 皮革背心 |
 | Threaded Light | 縫紉之光 | Woven Focus | 編織法器 |
 | Thrillsteel | 顫慄之鋼 | Spired Greathelm | 尖頂巨盔 |
 | Thunderfist | 轟天雷 | Utility Wraps | 實用裹手 |
 | Thunderstep | 雷霆步伐 | Studded Boots | 鉚釘長靴 |
 | Titanrot Cataphract | 泰坦腐化重騎兵 | Maraketh Cuirass | 馬拉克斯胸甲 |
-| Torchoak Step | — | Reefsteel Greaves | 礁鋼脛甲 |
+| Torchoak Step | 火柳之步 | Reefsteel Greaves | 礁鋼脛甲 |
 | Trampletoe | 踐踏之鞋 | Trimmed Greaves | 鑲邊脛甲 |
 | Treefingers | 樹木之指 | Riveted Mitts | 鉚接長手套 |
 | Valako's Vice | 瓦拉庫之惡 | Plate Gauntlets | 鎧甲護手 |
@@ -261,4 +261,4 @@
 | Wondertrap | 迴光之跡 | Silk Slippers | 絲綢便鞋 |
 | Wulfsbane | 狼之禍 | Painted Tower Shield | 彩繪塔盾 |
 | Yriel's Fostering | 伊瑞的栽培 | Strider Vest | 疾行者背心 |
-| Zerphi's Serape | 澤佛伊披肩 | Reckoner Jacket | — |
+| Zerphi's Serape | 澤佛伊披肩 | Reckoner Jacket | 制裁者外衣 |

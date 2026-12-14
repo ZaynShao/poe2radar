@@ -1,6 +1,6 @@
 # One Hand Mace(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -19,7 +19,7 @@
 | Fortified Hammer | 強化之錘 | 79 | dexterity 0 intelligence 0 level 79 strength 163 | attack_time 769 critical_strike_chance 500 physical_damage_max 86 physical_damage_min 70 range 13 | 25% chance for Slam Skills to create Jagged Ground | One Hand Mace#1 |
 | Jade Club | 玉製棍棒 | 49 | dexterity 0 intelligence 0 level 49 strength 87 | attack_time 714 critical_strike_chance 500 physical_damage_max 56 physical_damage_min 34 range 13 | Generate 1 Glory when you kill an enemy | One Hand Mace#1 |
 | Kalguuran Forgehammer | 卡爾葛鍛造錘 | 47 | — | attack_time 690 critical_strike_chance 500 physical_damage_max 55 physical_damage_min 33 range 13 | Has 3 Sockets | One Hand Mace#1 |
-| Lumen Mace | — | 54 | dexterity 0 intelligence 0 level 54 strength 96 | attack_time 690 critical_strike_chance 500 physical_damage_max 62 physical_damage_min 37 range 13 | Your Strikes are Holyflame Boosted once every 8 seconds | One Hand Mace#1 |
+| Lumen Mace | 流明之錘 | 54 | dexterity 0 intelligence 0 level 54 strength 96 | attack_time 690 critical_strike_chance 500 physical_damage_max 62 physical_damage_min 37 range 13 | Your Strikes are Holyflame Boosted once every 8 seconds | One Hand Mace#1 |
 | Marauding Mace | 劫掠之錘 | 77 | dexterity 0 intelligence 0 level 77 strength 163 | attack_time 714 critical_strike_chance 500 physical_damage_max 74 physical_damage_min 45 range 13 | Breaks (150-250) Armour on Hit | One Hand Mace#1 |
 | Marching Mace | 行軍之錘 | 54 | dexterity 0 intelligence 0 level 54 strength 96 | attack_time 741 critical_strike_chance 500 physical_damage_max 73 physical_damage_min 35 range 13 | (20-25)% Surpassing chance for Empowered Slams to cause an Aftershock | One Hand Mace#1 |
 | Molten Hammer | 熔火之錘 | 77 | dexterity 0 intelligence 0 level 77 strength 163 | attack_time 714 critical_strike_chance 500 physical_damage_max 123 physical_damage_min 74 range 13 | — | One Hand Mace#1 |
@@ -196,7 +196,7 @@
 | T3 | of Conflict | 36 | +2 to Level of all Melee Skills | 未知 |
 | T4 | of Dueling | 18 | +1 to Level of all Melee Skills | 未知 |
 
-#### GloryOnKill:Generate # Glory when you kill an enemy(交易网站 explicit.stat_1702986429;繁中 无)
+#### GloryOnKill:Generate # Glory when you kill an enemy(交易网站 explicit.stat_1702986429;繁中 當你擊殺一名敵人時生成#榮耀)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

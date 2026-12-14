@@ -1,6 +1,6 @@
 # Focus(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|---|
 | Antler Focus | 靈鹿法器 | 10 | dexterity 0 intelligence 17 level 10 strength 0 | energy_shield 18-18 | — | Focus#1 |
 | Arrayed Focus | 陣列法器 | 54 | dexterity 0 intelligence 77 level 54 strength 0 | energy_shield 49-49 | — | Focus#1 |
-| Attuned Focus | — | 54 | dexterity 0 intelligence 77 level 54 strength 0 | energy_shield 49-49 | — | Focus#1 |
+| Attuned Focus | 調和法器 | 54 | dexterity 0 intelligence 77 level 54 strength 0 | energy_shield 49-49 | — | Focus#1 |
 | Crystal Focus | 水晶法器 | 26 | dexterity 0 intelligence 38 level 26 strength 0 | energy_shield 29-29 | — | Focus#1 |
 | Cultist Focus | 教徒法器 | 59 | dexterity 0 intelligence 83 level 59 strength 0 | energy_shield 52-52 | — | Focus#1 |
 | Druidic Focus | 德魯伊法器 | 65 | dexterity 0 intelligence 91 level 65 strength 0 | energy_shield 62-62 | — | Focus#1 |
@@ -16,17 +16,17 @@
 | Hallowed Focus | 聖潔法器 | 61 | dexterity 0 intelligence 86 level 61 strength 0 | energy_shield 57-57 | — | Focus#1 |
 | Jingling Focus | 響聲法器 | 51 | dexterity 0 intelligence 73 level 51 strength 0 | energy_shield 47-47 | — | Focus#1 |
 | Leyline Focus | 地脈法器 | 70 | dexterity 0 intelligence 99 level 70 strength 0 | energy_shield 71-71 | — | Focus#1 |
-| Oracular Focus | — | 61 | dexterity 0 intelligence 86 level 61 strength 0 | energy_shield 54-54 | — | Focus#1 |
+| Oracular Focus | 神諭法器 | 61 | dexterity 0 intelligence 86 level 61 strength 0 | energy_shield 54-54 | — | Focus#1 |
 | Plumed Focus | 羽飾法器 | 36 | dexterity 0 intelligence 52 level 36 strength 0 | energy_shield 36-36 | — | Focus#1 |
-| Radiant Focus | — | 57 | dexterity 0 intelligence 81 level 57 strength 0 | energy_shield 51-51 | — | Focus#1 |
+| Radiant Focus | 輝耀法器 | 57 | dexterity 0 intelligence 81 level 57 strength 0 | energy_shield 51-51 | — | Focus#1 |
 | Runed Focus | 符文法器 | 45 | dexterity 0 intelligence 64 level 45 strength 0 | energy_shield 42-42 | — | Focus#1 |
 | Runeforged Antler Focus | 符鍛靈鹿法器 | 10 | dexterity 0 intelligence 17 level 10 strength 0 | energy_shield 18-18 | — | Focus#1 |
 | Runeforged Arrayed Focus | 符鍛陣列法器 | 54 | dexterity 0 intelligence 77 level 54 strength 0 | energy_shield 43-43 | — | Focus#1 |
-| Runeforged Attuned Focus | — | 57 | dexterity 0 intelligence 81 level 57 strength 0 | energy_shield 46-46 | — | Focus#1 |
+| Runeforged Attuned Focus | 符鍛調和法器 | 57 | dexterity 0 intelligence 81 level 57 strength 0 | energy_shield 46-46 | — | Focus#1 |
 | Runeforged Crystal Focus | 符鍛水晶法器 | 26 | dexterity 0 intelligence 38 level 26 strength 0 | energy_shield 29-29 | — | Focus#1 |
 | Runeforged Cultist Focus | 符鍛教徒法器 | 59 | dexterity 0 intelligence 83 level 59 strength 0 | energy_shield 50-50 | — | Focus#1 |
 | Runeforged Druidic Focus | 符鍛德魯伊法器 | 65 | dexterity 0 intelligence 91 level 65 strength 0 | energy_shield 55-55 | — | Focus#1 |
-| Runeforged Elegant Focus | — | 54 | dexterity 0 intelligence 77 level 54 strength 0 | energy_shield 49-49 | — | Focus#1 |
+| Runeforged Elegant Focus | 符鍛高雅法器 | 54 | dexterity 0 intelligence 77 level 54 strength 0 | energy_shield 49-49 | — | Focus#1 |
 | Runeforged Engraved Focus | 符鍛紋刻法器 | 16 | dexterity 0 intelligence 25 level 16 strength 0 | energy_shield 22-22 | — | Focus#1 |
 | Runeforged Hallowed Focus | 符鍛聖潔法器 | 61 | dexterity 0 intelligence 86 level 61 strength 0 | energy_shield 43-43 | — | Focus#1 |
 | Runeforged Leyline Focus | 符鍛地脈法器 | 70 | dexterity 0 intelligence 99 level 70 strength 0 | energy_shield 47-47 | — | Focus#1 |

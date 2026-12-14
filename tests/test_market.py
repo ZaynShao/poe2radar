@@ -2,7 +2,7 @@ import json
 
 import pytest
 
-from poe2radar import market
+from poe2radar import market, pobxml, simulate
 
 RATES = {"divine": 1.0, "chaos": 0.05, "exalted": 0.01}
 
@@ -135,3 +135,92 @@ def test_fetch_failure_keeps_search_result_and_says_why():
     assert res["stopped"].startswith("NetworkError") and "stopped" not in market.search(
         FakeClient(3), "Lg", market.build_query("weapon.dagger"), RATES)
     assert "中途停止" in market.render({**res, "league": "Lg", "id": "x"})
+
+
+SKILL_XML = ('<PathOfBuilding2><Build level="31" mainSocketGroup="1"/><Skills activeSkillSet="1"><SkillSet id="1">'
+             '<Skill><Gem nameSpec="Bloodstalker"/></Skill><Skill><Gem nameSpec="Viper Strike"/></Skill>'
+             '</SkillSet></Skills></PathOfBuilding2>')
+NO_SKILL_XML = '<PathOfBuilding2><Build level="31" mainSocketGroup="1"/><Skills activeSkillSet="1"><SkillSet id="1"/></Skills></PathOfBuilding2>'
+
+
+def test_pick_main_skill_requires_an_explicit_choice_when_build_has_skills():
+    code = pobxml.encode(SKILL_XML)
+    with pytest.raises(ValueError, match="main_skill.*Bloodstalker、Viper Strike"):
+        market.pick_main_skill(code, None)                       # 不替调用方猜按哪个技能算
+    picked = market.pick_main_skill(code, "Viper Strike")
+    assert pobxml.build_info(pobxml.decode(picked))["main_skill"] == "Viper Strike"
+    bare = pobxml.encode(NO_SKILL_XML)
+    assert market.pick_main_skill(bare, None) == bare            # 没有技能宝石的旧导入:原样,按默认攻击算
+    with pytest.raises(ValueError, match="没有技能"):
+        market.pick_main_skill(bare, "Viper Strike")
+
+
+def test_run_checks_main_skill_before_spending_any_trade_call(tmp_path):
+    build = tmp_path / "b.txt"
+    build.write_text(pobxml.encode(SKILL_XML), encoding="utf-8")
+    client = FakeClient(2)
+    with pytest.raises(ValueError, match="main_skill"):
+        market.run(client, "Lg", market.build_query("weapon.dagger"), RATES, slot="Weapon 1", build_code_file=build,
+                   out_dir=tmp_path / "out", today="2026-12-14")
+    assert client.calls == []
+
+
+def test_run_simulates_against_chosen_main_skill_and_records_it(tmp_path):
+    code = pobxml.encode(SKILL_XML)
+    build = tmp_path / "b.txt"
+    build.write_text(code, encoding="utf-8")
+    loaded = []
+
+    def runner(cmd):
+        if cmd[3] == "load":
+            loaded.append(pobxml.build_info(pobxml.decode(open(cmd[5], encoding="utf-8").read()))["main_skill"])
+            return json.dumps({"ok": True, "fixupWarnings": ["[#2536] Main skill calibrated to group #3 'Dagger Stab'"]})
+        return json.dumps({"ok": True, "before": {"primaryDpsKey": "CombinedDPS", "primaryDps": 100.0, "totalEhp": 500.0},
+                           "after": {"primaryDpsKey": "CombinedDPS", "primaryDps": 120.0, "totalEhp": 500.0}})
+
+    rec = market.run(FakeClient(2), "Lg", market.build_query("weapon.dagger"), RATES, slot="Weapon 1",
+                     build_code_file=build, main_skill="Viper Strike", runner=runner, out_dir=tmp_path / "out",
+                     today="2026-12-14")
+    assert loaded == ["Viper Strike"]
+    assert rec["main_skill"] == "Viper Strike" and rec["rows"][0]["sim"]["dps_pct"] == 20.0
+    assert rec["build"]["sha"] == simulate.build_block(code, None)["sha"]      # 记的是导入的那份 build,不随主技能变
+    assert rec["load_warnings"] == ["[#2536] Main skill calibrated to group #3 'Dagger Stab'"]   # 引擎改了主技能要留痕
+    assert rec["baseline"] == {"dps": 100.0}
+    assert "Viper Strike" in market.render(rec) and "Dagger Stab" in market.render(rec)
+
+
+def test_run_says_so_when_build_has_no_skill_gems(tmp_path):
+    build = tmp_path / "b.txt"
+    build.write_text(pobxml.encode(NO_SKILL_XML), encoding="utf-8")
+    runner = lambda cmd: json.dumps({"ok": True, "before": {"primaryDps": 1.0}, "after": {"primaryDps": 1.0}})
+    rec = market.run(FakeClient(1), "Lg", market.build_query("weapon.dagger"), RATES, slot="Weapon 1",
+                     build_code_file=build, runner=runner, out_dir=tmp_path / "out", today="2026-12-14")
+    assert rec["main_skill"] is None and "默认攻击" in market.render(rec)
+
+
+def test_simulate_rows_keeps_hit_and_dot_changes_so_objective_can_be_either(tmp_path):
+    """主 DPS 之外,引擎还给命中 DPS(TotalDPS)和持续伤害 DPS(TotalDotDPS)的变化;走毒时两者方向可以相反。"""
+    code = tmp_path / "b.txt"
+    code.write_text("CODE", encoding="utf-8")
+    outs = iter([{"ok": True},
+                 {"ok": True, "before": {"primaryDpsKey": "CombinedDPS", "primaryDps": 26.49},
+                  "after": {"primaryDpsKey": "CombinedDPS", "primaryDps": 40.03},
+                  "delta": {"TotalDPS": {"before": 94, "after": 145.37, "delta": 51.37, "deltaPct": 54.64},
+                            "TotalDotDPS": {"before": 102.34, "after": 64.55, "delta": -37.79, "deltaPct": -36.93}}},
+                 {"ok": True, "before": {"primaryDps": 26.49}, "after": {"primaryDps": 30.0},
+                  "delta": {"TotalDotDPS": {"before": 102.34, "after": 130.0, "delta": 27.66, "deltaPct": 27.03}}}])
+    rows = [{"id": "a", "text": "x", "price_div": 0.1, "price": "2 chaos", "name": "A", "base": "B", "req_level": 1, "dps": 1},
+            {"id": "b", "text": "y", "price_div": 0.2, "price": "4 chaos", "name": "C", "base": "B", "req_level": 1, "dps": 1}]
+    info = market.simulate_rows(rows, "Weapon 1", code, runner=lambda cmd: json.dumps(next(outs)))
+    assert info["baseline"] == {"dps": 26.49, "hit": 94, "dot": 102.34}      # 换装前的绝对值:基线接近 0 时百分比没有意义
+    assert rows[0]["sim"]["hit_pct"] == 54.64 and rows[0]["sim"]["dot_pct"] == -36.93
+    assert "hit_pct" not in rows[1]["sim"] and rows[1]["sim"]["dot_pct"] == 27.03      # 引擎只列有变化的指标
+    market.mark_frontier(rows, "dps_pct")
+    assert [r["id"] for r in rows if r["frontier"]] == ["a"]
+    market.mark_frontier(rows, "dot_pct")
+    assert [r["id"] for r in rows if r["frontier"]] == ["b"]                           # 按毒伤排,前沿换了一件
+    text = market.render({"league": "Lg", "total": 2, "rows": rows, "calls": {"search": 1, "fetch": 1}, "url": "u",
+                          "id": "x", "slot": "Weapon 1", "objective": "dot_pct", "main_skill": "Viper Strike",
+                          **info})
+    assert "命中 +54.6%" in text and "持续伤害 -36.9%" in text and "按 持续伤害 排" in text
+    assert "换装前:主 DPS 26.5、命中 94.0、持续伤害 102.3" in text

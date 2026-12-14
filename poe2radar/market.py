@@ -7,9 +7,12 @@
 额度:每次调用固定 1 次 search + 最多 2 次 fetch(前 20 条),走 TradeClient(匿名、只读、限速用一半余量),
 与每日抽样共用 state/ 下的限速状态;受限时直接报错,不重试。结果写 data/research/market/<编号>.json(不存卖家账号)。
 
+模拟的增益是对"主技能"算的。build 里有技能宝石时必须用 main_skill 说明按哪个技能算(AW-C7):
+引擎不会替你挑,主技能没伤害时它还会悄悄改成默认攻击,那样排出来的前沿是错的。
+
 用法(在仓库根目录):
   python -m poe2radar.market --category weapon.dagger --req-level-max 31 --price-max 5 --currency chaos \\
-      --min dps=110 --fetch 10 --slot "Weapon 1" --note "主手升级"
+      --min dps=110 --fetch 10 --slot "Weapon 1" --main-skill "Viper Strike" --note "主手升级"
 """
 import argparse
 import json
@@ -21,7 +24,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Dict, List, Optional
 
-from poe2radar import simulate
+from poe2radar import pobxml, simulate
 from poe2radar.pricing import evidence_url, listing_to_row
 from poe2radar.trade import NetworkError, RateLimitHit, SessionInvalid, TradeError
 
@@ -29,6 +32,9 @@ EQUIP = ("damage", "aps", "crit", "dps", "pdps", "edps", "ar", "ev", "es", "bloc
 MOD_KEYS = ("explicitMods", "fracturedMods", "desecratedMods", "craftedMods", "enchantMods", "runeMods")
 MARKUP = re.compile(r"\[([^\]|]+)(?:\|([^\]]+))?\]")
 MAX_FETCH = 20
+# 排前沿可选的目标:主技能的主 DPS、命中 DPS、持续伤害 DPS(中毒/流血/点燃)、有效生命。后两项伤害直接取引擎给的变化。
+OBJECTIVES = {"dps_pct": "主 DPS", "hit_pct": "命中", "dot_pct": "持续伤害", "ehp_pct": "有效生命"}
+ENGINE_PCT = {"hit_pct": "TotalDPS", "dot_pct": "TotalDotDPS"}
 OUT = Path("data/research/market")
 
 
@@ -141,9 +147,23 @@ def _pct(before: Optional[float], after: Optional[float]) -> Optional[float]:
     return round((after - before) / abs(before) * 100, 2)
 
 
-def simulate_rows(rows: List[Dict], slot: str, build_code_file: Path, runner=None) -> None:
-    """逐件换上去模拟(不保存到 build)。用结果里换装前后的主 DPS 与有效生命算百分比;单件失败记下原因,不中断。"""
-    simulate.run(["load", "--file", str(build_code_file)], runner)
+def pick_main_skill(code: str, main_skill: Optional[str]) -> str:
+    """把 build 的主技能组指到 main_skill,返回新的 build 码。build 里有技能宝石却没说按哪个算 → 报错;
+    没有技能宝石的 build(技能没导入)原样返回,只能按引擎补的默认攻击算。"""
+    xml = pobxml.decode(code)
+    names = [n for n in pobxml.skill_names(xml) if n]
+    if not names and not main_skill:
+        return code
+    if not main_skill:
+        raise ValueError(f"这份 build 有 {len(names)} 个技能,要用 main_skill 说明增益按哪个算:{'、'.join(names)}")
+    return pobxml.encode(pobxml.set_main_skill(xml, main_skill))
+
+
+def simulate_rows(rows: List[Dict], slot: str, build_code_file: Path, runner=None) -> Dict:
+    """逐件换上去模拟(不保存到 build)。用结果里换装前后的主 DPS 与有效生命算百分比;单件失败记下原因,不中断。
+    返回 load_warnings(载入时引擎自己做的修正,比如主技能没伤害时改成别的技能)和 baseline(换装前的绝对值)。"""
+    loaded = simulate.run(["load", "--file", str(build_code_file)], runner)
+    base: Dict[str, float] = {}
     for r in rows:
         with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False, encoding="utf-8") as fh:
             fh.write(r["text"])
@@ -152,10 +172,18 @@ def simulate_rows(rows: List[Dict], slot: str, build_code_file: Path, runner=Non
             b, a = res.get("before") or {}, res.get("after") or {}
             r["sim"] = {"dps_key": b.get("primaryDpsKey"), "dps_pct": _pct(b.get("primaryDps"), a.get("primaryDps")),
                         "ehp_pct": _pct(b.get("totalEhp"), a.get("totalEhp")), "warnings": res.get("warnings") or []}
+            delta = res.get("delta") or {}
+            r["sim"].update({k: delta[m]["deltaPct"] for k, m in ENGINE_PCT.items() if m in delta})   # 引擎只列有变化的
+            if isinstance(b.get("primaryDps"), (int, float)):
+                base.setdefault("dps", b["primaryDps"])
+            for k, m in ENGINE_PCT.items():
+                if m in delta:
+                    base.setdefault(k[:-4], delta[m]["before"])
         except RuntimeError as e:
             r["sim"] = {"error": str(e)[:300]}
         finally:
             os.unlink(fh.name)
+    return {"load_warnings": list(loaded.get("fixupWarnings") or []), "baseline": base}
 
 
 def mark_frontier(rows: List[Dict], key: str = "dps_pct") -> None:
@@ -170,15 +198,25 @@ def mark_frontier(rows: List[Dict], key: str = "dps_pct") -> None:
 
 def run(client, league: str, query: Dict, rates: Dict[str, float], fetch: int = 10, slot: Optional[str] = None,
         build_code_file: Optional[Path] = None, build_meta: Optional[Dict] = None, objective: str = "dps_pct",
-        note: str = "", runner=None, out_dir: Path = OUT, today: Optional[str] = None) -> Dict:
+        note: str = "", runner=None, out_dir: Path = OUT, today: Optional[str] = None,
+        main_skill: Optional[str] = None) -> Dict:
+    sim = bool(slot and build_code_file)
+    if sim:                                   # 先核对主技能,再花交易站额度
+        code = Path(build_code_file).read_text(encoding="utf-8")
+        picked = pick_main_skill(code, main_skill)
     res = search(client, league, query, rates, fetch)
     rec = {"id": "", "ts": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "kind": "market", "note": note,
            "league": league, "query": query, **res}
-    if slot and build_code_file:
-        code = Path(build_code_file).read_text(encoding="utf-8")
-        simulate_rows(rec["rows"], slot, Path(build_code_file), runner)
+    if sim:
+        with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False, encoding="utf-8") as fh:
+            fh.write(picked)
+        try:
+            info = simulate_rows(rec["rows"], slot, Path(fh.name), runner)
+        finally:
+            os.unlink(fh.name)
         mark_frontier(rec["rows"], objective)
-        rec.update(slot=slot, objective=objective, build=simulate.build_block(code, build_meta))
+        rec.update(slot=slot, objective=objective, main_skill=main_skill, build=simulate.build_block(code, build_meta),
+                   **info)
     return simulate.write_record(rec, out_dir, today or datetime.now().strftime("%Y-%m-%d"))
 
 
@@ -193,14 +231,23 @@ def render(rec: Dict) -> str:
             sim = f"模拟失败:{s['error'][:60]}"
         elif s:
             sim = (f"{s.get('dps_key') or 'DPS'} {s['dps_pct']:+.1f}%" if s.get("dps_pct") is not None else "DPS ?") + \
-                  (f",有效生命 {s['ehp_pct']:+.1f}%" if s.get("ehp_pct") is not None else "") + \
+                  "".join(f",{OBJECTIVES[k]} {s[k]:+.1f}%" for k in ("hit_pct", "dot_pct", "ehp_pct")
+                          if s.get(k) is not None) + \
                   (";有红字警告" if s.get("warnings") else "")
         else:
             sim = ""
         lines.append(f"{'★' if r.get('frontier') else ' '} {r['price']:>12} | {r['name'] or ''} {r['base']} "
                      f"(需求 {r['req_level']},面板 DPS {r['dps']}) {sim}".rstrip())
     if rec.get("slot"):
-        lines.append(f"★ = 前沿(增益为正,且没有同价或更便宜的增益不低于它);只评估了取回的这 {len(rec['rows'])} 件,不是整个市场")
+        lines.append(f"增益按主技能 {rec['main_skill']} 算" if rec.get("main_skill")
+                     else "这份 build 没有技能宝石,增益是按引擎补的默认攻击算的")
+        lines.extend(f"引擎载入时的修正:{w}" for w in rec.get("load_warnings") or [])
+        base = rec.get("baseline") or {}
+        if base:
+            lines.append("换装前:" + "、".join(f"{OBJECTIVES[k + '_pct']} {base[k]:.1f}" for k in ("dps", "hit", "dot")
+                                           if k in base) + "(基线接近 0 的那一项,百分比没有意义)")
+        lines.append(f"★ = 前沿,按 {OBJECTIVES.get(rec.get('objective'), '主 DPS')} 排(增益为正,且没有同价或更便宜的增益不低于它);"
+                     f"只评估了取回的这 {len(rec['rows'])} 件,不是整个市场")
     lines.append(f"存档:{OUT / (rec['id'] + '.json')}")
     return "\n".join(lines)
 
@@ -238,7 +285,9 @@ def main(argv=None) -> int:
     ap.add_argument("--fetch", type=int, default=10, help="取回最便宜的多少件(最多 20)")
     ap.add_argument("--slot", default=None, help="给了就在 build 上逐件模拟,如 \"Weapon 1\"")
     ap.add_argument("--build", default=None, help="build 文件(默认 <repo>/data/builds/latest.json)")
-    ap.add_argument("--objective", default="dps_pct", choices=("dps_pct", "ehp_pct"))
+    ap.add_argument("--main-skill", default=None, help="增益按哪个技能算(build 里有技能宝石时必填,英文名,如 \"Viper Strike\")")
+    ap.add_argument("--objective", default="dps_pct", choices=tuple(OBJECTIVES),
+                    help="前沿按哪项排:" + "、".join(f"{k}={v}" for k, v in OBJECTIVES.items()))
     ap.add_argument("--note", default="")
     ap.add_argument("--out", default=str(OUT))
     a = ap.parse_args(argv)
@@ -260,7 +309,10 @@ def main(argv=None) -> int:
         code_file = Path(fh.name)
     try:
         rec = run(client, league, query, rates, a.fetch, a.slot, code_file, meta, a.objective, a.note,
-                  out_dir=Path(a.out))
+                  out_dir=Path(a.out), main_skill=a.main_skill)
+    except ValueError as e:
+        print(f"没有查询:{e}")
+        return 2
     except (NetworkError, RateLimitHit, TradeError, SessionInvalid) as e:
         print(f"查询没有完成:{type(e).__name__}: {e}(没有重试)")
         return 2

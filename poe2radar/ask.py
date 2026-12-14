@@ -176,10 +176,13 @@ class Book:
     # g 买家视角搜市场 + 在用户 build 上模拟(与 python -m poe2radar.market 相同;会访问交易站)
     def market(self, category: str, mins: Optional[str] = None, req_level_max: Optional[float] = None,
                price_max: Optional[float] = None, currency: Optional[str] = None, base: Optional[str] = None,
-               slot: Optional[str] = None, fetch: float = 10, note: str = "") -> Dict:
+               slot: Optional[str] = None, fetch: float = 10, note: str = "",
+               main_skill: Optional[str] = None, objective: str = "dps_pct") -> Dict:
         import tempfile
 
         from poe2radar import market as mk
+        if objective not in mk.OBJECTIVES:
+            raise ValueError(f"objective 只能是 {'、'.join(mk.OBJECTIVES)}")
         lows = {}
         for kv in (mins or "").split(","):
             if kv.strip():
@@ -197,8 +200,8 @@ class Book:
                 fh.write(b["pob_code"])
             code_file = Path(fh.name)
         try:
-            rec = mk.run(client, league, query, rates, int(fetch), slot, code_file, meta, "dps_pct", note,
-                         out_dir=self.repo / "data/research/market")
+            rec = mk.run(client, league, query, rates, int(fetch), slot, code_file, meta, objective, note,
+                         out_dir=self.repo / "data/research/market", main_skill=main_skill)
         finally:
             if code_file:
                 code_file.unlink()
@@ -233,7 +236,8 @@ TOOLS: List[Dict] = [
     {"name": "market", "method": "market",
      "description": "买家视角搜市场:按类别、需求等级、预算和下限搜一口价挂单(按价格升序),给了 slot 就在用户 build 上逐件模拟并标出"
                     "增益对价格的前沿。会访问交易站:每次 1 次搜索 + 最多 2 次取回,和每日抽样共用匿名额度,受限或断网时报错、不重试;"
-                    "可能要等十几秒到几分钟。只评估取回的那几件,不是整个市场。查什么由你定,结果存 data/research/market/",
+                    "可能要等十几秒到几分钟。只评估取回的那几件,不是整个市场。查什么由你定,结果存 data/research/market/。"
+                    "模拟的增益是对主技能算的:build 里有技能宝石时必须给 main_skill,没给会直接报错并列出可选技能(不花额度)",
      "params": [("category", "string", True, "交易站类别,如 weapon.dagger、armour.boots、accessory.ring"),
                 ("mins", "string", False, "下限,逗号分隔:装备过滤项(dps、pdps、edps、ar、ev、es…)或词条编号,如 dps=110,explicit.stat_123=65"),
                 ("req_level_max", "number", False, "需求等级上限(一般填角色等级)"),
@@ -241,6 +245,9 @@ TOOLS: List[Dict] = [
                 ("currency", "string", False, "预算的货币:chaos / exalted / divine"),
                 ("base", "string", False, "指定底子(英文名)"),
                 ("slot", "string", False, "给了就模拟:PoB 槽位名,如 Weapon 1、Helmet"),
+                ("main_skill", "string", False, "增益按哪个技能算(英文技能名,如 Viper Strike);换一个技能,最优件可能不同"),
+                ("objective", "string", False, "前沿按哪项排:dps_pct 主 DPS(默认)、hit_pct 命中、dot_pct 持续伤害(中毒等)、"
+                                               "ehp_pct 有效生命。走持续伤害的技能别用默认:命中涨了持续伤害可能反而掉"),
                 ("fetch", "number", False, "取回最便宜的多少件,默认 10,最多 20"),
                 ("note", "string", False, "这次为什么查(写进存档)")]},
 ]

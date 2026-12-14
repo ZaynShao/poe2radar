@@ -35,3 +35,28 @@ def test_swap_support_missing_gem_raises():
     import pytest
     with pytest.raises(ValueError):
         pobxml.swap_support(USER_XML, "SupportNopePlayer", {"nameSpec": "X", "skillId": "SupportXPlayer"})
+
+
+GROUPS_XML = ('<PathOfBuilding2><Build mainSocketGroup="1"/><Skills activeSkillSet="2">'
+              '<SkillSet id="1"><Skill><Gem nameSpec="Old"/></Skill></SkillSet>'
+              '<SkillSet id="2"><Skill><Gem nameSpec="Bloodstalker"/><Gem nameSpec="Conceal"/></Skill>'
+              '<Skill><Gem nameSpec="Viper Strike"/><Gem nameSpec="Brutality I"/></Skill></SkillSet></Skills></PathOfBuilding2>')
+
+
+def test_skill_names_reads_first_gem_of_each_group_in_active_set():
+    assert pobxml.skill_names(GROUPS_XML) == ["Bloodstalker", "Viper Strike"]
+    assert pobxml.skill_names("<PathOfBuilding2><Build/></PathOfBuilding2>") == []
+
+
+def test_set_main_skill_points_main_group_at_named_skill():
+    import pytest
+    out = pobxml.set_main_skill(GROUPS_XML, "Viper Strike")
+    assert 'mainSocketGroup="2"' in out and pobxml.build_info(out)["main_skill"] == "Viper Strike"
+    with pytest.raises(ValueError, match="Bloodstalker、Viper Strike"):
+        pobxml.set_main_skill(GROUPS_XML, "Conceal")          # 辅助宝石不算
+
+
+def test_add_skill_groups_appends_to_active_set():
+    out = pobxml.add_skill_groups(GROUPS_XML, [[{"nameSpec": "Shroud", "level": "6"}, {"nameSpec": "Conceal", "level": "20"}]])
+    assert pobxml.skill_names(out) == ["Bloodstalker", "Viper Strike", "Shroud"]
+    assert pobxml.skill_names(pobxml.add_skill_groups("<PathOfBuilding2><Build/></PathOfBuilding2>", [[{"nameSpec": "A"}]])) == []

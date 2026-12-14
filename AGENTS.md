@@ -75,7 +75,7 @@
 - CLI：`python -m poe2radar.market --repo <主检出目录> --category weapon.dagger --req-level-max 31 --price-max 5 --currency chaos --fetch 10 --slot "Weapon 1" --main-skill "Shadow Assault" --objective dps_pct --note "这次要验证什么"`。这里只示范参数，不代表长期门槛。只有验证宽筛必要性后才加 `--min dps=<下限>`。
 - `ask` 与重启后的 MCP 有同名工具。MCP 没重启或没验证时不宣称可用；独立工作树运行 CLI 时仍用 `--repo` 指向主检出共享限速，公开可复现的输出默认在执行目录 `data/research/market/`。
 - 搜索可不模拟；**做换装模拟必须明确提供槽位、英语主技能与目标**。缺技能先刷新或修导入；读 `load_warnings`、行级警告、DPS 键和基线，发生技能回退、指标缺失或当前有效配置不明时不用该数给建议。001 存档原数为默认攻击，不能拿来证明暗影突袭或夜刃。
-- 在市场曲线仪器完成前，仅用现有仓库工具或存档提出卖侧假设，材料不足不报新卖价；不改每日卖侧模板采样范围。所有外部程序访问只走仓库内批准的工具；手动取已点名参考 build 按 RB 白名单。无交易动作，没有扩大直改 `poe2radar/` 的权限。
+- 卖侧 RR3 离线复核：`python -m poe2radar.sellaxis --archive <单份市场存档> --axis pdps --base "Engraved Knife"`。需要时用需求等级或物品等级参数控制同类样本；离线重放以源采样时间为准，不是新样本。覆盖不全或未知时只列样本，不画价格分布；完整分箱也只描述该查询筛出的挂单，不代表整个市场或成交。材料不足不报新卖价，不据此定模板，也不改每日卖侧模板采样范围。所有外部程序访问只走仓库内批准的工具；手动取已点名参考 build 按 RB 白名单。无交易动作，没有扩大直改 `poe2radar/` 的权限。
 
 ## 模板维护规则(strategy/templates.yaml)
 - **决策前必查知识库**:新增或修改模板前先 `python -m poe2radar.kb find --applies templates`(可加 `--q`、`--ref`);用到的知识在 `evidence` 写 `{kb: KN-0011, date: …, claim: 怎么用在本模板}`。编号不存在或已推翻校验报错;可能过期只警告,但复核前不要据此新增或放宽模板。没有对应知识的模板不要硬补编号。

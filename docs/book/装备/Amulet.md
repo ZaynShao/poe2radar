@@ -1,6 +1,6 @@
 # Amulet(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -114,11 +114,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Athlete's | 60 | +(120-149) to maximum Life | 1000 |
-| T2 | Virile | 54 | +(100-119) to maximum Life | 1000 |
-| T3 | Rotund | 46 | +(85-99) to maximum Life | 1000 |
-| T4 | Robust | 38 | +(70-84) to maximum Life | 1000 |
-| T5 | Stout | 33 | +(60-69) to maximum Life | 1000 |
+| T1 | Athlete's | 60 | +(140-159) to maximum Life | 1000 |
+| T2 | Virile | 54 | +(120-139) to maximum Life | 1000 |
+| T3 | Rotund | 46 | +(100-119) to maximum Life | 1000 |
+| T4 | Robust | 38 | +(80-99) to maximum Life | 1000 |
+| T5 | Stout | 33 | +(60-79) to maximum Life | 1000 |
 | T6 | Stalwart | 24 | +(40-59) to maximum Life | 1000 |
 | T7 | Sanguine | 16 | +(30-39) to maximum Life | 1000 |
 | T8 | Healthy | 6 | +(20-29) to maximum Life | 1000 |
@@ -170,12 +170,12 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Incanter's | 75 | (27-30)% increased Spell Damage | 1000 |
-| T2 | Occultist's | 60 | (23-26)% increased Spell Damage | 1000 |
-| T3 | Professor's | 46 | (18-22)% increased Spell Damage | 1000 |
-| T4 | Scholar's | 33 | (13-17)% increased Spell Damage | 1000 |
-| T5 | Adept's | 16 | (8-12)% increased Spell Damage | 1000 |
-| T6 | Apprentice's | 1 | (3-7)% increased Spell Damage | 1000 |
+| T1 | Incanter's | 75 | (39-45)% increased Spell Damage | 1000 |
+| T2 | Occultist's | 60 | (33-38)% increased Spell Damage | 1000 |
+| T3 | Professor's | 46 | (27-32)% increased Spell Damage | 1000 |
+| T4 | Scholar's | 33 | (21-26)% increased Spell Damage | 1000 |
+| T5 | Adept's | 16 | (15-20)% increased Spell Damage | 1000 |
+| T6 | Apprentice's | 1 | (9-14)% increased Spell Damage | 1000 |
 
 ### 后缀
 
@@ -232,7 +232,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Unmaking | 72 | (35-38)% increased Critical Hit Chance | 125 |
+| T1 | of Unmaking | 72 | (35-40)% increased Critical Hit Chance | 125 |
 | T2 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
 | T3 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
 | T4 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
@@ -294,7 +294,7 @@
 | T2 | of Dueling | 41 | +2 to Level of all Melee Skills | 250 |
 | T3 | of Combat | 5 | +1 to Level of all Melee Skills | 未知 |
 
-#### GlobalIncreaseMinionSpellSkillGemLevel:# to Level of all Minion Skills(交易网站 explicit.stat_2162097452;繁中 全部召喚物技能等級#)
+#### GlobalIncreaseMinionSpellSkillGemLevel:# to Level of all Minion Skills(交易网站 explicit.stat_2162097452;繁中 #全部召喚物技能等級)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -302,7 +302,7 @@
 | T2 | of the Despot | 41 | +2 to Level of all Minion Skills | 250 |
 | T3 | of the Taskmaster | 5 | +1 to Level of all Minion Skills | 未知 |
 
-#### GlobalIncreaseProjectileSkillGemLevel:# to Level of all Projectile Skills(交易网站 explicit.stat_1202301673;繁中 全部投射物技能等級#)
+#### GlobalIncreaseProjectileSkillGemLevel:# to Level of all Projectile Skills(交易网站 explicit.stat_1202301673;繁中 #全部投射物技能等級)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -310,7 +310,7 @@
 | T2 | of the Fletcher | 41 | +2 to Level of all Projectile Skills | 250 |
 | T3 | of the Archer | 5 | +1 to Level of all Projectile Skills | 未知 |
 
-#### GlobalIncreaseSpellSkillGemLevel:# to Level of all Spell Skills(交易网站 explicit.stat_124131830;繁中 全部法術技能等級#)
+#### GlobalIncreaseSpellSkillGemLevel:# to Level of all Spell Skills(交易网站 explicit.stat_124131830;繁中 #全部法術技能等級)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -318,15 +318,23 @@
 | T2 | of the Enchanter | 41 | +2 to Level of all Spell Skills | 250 |
 | T3 | of the Mage | 10 | +1 to Level of all Spell Skills | 500 |
 
+#### GlobalIncreaseTrapSkillGemLevel:# to Level of all Trap Skills(交易网站 explicit.stat_239953100;繁中 无)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Sabotage | 75 | +3 to Level of all Trap Skills | 100 |
+| T2 | of Shrapnel | 41 | +2 to Level of all Trap Skills | 250 |
+| T3 | of Explosives | 5 | +1 to Level of all Trap Skills | 未知 |
+
 #### IncreasedCastSpeed:#% increased Cast Speed(交易网站 explicit.stat_2891184298;繁中 增加#%施法速度)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Prestidigitation | 66 | (25-28)% increased Cast Speed | 800 |
-| T2 | of Legerdemain | 60 | (22-24)% increased Cast Speed | 未知 |
-| T3 | of Sortilege | 51 | (19-21)% increased Cast Speed | 未知 |
-| T4 | of Expertise | 35 | (16-18)% increased Cast Speed | 未知 |
-| T5 | of Nimbleness | 18 | (13-15)% increased Cast Speed | 未知 |
+| T1 | of Prestidigitation | 66 | (21-24)% increased Cast Speed | 800 |
+| T2 | of Legerdemain | 60 | (19-20)% increased Cast Speed | 未知 |
+| T3 | of Sortilege | 51 | (17-18)% increased Cast Speed | 未知 |
+| T4 | of Expertise | 35 | (15-16)% increased Cast Speed | 未知 |
+| T5 | of Nimbleness | 18 | (13-14)% increased Cast Speed | 未知 |
 | T6 | of Talent | 1 | (9-12)% increased Cast Speed | 未知 |
 
 #### Intelligence:# to Intelligence(交易网站 explicit.stat_328541901;繁中 #點智慧)

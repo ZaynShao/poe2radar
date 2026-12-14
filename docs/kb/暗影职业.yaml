@@ -5,6 +5,7 @@
 # KN-0101..0106 是刺客各流派伤害对比:中毒公式、伤害模型(research/assassin_dmg_model.py,推算)、增伤层、poe.ninja 不算匕首技能伤害。
 # KN-0107..0116 是 2026-12-13 学 ksc小波 的刺客匕首开荒文档和天赋图:哪些天赋点改 Shade 数量(树数据在 research/data/)、小波的循环和天赋规划、带天赋规划重算的伤害对比。同时改了 KN-0084、0095、0096、0100、0103、0104、0106。
 # KN-0117..0128 是 2026-12-13 吸收小波视频(BV1NNyNznEXF)的口述和画面:逐字稿在 docs/knowledge/2026-12-13-ksc小波-刺客匕首.md。KN-0117..0126 是视频说的(传说),KN-0127、0128 是伤害模型重算(推算)。同时给 KN-0085、0096、0100、0104、0107、0108、0111、0112、0113、0115 补了视频时间点或交叉引用。
+# KN-0129 是 1.0.0 Hotfix 4 对 Shroud 的临时改动(不能用击中杀怪、不能上伤害型异常),到 Hotfix 6 仍未恢复。
 # 没读到的:YouTube 视频内容、Maxroll、Fubgun 终局装备、稀有装备价格(官方交易站拒绝访问)、1.0 赛季玩法(升词缀)的说明。规则见 docs/kb/README.md。
 entries:
 - id: KN-0060
@@ -425,7 +426,7 @@ entries:
   why: poe2db Eclipse 宝石页(读于 2026-12-12 08:47 UTC,版本历史只写"1.0.0 新技能",没有前后对照);旧数值是 getrekt.com
     2026-12-09 的说明文转述的开服前描述;秒数是我按连续翻倍模型算的,Darkness 上限没查到。SiahZ 评论里说"40% 几率保留 Glory",和
     poe2db 不一致,按 poe2db。Lazy Exile 视频标题说削完反而增强了刺客,只看到标题。依赖 Eclipse 的打法(KN-0071)仍要等实测;施放
-    Eclipse 的 0.75 秒里移速总降 70%,也会影响手感。
+    Eclipse 的 0.75 秒里移速总降 70%,也会影响手感。待核:连续翻倍是历史估算假设，先以 KN-0131 核查现版字段，不拿此条秒数当实测。
   confidence: 传说
   evidence:
   - type: url
@@ -442,7 +443,7 @@ entries:
     date: '2026-12-12'
   game_version: 1.0.0
   checked: '2026-12-12'
-  status: 有效
+  status: 可能过期
   refs:
   - Eclipse
   - Grim Bargain
@@ -1420,7 +1421,7 @@ entries:
     → Shade 满了开梦魇,Eclipse 好了就开;52 级后不再用毒蛇打击和虚空匕首。宝石:Shroud + Conceal;夜刃 + Lightning Attunement + Innervate(6 级),后加 Brutality II、Vampirism、Rapid Attacks I;暗影突袭 + Crescendo
     I + Concentrated Area(14 级),后加 Brutality II;精魂 Jagged Edge(10 级)。升华顺序 First Blood → Reaper's Touch → Prospero's Blade → Soul Collector。
   why: 作者文档的文字。视频(BV1NNyNznEXF,6 分 19 秒,2026-12-12 发)没有字幕,口述 12-13 在 Mac 上转写并对过(docs/knowledge/2026-12-13-ksc小波-刺客匕首.md):打法和这条一致,视频多讲的记在 KN-0117..0126,分章节的宝石细节在 KN-0125。这是一位作者开服第二天的开荒路线,没有实测对比。和
-    KN-0095 的差别:暗影突袭 14 级起就顶掉毒蛇打击当单体主技能,带 Concentrated Area;和 KN-0096 的差别:第四个升华点 Soul Collector。梦魇的数值没查到,模型没算(KN-0114)。
+    KN-0095 的差别:暗影突袭 14 级起就顶掉毒蛇打击当单体主技能,带 Concentrated Area;和 KN-0096 的差别:第四个升华点 Soul Collector。该模型仍未计入梦魇(KN-0114)；基础技能数据另见 KN-0130，作者的施放顺序不是已验证最优解。
   confidence: 传说
   evidence:
   - type: url
@@ -1857,5 +1858,248 @@ entries:
   - Crescendo I
   - Viper Strike
   - Viper's Bite
+  applies_to:
+  - qa
+- id: KN-0129
+  claim: 1.0.0 Hotfix 4(2026-12-12)起,Shroud(中文客户端“迷雾斗篷”)暂时不能用击中杀死敌人,也不能施加伤害型异常(中毒、流血、点燃等);截至 Hotfix 6(12-13)没有恢复。对匕首刺客清图的影响(我的推算):Shroud 本来是冲进潜行、造 Shade 的起手,击杀靠后面的夜刃或暗影突袭(KN-0111、KN-0120),所以影响小;少的是 Shroud 冲刺那一下补死残血怪和上毒。
+  why: 官方补丁说明 1.0.0 Hotfix 4 原文“Shroud is temporarily not able to kill enemies with Hits, and cannot inflict damaging ailments.”官方帖要 JS 才能打开,我读的是 poe2k 热修汇总里带官方帖链接的原文转载,和 poe-vault 热修汇总一致;原因补丁没写。补丁没提 Shroud 造 Shade、潜行和击杀后刷新(KN-0047),影响那句按字面推,待他进游戏看一眼。以后的热修恢复时把本条改成已推翻,写新条目。
+  confidence: 官方
+  evidence:
+  - type: url
+    ref: https://pathofexile2.com/community/post/2895
+    date: '2026-12-13'
+  - type: url
+    ref: https://poe2k.com/db/patch-notes/hotfixes
+    date: '2026-12-13'
+  game_version: 1.0.0
+  checked: '2026-12-13'
+  status: 有效
+  refs:
+  - Shroud
+  applies_to:
+  - qa
+- id: KN-0130
+  claim: 夢魘（Nightmare）要求 100 荣耀，每次创造幽影提供 10 荣耀。施放先创造一个，再把现场的己方幽影转成自主行动的恶魔；恶魔基础持续 15 秒，不复制角色技能。
+  why: 13 阶宝石、角色 52 级、敏捷和智慧各 51。仅靠造影、没有额外来源/增幅/衰退时，需要累计 10 次，不是同时活着 10 个；转化规模看施放时。不能把转化前后两份伤害同时全额相加。
+  confidence: 数据
+  evidence:
+  - type: data
+    ref: data/research/shadow-glory-1.0.json
+    n: 1
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Nightmare
+    date: '2026-12-14'
+  game_version: 1.0.0
+  checked: '2026-12-14'
+  status: 有效
+  refs:
+  - Nightmare
+  - Shadow Assault
+  applies_to:
+  - qa
+- id: KN-0131
+  claim: 日蝕（Eclipse）消耗 100 荣耀，持续时视为潜行发动和消耗最大黑暗，暂停幽影计时。0 品质时前 3 秒不因日蝕损失黑暗，13 级消耗起点 8／秒、每过一秒增幅 100%；持续时黑暗获取少 80%。20
+    品质额外加 2 秒缓冲、2 点基础消耗，另有 25% 概率保留 40% 荣耀。
+  why: 技能数据未证实历史条目使用的连续指数模型。持续期间不能预充同一技能的荣耀；无小怪首领要实测首次充满、实际开启时间、再次充满，不用刷图击杀循环替代。
+  confidence: 数据
+  evidence:
+  - type: data
+    ref: data/research/shadow-glory-1.0.json
+    n: 1
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Eclipse
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Glory
+    date: '2026-12-14'
+  game_version: 1.0.0
+  checked: '2026-12-14'
+  status: 有效
+  refs:
+  - Eclipse
+  - Shadow Assault
+  applies_to:
+  - qa
+- id: KN-0132
+  claim: 哀傷幽影（Sorrowshroud）让普通幽影不会自然到期，戴头盔时仍有效。不戴头盔才有另一条：幽影不受敌人伤害。
+  why: 不增加上限，也不能据此断言梦魇恶魔的 15 秒被取消。先用同等防御条件对比走位后的幽影存活，不默认摘头盔。
+  confidence: 数据
+  evidence:
+  - type: data
+    ref: data/research/shadow-glory-1.0.json
+    n: 1
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Sorrowshroud
+    date: '2026-12-14'
+  game_version: 1.0.0
+  checked: '2026-12-14'
+  status: 有效
+  refs:
+  - Sorrowshroud
+  - Nightmare
+  applies_to:
+  - qa
+- id: KN-0133
+  claim: 克特帕托的假說（Quipolatl’s Thesis，简中奎波拉特尔的圣典）装在头盔时，印记触发会给随机一项所需荣耀技能其最大荣耀的 50%。物品需求等级 60。
+  why: 装备多个荣耀技能时不能指定日蝕。尚未证实能否受荣耀生成加成放大；先只留日蝕，比较加荣耀符文前后的实际回复，不按一印回满购买。
+  confidence: 数据
+  evidence:
+  - type: data
+    ref: data/research/shadow-glory-1.0.json
+    n: 1
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Quipolatls_Thesis
+    date: '2026-12-14'
+  game_version: 1.0.0
+  checked: '2026-12-14'
+  status: 有效
+  refs:
+  - Quipolatl's Thesis
+  - Eclipse
+  - Nightmare
+  applies_to:
+  - qa
+- id: KN-0134
+  claim: 双匕暗影 27 级快照，只把两把现有匕首在主副手间对调：1.0.0 PoB 对照的潜影突袭、夜刃 FullDPS 均变化 0%。这组同刀对调没有显示数值收益。
+  why: 同装同树，分别固定 7 级未连辅助宝石，比较 FullDPS。和 KN-0065 的双手同用取平均攻速及潜影突袭的第一、第三击和幽影冲刺双手分别命中相容。不能据此判断潜影突袭第二击实际用手、交替攻击首击或走位打断后的输出，也不意味着两把武器个别词缀的时序等同。
+  confidence: 模拟
+  evidence:
+  - type: sim
+    ref: 2026-12-14-shadow-dual-hand-order
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Shadow_Assault
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Blade_of_Night
+    date: '2026-12-14'
+  game_version: 1.0.0
+  checked: '2026-12-14'
+  status: 有效
+  refs:
+  - Shadow Assault
+  - Blade of Night
+  applies_to:
+  - qa
+- id: KN-0135
+  claim: 同赛季实装对照：PohxSin 71 级快照同时带 Eclipse、Shadow Assault 和无辅助 Nightmare；Shadexile 86 级快照带 Eclipse 和 Shadow Assault、未列
+    Nightmare。Vashthalas 有专门的梦魇 Day 2 更新，作者提醒其 PoB 技能／辅助支持不全。
+  why: 这是两份公开配装快照与一份作者更新，不是使用频率、当前永久配置、最佳键序或 DPS 对照。已知梦魇会转化普通幽影，转化后不再复制主角技能（KN-0130）；日蚀下潜影突袭直接打终结段并令普通幽影冲刺（KN-0131、技能数据）。推断：满普通影并能持续贴王时，同开可能损失重复冲刺，恶魔的独立输出未知，不能直接推成整场必降。要验证时保持同装同首领，对比纯日蚀与只在日蚀空档、首领仍可命中时用梦魇的整场结果。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/profile/pohx/characters/PohxSin
+    date: '2026-12-14'
+  - type: url
+    ref: https://mobalytics.gg/poe-2/profile/lazy-exile/characters/Shadexile
+    date: '2026-12-14'
+  - type: url
+    ref: https://pobarchives.com/build/jUNNAE9W
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Nightmare
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Shadow_Assault
+    date: '2026-12-14'
+  game_version: 1.0.0
+  checked: '2026-12-14'
+  status: 有效
+  refs:
+  - Nightmare
+  - Eclipse
+  - Shadow Assault
+  applies_to:
+  - qa
+- id: KN-0136
+  claim: Vashthalas 的梦魇开荒方案把普通幽影作为转化资源，作者计划用普洛斯彼罗硬币追幽影上限。Day 2 的公开存档选了 Prospero’s Blade 和 Dissimulation；开硬币槽不等于自带上限。正式版夜行者没有增加幽影上限，鞋附带的暗影步可以创造幽影，是造影频率而非同时存在数量。
+  why: Day 2 存档是 50 级，低于梦魇的 52 级门槛，且作者称 PoB 对主动技能或辅助支持不齐；只能确认投资方向，不能确认完整键序或实战续航。普通幽影数量、活到转化的比例、可攻击窗口以及恶魔鞭笞的命中频率才决定实际收益。资料里的黑暗增伤与约
+    5 秒强化是隐藏字段，不能据此确认该作者触发方式、乘区或覆盖全部 15 秒。存档的 Embrace the Night 是把精魂换成 Nightguard 防御，并非积攒进攻 Darkness；不当成所有梦魇 BD
+    必点，也不能默认并用需要精魂的幽冥血契。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://pobarchives.com/build/RCUhB939
+    date: '2026-12-14'
+  - type: url
+    ref: https://pobarchives.com/build/jUNNAE9W
+    date: '2026-12-14'
+  - type: url
+    ref: https://www.poebuilds.cc/poe2/build/YLBfIlqAxjc
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Nightmare
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Nightwalker
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Shadowstep
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Limit
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Embrace_the_Night
+    date: '2026-12-14'
+  game_version: 1.0.0
+  checked: '2026-12-14'
+  status: 有效
+  refs:
+  - Nightmare
+  - Nightwalker
+  - Shadowstep
+  - Prospero's Coin
+  - Embrace the Night
+  applies_to:
+  - qa
+- id: KN-0137
+  claim: 梅吉諾德的力量泉源（40 级生皮腰带）在 1.0 当前词条为近期用过生命药剂时，需荣耀的技能每秒生成 10 荣耀；200 力量只限制盛怒。稀有腰带的药剂回复、充能或护符能力本身不等于回荣耀。
+  why: 词条写「近期」，通常为 4 秒，单次理论约 40 基础荣耀；正式补丁文字写药剂期间，实际以游戏中的计时测试为准，不保证结算数与脚步，也不假设可在日蚀已启动时给日蚀充能。腰带增加 50% 每次充能消耗与 100% 充能获取，需要考虑无小怪王的续航。先不买，日蚀确定卡在空窗回荣耀再比。
+  confidence: 推算
+  evidence:
+  - type: url
+    ref: https://poe2db.tw/tw/Meginords_Girdle
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/tw/Recently
+    date: '2026-12-14'
+  - type: url
+    ref: https://pathofexile2.com/community/post/683
+    date: '2026-12-14'
+  game_version: 1.0.0
+  checked: '2026-12-14'
+  status: 有效
+  refs:
+  - Meginord's Girdle
+  - Eclipse
+  applies_to:
+  - qa
+- id: KN-0138
+  claim: 双匕直伤腰带有两条独立观察线，稀有腰带优先生命、缺失抗性与实际多出的护符槽；瑞斯拉薩之纏是物理攻击上下限候选，30% 更少最小、30–40% 更多最大物理攻击伤害，不等于总 DPS 提升 30–40%。
+  why: 1.0 新增腰带的每秒药剂充能前缀；精良腰带另有每秒 0.25–0.33 药剂充能的基底词，可观察无小怪长战续航，但不等于给日蚀回荣耀。剧情中宽大腰带给充能获取，生皮腰带给生命药剂回复，不能仅凭底子盖过现装生命抗性。不把图标当词缀或价值判断。瑞斯拉萨需对同装物理与元素实际占比及损失的抗性再做比对，不凭上下限报价或推荐买。
+  confidence: 推算
+  evidence:
+  - type: url
+    ref: https://poe2db.tw/tw/Belts
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/tw/Ryslathas_Coil
+    date: '2026-12-14'
+  - type: url
+    ref: https://pathofexile2.com/community/post/683
+    date: '2026-12-14'
+  game_version: 1.0.0
+  checked: '2026-12-14'
+  status: 有效
+  refs:
+  - Ryslatha's Coil
+  - Fine Belt
+  - Wide Belt
+  - Rawhide Belt
   applies_to:
   - qa

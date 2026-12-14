@@ -19,8 +19,10 @@
 3. 克隆开源工具并固定版本(已在 Mac 端核对过的提交):
    ```powershell
    git clone https://github.com/weixiao030/poe2_price.git C:\poe2radar\poe2_price
-   git -C C:\poe2radar\poe2_price checkout b008c7ff023861e5007f770073824faf65d34563
+   git -C C:\poe2radar\poe2_price checkout 1713e317d418f98cb492d54ce11e31750f4ee6cb
    ```
+   (2026-12-14 由 b008c7f 升到 1713e31:上游适配新赛季名字表——修了新表上 UTF-16 名字的对齐、生成后逐条读回校验;
+   GGPK 提取改为只读打开;新增索引指纹与事务写入,本仓库脚本已改用。`BundleExtractor.exe` SHA256 `cec72fe3…662dddc`。)
    需要的文件都在 `物价补丁\tools\` 下:`BundleExtractor\BundleExtractor.exe`、`BundleExtractor\oo2core.dll`、`poe2_name_price_patch.py`。
    上游仓库约 3.5 GB(含发布包)。可以只拉需要的部分:`git clone --filter=blob:none --no-checkout ...` 后在 **PowerShell** 里
    `git sparse-checkout set --no-cone '/物价补丁/tools/' '/README.md' '/使用许可.md'` 再 checkout 固定提交(Git Bash 会把 `/物价补丁/...` 错改成 `C:/Program Files/Git/...`)。
@@ -42,7 +44,9 @@
 7. 关闭游戏,正式跑一次:`powershell -ExecutionPolicy Bypass -File pc\update_price_labels.ps1`。进游戏看混沌石、神圣石等通货名字后面是否带价。
 8. 装定时任务(用户 2026-12-11 决定:**每次开机登录 Windows 时跑一次**,延迟 2 分钟;游戏开着时自动跳过):`powershell -ExecutionPolicy Bypass -File pc\install_task.ps1`。
    要恢复“另外每 3 小时一次”加 `-Every3Hours`。不用“系统启动时”触发器:那是 SYSTEM 账户在登录前跑,拿不到用户的 GitHub 凭据和 Python。
-   独立客户端写入流程:写前确认 `Content.ggpk` 没被占用 → `--patch-ggpk` → `--verify-ggpk-zip` 读回校验;失败自动写回写入前的那份名字表并校验。
+   独立客户端写入流程:提取前用 `--ggpk-index-sha256` 记下索引指纹 → 写前确认 `Content.ggpk` 没被占用 →
+   `--patch-ggpk <ggpk> <zip> pc\work\ggpk-transaction <指纹>`(指纹变了写入器拒绝写,退出码 3,脚本记“跳过”)→
+   `--verify-ggpk-zip` 读回校验;已提交但校验失败时按提交回执的新指纹写回写入前的那份名字表并校验,未提交则只读核对原表还在。
 9. 本机 git 要能提交状态:仓库里配好 `user.name/user.email`(`git config --local`);全局代理连不上时在仓库里 `git config --local http.proxy ""`。
 
 ## 3. 日常
@@ -85,3 +89,48 @@
 
 ## 7. 下一步(还没做)
 稀有装词条标记(鉴定后词条后面带模板门槛标记)需要改上游引擎的白名单并扩展词条说明表,等本页流程在 PC 上跑通后另行说明。
+
+## 8. 从 NAS 取价签(可选,2026-12-14 加入)
+用途:价签不再靠本机 git 拉,而是 Mac 发布到 NAS、游戏电脑从 NAS 取。**不配就什么都不变**(仍按第 2–3 节从 git 拉 names.csv)。
+
+NAS 路径示例(各联赛是 `price-labels` 下的子目录):
+```
+\\NAS-HOST\NAS-SHARE\poe2radar\price-labels\conquerorsofwraeclast
+    \manifest.json                         ← 指针(消费者只认它)
+    \by-hash\<sha256>\names.csv            ← 不可变:目录名就是文件内容的 sha256
+    \receipts\<机器名>-<时间>.json          ← 回执(尽力而为)
+```
+
+**一次性配置**
+1. 在 `pc\config.ps1` 填(UTF-8 带 BOM):
+   - `$NasLabelsRoot = '\\NAS-HOST\NAS-SHARE\poe2radar\price-labels'`
+   - `$LeagueSlug = 'conquerorsofwraeclast'`(新赛季开服换这里)
+   留空 `$NasLabelsRoot` = 不启用 NAS,保持原 git 方式。
+2. 确认这台机器能访问该 UNC(用登录用户的 SMB 权限):`Test-Path '\\NAS-HOST\NAS-SHARE\poe2radar\price-labels\conquerorsofwraeclast\manifest.json'` 应为 True。
+
+**先演练(不写游戏)**
+```powershell
+powershell -ExecutionPolicy Bypass -File pc\sync_price_labels.ps1
+```
+看输出和 `pc\work\receipts\<时间>.json`:`decision` 应是 `dry-run`,`copied=true`、`applied=false`;`pc\work\nas\<sha>\names.csv` 是暂存并二次校验过的价签。`decision=nas-unreachable` 表示 NAS/manifest 没取到(**此时不会回退 git、不会动游戏**);`invalid` 表示 schema/联赛/sha 对不上。
+
+**真正写游戏**(关游戏后)
+```powershell
+powershell -ExecutionPolicy Bypass -File pc\sync_price_labels.ps1 -Apply
+```
+它复用 `update_price_labels.ps1 -Prices <暂存 csv>` 写入,并以后者写的 `pc\work\last-run.json` 的 `status` 判定:**只有“完成”才算 applied**,“跳过/失败/演练”都不算(不会把拷贝当成已应用)。成功后把 `applied/sha256/game_token/source_utc` 记到 `pc\work\applied-state.json`;下次同一 sha 且游戏文件未更新就跳过,游戏更新过(文件标识变)即使 CSV 相同也会重新验证并写入。
+
+**装成自动触发**(登录后一次 + 游戏退出时)
+```powershell
+powershell -ExecutionPolicy Bypass -File pc\install_sync_task.ps1            # 仅演练(默认)
+powershell -ExecutionPolicy Bypass -File pc\install_sync_task.ps1 -Apply     # 真写游戏
+```
+装两个登录任务:`...-sync-logon`(登录后延迟 2 分钟同步一次,等 SMB/网络就绪)和 `...-sync-watch`(常驻,低开销轮询进程名 `PathOfExile*`,**只检测进程是否存在**,从“在跑”变“全退”时同步一次)。两者共用一把锁防重入;写入前被复用的入口会再查一次游戏没开 = 最后防游戏重开。建议先用默认(演练)装一次,确认 `pc\work\receipts\` 回执正常,再加 `-Apply`。
+- 启用 NAS 后,若不想让旧的 `poe2radar-price-labels` 任务再按 git 数据改游戏:`Disable-ScheduledTask -TaskName poe2radar-price-labels`(可逆,`Enable-ScheduledTask` 恢复)。不启用 NAS 时旧任务行为完全不变。
+
+**关闭 / 回滚**
+1. 卸载同步任务:`powershell -ExecutionPolicy Bypass -File pc\install_sync_task.ps1 -Uninstall`。
+2. `pc\config.ps1` 把 `$NasLabelsRoot` 清空 → 回到从 git 拉的老方式。
+3. 想恢复旧定时任务:`Enable-ScheduledTask -TaskName poe2radar-price-labels`。
+4. 要把游戏名字表还原成官方原样,按第 4 节(平台校验/修复游戏文件)。
+- 日志在 `pc\logs\sync-*.log`;状态/回执在 `pc\work\`(都不进 git、不含凭据)。

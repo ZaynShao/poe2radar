@@ -1,6 +1,6 @@
 # Ring(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -57,12 +57,12 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Crystalline | 75 | (27-30)% increased Cold Damage | 500 |
-| T2 | Hailing | 65 | (23-26)% increased Cold Damage | 500 |
-| T3 | Snowy | 46 | (18-22)% increased Cold Damage | 500 |
-| T4 | Alpine | 33 | (13-17)% increased Cold Damage | 500 |
-| T5 | Biting | 16 | (8-12)% increased Cold Damage | 500 |
-| T6 | Bitter | 8 | (3-7)% increased Cold Damage | 500 |
+| T1 | Crystalline | 75 | (35-40)% increased Cold Damage | 500 |
+| T2 | Hailing | 65 | (29-34)% increased Cold Damage | 500 |
+| T3 | Snowy | 46 | (23-28)% increased Cold Damage | 500 |
+| T4 | Alpine | 33 | (18-22)% increased Cold Damage | 500 |
+| T5 | Biting | 16 | (13-17)% increased Cold Damage | 500 |
+| T6 | Bitter | 8 | (8-12)% increased Cold Damage | 500 |
 
 #### EvasionRating:# to Evasion Rating(交易网站 explicit.stat_2144192055;繁中 #閃避值)
 
@@ -96,12 +96,12 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Magmatic | 75 | (27-30)% increased Fire Damage | 500 |
-| T2 | Volcanic | 65 | (23-26)% increased Fire Damage | 500 |
-| T3 | Cauterising | 46 | (18-22)% increased Fire Damage | 500 |
-| T4 | Blistering | 33 | (13-17)% increased Fire Damage | 500 |
-| T5 | Sizzling | 16 | (8-12)% increased Fire Damage | 500 |
-| T6 | Searing | 8 | (3-7)% increased Fire Damage | 500 |
+| T1 | Magmatic | 75 | (35-40)% increased Fire Damage | 500 |
+| T2 | Volcanic | 65 | (29-34)% increased Fire Damage | 500 |
+| T3 | Cauterising | 46 | (23-28)% increased Fire Damage | 500 |
+| T4 | Blistering | 33 | (18-22)% increased Fire Damage | 500 |
+| T5 | Sizzling | 16 | (13-17)% increased Fire Damage | 500 |
+| T6 | Searing | 8 | (8-12)% increased Fire Damage | 500 |
 
 #### IncreasedAccuracy:# to Accuracy Rating(交易网站 explicit.stat_803737631;繁中 #命中值)
 
@@ -120,21 +120,21 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Vile | 75 | (27-30)% increased Chaos Damage | 500 |
-| T2 | Malignant | 65 | (23-26)% increased Chaos Damage | 500 |
-| T3 | Darkened | 46 | (18-22)% increased Chaos Damage | 500 |
-| T4 | Clouded | 33 | (13-17)% increased Chaos Damage | 500 |
-| T5 | Tainted | 16 | (8-12)% increased Chaos Damage | 500 |
-| T6 | Impure | 8 | (3-7)% increased Chaos Damage | 500 |
+| T1 | Vile | 75 | (35-40)% increased Chaos Damage | 500 |
+| T2 | Malignant | 65 | (29-34)% increased Chaos Damage | 500 |
+| T3 | Darkened | 46 | (23-28)% increased Chaos Damage | 500 |
+| T4 | Clouded | 33 | (18-22)% increased Chaos Damage | 500 |
+| T5 | Tainted | 16 | (13-17)% increased Chaos Damage | 500 |
+| T6 | Impure | 8 | (8-12)% increased Chaos Damage | 500 |
 
 #### IncreasedLife:# to maximum Life(交易网站 explicit.stat_3299347043;繁中 #最大生命)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Virile | 54 | +(100-119) to maximum Life | 1000 |
-| T2 | Rotund | 46 | +(85-99) to maximum Life | 1000 |
-| T3 | Robust | 38 | +(70-84) to maximum Life | 1000 |
-| T4 | Stout | 33 | +(60-69) to maximum Life | 1000 |
+| T1 | Virile | 54 | +(120-139) to maximum Life | 1000 |
+| T2 | Rotund | 46 | +(100-119) to maximum Life | 1000 |
+| T3 | Robust | 38 | +(80-99) to maximum Life | 1000 |
+| T4 | Stout | 33 | +(60-79) to maximum Life | 1000 |
 | T5 | Stalwart | 24 | +(40-59) to maximum Life | 1000 |
 | T6 | Sanguine | 16 | +(30-39) to maximum Life | 1000 |
 | T7 | Healthy | 6 | +(20-29) to maximum Life | 1000 |
@@ -183,12 +183,12 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Smiting | 75 | (27-30)% increased Lightning Damage | 500 |
-| T2 | Striking | 65 | (23-26)% increased Lightning Damage | 500 |
-| T3 | Coursing | 46 | (18-22)% increased Lightning Damage | 500 |
-| T4 | Bolting | 33 | (13-17)% increased Lightning Damage | 500 |
-| T5 | Hissing | 16 | (8-12)% increased Lightning Damage | 500 |
-| T6 | Charged | 8 | (3-7)% increased Lightning Damage | 500 |
+| T1 | Smiting | 75 | (35-40)% increased Lightning Damage | 500 |
+| T2 | Striking | 65 | (29-34)% increased Lightning Damage | 500 |
+| T3 | Coursing | 46 | (23-28)% increased Lightning Damage | 500 |
+| T4 | Bolting | 33 | (18-22)% increased Lightning Damage | 500 |
+| T5 | Hissing | 16 | (13-17)% increased Lightning Damage | 500 |
+| T6 | Charged | 8 | (8-12)% increased Lightning Damage | 500 |
 
 #### PhysicalDamage:Adds # to # Physical Damage to Attacks(交易网站 explicit.stat_3032590688;繁中 无)
 
@@ -279,10 +279,10 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Legerdemain | 60 | (22-24)% increased Cast Speed | 未知 |
-| T2 | of Sortilege | 51 | (19-21)% increased Cast Speed | 未知 |
-| T3 | of Expertise | 35 | (16-18)% increased Cast Speed | 未知 |
-| T4 | of Nimbleness | 18 | (13-15)% increased Cast Speed | 未知 |
+| T1 | of Legerdemain | 60 | (19-20)% increased Cast Speed | 未知 |
+| T2 | of Sortilege | 51 | (17-18)% increased Cast Speed | 未知 |
+| T3 | of Expertise | 35 | (15-16)% increased Cast Speed | 未知 |
+| T4 | of Nimbleness | 18 | (13-14)% increased Cast Speed | 未知 |
 | T5 | of Talent | 1 | (9-12)% increased Cast Speed | 未知 |
 
 #### Intelligence:# to Intelligence(交易网站 explicit.stat_328541901;繁中 #點智慧)

@@ -1,49 +1,51 @@
 # Bow(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
 | 底子 | 繁中 | 掉落等级 | 需求 | 基础属性 | 固有词条 | 词缀池 |
 |---|---|---|---|---|---|---|
 | Adherent Bow | 信徒之弓 | 59 | dexterity 104 intelligence 0 level 59 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 59 physical_damage_min 35 range 120 | — | Bow#1 |
-| Artillery Bow | 砲火弓 | 45 | dexterity 80 intelligence 0 level 45 strength 0 | attack_time 909 critical_strike_chance 500 physical_damage_max 72 physical_damage_min 39 range 120 | 50% reduced Projectile Range | Bow#1 |
+| Artillery Bow | 砲火弓 | 45 | dexterity 80 intelligence 0 level 45 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 57 physical_damage_min 31 range 120 | Bow Rain Skills fire 50% increased number of Projectiles | Bow#1 |
 | Cavalry Bow | 騎兵之弓 | 72 | dexterity 149 intelligence 0 level 72 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 82 physical_damage_min 49 range 120 | — | Bow#1 |
+| Chieftain Bow | — | 76 | dexterity 163 intelligence 0 level 76 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 79 physical_damage_min 38 range 120 | Targets can be affected by +1 of your Poisons at the same time | Bow#1 |
 | Composite Bow | 合成弓 | 22 | dexterity 41 intelligence 0 level 22 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 31 physical_damage_min 19 range 120 | — | Bow#1 |
 | Crude Bow | 粗製弓 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 9 physical_damage_min 6 range 120 | — | Bow#1 |
-| Cultist Bow | 教徒之弓 | 33 | dexterity 60 intelligence 0 level 33 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 36 physical_damage_min 22 range 120 | — | Bow#1 |
-| Double Limb Bow | — | 56 | dexterity 99 intelligence 0 level 56 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 63 physical_damage_min 42 range 120 | — | Bow#1 |
-| Dualstring Bow | 雙弦弓 | 28 | dexterity 52 intelligence 0 level 28 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 35 physical_damage_min 19 range 120 | +50% Surpassing chance to fire an additional Arrow | Bow#1 |
-| Fanatic Bow | 盲信之弓 | 79 | dexterity 163 intelligence 0 level 79 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 79 physical_damage_min 47 range 120 | — | Bow#1 |
-| Gemini Bow | 雙子之弓 | 78 | dexterity 163 intelligence 0 level 78 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 72 physical_damage_min 39 range 120 | +50% Surpassing chance to fire an additional Arrow | Bow#1 |
-| Greatbow | — | 52 | dexterity 92 intelligence 0 level 52 strength 92 | attack_time 870 critical_strike_chance 650 physical_damage_max 82 physical_damage_min 40 range 120 | — | Bow#1 |
-| Guardian Bow | 防衛者之弓 | 77 | dexterity 163 intelligence 0 level 77 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 88 physical_damage_min 53 range 120 | (25-35)% chance to Chain an additional time | Bow#1 |
+| Cultist Bow | 教徒之弓 | 33 | dexterity 60 intelligence 0 level 33 strength 0 | attack_time 833 critical_strike_chance 650 physical_damage_max 37 physical_damage_min 22 range 120 | — | Bow#1 |
+| Double Limb Bow | — | 54 | dexterity 96 intelligence 0 level 54 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 55 physical_damage_min 37 range 120 | Repeatable Attacks have (20-25)% chance to Repeat an additional time | Bow#1 |
+| Dualstring Bow | 雙弦弓 | 28 | dexterity 52 intelligence 0 level 28 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 35 physical_damage_min 19 range 120 | Bow Attacks have +50% Surpassing chance to fire an additional Projectile | Bow#1 |
+| Fanatic Bow | 盲信之弓 | 79 | dexterity 163 intelligence 0 level 79 strength 0 | attack_time 833 critical_strike_chance 650 physical_damage_max 75 physical_damage_min 45 range 120 | — | Bow#1 |
+| Gemini Bow | 雙子之弓 | 78 | dexterity 163 intelligence 0 level 78 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 72 physical_damage_min 39 range 120 | Bow Attacks have +50% Surpassing chance to fire an additional Projectile | Bow#1 |
+| Greatbow | — | 58 | dexterity 66 intelligence 0 level 58 strength 66 | attack_time 909 critical_strike_chance 650 physical_damage_max 68 physical_damage_min 33 range 120 | 50% reduced Projectile Range<br>+20% to Maximum Quality | Bow#1 |
+| Guardian Bow | 防衛者之弓 | 77 | dexterity 163 intelligence 0 level 77 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 88 physical_damage_min 53 range 120 | Projectile Attacks have (25-35)% chance to Chain | Bow#1 |
 | Heartwood Shortbow | 赤木之弓 | 67 | dexterity 134 intelligence 0 level 67 strength 0 | attack_time 800 critical_strike_chance 500 physical_damage_max 76 physical_damage_min 41 range 120 | — | Bow#1 |
-| Heavy Bow | 重弓 | 65 | dexterity 114 intelligence 0 level 65 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 75 physical_damage_min 45 range 120 | — | Bow#1 |
+| Heavy Bow | 重弓 | 61 | dexterity 108 intelligence 0 level 61 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 75 physical_damage_min 45 range 120 | Mark Skills have +1 to Limit | Bow#1 |
 | Ironwood Shortbow | 鐵木短弓 | 67 | dexterity 134 intelligence 0 level 67 strength 0 | attack_time 800 critical_strike_chance 500 physical_damage_max 76 physical_damage_min 41 range 120 | — | Bow#1 |
 | Militant Bow | 好戰者之弓 | 62 | dexterity 109 intelligence 0 level 62 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 69 physical_damage_min 46 range 120 | — | Bow#1 |
-| Obliterator Bow | 毀滅者之弓 | 78 | dexterity 163 intelligence 0 level 78 strength 0 | attack_time 909 critical_strike_chance 500 physical_damage_max 115 physical_damage_min 62 range 120 | 50% reduced Projectile Range | Bow#1 |
-| Protector Bow | 保衛者之弓 | 48 | dexterity 86 intelligence 0 level 48 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 53 physical_damage_min 35 range 120 | (25-35)% chance to Chain an additional time | Bow#1 |
+| Obliterator Bow | 毀滅者之弓 | 78 | dexterity 163 intelligence 0 level 78 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 91 physical_damage_min 49 range 120 | Bow Rain Skills fire 50% increased number of Projectiles | Bow#1 |
+| Protector Bow | 保衛者之弓 | 48 | dexterity 86 intelligence 0 level 48 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 53 physical_damage_min 35 range 120 | Projectile Attacks have (25-35)% chance to Chain | Bow#1 |
 | Recurve Bow | 反曲弓 | 16 | dexterity 31 intelligence 0 level 16 strength 0 | attack_time 909 critical_strike_chance 500 physical_damage_max 31 physical_damage_min 15 range 120 | — | Bow#1 |
 | Rider Bow | 騎士之弓 | 51 | dexterity 91 intelligence 0 level 51 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 61 physical_damage_min 36 range 120 | — | Bow#1 |
 | Runeforged Composite Bow | 符鍛合成弓 | 55 | dexterity 97 intelligence 0 level 55 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 88 physical_damage_min 53 range 120 | — | Bow#1 |
 | Runeforged Crude Bow | 符鍛粗製弓 | 55 | dexterity 97 intelligence 0 level 55 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 62 physical_damage_min 42 range 120 | — | Bow#1 |
-| Runeforged Dualstring Bow | 符鍛雙弦弓 | 55 | dexterity 97 intelligence 0 level 55 strength 0 | attack_time 870 critical_strike_chance 650 physical_damage_max 83 physical_damage_min 45 range 120 | +50% Surpassing chance to fire an additional Arrow | Bow#1 |
+| Runeforged Dualstring Bow | 符鍛雙弦弓 | 55 | dexterity 97 intelligence 0 level 55 strength 0 | attack_time 870 critical_strike_chance 650 physical_damage_max 83 physical_damage_min 45 range 120 | Bow Attacks have +50% Surpassing chance to fire an additional Projectile | Bow#1 |
 | Runeforged Recurve Bow | 符鍛反曲弓 | 40 | dexterity 72 intelligence 0 level 40 strength 0 | attack_time 909 critical_strike_chance 500 physical_damage_max 84 physical_damage_min 41 range 120 | — | Bow#1 |
 | Runeforged Shortbow | 符鍛短弓 | 38 | dexterity 68 intelligence 0 level 38 strength 0 | attack_time 800 critical_strike_chance 500 physical_damage_max 56 physical_damage_min 30 range 120 | — | Bow#1 |
-| Runeforged Warden Bow | 符鍛守護者之弓 | 40 | dexterity 72 intelligence 0 level 40 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 63 physical_damage_min 38 range 120 | (25-35)% chance to Chain an additional time | Bow#1 |
+| Runeforged Warden Bow | 符鍛守護者之弓 | 40 | dexterity 72 intelligence 0 level 40 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 63 physical_damage_min 38 range 120 | Projectile Attacks have (25-35)% chance to Chain | Bow#1 |
 | Runeforged Zealot Bow | 符鍛狂熱者之弓 | 55 | dexterity 97 intelligence 0 level 55 strength 0 | attack_time 833 critical_strike_chance 1000 physical_damage_max 67 physical_damage_min 44 range 120 | — | Bow#1 |
 | Shortbow | 短弓 | 5 | dexterity 12 intelligence 0 level 5 strength 0 | attack_time 800 critical_strike_chance 500 physical_damage_max 14 physical_damage_min 7 range 120 | — | Bow#1 |
 | Snakewood Shortbow | 蛇木短弓 | 45 | dexterity 80 intelligence 0 level 45 strength 0 | attack_time 800 critical_strike_chance 500 physical_damage_max 54 physical_damage_min 29 range 120 | — | Bow#1 |
-| Tribal Bow | 部落弓 | 50 | dexterity 89 intelligence 0 level 50 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 57 physical_damage_min 38 range 120 | — | Bow#1 |
-| Twin Bow | 雙生之弓 | 54 | dexterity 96 intelligence 0 level 54 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 60 physical_damage_min 32 range 120 | +50% Surpassing chance to fire an additional Arrow | Bow#1 |
-| Warden Bow | 守護者之弓 | 11 | dexterity 23 intelligence 0 level 11 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 20 physical_damage_min 12 range 120 | (25-35)% chance to Chain an additional time | Bow#1 |
+| Tribal Bow | 部落弓 | 50 | dexterity 89 intelligence 0 level 50 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 55 physical_damage_min 37 range 120 | Targets can be affected by +1 of your Poisons at the same time | Bow#1 |
+| Twin Bow | 雙生之弓 | 54 | dexterity 96 intelligence 0 level 54 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 60 physical_damage_min 32 range 120 | Bow Attacks have +50% Surpassing chance to fire an additional Projectile | Bow#1 |
+| Warbow | — | 75 | dexterity 153 intelligence 0 level 75 strength 41 | attack_time 909 critical_strike_chance 500 physical_damage_max 77 physical_damage_min 46 range 120 | 50% reduced Projectile Range<br>+20% to Maximum Quality | Bow#1 |
+| Warden Bow | 守護者之弓 | 11 | dexterity 23 intelligence 0 level 11 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 20 physical_damage_min 12 range 120 | Projectile Attacks have (25-35)% chance to Chain | Bow#1 |
 | Warmonger Bow | 狂戰者之弓 | 77 | dexterity 163 intelligence 0 level 77 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 84 physical_damage_min 56 range 120 | — | Bow#1 |
 | Zealot Bow | 狂熱者之弓 | 39 | dexterity 70 intelligence 0 level 39 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 47 physical_damage_min 31 range 120 | — | Bow#1 |
 
 ## 词缀池 Bow#1
 
-适用底子:Adherent Bow、Artillery Bow、Cavalry Bow、Composite Bow、Crude Bow、Cultist Bow、Double Limb Bow、Dualstring Bow、Fanatic Bow、Gemini Bow、Greatbow、Guardian Bow、Heartwood Shortbow、Heavy Bow、Ironwood Shortbow、Militant Bow、Obliterator Bow、Protector Bow、Recurve Bow、Rider Bow、Runeforged Composite Bow、Runeforged Crude Bow、Runeforged Dualstring Bow、Runeforged Recurve Bow、Runeforged Shortbow、Runeforged Warden Bow、Runeforged Zealot Bow、Shortbow、Snakewood Shortbow、Tribal Bow、Twin Bow、Warden Bow、Warmonger Bow、Zealot Bow
+适用底子:Adherent Bow、Artillery Bow、Cavalry Bow、Chieftain Bow、Composite Bow、Crude Bow、Cultist Bow、Double Limb Bow、Dualstring Bow、Fanatic Bow、Gemini Bow、Greatbow、Guardian Bow、Heartwood Shortbow、Heavy Bow、Ironwood Shortbow、Militant Bow、Obliterator Bow、Protector Bow、Recurve Bow、Rider Bow、Runeforged Composite Bow、Runeforged Crude Bow、Runeforged Dualstring Bow、Runeforged Recurve Bow、Runeforged Shortbow、Runeforged Warden Bow、Runeforged Zealot Bow、Shortbow、Snakewood Shortbow、Tribal Bow、Twin Bow、Warbow、Warden Bow、Warmonger Bow、Zealot Bow
 
 ### 前缀
 
@@ -58,7 +60,7 @@
 | T5 | Infusing | 16 | (36-52)% increased Elemental Damage with Attacks | 500 |
 | T6 | Catalysing | 4 | (19-35)% increased Elemental Damage with Attacks | 500 |
 
-#### LocalAccuracyRating:# to Accuracy Rating(交易网站 explicit.stat_803737631;繁中 #命中值)
+#### LocalAccuracyRating:# to Accuracy Rating (Local)(交易网站 explicit.stat_691932474;繁中 #命中值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -103,7 +105,7 @@
 | T9 | Smouldering | 8 | Adds (4-6) to (7-10) Fire Damage | 未知 |
 | T10 | Heated | 1 | Adds (1-2) to (3-5) Fire Damage | 未知 |
 
-#### LocalIncreasedPhysicalDamagePercentAndAccuracyRating:#% increased Physical Damage(交易网站 explicit.stat_1509134228, explicit.stat_803737631;繁中 增加#%物理傷害)
+#### LocalIncreasedPhysicalDamagePercentAndAccuracyRating:#% increased Physical Damage(交易网站 explicit.stat_1509134228, explicit.stat_691932474;繁中 增加#%物理傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -160,14 +162,27 @@
 
 ### 后缀
 
-#### AdditionalArrowChanceCanExceed100%:#% Surpassing chance to fire an additional Arrow(交易网站 explicit.stat_2463230181;繁中 #%滿溢機率發射額外一枚箭矢)
+#### AdditionalArrowChanceCanExceed100%:Bow Attacks have #% Surpassing chance to fire an additional Projectile(交易网站 explicit.stat_2463230181;繁中 弓攻擊擁有#%滿溢機率發射一個額外投射物)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Many | 82 | +(175-200)% Surpassing chance to fire an additional Arrow | 125 |
-| T2 | of Shards | 66 | +(125-150)% Surpassing chance to fire an additional Arrow | 200 |
-| T3 | of Splintering | 55 | +(75-100)% Surpassing chance to fire an additional Arrow | 300 |
-| T4 | of Surplus | 46 | +(25-50)% Surpassing chance to fire an additional Arrow | 未知 |
+| T1 | of Many | 82 | Bow Attacks have +(175-200)% Surpassing chance to fire an additional Projectile | 125 |
+| T2 | of Shards | 66 | Bow Attacks have +(125-150)% Surpassing chance to fire an additional Projectile | 200 |
+| T3 | of Splintering | 55 | Bow Attacks have +(75-100)% Surpassing chance to fire an additional Projectile | 300 |
+| T4 | of Surplus | 46 | Bow Attacks have +(25-50)% Surpassing chance to fire an additional Projectile | 未知 |
+
+#### AdditionalFrenzyChargeChance:#% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge(交易网站 explicit.stat_2916861134;繁中 當你獲得一顆狂怒球時，有#%機率獲得一顆額外的狂怒球)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Frenzy | 50 | (30-50)% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge | 未知 |
+
+#### DamagingAilmentEffect:#% increased Magnitude of Damaging Ailments you inflict(交易网站 explicit.stat_1381474422;繁中 增加#%你所施加之傷害型異常狀態的幅度)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Degeneration | 70 | (31-45)% increased Magnitude of Damaging Ailments you inflict | 未知 |
+| T2 | of Slow Demise | 55 | (20-30)% increased Magnitude of Damaging Ailments you inflict | 未知 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
@@ -182,7 +197,7 @@
 | T7 | of the Lynx | 11 | +(9-12) to Dexterity | 未知 |
 | T8 | of the Mongoose | 1 | +(5-8) to Dexterity | 未知 |
 
-#### GlobalIncreaseProjectileSkillGemLevelWeapon:# to Level of all Projectile Skills(交易网站 explicit.stat_1202301673;繁中 全部投射物技能等級#)
+#### GlobalIncreaseProjectileSkillGemLevelWeapon:# to Level of all Projectile Skills(交易网站 explicit.stat_1202301673;繁中 #全部投射物技能等級)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -232,16 +247,16 @@
 | T4 | of the Apt | 32 | 20% reduced Attribute Requirements | 未知 |
 | T5 | of the Worthy | 24 | 15% reduced Attribute Requirements | 未知 |
 
-#### LocalBaseCriticalStrikeChance:#% to Critical Hit Chance(交易网站 explicit.stat_518292764;繁中 #%暴擊率)
+#### LocalCriticalStrikeChance:#% increased Critical Hit Chance(交易网站 explicit.stat_587431675;繁中 增加#%暴擊率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Unmaking | 73 | +(4.41-5)% to Critical Hit Chance | 125 |
-| T2 | of Ruin | 59 | +(3.81-4.4)% to Critical Hit Chance | 250 |
-| T3 | of Calamity | 44 | +(3.11-3.8)% to Critical Hit Chance | 500 |
-| T4 | of Disaster | 30 | +(2.11-2.7)% to Critical Hit Chance | 1000 |
-| T5 | of Havoc | 20 | +(1.51-2.1)% to Critical Hit Chance | 1000 |
-| T6 | of Menace | 1 | +(1.01-1.5)% to Critical Hit Chance | 未知 |
+| T1 | of Unmaking | 73 | (57-66)% increased Critical Hit Chance | 125 |
+| T2 | of Ruin | 59 | (47-56)% increased Critical Hit Chance | 250 |
+| T3 | of Calamity | 44 | (37-46)% increased Critical Hit Chance | 500 |
+| T4 | of Disaster | 30 | (27-36)% increased Critical Hit Chance | 1000 |
+| T5 | of Havoc | 20 | (17-26)% increased Critical Hit Chance | 1000 |
+| T6 | of Menace | 1 | (10-16)% increased Critical Hit Chance | 未知 |
 
 #### LocalCriticalStrikeMultiplier:#% to Critical Damage Bonus(交易网站 explicit.stat_2694482655;繁中 #%的暴擊傷害加成)
 
@@ -254,7 +269,7 @@
 | T5 | of Anger | 21 | +(12-13)% to Critical Damage Bonus | 1000 |
 | T6 | of Ire | 8 | +(10-11)% to Critical Damage Bonus | 1000 |
 
-#### LocalIncreasedAttackSpeed:#% increased Attack Speed(交易网站 explicit.stat_681332047;繁中 增加#%攻擊速度)
+#### LocalIncreasedAttackSpeed:#% increased Attack Speed (Local)(交易网站 explicit.stat_210067635;繁中 增加#%攻擊速度)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -264,7 +279,7 @@
 | T4 | of Ease | 11 | (8-10)% increased Attack Speed | 1000 |
 | T5 | of Skill | 1 | (5-7)% increased Attack Speed | 未知 |
 
-#### LocalLightRadiusAndAccuracy:#% increased Light Radius(交易网站 explicit.stat_1263695895, explicit.stat_803737631;繁中 增加#%照亮範圍)
+#### LocalLightRadiusAndAccuracy:#% increased Light Radius(交易网站 explicit.stat_1263695895, explicit.stat_691932474;繁中 增加#%照亮範圍)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -293,3 +308,9 @@
 | T2 | of the Drought | 54 | Leeches (7-7.9)% of Physical Damage as Mana | 1000 |
 | T3 | of the Arid | 38 | Leeches (6-6.9)% of Physical Damage as Mana | 1000 |
 | T4 | of the Parched | 21 | Leeches (5-5.9)% of Physical Damage as Mana | 1000 |
+
+#### MovementVelocityPenaltyWhilePerformingAction:#% increased Movement Speed Penalty from using Skills while moving(交易网站 explicit.stat_2590797182;繁中 增加#%在移動時使用技能的移動速度懲罰)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Unencumbrance | 55 | (20-10)% reduced Movement Speed Penalty from using Skills while moving | 未知 |

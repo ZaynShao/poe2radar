@@ -1,27 +1,38 @@
 # One Hand Sword(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
 | 底子 | 繁中 | 掉落等级 | 需求 | 基础属性 | 固有词条 | 词缀池 |
 |---|---|---|---|---|---|---|
-| Broadsword | 闊劍 | 6 | dexterity 9 intelligence 0 level 6 strength 9 | attack_time 625 critical_strike_chance 500 physical_damage_max 13 physical_damage_min 8 range 13 | — | One Hand Sword#1 |
-| Charred Shortsword | 焦黑短劍 | 21 | dexterity 23 intelligence 0 level 21 strength 23 | attack_time 625 critical_strike_chance 500 physical_damage_max 34 physical_damage_min 19 range 13 | — | One Hand Sword#1 |
-| Commander Sword | 指揮官劍 | 54 | dexterity 53 intelligence 0 level 54 strength 53 | attack_time 667 critical_strike_chance 500 physical_damage_max 60 physical_damage_min 36 range 13 | — | One Hand Sword#1 |
-| Cutlass | 軍用長刃 | 45 | dexterity 45 intelligence 0 level 45 strength 45 | attack_time 667 critical_strike_chance 500 physical_damage_max 49 physical_damage_min 33 range 13 | — | One Hand Sword#1 |
-| Dark Blade | — | 65 | dexterity 63 intelligence 0 level 65 strength 63 | attack_time 645 critical_strike_chance 500 physical_damage_max 65 physical_damage_min 43 range 13 | — | One Hand Sword#1 |
-| Falchion | 厚背刀 | 33 | dexterity 34 intelligence 0 level 33 strength 34 | attack_time 667 critical_strike_chance 500 physical_damage_max 37 physical_damage_min 27 range 13 | — | One Hand Sword#1 |
-| Messer | — | 52 | dexterity 51 intelligence 0 level 52 strength 51 | attack_time 625 critical_strike_chance 500 physical_damage_max 56 physical_damage_min 30 range 13 | — | One Hand Sword#1 |
-| Runic Shortsword | 符文短劍 | 50 | dexterity 49 intelligence 0 level 50 strength 49 | attack_time 606 critical_strike_chance 500 physical_damage_max 55 physical_damage_min 26 range 13 | — | One Hand Sword#1 |
-| Scimitar | 短彎刀 | 16 | dexterity 19 intelligence 0 level 16 strength 19 | attack_time 645 critical_strike_chance 500 physical_damage_max 23 physical_damage_min 14 range 13 | — | One Hand Sword#1 |
+| Broadsword | 闊劍 | 5 | dexterity 9 intelligence 0 level 5 strength 8 | attack_time 667 critical_strike_chance 500 physical_damage_max 12 physical_damage_min 9 range 13 | — | One Hand Sword#1 |
+| Charred Shortsword | 焦黑短劍 | 22 | dexterity 28 intelligence 0 level 22 strength 20 | attack_time 690 critical_strike_chance 500 physical_damage_max 41 physical_damage_min 22 range 13 | Ignites you inflict deal Damage (15-25)% faster | One Hand Sword#1 |
+| Commander Sword | 指揮官劍 | 54 | dexterity 62 intelligence 0 level 54 strength 44 | attack_time 690 critical_strike_chance 500 physical_damage_max 54 physical_damage_min 40 range 13 | Rallies for (10-12)% of Weapon Damage | One Hand Sword#1 |
+| Cutlass | 軍用長刃 | 45 | dexterity 52 intelligence 0 level 45 strength 37 | attack_time 667 critical_strike_chance 500 physical_damage_max 49 physical_damage_min 33 range 13 | Ready Stance has 25% less Movement Speed Penalty | One Hand Sword#1 |
+| Dark Blade | — | 63 | dexterity 72 intelligence 0 level 63 strength 51 | attack_time 690 critical_strike_chance 500 physical_damage_max 69 physical_damage_min 33 range 13 | Grants (2-3) Rage on Hit<br>Gains 1 to 2 Added Chaos damage per Rage | One Hand Sword#1 |
+| Falchion | 厚背刀 | 57 | dexterity 65 intelligence 0 level 57 strength 46 | attack_time 714 critical_strike_chance 500 physical_damage_max 67 physical_damage_min 40 range 13 | — | One Hand Sword#1 |
+| Gothic Sword | — | 61 | dexterity 69 intelligence 0 level 61 strength 49 | attack_time 690 critical_strike_chance 500 physical_damage_max 53 physical_damage_min 35 range 13 | Your Strikes are Vampirically Boosted once every 6 seconds | One Hand Sword#1 |
+| Imperial Sword | — | 78 | dexterity 100 intelligence 0 level 78 strength 80 | attack_time 690 critical_strike_chance 500 physical_damage_max 74 physical_damage_min 55 range 13 | Rallies for (10-12)% of Weapon Damage | One Hand Sword#1 |
+| Kalguuran Shortsword | — | 73 | dexterity 92 intelligence 0 level 73 strength 76 | attack_time 667 critical_strike_chance 600 physical_damage_max 74 physical_damage_min 35 range 13 | +1 to maximum Sockets | One Hand Sword#1 |
+| Kopis | 柯庇斯彎刀 | 51 | dexterity 59 intelligence 0 level 51 strength 42 | attack_time 714 critical_strike_chance 800 physical_damage_max 56 physical_damage_min 30 range 13 | — | One Hand Sword#1 |
+| Machete | — | 75 | dexterity 94 intelligence 0 level 75 strength 74 | attack_time 741 critical_strike_chance 500 physical_damage_max 87 physical_damage_min 58 range 13 | — | One Hand Sword#1 |
+| Messer | — | 77 | dexterity 98 intelligence 0 level 77 strength 78 | attack_time 667 critical_strike_chance 500 physical_damage_max 78 physical_damage_min 52 range 13 | Ready Stance has 25% less Movement Speed Penalty | One Hand Sword#1 |
+| Molten Shortsword | — | 79 | dexterity 102 intelligence 0 level 79 strength 82 | attack_time 690 critical_strike_chance 500 physical_damage_max 114 physical_damage_min 62 range 13 | Ignites you inflict deal Damage (15-25)% faster | One Hand Sword#1 |
+| Mortuary Sword | — | 67 | dexterity 78 intelligence 0 level 67 strength 57 | attack_time 690 critical_strike_chance 500 physical_damage_max 67 physical_damage_min 40 range 13 | Parried Debuff lasts for an additional +1 second | One Hand Sword#1 |
+| Runic Shortsword | 符文短劍 | 48 | dexterity 55 intelligence 0 level 48 strength 40 | attack_time 667 critical_strike_chance 600 physical_damage_max 51 physical_damage_min 25 range 13 | +1 to maximum Sockets | One Hand Sword#1 |
+| Sabre | — | 71 | dexterity 88 intelligence 0 level 71 strength 67 | attack_time 645 critical_strike_chance 500 physical_damage_max 70 physical_damage_min 42 range 13 | — | One Hand Sword#1 |
+| Sanctuary Sword | 聖域之劍 | 10 | dexterity 15 intelligence 0 level 10 strength 11 | attack_time 690 critical_strike_chance 500 physical_damage_max 17 physical_damage_min 10 range 13 | Parried Debuff lasts for an additional +1 second | One Hand Sword#1 |
+| Scimitar | 短彎刀 | 16 | dexterity 21 intelligence 0 level 16 strength 16 | attack_time 645 critical_strike_chance 500 physical_damage_max 23 physical_damage_min 14 range 13 | — | One Hand Sword#1 |
 | Shortsword | 短劍 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | attack_time 645 critical_strike_chance 500 physical_damage_max 9 physical_damage_min 6 range 13 | — | One Hand Sword#1 |
-| Sickle Sword | 鐮劍 | 28 | dexterity 29 intelligence 0 level 28 strength 29 | attack_time 667 critical_strike_chance 500 physical_damage_max 38 physical_damage_min 18 range 13 | — | One Hand Sword#1 |
-| Treasured Blade | 貴重刀刃 | 40 | dexterity 40 intelligence 0 level 40 strength 40 | attack_time 645 critical_strike_chance 500 physical_damage_max 45 physical_damage_min 27 range 13 | — | One Hand Sword#1 |
+| Sickle Sword | 鐮劍 | 27 | dexterity 33 intelligence 0 level 27 strength 24 | attack_time 714 critical_strike_chance 700 physical_damage_max 36 physical_damage_min 17 range 13 | 25% increased Melee Strike Range with this weapon | One Hand Sword#1 |
+| Slaughter Blade | 殘暴之刃 | 33 | dexterity 39 intelligence 0 level 33 strength 29 | attack_time 741 critical_strike_chance 500 physical_damage_max 43 physical_damage_min 29 range 13 | — | One Hand Sword#1 |
+| Treasured Blade | 貴重刀刃 | 37 | dexterity 44 intelligence 0 level 37 strength 32 | attack_time 690 critical_strike_chance 500 physical_damage_max 39 physical_damage_min 29 range 13 | (15-20)% increased Rarity of Items found | One Hand Sword#1 |
+| Vampiric Sword | — | 76 | dexterity 96 intelligence 0 level 76 strength 84 | attack_time 690 critical_strike_chance 500 physical_damage_max 64 physical_damage_min 43 range 13 | Your Strikes are Vampirically Boosted once every 6 seconds | One Hand Sword#1 |
 
 ## 词缀池 One Hand Sword#1
 
-适用底子:Broadsword、Charred Shortsword、Commander Sword、Cutlass、Dark Blade、Falchion、Messer、Runic Shortsword、Scimitar、Shortsword、Sickle Sword、Treasured Blade
+适用底子:Broadsword、Charred Shortsword、Commander Sword、Cutlass、Dark Blade、Falchion、Gothic Sword、Imperial Sword、Kalguuran Shortsword、Kopis、Machete、Messer、Molten Shortsword、Mortuary Sword、Runic Shortsword、Sabre、Sanctuary Sword、Scimitar、Shortsword、Sickle Sword、Slaughter Blade、Treasured Blade、Vampiric Sword
 
 ### 前缀
 
@@ -36,7 +47,7 @@
 | T5 | Infusing | 16 | (36-52)% increased Elemental Damage with Attacks | 500 |
 | T6 | Catalysing | 4 | (19-35)% increased Elemental Damage with Attacks | 500 |
 
-#### LocalAccuracyRating:# to Accuracy Rating(交易网站 explicit.stat_803737631;繁中 #命中值)
+#### LocalAccuracyRating:# to Accuracy Rating (Local)(交易网站 explicit.stat_691932474;繁中 #命中值)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -80,7 +91,7 @@
 | T9 | Smouldering | 8 | Adds (4-6) to (7-10) Fire Damage | 未知 |
 | T10 | Heated | 1 | Adds (1-2) to (3-5) Fire Damage | 未知 |
 
-#### LocalIncreasedPhysicalDamagePercentAndAccuracyRating:#% increased Physical Damage(交易网站 explicit.stat_1509134228, explicit.stat_803737631;繁中 增加#%物理傷害)
+#### LocalIncreasedPhysicalDamagePercentAndAccuracyRating:#% increased Physical Damage(交易网站 explicit.stat_1509134228, explicit.stat_691932474;繁中 增加#%物理傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -137,6 +148,26 @@
 
 ### 后缀
 
+#### AdditionalFrenzyChargeChance:#% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge(交易网站 explicit.stat_2916861134;繁中 當你獲得一顆狂怒球時，有#%機率獲得一顆額外的狂怒球)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Frenzy | 50 | (30-50)% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge | 未知 |
+
+#### ArmourBreak:Break #% increased Armour(交易网站 explicit.stat_1776411443;繁中 增加#%護甲值破壞)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Shattering | 70 | Break (76-100)% increased Armour | 未知 |
+| T2 | of Cracking | 55 | Break (50-75)% increased Armour | 未知 |
+
+#### DamagingAilmentEffect:#% increased Magnitude of Damaging Ailments you inflict(交易网站 explicit.stat_1381474422;繁中 增加#%你所施加之傷害型異常狀態的幅度)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Degeneration | 70 | (31-45)% increased Magnitude of Damaging Ailments you inflict | 未知 |
+| T2 | of Slow Demise | 55 | (20-30)% increased Magnitude of Damaging Ailments you inflict | 未知 |
+
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
@@ -158,6 +189,13 @@
 | T2 | of Battle | 55 | +3 to Level of all Melee Skills | 未知 |
 | T3 | of Conflict | 36 | +2 to Level of all Melee Skills | 未知 |
 | T4 | of Dueling | 18 | +1 to Level of all Melee Skills | 未知 |
+
+#### GloryOnKill:Generate # Glory when you kill an enemy(交易网站 explicit.stat_1702986429;繁中 无)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of the Champion | 75 | Generate 2 Glory when you kill an enemy | 未知 |
+| T2 | of the Arena | 45 | Generate 1 Glory when you kill an enemy | 未知 |
 
 #### LifeGainPerTargetLocal:Grants # Life per Enemy Hit(交易网站 explicit.stat_821021828;繁中 每擊中一名敵人，獲得#生命)
 
@@ -200,16 +238,16 @@
 | T4 | of the Apt | 32 | 20% reduced Attribute Requirements | 未知 |
 | T5 | of the Worthy | 24 | 15% reduced Attribute Requirements | 未知 |
 
-#### LocalBaseCriticalStrikeChance:#% to Critical Hit Chance(交易网站 explicit.stat_518292764;繁中 #%暴擊率)
+#### LocalCriticalStrikeChance:#% increased Critical Hit Chance(交易网站 explicit.stat_587431675;繁中 增加#%暴擊率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Unmaking | 73 | +(4.41-5)% to Critical Hit Chance | 125 |
-| T2 | of Ruin | 59 | +(3.81-4.4)% to Critical Hit Chance | 250 |
-| T3 | of Calamity | 44 | +(3.11-3.8)% to Critical Hit Chance | 500 |
-| T4 | of Disaster | 30 | +(2.11-2.7)% to Critical Hit Chance | 1000 |
-| T5 | of Havoc | 20 | +(1.51-2.1)% to Critical Hit Chance | 1000 |
-| T6 | of Menace | 1 | +(1.01-1.5)% to Critical Hit Chance | 未知 |
+| T1 | of Unmaking | 73 | (57-66)% increased Critical Hit Chance | 125 |
+| T2 | of Ruin | 59 | (47-56)% increased Critical Hit Chance | 250 |
+| T3 | of Calamity | 44 | (37-46)% increased Critical Hit Chance | 500 |
+| T4 | of Disaster | 30 | (27-36)% increased Critical Hit Chance | 1000 |
+| T5 | of Havoc | 20 | (17-26)% increased Critical Hit Chance | 1000 |
+| T6 | of Menace | 1 | (10-16)% increased Critical Hit Chance | 未知 |
 
 #### LocalCriticalStrikeMultiplier:#% to Critical Damage Bonus(交易网站 explicit.stat_2694482655;繁中 #%的暴擊傷害加成)
 
@@ -222,7 +260,7 @@
 | T5 | of Anger | 21 | +(12-13)% to Critical Damage Bonus | 1000 |
 | T6 | of Ire | 8 | +(10-11)% to Critical Damage Bonus | 1000 |
 
-#### LocalIncreasedAttackSpeed:#% increased Attack Speed(交易网站 explicit.stat_681332047;繁中 增加#%攻擊速度)
+#### LocalIncreasedAttackSpeed:#% increased Attack Speed (Local)(交易网站 explicit.stat_210067635;繁中 增加#%攻擊速度)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -235,7 +273,7 @@
 | T7 | of Ease | 11 | (8-10)% increased Attack Speed | 1000 |
 | T8 | of Skill | 1 | (5-7)% increased Attack Speed | 未知 |
 
-#### LocalLightRadiusAndAccuracy:#% increased Light Radius(交易网站 explicit.stat_1263695895, explicit.stat_803737631;繁中 增加#%照亮範圍)
+#### LocalLightRadiusAndAccuracy:#% increased Light Radius(交易网站 explicit.stat_1263695895, explicit.stat_691932474;繁中 增加#%照亮範圍)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -243,7 +281,7 @@
 | T2 | of Light | 15 | 10% increased Light Radius<br>+(21-40) to Accuracy Rating | 1000 |
 | T3 | of Shining | 8 | 5% increased Light Radius<br>+(10-20) to Accuracy Rating | 1000 |
 
-#### LocalStunDamageIncrease:Causes #% increased Stun Buildup(交易网站 explicit.stat_791928121;繁中 无)
+#### LocalStunDamageIncrease:Causes #% increased Stun Buildup(交易网站 explicit.stat_791928121;繁中 增加#%暈眩累積)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -253,17 +291,6 @@
 | T4 | of the Boxer | 30 | Causes (41-50)% increased Stun Buildup | 1000 |
 | T5 | of the Brawler | 20 | Causes (31-40)% increased Stun Buildup | 1000 |
 | T6 | of the Pugilist | 5 | Causes (21-30)% increased Stun Buildup | 1000 |
-
-#### LocalStunDuration:#% increased Stun Duration(交易网站 explicit.stat_748522257;繁中 增加#%暈眩持續時間)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of the Concussion | 71 | (27-30)% increased Stun Duration | 1000 |
-| T2 | of Staggering | 58 | (23-26)% increased Stun Duration | 1000 |
-| T3 | of Slamming | 44 | (20-22)% increased Stun Duration | 1000 |
-| T4 | of Stunning | 30 | (17-19)% increased Stun Duration | 1000 |
-| T5 | of Dazing | 18 | (14-16)% increased Stun Duration | 1000 |
-| T6 | of Impact | 5 | (11-13)% increased Stun Duration | 1000 |
 
 #### ManaGainedFromEnemyDeath:Gain # Mana per enemy killed(交易网站 explicit.stat_1368271171;繁中 每個被擊殺的敵人，獲得#魔力)
 
@@ -286,6 +313,13 @@
 | T2 | of the Drought | 54 | Leeches (7-7.9)% of Physical Damage as Mana | 1000 |
 | T3 | of the Arid | 38 | Leeches (6-6.9)% of Physical Damage as Mana | 1000 |
 | T4 | of the Parched | 21 | Leeches (5-5.9)% of Physical Damage as Mana | 1000 |
+
+#### MaximumRage:# to Maximum Rage(交易网站 explicit.stat_1181501418;繁中 #層最大盛怒)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of Berserking | 75 | +(9-12) to Maximum Rage | 未知 |
+| T2 | of Raging | 55 | +(5-8) to Maximum Rage | 未知 |
 
 #### Strength:# to Strength(交易网站 explicit.stat_4080418644;繁中 #點力量)
 

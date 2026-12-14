@@ -1,6 +1,7 @@
 ﻿# PC 端名字标价补丁状态
 
-- 时间:2026-12-11 03:26 (本机)
-- 结果:跳过
-- 说明:仓库里还没有 data/labels/*/names.csv(开服后成交数据积累几小时才会有)
+- 时间:2026-12-14 14:00 (本机)
+- 结果:完成
+- 说明:安装类型 GGPK;价格清单 C:\Users\ADMIN\Documents\claude\poe2radar\data\labels\conquerorsofwraeclast\names.csv
+- 报告:改名 697 个;警告 0 条
 

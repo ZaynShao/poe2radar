@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-14-shadow-dual-hand-order",
+  "tool": "pob4agents",
+  "gamePatch": "1.0.0",
+  "pob2Version": "0.25.0+dev.3a815eba6c5c",
+  "build": {
+    "sha": "eaadb47c98f48fdfc98acd8cf04873ef2e59021e1ee0cee2027069b7047e1ecc",
+    "level": 27,
+    "class": "Shadow"
+  },
+  "metrics": {
+    "Shadow Assault FullDPS": {
+      "before": 168.94288292178,
+      "after": 168.94288292178,
+      "delta": 0,
+      "deltaPct": 0
+    },
+    "Blade of Night FullDPS": {
+      "before": 112.06271687954,
+      "after": 112.06271687954,
+      "delta": 0,
+      "deltaPct": 0
+    }
+  },
+  "warnings": [],
+  "setup": "同一新赛季 27 级双匕装备与天赋，原主手剝皮刀、副手月匕；只交换两把武器的装备槽。分别使用人工补入的 7 级无辅助潛影突襲与夜刃；保留相同其余设定。输出为 PoB Headless 1.0.0 的 FullDPS，不是游戏内整场实测，不覆盖交替出手、第二击、走位或实装连法。"
+}

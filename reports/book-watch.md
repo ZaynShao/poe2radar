@@ -2,5 +2,5 @@
 
 - 状态:**待处理**(Duet 按 docs/book/维护.md 更新说明书)
 
-- repoe:0.5.5.10 → 1.0.0.2.4
-- trade2:88ab7d469124 → b252ed588448
+- ee2:v0.16.5 → v1.0.101
+- trade2:7b984ec1ccce → bd9b284e84ab

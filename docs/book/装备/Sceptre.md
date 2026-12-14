@@ -1,11 +1,12 @@
 # Sceptre(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 0.5.5.10;trade2 88ab7d469124
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
 | 底子 | 繁中 | 掉落等级 | 需求 | 基础属性 | 固有词条 | 词缀池 |
 |---|---|---|---|---|---|---|
+| Chronal Sceptre | — | 58 | dexterity 0 intelligence 102 level 58 strength 0 | — | — | Sceptre#1 |
 | Clasped Sceptre | — | 36 | dexterity 0 intelligence 65 level 36 strength 0 | — | — | Sceptre#1 |
 | Omen Sceptre | 徵兆權杖 | 16 | dexterity 0 intelligence 25 level 16 strength 12 | — | — | Sceptre#1 |
 | Rattling Sceptre | 雜響權杖 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | — | — | Sceptre#1 |
@@ -15,7 +16,7 @@
 
 ## 词缀池 Sceptre#1
 
-适用底子:Clasped Sceptre、Omen Sceptre、Rattling Sceptre、Shrine Sceptre、Stoic Sceptre、Wrath Sceptre
+适用底子:Chronal Sceptre、Clasped Sceptre、Omen Sceptre、Rattling Sceptre、Shrine Sceptre、Stoic Sceptre、Wrath Sceptre
 
 ### 前缀
 
@@ -87,6 +88,15 @@
 | T6 | Instigative | 16 | Allies in your Presence deal (45-54)% increased Damage | 1000 |
 | T7 | Agitative | 8 | Allies in your Presence deal (35-44)% increased Damage | 1000 |
 | T8 | Coercive | 1 | Allies in your Presence deal (25-34)% increased Damage | 未知 |
+
+#### GlobalIncreaseMinionSpellSkillGemLevelWeapon:# to Level of all Minion Skills(交易网站 explicit.stat_2162097452;繁中 #全部召喚物技能等級)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | Slavedriver's | 78 | +4 to Level of all Minion Skills | 未知 |
+| T2 | Overseer's | 55 | +3 to Level of all Minion Skills | 未知 |
+| T3 | Despot's | 25 | +2 to Level of all Minion Skills | 未知 |
+| T4 | Taskmaster's | 2 | +1 to Level of all Minion Skills | 未知 |
 
 #### IncreasedMana:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
 
@@ -196,15 +206,6 @@
 | T8 | of the Flatworm | 11 | Allies in your Presence Regenerate (3.1-4) Life per second | 1000 |
 | T9 | of the Lizard | 5 | Allies in your Presence Regenerate (2.1-3) Life per second | 1000 |
 | T10 | of the Newt | 1 | Allies in your Presence Regenerate (1-2) Life per second | 1000 |
-
-#### GlobalIncreaseMinionSpellSkillGemLevelWeapon:# to Level of all Minion Skills(交易网站 explicit.stat_2162097452;繁中 全部召喚物技能等級#)
-
-| 档 | 名称 | 物品等级 | 数值 | 权重 |
-|---|---|---|---|---|
-| T1 | of the Slavedriver | 78 | +4 to Level of all Minion Skills | 未知 |
-| T2 | of the Overseer | 55 | +3 to Level of all Minion Skills | 未知 |
-| T3 | of the Despot | 25 | +2 to Level of all Minion Skills | 未知 |
-| T4 | of the Taskmaster | 2 | +1 to Level of all Minion Skills | 未知 |
 
 #### Intelligence:# to Intelligence(交易网站 explicit.stat_328541901;繁中 #點智慧)
 

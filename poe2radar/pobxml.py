@@ -4,15 +4,9 @@ PoB 码 = urlsafe base64(zlib(XML))。主技能组 = <Build mainSocketGroup> 指
 辅助宝石 = skillId 以 "Support" 开头的 <Gem>。
 """
 import base64
-import html
-import re
 import xml.etree.ElementTree as ET
 import zlib
 from typing import Dict, List, Optional, Tuple
-
-ITEM_RE = re.compile(r'<Item id="(\d+)"[^>]*>(.*?)</Item>', re.S)
-SLOT_RE = re.compile(r'<Slot name="([^"]+)"[^>]*itemId="(\d+)"')
-
 
 def decode(code: str) -> str:
     code = code.strip()
@@ -23,21 +17,26 @@ def encode(xml: str) -> str:
     return base64.urlsafe_b64encode(zlib.compress(xml.encode("utf-8"))).decode("ascii")
 
 
-def item_text(raw: str) -> str:
-    return html.unescape(re.sub(r"<[^>]+>", "", raw)).strip()
-
-
 def slot_items(xml: str) -> Dict[str, str]:
-    items = {iid: item_text(raw) for iid, raw in ITEM_RE.findall(xml)}
-    scope = xml
-    act = re.search(r'<Items\b[^>]*\bactiveItemSet="(\d+)"', xml)
-    if act and re.search(r"<ItemSet\b", xml):
-        blk = re.search(r'<ItemSet\b[^>]*\bid="%s"[^>]*>(.*?)</ItemSet>' % act.group(1), xml, re.S)
-        if blk:
-            scope = blk.group(1)
+    """当前装备集里每个槽位的物品文字。用 XML 解析而不是正则:PoB2 0.25 的 <Slot> 属性顺序不固定
+    (itemId 可能在 name 前),旧的扁平导出里 <Slot> 还可能在 <Items> 旁边。"""
+    root = ET.fromstring(xml)
+    inventory = root if root.tag == "Items" else root.find("Items")
+    if inventory is None:
+        inventory = root
+    items = {}
+    for node in inventory.iter("Item"):
+        iid = node.get("id")
+        if iid and iid.isdecimal():
+            items[iid] = "".join(node.itertext()).strip()
+    scope = root
+    active = inventory.get("activeItemSet")
+    if active:
+        scope = next((n for n in inventory.findall("ItemSet") if n.get("id") == active), scope)
     out: Dict[str, str] = {}
-    for name, iid in SLOT_RE.findall(scope):
-        if iid != "0" and iid in items and name not in out:
+    for node in scope.iter("Slot"):
+        name, iid = node.get("name"), node.get("itemId")
+        if name and iid != "0" and iid in items and name not in out:
             out[name] = items[iid]
     return out
 

@@ -1,0 +1,14 @@
+# 复制为 mac/nas.conf（不进 Git）。不配置则原任务照常运行，不发布。
+# 每次发布读取最后一次修改指定联赛 CSV 的 Git 提交，并使用同提交的真实 CX 里程时点。
+NAS_LEAGUE_SLUG="conquerorsofwraeclast"
+
+# 两种传输方式只选一种。A：已挂载的 SMB，避免挂载断开时写进本地残留目录。
+NAS_LABELS_MOUNT_POINT=""
+NAS_LABELS_ROOT=""
+# 例：挂载点 "/Volumes/NAS-SHARE"，目标 "/Volumes/NAS-SHARE/poe2radar/price-labels"。
+
+# B：复用用户已配置的 SSH 别名；NAS 必须有 Python 3，不要求安装本项目。
+# 例：NAS_LABELS_SSH_HOST="nas-alias"，NAS_LABELS_SSH_ROOT="/shared/poe2radar/price-labels"。
+# 远端根目录需先存在，留空不启用。不要在配置里填密码、密钥或令牌。
+NAS_LABELS_SSH_HOST=""
+NAS_LABELS_SSH_ROOT=""

@@ -19,8 +19,10 @@
 3. 克隆开源工具并固定版本(已在 Mac 端核对过的提交):
    ```powershell
    git clone https://github.com/weixiao030/poe2_price.git C:\poe2radar\poe2_price
-   git -C C:\poe2radar\poe2_price checkout b008c7ff023861e5007f770073824faf65d34563
+   git -C C:\poe2radar\poe2_price checkout 1713e317d418f98cb492d54ce11e31750f4ee6cb
    ```
+   (2026-12-14 由 b008c7f 升到 1713e31:上游适配新赛季名字表——修了新表上 UTF-16 名字的对齐、生成后逐条读回校验;
+   GGPK 提取改为只读打开;新增索引指纹与事务写入,本仓库脚本已改用。`BundleExtractor.exe` SHA256 `cec72fe3…662dddc`。)
    需要的文件都在 `物价补丁\tools\` 下:`BundleExtractor\BundleExtractor.exe`、`BundleExtractor\oo2core.dll`、`poe2_name_price_patch.py`。
    上游仓库约 3.5 GB(含发布包)。可以只拉需要的部分:`git clone --filter=blob:none --no-checkout ...` 后在 **PowerShell** 里
    `git sparse-checkout set --no-cone '/物价补丁/tools/' '/README.md' '/使用许可.md'` 再 checkout 固定提交(Git Bash 会把 `/物价补丁/...` 错改成 `C:/Program Files/Git/...`)。
@@ -42,7 +44,9 @@
 7. 关闭游戏,正式跑一次:`powershell -ExecutionPolicy Bypass -File pc\update_price_labels.ps1`。进游戏看混沌石、神圣石等通货名字后面是否带价。
 8. 装定时任务(用户 2026-12-11 决定:**每次开机登录 Windows 时跑一次**,延迟 2 分钟;游戏开着时自动跳过):`powershell -ExecutionPolicy Bypass -File pc\install_task.ps1`。
    要恢复“另外每 3 小时一次”加 `-Every3Hours`。不用“系统启动时”触发器:那是 SYSTEM 账户在登录前跑,拿不到用户的 GitHub 凭据和 Python。
-   独立客户端写入流程:写前确认 `Content.ggpk` 没被占用 → `--patch-ggpk` → `--verify-ggpk-zip` 读回校验;失败自动写回写入前的那份名字表并校验。
+   独立客户端写入流程:提取前用 `--ggpk-index-sha256` 记下索引指纹 → 写前确认 `Content.ggpk` 没被占用 →
+   `--patch-ggpk <ggpk> <zip> pc\work\ggpk-transaction <指纹>`(指纹变了写入器拒绝写,退出码 3,脚本记“跳过”)→
+   `--verify-ggpk-zip` 读回校验;已提交但校验失败时按提交回执的新指纹写回写入前的那份名字表并校验,未提交则只读核对原表还在。
 9. 本机 git 要能提交状态:仓库里配好 `user.name/user.email`(`git config --local`);全局代理连不上时在仓库里 `git config --local http.proxy ""`。
 
 ## 3. 日常

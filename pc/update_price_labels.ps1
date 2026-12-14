@@ -93,6 +93,17 @@ try {
     $enDat = Join-Path $work 'baseitemtypes_en.datc64'; $enCsv = Join-Path $work 'names_en.csv'; $merged = Join-Path $work 'prices_merged.csv'
     Remove-Item -LiteralPath $dat, $zip, $enDat, $enCsv, $merged -Force -ErrorAction SilentlyContinue
 
+    # 独立客户端:提取前先记下 GGPK 索引指纹(上游 1713e31 起支持)。写入时指纹对不上 = 提取后游戏/启动器
+    # 改过 Content.ggpk(比如正在更新),写入器会拒绝写(退出码 3),避免把旧表盖到新版本上
+    if ($mode -eq 'GGPK') {
+        $digest = @(& $exe --ggpk-index-sha256 $ggpk)
+        $indexSha = "$($digest | Select-Object -Last 1)".Trim()
+        if ($LASTEXITCODE -or $indexSha -notmatch '^[0-9A-Fa-f]{64}$') {
+            throw "读取 Content.ggpk 索引指纹失败(退出码 $LASTEXITCODE):游戏或启动器可能在更新,或上游工具不是 README 固定的版本"
+        }
+        Write-Host "GGPK 索引指纹:$indexSha"
+    }
+
     # 从游戏提取一个文件(两种安装用不同的命令)
     function Export-GameFile([string]$GamePath, [string]$Out) {
         if ($mode -eq 'GGPK') { & $exe --extract-ggpk $ggpk $GamePath $Out | Out-Host } else { & $exe $index $GamePath $Out | Out-Host }
@@ -119,14 +130,34 @@ try {
         # 还原包 = 写入前游戏里的那份名字表;写入或读回校验失败时写回它
         $restore = Join-Path $work 'restore-before-write.zip'
         New-SingleEntryZip $dat $gamePath $restore
-        & $exe --patch-ggpk $ggpk $zip
-        $ok = ($LASTEXITCODE -eq 0)
-        if ($ok) { & $exe --verify-ggpk-zip $ggpk $zip; $ok = ($LASTEXITCODE -eq 0) }
+        # 事务写入:带事务目录和期望的索引指纹;成功提交时写入器打印 GGPK-COMMITTED: <新指纹>
+        # (只收 stdout:PS 5.1 重定向 native stderr 会变成致命错误,读不到提交回执)
+        $txDir = Join-Path $work 'ggpk-transaction'
+        function Invoke-GgpkPatch([string]$ZipPath, [string]$Expected) {
+            $lines = @(& $exe --patch-ggpk $ggpk $ZipPath $txDir $Expected)
+            $result = @{ code = $LASTEXITCODE; committed = $null }
+            foreach ($line in $lines) {
+                Write-Host $line
+                if ("$line" -cmatch '^GGPK-COMMITTED: ([0-9A-F]{64})$') { $result.committed = $Matches[1] }
+            }
+            $result
+        }
+        $w = Invoke-GgpkPatch $zip $indexSha
+        if ($w.code -eq 3) { $status = '跳过'; $detail = '提取后 Content.ggpk 索引变了(游戏/启动器在更新?),写入器已取消,游戏文件未改'; return }
+        $ok = ($w.code -eq 0)
+        if ($ok) { & $exe --verify-ggpk-zip $ggpk $zip | Out-Host; $ok = ($LASTEXITCODE -eq 0) }
         if (-not $ok) {
-            Write-Warning '写入或读回校验失败,正在写回写入前的名字表'
-            & $exe --patch-ggpk $ggpk $restore
-            & $exe --verify-ggpk-zip $ggpk $restore
-            if ($LASTEXITCODE) { throw '写入 Content.ggpk 失败,且写回原表也没通过校验:请在启动器里检查/修复游戏文件' }
+            if (-not $w.committed) {
+                # 没确认提交:写入器已回滚,不再额外写。只读核对一次原表还在
+                & $exe --verify-ggpk-zip $ggpk $restore | Out-Host
+                if ($LASTEXITCODE) { throw "写入 Content.ggpk 失败(退出码 $($w.code)),且原表核对没通过:请在启动器里检查/修复游戏文件" }
+                throw "写入 Content.ggpk 失败(退出码 $($w.code)),未提交;已核对游戏里仍是原表"
+            }
+            Write-Warning '写入后读回校验失败,正在写回写入前的名字表'
+            $r = Invoke-GgpkPatch $restore $w.committed
+            $restored = ($r.code -eq 0)
+            if ($restored) { & $exe --verify-ggpk-zip $ggpk $restore | Out-Host; $restored = ($LASTEXITCODE -eq 0) }
+            if (-not $restored) { throw '写入 Content.ggpk 失败,且写回原表也没通过校验:请在启动器里检查/修复游戏文件' }
             throw '写入 Content.ggpk 失败,已写回写入前的名字表并校验通过'
         }
     }

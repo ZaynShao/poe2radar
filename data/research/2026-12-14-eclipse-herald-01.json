@@ -1,0 +1,186 @@
+{
+  "id": "2026-12-14-eclipse-herald-01",
+  "version": "1.0.0",
+  "engine": {
+    "pob2Version": "0.26.0+dev.3d6df1a66009",
+    "gamePatch": "1.0.0",
+    "targetGamePatch": "1.0.0",
+    "treeVersion": "1_0",
+    "patchMismatch": false,
+    "reviewStatus": "ok"
+  },
+  "method": "本地离线；同一份北京时间 19:58 的 31 级双匕快照作装备和天赋底稿；角色与主宝石临时设 52 与 13，精魂用等量自定义词缀，清空原技能组后补入本实验技能。在所有 12 组中加入日蝕＋榮耀屠戮；各捷均与增幅光環 I 同组。没有模拟地图击杀、异常触发、黑暗残迹归属、荣耀循环、日蚀覆盖或有效实战伤害。",
+  "metrics": "主要验证 SpiritUnreserved 和负精魂报错，不拿 CombinedDPS 排清图；主技能栏分别锁定 Blade of Night 和 Shadow Assault。",
+  "invalidates_on": [
+    "宝石或触发规则更新",
+    "真实角色换技能/装备/精魂",
+    "本地引擎版本变化"
+  ],
+  "cases": [
+    {
+      "case": "base-30",
+      "setup": [
+        "閃電同調",
+        "亢奮"
+      ],
+      "main_skill": "Blade of Night",
+      "spirit": 30,
+      "spirit_unreserved": 30,
+      "combined_dps": 144.2587,
+      "warnings": []
+    },
+    {
+      "case": "ice-30",
+      "setup": [
+        "冰冷同調",
+        "冰凍",
+        "冰霜之捷"
+      ],
+      "main_skill": "Blade of Night",
+      "spirit": 30,
+      "spirit_unreserved": 0,
+      "combined_dps": 152.6932,
+      "warnings": []
+    },
+    {
+      "case": "thunder-30",
+      "setup": [
+        "閃電同調",
+        "亢奮",
+        "閃電之捷"
+      ],
+      "main_skill": "Blade of Night",
+      "spirit": 30,
+      "spirit_unreserved": 0,
+      "combined_dps": 144.2587,
+      "warnings": []
+    },
+    {
+      "case": "ash-30",
+      "setup": [
+        "疾速攻擊 II",
+        "灰燼之捷"
+      ],
+      "main_skill": "Blade of Night",
+      "spirit": 30,
+      "spirit_unreserved": 0,
+      "combined_dps": 134.3333,
+      "warnings": [
+        "You do not meet the Strength requirement of Herald of Ash"
+      ]
+    },
+    {
+      "case": "ice-grim-60",
+      "setup": [
+        "冰冷同調",
+        "冰凍",
+        "冰霜之捷",
+        "幽冥血契"
+      ],
+      "main_skill": "Blade of Night",
+      "spirit": 60,
+      "spirit_unreserved": -30,
+      "combined_dps": 152.6932,
+      "warnings": [
+        "Your unreserved Spirit is negative"
+      ]
+    },
+    {
+      "case": "ice-grim-90",
+      "setup": [
+        "冰冷同調",
+        "冰凍",
+        "冰霜之捷",
+        "幽冥血契"
+      ],
+      "main_skill": "Blade of Night",
+      "spirit": 90,
+      "spirit_unreserved": 0,
+      "combined_dps": 152.6932,
+      "warnings": []
+    },
+    {
+      "case": "ice-thunder-60",
+      "setup": [
+        "冰冷同調",
+        "冰凍",
+        "冰霜之捷",
+        "閃電之捷"
+      ],
+      "main_skill": "Blade of Night",
+      "spirit": 60,
+      "spirit_unreserved": 0,
+      "combined_dps": 152.6932,
+      "warnings": []
+    },
+    {
+      "case": "ice-29",
+      "setup": [
+        "冰冷同調",
+        "冰凍",
+        "冰霜之捷"
+      ],
+      "main_skill": "Blade of Night",
+      "spirit": 29,
+      "spirit_unreserved": -1,
+      "combined_dps": 152.6932,
+      "warnings": [
+        "Your unreserved Spirit is negative"
+      ]
+    },
+    {
+      "case": "boss-control-30",
+      "setup": [
+        "重擊節奏 I (Crescendo I)",
+        "集中範圍",
+        "冰霜之捷"
+      ],
+      "main_skill": "Shadow Assault",
+      "spirit": 30,
+      "spirit_unreserved": 0,
+      "combined_dps": 87.7138,
+      "warnings": []
+    },
+    {
+      "case": "boss-no-herald-30",
+      "setup": [
+        "重擊節奏 I (Crescendo I)",
+        "集中範圍"
+      ],
+      "main_skill": "Shadow Assault",
+      "spirit": 30,
+      "spirit_unreserved": 30,
+      "combined_dps": 87.7138,
+      "warnings": []
+    },
+    {
+      "case": "ice-jagged-60",
+      "setup": [
+        "冰冷同調",
+        "冰凍",
+        "冰霜之捷",
+        "裂碎刺刃"
+      ],
+      "main_skill": "Blade of Night",
+      "spirit": 60,
+      "spirit_unreserved": 0,
+      "combined_dps": 152.6932,
+      "warnings": []
+    },
+    {
+      "case": "ice-jagged-grim-120",
+      "setup": [
+        "冰冷同調",
+        "冰凍",
+        "冰霜之捷",
+        "裂碎刺刃",
+        "幽冥血契"
+      ],
+      "main_skill": "Blade of Night",
+      "spirit": 120,
+      "spirit_unreserved": 0,
+      "combined_dps": 152.6932,
+      "warnings": []
+    }
+  ]
+}

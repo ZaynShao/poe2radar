@@ -140,7 +140,8 @@ def test_smoke_real_tool(tmp_path):
     item = "Rarity: RARE\nTest Shell\nWyrmscale Coat\nItem Level: 82\nImplicits: 0\n+190 to maximum Life\n"
     rec = simulate.simulate_equip(code, "Body Armour", item, "冒烟", out_dir=tmp_path / "sims", today="2026-12-12")
     try:
-        assert "TotalEHP" in rec["metrics"] and "CombinedDPS" in rec["metrics"]
+        # pob4agents 0.2.3 的 delta 只列有变化的指标:换胸甲不动 DPS,所以只验生存类
+        assert rec["metrics"]["TotalEHP"]["delta"] > 0 and rec["metrics"]["Life"]["delta"] > 0
     finally:
         try:
             simulate.run(["stop"])

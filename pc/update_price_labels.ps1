@@ -66,8 +66,10 @@ function New-SingleEntryZip([string]$Source, [string]$EntryPath, [string]$ZipPat
 
 try {
     if (Test-GameRunning) { $status = '跳过'; $detail = '游戏正在运行'; return }
-    Invoke-GitPull
-    if ($LASTEXITCODE) { Write-Warning "git pull 重试后仍失败(退出码 $LASTEXITCODE),用本地已有数据继续" }
+    if (-not $Prices) {
+        Invoke-GitPull
+        if ($LASTEXITCODE) { Write-Warning "git pull 重试后仍失败(退出码 $LASTEXITCODE),用本地已有数据继续" }
+    }
     if ($Prices) {
         $csv = Get-Item -LiteralPath $Prices
     }
@@ -129,6 +131,7 @@ try {
         }
     }
     else {
+        if (Test-GameRunning) { $status = '跳过'; $detail = '写入前发现游戏已启动'; return }
         & $exe --patch-bundles $index $zip
         if ($LASTEXITCODE) { throw "写入游戏失败(退出码 $LASTEXITCODE)" }
     }
@@ -137,6 +140,14 @@ try {
 catch { $detail = $_.Exception.Message }
 finally {
     Write-Host "${status}:$detail"
+    # 机器可读的本次结果:不含任何凭据,供 sync_price_labels.ps1 判断“到底 applied 了没有”
+    # (光看退出码不行:catch 吃掉异常后脚本仍会正常结束)。always 写,-Prices 时也写。
+    $patched = $null
+    if (Test-Path $rep) { try { $patched = (Get-Content $rep -Raw -Encoding UTF8 | ConvertFrom-Json).patched_names } catch {} }
+    $lastRun = @{ status = $status; detail = $detail; dryRun = [bool]$DryRun
+                 prices = $(if ($Prices) { "$Prices" } else { if ($csv) { "$($csv.FullName)" } else { '' } })
+                 patched_names = $patched; time = (Get-Date -Format 'yyyy-MM-ddTHH:mm:ssK') }
+    try { $lastRun | ConvertTo-Json | Set-Content -Path (Join-Path $work 'last-run.json') -Encoding UTF8 } catch {}
     if (-not $Prices) {   # 测试用价格清单:不写状态、不提交
         $rp = Join-Path $RepoDir 'reports\pc'; New-Item -ItemType Directory -Force $rp | Out-Null
         $md = "# PC 端名字标价补丁状态`n`n- 时间:$(Get-Date -Format 'yyyy-MM-dd HH:mm') (本机)`n- 结果:$status`n- 说明:$detail`n"
@@ -150,4 +161,7 @@ finally {
         Invoke-GitPush   # 推不上去(没权限/没网)就留在本地,下次运行再推
     }
     Stop-Transcript | Out-Null
+    # 退出码:完成/演练=0,失败=1,跳过=2(调用方主要看 last-run.json 的 status,退出码作兜底)
+    switch ($status) { '完成' { $code = 0 } '演练' { $code = 0 } '跳过' { $code = 2 } default { $code = 1 } }
+    exit $code
 }

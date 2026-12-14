@@ -10,7 +10,7 @@
   "character": "Zayn_Shao",
   "class": "Shadow1",
   "league": "Conquerors of Wraeclast",
-  "level": 27
+  "level": 31
  },
  "current": {
   "Amulet": {
@@ -86,26 +86,37 @@
    "name": "Soaked Silver Charm of the Constant",
    "rarity": "MAGIC"
   },
-  "Flask 1": {
-   "base": "Giant Life Flask",
-   "explicits": [
-    "50% increased Amount Recovered",
-    "35% increased Charges gained"
+  "Charm 2": {
+   "base": "Thawing Charm",
+   "explicits": [],
+   "ilvl": 27,
+   "implicits": [
+    "Used when you become Frozen"
    ],
-   "ilvl": 25,
+   "name": "Thawing Charm",
+   "rarity": "NORMAL"
+  },
+  "Flask 1": {
+   "base": "Colossal Life Flask",
+   "explicits": [
+    "75% increased Life Recovered",
+    "Removes 15% of Life Recovered from Mana when used",
+    "25% increased Charges gained"
+   ],
+   "ilvl": 30,
    "implicits": [],
-   "name": "Compact Giant Life Flask of the Continuous",
+   "name": "Dizzying Colossal Life Flask of the Constant",
    "rarity": "MAGIC"
   },
   "Flask 2": {
-   "base": "Giant Mana Flask",
+   "base": "Colossal Mana Flask",
    "explicits": [
-    "20% of Recovery applied Instantly",
-    "34% increased maximum Charges"
+    "55% more Recovery if used while on Low Mana",
+    "46% increased maximum Charges"
    ],
-   "ilvl": 23,
+   "ilvl": 32,
    "implicits": [],
-   "name": "Simmering Giant Mana Flask of the Copious",
+   "name": "Sustained Colossal Mana Flask of the Plentiful",
    "rarity": "MAGIC"
   },
   "Gloves": {
@@ -167,18 +178,21 @@
    "rarity": "RARE"
   },
   "Weapon 1": {
-   "base": "Skinning Knife",
+   "base": "Engraved Knife",
    "explicits": [
-    "Adds 8 to 18 Fire Damage",
-    "Adds 4 to 6 Cold Damage",
-    "+35 to Accuracy Rating",
-    "Gain 9 Life per enemy killed"
+    "{fractured}Adds 6 to 14 Physical Damage",
+    "54% increased Physical Damage",
+    "+77 to Accuracy Rating",
+    "7% increased Attack Speed",
+    "Causes 36% increased Stun Buildup"
    ],
-   "ilvl": 18,
+   "ilvl": 27,
    "implicits": [
-    "Gain 11 Life per enemy killed"
+    "{enchant}{rune}14% increased Physical Damage",
+    "{enchant}{rune}Bonded: 20% increased effect of Fully Broken Armour",
+    "Damage of Ambushing Hits with this weapon is Lucky"
    ],
-   "name": "Foe Razor",
+   "name": "Dusk Edge",
    "rarity": "RARE"
   },
   "Weapon 2": {
@@ -2044,7 +2058,7 @@
      "ilvl_min": 1,
      "mods": [
       {
-       "current": null,
+       "current": 6.0,
        "need": "T9",
        "need_level": 1,
        "stat": "explicit.stat_1940865751",
@@ -2116,7 +2130,7 @@
      "ilvl_min": 1,
      "mods": [
       {
-       "current": null,
+       "current": 6.0,
        "need": "T9",
        "need_level": 1,
        "stat": "explicit.stat_1940865751",
@@ -4152,7 +4166,7 @@
      "ilvl_min": 16,
      "mods": [
       {
-       "current": null,
+       "current": 6.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -6116,7 +6130,7 @@
      "ilvl_min": 16,
      "mods": [
       {
-       "current": null,
+       "current": 54.0,
        "need": "≥50",
        "need_level": 8,
        "stat": "explicit.stat_1509134228",
@@ -6174,7 +6188,7 @@
        "zh": "增加#%物理傷害"
       },
       {
-       "current": null,
+       "current": 6.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -6246,7 +6260,7 @@
      "ilvl_min": 16,
      "mods": [
       {
-       "current": null,
+       "current": 54.0,
        "need": "≥50",
        "need_level": 8,
        "stat": "explicit.stat_1509134228",
@@ -6304,7 +6318,7 @@
        "zh": "增加#%物理傷害"
       },
       {
-       "current": null,
+       "current": 6.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -6376,7 +6390,7 @@
      "ilvl_min": 16,
      "mods": [
       {
-       "current": null,
+       "current": 54.0,
        "need": "≥50",
        "need_level": 8,
        "stat": "explicit.stat_1509134228",
@@ -6434,7 +6448,7 @@
        "zh": "增加#%物理傷害"
       },
       {
-       "current": null,
+       "current": 6.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -9306,7 +9320,7 @@
      "ilvl_min": 16,
      "mods": [
       {
-       "current": null,
+       "current": 54.0,
        "need": "≥75",
        "need_level": 16,
        "stat": "explicit.stat_1509134228",
@@ -9364,7 +9378,7 @@
        "zh": "增加#%物理傷害"
       },
       {
-       "current": null,
+       "current": 6.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -9436,7 +9450,7 @@
      "ilvl_min": 16,
      "mods": [
       {
-       "current": null,
+       "current": 54.0,
        "need": "≥75",
        "need_level": 16,
        "stat": "explicit.stat_1509134228",
@@ -9494,7 +9508,7 @@
        "zh": "增加#%物理傷害"
       },
       {
-       "current": null,
+       "current": 6.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",

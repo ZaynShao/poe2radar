@@ -1,10 +1,10 @@
 {
- "div_ex": 114.39425564403165,
+ "div_ex": 115.74380495071892,
  "last_round": {
   "errors": [],
-  "results": 14,
-  "stopped": "RateLimitHit: HTTP 429,Retry-After=600;限速头={}",
-  "ts": "2026-12-14T02:06:03Z"
+  "results": 3,
+  "stopped": "NetworkError: URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+  "ts": "2026-12-14T08:05:56Z"
  },
  "league": "Conquerors of Wraeclast",
  "min_list_div": 0.05,
@@ -621,7 +621,7 @@
    "category": "accessory",
    "exclude_corrupted": false,
    "gate": "trial",
-   "gate_reason": "样本不足 2 轮(现有 1 轮)",
+   "gate_reason": "最近 2 轮置信度 C/C,含 C",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
@@ -648,7 +648,7 @@
      "step": "base",
      "template": "base-breach-ring",
      "total": 0,
-     "ts": "2026-12-12T14:05:47Z",
+     "ts": "2026-12-14T08:05:56Z",
      "verdict": {
       "price": null,
       "price_div": null,
@@ -664,41 +664,78 @@
    "category": "armour",
    "exclude_corrupted": false,
    "gate": "trial",
-   "gate_reason": "样本不足 2 轮(现有 1 轮)",
+   "gate_reason": "最近 2 轮置信度 C/A,含 C",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
    "steps": {
     "base": {
-     "acct_top_share": null,
-     "ask1": null,
-     "ask3": null,
-     "ask5": null,
-     "confidence": "C",
-     "cur_mix": {},
-     "disp": null,
+     "acct_top_share": 0.1,
+     "ask1": 0.47759999999999997,
+     "ask3": 0.5253599999999999,
+     "ask5": 0.57312,
+     "confidence": "A",
+     "cur_mix": {
+      "chaos": 10
+     },
+     "disp": 1.2,
      "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNsQ6DMAxEfwV5ZupUMfMH_YDKRSa15GDkOEgI5d9JmOAm-97p7oDk6DnBcICuzrrAAImmbPgTgtLDzOJkV8D3lb63_3ZO6BTU9kcPWtRsrcTQ2J9wUYsoDbJs0lDk6r9fpaq_tmpqxBDIZlXvPn-lBOUEIUq05LIAAAA",
-     "fees": [],
+     "fees": [
+      2179,
+      2179,
+      2179,
+      2179,
+      2179,
+      2179,
+      2179,
+      2179,
+      2179,
+      2179,
+      2179,
+      2179,
+      2179,
+      2179,
+      2179,
+      2179,
+      2179,
+      2179,
+      2179,
+      2179
+     ],
      "filters": [],
-     "floor_ids": [],
-     "n_dedup": 0,
-     "qf": null,
-     "qf_div": null,
-     "qp_div": null,
+     "floor_ids": [
+      "81d4e00cc344e03d2fe4558603c32341ec8f89d1ef500aedce58b43c3e0f561c",
+      "ac2a2585b5312753472a184c2b2d06188c83a5b36afa1acf02dfd495bb27227e",
+      "ff319ca62ca2affd89293c3d4bc6c9676618d039ddd879ad7ddc0d367176e955",
+      "ec8c141b69a1e9c39634eecdf7db5a01ab55c54d0ff0e7727df1cbc6b393138e",
+      "951cd4c77aeb1ded99e2398e7d3d558afea58232cd99fa914824434576fa5637",
+      "20391bda85413b52d77a5664117fb08e7214cb5f2b2813c5da66986ec81f55b7",
+      "9e777f1b884c3ee23ba099e831213d11f544db00ace45a270d56607a2c74c097",
+      "653d740a40e913937df42164938120b0ab2ed10d2a6ba7fffd8497af69b28655",
+      "17b7e8fae4b7b4616889faee5788c9f7e58766aef10faa7ce3cd29c151e09596",
+      "5d3383328aec494332d5d700d11b1006d496d07d8e8e7bb112d26f40de6b812d"
+     ],
+     "n_dedup": 18,
+     "qf": [
+      10,
+      "chaos"
+     ],
+     "qf_div": 0.494434629217616,
+     "qp_div": 0.57312,
      "query_id": "H4sIAAAAAAAAA1WNsQ6DMAxEfwV5ZupUMfMH_YDKRSa15GDkOEgI5d9JmOAm-97p7oDk6DnBcICuzrrAAImmbPgTgtLDzOJkV8D3lb63_3ZO6BTU9kcPWtRsrcTQ2J9wUYsoDbJs0lDk6r9fpaq_tmpqxBDIZlXvPn-lBOUEIUq05LIAAAA",
      "saturated": false,
      "step": "base",
      "template": "base-daggerfoot-shoes",
-     "total": 0,
-     "ts": "2026-12-12T14:05:47Z",
+     "total": 29,
+     "ts": "2026-12-14T08:05:56Z",
      "verdict": {
-      "price": null,
-      "price_div": null,
-      "reason": "可信度 C,样本不足或价格太分散",
-      "verdict": "需人工"
+      "price": "10C(同档 10/10 标 C)",
+      "price_div": 0.494434629217616,
+      "reason": "可信度 A",
+      "verdict": "值得"
      },
-     "wall": null
+     "wall": 0.57312
     }
    }
   },
@@ -707,7 +744,7 @@
    "category": "flask",
    "exclude_corrupted": false,
    "gate": "trial",
-   "gate_reason": "样本不足 2 轮(现有 1 轮)",
+   "gate_reason": "最近 2 轮置信度 C/C,含 C",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
@@ -734,7 +771,7 @@
      "step": "base",
      "template": "base-dousing-charm",
      "total": 0,
-     "ts": "2026-12-12T14:05:47Z",
+     "ts": "2026-12-14T08:05:56Z",
      "verdict": {
       "price": null,
       "price_div": null,
@@ -5102,9 +5139,9 @@
   }
  },
  "unit_div": {
-  "chaos": 0.04871775169205341,
+  "chaos": 0.0494434629217616,
   "divine": 1.0,
-  "exalted": 0.008741697687266464
+  "exalted": 0.008639771264006547
  },
- "updated": "2026-12-14T02:06:03Z"
+ "updated": "2026-12-14T08:05:56Z"
 }

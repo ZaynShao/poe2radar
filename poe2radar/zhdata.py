@@ -3,7 +3,7 @@
 数据来自开源查价器 Exiled Exchange 2(Kvan7/Exiled-Exchange-2,MIT 许可)固定提交的
 renderer/public/data/cmn-Hant/{stats,items}.ndjson。只保留查价要用的部分,写进 data/ref/zh-Hant.json(进 git,
 PC 端热键工具和 Duet 直接读)。两个数值的写法(如“附加#至#物理傷害”)另存在 stats_multi,
-商店正则(poe2radar/shopregex.py)和查价(poe2radar/appraise.py,只认“# 至 #”区间,取两数平均)都读它。1.0 开服后 EE2 更新了数据,改 EE2_COMMIT 重新生成即可。
+只给商店正则(poe2radar/shopregex.py)用,查价不读它。1.0 开服后 EE2 更新了数据,改 EE2_COMMIT 重新生成即可。
 
 用法:python -m poe2radar.zhdata [--commit <sha>] [--out data/ref/zh-Hant.json]
 """
@@ -15,7 +15,7 @@ from pathlib import Path
 from typing import Dict, Iterable
 
 EE2_REPO = "Kvan7/Exiled-Exchange-2"
-EE2_COMMIT = "dc2a099b925dd3812540d1cf4188a3da0a8f68ea"   # v1.0.101(1.0 开服后,含幽影上限等新词条)
+EE2_COMMIT = "dc2a099b925dd3812540d1cf4188a3da0a8f68ea"   # v1.0.101
 DOMAINS = ("explicit", "implicit", "rune", "fractured", "desecrated", "crafted", "enchant")
 
 # EE2 的物品类别(英文 item class)→ 交易站 category

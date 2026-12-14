@@ -1,6 +1,6 @@
 # Jewel(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -27,7 +27,7 @@
 |---|---|---|---|---|
 | T1 | Acrimonious | 1 | (8-12)% increased Magnitude of Ailments you inflict | 100 |
 
-#### AmbushDamage:#% increased Damage with Ambushing Skills(交易网站 explicit.stat_4245807640;繁中 无)
+#### AmbushDamage:#% increased Damage with Ambushing Skills(交易网站 explicit.stat_4245807640;繁中 增加#%伏擊技能的傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -189,7 +189,7 @@
 |---|---|---|---|---|
 | T1 | Focusing | 1 | (32-48)% increased Energy Shield from Equipped Focus | 100 |
 
-#### FragmentDamage:Fragment Skills deal #% increased Damage(交易网站 explicit.stat_3127297696;繁中 无)
+#### FragmentDamage:Fragment Skills deal #% increased Damage(交易网站 explicit.stat_3127297696;繁中 增加#%碎片技能的傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -231,13 +231,13 @@
 |---|---|---|---|---|
 | T1 | Burning | 1 | (8-12)% increased Ignite Magnitude | 100 |
 
-#### ImpaleEffect:#% increased Impale Magnitude(交易网站 explicit.stat_859094198;繁中 无)
+#### ImpaleEffect:#% increased Impale Magnitude(交易网站 explicit.stat_859094198;繁中 增加#%穿刺幅度)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | Shanking | 1 | (8-12)% increased Impale Magnitude | 未知 |
 
-#### ImpaleSurpassingChanceExtraction:#% Surpassing chance to extract an additional Impale(交易网站 explicit.stat_2158964500;繁中 无)
+#### ImpaleSurpassingChanceExtraction:#% Surpassing chance to extract an additional Impale(交易网站 explicit.stat_2158964500;繁中 #%滿溢機率穿刺可以被額外抽取一次)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -267,7 +267,7 @@
 |---|---|---|---|---|
 | T1 | Chaotic | 1 | (8-12)% increased Chaos Damage | 100 |
 
-#### IncreasedDaggerDamageForJewel:#% increased Damage with Daggers(交易网站 explicit.stat_3586984690;繁中 无)
+#### IncreasedDaggerDamageForJewel:#% increased Damage with Daggers(交易网站 explicit.stat_3586984690;繁中 增加#%匕首傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -285,7 +285,7 @@
 |---|---|---|---|---|
 | T1 | Monk's | 1 | (9-12)% increased Damage with Quarterstaves | 100 |
 
-#### IncreasedSwordDamageForJewel:#% increased Damage with Swords(交易网站 explicit.stat_83050999;繁中 无)
+#### IncreasedSwordDamageForJewel:#% increased Damage with Swords(交易网站 explicit.stat_83050999;繁中 增加#%劍的傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -447,7 +447,7 @@
 |---|---|---|---|---|
 | T1 | Shaman's | 1 | (12-16)% increased Totem Damage | 100 |
 
-#### TrapDamage:#% increased Trap Damage(交易网站 explicit.stat_2941585404;繁中 无)
+#### TrapDamage:#% increased Trap Damage(交易网站 explicit.stat_2941585404;繁中 增加#%陷阱傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -473,7 +473,7 @@
 
 ### 后缀
 
-#### AdditionalMaximumImpale:You can apply # Maximum Impales on targets(交易网站 explicit.stat_3379340589;繁中 无)
+#### AdditionalMaximumImpale:You can apply # Maximum Impales on targets(交易网站 explicit.stat_3379340589;繁中 #你可以在目標身上施加的最大穿刺數量)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -485,7 +485,7 @@
 |---|---|---|---|---|
 | T1 | of Ailing | 1 | (8-12)% increased chance to inflict Ailments | 100 |
 
-#### AilmentThresholdfromEnergyShield:Add #% of maximum Energy Shield to your Ailment Threshold(交易网站 explicit.stat_3248607513;繁中 无)
+#### AilmentThresholdfromEnergyShield:Add #% of maximum Energy Shield to your Ailment Threshold(交易网站 explicit.stat_3248607513;繁中 增加等同於你#%最大能量護盾的異常狀態門檻)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -647,7 +647,7 @@
 |---|---|---|---|---|
 | T1 | of Recovery | 1 | (8-12)% increased Life Recovery from Flasks | 100 |
 
-#### HazardRearmChance:Hazards have #% Surpassing Chance to Rearm(交易网站 explicit.stat_3459470913;繁中 无)
+#### HazardRearmChance:Hazards have #% Surpassing Chance to Rearm(交易网站 explicit.stat_3459470913;繁中 危險有#%滿溢機率再次武裝)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -875,25 +875,25 @@
 |---|---|---|---|---|
 | T1 | of Raging | 1 | Gain 1 Rage on Melee Hit | 100 |
 
-#### SanddiskArea:Sand Disks have #% increased Area of Effect(交易网站 explicit.stat_1876670776;繁中 无)
+#### SanddiskArea:Sand Disks have #% increased Area of Effect(交易网站 explicit.stat_1876670776;繁中 沙盤增加#%範圍效果)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Kinesis | 1 | Sand Disks have (4-6)% increased Area of Effect | 未知 |
 
-#### SanddiskTravelDistance:#% increased Sand Disk Travel Distance(交易网站 explicit.stat_2745872050;繁中 无)
+#### SanddiskTravelDistance:#% increased Sand Disk Travel Distance(交易网站 explicit.stat_2745872050;繁中 增加#%沙盤的移動距離)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Hurling | 1 | (4-6)% increased Sand Disk Travel Distance | 未知 |
 
-#### ShadeDuration:#% increased Shade duration(交易网站 explicit.stat_2401517567;繁中 无)
+#### ShadeDuration:#% increased Shade duration(交易网站 explicit.stat_2401517567;繁中 增加#%幽影持續時間)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Night | 1 | (10-15)% increased Shade duration | 未知 |
 
-#### ShadeLife:Shades have #% increased maximum Life(交易网站 explicit.stat_3725547027;繁中 无)
+#### ShadeLife:Shades have #% increased maximum Life(交易网站 explicit.stat_3725547027;繁中 增加#%幽影最大生命)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -935,7 +935,7 @@
 |---|---|---|---|---|
 | T1 | of Biding | 1 | (16-24)% increased Stun Threshold while Parrying | 100 |
 
-#### StunThresholdfromEnergyShield:Add #% of maximum Energy Shield to your Stun Threshold(交易网站 explicit.stat_3102607795;繁中 无)
+#### StunThresholdfromEnergyShield:Add #% of maximum Energy Shield to your Stun Threshold(交易网站 explicit.stat_3102607795;繁中 增加等同於你#%最大能量護盾的暈眩門檻)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -947,13 +947,13 @@
 |---|---|---|---|---|
 | T1 | of Ancestry | 1 | (12-18)% increased Totem Placement speed | 100 |
 
-#### SurpassingChanceFissure:#% Surpassing Chance to create an additional Fissure(交易网站 explicit.stat_202130147;繁中 无)
+#### SurpassingChanceFissure:#% Surpassing Chance to create an additional Fissure(交易网站 explicit.stat_202130147;繁中 #%滿溢機率創造一個額外裂縫)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Apocalypse | 1 | (6-10)% Surpassing Chance to create an additional Fissure | 未知 |
 
-#### TrapCooldownRecovery:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 无)
+#### TrapCooldownRecovery:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 增加#%投擲陷阱的 冷卻時間恢復率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -983,7 +983,7 @@
 |---|---|---|---|---|
 | T1 | Acrimonious | 1 | (8-12)% increased Magnitude of Ailments you inflict | 100 |
 
-#### AmbushDamage:#% increased Damage with Ambushing Skills(交易网站 explicit.stat_4245807640;繁中 无)
+#### AmbushDamage:#% increased Damage with Ambushing Skills(交易网站 explicit.stat_4245807640;繁中 增加#%伏擊技能的傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1049,7 +1049,7 @@
 |---|---|---|---|---|
 | T1 | Prismatic | 1 | (8-12)% increased Elemental Damage | 100 |
 
-#### FragmentDamage:Fragment Skills deal #% increased Damage(交易网站 explicit.stat_3127297696;繁中 无)
+#### FragmentDamage:Fragment Skills deal #% increased Damage(交易网站 explicit.stat_3127297696;繁中 增加#%碎片技能的傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1073,13 +1073,13 @@
 |---|---|---|---|---|
 | T1 | Heralding | 1 | Herald Skills deal (16-24)% increased Damage | 100 |
 
-#### ImpaleEffect:#% increased Impale Magnitude(交易网站 explicit.stat_859094198;繁中 无)
+#### ImpaleEffect:#% increased Impale Magnitude(交易网站 explicit.stat_859094198;繁中 增加#%穿刺幅度)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | Shanking | 1 | (8-12)% increased Impale Magnitude | 未知 |
 
-#### ImpaleSurpassingChanceExtraction:#% Surpassing chance to extract an additional Impale(交易网站 explicit.stat_2158964500;繁中 无)
+#### ImpaleSurpassingChanceExtraction:#% Surpassing chance to extract an additional Impale(交易网站 explicit.stat_2158964500;繁中 #%滿溢機率穿刺可以被額外抽取一次)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1183,7 +1183,7 @@
 
 ### 后缀
 
-#### AdditionalMaximumImpale:You can apply # Maximum Impales on targets(交易网站 explicit.stat_3379340589;繁中 无)
+#### AdditionalMaximumImpale:You can apply # Maximum Impales on targets(交易网站 explicit.stat_3379340589;繁中 #你可以在目標身上施加的最大穿刺數量)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1285,7 +1285,7 @@
 |---|---|---|---|---|
 | T1 | of Recovery | 1 | (8-12)% increased Life Recovery from Flasks | 100 |
 
-#### HazardRearmChance:Hazards have #% Surpassing Chance to Rearm(交易网站 explicit.stat_3459470913;繁中 无)
+#### HazardRearmChance:Hazards have #% Surpassing Chance to Rearm(交易网站 explicit.stat_3459470913;繁中 危險有#%滿溢機率再次武裝)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1381,25 +1381,25 @@
 |---|---|---|---|---|
 | T1 | of Glaciers | 1 | (12-18)% increased Freeze Buildup with Quarterstaves | 100 |
 
-#### SanddiskArea:Sand Disks have #% increased Area of Effect(交易网站 explicit.stat_1876670776;繁中 无)
+#### SanddiskArea:Sand Disks have #% increased Area of Effect(交易网站 explicit.stat_1876670776;繁中 沙盤增加#%範圍效果)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Kinesis | 1 | Sand Disks have (4-6)% increased Area of Effect | 未知 |
 
-#### SanddiskTravelDistance:#% increased Sand Disk Travel Distance(交易网站 explicit.stat_2745872050;繁中 无)
+#### SanddiskTravelDistance:#% increased Sand Disk Travel Distance(交易网站 explicit.stat_2745872050;繁中 增加#%沙盤的移動距離)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Hurling | 1 | (4-6)% increased Sand Disk Travel Distance | 未知 |
 
-#### ShadeDuration:#% increased Shade duration(交易网站 explicit.stat_2401517567;繁中 无)
+#### ShadeDuration:#% increased Shade duration(交易网站 explicit.stat_2401517567;繁中 增加#%幽影持續時間)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Night | 1 | (10-15)% increased Shade duration | 未知 |
 
-#### ShadeLife:Shades have #% increased maximum Life(交易网站 explicit.stat_3725547027;繁中 无)
+#### ShadeLife:Shades have #% increased maximum Life(交易网站 explicit.stat_3725547027;繁中 增加#%幽影最大生命)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1429,7 +1429,7 @@
 |---|---|---|---|---|
 | T1 | of Biding | 1 | (16-24)% increased Stun Threshold while Parrying | 100 |
 
-#### TrapCooldownRecovery:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 无)
+#### TrapCooldownRecovery:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 增加#%投擲陷阱的 冷卻時間恢復率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1531,7 +1531,7 @@
 |---|---|---|---|---|
 | T1 | Beating | 1 | (9-12)% increased Damage with Maces | 100 |
 
-#### IncreasedSwordDamageForJewel:#% increased Damage with Swords(交易网站 explicit.stat_83050999;繁中 无)
+#### IncreasedSwordDamageForJewel:#% increased Damage with Swords(交易网站 explicit.stat_83050999;繁中 增加#%劍的傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1713,13 +1713,13 @@
 |---|---|---|---|---|
 | T1 | of Raging | 1 | Gain 1 Rage on Melee Hit | 100 |
 
-#### SanddiskArea:Sand Disks have #% increased Area of Effect(交易网站 explicit.stat_1876670776;繁中 无)
+#### SanddiskArea:Sand Disks have #% increased Area of Effect(交易网站 explicit.stat_1876670776;繁中 沙盤增加#%範圍效果)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Kinesis | 1 | Sand Disks have (4-6)% increased Area of Effect | 未知 |
 
-#### SanddiskTravelDistance:#% increased Sand Disk Travel Distance(交易网站 explicit.stat_2745872050;繁中 无)
+#### SanddiskTravelDistance:#% increased Sand Disk Travel Distance(交易网站 explicit.stat_2745872050;繁中 增加#%沙盤的移動距離)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1743,7 +1743,7 @@
 |---|---|---|---|---|
 | T1 | of Ancestry | 1 | (12-18)% increased Totem Placement speed | 100 |
 
-#### SurpassingChanceFissure:#% Surpassing Chance to create an additional Fissure(交易网站 explicit.stat_202130147;繁中 无)
+#### SurpassingChanceFissure:#% Surpassing Chance to create an additional Fissure(交易网站 explicit.stat_202130147;繁中 #%滿溢機率創造一個額外裂縫)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1839,7 +1839,7 @@
 |---|---|---|---|---|
 | T1 | Focusing | 1 | (32-48)% increased Energy Shield from Equipped Focus | 100 |
 
-#### FragmentDamage:Fragment Skills deal #% increased Damage(交易网站 explicit.stat_3127297696;繁中 无)
+#### FragmentDamage:Fragment Skills deal #% increased Damage(交易网站 explicit.stat_3127297696;繁中 增加#%碎片技能的傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1863,7 +1863,7 @@
 |---|---|---|---|---|
 | T1 | Chaotic | 1 | (8-12)% increased Chaos Damage | 100 |
 
-#### IncreasedDaggerDamageForJewel:#% increased Damage with Daggers(交易网站 explicit.stat_3586984690;繁中 无)
+#### IncreasedDaggerDamageForJewel:#% increased Damage with Daggers(交易网站 explicit.stat_3586984690;繁中 增加#%匕首傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1905,7 +1905,7 @@
 |---|---|---|---|---|
 | T1 | Jolting | 1 | (10-15)% increased Magnitude of Shock you inflict | 100 |
 
-#### TrapDamage:#% increased Trap Damage(交易网站 explicit.stat_2941585404;繁中 无)
+#### TrapDamage:#% increased Trap Damage(交易网站 explicit.stat_2941585404;繁中 增加#%陷阱傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1931,7 +1931,7 @@
 |---|---|---|---|---|
 | T1 | of Ailing | 1 | (8-12)% increased chance to inflict Ailments | 100 |
 
-#### AilmentThresholdfromEnergyShield:Add #% of maximum Energy Shield to your Ailment Threshold(交易网站 explicit.stat_3248607513;繁中 无)
+#### AilmentThresholdfromEnergyShield:Add #% of maximum Energy Shield to your Ailment Threshold(交易网站 explicit.stat_3248607513;繁中 增加等同於你#%最大能量護盾的異常狀態門檻)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1997,7 +1997,7 @@
 |---|---|---|---|---|
 | T1 | of Snowbreathing | 1 | (20-30)% increased Freeze Threshold | 100 |
 
-#### HazardRearmChance:Hazards have #% Surpassing Chance to Rearm(交易网站 explicit.stat_3459470913;繁中 无)
+#### HazardRearmChance:Hazards have #% Surpassing Chance to Rearm(交易网站 explicit.stat_3459470913;繁中 危險有#%滿溢機率再次武裝)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -2087,13 +2087,13 @@
 |---|---|---|---|---|
 | T1 | of Glaciers | 1 | (12-18)% increased Freeze Buildup with Quarterstaves | 100 |
 
-#### ShadeDuration:#% increased Shade duration(交易网站 explicit.stat_2401517567;繁中 无)
+#### ShadeDuration:#% increased Shade duration(交易网站 explicit.stat_2401517567;繁中 增加#%幽影持續時間)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Night | 1 | (10-15)% increased Shade duration | 未知 |
 
-#### ShadeLife:Shades have #% increased maximum Life(交易网站 explicit.stat_3725547027;繁中 无)
+#### ShadeLife:Shades have #% increased maximum Life(交易网站 explicit.stat_3725547027;繁中 增加#%幽影最大生命)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -2117,13 +2117,13 @@
 |---|---|---|---|---|
 | T1 | of Lengthening | 1 | (6-9)% increased Skill Effect Duration | 100 |
 
-#### StunThresholdfromEnergyShield:Add #% of maximum Energy Shield to your Stun Threshold(交易网站 explicit.stat_3102607795;繁中 无)
+#### StunThresholdfromEnergyShield:Add #% of maximum Energy Shield to your Stun Threshold(交易网站 explicit.stat_3102607795;繁中 增加等同於你#%最大能量護盾的暈眩門檻)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Barriers | 1 | Add (8-12)% of maximum Energy Shield to your Stun Threshold | 100 |
 
-#### TrapCooldownRecovery:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 无)
+#### TrapCooldownRecovery:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 增加#%投擲陷阱的 冷卻時間恢復率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -2141,7 +2141,7 @@
 |---|---|---|---|---|
 | T1 | Acrimonious | 1 | (4-6)% increased Magnitude of Ailments you inflict | 100 |
 
-#### AmbushDamage:#% increased Damage with Ambushing Skills(交易网站 explicit.stat_4245807640;繁中 无)
+#### AmbushDamage:#% increased Damage with Ambushing Skills(交易网站 explicit.stat_4245807640;繁中 增加#%伏擊技能的傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -2303,7 +2303,7 @@
 |---|---|---|---|---|
 | T1 | Focusing | 1 | (16-24)% increased Energy Shield from Equipped Focus | 100 |
 
-#### FragmentDamage:Fragment Skills deal #% increased Damage(交易网站 explicit.stat_3127297696;繁中 无)
+#### FragmentDamage:Fragment Skills deal #% increased Damage(交易网站 explicit.stat_3127297696;繁中 增加#%碎片技能的傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -2345,7 +2345,7 @@
 |---|---|---|---|---|
 | T1 | Burning | 1 | (4-6)% increased Ignite Magnitude | 100 |
 
-#### ImpaleEffect:#% increased Impale Magnitude(交易网站 explicit.stat_859094198;繁中 无)
+#### ImpaleEffect:#% increased Impale Magnitude(交易网站 explicit.stat_859094198;繁中 增加#%穿刺幅度)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -2375,7 +2375,7 @@
 |---|---|---|---|---|
 | T1 | Chaotic | 1 | (1-2)% increased Chaos Damage | 100 |
 
-#### IncreasedDaggerDamageForJewel:#% increased Damage with Daggers(交易网站 explicit.stat_3586984690;繁中 无)
+#### IncreasedDaggerDamageForJewel:#% increased Damage with Daggers(交易网站 explicit.stat_3586984690;繁中 增加#%匕首傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -2393,7 +2393,7 @@
 |---|---|---|---|---|
 | T1 | Monk's | 1 | (1-2)% increased Damage with Quarterstaves | 100 |
 
-#### IncreasedSwordDamageForJewel:#% increased Damage with Swords(交易网站 explicit.stat_83050999;繁中 无)
+#### IncreasedSwordDamageForJewel:#% increased Damage with Swords(交易网站 explicit.stat_83050999;繁中 增加#%劍的傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -2567,7 +2567,7 @@
 |---|---|---|---|---|
 | T1 | Shaman's | 1 | (2-3)% increased Totem Damage | 100 |
 
-#### TrapDamage:#% increased Trap Damage(交易网站 explicit.stat_2941585404;繁中 无)
+#### TrapDamage:#% increased Trap Damage(交易网站 explicit.stat_2941585404;繁中 增加#%陷阱傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -2599,7 +2599,7 @@
 |---|---|---|---|---|
 | T1 | of Ailing | 1 | (4-6)% increased chance to inflict Ailments | 100 |
 
-#### AilmentThresholdfromEnergyShield:Add #% of maximum Energy Shield to your Ailment Threshold(交易网站 explicit.stat_3248607513;繁中 无)
+#### AilmentThresholdfromEnergyShield:Add #% of maximum Energy Shield to your Ailment Threshold(交易网站 explicit.stat_3248607513;繁中 增加等同於你#%最大能量護盾的異常狀態門檻)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -2755,7 +2755,7 @@
 |---|---|---|---|---|
 | T1 | of Recovery | 1 | (2-3)% increased Life Recovery from Flasks | 100 |
 
-#### HazardRearmChance:Hazards have #% Surpassing Chance to Rearm(交易网站 explicit.stat_3459470913;繁中 无)
+#### HazardRearmChance:Hazards have #% Surpassing Chance to Rearm(交易网站 explicit.stat_3459470913;繁中 危險有#%滿溢機率再次武裝)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -2767,7 +2767,7 @@
 |---|---|---|---|---|
 | T1 | of Ignition | 1 | (2-3)% increased Flammability Magnitude | 100 |
 
-#### ImpaleSurpassingChanceExtraction:#% Surpassing chance to extract an additional Impale(交易网站 explicit.stat_2158964500;繁中 无)
+#### ImpaleSurpassingChanceExtraction:#% Surpassing chance to extract an additional Impale(交易网站 explicit.stat_2158964500;繁中 #%滿溢機率穿刺可以被額外抽取一次)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -2989,25 +2989,25 @@
 |---|---|---|---|---|
 | T1 | of Raging | 1 | Gain 1 Rage on Melee Hit | 100 |
 
-#### SanddiskArea:Sand Disks have #% increased Area of Effect(交易网站 explicit.stat_1876670776;繁中 无)
+#### SanddiskArea:Sand Disks have #% increased Area of Effect(交易网站 explicit.stat_1876670776;繁中 沙盤增加#%範圍效果)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Kinesis | 1 | Sand Disks have (3-4)% increased Area of Effect | 未知 |
 
-#### SanddiskTravelDistance:#% increased Sand Disk Travel Distance(交易网站 explicit.stat_2745872050;繁中 无)
+#### SanddiskTravelDistance:#% increased Sand Disk Travel Distance(交易网站 explicit.stat_2745872050;繁中 增加#%沙盤的移動距離)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Hurling | 1 | (3-4)% increased Sand Disk Travel Distance | 未知 |
 
-#### ShadeDuration:#% increased Shade duration(交易网站 explicit.stat_2401517567;繁中 无)
+#### ShadeDuration:#% increased Shade duration(交易网站 explicit.stat_2401517567;繁中 增加#%幽影持續時間)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Night | 1 | (2-3)% increased Shade duration | 未知 |
 
-#### ShadeLife:Shades have #% increased maximum Life(交易网站 explicit.stat_3725547027;繁中 无)
+#### ShadeLife:Shades have #% increased maximum Life(交易网站 explicit.stat_3725547027;繁中 增加#%幽影最大生命)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -3049,7 +3049,7 @@
 |---|---|---|---|---|
 | T1 | of Biding | 1 | (8-12)% increased Stun Threshold while Parrying | 100 |
 
-#### StunThresholdfromEnergyShield:Add #% of maximum Energy Shield to your Stun Threshold(交易网站 explicit.stat_3102607795;繁中 无)
+#### StunThresholdfromEnergyShield:Add #% of maximum Energy Shield to your Stun Threshold(交易网站 explicit.stat_3102607795;繁中 增加等同於你#%最大能量護盾的暈眩門檻)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -3061,13 +3061,13 @@
 |---|---|---|---|---|
 | T1 | of Ancestry | 1 | (2-3)% increased Totem Placement speed | 100 |
 
-#### SurpassingChanceFissure:#% Surpassing Chance to create an additional Fissure(交易网站 explicit.stat_202130147;繁中 无)
+#### SurpassingChanceFissure:#% Surpassing Chance to create an additional Fissure(交易网站 explicit.stat_202130147;繁中 #%滿溢機率創造一個額外裂縫)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Apocalypse | 1 | (3-4)% Surpassing Chance to create an additional Fissure | 未知 |
 
-#### TrapCooldownRecovery:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 无)
+#### TrapCooldownRecovery:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 增加#%投擲陷阱的 冷卻時間恢復率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -3097,7 +3097,7 @@
 |---|---|---|---|---|
 | T1 | Acrimonious | 1 | (4-6)% increased Magnitude of Ailments you inflict | 100 |
 
-#### AmbushDamage:#% increased Damage with Ambushing Skills(交易网站 explicit.stat_4245807640;繁中 无)
+#### AmbushDamage:#% increased Damage with Ambushing Skills(交易网站 explicit.stat_4245807640;繁中 增加#%伏擊技能的傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -3163,7 +3163,7 @@
 |---|---|---|---|---|
 | T1 | Prismatic | 1 | (1-2)% increased Elemental Damage | 100 |
 
-#### FragmentDamage:Fragment Skills deal #% increased Damage(交易网站 explicit.stat_3127297696;繁中 无)
+#### FragmentDamage:Fragment Skills deal #% increased Damage(交易网站 explicit.stat_3127297696;繁中 增加#%碎片技能的傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -3187,7 +3187,7 @@
 |---|---|---|---|---|
 | T1 | Heralding | 1 | Herald Skills deal (2-4)% increased Damage | 100 |
 
-#### ImpaleEffect:#% increased Impale Magnitude(交易网站 explicit.stat_859094198;繁中 无)
+#### ImpaleEffect:#% increased Impale Magnitude(交易网站 explicit.stat_859094198;繁中 增加#%穿刺幅度)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -3399,13 +3399,13 @@
 |---|---|---|---|---|
 | T1 | of Recovery | 1 | (2-3)% increased Life Recovery from Flasks | 100 |
 
-#### HazardRearmChance:Hazards have #% Surpassing Chance to Rearm(交易网站 explicit.stat_3459470913;繁中 无)
+#### HazardRearmChance:Hazards have #% Surpassing Chance to Rearm(交易网站 explicit.stat_3459470913;繁中 危險有#%滿溢機率再次武裝)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Rearming | 1 | Hazards have (3-5)% Surpassing Chance to Rearm | 未知 |
 
-#### ImpaleSurpassingChanceExtraction:#% Surpassing chance to extract an additional Impale(交易网站 explicit.stat_2158964500;繁中 无)
+#### ImpaleSurpassingChanceExtraction:#% Surpassing chance to extract an additional Impale(交易网站 explicit.stat_2158964500;繁中 #%滿溢機率穿刺可以被額外抽取一次)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -3507,25 +3507,25 @@
 |---|---|---|---|---|
 | T1 | of Glaciers | 1 | (6-9)% increased Freeze Buildup with Quarterstaves | 100 |
 
-#### SanddiskArea:Sand Disks have #% increased Area of Effect(交易网站 explicit.stat_1876670776;繁中 无)
+#### SanddiskArea:Sand Disks have #% increased Area of Effect(交易网站 explicit.stat_1876670776;繁中 沙盤增加#%範圍效果)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Kinesis | 1 | Sand Disks have (3-4)% increased Area of Effect | 未知 |
 
-#### SanddiskTravelDistance:#% increased Sand Disk Travel Distance(交易网站 explicit.stat_2745872050;繁中 无)
+#### SanddiskTravelDistance:#% increased Sand Disk Travel Distance(交易网站 explicit.stat_2745872050;繁中 增加#%沙盤的移動距離)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Hurling | 1 | (3-4)% increased Sand Disk Travel Distance | 未知 |
 
-#### ShadeDuration:#% increased Shade duration(交易网站 explicit.stat_2401517567;繁中 无)
+#### ShadeDuration:#% increased Shade duration(交易网站 explicit.stat_2401517567;繁中 增加#%幽影持續時間)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Night | 1 | (2-3)% increased Shade duration | 未知 |
 
-#### ShadeLife:Shades have #% increased maximum Life(交易网站 explicit.stat_3725547027;繁中 无)
+#### ShadeLife:Shades have #% increased maximum Life(交易网站 explicit.stat_3725547027;繁中 增加#%幽影最大生命)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -3555,7 +3555,7 @@
 |---|---|---|---|---|
 | T1 | of Biding | 1 | (8-12)% increased Stun Threshold while Parrying | 100 |
 
-#### TrapCooldownRecovery:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 无)
+#### TrapCooldownRecovery:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 增加#%投擲陷阱的 冷卻時間恢復率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -3657,7 +3657,7 @@
 |---|---|---|---|---|
 | T1 | Beating | 1 | (1-2)% increased Damage with Maces | 100 |
 
-#### IncreasedSwordDamageForJewel:#% increased Damage with Swords(交易网站 explicit.stat_83050999;繁中 无)
+#### IncreasedSwordDamageForJewel:#% increased Damage with Swords(交易网站 explicit.stat_83050999;繁中 增加#%劍的傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -3857,13 +3857,13 @@
 |---|---|---|---|---|
 | T1 | of Raging | 1 | Gain 1 Rage on Melee Hit | 100 |
 
-#### SanddiskArea:Sand Disks have #% increased Area of Effect(交易网站 explicit.stat_1876670776;繁中 无)
+#### SanddiskArea:Sand Disks have #% increased Area of Effect(交易网站 explicit.stat_1876670776;繁中 沙盤增加#%範圍效果)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Kinesis | 1 | Sand Disks have (3-4)% increased Area of Effect | 未知 |
 
-#### SanddiskTravelDistance:#% increased Sand Disk Travel Distance(交易网站 explicit.stat_2745872050;繁中 无)
+#### SanddiskTravelDistance:#% increased Sand Disk Travel Distance(交易网站 explicit.stat_2745872050;繁中 增加#%沙盤的移動距離)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -3887,7 +3887,7 @@
 |---|---|---|---|---|
 | T1 | of Ancestry | 1 | (2-3)% increased Totem Placement speed | 100 |
 
-#### SurpassingChanceFissure:#% Surpassing Chance to create an additional Fissure(交易网站 explicit.stat_202130147;繁中 无)
+#### SurpassingChanceFissure:#% Surpassing Chance to create an additional Fissure(交易网站 explicit.stat_202130147;繁中 #%滿溢機率創造一個額外裂縫)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -3983,7 +3983,7 @@
 |---|---|---|---|---|
 | T1 | Focusing | 1 | (16-24)% increased Energy Shield from Equipped Focus | 100 |
 
-#### FragmentDamage:Fragment Skills deal #% increased Damage(交易网站 explicit.stat_3127297696;繁中 无)
+#### FragmentDamage:Fragment Skills deal #% increased Damage(交易网站 explicit.stat_3127297696;繁中 增加#%碎片技能的傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -4007,7 +4007,7 @@
 |---|---|---|---|---|
 | T1 | Chaotic | 1 | (1-2)% increased Chaos Damage | 100 |
 
-#### IncreasedDaggerDamageForJewel:#% increased Damage with Daggers(交易网站 explicit.stat_3586984690;繁中 无)
+#### IncreasedDaggerDamageForJewel:#% increased Damage with Daggers(交易网站 explicit.stat_3586984690;繁中 增加#%匕首傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -4061,7 +4061,7 @@
 |---|---|---|---|---|
 | T1 | Jolting | 1 | (5-7)% increased Magnitude of Shock you inflict | 100 |
 
-#### TrapDamage:#% increased Trap Damage(交易网站 explicit.stat_2941585404;繁中 无)
+#### TrapDamage:#% increased Trap Damage(交易网站 explicit.stat_2941585404;繁中 增加#%陷阱傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -4087,7 +4087,7 @@
 |---|---|---|---|---|
 | T1 | of Ailing | 1 | (4-6)% increased chance to inflict Ailments | 100 |
 
-#### AilmentThresholdfromEnergyShield:Add #% of maximum Energy Shield to your Ailment Threshold(交易网站 explicit.stat_3248607513;繁中 无)
+#### AilmentThresholdfromEnergyShield:Add #% of maximum Energy Shield to your Ailment Threshold(交易网站 explicit.stat_3248607513;繁中 增加等同於你#%最大能量護盾的異常狀態門檻)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -4147,7 +4147,7 @@
 |---|---|---|---|---|
 | T1 | of Snowbreathing | 1 | (2-4)% increased Freeze Threshold | 100 |
 
-#### HazardRearmChance:Hazards have #% Surpassing Chance to Rearm(交易网站 explicit.stat_3459470913;繁中 无)
+#### HazardRearmChance:Hazards have #% Surpassing Chance to Rearm(交易网站 explicit.stat_3459470913;繁中 危險有#%滿溢機率再次武裝)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -4249,13 +4249,13 @@
 |---|---|---|---|---|
 | T1 | of Glaciers | 1 | (6-9)% increased Freeze Buildup with Quarterstaves | 100 |
 
-#### ShadeDuration:#% increased Shade duration(交易网站 explicit.stat_2401517567;繁中 无)
+#### ShadeDuration:#% increased Shade duration(交易网站 explicit.stat_2401517567;繁中 增加#%幽影持續時間)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Night | 1 | (2-3)% increased Shade duration | 未知 |
 
-#### ShadeLife:Shades have #% increased maximum Life(交易网站 explicit.stat_3725547027;繁中 无)
+#### ShadeLife:Shades have #% increased maximum Life(交易网站 explicit.stat_3725547027;繁中 增加#%幽影最大生命)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -4279,13 +4279,13 @@
 |---|---|---|---|---|
 | T1 | of Lengthening | 1 | (3-5)% increased Skill Effect Duration | 100 |
 
-#### StunThresholdfromEnergyShield:Add #% of maximum Energy Shield to your Stun Threshold(交易网站 explicit.stat_3102607795;繁中 无)
+#### StunThresholdfromEnergyShield:Add #% of maximum Energy Shield to your Stun Threshold(交易网站 explicit.stat_3102607795;繁中 增加等同於你#%最大能量護盾的暈眩門檻)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Barriers | 1 | Add (1-2)% of maximum Energy Shield to your Stun Threshold | 100 |
 
-#### TrapCooldownRecovery:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 无)
+#### TrapCooldownRecovery:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 增加#%投擲陷阱的 冷卻時間恢復率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

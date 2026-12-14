@@ -1,6 +1,6 @@
 # CrestShield(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -8,11 +8,11 @@
 |---|---|---|---|---|---|---|
 | Blacksteel Crest Shield | 烏鋼紋章盾 | 80 | dexterity 0 intelligence 63 level 80 strength 63 | armour 145-145 block 25 energy_shield 40-40 movement_speed -150 | — | CrestShield#1 |
 | Blazon Crest Shield | 家徽紋章盾 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | armour 10-10 block 25 energy_shield 6-6 movement_speed -150 | — | CrestShield#1 |
-| Deified Crest Shield | — | 61 | dexterity 0 intelligence 48 level 61 strength 48 | armour 105-105 block 25 energy_shield 29-29 movement_speed -150 | — | CrestShield#1 |
+| Deified Crest Shield | 神化紋章盾 | 61 | dexterity 0 intelligence 48 level 61 strength 48 | armour 105-105 block 25 energy_shield 29-29 movement_speed -150 | — | CrestShield#1 |
 | Dekharan Crest Shield | 部下紋章盾 | 54 | dexterity 0 intelligence 42 level 54 strength 42 | armour 94-94 block 25 energy_shield 27-27 movement_speed -150 | — | CrestShield#1 |
 | Descry Crest Shield | 遠見紋章盾 | 51 | dexterity 0 intelligence 40 level 51 strength 40 | armour 89-89 block 25 energy_shield 26-26 movement_speed -150 | — | CrestShield#1 |
 | Emblem Crest Shield | 徽印紋章盾 | 16 | dexterity 0 intelligence 15 level 16 strength 15 | armour 34-34 block 25 energy_shield 12-12 movement_speed -150 | — | CrestShield#1 |
-| Empyreal Crest Shield | — | 57 | dexterity 0 intelligence 45 level 57 strength 45 | armour 99-99 block 25 energy_shield 28-28 movement_speed -150 | — | CrestShield#1 |
+| Empyreal Crest Shield | 蒼天紋章盾 | 57 | dexterity 0 intelligence 45 level 57 strength 45 | armour 99-99 block 25 energy_shield 28-28 movement_speed -150 | — | CrestShield#1 |
 | Engraved Crest Shield | 紋刻紋章盾 | 48 | dexterity 0 intelligence 38 level 48 strength 38 | armour 85-85 block 25 energy_shield 24-24 movement_speed -150 | — | CrestShield#1 |
 | Glowering Crest Shield | 怒視紋章盾 | 62 | dexterity 0 intelligence 48 level 62 strength 48 | armour 107-107 block 25 energy_shield 30-30 movement_speed -150 | — | CrestShield#1 |
 | Intricate Crest Shield | 錯綜紋章盾 | 65 | dexterity 0 intelligence 50 level 65 strength 50 | armour 112-112 block 25 energy_shield 31-31 movement_speed -150 | — | CrestShield#1 |
@@ -45,7 +45,7 @@
 | Seer Crest Shield | 先知紋章盾 | 50 | dexterity 0 intelligence 39 level 50 strength 39 | armour 88-88 block 25 energy_shield 25-25 movement_speed -150 | — | CrestShield#1 |
 | Sekheman Crest Shield | 絲克瑪紋章盾 | 70 | dexterity 0 intelligence 54 level 70 strength 54 | armour 123-123 block 25 energy_shield 34-34 movement_speed -150 | — | CrestShield#1 |
 | Sigil Crest Shield | 符印紋章盾 | 7 | dexterity 0 intelligence 8 level 7 strength 8 | armour 20-20 block 25 energy_shield 9-9 movement_speed -150 | — | CrestShield#1 |
-| Stoic Crest Shield | — | 54 | dexterity 0 intelligence 42 level 54 strength 42 | armour 94-94 block 25 energy_shield 27-27 movement_speed -150 | — | CrestShield#1 |
+| Stoic Crest Shield | 堅忍紋章盾 | 54 | dexterity 0 intelligence 42 level 54 strength 42 | armour 94-94 block 25 energy_shield 27-27 movement_speed -150 | — | CrestShield#1 |
 | Vaal Crest Shield | 瓦爾紋章盾 | 75 | dexterity 0 intelligence 59 level 75 strength 59 | armour 134-134 block 25 energy_shield 37-37 movement_speed -150 | — | CrestShield#1 |
 | Wayward Crest Shield | 剛愎紋章盾 | 45 | dexterity 0 intelligence 36 level 45 strength 36 | armour 80-80 block 25 energy_shield 23-23 movement_speed -150 | — | CrestShield#1 |
 

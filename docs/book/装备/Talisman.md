@@ -1,6 +1,6 @@
 # Talisman(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -10,7 +10,7 @@
 | Ashbark Talisman | 燼木魔符 | 72 | dexterity 0 intelligence 67 level 72 strength 94 | attack_time 833 critical_strike_chance 800 physical_damage_max 153 physical_damage_min 74 range 12 | (50-80)% increased Flammability Magnitude | Talisman#1 |
 | Changeling Talisman | 變形魔符 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | attack_time 800 critical_strike_chance 800 physical_damage_max 13 physical_damage_min 8 range 12 | — | Talisman#1 |
 | Cinderbark Talisman | 灰樹皮魔符 | 10 | dexterity 0 intelligence 11 level 10 strength 15 | attack_time 833 critical_strike_chance 800 physical_damage_max 37 physical_damage_min 18 range 12 | (50-80)% increased Flammability Magnitude | Talisman#1 |
-| Condemned Talisman | — | 61 | dexterity 0 intelligence 49 level 61 strength 69 | attack_time 870 critical_strike_chance 900 physical_damage_max 106 physical_damage_min 63 range 12 | (10-20)% increased Effect of your Mark Skills | Talisman#1 |
+| Condemned Talisman | 譴責魔符 | 61 | dexterity 0 intelligence 49 level 61 strength 69 | attack_time 870 critical_strike_chance 900 physical_damage_max 106 physical_damage_min 63 range 12 | (10-20)% increased Effect of your Mark Skills | Talisman#1 |
 | Cruel Talisman | 殘酷魔符 | 63 | dexterity 0 intelligence 51 level 63 strength 72 | attack_time 870 critical_strike_chance 800 physical_damage_max 117 physical_damage_min 70 range 12 | — | Talisman#1 |
 | Familial Talisman | 家族魔符 | 16 | dexterity 0 intelligence 16 level 16 strength 21 | attack_time 833 critical_strike_chance 800 physical_damage_max 37 physical_damage_min 22 range 12 | Minions deal (30-50)% increased Damage | Talisman#1 |
 | Fang Talisman | 銳爪魔符 | 77 | dexterity 0 intelligence 68 level 77 strength 89 | attack_time 833 critical_strike_chance 800 physical_damage_max 124 physical_damage_min 74 range 12 | Minions deal (30-50)% increased Damage | Talisman#1 |
@@ -24,7 +24,7 @@
 | Nettle Talisman | 蕁麻魔符 | 5 | dexterity 0 intelligence 8 level 5 strength 9 | attack_time 800 critical_strike_chance 1100 physical_damage_max 20 physical_damage_min 12 range 12 | — | Talisman#1 |
 | Primal Talisman | 原始魔符 | 28 | dexterity 0 intelligence 25 level 28 strength 34 | attack_time 800 critical_strike_chance 900 physical_damage_max 49 physical_damage_min 33 range 12 | +(14-18)% to Block chance | Talisman#1 |
 | Rabid Talisman | 狂暴魔符 | 34 | dexterity 0 intelligence 29 level 34 strength 40 | attack_time 833 critical_strike_chance 800 physical_damage_max 59 physical_damage_min 32 range 12 | +(7-10) to Maximum Rage | Talisman#1 |
-| Roaring Talisman | — | 54 | dexterity 0 intelligence 44 level 54 strength 62 | attack_time 833 critical_strike_chance 800 physical_damage_max 92 physical_damage_min 55 range 12 | Warcries grant (1-2) Rage per 5 Power of Enemies in range | Talisman#1 |
+| Roaring Talisman | 咆哮魔符 | 54 | dexterity 0 intelligence 44 level 54 strength 62 | attack_time 833 critical_strike_chance 800 physical_damage_max 92 physical_damage_min 55 range 12 | Warcries grant (1-2) Rage per 5 Power of Enemies in range | Talisman#1 |
 | Runeforged Changeling Talisman | 符鍛變形魔符 | 38 | dexterity 0 intelligence 32 level 38 strength 45 | attack_time 800 critical_strike_chance 800 physical_damage_max 138 physical_damage_min 83 range 12 | — | Talisman#1 |
 | Runeforged Familial Talisman | 符鍛家族魔符 | 38 | dexterity 0 intelligence 32 level 38 strength 45 | attack_time 833 critical_strike_chance 800 physical_damage_max 88 physical_damage_min 53 range 12 | Minions deal (30-50)% increased Damage | Talisman#1 |
 | Runeforged Nettle Talisman | 符鍛蕁麻魔符 | 38 | dexterity 0 intelligence 32 level 38 strength 45 | attack_time 800 critical_strike_chance 1100 physical_damage_max 78 physical_damage_min 47 range 12 | — | Talisman#1 |
@@ -36,7 +36,7 @@
 | Vicious Talisman | 惡毒魔符 | 40 | dexterity 0 intelligence 34 level 40 strength 47 | attack_time 800 critical_strike_chance 800 physical_damage_max 72 physical_damage_min 43 range 12 | — | Talisman#1 |
 | Voltfang Talisman | 伏特之牙魔符 | 45 | dexterity 0 intelligence 37 level 45 strength 52 | attack_time 833 critical_strike_chance 800 physical_damage_max 142 physical_damage_min 25 range 12 | (20-30)% increased Magnitude of Shock you inflict | Talisman#1 |
 | Wildwood Talisman | 荒林魔符 | 70 | dexterity 0 intelligence 72 level 70 strength 98 | attack_time 800 critical_strike_chance 800 physical_damage_max 114 physical_damage_min 68 range 12 | — | Talisman#1 |
-| Wingbeat Talisman | — | 58 | dexterity 0 intelligence 47 level 58 strength 66 | attack_time 800 critical_strike_chance 700 physical_damage_max 93 physical_damage_min 50 range 12 | — | Talisman#1 |
+| Wingbeat Talisman | 振翼魔符 | 58 | dexterity 0 intelligence 47 level 58 strength 66 | attack_time 800 critical_strike_chance 700 physical_damage_max 93 physical_damage_min 50 range 12 | — | Talisman#1 |
 
 ## 词缀池 Talisman#1
 
@@ -168,7 +168,7 @@
 |---|---|---|---|---|
 | T1 | of Power | 50 | (30-50)% chance when you gain a Power Charge to gain an additional Power Charge | 未知 |
 
-#### DruidShapeshiftEffect:#% increased bonuses gained from Shapeshifting forms(交易网站 explicit.stat_1745542449;繁中 无)
+#### DruidShapeshiftEffect:#% increased bonuses gained from Shapeshifting forms(交易网站 explicit.stat_1745542449;繁中 增加#%在型態之間變形所獲得的加成)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -184,7 +184,7 @@
 | T3 | of Conflict | 36 | +3 to Level of all Melee Skills | 未知 |
 | T4 | of Dueling | 18 | +2 to Level of all Melee Skills | 未知 |
 
-#### GloryOnKill:Generate # Glory when you kill an enemy(交易网站 explicit.stat_1702986429;繁中 无)
+#### GloryOnKill:Generate # Glory when you kill an enemy(交易网站 explicit.stat_1702986429;繁中 當你擊殺一名敵人時生成#榮耀)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

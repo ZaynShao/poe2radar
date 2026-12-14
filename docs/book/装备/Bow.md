@@ -1,6 +1,6 @@
 # Bow(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -9,15 +9,15 @@
 | Adherent Bow | 信徒之弓 | 59 | dexterity 104 intelligence 0 level 59 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 59 physical_damage_min 35 range 120 | — | Bow#1 |
 | Artillery Bow | 砲火弓 | 45 | dexterity 80 intelligence 0 level 45 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 57 physical_damage_min 31 range 120 | Bow Rain Skills fire 50% increased number of Projectiles | Bow#1 |
 | Cavalry Bow | 騎兵之弓 | 72 | dexterity 149 intelligence 0 level 72 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 82 physical_damage_min 49 range 120 | — | Bow#1 |
-| Chieftain Bow | — | 76 | dexterity 163 intelligence 0 level 76 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 79 physical_damage_min 38 range 120 | Targets can be affected by +1 of your Poisons at the same time | Bow#1 |
+| Chieftain Bow | 酋長長弓 | 76 | dexterity 163 intelligence 0 level 76 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 79 physical_damage_min 38 range 120 | Targets can be affected by +1 of your Poisons at the same time | Bow#1 |
 | Composite Bow | 合成弓 | 22 | dexterity 41 intelligence 0 level 22 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 31 physical_damage_min 19 range 120 | — | Bow#1 |
 | Crude Bow | 粗製弓 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 9 physical_damage_min 6 range 120 | — | Bow#1 |
 | Cultist Bow | 教徒之弓 | 33 | dexterity 60 intelligence 0 level 33 strength 0 | attack_time 833 critical_strike_chance 650 physical_damage_max 37 physical_damage_min 22 range 120 | — | Bow#1 |
-| Double Limb Bow | — | 54 | dexterity 96 intelligence 0 level 54 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 55 physical_damage_min 37 range 120 | Repeatable Attacks have (20-25)% chance to Repeat an additional time | Bow#1 |
+| Double Limb Bow | 巨弓 | 54 | dexterity 96 intelligence 0 level 54 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 55 physical_damage_min 37 range 120 | Repeatable Attacks have (20-25)% chance to Repeat an additional time | Bow#1 |
 | Dualstring Bow | 雙弦弓 | 28 | dexterity 52 intelligence 0 level 28 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 35 physical_damage_min 19 range 120 | Bow Attacks have +50% Surpassing chance to fire an additional Projectile | Bow#1 |
 | Fanatic Bow | 盲信之弓 | 79 | dexterity 163 intelligence 0 level 79 strength 0 | attack_time 833 critical_strike_chance 650 physical_damage_max 75 physical_damage_min 45 range 120 | — | Bow#1 |
 | Gemini Bow | 雙子之弓 | 78 | dexterity 163 intelligence 0 level 78 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 72 physical_damage_min 39 range 120 | Bow Attacks have +50% Surpassing chance to fire an additional Projectile | Bow#1 |
-| Greatbow | — | 58 | dexterity 66 intelligence 0 level 58 strength 66 | attack_time 909 critical_strike_chance 650 physical_damage_max 68 physical_damage_min 33 range 120 | 50% reduced Projectile Range<br>+20% to Maximum Quality | Bow#1 |
+| Greatbow | 雙肢弓 | 58 | dexterity 66 intelligence 0 level 58 strength 66 | attack_time 909 critical_strike_chance 650 physical_damage_max 68 physical_damage_min 33 range 120 | 50% reduced Projectile Range<br>+20% to Maximum Quality | Bow#1 |
 | Guardian Bow | 防衛者之弓 | 77 | dexterity 163 intelligence 0 level 77 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 88 physical_damage_min 53 range 120 | Projectile Attacks have (25-35)% chance to Chain | Bow#1 |
 | Heartwood Shortbow | 赤木之弓 | 67 | dexterity 134 intelligence 0 level 67 strength 0 | attack_time 800 critical_strike_chance 500 physical_damage_max 76 physical_damage_min 41 range 120 | — | Bow#1 |
 | Heavy Bow | 重弓 | 61 | dexterity 108 intelligence 0 level 61 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 75 physical_damage_min 45 range 120 | Mark Skills have +1 to Limit | Bow#1 |
@@ -38,7 +38,7 @@
 | Snakewood Shortbow | 蛇木短弓 | 45 | dexterity 80 intelligence 0 level 45 strength 0 | attack_time 800 critical_strike_chance 500 physical_damage_max 54 physical_damage_min 29 range 120 | — | Bow#1 |
 | Tribal Bow | 部落弓 | 50 | dexterity 89 intelligence 0 level 50 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 55 physical_damage_min 37 range 120 | Targets can be affected by +1 of your Poisons at the same time | Bow#1 |
 | Twin Bow | 雙生之弓 | 54 | dexterity 96 intelligence 0 level 54 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 60 physical_damage_min 32 range 120 | Bow Attacks have +50% Surpassing chance to fire an additional Projectile | Bow#1 |
-| Warbow | — | 75 | dexterity 153 intelligence 0 level 75 strength 41 | attack_time 909 critical_strike_chance 500 physical_damage_max 77 physical_damage_min 46 range 120 | 50% reduced Projectile Range<br>+20% to Maximum Quality | Bow#1 |
+| Warbow | 戰弓 | 75 | dexterity 153 intelligence 0 level 75 strength 41 | attack_time 909 critical_strike_chance 500 physical_damage_max 77 physical_damage_min 46 range 120 | 50% reduced Projectile Range<br>+20% to Maximum Quality | Bow#1 |
 | Warden Bow | 守護者之弓 | 11 | dexterity 23 intelligence 0 level 11 strength 0 | attack_time 870 critical_strike_chance 500 physical_damage_max 20 physical_damage_min 12 range 120 | Projectile Attacks have (25-35)% chance to Chain | Bow#1 |
 | Warmonger Bow | 狂戰者之弓 | 77 | dexterity 163 intelligence 0 level 77 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 84 physical_damage_min 56 range 120 | — | Bow#1 |
 | Zealot Bow | 狂熱者之弓 | 39 | dexterity 70 intelligence 0 level 39 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 47 physical_damage_min 31 range 120 | — | Bow#1 |

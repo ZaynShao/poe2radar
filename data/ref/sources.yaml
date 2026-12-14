@@ -83,12 +83,7 @@ sources:
     current: {json: data/ref/book/sources.json, key: ee2}
     upstream: {kind: github_tag, repo: Kvan7/Exiled-Exchange-2, match: '^(v\d.*)$'}
     compare: version
-    refresh: 按 docs/book/维护.md 刷新说明书(ee2 版本号随之更新)。
-    waiting:
-      while_current: v0.16.5
-      reason: >-
-        EE2 v0.16.5 是 1.0 开服当天(12-11)的版本,缺 1.0 新底子、大部分新宝石和幽影词缀;book_build.py 的繁中覆盖门槛临时放宽,
-        EE2 出新版后刷新说明书并把门槛改回。
+    refresh: 仅更新繁中时用 scripts/book_interim/refresh_ee2_locale.py;其他数据更新见 docs/book/维护.md。
 
   - id: zh-hant
     name: 繁中识别对照表(查价、商店/仓库正则)

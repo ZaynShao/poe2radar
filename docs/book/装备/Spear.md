@@ -1,6 +1,6 @@
 # Spear(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -40,7 +40,7 @@
 | Steelhead Spear | 鋼尖長矛 | 45 | dexterity 63 intelligence 0 level 45 strength 26 | attack_time 625 critical_strike_chance 500 physical_damage_max 44 physical_damage_min 33 range 15 | — | Spear#1 |
 | Striking Spear | 突擊長矛 | 58 | dexterity 80 intelligence 0 level 58 strength 32 | attack_time 645 critical_strike_chance 500 physical_damage_max 106 physical_damage_min 27 range 15 | +20 to Spirit | Spear#1 |
 | Swift Spear | 迅疾長矛 | 51 | dexterity 71 intelligence 0 level 51 strength 29 | attack_time 645 critical_strike_chance 500 physical_damage_max 55 physical_damage_min 33 range 15 | (25-35)% increased Projectile Speed with this Weapon | Spear#1 |
-| Temple Spear | — | 76 | dexterity 124 intelligence 50 level 76 strength 44 | attack_time 645 critical_strike_chance 500 physical_damage_max 135 physical_damage_min 34 range 15 | +20 to Spirit | Spear#1 |
+| Temple Spear | 神廟長矛 | 76 | dexterity 124 intelligence 50 level 76 strength 44 | attack_time 645 critical_strike_chance 500 physical_damage_max 135 physical_damage_min 34 range 15 | +20 to Spirit | Spear#1 |
 | War Spear | 戰爭長矛 | 21 | dexterity 31 intelligence 0 level 21 strength 14 | attack_time 645 critical_strike_chance 500 physical_damage_max 27 physical_damage_min 16 range 15 | (25-35)% increased Projectile Speed with this Weapon | Spear#1 |
 | Winged Spear | 羽翅長矛 | 16 | dexterity 25 intelligence 0 level 16 strength 12 | attack_time 625 critical_strike_chance 500 physical_damage_max 23 physical_damage_min 12 range 15 | — | Spear#1 |
 

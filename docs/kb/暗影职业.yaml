@@ -2015,3 +2015,45 @@ entries:
   - Shadow Assault
   applies_to:
   - qa
+- id: KN-0136
+  claim: Vashthalas 的梦魇开荒方案把普通幽影作为转化资源，作者计划用普洛斯彼罗硬币追幽影上限。Day 2 的公开存档选了 Prospero’s Blade 和 Dissimulation；开硬币槽不等于自带上限。正式版夜行者没有增加幽影上限，鞋附带的暗影步可以创造幽影，是造影频率而非同时存在数量。
+  why: Day 2 存档是 50 级，低于梦魇的 52 级门槛，且作者称 PoB 对主动技能或辅助支持不齐；只能确认投资方向，不能确认完整键序或实战续航。普通幽影数量、活到转化的比例、可攻击窗口以及恶魔鞭笞的命中频率才决定实际收益。资料里的黑暗增伤与约
+    5 秒强化是隐藏字段，不能据此确认该作者触发方式、乘区或覆盖全部 15 秒。存档的 Embrace the Night 是把精魂换成 Nightguard 防御，并非积攒进攻 Darkness；不当成所有梦魇 BD
+    必点，也不能默认并用需要精魂的幽冥血契。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://pobarchives.com/build/RCUhB939
+    date: '2026-12-14'
+  - type: url
+    ref: https://pobarchives.com/build/jUNNAE9W
+    date: '2026-12-14'
+  - type: url
+    ref: https://www.poebuilds.cc/poe2/build/YLBfIlqAxjc
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Nightmare
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Nightwalker
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Shadowstep
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Limit
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Embrace_the_Night
+    date: '2026-12-14'
+  game_version: 1.0.0
+  checked: '2026-12-14'
+  status: 有效
+  refs:
+  - Nightmare
+  - Nightwalker
+  - Shadowstep
+  - Prospero's Coin
+  - Embrace the Night
+  applies_to:
+  - qa

@@ -1,6 +1,6 @@
 # Helmet(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|---|
 | Ancestral Tiara | 先祖頭冠 | 80 | dexterity 0 intelligence 115 level 80 strength 0 | energy_shield 109-109 | — | Helmet#1 |
 | Ancient Visor | 遠古護面盔 | 65 | dexterity 59 intelligence 0 level 65 strength 59 | armour 179-179 evasion 163-163 | — | Helmet#2 |
-| Archon Crown | — | 61 | dexterity 0 intelligence 48 level 61 strength 48 | armour 169-169 energy_shield 47-47 | — | Helmet#3 |
+| Archon Crown | 統治者之冠 | 61 | dexterity 0 intelligence 48 level 61 strength 48 | armour 169-169 energy_shield 47-47 | — | Helmet#3 |
 | Avian Mask | 飛羽之面 | 59 | dexterity 46 intelligence 46 level 59 strength 0 | energy_shield 46-46 evasion 149-149 | — | Helmet#4 |
 | Avian Tiara | 飛羽頭冠 | 48 | dexterity 0 intelligence 69 level 48 strength 0 | energy_shield 71-71 | — | Helmet#1 |
 | Bandit Mask | 盜賊之面 | 48 | dexterity 38 intelligence 38 level 48 strength 0 | energy_shield 39-39 evasion 122-122 | — | Helmet#4 |
@@ -47,15 +47,15 @@
 | Fierce Greathelm | 兇猛巨盔 | 51 | dexterity 0 intelligence 0 level 51 strength 73 | armour 260-260 | — | Helmet#5 |
 | Forest Crown | 森林之冠 | 48 | dexterity 0 intelligence 38 level 48 strength 38 | armour 136-136 energy_shield 39-39 | — | Helmet#3 |
 | Freebooter Cap | 劫掠者便帽 | 80 | dexterity 115 intelligence 0 level 80 strength 0 | evasion 340-340 | — | Helmet#6 |
-| Gallant Helm | — | 61 | dexterity 48 intelligence 0 level 61 strength 48 | armour 169-169 evasion 153-153 | — | Helmet#2 |
+| Gallant Helm | 無畏之盔 | 61 | dexterity 48 intelligence 0 level 61 strength 48 | armour 169-169 evasion 153-153 | — | Helmet#2 |
 | Gladiatorial Helm | 衛士之盔 | 80 | dexterity 63 intelligence 0 level 80 strength 63 | armour 206-206 evasion 187-187 | — | Helmet#2 |
 | Gold Circlet | 黃金頭環 | 40 | dexterity 0 intelligence 58 level 40 strength 0 | energy_shield 62-62 | — | Helmet#1 |
 | Golden Visage | 黃金面紗 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | — | — | Helmet#7 |
-| Goliath Greathelm | — | 58 | dexterity 0 intelligence 0 level 58 strength 82 | armour 293-293 | — | Helmet#5 |
+| Goliath Greathelm | 巨靈巨盔 | 58 | dexterity 0 intelligence 0 level 58 strength 82 | armour 293-293 | — | Helmet#5 |
 | Grand Visage | 宏偉面紗 | 65 | dexterity 36 intelligence 36 level 65 strength 36 | armour 119-119 energy_shield 33-33 evasion 109-109 | — | Helmet#8 |
 | Grinning Mask | 獰笑之面 | 80 | dexterity 63 intelligence 63 level 80 strength 0 | energy_shield 57-57 evasion 187-187 | — | Helmet#4 |
 | Guarded Helm | 警惕之盔 | 11 | dexterity 11 intelligence 0 level 11 strength 11 | armour 42-42 evasion 34-34 | — | Helmet#2 |
-| Guardian Greathelm | — | 61 | dexterity 0 intelligence 0 level 61 strength 86 | armour 306-306 | — | Helmet#5 |
+| Guardian Greathelm | 守護者巨盔 | 61 | dexterity 0 intelligence 0 level 61 strength 86 | armour 306-306 | — | Helmet#5 |
 | Hallowed Crown | 聖潔之冠 | 54 | dexterity 0 intelligence 42 level 54 strength 42 | armour 151-151 energy_shield 43-43 | — | Helmet#3 |
 | Heavy Crown | 沉重之冠 | 33 | dexterity 0 intelligence 27 level 33 strength 27 | armour 97-97 energy_shield 30-30 | — | Helmet#3 |
 | Hewn Mask | 粗製之面 | 5 | dexterity 7 intelligence 7 level 5 strength 0 | energy_shield 13-13 evasion 20-20 | — | Helmet#4 |
@@ -70,7 +70,7 @@
 | Jungle Tiara | 叢林頭冠 | 59 | dexterity 0 intelligence 83 level 59 strength 0 | energy_shield 84-84 | — | Helmet#1 |
 | Kamasan Tiara | 卡瑪薩頭冠 | 75 | dexterity 0 intelligence 107 level 75 strength 0 | energy_shield 103-103 | — | Helmet#1 |
 | Lace Hood | 綁帶兜帽 | 16 | dexterity 25 intelligence 0 level 16 strength 0 | evasion 84-84 | — | Helmet#6 |
-| Lavish Crown | — | 54 | dexterity 0 intelligence 42 level 54 strength 42 | armour 151-151 energy_shield 43-43 | — | Helmet#3 |
+| Lavish Crown | 奢華之冠 | 54 | dexterity 0 intelligence 42 level 54 strength 42 | armour 151-151 energy_shield 43-43 | — | Helmet#3 |
 | Leatherbound Hood | 皮革兜帽 | 50 | dexterity 71 intelligence 0 level 50 strength 0 | evasion 231-231 | — | Helmet#6 |
 | Magus Tiara | 瑪格思頭冠 | 61 | dexterity 0 intelligence 86 level 61 strength 0 | energy_shield 86-86 | — | Helmet#1 |
 | Mailed Crown | 鎖甲之冠 | 45 | dexterity 0 intelligence 36 level 45 strength 36 | armour 128-128 energy_shield 37-37 | — | Helmet#3 |
@@ -78,7 +78,7 @@
 | Masked Greathelm | 假面巨盔 | 70 | dexterity 0 intelligence 0 level 70 strength 99 | armour 341-341 | — | Helmet#5 |
 | Mercenary Greathelm | 傭兵巨盔 | 48 | dexterity 0 intelligence 0 level 48 strength 69 | armour 246-246 | — | Helmet#5 |
 | Narrow Hood | 狹窄兜帽 | 51 | dexterity 73 intelligence 0 level 51 strength 0 | evasion 235-235 | — | Helmet#6 |
-| Noble Circlet | — | 54 | dexterity 0 intelligence 77 level 54 strength 0 | energy_shield 78-78 | — | Helmet#1 |
+| Noble Circlet | 貴族頭環 | 54 | dexterity 0 intelligence 77 level 54 strength 0 | energy_shield 78-78 | — | Helmet#1 |
 | Noble Greathelm | 高貴巨盔 | 59 | dexterity 0 intelligence 0 level 59 strength 83 | armour 297-297 | — | Helmet#5 |
 | Oak Mask | 橡木之面 | 45 | dexterity 36 intelligence 36 level 45 strength 0 | energy_shield 37-37 evasion 115-115 | — | Helmet#4 |
 | Paragon Greathelm | 楷模巨盔 | 75 | dexterity 0 intelligence 0 level 75 strength 107 | armour 357-357 | — | Helmet#5 |
@@ -86,7 +86,7 @@
 | Plumed Cap | 羽毛便帽 | 61 | dexterity 86 intelligence 0 level 61 strength 0 | evasion 279-279 | — | Helmet#6 |
 | Rotted Hood | 破爛兜帽 | 45 | dexterity 64 intelligence 0 level 45 strength 0 | evasion 210-210 | — | Helmet#6 |
 | Runeforged Ancestral Tiara | 符鍛先祖頭冠 | 80 | dexterity 0 intelligence 115 level 80 strength 0 | energy_shield 47-47 | — | Helmet#1 |
-| Runeforged Archon Crown | — | 61 | dexterity 0 intelligence 48 level 61 strength 48 | armour 152-152 energy_shield 42-42 | — | Helmet#3 |
+| Runeforged Archon Crown | 符鍛統治者之冠 | 61 | dexterity 0 intelligence 48 level 61 strength 48 | armour 152-152 energy_shield 42-42 | — | Helmet#3 |
 | Runeforged Avian Mask | 符鍛飛羽之面 | 59 | dexterity 46 intelligence 46 level 59 strength 0 | energy_shield 39-39 evasion 125-125 | — | Helmet#4 |
 | Runeforged Beaded Circlet | 符鍛串珠頭環 | 16 | dexterity 0 intelligence 25 level 16 strength 0 | energy_shield 35-35 | — | Helmet#1 |
 | Runeforged Brigand Mask | 符鍛強盜之面 | 65 | dexterity 50 intelligence 50 level 65 strength 0 | energy_shield 49-49 evasion 160-160 | — | Helmet#4 |
@@ -97,13 +97,13 @@
 | Runeforged Closed Helm | 符鍛緊閉之盔 | 45 | dexterity 36 intelligence 0 level 45 strength 36 | armour 128-128 evasion 115-115 | — | Helmet#2 |
 | Runeforged Commander Greathelm | 符鍛指揮官巨盔 | 45 | dexterity 0 intelligence 0 level 45 strength 64 | armour 233-233 | — | Helmet#5 |
 | Runeforged Corsair Cap | 符鍛海盜便帽 | 45 | dexterity 64 intelligence 0 level 45 strength 0 | evasion 210-210 | — | Helmet#6 |
-| Runeforged Covert Hood | — | 57 | dexterity 81 intelligence 0 level 57 strength 0 | evasion 235-235 | — | Helmet#6 |
+| Runeforged Covert Hood | 符鍛隱蔽兜帽 | 57 | dexterity 81 intelligence 0 level 57 strength 0 | evasion 235-235 | — | Helmet#6 |
 | Runeforged Cowled Helm | 符鍛斗篷之盔 | 26 | dexterity 22 intelligence 0 level 26 strength 22 | armour 80-80 evasion 70-70 | — | Helmet#2 |
 | Runeforged Cryptic Crown | 符鍛隱祕之冠 | 80 | dexterity 0 intelligence 63 level 80 strength 63 | armour 86-86 energy_shield 24-24 | — | Helmet#3 |
 | Runeforged Cryptic Helm | 符鍛隱秘之盔 | 70 | dexterity 54 intelligence 0 level 70 strength 54 | armour 154-154 evasion 140-140 | — | Helmet#2 |
 | Runeforged Cultist Crown | 符鍛教徒之冠 | 16 | dexterity 0 intelligence 15 level 16 strength 15 | armour 54-54 energy_shield 19-19 | — | Helmet#3 |
-| Runeforged Death Mask | — | 61 | dexterity 48 intelligence 48 level 61 strength 0 | energy_shield 42-42 evasion 138-138 | — | Helmet#4 |
-| Runeforged Decorated Helm | — | 54 | dexterity 42 intelligence 0 level 54 strength 42 | armour 151-151 evasion 137-137 | — | Helmet#2 |
+| Runeforged Death Mask | 符鍛死亡之面 | 61 | dexterity 48 intelligence 48 level 61 strength 0 | energy_shield 42-42 evasion 138-138 | — | Helmet#4 |
+| Runeforged Decorated Helm | 符鍛裝飾之盔 | 54 | dexterity 42 intelligence 0 level 54 strength 42 | armour 151-151 evasion 137-137 | — | Helmet#2 |
 | Runeforged Deerstalker Hood | 符鍛獵鹿者之兜 | 59 | dexterity 83 intelligence 0 level 59 strength 0 | evasion 227-227 | — | Helmet#6 |
 | Runeforged Desert Cap | 符鍛沙漠便帽 | 70 | dexterity 99 intelligence 0 level 70 strength 0 | evasion 243-243 | — | Helmet#6 |
 | Runeforged Divine Crown | 符鍛神聖之冠 | 75 | dexterity 0 intelligence 59 level 75 strength 59 | armour 186-186 energy_shield 52-52 | — | Helmet#3 |
@@ -116,13 +116,13 @@
 | Runeforged Felt Cap | 符鍛毛氈便帽 | 10 | dexterity 17 intelligence 0 level 10 strength 0 | evasion 58-58 | — | Helmet#6 |
 | Runeforged Fierce Greathelm | 符鍛兇猛巨盔 | 51 | dexterity 0 intelligence 0 level 51 strength 73 | armour 260-260 | — | Helmet#5 |
 | Runeforged Freebooter Cap | 符鍛符鍛劫掠者便帽 | 80 | dexterity 115 intelligence 0 level 80 strength 0 | evasion 154-154 | — | Helmet#6 |
-| Runeforged Gallant Helm | — | 61 | dexterity 48 intelligence 0 level 61 strength 48 | armour 152-152 evasion 138-138 | — | Helmet#2 |
+| Runeforged Gallant Helm | 符鍛無畏之盔 | 61 | dexterity 48 intelligence 0 level 61 strength 48 | armour 152-152 evasion 138-138 | — | Helmet#2 |
 | Runeforged Gladiatorial Helm | 符鍛衛士之盔 | 59 | dexterity 46 intelligence 0 level 59 strength 46 | armour 150-150 evasion 137-137 | — | Helmet#2 |
 | Runeforged Gold Circlet | 符鍛黃金頭環 | 40 | dexterity 0 intelligence 58 level 40 strength 0 | energy_shield 62-62 | — | Helmet#1 |
-| Runeforged Goliath Greathelm | — | 58 | dexterity 0 intelligence 0 level 58 strength 82 | armour 263-263 | — | Helmet#5 |
+| Runeforged Goliath Greathelm | 符鍛巨靈巨盔 | 58 | dexterity 0 intelligence 0 level 58 strength 82 | armour 263-263 | — | Helmet#5 |
 | Runeforged Grinning Mask | 符鍛獰笑之面 | 80 | dexterity 63 intelligence 63 level 80 strength 0 | energy_shield 24-24 evasion 78-78 | — | Helmet#4 |
 | Runeforged Guarded Helm | 符鍛警惕之盔 | 11 | dexterity 11 intelligence 0 level 11 strength 11 | armour 42-42 evasion 34-34 | — | Helmet#2 |
-| Runeforged Guardian Greathelm | — | 61 | dexterity 0 intelligence 0 level 61 strength 86 | armour 245-245 | — | Helmet#5 |
+| Runeforged Guardian Greathelm | 符鍛守護者巨盔 | 61 | dexterity 0 intelligence 0 level 61 strength 86 | armour 245-245 | — | Helmet#5 |
 | Runeforged Hallowed Crown | 符鍛聖潔之冠 | 54 | dexterity 0 intelligence 42 level 54 strength 42 | armour 127-127 energy_shield 36-36 | — | Helmet#3 |
 | Runeforged Heavy Crown | 符鍛沉重之冠 | 33 | dexterity 0 intelligence 27 level 33 strength 27 | armour 97-97 energy_shield 30-30 | — | Helmet#3 |
 | Runeforged Hewn Mask | 符鍛粗製之面 | 5 | dexterity 7 intelligence 7 level 5 strength 0 | energy_shield 13-13 evasion 20-20 | — | Helmet#4 |
@@ -136,22 +136,22 @@
 | Runeforged Jungle Tiara | 符鍛叢林頭冠 | 59 | dexterity 0 intelligence 83 level 59 strength 0 | energy_shield 67-67 | — | Helmet#1 |
 | Runeforged Kamasan Tiara | 符鍛卡瑪薩頭冠 | 75 | dexterity 0 intelligence 107 level 75 strength 0 | energy_shield 97-97 | — | Helmet#1 |
 | Runeforged Lace Hood | 符鍛綁帶兜帽 | 16 | dexterity 25 intelligence 0 level 16 strength 0 | evasion 84-84 | — | Helmet#6 |
-| Runeforged Lavish Crown | — | 54 | dexterity 0 intelligence 42 level 54 strength 42 | armour 151-151 energy_shield 43-43 | — | Helmet#3 |
+| Runeforged Lavish Crown | 符鍛奢華之冠 | 54 | dexterity 0 intelligence 42 level 54 strength 42 | armour 151-151 energy_shield 43-43 | — | Helmet#3 |
 | Runeforged Leatherbound Hood | 符鍛皮革兜帽 | 50 | dexterity 71 intelligence 0 level 50 strength 0 | evasion 231-231 | — | Helmet#6 |
-| Runeforged Magus Tiara | — | 61 | dexterity 0 intelligence 86 level 61 strength 0 | energy_shield 69-69 | — | Helmet#1 |
+| Runeforged Magus Tiara | 符鍛瑪格思頭冠 | 61 | dexterity 0 intelligence 86 level 61 strength 0 | energy_shield 69-69 | — | Helmet#1 |
 | Runeforged Martyr Crown | 符鍛殉難之冠 | 28 | dexterity 0 intelligence 23 level 28 strength 23 | armour 85-85 energy_shield 27-27 | — | Helmet#3 |
 | Runeforged Masked Greathelm | 符鍛假面巨盔 | 70 | dexterity 0 intelligence 0 level 70 strength 99 | armour 279-279 | — | Helmet#5 |
-| Runeforged Noble Circlet | — | 54 | dexterity 0 intelligence 77 level 54 strength 0 | energy_shield 78-78 | — | Helmet#1 |
+| Runeforged Noble Circlet | 符鍛貴族頭環 | 54 | dexterity 0 intelligence 77 level 54 strength 0 | energy_shield 78-78 | — | Helmet#1 |
 | Runeforged Noble Greathelm | 符鍛高貴巨盔 | 59 | dexterity 0 intelligence 0 level 59 strength 83 | armour 238-238 | — | Helmet#5 |
 | Runeforged Paragon Greathelm | 符鍛楷模巨盔 | 75 | dexterity 0 intelligence 0 level 75 strength 107 | armour 351-351 | — | Helmet#5 |
 | Runeforged Pariah Mask | 符鍛輕蔑之面 | 54 | dexterity 42 intelligence 42 level 54 strength 0 | energy_shield 39-39 evasion 126-126 | — | Helmet#4 |
-| Runeforged Plumed Cap | — | 61 | dexterity 86 intelligence 0 level 61 strength 0 | evasion 223-223 | — | Helmet#6 |
+| Runeforged Plumed Cap | 符鍛羽毛便帽 | 61 | dexterity 86 intelligence 0 level 61 strength 0 | evasion 223-223 | — | Helmet#6 |
 | Runeforged Rusted Greathelm | 符鍛鏽蝕巨盔 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | armour 29-29 | — | Helmet#5 |
 | Runeforged Saintly Crown | 符鍛聖徒之冠 | 70 | dexterity 0 intelligence 54 level 70 strength 54 | armour 139-139 energy_shield 39-39 | — | Helmet#3 |
 | Runeforged Sandsworn Tiara | 符鍛沙誓頭冠 | 54 | dexterity 0 intelligence 77 level 54 strength 0 | energy_shield 75-75 | — | Helmet#1 |
-| Runeforged Sentinel Greathelm | — | 54 | dexterity 0 intelligence 0 level 54 strength 77 | armour 274-274 | — | Helmet#5 |
+| Runeforged Sentinel Greathelm | 符鍛守望巨盔 | 54 | dexterity 0 intelligence 0 level 54 strength 77 | armour 274-274 | — | Helmet#5 |
 | Runeforged Shabby Hood | 符鍛破舊兜帽 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | evasion 19-19 | — | Helmet#6 |
-| Runeforged Shaded Mask | — | 54 | dexterity 42 intelligence 42 level 54 strength 0 | energy_shield 43-43 evasion 137-137 | — | Helmet#4 |
+| Runeforged Shaded Mask | 符鍛陰影之面 | 54 | dexterity 42 intelligence 42 level 54 strength 0 | energy_shield 43-43 evasion 137-137 | — | Helmet#4 |
 | Runeforged Shielded Helm | 符鍛庇護之盔 | 33 | dexterity 27 intelligence 0 level 33 strength 27 | armour 97-97 evasion 87-87 | — | Helmet#2 |
 | Runeforged Skycrown Tiara | 符鍛天冠頭冠 | 65 | dexterity 0 intelligence 91 level 65 strength 0 | energy_shield 85-85 | — | Helmet#1 |
 | Runeforged Soaring Mask | 符鍛翱翔之面 | 75 | dexterity 59 intelligence 59 level 75 strength 0 | energy_shield 52-52 evasion 169-169 | — | Helmet#4 |
@@ -164,9 +164,9 @@
 | Runeforged Trapper Hood | 符鍛符鍛捕獵者之兜 | 75 | dexterity 107 intelligence 0 level 75 strength 0 | evasion 320-320 | — | Helmet#6 |
 | Runeforged Tribal Mask | 符鍛部落之面 | 33 | dexterity 27 intelligence 27 level 33 strength 0 | energy_shield 30-30 evasion 87-87 | — | Helmet#4 |
 | Runeforged Twig Circlet | 符鍛嫩枝頭環 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | energy_shield 19-19 | — | Helmet#1 |
-| Runeforged Twilight Tiara | — | 59 | dexterity 0 intelligence 83 level 59 strength 0 | energy_shield 75-75 | — | Helmet#1 |
+| Runeforged Twilight Tiara | 符鍛暮光頭冠 | 59 | dexterity 0 intelligence 83 level 59 strength 0 | energy_shield 75-75 | — | Helmet#1 |
 | Runeforged Veiled Mask | 符鍛隱匿之面 | 28 | dexterity 23 intelligence 23 level 28 strength 0 | energy_shield 27-27 evasion 75-75 | — | Helmet#4 |
-| Runeforged Velvet Cap | — | 54 | dexterity 77 intelligence 0 level 54 strength 0 | evasion 248-248 | — | Helmet#6 |
+| Runeforged Velvet Cap | 符鍛天鵝絨便帽 | 54 | dexterity 77 intelligence 0 level 54 strength 0 | evasion 248-248 | — | Helmet#6 |
 | Runeforged Vermeil Circlet | 符鍛鍍金頭環 | 45 | dexterity 0 intelligence 64 level 45 strength 0 | energy_shield 68-68 | — | Helmet#1 |
 | Runeforged Viper Cap | 符鍛毒蛇便帽 | 38 | dexterity 54 intelligence 0 level 38 strength 0 | evasion 179-179 | — | Helmet#6 |
 | Runeforged Visored Helm | 符鍛假面之盔 | 16 | dexterity 15 intelligence 0 level 16 strength 15 | armour 54-54 evasion 46-46 | — | Helmet#2 |
@@ -228,9 +228,9 @@
 | Rusted Greathelm | 鏽蝕巨盔 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | armour 29-29 | — | Helmet#5 |
 | Saintly Crown | 聖徒之冠 | 70 | dexterity 0 intelligence 54 level 70 strength 54 | armour 188-188 energy_shield 52-52 | — | Helmet#3 |
 | Sandsworn Tiara | 沙誓頭冠 | 54 | dexterity 0 intelligence 77 level 54 strength 0 | energy_shield 78-78 | — | Helmet#1 |
-| Sentinel Greathelm | — | 54 | dexterity 0 intelligence 0 level 54 strength 77 | armour 274-274 | — | Helmet#5 |
+| Sentinel Greathelm | 守望巨盔 | 54 | dexterity 0 intelligence 0 level 54 strength 77 | armour 274-274 | — | Helmet#5 |
 | Shabby Hood | 破舊兜帽 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | evasion 19-19 | — | Helmet#6 |
-| Shaded Mask | — | 54 | dexterity 42 intelligence 42 level 54 strength 0 | energy_shield 43-43 evasion 137-137 | — | Helmet#4 |
+| Shaded Mask | 陰影之面 | 54 | dexterity 42 intelligence 42 level 54 strength 0 | energy_shield 43-43 evasion 137-137 | — | Helmet#4 |
 | Shielded Helm | 庇護之盔 | 33 | dexterity 27 intelligence 0 level 33 strength 27 | armour 97-97 evasion 87-87 | — | Helmet#2 |
 | Skulking Mask | 潛伏之面 | 51 | dexterity 40 intelligence 40 level 51 strength 0 | energy_shield 41-41 evasion 129-129 | — | Helmet#4 |
 | Skycrown Tiara | 天冠頭冠 | 65 | dexterity 0 intelligence 91 level 65 strength 0 | energy_shield 90-90 | — | Helmet#1 |
@@ -246,7 +246,7 @@
 | Trapper Hood | 捕獵者之兜 | 75 | dexterity 107 intelligence 0 level 75 strength 0 | evasion 326-326 | — | Helmet#6 |
 | Tribal Mask | 部落之面 | 33 | dexterity 27 intelligence 27 level 33 strength 0 | energy_shield 30-30 evasion 87-87 | — | Helmet#4 |
 | Twig Circlet | 嫩枝頭環 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | energy_shield 19-19 | — | Helmet#1 |
-| Twilight Tiara | — | 59 | dexterity 0 intelligence 83 level 59 strength 0 | energy_shield 84-84 | — | Helmet#1 |
+| Twilight Tiara | 暮光頭冠 | 59 | dexterity 0 intelligence 83 level 59 strength 0 | energy_shield 84-84 | — | Helmet#1 |
 | Veiled Mask | 隱匿之面 | 28 | dexterity 23 intelligence 23 level 28 strength 0 | energy_shield 27-27 evasion 75-75 | — | Helmet#4 |
 | Velvet Cap | 天鵝絨便帽 | 54 | dexterity 77 intelligence 0 level 54 strength 0 | evasion 248-248 | — | Helmet#6 |
 | Vermeil Circlet | 鍍金頭環 | 45 | dexterity 0 intelligence 64 level 45 strength 0 | energy_shield 68-68 | — | Helmet#1 |

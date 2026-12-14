@@ -1,12 +1,12 @@
 # Buckler(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
 | 底子 | 繁中 | 掉落等级 | 需求 | 基础属性 | 固有词条 | 词缀池 |
 |---|---|---|---|---|---|---|
-| Aegis Buckler | — | 61 | dexterity 86 intelligence 0 level 61 strength 0 | block 20 evasion 139-139 | — | Buckler#1 |
+| Aegis Buckler | 神禦輕盾 | 61 | dexterity 86 intelligence 0 level 61 strength 0 | block 20 evasion 139-139 | — | Buckler#1 |
 | Ancient Buckler | 遠古輕盾 | 75 | dexterity 107 intelligence 0 level 75 strength 0 | block 20 evasion 178-178 | — | Buckler#1 |
 | Array Buckler | 排列輕盾 | 59 | dexterity 83 intelligence 0 level 59 strength 0 | block 20 evasion 135-135 | — | Buckler#1 |
 | Bladeguard Buckler | 刃衛輕盾 | 61 | dexterity 86 intelligence 0 level 61 strength 0 | block 20 evasion 139-139 | — | Buckler#1 |

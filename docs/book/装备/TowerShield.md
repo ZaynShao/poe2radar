@@ -1,6 +1,6 @@
 # TowerShield(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -14,7 +14,7 @@
 | Bulwark Tower Shield | 守護塔盾 | 54 | dexterity 0 intelligence 0 level 54 strength 77 | armour 171-171 block 26 movement_speed -300 | — | TowerShield#1 |
 | Crucible Tower Shield | 磨煉塔盾 | 45 | dexterity 0 intelligence 0 level 45 strength 64 | armour 145-145 block 26 movement_speed -300 | — | TowerShield#1 |
 | Cultist Tower Shield | 教徒塔盾 | 51 | dexterity 0 intelligence 0 level 51 strength 73 | armour 163-163 block 26 movement_speed -300 | — | TowerShield#1 |
-| Defiant Tower Shield | — | 58 | dexterity 0 intelligence 0 level 58 strength 82 | armour 183-183 block 26 movement_speed -300 | — | TowerShield#1 |
+| Defiant Tower Shield | 忤逆塔盾 | 58 | dexterity 0 intelligence 0 level 58 strength 82 | armour 183-183 block 26 movement_speed -300 | — | TowerShield#1 |
 | Effigial Tower Shield | 靈像塔盾 | 21 | dexterity 0 intelligence 0 level 21 strength 32 | armour 76-76 block 26 movement_speed -300 | — | TowerShield#1 |
 | Fortress Tower Shield | 要塞塔盾 | 70 | dexterity 0 intelligence 0 level 70 strength 99 | armour 223-223 block 26 movement_speed -300 | — | TowerShield#1 |
 | Glacial Fortress | 冰川堡壘 | 70 | dexterity 0 intelligence 0 level 70 strength 99 | armour 223-223 block 26 movement_speed -300 | — | TowerShield#1 |
@@ -23,7 +23,7 @@
 | Metalworked Tower Shield | 金屬塔盾 | 48 | dexterity 0 intelligence 0 level 48 strength 69 | armour 154-154 block 26 movement_speed -300 | — | TowerShield#1 |
 | Noble Tower Shield | 高貴塔盾 | 59 | dexterity 0 intelligence 0 level 59 strength 83 | armour 186-186 block 26 movement_speed -300 | — | TowerShield#1 |
 | Painted Tower Shield | 彩繪塔盾 | 6 | dexterity 0 intelligence 0 level 6 strength 11 | armour 33-33 block 26 movement_speed -300 | — | TowerShield#1 |
-| Phalanx Tower Shield | — | 54 | dexterity 0 intelligence 0 level 54 strength 77 | armour 171-171 block 26 movement_speed -300 | — | TowerShield#1 |
+| Phalanx Tower Shield | 方陣塔盾 | 54 | dexterity 0 intelligence 0 level 54 strength 77 | armour 171-171 block 26 movement_speed -300 | — | TowerShield#1 |
 | Rampart Tower Shield | 壁壘塔盾 | 28 | dexterity 0 intelligence 0 level 28 strength 42 | armour 96-96 block 26 movement_speed -300 | — | TowerShield#1 |
 | Royal Tower Shield | 皇族塔盾 | 65 | dexterity 0 intelligence 0 level 65 strength 91 | armour 203-203 block 26 movement_speed -300 | — | TowerShield#1 |
 | Runeforged Ancestor Tower Shield | 符鍛先祖塔盾 | 50 | dexterity 0 intelligence 0 level 50 strength 71 | armour 160-160 block 26 movement_speed -300 | — | TowerShield#1 |
@@ -37,7 +37,7 @@
 | Runeforged Heraldric Tower Shield | 符鍛紋章塔盾 | 33 | dexterity 0 intelligence 0 level 33 strength 48 | armour 111-111 block 26 movement_speed -300 | — | TowerShield#1 |
 | Runeforged Noble Tower Shield | 符鍛高貴塔盾 | 59 | dexterity 0 intelligence 0 level 59 strength 83 | armour 171-171 block 26 movement_speed -300 | — | TowerShield#1 |
 | Runeforged Painted Tower Shield | 符鍛彩繪塔盾 | 6 | dexterity 0 intelligence 0 level 6 strength 11 | armour 33-33 block 26 movement_speed -300 | — | TowerShield#1 |
-| Runeforged Phalanx Tower Shield | — | 54 | dexterity 0 intelligence 0 level 54 strength 77 | armour 171-171 block 26 movement_speed -300 | — | TowerShield#1 |
+| Runeforged Phalanx Tower Shield | 符鍛方陣塔盾 | 54 | dexterity 0 intelligence 0 level 54 strength 77 | armour 171-171 block 26 movement_speed -300 | — | TowerShield#1 |
 | Runeforged Rampart Tower Shield | 符鍛壁壘塔盾 | 28 | dexterity 0 intelligence 0 level 28 strength 42 | armour 96-96 block 26 movement_speed -300 | — | TowerShield#1 |
 | Runeforged Royal Tower Shield | 符鍛皇族塔盾 | 65 | dexterity 0 intelligence 0 level 65 strength 91 | armour 193-193 block 26 movement_speed -300 | — | TowerShield#1 |
 | Runeforged Splintered Tower Shield | 符鍛朽木塔盾 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | armour 18-18 block 26 movement_speed -300 | — | TowerShield#1 |

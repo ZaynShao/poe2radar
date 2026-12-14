@@ -1,6 +1,6 @@
 # Warstaff(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|---|
 | Aegis Quarterstaff | 神禦細杖 | 79 | dexterity 127 intelligence 50 level 79 strength 0 | attack_time 769 critical_strike_chance 1000 physical_damage_max 104 physical_damage_min 63 range 14 | +(12-18)% to Block chance | Warstaff#1 |
 | Aeonic Quarterstaff | 亙古細杖 | 61 | dexterity 84 intelligence 34 level 61 strength 0 | attack_time 769 critical_strike_chance 1000 physical_damage_max 82 physical_damage_min 49 range 14 | You can apply an additional Curse | Warstaff#1 |
-| Anima Quarterstaff | — | 54 | dexterity 75 intelligence 30 level 54 strength 0 | attack_time 769 critical_strike_chance 1000 physical_damage_max 79 physical_damage_min 47 range 14 | (10-12)% increased Spirit | Warstaff#1 |
+| Anima Quarterstaff | 靈魂細杖 | 54 | dexterity 75 intelligence 30 level 54 strength 0 | attack_time 769 critical_strike_chance 1000 physical_damage_max 79 physical_damage_min 47 range 14 | (10-12)% increased Spirit | Warstaff#1 |
 | Arcing Quarterstaff | 電弧細杖 | 51 | dexterity 71 intelligence 29 level 51 strength 0 | attack_time 741 critical_strike_chance 1000 physical_damage_max 53 physical_damage_min 13 range 14 | — | Warstaff#1 |
 | Barbarous Quarterstaff | 野蠻細杖 | 48 | dexterity 67 intelligence 27 level 48 strength 0 | attack_time 769 critical_strike_chance 1300 physical_damage_max 70 physical_damage_min 42 range 14 | — | Warstaff#1 |
 | Barrier Quarterstaff | 屏障細杖 | 37 | dexterity 52 intelligence 22 level 37 strength 0 | attack_time 769 critical_strike_chance 1000 physical_damage_max 62 physical_damage_min 37 range 14 | +(12-18)% to Block chance | Warstaff#1 |
@@ -18,12 +18,12 @@
 | Crescent Quarterstaff | 新月細杖 | 20 | dexterity 30 intelligence 14 level 20 strength 0 | attack_time 714 critical_strike_chance 1000 physical_damage_max 38 physical_damage_min 18 range 14 | Freeze you inflict can be Consumed +1 times before being removed | Warstaff#1 |
 | Dreaming Quarterstaff | 夢境細杖 | 78 | dexterity 127 intelligence 50 level 78 strength 0 | attack_time 714 critical_strike_chance 0 physical_damage_max 131 physical_damage_min 97 range 14 | 50% increased Broken Stance Magnitude | Warstaff#1 |
 | Gothic Quarterstaff | 歌德細杖 | 11 | dexterity 18 intelligence 9 level 11 strength 0 | attack_time 769 critical_strike_chance 1300 physical_damage_max 26 physical_damage_min 16 range 14 | — | Warstaff#1 |
-| Graceful Quarterstaff | — | 58 | dexterity 80 intelligence 32 level 58 strength 0 | attack_time 741 critical_strike_chance 1200 physical_damage_max 78 physical_damage_min 42 range 14 | Gain 1 Tailwind after expending a total of 10 Combo | Warstaff#1 |
+| Graceful Quarterstaff | 優雅細杖 | 58 | dexterity 80 intelligence 32 level 58 strength 0 | attack_time 741 critical_strike_chance 1200 physical_damage_max 78 physical_damage_min 42 range 14 | Gain 1 Tailwind after expending a total of 10 Combo | Warstaff#1 |
 | Guardian Quarterstaff | 守護細杖 | 62 | dexterity 85 intelligence 34 level 62 strength 0 | attack_time 769 critical_strike_chance 1000 physical_damage_max 92 physical_damage_min 55 range 14 | +(12-18)% to Block chance | Warstaff#1 |
 | Hefty Quarterstaff | 堅固細杖 | 45 | dexterity 63 intelligence 26 level 45 strength 0 | attack_time 800 critical_strike_chance 1000 physical_damage_max 78 physical_damage_min 37 range 14 | (20-50)% chance to Daze on Hit | Warstaff#1 |
 | Long Quarterstaff | 加長細杖 | 4 | dexterity 9 intelligence 0 level 4 strength 0 | attack_time 741 critical_strike_chance 1000 physical_damage_max 17 physical_damage_min 8 range 14 | 16% increased Melee Strike Range with this weapon | Warstaff#1 |
 | Lunar Quarterstaff | 月神細杖 | 72 | dexterity 115 intelligence 46 level 72 strength 0 | attack_time 714 critical_strike_chance 1000 physical_damage_max 91 physical_damage_min 44 range 14 | Freeze you inflict can be Consumed +1 times before being removed | Warstaff#1 |
-| Pious Quarterstaff | — | 76 | dexterity 112 intelligence 68 level 76 strength 0 | attack_time 769 critical_strike_chance 1000 physical_damage_max 98 physical_damage_min 59 range 14 | (10-12)% increased Spirit | Warstaff#1 |
+| Pious Quarterstaff | 虔誠細杖 | 76 | dexterity 112 intelligence 68 level 76 strength 0 | attack_time 769 critical_strike_chance 1000 physical_damage_max 98 physical_damage_min 59 range 14 | (10-12)% increased Spirit | Warstaff#1 |
 | Razor Quarterstaff | 剃刃細杖 | 77 | dexterity 127 intelligence 50 level 77 strength 0 | attack_time 741 critical_strike_chance 1000 physical_damage_max 104 physical_damage_min 62 range 14 | Fissures Branch an additional time | Warstaff#1 |
 | Reaching Quarterstaff | 延伸細杖 | 45 | dexterity 63 intelligence 26 level 45 strength 0 | attack_time 741 critical_strike_chance 1000 physical_damage_max 70 physical_damage_min 34 range 14 | 16% increased Melee Strike Range with this weapon | Warstaff#1 |
 | Runeforged Crescent Quarterstaff | 符鍛新月細杖 | 40 | dexterity 56 intelligence 23 level 40 strength 0 | attack_time 714 critical_strike_chance 1000 physical_damage_max 159 physical_damage_min 76 range 14 | — | Warstaff#1 |

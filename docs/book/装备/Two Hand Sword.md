@@ -1,38 +1,38 @@
 # Two Hand Sword(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
 | 底子 | 繁中 | 掉落等级 | 需求 | 基础属性 | 固有词条 | 词缀池 |
 |---|---|---|---|---|---|---|
-| Ancestral Sword | — | 76 | dexterity 70 intelligence 0 level 76 strength 98 | attack_time 800 critical_strike_chance 500 physical_damage_max 110 physical_damage_min 59 range 16 | Buried Blades are Ancestrally Boosted | Two Hand Sword#1 |
+| Ancestral Sword | 先祖之劍 | 76 | dexterity 70 intelligence 0 level 76 strength 98 | attack_time 800 critical_strike_chance 500 physical_damage_max 110 physical_damage_min 59 range 16 | Buried Blades are Ancestrally Boosted | Two Hand Sword#1 |
 | Arced Blade | 弧形彎刀 | 27 | dexterity 24 intelligence 0 level 27 strength 33 | attack_time 769 critical_strike_chance 500 physical_damage_max 55 physical_damage_min 30 range 16 | — | Two Hand Sword#1 |
 | Arming Longsword | 武裝長劍 | 45 | dexterity 37 intelligence 0 level 45 strength 52 | attack_time 833 critical_strike_chance 500 physical_damage_max 96 physical_damage_min 46 range 16 | — | Two Hand Sword#1 |
-| Balanced Longsword | — | 79 | dexterity 74 intelligence 0 level 79 strength 104 | attack_time 833 critical_strike_chance 500 physical_damage_max 124 physical_damage_min 92 range 16 | — | Two Hand Sword#1 |
+| Balanced Longsword | 平衡長劍 | 79 | dexterity 74 intelligence 0 level 79 strength 104 | attack_time 833 critical_strike_chance 500 physical_damage_max 124 physical_damage_min 92 range 16 | — | Two Hand Sword#1 |
 | Bastard Sword | 半手劍 | 5 | dexterity 8 intelligence 0 level 5 strength 9 | attack_time 800 critical_strike_chance 500 physical_damage_max 22 physical_damage_min 12 range 16 | — | Two Hand Sword#1 |
 | Chieftain Sword | 酋長長劍 | 47 | dexterity 39 intelligence 0 level 47 strength 54 | attack_time 800 critical_strike_chance 500 physical_damage_max 72 physical_damage_min 39 range 16 | Buried Blades are Ancestrally Boosted | Two Hand Sword#1 |
 | Claymore | 雙手大劍 | 51 | dexterity 42 intelligence 0 level 51 strength 59 | attack_time 833 critical_strike_chance 500 physical_damage_max 91 physical_damage_min 67 range 16 | Culling Strike against Unique Enemies | Two Hand Sword#1 |
 | Corroded Longsword | 腐蝕長劍 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | attack_time 769 critical_strike_chance 500 physical_damage_max 14 physical_damage_min 9 range 16 | — | Two Hand Sword#1 |
-| Dread Longsword | — | 61 | dexterity 53 intelligence 0 level 61 strength 75 | attack_time 833 critical_strike_chance 500 physical_damage_max 112 physical_damage_min 54 range 16 | Intimidate enemies in your Presence on kill | Two Hand Sword#1 |
-| Flamberge | — | 71 | dexterity 62 intelligence 0 level 71 strength 87 | attack_time 800 critical_strike_chance 800 physical_damage_max 118 physical_damage_min 57 range 16 | Hits have (10-15)% chance to refresh Bleeding Duration | Two Hand Sword#1 |
+| Dread Longsword | 恐懼長劍 | 61 | dexterity 53 intelligence 0 level 61 strength 75 | attack_time 833 critical_strike_chance 500 physical_damage_max 112 physical_damage_min 54 range 16 | Intimidate enemies in your Presence on kill | Two Hand Sword#1 |
+| Flamberge | 焰形巨劍 | 71 | dexterity 62 intelligence 0 level 71 strength 87 | attack_time 800 critical_strike_chance 800 physical_damage_max 118 physical_damage_min 57 range 16 | Hits have (10-15)% chance to refresh Bleeding Duration | Two Hand Sword#1 |
 | Flourished Longsword | 華飾長劍 | 33 | dexterity 29 intelligence 0 level 33 strength 39 | attack_time 833 critical_strike_chance 500 physical_damage_max 60 physical_damage_min 45 range 16 | — | Two Hand Sword#1 |
-| Greatsword | — | 73 | dexterity 41 intelligence 0 level 73 strength 114 | attack_time 1000 critical_strike_chance 750 physical_damage_max 190 physical_damage_min 81 range 16 | 25% increased Melee Strike Range with this weapon | Two Hand Sword#1 |
-| Holy Longsword | — | 75 | dexterity 67 intelligence 0 level 75 strength 95 | attack_time 800 critical_strike_chance 500 physical_damage_max 131 physical_damage_min 79 range 16 | Purifies on Killing Blow | Two Hand Sword#1 |
-| Hungering Longsword | — | 67 | dexterity 56 intelligence 0 level 67 strength 78 | attack_time 800 critical_strike_chance 500 physical_damage_max 107 physical_damage_min 64 range 16 | Leeches (10-15)% of Physical Damage as Life | Two Hand Sword#1 |
-| Khanda | — | 77 | dexterity 71 intelligence 0 level 77 strength 100 | attack_time 833 critical_strike_chance 500 physical_damage_max 133 physical_damage_min 72 range 16 | Breaks (100-150) Armour on Hit | Two Hand Sword#1 |
-| Lithe Blade | — | 72 | dexterity 63 intelligence 0 level 72 strength 89 | attack_time 769 critical_strike_chance 500 physical_damage_max 118 physical_damage_min 64 range 16 | — | Two Hand Sword#1 |
+| Greatsword | 宏偉巨劍 | 73 | dexterity 41 intelligence 0 level 73 strength 114 | attack_time 1000 critical_strike_chance 750 physical_damage_max 190 physical_damage_min 81 range 16 | 25% increased Melee Strike Range with this weapon | Two Hand Sword#1 |
+| Holy Longsword | 神聖長劍 | 75 | dexterity 67 intelligence 0 level 75 strength 95 | attack_time 800 critical_strike_chance 500 physical_damage_max 131 physical_damage_min 79 range 16 | Purifies on Killing Blow | Two Hand Sword#1 |
+| Hungering Longsword | 饑渴長劍 | 67 | dexterity 56 intelligence 0 level 67 strength 78 | attack_time 800 critical_strike_chance 500 physical_damage_max 107 physical_damage_min 64 range 16 | Leeches (10-15)% of Physical Damage as Life | Two Hand Sword#1 |
+| Khanda | 坎達劍 | 77 | dexterity 71 intelligence 0 level 77 strength 100 | attack_time 833 critical_strike_chance 500 physical_damage_max 133 physical_damage_min 72 range 16 | Breaks (100-150) Armour on Hit | Two Hand Sword#1 |
+| Lithe Blade | 輕盈之刃 | 72 | dexterity 63 intelligence 0 level 72 strength 89 | attack_time 769 critical_strike_chance 500 physical_damage_max 118 physical_damage_min 64 range 16 | — | Two Hand Sword#1 |
 | Montante | 蒙坦特大劍 | 56 | dexterity 46 intelligence 0 level 56 strength 64 | attack_time 870 critical_strike_chance 650 physical_damage_max 100 physical_damage_min 67 range 16 | (15-20)% increased Area of Effect for Attacks | Two Hand Sword#1 |
-| Ornate Longsword | — | 74 | dexterity 66 intelligence 0 level 74 strength 93 | attack_time 800 critical_strike_chance 500 physical_damage_max 133 physical_damage_min 64 range 16 | Bejewelled | Two Hand Sword#1 |
-| Regalia Longsword | — | 58 | dexterity 48 intelligence 0 level 58 strength 68 | attack_time 800 critical_strike_chance 500 physical_damage_max 104 physical_damage_min 63 range 16 | Purifies on Killing Blow | Two Hand Sword#1 |
+| Ornate Longsword | 華貴長劍 | 74 | dexterity 66 intelligence 0 level 74 strength 93 | attack_time 800 critical_strike_chance 500 physical_damage_max 133 physical_damage_min 64 range 16 | Bejewelled | Two Hand Sword#1 |
+| Regalia Longsword | 王權長劍 | 58 | dexterity 48 intelligence 0 level 58 strength 68 | attack_time 800 critical_strike_chance 500 physical_damage_max 104 physical_damage_min 63 range 16 | Purifies on Killing Blow | Two Hand Sword#1 |
 | Rippled Longsword | 波紋長劍 | 16 | dexterity 16 intelligence 0 level 16 strength 21 | attack_time 800 critical_strike_chance 800 physical_damage_max 38 physical_damage_min 18 range 16 | Hits have (10-15)% chance to refresh Bleeding Duration | Two Hand Sword#1 |
 | Ritual Sword | 祭儀長劍 | 23 | dexterity 21 intelligence 0 level 23 strength 29 | attack_time 833 critical_strike_chance 500 physical_damage_max 49 physical_damage_min 26 range 16 | Breaks (10-15) Armour on Hit | Two Hand Sword#1 |
-| Runeforged Arced Blade | — | 48 | dexterity 40 intelligence 0 level 48 strength 55 | attack_time 714 critical_strike_chance 500 physical_damage_max 86 physical_damage_min 46 range 16 | — | Two Hand Sword#1 |
-| Runeforged Bastard Sword | — | 46 | dexterity 38 intelligence 0 level 46 strength 53 | attack_time 741 critical_strike_chance 500 physical_damage_max 96 physical_damage_min 52 range 16 | — | Two Hand Sword#1 |
-| Runemastered Vampiric Longsword | — | 65 | dexterity 52 intelligence 0 level 65 strength 94 | attack_time 800 critical_strike_chance 750 physical_damage_max 152 physical_damage_min 91 range 16 | Leeches (8-12)% of Physical Damage as Life | Two Hand Sword#1 |
+| Runeforged Arced Blade | 符鍛弧形彎刀 | 48 | dexterity 40 intelligence 0 level 48 strength 55 | attack_time 714 critical_strike_chance 500 physical_damage_max 86 physical_damage_min 46 range 16 | — | Two Hand Sword#1 |
+| Runeforged Bastard Sword | 符鍛半手劍 | 46 | dexterity 38 intelligence 0 level 46 strength 53 | attack_time 741 critical_strike_chance 500 physical_damage_max 96 physical_damage_min 52 range 16 | — | Two Hand Sword#1 |
+| Runemastered Vampiric Longsword | 符鍛吸血長劍 | 65 | dexterity 52 intelligence 0 level 65 strength 94 | attack_time 800 critical_strike_chance 750 physical_damage_max 152 physical_damage_min 91 range 16 | Leeches (8-12)% of Physical Damage as Life | Two Hand Sword#1 |
 | Saw Blade | 鋸齒大劍 | 37 | dexterity 32 intelligence 0 level 37 strength 44 | attack_time 870 critical_strike_chance 500 physical_damage_max 73 physical_damage_min 49 range 16 | Skills used while Readied have (20-25)% increased Area of Effect | Two Hand Sword#1 |
 | Twilight Longsword | 暮光長劍 | 54 | dexterity 44 intelligence 0 level 54 strength 62 | attack_time 800 critical_strike_chance 500 physical_damage_max 101 physical_damage_min 48 range 16 | Bejewelled | Two Hand Sword#1 |
-| Tyrant Blade | — | 78 | dexterity 73 intelligence 0 level 78 strength 102 | attack_time 833 critical_strike_chance 500 physical_damage_max 138 physical_damage_min 66 range 16 | Intimidate enemies in your Presence on kill | Two Hand Sword#1 |
+| Tyrant Blade | 暴君重劍 | 78 | dexterity 73 intelligence 0 level 78 strength 102 | attack_time 833 critical_strike_chance 500 physical_damage_max 138 physical_damage_min 66 range 16 | Intimidate enemies in your Presence on kill | Two Hand Sword#1 |
 | Vampiric Longsword | 吸血長劍 | 9 | dexterity 11 intelligence 0 level 9 strength 14 | attack_time 800 critical_strike_chance 500 physical_damage_max 25 physical_damage_min 15 range 16 | Leeches (8-12)% of Physical Damage as Life | Two Hand Sword#1 |
 
 ## 词缀池 Two Hand Sword#1
@@ -195,7 +195,7 @@
 | T3 | of Conflict | 36 | +3 to Level of all Melee Skills | 未知 |
 | T4 | of Dueling | 18 | +2 to Level of all Melee Skills | 未知 |
 
-#### GloryOnKill:Generate # Glory when you kill an enemy(交易网站 explicit.stat_1702986429;繁中 无)
+#### GloryOnKill:Generate # Glory when you kill an enemy(交易网站 explicit.stat_1702986429;繁中 當你擊殺一名敵人時生成#榮耀)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

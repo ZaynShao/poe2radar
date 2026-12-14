@@ -1,13 +1,13 @@
 # Sceptre(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
 | 底子 | 繁中 | 掉落等级 | 需求 | 基础属性 | 固有词条 | 词缀池 |
 |---|---|---|---|---|---|---|
-| Chronal Sceptre | — | 58 | dexterity 0 intelligence 102 level 58 strength 0 | — | — | Sceptre#1 |
-| Clasped Sceptre | — | 36 | dexterity 0 intelligence 65 level 36 strength 0 | — | — | Sceptre#1 |
+| Chronal Sceptre | 時序權杖 | 58 | dexterity 0 intelligence 102 level 58 strength 0 | — | — | Sceptre#1 |
+| Clasped Sceptre | 握扣權杖 | 36 | dexterity 0 intelligence 65 level 36 strength 0 | — | — | Sceptre#1 |
 | Omen Sceptre | 徵兆權杖 | 16 | dexterity 0 intelligence 25 level 16 strength 12 | — | — | Sceptre#1 |
 | Rattling Sceptre | 雜響權杖 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | — | — | Sceptre#1 |
 | Shrine Sceptre | 神殿權杖 | 26 | dexterity 0 intelligence 38 level 26 strength 17 | — | — | Sceptre#1 |

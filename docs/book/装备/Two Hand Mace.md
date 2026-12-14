@@ -1,6 +1,6 @@
 # Two Hand Mace(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -16,14 +16,14 @@
 | Felled Greatclub | 伐倒巨棍棒 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | attack_time 833 critical_strike_chance 500 physical_damage_max 15 physical_damage_min 11 range 15 | — | Two Hand Mace#1 |
 | Forge Maul | 鍛造重錘 | 11 | dexterity 0 intelligence 0 level 11 strength 23 | attack_time 909 critical_strike_chance 500 physical_damage_max 30 physical_damage_min 22 range 15 | Crushes Enemies on Hit | Two Hand Mace#1 |
 | Giant Maul | 巨型重錘 | 61 | dexterity 0 intelligence 0 level 61 strength 108 | attack_time 1000 critical_strike_chance 500 physical_damage_max 156 physical_damage_min 104 range 15 | — | Two Hand Mace#1 |
-| Greatmace | — | 54 | dexterity 0 intelligence 0 level 54 strength 96 | attack_time 909 critical_strike_chance 500 physical_damage_max 117 physical_damage_min 70 range 15 | — | Two Hand Mace#1 |
+| Greatmace | 巨釘錘 | 54 | dexterity 0 intelligence 0 level 54 strength 96 | attack_time 909 critical_strike_chance 500 physical_damage_max 117 physical_damage_min 70 range 15 | — | Two Hand Mace#1 |
 | Heavy Greathammer | 重型巨錘 | 59 | dexterity 0 intelligence 0 level 59 strength 104 | attack_time 909 critical_strike_chance 500 physical_damage_max 116 physical_damage_min 86 range 15 | — | Two Hand Mace#1 |
 | Ironwood Greathammer | 鐵木巨錘 | 77 | dexterity 0 intelligence 0 level 77 strength 163 | attack_time 952 critical_strike_chance 500 physical_damage_max 168 physical_damage_min 90 range 15 | Causes (30-50)% increased Stun Buildup | Two Hand Mace#1 |
 | Leaden Greathammer | 麻木巨錘 | 33 | dexterity 0 intelligence 0 level 33 strength 60 | attack_time 909 critical_strike_chance 500 physical_damage_max 72 physical_damage_min 53 range 15 | — | Two Hand Mace#1 |
 | Massive Greathammer | 巨型巨錘 | 77 | dexterity 0 intelligence 0 level 77 strength 163 | attack_time 909 critical_strike_chance 500 physical_damage_max 147 physical_damage_min 109 range 15 | — | Two Hand Mace#1 |
 | Oak Greathammer | 橡木巨錘 | 4 | dexterity 0 intelligence 0 level 4 strength 11 | attack_time 952 critical_strike_chance 500 physical_damage_max 25 physical_damage_min 14 range 15 | Causes (20-40)% increased Stun Buildup | Two Hand Mace#1 |
 | Pointed Maul | 尖銳重錘 | 45 | dexterity 0 intelligence 0 level 45 strength 80 | attack_time 909 critical_strike_chance 650 physical_damage_max 93 physical_damage_min 62 range 15 | — | Two Hand Mace#1 |
-| Precise Greathammer | — | 58 | dexterity 0 intelligence 0 level 58 strength 102 | attack_time 870 critical_strike_chance 800 physical_damage_max 101 physical_damage_min 74 range 15 | — | Two Hand Mace#1 |
+| Precise Greathammer | 精準巨錘 | 58 | dexterity 0 intelligence 0 level 58 strength 102 | attack_time 870 critical_strike_chance 800 physical_damage_max 101 physical_damage_min 74 range 15 | — | Two Hand Mace#1 |
 | Ruination Maul | 毀滅重錘 | 79 | dexterity 0 intelligence 0 level 79 strength 163 | attack_time 909 critical_strike_chance 800 physical_damage_max 116 physical_damage_min 95 range 15 | Causes Enemies to Explode on Critical kill, for 10% of their Life as Physical Damage | Two Hand Mace#1 |
 | Runeforged Crumbling Maul | 符鍛崩毀重錘 | 55 | dexterity 0 intelligence 0 level 55 strength 97 | attack_time 909 critical_strike_chance 800 physical_damage_max 117 physical_damage_min 96 range 15 | Causes Enemies to Explode on Critical kill, for 10% of their Life as Physical Damage | Two Hand Mace#1 |
 | Runeforged Cultist Greathammer | 符鍛教徒巨錘 | 40 | dexterity 0 intelligence 0 level 40 strength 72 | attack_time 952 critical_strike_chance 500 physical_damage_max 178 physical_damage_min 131 range 15 | Strikes deal Splash Damage<br>(20-30)% increased Bleeding Duration | Two Hand Mace#1 |
@@ -200,7 +200,7 @@
 | T3 | of Conflict | 36 | +3 to Level of all Melee Skills | 未知 |
 | T4 | of Dueling | 18 | +2 to Level of all Melee Skills | 未知 |
 
-#### GloryOnKill:Generate # Glory when you kill an enemy(交易网站 explicit.stat_1702986429;繁中 无)
+#### GloryOnKill:Generate # Glory when you kill an enemy(交易网站 explicit.stat_1702986429;繁中 當你擊殺一名敵人時生成#榮耀)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

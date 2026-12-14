@@ -1,6 +1,6 @@
 # Boots(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -12,8 +12,8 @@
 | Bangled Sandals | 鐲子便鞋 | 51 | dexterity 0 intelligence 68 level 51 strength 0 | energy_shield 56-56 | — | Boots#2 |
 | Bastion Sabatons | 堅堡鎧靴 | 59 | dexterity 44 intelligence 0 level 59 strength 44 | armour 123-123 evasion 111-111 | — | Boots#3 |
 | Blacksteel Sabatons | 烏鋼鎧靴 | 80 | dexterity 59 intelligence 0 level 80 strength 59 | armour 154-154 evasion 140-140 | — | Boots#3 |
-| Bladed Shoes | — | 61 | dexterity 45 intelligence 45 level 61 strength 0 | energy_shield 35-35 evasion 115-115 | — | Boots#4 |
-| Bold Sabatons | — | 61 | dexterity 45 intelligence 0 level 61 strength 45 | armour 126-126 evasion 115-115 | — | Boots#3 |
+| Bladed Shoes | 片狀輕鞋 | 61 | dexterity 45 intelligence 45 level 61 strength 0 | energy_shield 35-35 evasion 115-115 | — | Boots#4 |
+| Bold Sabatons | 醒目鎧靴 | 61 | dexterity 45 intelligence 0 level 61 strength 45 | armour 126-126 evasion 115-115 | — | Boots#3 |
 | Bound Boots | 綑綁長靴 | 45 | dexterity 60 intelligence 0 level 45 strength 0 | evasion 157-157 | — | Boots#5 |
 | Bound Leggings | 綑綁護腿 | 51 | dexterity 0 intelligence 38 level 51 strength 38 | armour 107-107 energy_shield 31-31 | — | Boots#1 |
 | Bound Sandals | 綑綁便鞋 | 65 | dexterity 0 intelligence 86 level 65 strength 0 | energy_shield 68-68 | — | Boots#2 |
@@ -30,20 +30,20 @@
 | Dragonscale Boots | 龍鱗長靴 | 75 | dexterity 101 intelligence 0 level 75 strength 0 | evasion 244-244 | — | Boots#5 |
 | Drakeskin Boots | 龍膚長靴 | 80 | dexterity 108 intelligence 0 level 80 strength 0 | evasion 255-255 | — | Boots#5 |
 | Dunerunner Sandals | 沙丘行者便鞋 | 59 | dexterity 0 intelligence 78 level 59 strength 0 | energy_shield 63-63 | — | Boots#2 |
-| Elaborate Sandals | — | 61 | dexterity 0 intelligence 81 level 61 strength 0 | energy_shield 64-64 | — | Boots#2 |
+| Elaborate Sandals | 精美便鞋 | 61 | dexterity 0 intelligence 81 level 61 strength 0 | energy_shield 64-64 | — | Boots#2 |
 | Elegant Greaves | 優雅脛甲 | 54 | dexterity 0 intelligence 0 level 54 strength 72 | armour 206-206 | — | Boots#6 |
 | Elegant Slippers | 優雅便鞋 | 54 | dexterity 0 intelligence 72 level 54 strength 0 | energy_shield 58-58 | — | Boots#2 |
 | Embossed Boots | 浮雕長靴 | 16 | dexterity 23 intelligence 0 level 16 strength 0 | evasion 63-63 | — | Boots#5 |
-| Embroidered Boots | — | 61 | dexterity 81 intelligence 0 level 61 strength 0 | evasion 209-209 | — | Boots#5 |
+| Embroidered Boots | 刺繡長靴 | 61 | dexterity 81 intelligence 0 level 61 strength 0 | evasion 209-209 | — | Boots#5 |
 | Faithful Leggings | 信仰護腿 | 65 | dexterity 0 intelligence 47 level 65 strength 47 | armour 134-134 energy_shield 37-37 | — | Boots#1 |
 | Feathered Sandals | 羽毛便鞋 | 33 | dexterity 0 intelligence 45 level 33 strength 0 | energy_shield 41-41 | — | Boots#2 |
-| Featherweight Boots | — | 1 | dexterity 0 intelligence 0 level 1 strength 0 | — | — | Boots#5 |
+| Featherweight Boots | 羽翼輕鞋 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | — | — | Boots#5 |
 | Flared Boots | 閃耀長靴 | 45 | dexterity 60 intelligence 0 level 45 strength 0 | evasion 157-157 | — | Boots#5 |
 | Flax Sandals | 亞麻便鞋 | 45 | dexterity 0 intelligence 60 level 45 strength 0 | energy_shield 51-51 | — | Boots#2 |
-| Flexile Sabatons | — | 54 | dexterity 40 intelligence 0 level 54 strength 40 | armour 113-113 evasion 102-102 | — | Boots#3 |
+| Flexile Sabatons | 易曲鎧靴 | 54 | dexterity 40 intelligence 0 level 54 strength 40 | armour 113-113 evasion 102-102 | — | Boots#3 |
 | Fortress Sabatons | 要塞鎧靴 | 75 | dexterity 56 intelligence 0 level 75 strength 56 | armour 147-147 evasion 134-134 | — | Boots#3 |
 | Frayed Shoes | 磨損輕鞋 | 5 | dexterity 7 intelligence 7 level 5 strength 0 | energy_shield 10-10 evasion 15-15 | — | Boots#4 |
-| Gilt Leggings | — | 54 | dexterity 0 intelligence 40 level 54 strength 40 | armour 113-113 energy_shield 32-32 | — | Boots#1 |
+| Gilt Leggings | 鍍金護腿 | 54 | dexterity 0 intelligence 40 level 54 strength 40 | armour 113-113 energy_shield 32-32 | — | Boots#1 |
 | Goldwork Sabatons | 金刺繡鎧靴 | 51 | dexterity 38 intelligence 0 level 51 strength 38 | armour 107-107 evasion 97-97 | — | Boots#3 |
 | Grand Cuisses | 宏偉腿甲 | 65 | dexterity 34 intelligence 34 level 65 strength 34 | armour 89-89 energy_shield 25-25 evasion 81-81 | — | Boots#7 |
 | Hunting Shoes | 狩獵輕鞋 | 33 | dexterity 26 intelligence 26 level 33 strength 0 | energy_shield 22-22 evasion 65-65 | — | Boots#4 |
@@ -51,17 +51,17 @@
 | Laced Boots | 飾帶長靴 | 11 | dexterity 17 intelligence 0 level 11 strength 0 | evasion 47-47 | — | Boots#5 |
 | Laced Sandals | 飾帶便鞋 | 45 | dexterity 0 intelligence 60 level 45 strength 0 | energy_shield 51-51 | — | Boots#2 |
 | Lattice Sandals | 格子便鞋 | 16 | dexterity 0 intelligence 23 level 16 strength 0 | energy_shield 27-27 | — | Boots#2 |
-| Leatherplate Boots | — | 54 | dexterity 72 intelligence 0 level 54 strength 0 | evasion 186-186 | — | Boots#5 |
+| Leatherplate Boots | 皮甲長靴 | 54 | dexterity 72 intelligence 0 level 54 strength 0 | evasion 186-186 | — | Boots#5 |
 | Lionheart Greaves | 獅心脛甲 | 51 | dexterity 0 intelligence 0 level 51 strength 68 | armour 195-195 | — | Boots#6 |
 | Lizardscale Boots | 蜥蜴鱗長靴 | 33 | dexterity 45 intelligence 0 level 33 strength 0 | evasion 118-118 | — | Boots#5 |
 | Luxurious Slippers | 奢華便鞋 | 70 | dexterity 0 intelligence 93 level 70 strength 0 | energy_shield 73-73 | — | Boots#2 |
 | Mail Sabatons | 鎖甲鎧靴 | 6 | dexterity 7 intelligence 0 level 6 strength 7 | armour 22-22 evasion 17-17 | — | Boots#3 |
-| Monument Greaves | — | 54 | dexterity 0 intelligence 0 level 54 strength 72 | armour 206-206 | — | Boots#6 |
+| Monument Greaves | 豐碑脛甲 | 54 | dexterity 0 intelligence 0 level 54 strength 72 | armour 206-206 | — | Boots#6 |
 | Noble Sabatons | 高貴鎧靴 | 70 | dexterity 51 intelligence 0 level 70 strength 51 | armour 141-141 evasion 128-128 | — | Boots#3 |
 | Ornate Greaves | 華麗脛甲 | 70 | dexterity 0 intelligence 0 level 70 strength 93 | armour 256-256 | — | Boots#6 |
 | Padded Leggings | 襯墊護腿 | 5 | dexterity 0 intelligence 7 level 5 strength 7 | armour 20-20 energy_shield 10-10 | — | Boots#1 |
 | Pelt Leggings | 堅皮護腿 | 33 | dexterity 0 intelligence 26 level 33 strength 26 | armour 73-73 energy_shield 22-22 | — | Boots#1 |
-| Pious Leggings | — | 61 | dexterity 0 intelligence 45 level 61 strength 45 | armour 126-126 energy_shield 35-35 | — | Boots#1 |
+| Pious Leggings | 虔誠護腿 | 61 | dexterity 0 intelligence 45 level 61 strength 45 | armour 126-126 energy_shield 35-35 | — | Boots#1 |
 | Plated Greaves | 鎧甲脛甲 | 45 | dexterity 0 intelligence 0 level 45 strength 60 | armour 174-174 | — | Boots#6 |
 | Quickslip Shoes | 速行輕鞋 | 75 | dexterity 56 intelligence 56 level 75 strength 0 | energy_shield 41-41 evasion 134-134 | — | Boots#4 |
 | Rawhide Boots | 生皮長靴 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | evasion 15-15 | — | Boots#5 |
@@ -70,8 +70,8 @@
 | Runeforged Apostle Leggings | 符鍛使徒護腿 | 70 | dexterity 0 intelligence 51 level 70 strength 51 | armour 88-88 energy_shield 25-25 | — | Boots#1 |
 | Runeforged Bastion Sabatons | 符鍛堅堡鎧靴 | 59 | dexterity 44 intelligence 0 level 59 strength 44 | armour 118-118 evasion 107-107 | — | Boots#3 |
 | Runeforged Blacksteel Sabatons | 符鍛烏鋼鎧靴 | 80 | dexterity 59 intelligence 0 level 80 strength 59 | armour 64-64 evasion 59-59 | — | Boots#3 |
-| Runeforged Bladed Shoes | — | 61 | dexterity 45 intelligence 45 level 61 strength 0 | energy_shield 32-32 evasion 103-103 | — | Boots#4 |
-| Runeforged Bold Sabatons | — | 61 | dexterity 45 intelligence 0 level 61 strength 45 | armour 114-114 evasion 103-103 | — | Boots#3 |
+| Runeforged Bladed Shoes | 符鍛片狀輕鞋 | 61 | dexterity 45 intelligence 45 level 61 strength 0 | energy_shield 32-32 evasion 103-103 | — | Boots#4 |
+| Runeforged Bold Sabatons | 符鍛醒目鎧靴 | 61 | dexterity 45 intelligence 0 level 61 strength 45 | armour 114-114 evasion 103-103 | — | Boots#3 |
 | Runeforged Bound Sandals | 符鍛綑綁便鞋 | 65 | dexterity 0 intelligence 86 level 65 strength 0 | energy_shield 64-64 | — | Boots#2 |
 | Runeforged Braced Sabatons | 符鍛加固鎧靴 | 16 | dexterity 14 intelligence 0 level 16 strength 14 | armour 41-41 evasion 35-35 | — | Boots#3 |
 | Runeforged Bronze Greaves | 符鍛青銅脛甲 | 16 | dexterity 0 intelligence 0 level 16 strength 23 | armour 74-74 | — | Boots#6 |
@@ -86,33 +86,33 @@
 | Runeforged Dragonscale Boots | 符鍛龍鱗長靴 | 75 | dexterity 101 intelligence 0 level 75 strength 0 | evasion 222-222 | — | Boots#5 |
 | Runeforged Drakeskin Boots | 符鍛龍膚長靴 | 80 | dexterity 108 intelligence 0 level 80 strength 0 | evasion 124-124 | — | Boots#5 |
 | Runeforged Dunerunner Sandals | 符鍛沙丘行者便鞋 | 59 | dexterity 0 intelligence 78 level 59 strength 0 | energy_shield 58-58 | — | Boots#2 |
-| Runeforged Elaborate Sandals | — | 61 | dexterity 0 intelligence 81 level 61 strength 0 | energy_shield 58-58 | — | Boots#2 |
+| Runeforged Elaborate Sandals | 符鍛精美便鞋 | 61 | dexterity 0 intelligence 81 level 61 strength 0 | energy_shield 58-58 | — | Boots#2 |
 | Runeforged Elegant Greaves | 符鍛優雅脛甲 | 54 | dexterity 0 intelligence 0 level 54 strength 72 | armour 189-189 | — | Boots#6 |
 | Runeforged Elegant Slippers | 符鍛優雅便鞋 | 54 | dexterity 0 intelligence 72 level 54 strength 0 | energy_shield 51-51 | — | Boots#2 |
 | Runeforged Embossed Boots | 符鍛浮雕長靴 | 16 | dexterity 23 intelligence 0 level 16 strength 0 | evasion 63-63 | — | Boots#5 |
-| Runeforged Embroidered Boots | — | 61 | dexterity 81 intelligence 0 level 61 strength 0 | evasion 188-188 | — | Boots#5 |
+| Runeforged Embroidered Boots | 符鍛刺繡長靴 | 61 | dexterity 81 intelligence 0 level 61 strength 0 | evasion 188-188 | — | Boots#5 |
 | Runeforged Faithful Leggings | 符鍛信仰護腿 | 65 | dexterity 0 intelligence 47 level 65 strength 47 | armour 126-126 energy_shield 35-35 | — | Boots#1 |
 | Runeforged Feathered Sandals | 符鍛羽毛便鞋 | 33 | dexterity 0 intelligence 45 level 33 strength 0 | energy_shield 41-41 | — | Boots#2 |
 | Runeforged Flared Boots | 符鍛閃耀長靴 | 45 | dexterity 60 intelligence 0 level 45 strength 0 | evasion 157-157 | — | Boots#5 |
 | Runeforged Flax Sandals | 符鍛亞麻便鞋 | 45 | dexterity 0 intelligence 60 level 45 strength 0 | energy_shield 51-51 | — | Boots#2 |
-| Runeforged Flexile Sabatons | — | 54 | dexterity 40 intelligence 0 level 54 strength 40 | armour 113-113 evasion 102-102 | — | Boots#3 |
+| Runeforged Flexile Sabatons | 符鍛易曲鎧靴 | 54 | dexterity 40 intelligence 0 level 54 strength 40 | armour 113-113 evasion 102-102 | — | Boots#3 |
 | Runeforged Fortress Sabatons | 符鍛要塞鎧靴 | 75 | dexterity 56 intelligence 0 level 75 strength 56 | armour 129-129 evasion 117-117 | — | Boots#3 |
 | Runeforged Frayed Shoes | 符鍛磨損輕鞋 | 5 | dexterity 7 intelligence 7 level 5 strength 0 | energy_shield 10-10 evasion 15-15 | — | Boots#4 |
-| Runeforged Gilt Leggings | — | 54 | dexterity 0 intelligence 40 level 54 strength 40 | armour 113-113 energy_shield 32-32 | — | Boots#1 |
+| Runeforged Gilt Leggings | 符鍛鍍金護腿 | 54 | dexterity 0 intelligence 40 level 54 strength 40 | armour 113-113 energy_shield 32-32 | — | Boots#1 |
 | Runeforged Hunting Shoes | 符鍛狩獵輕鞋 | 33 | dexterity 26 intelligence 26 level 33 strength 0 | energy_shield 22-22 evasion 65-65 | — | Boots#4 |
 | Runeforged Iron Greaves | 符鍛鐵鍛脛甲 | 11 | dexterity 0 intelligence 0 level 11 strength 17 | armour 57-57 | — | Boots#6 |
 | Runeforged Laced Boots | 符鍛飾帶長靴 | 11 | dexterity 17 intelligence 0 level 11 strength 0 | evasion 47-47 | — | Boots#5 |
 | Runeforged Lattice Sandals | 符鍛格子便鞋 | 16 | dexterity 0 intelligence 23 level 16 strength 0 | energy_shield 27-27 | — | Boots#2 |
-| Runeforged Leatherplate Boots | — | 54 | dexterity 72 intelligence 0 level 54 strength 0 | evasion 186-186 | — | Boots#5 |
+| Runeforged Leatherplate Boots | 符鍛皮甲長靴 | 54 | dexterity 72 intelligence 0 level 54 strength 0 | evasion 186-186 | — | Boots#5 |
 | Runeforged Lizardscale Boots | 符鍛蜥蜴鱗長靴 | 33 | dexterity 45 intelligence 0 level 33 strength 0 | evasion 118-118 | — | Boots#5 |
 | Runeforged Luxurious Slippers | 符鍛奢華便鞋 | 70 | dexterity 0 intelligence 93 level 70 strength 0 | energy_shield 45-45 | — | Boots#2 |
 | Runeforged Mail Sabatons | 符鍛鎖甲鎧靴 | 6 | dexterity 7 intelligence 0 level 6 strength 7 | armour 22-22 evasion 17-17 | — | Boots#3 |
-| Runeforged Monument Greaves | — | 54 | dexterity 0 intelligence 0 level 54 strength 72 | armour 206-206 | — | Boots#6 |
+| Runeforged Monument Greaves | 符鍛豐碑脛甲 | 54 | dexterity 0 intelligence 0 level 54 strength 72 | armour 206-206 | — | Boots#6 |
 | Runeforged Noble Sabatons | 符鍛高貴鎧靴 | 70 | dexterity 51 intelligence 0 level 70 strength 51 | armour 95-95 evasion 87-87 | — | Boots#3 |
 | Runeforged Ornate Greaves | 符鍛華麗脛甲 | 70 | dexterity 0 intelligence 0 level 70 strength 93 | armour 161-161 | — | Boots#6 |
 | Runeforged Padded Leggings | 符鍛襯墊護腿 | 5 | dexterity 0 intelligence 7 level 5 strength 7 | armour 20-20 energy_shield 10-10 | — | Boots#1 |
 | Runeforged Pelt Leggings | 符鍛堅皮護腿 | 33 | dexterity 0 intelligence 26 level 33 strength 26 | armour 73-73 energy_shield 22-22 | — | Boots#1 |
-| Runeforged Pious Leggings | — | 61 | dexterity 0 intelligence 45 level 61 strength 45 | armour 114-114 energy_shield 32-32 | — | Boots#1 |
+| Runeforged Pious Leggings | 符鍛虔誠護腿 | 61 | dexterity 0 intelligence 45 level 61 strength 45 | armour 114-114 energy_shield 32-32 | — | Boots#1 |
 | Runeforged Quickslip Shoes | 符鍛速行輕鞋 | 75 | dexterity 56 intelligence 56 level 75 strength 0 | energy_shield 40-40 evasion 132-132 | — | Boots#4 |
 | Runeforged Rawhide Boots | 符鍛生皮長靴 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | evasion 15-15 | — | Boots#5 |
 | Runeforged Reefsteel Greaves | 符鍛礁鋼脛甲 | 45 | dexterity 0 intelligence 0 level 45 strength 60 | armour 174-174 | — | Boots#6 |
@@ -128,14 +128,14 @@
 | Runeforged Stone Greaves | 符鍛岩石脛甲 | 33 | dexterity 0 intelligence 0 level 33 strength 45 | armour 133-133 | — | Boots#6 |
 | Runeforged Straw Sandals | 符鍛乾草便鞋 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | energy_shield 14-14 | — | Boots#2 |
 | Runeforged Studded Boots | 符鍛鉚釘長靴 | 54 | dexterity 72 intelligence 0 level 54 strength 0 | evasion 179-179 | — | Boots#5 |
-| Runeforged Studded Sandals | — | 54 | dexterity 0 intelligence 72 level 54 strength 0 | energy_shield 58-58 | — | Boots#2 |
+| Runeforged Studded Sandals | 符鍛鑲釘便鞋 | 54 | dexterity 0 intelligence 72 level 54 strength 0 | energy_shield 58-58 | — | Boots#2 |
 | Runeforged Tasalian Greaves | 符鍛塔薩里奧脛甲 | 80 | dexterity 0 intelligence 0 level 80 strength 108 | armour 127-127 | — | Boots#6 |
 | Runeforged Threaded Shoes | 符鍛縫紉輕鞋 | 16 | dexterity 14 intelligence 14 level 16 strength 0 | energy_shield 15-15 evasion 35-35 | — | Boots#4 |
-| Runeforged Totemic Greaves | — | 61 | dexterity 0 intelligence 0 level 61 strength 81 | armour 207-207 | — | Boots#6 |
+| Runeforged Totemic Greaves | 符鍛圖騰脛甲 | 61 | dexterity 0 intelligence 0 level 61 strength 81 | armour 207-207 | — | Boots#6 |
 | Runeforged Treerunner Shoes | 符鍛樹行者輕鞋 | 59 | dexterity 44 intelligence 44 level 59 strength 0 | energy_shield 30-30 evasion 98-98 | — | Boots#4 |
 | Runeforged Trimmed Greaves | 符鍛鑲邊脛甲 | 27 | dexterity 0 intelligence 0 level 27 strength 38 | armour 112-112 | — | Boots#6 |
 | Runeforged Vaal Greaves | 符鍛瓦爾脛甲 | 75 | dexterity 0 intelligence 0 level 75 strength 101 | armour 253-253 | — | Boots#6 |
-| Runeforged Velour Shoes | — | 54 | dexterity 40 intelligence 40 level 54 strength 0 | energy_shield 32-32 evasion 102-102 | — | Boots#4 |
+| Runeforged Velour Shoes | 符鍛絲絨輕鞋 | 54 | dexterity 40 intelligence 40 level 54 strength 0 | energy_shield 32-32 evasion 102-102 | — | Boots#4 |
 | Runeforged Veteran Sabatons | 符鍛老兵鎧靴 | 65 | dexterity 47 intelligence 0 level 65 strength 47 | armour 133-133 evasion 121-121 | — | Boots#3 |
 | Runeforged Wanderer Shoes | 符鍛漫遊者輕鞋 | 65 | dexterity 47 intelligence 47 level 65 strength 0 | energy_shield 35-35 evasion 115-115 | — | Boots#4 |
 | Runeforged Warlock Leggings | 符鍛術士護腿 | 75 | dexterity 0 intelligence 56 level 75 strength 56 | armour 139-139 energy_shield 39-39 | — | Boots#1 |
@@ -179,10 +179,10 @@
 | Stone Greaves | 岩石脛甲 | 33 | dexterity 0 intelligence 0 level 33 strength 45 | armour 133-133 | — | Boots#6 |
 | Straw Sandals | 乾草便鞋 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | energy_shield 14-14 | — | Boots#2 |
 | Studded Boots | 鉚釘長靴 | 28 | dexterity 39 intelligence 0 level 28 strength 0 | evasion 102-102 | — | Boots#5 |
-| Studded Sandals | — | 54 | dexterity 0 intelligence 72 level 54 strength 0 | energy_shield 58-58 | — | Boots#2 |
+| Studded Sandals | 鑲釘便鞋 | 54 | dexterity 0 intelligence 72 level 54 strength 0 | energy_shield 58-58 | — | Boots#2 |
 | Tasalian Greaves | 塔薩里奧脛甲 | 80 | dexterity 0 intelligence 0 level 80 strength 108 | armour 280-280 | — | Boots#6 |
 | Threaded Shoes | 縫紉輕鞋 | 16 | dexterity 14 intelligence 14 level 16 strength 0 | energy_shield 15-15 evasion 35-35 | — | Boots#4 |
-| Totemic Greaves | — | 61 | dexterity 0 intelligence 0 level 61 strength 81 | armour 230-230 | — | Boots#6 |
+| Totemic Greaves | 圖騰脛甲 | 61 | dexterity 0 intelligence 0 level 61 strength 81 | armour 230-230 | — | Boots#6 |
 | Treerunner Shoes | 樹行者輕鞋 | 59 | dexterity 44 intelligence 44 level 59 strength 0 | energy_shield 34-34 evasion 111-111 | — | Boots#4 |
 | Trimmed Greaves | 鑲邊脛甲 | 27 | dexterity 0 intelligence 0 level 27 strength 38 | armour 112-112 | — | Boots#6 |
 | Vaal Greaves | 瓦爾脛甲 | 75 | dexterity 0 intelligence 0 level 75 strength 101 | armour 268-268 | — | Boots#6 |

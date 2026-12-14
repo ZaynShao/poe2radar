@@ -1,6 +1,6 @@
 # One Hand Sword(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -10,25 +10,25 @@
 | Charred Shortsword | 焦黑短劍 | 22 | dexterity 28 intelligence 0 level 22 strength 20 | attack_time 690 critical_strike_chance 500 physical_damage_max 41 physical_damage_min 22 range 13 | Ignites you inflict deal Damage (15-25)% faster | One Hand Sword#1 |
 | Commander Sword | 指揮官劍 | 54 | dexterity 62 intelligence 0 level 54 strength 44 | attack_time 690 critical_strike_chance 500 physical_damage_max 54 physical_damage_min 40 range 13 | Rallies for (10-12)% of Weapon Damage | One Hand Sword#1 |
 | Cutlass | 軍用長刃 | 45 | dexterity 52 intelligence 0 level 45 strength 37 | attack_time 667 critical_strike_chance 500 physical_damage_max 49 physical_damage_min 33 range 13 | Ready Stance has 25% less Movement Speed Penalty | One Hand Sword#1 |
-| Dark Blade | — | 63 | dexterity 72 intelligence 0 level 63 strength 51 | attack_time 690 critical_strike_chance 500 physical_damage_max 69 physical_damage_min 33 range 13 | Grants (2-3) Rage on Hit<br>Gains 1 to 2 Added Chaos damage per Rage | One Hand Sword#1 |
+| Dark Blade | 黑暗劍 | 63 | dexterity 72 intelligence 0 level 63 strength 51 | attack_time 690 critical_strike_chance 500 physical_damage_max 69 physical_damage_min 33 range 13 | Grants (2-3) Rage on Hit<br>Gains 1 to 2 Added Chaos damage per Rage | One Hand Sword#1 |
 | Falchion | 厚背刀 | 57 | dexterity 65 intelligence 0 level 57 strength 46 | attack_time 714 critical_strike_chance 500 physical_damage_max 67 physical_damage_min 40 range 13 | — | One Hand Sword#1 |
-| Gothic Sword | — | 61 | dexterity 69 intelligence 0 level 61 strength 49 | attack_time 690 critical_strike_chance 500 physical_damage_max 53 physical_damage_min 35 range 13 | Your Strikes are Vampirically Boosted once every 6 seconds | One Hand Sword#1 |
-| Imperial Sword | — | 78 | dexterity 100 intelligence 0 level 78 strength 80 | attack_time 690 critical_strike_chance 500 physical_damage_max 74 physical_damage_min 55 range 13 | Rallies for (10-12)% of Weapon Damage | One Hand Sword#1 |
-| Kalguuran Shortsword | — | 73 | dexterity 92 intelligence 0 level 73 strength 76 | attack_time 667 critical_strike_chance 600 physical_damage_max 74 physical_damage_min 35 range 13 | +1 to maximum Sockets | One Hand Sword#1 |
+| Gothic Sword | 歌德長劍 | 61 | dexterity 69 intelligence 0 level 61 strength 49 | attack_time 690 critical_strike_chance 500 physical_damage_max 53 physical_damage_min 35 range 13 | Your Strikes are Vampirically Boosted once every 6 seconds | One Hand Sword#1 |
+| Imperial Sword | 帝國之劍 | 78 | dexterity 100 intelligence 0 level 78 strength 80 | attack_time 690 critical_strike_chance 500 physical_damage_max 74 physical_damage_min 55 range 13 | Rallies for (10-12)% of Weapon Damage | One Hand Sword#1 |
+| Kalguuran Shortsword | 卡爾葛短劍 | 73 | dexterity 92 intelligence 0 level 73 strength 76 | attack_time 667 critical_strike_chance 600 physical_damage_max 74 physical_damage_min 35 range 13 | +1 to maximum Sockets | One Hand Sword#1 |
 | Kopis | 柯庇斯彎刀 | 51 | dexterity 59 intelligence 0 level 51 strength 42 | attack_time 714 critical_strike_chance 800 physical_damage_max 56 physical_damage_min 30 range 13 | — | One Hand Sword#1 |
-| Machete | — | 75 | dexterity 94 intelligence 0 level 75 strength 74 | attack_time 741 critical_strike_chance 500 physical_damage_max 87 physical_damage_min 58 range 13 | — | One Hand Sword#1 |
-| Messer | — | 77 | dexterity 98 intelligence 0 level 77 strength 78 | attack_time 667 critical_strike_chance 500 physical_damage_max 78 physical_damage_min 52 range 13 | Ready Stance has 25% less Movement Speed Penalty | One Hand Sword#1 |
-| Molten Shortsword | — | 79 | dexterity 102 intelligence 0 level 79 strength 82 | attack_time 690 critical_strike_chance 500 physical_damage_max 114 physical_damage_min 62 range 13 | Ignites you inflict deal Damage (15-25)% faster | One Hand Sword#1 |
-| Mortuary Sword | — | 67 | dexterity 78 intelligence 0 level 67 strength 57 | attack_time 690 critical_strike_chance 500 physical_damage_max 67 physical_damage_min 40 range 13 | Parried Debuff lasts for an additional +1 second | One Hand Sword#1 |
+| Machete | 彎刀 | 75 | dexterity 94 intelligence 0 level 75 strength 74 | attack_time 741 critical_strike_chance 500 physical_damage_max 87 physical_damage_min 58 range 13 | — | One Hand Sword#1 |
+| Messer | 梅瑟劍 | 77 | dexterity 98 intelligence 0 level 77 strength 78 | attack_time 667 critical_strike_chance 500 physical_damage_max 78 physical_damage_min 52 range 13 | Ready Stance has 25% less Movement Speed Penalty | One Hand Sword#1 |
+| Molten Shortsword | 熔火短劍 | 79 | dexterity 102 intelligence 0 level 79 strength 82 | attack_time 690 critical_strike_chance 500 physical_damage_max 114 physical_damage_min 62 range 13 | Ignites you inflict deal Damage (15-25)% faster | One Hand Sword#1 |
+| Mortuary Sword | 哀悼長劍 | 67 | dexterity 78 intelligence 0 level 67 strength 57 | attack_time 690 critical_strike_chance 500 physical_damage_max 67 physical_damage_min 40 range 13 | Parried Debuff lasts for an additional +1 second | One Hand Sword#1 |
 | Runic Shortsword | 符文短劍 | 48 | dexterity 55 intelligence 0 level 48 strength 40 | attack_time 667 critical_strike_chance 600 physical_damage_max 51 physical_damage_min 25 range 13 | +1 to maximum Sockets | One Hand Sword#1 |
-| Sabre | — | 71 | dexterity 88 intelligence 0 level 71 strength 67 | attack_time 645 critical_strike_chance 500 physical_damage_max 70 physical_damage_min 42 range 13 | — | One Hand Sword#1 |
+| Sabre | 軍刀 | 71 | dexterity 88 intelligence 0 level 71 strength 67 | attack_time 645 critical_strike_chance 500 physical_damage_max 70 physical_damage_min 42 range 13 | — | One Hand Sword#1 |
 | Sanctuary Sword | 聖域之劍 | 10 | dexterity 15 intelligence 0 level 10 strength 11 | attack_time 690 critical_strike_chance 500 physical_damage_max 17 physical_damage_min 10 range 13 | Parried Debuff lasts for an additional +1 second | One Hand Sword#1 |
 | Scimitar | 短彎刀 | 16 | dexterity 21 intelligence 0 level 16 strength 16 | attack_time 645 critical_strike_chance 500 physical_damage_max 23 physical_damage_min 14 range 13 | — | One Hand Sword#1 |
 | Shortsword | 短劍 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | attack_time 645 critical_strike_chance 500 physical_damage_max 9 physical_damage_min 6 range 13 | — | One Hand Sword#1 |
 | Sickle Sword | 鐮劍 | 27 | dexterity 33 intelligence 0 level 27 strength 24 | attack_time 714 critical_strike_chance 700 physical_damage_max 36 physical_damage_min 17 range 13 | 25% increased Melee Strike Range with this weapon | One Hand Sword#1 |
 | Slaughter Blade | 殘暴之刃 | 33 | dexterity 39 intelligence 0 level 33 strength 29 | attack_time 741 critical_strike_chance 500 physical_damage_max 43 physical_damage_min 29 range 13 | — | One Hand Sword#1 |
 | Treasured Blade | 貴重刀刃 | 37 | dexterity 44 intelligence 0 level 37 strength 32 | attack_time 690 critical_strike_chance 500 physical_damage_max 39 physical_damage_min 29 range 13 | (15-20)% increased Rarity of Items found | One Hand Sword#1 |
-| Vampiric Sword | — | 76 | dexterity 96 intelligence 0 level 76 strength 84 | attack_time 690 critical_strike_chance 500 physical_damage_max 64 physical_damage_min 43 range 13 | Your Strikes are Vampirically Boosted once every 6 seconds | One Hand Sword#1 |
+| Vampiric Sword | 血族長劍 | 76 | dexterity 96 intelligence 0 level 76 strength 84 | attack_time 690 critical_strike_chance 500 physical_damage_max 64 physical_damage_min 43 range 13 | Your Strikes are Vampirically Boosted once every 6 seconds | One Hand Sword#1 |
 
 ## 词缀池 One Hand Sword#1
 
@@ -190,7 +190,7 @@
 | T3 | of Conflict | 36 | +2 to Level of all Melee Skills | 未知 |
 | T4 | of Dueling | 18 | +1 to Level of all Melee Skills | 未知 |
 
-#### GloryOnKill:Generate # Glory when you kill an enemy(交易网站 explicit.stat_1702986429;繁中 无)
+#### GloryOnKill:Generate # Glory when you kill an enemy(交易网站 explicit.stat_1702986429;繁中 當你擊殺一名敵人時生成#榮耀)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

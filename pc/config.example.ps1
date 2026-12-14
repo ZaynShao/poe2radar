@@ -7,3 +7,9 @@ $EnglishGamePath = 'data/balance/baseitemtypes.datc64'   # 英文名字表(白�
 $Python   = 'py'                                    # 或 python 的完整路径
 $PythonArgs = @('-3')                               # 用 python.exe 时改成 @()
 $Separator = ' '                                    # 名字与价格之间的分隔
+
+# --- NAS 价签同步(可选,sync_price_labels.ps1 用)---
+# 留空 = 不启用 NAS,保持原来从 git 拉 names.csv 的方式不变。
+# 填了才会从 NAS 取价签;此时 sync 脚本是发车判据,NAS 不通不会回退到 git 再 apply。
+$NasLabelsRoot = ''                                 # 例:'\\NAS-HOST\NAS-SHARE\poe2radar\price-labels'
+$LeagueSlug    = 'conquerorsofwraeclast'            # 要同步哪个联赛(与 NAS 上的子目录名一致)

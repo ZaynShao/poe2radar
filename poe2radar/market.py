@@ -147,22 +147,33 @@ def _pct(before: Optional[float], after: Optional[float]) -> Optional[float]:
     return round((after - before) / abs(before) * 100, 2)
 
 
+class MainSkillCalibrated(RuntimeError):
+    """引擎载入 build 时暗中把主技能换成了别的组:前沿会基于错误技能,必须取消模拟。
+    专门一类,好跟普通引擎故障(超时、退出码、交易错误)区分开,不被 except RuntimeError 误吞。"""
+
+
 def pick_main_skill(code: str, main_skill: Optional[str]) -> str:
-    """把 build 的主技能组指到 main_skill,返回新的 build 码。build 里有技能宝石却没说按哪个算 → 报错;
-    没有技能宝石的 build(技能没导入)原样返回,只能按引擎补的默认攻击算。"""
+    """把 build 的主技能组指到 main_skill,返回新的 build 码。按哪个技能算增益必须明确:
+    build 没有技能宝石(技能没导入)→ 报错,不回退到默认攻击;有技能却没说 main_skill → 报错并列出候选。"""
     xml = pobxml.decode(code)
     names = [n for n in pobxml.skill_names(xml) if n]
-    if not names and not main_skill:
-        return code
+    if not names:
+        raise ValueError("这份 build 没有技能宝石,无法按主技能算增益;不回退到默认攻击,请换一份带技能的 build")
     if not main_skill:
         raise ValueError(f"这份 build 有 {len(names)} 个技能,要用 main_skill 说明增益按哪个算:{'、'.join(names)}")
     return pobxml.encode(pobxml.set_main_skill(xml, main_skill))
 
 
-def simulate_rows(rows: List[Dict], slot: str, build_code_file: Path, runner=None) -> Dict:
+def simulate_rows(rows: List[Dict], slot: str, build_code_file: Path, runner=None,
+                  preloaded_warnings=None) -> Dict:
     """逐件换上去模拟(不保存到 build)。用结果里换装前后的主 DPS 与有效生命算百分比;单件失败记下原因,不中断。
-    返回 load_warnings(载入时引擎自己做的修正,比如主技能没伤害时改成别的技能)和 baseline(换装前的绝对值)。"""
-    loaded = simulate.run(["load", "--file", str(build_code_file)], runner)
+    返回 load_warnings(载入时引擎自己做的修正,比如主技能没伤害时改成别的技能)和 baseline(换装前的绝对值)。
+    preloaded_warnings: 外部已做过 load 时传入 fixupWarnings 列表,跳过内部 load(守护进程只载入一次)。"""
+    if preloaded_warnings is None:
+        loaded = simulate.run(["load", "--file", str(build_code_file)], runner)
+        lw: List[str] = list(loaded.get("fixupWarnings") or [])
+    else:
+        lw = list(preloaded_warnings)
     base: Dict[str, float] = {}
     for r in rows:
         with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False, encoding="utf-8") as fh:
@@ -183,7 +194,7 @@ def simulate_rows(rows: List[Dict], slot: str, build_code_file: Path, runner=Non
             r["sim"] = {"error": str(e)[:300]}
         finally:
             os.unlink(fh.name)
-    return {"load_warnings": list(loaded.get("fixupWarnings") or []), "baseline": base}
+    return {"load_warnings": lw, "baseline": base}
 
 
 def mark_frontier(rows: List[Dict], key: str = "dps_pct") -> None:
@@ -201,22 +212,36 @@ def run(client, league: str, query: Dict, rates: Dict[str, float], fetch: int = 
         note: str = "", runner=None, out_dir: Path = OUT, today: Optional[str] = None,
         main_skill: Optional[str] = None) -> Dict:
     sim = bool(slot and build_code_file)
-    if sim:                                   # 先核对主技能,再花交易站额度
+    sim_file: Optional[Path] = None
+    if sim:
+        # AW-C7 preflight:pick_main_skill 在花交易站额度之前校验主技能——没技能宝石或没指定 main_skill
+        # 都报错(有技能时列出候选),一律不回退到默认攻击
         code = Path(build_code_file).read_text(encoding="utf-8")
         picked = pick_main_skill(code, main_skill)
-    res = search(client, league, query, rates, fetch)
-    rec = {"id": "", "ts": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "kind": "market", "note": note,
-           "league": league, "query": query, **res}
-    if sim:
         with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False, encoding="utf-8") as fh:
             fh.write(picked)
-        try:
-            info = simulate_rows(rec["rows"], slot, Path(fh.name), runner)
-        finally:
-            os.unlink(fh.name)
-        mark_frontier(rec["rows"], objective)
-        rec.update(slot=slot, objective=objective, main_skill=main_skill, build=simulate.build_block(code, build_meta),
-                   **info)
+        sim_file = Path(fh.name)
+    try:
+        res = search(client, league, query, rates, fetch)
+        rec = {"id": "", "ts": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "kind": "market",
+               "note": note, "league": league, "query": query, **res}
+        if sim:
+            # 引擎 load 在交易站搜索之后、what-if 之前;每次 run() 独立载入,避免守护进程被并发调用覆盖
+            loaded = simulate.run(["load", "--file", str(sim_file)], runner)
+            load_warnings = list(loaded.get("fixupWarnings") or [])
+            # 若引擎暗中换了主技能,立即拒绝,不跑任何 what-if
+            if any("Main skill calibrated" in w for w in load_warnings):
+                raise MainSkillCalibrated(
+                    f"引擎载入时切换了主技能(fixupWarnings: {load_warnings!r});"
+                    "前沿基于错误技能,模拟已取消。搜索额度已用。"
+                )
+            info = simulate_rows(rec["rows"], slot, sim_file, runner, preloaded_warnings=load_warnings)
+            mark_frontier(rec["rows"], objective)
+            rec.update(slot=slot, objective=objective, main_skill=main_skill,
+                       build=simulate.build_block(code, build_meta), **info)
+    finally:
+        if sim_file is not None and sim_file.exists():
+            sim_file.unlink()
     return simulate.write_record(rec, out_dir, today or datetime.now().strftime("%Y-%m-%d"))
 
 
@@ -240,7 +265,7 @@ def render(rec: Dict) -> str:
                      f"(需求 {r['req_level']},面板 DPS {r['dps']}) {sim}".rstrip())
     if rec.get("slot"):
         lines.append(f"增益按主技能 {rec['main_skill']} 算" if rec.get("main_skill")
-                     else "这份 build 没有技能宝石,增益是按引擎补的默认攻击算的")
+                     else "这份存档没有记录主技能,无法确认增益按哪个技能算")      # 旧存档(如 001)缺字段:别谎称某个技能
         lines.extend(f"引擎载入时的修正:{w}" for w in rec.get("load_warnings") or [])
         base = rec.get("baseline") or {}
         if base:
@@ -312,6 +337,9 @@ def main(argv=None) -> int:
                   out_dir=Path(a.out), main_skill=a.main_skill)
     except ValueError as e:
         print(f"没有查询:{e}")
+        return 2
+    except MainSkillCalibrated as e:
+        print(f"模拟已取消:{e}")
         return 2
     except (NetworkError, RateLimitHit, TradeError, SessionInvalid) as e:
         print(f"查询没有完成:{type(e).__name__}: {e}(没有重试)")

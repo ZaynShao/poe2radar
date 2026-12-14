@@ -150,22 +150,25 @@ def test_pick_main_skill_requires_an_explicit_choice_when_build_has_skills():
     picked = market.pick_main_skill(code, "Shadow Assault")
     assert pobxml.build_info(pobxml.decode(picked))["main_skill"] == "Shadow Assault"
     bare = pobxml.encode(NO_SKILL_XML)
-    assert market.pick_main_skill(bare, None) == bare            # 没有技能宝石的旧导入:原样,按默认攻击算
-    with pytest.raises(ValueError, match="没有技能"):
+    with pytest.raises(ValueError, match="没有技能"):             # 没技能宝石:拒绝,不回退默认攻击
+        market.pick_main_skill(bare, None)
+    with pytest.raises(ValueError, match="没有技能"):             # 给了名字也一样拒绝(zero names regardless of name)
         market.pick_main_skill(bare, "Shadow Assault")
 
 
 def test_run_checks_main_skill_before_spending_any_trade_call(tmp_path):
+    """有技能却没指定 main_skill:在交易站搜索之前报错,且报错要列出候选(blanket None 检查会把列表吞掉)。"""
     build = tmp_path / "b.txt"
     build.write_text(pobxml.encode(SKILL_XML), encoding="utf-8")
     client = FakeClient(2)
-    with pytest.raises(ValueError, match="main_skill"):
+    with pytest.raises(ValueError, match="main_skill.*Bloodstalker、Shadow Assault"):
         market.run(client, "Lg", market.build_query("weapon.dagger"), RATES, slot="Weapon 1", build_code_file=build,
                    out_dir=tmp_path / "out", today="2026-12-14")
     assert client.calls == []
 
 
 def test_run_simulates_against_chosen_main_skill_and_records_it(tmp_path):
+    """无校准警告时:load 传入正确主技能,what-if 跑完,结果正确写入。"""
     code = pobxml.encode(SKILL_XML)
     build = tmp_path / "b.txt"
     build.write_text(code, encoding="utf-8")
@@ -174,7 +177,7 @@ def test_run_simulates_against_chosen_main_skill_and_records_it(tmp_path):
     def runner(cmd):
         if cmd[3] == "load":
             loaded.append(pobxml.build_info(pobxml.decode(open(cmd[5], encoding="utf-8").read()))["main_skill"])
-            return json.dumps({"ok": True, "fixupWarnings": ["[#2536] Main skill calibrated to group #3 'Dagger Stab'"]})
+            return json.dumps({"ok": True})   # no calibration
         return json.dumps({"ok": True, "before": {"primaryDpsKey": "CombinedDPS", "primaryDps": 100.0, "totalEhp": 500.0},
                            "after": {"primaryDpsKey": "CombinedDPS", "primaryDps": 120.0, "totalEhp": 500.0}})
 
@@ -183,19 +186,83 @@ def test_run_simulates_against_chosen_main_skill_and_records_it(tmp_path):
                      today="2026-12-14")
     assert loaded == ["Shadow Assault"]
     assert rec["main_skill"] == "Shadow Assault" and rec["rows"][0]["sim"]["dps_pct"] == 20.0
-    assert rec["build"]["sha"] == simulate.build_block(code, None)["sha"]      # 记的是导入的那份 build,不随主技能变
-    assert rec["load_warnings"] == ["[#2536] Main skill calibrated to group #3 'Dagger Stab'"]   # 引擎改了主技能要留痕
-    assert rec["baseline"] == {"dps": 100.0}
-    assert "Shadow Assault" in market.render(rec) and "Dagger Stab" in market.render(rec)
+    assert rec["build"]["sha"] == simulate.build_block(code, None)["sha"]
+    assert rec["load_warnings"] == [] and rec["baseline"] == {"dps": 100.0}
+    assert any(r.get("frontier") for r in rec["rows"])
 
 
-def test_run_says_so_when_build_has_no_skill_gems(tmp_path):
+def test_run_rejects_simulation_when_engine_calibrates_main_skill(tmp_path):
+    """引擎载入时切换了主技能:立即 RuntimeError,不跑任何 what-if,搜索额度已用须如实报告。"""
+    code = pobxml.encode(SKILL_XML)
+    build = tmp_path / "b.txt"
+    build.write_text(code, encoding="utf-8")
+    what_if_calls = []
+
+    def runner(cmd):
+        if cmd[3] == "load":
+            return json.dumps({"ok": True, "fixupWarnings": ["[#2536] Main skill calibrated to group #3 'Dagger Stab'"]})
+        what_if_calls.append(cmd)
+        return json.dumps({"ok": True, "before": {}, "after": {}})
+
+    client = FakeClient(2)
+    with pytest.raises(market.MainSkillCalibrated, match="切换了主技能"):   # 专门一类,不是泛 RuntimeError
+        market.run(client, "Lg", market.build_query("weapon.dagger"), RATES, slot="Weapon 1",
+                   build_code_file=build, main_skill="Shadow Assault", runner=runner,
+                   out_dir=tmp_path / "out", today="2026-12-14")
+    assert what_if_calls == []          # 一次 what-if 都没跑
+    assert any(c[0] == "search" for c in client.calls)   # 搜索已经发生
+
+
+def test_run_rejects_slot_without_main_skill_including_skill_less_build(tmp_path):
+    """slot/build 路径:没有技能宝石的旧 build 也必须在交易站搜索之前报错,不回退到默认攻击。"""
     build = tmp_path / "b.txt"
     build.write_text(pobxml.encode(NO_SKILL_XML), encoding="utf-8")
-    runner = lambda cmd: json.dumps({"ok": True, "before": {"primaryDps": 1.0}, "after": {"primaryDps": 1.0}})
-    rec = market.run(FakeClient(1), "Lg", market.build_query("weapon.dagger"), RATES, slot="Weapon 1",
-                     build_code_file=build, runner=runner, out_dir=tmp_path / "out", today="2026-12-14")
-    assert rec["main_skill"] is None and "默认攻击" in market.render(rec)
+    client = FakeClient(1)
+    with pytest.raises(ValueError, match="没有技能"):
+        market.run(client, "Lg", market.build_query("weapon.dagger"), RATES, slot="Weapon 1",
+                   build_code_file=build, out_dir=tmp_path / "out", today="2026-12-14")
+    assert client.calls == []   # 没有花交易站额度
+
+
+def test_render_historical_record_without_main_skill_is_honest():
+    """旧存档(如 2026-12-14-001)可能没有 main_skill 字段:渲染不能崩,也不能谎称按某个命名技能算。"""
+    rec = {"league": "Lg", "total": 1, "url": "u", "id": "2026-12-14-001",
+           "calls": {"search": 1, "fetch": 1}, "slot": "Weapon 1", "objective": "dps_pct",
+           "rows": [{"price": "3 chaos", "name": "A", "base": "Engraved Knife", "req_level": 27, "dps": 100,
+                     "sim": {"dps_key": "CombinedDPS", "dps_pct": 10.0}}]}
+    text = market.render(rec)                      # 缺 main_skill 字段不应 KeyError
+    assert "增益按主技能" not in text              # 不谎称按某个命名技能算
+    assert "没有记录主技能" in text
+
+
+def test_run_loads_engine_after_search_and_frontier_shown_without_calibration(tmp_path):
+    """引擎 load 在交易站 search 之后、what-if 之前;没有校准警告时前沿正常展示。"""
+    code = pobxml.encode(SKILL_XML)
+    build = tmp_path / "b.txt"
+    build.write_text(code, encoding="utf-8")
+    events = []
+
+    class OrderClient(FakeClient):
+        def search(self, league, query):
+            events.append("search")
+            return super().search(league, query)
+
+    def runner(cmd):
+        if cmd[3] == "load":
+            events.append("load")
+            return json.dumps({"ok": True})   # no calibration warning
+        events.append("what-if")
+        return json.dumps({"ok": True, "before": {"primaryDpsKey": "CombinedDPS", "primaryDps": 100.0, "totalEhp": 500.0},
+                           "after": {"primaryDpsKey": "CombinedDPS", "primaryDps": 130.0, "totalEhp": 500.0}})
+
+    client = OrderClient(2)
+    rec = market.run(client, "Lg", market.build_query("weapon.dagger"), RATES, slot="Weapon 1",
+                     build_code_file=build, main_skill="Shadow Assault", runner=runner,
+                     out_dir=tmp_path / "out", today="2026-12-14")
+    assert events[0] == "search" and events[1] == "load"   # 交易站搜索先于引擎载入
+    assert rec["load_warnings"] == []
+    # 无校准警告 → 前沿正常标注
+    assert any(r.get("frontier") for r in rec["rows"])
 
 
 def test_simulate_rows_keeps_hit_and_dot_changes_so_objective_can_be_either(tmp_path):

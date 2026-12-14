@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-14T14:05Z",
+ "checked_at": "2026-12-14T16:25Z",
  "where": "GitHub Actions",
  "results": [
   {
@@ -12,7 +12,7 @@
    "current": "1.0.0 Hotfix 8",
    "upstream": "1.0.0 Hotfix 9",
    "action": "读官方补丁说明,改 data/ref/game_version.json:version 写三段(热修不升三段号),patch 写完整热修号 (如“1.0.0 Hotfix 5”);补丁改到数值的,把相关 KN 标“可能过期”。三段号变了,摘要的知识库版本落后提醒会自动列出要复核的条目。",
-   "note": "各上游:poepatchnotes.com 1.0.0 Hotfix 8;poe2k.com 1.0.0 Hotfix 9。",
+   "note": "各上游:poepatchnotes.com 1.0.0 Hotfix 9;poe2k.com 1.0.0 Hotfix 9。",
    "status": "落后"
   },
   {
@@ -85,7 +85,7 @@
     "docs/book"
    ],
    "current": "7b984ec1ccce",
-   "upstream": "cf9a435e2075",
+   "upstream": "c74fd3c9fc8f",
    "action": "交易网站元数据变了(Mac 每轮刷新 data/ref),按 docs/book/维护.md 刷新说明书。",
    "status": "落后"
   },
@@ -99,7 +99,7 @@
     "poe2radar.filtergen",
     "poe2radar.sample"
    ],
-   "current": "2026-12-14T02:06Z(12 小时前)",
+   "current": "2026-12-14T14:05Z(2 小时前)",
    "upstream": "≤30 小时",
    "status": "最新"
   },
@@ -111,7 +111,7 @@
     "过滤器价位档",
     "摘要 Divine 锚"
    ],
-   "current": "2026-12-14T08:05Z(6 小时前)",
+   "current": "2026-12-14T08:05Z(8 小时前)",
    "upstream": "≤9 小时",
    "status": "最新"
   },

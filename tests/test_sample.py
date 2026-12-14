@@ -168,7 +168,7 @@ def test_network_error_stops_round_but_round_is_recorded(tmp_path):
     assert day["rounds"][0]["stopped"].startswith("NetworkError")
     latest = json.loads((tmp_path / "standard" / "latest.json").read_text())
     assert latest["last_round"] == {"ts": "2026-12-12T08:05:00Z", "results": 0,
-                                    "stopped": s["stopped"], "errors": []}
+                                    "stopped": s["stopped"], "errors": [], "capped": False, "requests": 2}
 
 
 def test_unexpected_exception_still_records_round(tmp_path):
@@ -202,3 +202,97 @@ def test_main_records_round_when_preparation_fails(tmp_path, monkeypatch):
     latest = json.loads((d / "latest.json").read_text())
     assert latest["updated"] == seed_ts                           # 价格数据没变,只记下失败的这一轮
     assert "RuntimeError" in latest["last_round"]["stopped"] and latest["last_round"]["ts"] >= latest["updated"]
+
+
+class RatedClient(FakeClient):
+    """像真客户端一样,每次响应后把限速头放在 last_rate 上。"""
+    last_rate = {}
+
+    def search(self, league, query):
+        r = super().search(league, query)
+        self.last_rate = {"x-rate-limit-ip": "5:10:60", "x-rate-limit-ip-state": f"{len(self.calls)}:10:0"}
+        return r
+
+    def fetch(self, ids, query_id):
+        r = super().fetch(ids, query_id)
+        self.last_rate = {"x-rate-limit-ip": "12:4:60", "x-rate-limit-ip-state": f"{len(self.calls)}:4:0"}
+        return r
+
+
+def test_run_stops_before_a_step_that_would_exceed_the_request_budget(tmp_path):
+    c = FakeClient(n=16)                                   # 每步 1 次 search + 2 次 fetch = 3 次请求
+    s = run("Standard", [T, dict(T, id="boots-2")], c, RATES, div_ex=200, out_dir=tmp_path,
+            ts="2026-12-11T02:00:00Z", max_requests=7)
+    assert s["results"] == 2 and s["capped"] is True and s["stopped"] is None
+    assert len(c.calls) == 6                               # 第 3 步要 3 次,6+3>7,一次都不发
+    rd = json.loads((tmp_path / "standard" / "2026-12-11.json").read_text())["rounds"][0]
+    assert rd["capped"] is True and rd["requests"] == 6 and rd["stopped"] is None
+    lr = json.loads((tmp_path / "standard" / "latest.json").read_text())["last_round"]
+    assert lr["capped"] is True and lr["requests"] == 6 and lr["results"] == 2
+
+
+def test_run_without_budget_samples_everything_and_is_not_capped(tmp_path):
+    c = FakeClient(n=16)
+    s = run("Standard", [T, dict(T, id="boots-2")], c, RATES, div_ex=200, out_dir=tmp_path,
+            ts="2026-12-11T02:00:00Z")
+    assert s["results"] == 4 and s["capped"] is False and len(c.calls) == 12
+    rd = json.loads((tmp_path / "standard" / "2026-12-11.json").read_text())["rounds"][0]
+    assert rd["capped"] is False and rd["requests"] == 12
+
+
+def test_capped_round_resumes_with_the_templates_it_left_out(tmp_path):
+    ts2 = "2026-12-11T08:00:00Z"
+    run("Standard", [T, dict(T, id="boots-2")], FakeClient(n=16), RATES, div_ex=200, out_dir=tmp_path,
+        ts="2026-12-11T02:00:00Z", max_requests=6)         # 只够第一个模板的 2 步
+    run("Standard", [T, dict(T, id="boots-2")], FakeClient(n=16), RATES, div_ex=200, out_dir=tmp_path,
+        ts=ts2, max_requests=6)
+    rounds = json.loads((tmp_path / "standard" / "2026-12-11.json").read_text())["rounds"]
+    assert {r["template"] for r in rounds[0]["results"]} == {"boots-ms-res"}
+    assert {r["template"] for r in rounds[1]["results"]} == {"boots-2"}
+
+
+def test_round_records_the_last_rate_limit_headers_of_search_and_fetch(tmp_path):
+    c = RatedClient(n=16)
+    run("Standard", [T], c, RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T02:00:00Z", max_requests=3)
+    rd = json.loads((tmp_path / "standard" / "2026-12-11.json").read_text())["rounds"][0]
+    assert rd["rate"] == {"search": {"x-rate-limit-ip": "5:10:60", "x-rate-limit-ip-state": "1:10:0"},
+                          "fetch": {"x-rate-limit-ip": "12:4:60", "x-rate-limit-ip-state": "3:4:0"}}
+
+
+def test_rate_limit_stop_is_not_reported_as_capped(tmp_path):
+    c = FakeClient(n=16, fail_after=1)
+    s = run("Standard", [T], c, RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T02:00:00Z", max_requests=24)
+    assert s["stopped"].startswith("RateLimitHit") and s["capped"] is False
+
+
+def _main_env(tmp_path, monkeypatch, n_templates):
+    """给 main() 搭一个不联网的环境:假定价锚、假客户端、n 个各 2 步的模板。返回假客户端。"""
+    import yaml
+
+    import poe2radar.anchor as anchor
+    import poe2radar.sample as sample
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / "data" / "ref").mkdir(parents=True)
+    (tmp_path / "data" / "ref" / "leagues.json").write_text(json.dumps({"result": [{"id": "Standard"}]}))
+    (tmp_path / "t.yaml").write_text(yaml.safe_dump(
+        {"templates": [dict(T, id=f"boots-{i}") for i in range(n_templates)]}, allow_unicode=True), encoding="utf-8")
+    monkeypatch.setattr(anchor, "anchor_for", lambda league: {"div_ex": 200, "ex_per_chaos": 6.0, "source": "测试"})
+    c = FakeClient(n=16)
+    monkeypatch.setattr(sample, "TradeClient", lambda *a, **k: c)
+    return c
+
+
+def test_main_stops_at_the_default_request_budget_and_exits_zero(tmp_path, monkeypatch, capsys):
+    from poe2radar.sample import ROUND_REQUEST_BUDGET, main
+    c = _main_env(tmp_path, monkeypatch, n_templates=20)   # 40 步 = 120 次请求,远超上限
+    assert main(["--templates", "t.yaml"]) == 0            # 主动停不算失败
+    assert len(c.calls) == ROUND_REQUEST_BUDGET - ROUND_REQUEST_BUDGET % 3 and len(c.calls) <= ROUND_REQUEST_BUDGET
+    out = capsys.readouterr().out
+    assert f"达到本轮请求上限 {ROUND_REQUEST_BUDGET}" in out and "主动停" in out and "中途停止" not in out
+
+
+def test_main_max_requests_zero_means_no_budget(tmp_path, monkeypatch, capsys):
+    from poe2radar.sample import main
+    c = _main_env(tmp_path, monkeypatch, n_templates=20)
+    assert main(["--templates", "t.yaml", "--max-requests", "0"]) == 0
+    assert len(c.calls) == 120 and "无中断" in capsys.readouterr().out

@@ -4,11 +4,13 @@
 受限(RateLimitHit)、被拒(SessionInvalid)、网络出错(NetworkError)或任何意外异常都立即停止本轮
 (不重试);单个查询出错(TradeError)跳过该模板。无论哪种,这一轮都照常落盘并在 latest.last_round 写明原因;
 抽样前的准备(选联赛之后的定价锚、汇率等)失败也记一轮失败。
+每轮有请求上限(--max-requests,默认 ROUND_REQUEST_BUDGET):再抽一步就会超过时主动停,记 capped,不算失败;
+没抽到的模板下一轮按“最久没抽的先抽”接着来。
 输出:
   data/templates/<联赛 slug>/<日期>.json   当天每一轮的全部结果(rounds 列表,追加)
   data/templates/<联赛 slug>/latest.json  每个模板每一步的最新汇总 + 值不值得 + 市场闸状态
 
-用法(Mac,匿名直连):python -m poe2radar.sample [--league auto] [--only boots-ms-res,...]
+用法(Mac,匿名直连):python -m poe2radar.sample [--league auto] [--only boots-ms-res,...] [--max-requests 24]
 """
 import argparse
 import json
@@ -26,6 +28,33 @@ from poe2radar.trade import NetworkError, RateLimitHit, SessionInvalid, TradeCli
 
 FETCH_TOP = 20
 MIN_LIST_DIV = 0.05      # 低于这个价不值得挂单(用户可改)
+STEP_MAX_REQUESTS = 1 + (FETCH_TOP + 9) // 10     # 一步最多 1 次 search + 2 次 fetch
+# 每轮最多发这么多次请求就主动停。依据:2026-12-12 至 12-14 被 429 打断的 5 轮,出事前已完成 33–36 次请求
+# (10 秒一发、连着发 340–360 秒),每次罚 600 秒且 429 响应不带限速头,是哪条规则没查明;取 24 留三成余量,
+# 也给紧接着跑的挂单追踪留几次。0 = 不设上限。等每轮记下的限速头(rounds[].rate)攒够了再据此调。
+ROUND_REQUEST_BUDGET = 24
+
+
+class _Meter:
+    """包一层交易站客户端:数本轮发了多少次请求,并记下 search / fetch 各自最近一次带限速头的响应。"""
+
+    def __init__(self, client):
+        self._client, self.sent, self.rate = client, 0, {}
+
+    def _call(self, kind: str, fn, *args):
+        self.sent += 1
+        try:
+            return fn(*args)
+        finally:
+            seen = getattr(self._client, "last_rate", None)
+            if seen:                       # 429 响应不带限速头:保留出事前最后一次看到的
+                self.rate[kind] = dict(seen)
+
+    def search(self, league, query):
+        return self._call("search", self._client.search, league, query)
+
+    def fetch(self, ids, query_id):
+        return self._call("fetch", self._client.fetch, ids, query_id)
 
 
 def build_query(t: Dict, step: Dict, status: str = "securable") -> Dict:
@@ -115,14 +144,19 @@ def is_due(t: Dict, last_ts: Optional[str], now_ts: str) -> bool:
 
 
 def run(league: str, templates: List[Dict], client, rates: Dict[str, float], div_ex: float,
-        out_dir: Path, ts: Optional[str] = None, values: Optional[Dict[str, float]] = None) -> Dict:
+        out_dir: Path, ts: Optional[str] = None, values: Optional[Dict[str, float]] = None,
+        max_requests: int = 0) -> Dict:
     ts = ts or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    results, stopped, errors = [], None, []
+    results, stopped, errors, capped = [], None, [], False
+    client = _Meter(client)
     last = _last_sampled(Path(out_dir) / slug(league))
     for t in order_by_staleness(templates, Path(out_dir) / slug(league)):
         if t.get("status") == "retired" or not is_due(t, last.get(t["id"]), ts):
             continue
         for step in expand_steps(t):
+            if max_requests and client.sent + STEP_MAX_REQUESTS > max_requests:
+                capped = True              # 再抽一步可能超过本轮上限:主动停,不去撞限速
+                break
             try:
                 results.append(sample_step(client, league, t, step, rates, div_ex, ts, values))
             except (RateLimitHit, SessionInvalid, NetworkError) as e:
@@ -134,18 +168,21 @@ def run(league: str, templates: List[Dict], client, rates: Dict[str, float], div
             except Exception as e:           # 意外异常(程序 bug 等):停下本轮,但照常落盘,不能无声退出
                 stopped = f"{type(e).__name__}: {str(e)[:300]}(模板 {t['id']} 步骤 {step['key']})"
                 break
-        if stopped:
+        if stopped or capped:
             break
     league_dir = Path(out_dir) / slug(league)
     league_dir.mkdir(parents=True, exist_ok=True)
     day_file = league_dir / f"{ts[:10]}.json"
     day = json.loads(day_file.read_text(encoding="utf-8")) if day_file.exists() else {"league": league, "rounds": []}
     day["rounds"].append({"ts": ts, "div_ex": div_ex, "unit_div": values or unit_values(div_ex), "stopped": stopped,
+                          "capped": capped, "requests": client.sent, "rate": client.rate,
                           "errors": errors, "results": results})
     day_file.write_text(json.dumps(day, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     _write_latest(league_dir, league, templates, div_ex, ts, values,
-                  last_round={"ts": ts, "results": len(results), "stopped": stopped, "errors": errors})
-    return {"results": len(results), "stopped": stopped, "errors": errors, "day_file": str(day_file)}
+                  last_round={"ts": ts, "results": len(results), "stopped": stopped, "errors": errors,
+                              "capped": capped, "requests": client.sent})
+    return {"results": len(results), "stopped": stopped, "errors": errors, "day_file": str(day_file),
+            "capped": capped, "requests": client.sent}
 
 
 def record_failed_round(league: str, out_dir: Path, reason: str, ts: Optional[str] = None) -> Path:
@@ -193,6 +230,8 @@ def main(argv=None) -> int:
     ap.add_argument("--out", default="data/templates")
     ap.add_argument("--only", default="", help="只抽这些模板 id,逗号分隔")
     ap.add_argument("--lock", default="state/anon.lock")
+    ap.add_argument("--max-requests", type=int, default=ROUND_REQUEST_BUDGET,
+                    help="本轮最多发多少次请求,再抽一步会超过就主动停;0 = 不设上限")
     a = ap.parse_args(argv)
     league = a.league
     if league == "auto":
@@ -219,10 +258,17 @@ def main(argv=None) -> int:
         print(f"{league}:本轮抽样失败,0 步;{reason} → 已记入 {f}")
         return 2
     t0 = time.time()
-    s = run(league, templates, client, rates, anc["div_ex"], Path(a.out), values=values)
+    s = run(league, templates, client, rates, anc["div_ex"], Path(a.out), values=values,
+            max_requests=a.max_requests)
+    if s["stopped"]:
+        how = "中途停止:" + s["stopped"]
+    elif s["capped"]:
+        how = f"达到本轮请求上限 {a.max_requests}(已发 {s['requests']} 次),主动停,没抽到的模板下一轮接着抽"
+    else:
+        how = "无中断"
     print(f"{league}:{s['results']} 步完成,用时 {time.time() - t0:.0f} 秒;1 Div = {anc['div_ex']:.0f} Ex"
           + (f";1 C = {anc['ex_per_chaos']:.2f} Ex" if anc.get('ex_per_chaos') else ";缺 C 汇率") +
-          f"({anc['source']});{'中途停止:' + s['stopped'] if s['stopped'] else '无中断'};"
+          f"({anc['source']});{how};"
           f"查询出错跳过 {len(s['errors'])} 个模板 → {s['day_file']}")
     for e in s["errors"]:
         print(f"  跳过 {e['template']}({e['step']}):{e['error']}")

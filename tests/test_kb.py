@@ -206,6 +206,11 @@ def test_yaml_error_is_readable(tmp_path, monkeypatch, capsys):
     assert "entries.yaml: YAML 格式错(第" in err and "Traceback" not in err
 
 
+def test_norm_version_pads_to_three():
+    assert kb.norm_version("1.0") == "1.0.0" and kb.norm_version("0.5") == "0.5.0"
+    assert kb.norm_version("0.5.5.10") == "0.5.5" and kb.norm_version(None) == "None"
+
+
 def test_norm_version_used_for_lag_and_sim(tmp_path):
     assert kb.norm_version("0.5.5.10") == "0.5.5" and kb.norm_version("0.5.5") == "0.5.5"
     assert kb.version_lag([E(game_version="0.5.5")], "0.5.5.10") == []
@@ -222,6 +227,15 @@ def test_measured_n_must_be_on_non_user_evidence(tmp_path):
     assert any("样本量" in x for x in kb.check([e], tmp_path))
     ok = E(confidence="实测", evidence=[{"type": "url", "ref": "https://x", "n": 30}])
     assert kb.check([ok], tmp_path) == []
+
+
+def test_measured_n_not_satisfied_by_ref_evidence(tmp_path):
+    from poe2radar import kb
+    d = tmp_path / "data/research/refs"
+    d.mkdir(parents=True)
+    (d / "X.json").write_text("{}", encoding="utf-8")
+    e = E(confidence="实测", evidence=[{"type": "ref", "ref": "X", "n": 3}, {"type": "doc", "ref": "docs/x.md"}])
+    assert any("实测" in x for x in kb.check([e], tmp_path))
 
 
 def test_applies_to_required_and_valid(tmp_path):
@@ -285,3 +299,23 @@ def test_find_cli(tmp_path, monkeypatch, capsys):
     assert out.index("KN-0001") < out.index("KN-0002")
     assert kb.main(["find", "--applies", "rules"]) == 0 and "没有" in capsys.readouterr().out
     assert kb.main(["find", "--applies", "瞎写"]) == 1
+
+
+def test_ref_evidence_must_exist(tmp_path):
+    e = E(evidence=[{"type": "ref", "ref": "2026-12-14-001"}, {"type": "doc", "ref": "docs/x.md"}])
+    assert any("参考 build 2026-12-14-001 不存在" in x for x in kb.check([e], tmp_path))
+    d = tmp_path / "data/research/refs"
+    d.mkdir(parents=True)
+    (d / "2026-12-14-001.json").write_text("{}", encoding="utf-8")
+    assert kb.check([e], tmp_path) == []
+
+
+def test_ref_only_evidence_max_inferred(tmp_path):
+    d = tmp_path / "data/research/refs"
+    d.mkdir(parents=True)
+    (d / "X.json").write_text("{}", encoding="utf-8")
+    ev = [{"type": "ref", "ref": "X", "n": 3}]
+    assert any("只有参考 build" in x for x in kb.check([E(confidence="实测", evidence=ev)], tmp_path))
+    assert kb.check([E(confidence="推算", evidence=ev)], tmp_path) == []
+    assert any("缺 ref 编号" in x and "None" not in x for x in kb.check([E(evidence=[{"type": "ref"}])], tmp_path))
+    assert any("缺 ref 编号" in x for x in kb.check([E(evidence=[{"type": "ref", "ref": ""}])], tmp_path))

@@ -13,6 +13,7 @@
   evidence:
     - {type: sim, ref: 2026-12-12-001}          # data/research/sims/<ref>.json
     - {type: data, ref: data/research/deadeye/latest.json, n: 120}
+    - {type: ref, ref: 2026-12-14-001}   # data/research/refs/<ref>.json,参考 build(RB 规格)
   game_version: 1.0.0          # 写三段(如 1.0.0);比较时只取前三段,1.0.0.2 视同 1.0.0
   checked: 2026-12-12
   status: 有效                 # 有效 / 可能过期 / 已推翻
@@ -56,6 +57,7 @@ python -m poe2radar.kb find --applies templates [--q 移速] [--ref "Divine Orb"
 - **只有用户说法(`type: user`)的依据只能标“传说”**,其他任何可信度都不接受(实测也不行)。用户的游戏体感记“传说”。
 - 推翻旧结论不删:改 `status: 已推翻` + `replaced_by: <新编号>`(不能指向自己),新条目写清为什么推翻。
 - 补丁/说明书更新后跑 `python -m poe2radar.kb mark-stale`:它先过校验(未过则不改写),再按变更页的完整清单(同名 `.json`)把 refs 相关的“有效”结论标“可能过期”。被标的逐条复核(重新模拟或找新依据),复核后改回“有效”并更新 `checked`,或推翻。
+- `type: ref`(参考 build)只说明“参考了谁的 build”,本身不是模拟依据:可信度标“模拟”仍须引用 `type: sim` 的模拟存档;只有 ref 没有 sim 的,最高“推算”。
 
 ## 校验细则(CI 会查)
 - **模拟存档要真**:引用的 `data/research/sims/<ref>.json` 必须是合法 JSON 对象,`tool == pob4agents`、`id` 与文件名一致、`metrics` 非空、有 `build.sha` 与 `pob2Version`,且 `gamePatch` 等于条目的 `game_version`。程序**查不出存档里被手改的数字**,防线是 PR 评审 + git 历史。

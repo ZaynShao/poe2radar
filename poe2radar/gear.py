@@ -9,16 +9,14 @@ mods 每条是单一词条 {stat, min_tier|min_value},或 {any_of: [单一词条
                               [--page reports/gear/index.html|none]
 """
 import argparse
-import base64
 import json
 import re
 import sys
-import zlib
-from xml.etree import ElementTree as ET
 from pathlib import Path
 from typing import Dict, Iterable, List, Optional, Tuple
 
 from poe2radar.book_db import find_base, group_tiers, load_db
+from poe2radar.pobxml import decode, slot_items
 
 WAYS = ("buy", "craft", "drop")
 SLOTS = ("Weapon 1", "Weapon 2", "Helmet", "Body Armour", "Gloves", "Boots", "Amulet", "Ring 1", "Ring 2",
@@ -28,10 +26,6 @@ CLASS_ZH = {"Ring": "戒指", "Amulet": "项链", "Belt": "腰带", "Gloves": "�
             "Body Armour": "胸甲", "LifeFlask": "生命药剂", "ManaFlask": "魔力药剂", "Dagger": "匕首"}
 NUM = re.compile(r"[+-]?\d+(?:\.\d+)?")
 KV = re.compile(r"^[A-Za-z][A-Za-z ]*: ")
-
-
-def _xml(code: str) -> str:
-    return zlib.decompress(base64.urlsafe_b64decode(code + "=" * (-len(code) % 4))).decode("utf-8")
 
 
 def _parse_item(text: str) -> Dict:
@@ -59,31 +53,14 @@ def _parse_item(text: str) -> Dict:
 
 
 def parse_pob(code: str, known_bases: Optional[Iterable[str]] = None) -> Dict[str, Dict]:
-    root = ET.fromstring(_xml(code))
-    inventory = root if root.tag == "Items" else root.find("Items")
-    if inventory is None:
-        inventory = root  # also accept legacy flat exports
-    items = {}
-    for node in inventory.iter("Item"):
-        iid = node.get("id")
-        if not iid or not iid.isdecimal():
-            continue
-        it = _parse_item("".join(node.itertext()))
+    out: Dict[str, Dict] = {}
+    for name, text in slot_items(decode(code)).items():
+        it = _parse_item(text)
         if it["rarity"] == "MAGIC" and known_bases and it["name"]:
             hit = [b for b in known_bases if b in it["name"]]
             if hit:
                 it["base"] = max(hit, key=len)
-        items[iid] = it
-    scope = root  # legacy exports may place Slot elements beside, not inside, Items
-    active = inventory.get("activeItemSet")
-    if active:
-        scope = next((node for node in inventory.findall("ItemSet") if node.get("id") == active), scope)
-    out: Dict[str, Dict] = {}
-    # PoB's XML serializer can emit itemId before name (and with other attributes in between).
-    for node in scope.iter("Slot"):
-        name, iid = node.get("name"), node.get("itemId")
-        if name and iid != "0" and iid in items and name not in out:
-            out[name] = items[iid]
+        out[name] = it
     return out
 
 

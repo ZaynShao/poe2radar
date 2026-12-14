@@ -92,7 +92,15 @@ def check(entries: List[Dict], repo: Path) -> List[str]:
             errs.append(f"{w}: evidence 不能为空")
         if any(not isinstance(x, dict) for x in ev):
             errs.append(f"{w}: evidence 每项必须是映射(type/ref)")
+        for x in ev:
+            if isinstance(x, dict) and x.get("type") == "ref":
+                if not x.get("ref"):
+                    errs.append(f"{w}: ref 依据缺 ref 编号")
+                elif not (Path(repo) / "data/research/refs" / f"{x.get('ref')}.json").exists():
+                    errs.append(f"{w}: 参考 build {x.get('ref')} 不存在(先 refbuild add)")
         types = [x.get("type") for x in ev if isinstance(x, dict)]
+        if "ref" in types and set(types) <= {"ref", "user"} and c not in ("推算", "传说"):
+            errs.append(f"{w}: 只有参考 build(type: ref)的依据,可信度最高“推算”")
         if c != "传说" and types and all(t == "user" for t in types):
             errs.append(f"{w}: 只有用户说法的依据只能标“传说”")
         if c == "模拟":
@@ -118,8 +126,9 @@ def check(entries: List[Dict], repo: Path) -> List[str]:
                     errs.append(f"{w}: 统计文件 {x.get('ref')} 不存在")
             if data and not any(x.get("n") for x in data):
                 errs.append(f"{w}: 可信度“数据”的统计文件依据必须写样本量 n")
-        if c == "实测" and not any(isinstance(x, dict) and x.get("n") and x.get("type") != "user" for x in ev):
-            errs.append(f"{w}: 可信度“实测”必须在非用户说法的依据上写样本量 n")
+        if c == "实测" and not any(isinstance(x, dict) and x.get("n") and x.get("type") not in ("user", "ref")
+                                   for x in ev):
+            errs.append(f"{w}: 可信度“实测”必须在非用户说法、非参考 build 的依据上写样本量 n")
         if c == "官方" and "url" not in types:
             errs.append(f"{w}: 可信度“官方”必须有 type: url 的出处")
         if s == "已推翻" and e.get("replaced_by") == e.get("id"):
@@ -130,8 +139,11 @@ def check(entries: List[Dict], repo: Path) -> List[str]:
 
 
 def norm_version(v) -> str:
-    """游戏版本只比前三段:0.5.5.10 -> 0.5.5。"""
-    return ".".join(str(v).split(".")[:3])
+    """游戏版本只比前三段,不足补 0:0.5.5.10 -> 0.5.5,1.0 -> 1.0.0。"""
+    parts = str(v).split(".")[:3]
+    if v is None:
+        return "None"
+    return ".".join(parts + ["0"] * (3 - len(parts)))
 
 
 def _sim_problem(path: Path, stem: str, game_version):

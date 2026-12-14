@@ -4,6 +4,7 @@
 只许离线命令(load / what-if / summary / compare / export / status / stop),一律 --json --offline;
 任何交易网站相关命令都拒绝(D5:交易搜索只走我们自己的流程)。每次模拟写 data/research/sims/<id>.json。
 用法:python -m poe2radar.simulate equip --slot "Body Armour" --item-file item.txt --note "试胸甲"
+     python -m poe2radar.simulate compare --ref <编号>;python -m poe2radar.simulate transplant --ref <编号>
 """
 import argparse
 import hashlib
@@ -16,16 +17,21 @@ from datetime import datetime
 from pathlib import Path
 from typing import Callable, Dict, List, Optional
 
-POB2_BIN = Path(os.environ.get("POB2_BIN", str(Path.home() / "tools/pob4agents/poe2-v0.1.18/pob2")))
+POB2_BIN = Path(os.environ.get("POB2_BIN", str(Path.home() / ".local/share/pob4agents2/bin/pob2")))
 ALLOWED = ("load", "what-if", "summary", "compare", "export", "status", "stop")
 METRICS = ("CombinedDPS", "TotalEHP", "Life", "Spirit", "FireResist", "ColdResist", "LightningResist",
-           "ChaosResist", "Evasion", "Armour", "EnergyShield")
+           "ChaosResist", "Evasion", "Armour", "EnergyShield",
+           "PhysicalMaximumHitTaken", "FireMaximumHitTaken", "ColdMaximumHitTaken", "LightningMaximumHitTaken",
+           "ChaosMaximumHitTaken", "DeflectChance", "EffectiveBlockChance")
 SIMS = Path("data/research/sims")
 Runner = Callable[[List[str]], str]
 
 
 def _default_runner(cmd: List[str]) -> str:
-    p = subprocess.run(cmd, capture_output=True, text=True, timeout=600)
+    try:
+        p = subprocess.run(cmd, capture_output=True, text=True, timeout=600)
+    except subprocess.TimeoutExpired:
+        raise RuntimeError(f"pob2 超时(>{600} 秒):{cmd[3] if len(cmd) > 3 else ''}")
     if not (p.stdout or "").strip():
         raise RuntimeError(f"pob2 退出码 {p.returncode}: {(p.stderr or '')[:300]}")
     return p.stdout
@@ -61,9 +67,44 @@ def _next_id(out_dir: Path, today: str) -> str:
     return f"{today}-{n:03d}"
 
 
+def build_block(code: str, meta: Optional[Dict]) -> Dict:
+    b = {"sha": hashlib.sha256(code.strip().encode()).hexdigest()[:12]}
+    b.update({k: v for k, v in (meta or {}).items() if v is not None})
+    return b
+
+
+def write_record(rec: Dict, out_dir: Path, today: str) -> Dict:
+    """给 rec 分配 <today>-NNN 编号并独占写入 out_dir/<id>.json(并发时自动顺延)。"""
+    out_dir = Path(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    while True:
+        rec["id"] = _next_id(out_dir, today)
+        try:
+            with open(out_dir / f"{rec['id']}.json", "x", encoding="utf-8") as fh:
+                fh.write(json.dumps(rec, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+            return rec
+        except FileExistsError:
+            continue
+
+
+def summary_metrics(doc: Dict) -> Dict[str, float]:
+    core = doc.get("coreStats") or {}
+    return {k: core[k] for k in METRICS if isinstance(core.get(k), (int, float))}
+
+
+def metric_pairs(before: Dict[str, float], after: Dict[str, float]) -> Dict[str, Dict]:
+    out = {}
+    for k in METRICS:
+        if k in before and k in after:
+            b, a = before[k], after[k]
+            out[k] = {"before": b, "after": a, "delta": a - b,
+                      "deltaPct": round((a - b) / abs(b) * 100, 2) if b else 0.0}
+    return out
+
+
 def simulate_equip(build_code_file: Path, slot: str, item_text: str, note: str, runner: Optional[Runner] = None,
                    out_dir: Path = SIMS, today: Optional[str] = None,
-                   build_meta: Optional[Dict] = None) -> Dict:
+                   build_meta: Optional[Dict] = None, extra: Optional[Dict] = None) -> Dict:
     today = today or datetime.now().strftime("%Y-%m-%d")
     code = Path(build_code_file).read_text(encoding="utf-8").strip()
     run(["load", "--file", str(build_code_file)], runner)
@@ -77,23 +118,13 @@ def simulate_equip(build_code_file: Path, slot: str, item_text: str, note: str, 
     delta = res.get("delta") or {}
     out_dir = Path(out_dir)
     rec = {"id": "", "date": today, "kind": "equip", "slot": slot, "item_text": item_text,
-           "note": note, "build": {"sha": hashlib.sha256(code.encode()).hexdigest()[:12],
-                                   "source": str(build_code_file)},
+           "note": note, "build": build_block(code, {"source": str(build_code_file), **(build_meta or {})}),
            "metrics": {k: {f: delta[k][f] for f in ("before", "after", "delta", "deltaPct")}
                        for k in METRICS if k in delta},
            "warnings": res.get("warnings") or [], "pob2Version": res.get("pob2Version"),
            "gamePatch": res.get("gamePatch"), "tool": "pob4agents"}
-    rec["build"].update({k: v for k, v in (build_meta or {}).items() if v is not None})
-    out_dir.mkdir(parents=True, exist_ok=True)
-    while True:
-        rec["id"] = _next_id(out_dir, today)
-        try:
-            with open(out_dir / f"{rec['id']}.json", "x", encoding="utf-8") as fh:
-                fh.write(json.dumps(rec, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
-            break
-        except FileExistsError:
-            continue
-    return rec
+    rec.update(extra or {})
+    return write_record(rec, out_dir, today)
 
 
 def _summary(rec: Dict) -> str:
@@ -109,7 +140,14 @@ def main(argv=None) -> int:
     e.add_argument("--item-file", required=True)
     e.add_argument("--note", default="")
     e.add_argument("--build", default="data/builds/latest.json")
+    for name in ("compare", "transplant"):
+        p = sub.add_parser(name)
+        p.add_argument("--ref", required=True)
+        p.add_argument("--build", default="data/builds/latest.json")
     a = ap.parse_args(argv)
+    if a.cmd in ("compare", "transplant"):
+        from poe2radar import transplant
+        return transplant.cli(a.cmd, a.ref, Path(a.build))
     build_json = json.loads(Path(a.build).read_text(encoding="utf-8"))
     code = build_json["pob_code"]
     with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False, encoding="utf-8") as fh:

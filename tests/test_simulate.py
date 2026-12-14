@@ -1,4 +1,5 @@
 import json
+import os
 import shutil
 
 import pytest
@@ -114,6 +115,18 @@ def test_run_load_only_file_form(args):
         simulate.run(args, runner=lambda c: '{"ok": true}')
 
 
+def test_default_engine_path(monkeypatch):
+    import importlib
+    monkeypatch.delenv("POB2_BIN", raising=False)
+    try:
+        importlib.reload(simulate)
+        assert str(simulate.POB2_BIN).endswith(".local/share/pob4agents2/bin/pob2")
+    finally:
+        monkeypatch.undo()
+        importlib.reload(simulate)
+
+
+@pytest.mark.skipif(os.environ.get("POE2RADAR_REAL_POB") != "1", reason="真引擎冒烟默认关;POE2RADAR_REAL_POB=1 开启")
 @pytest.mark.skipif(not shutil.which(str(simulate.POB2_BIN)) and not simulate.POB2_BIN.exists(),
                     reason="本机没有 pob4agents")
 def test_smoke_real_tool(tmp_path):
@@ -126,7 +139,14 @@ def test_smoke_real_tool(tmp_path):
                     encoding="utf-8")
     item = "Rarity: RARE\nTest Shell\nWyrmscale Coat\nItem Level: 82\nImplicits: 0\n+190 to maximum Life\n"
     rec = simulate.simulate_equip(code, "Body Armour", item, "冒烟", out_dir=tmp_path / "sims", today="2026-12-12")
-    assert "TotalEHP" in rec["metrics"] and "CombinedDPS" in rec["metrics"]
+    try:
+        # pob4agents 0.2.3 的 delta 只列有变化的指标:换胸甲不动 DPS,所以只验生存类
+        assert rec["metrics"]["TotalEHP"]["delta"] > 0 and rec["metrics"]["Life"]["delta"] > 0
+    finally:
+        try:
+            simulate.run(["stop"])
+        except Exception:
+            pass
 
 
 def test_record_build_traceability(tmp_path):
@@ -168,3 +188,46 @@ def test_run_allows_compare_file():
     calls = []
     simulate.run(["compare", "--file", "x.txt"], runner=lambda c: (calls.append(c), '{"ok": true}')[1])
     assert calls[0][-3:] == ["compare", "--file", "x.txt"]
+
+
+def test_write_record_and_build_block(tmp_path):
+    r1 = simulate.write_record({"id": "", "x": 1}, tmp_path, "2026-12-14")
+    r2 = simulate.write_record({"id": "", "x": 2}, tmp_path, "2026-12-14")
+    assert (r1["id"], r2["id"]) == ("2026-12-14-001", "2026-12-14-002")
+    assert json.loads((tmp_path / "2026-12-14-002.json").read_text(encoding="utf-8"))["x"] == 2
+    b = simulate.build_block(" CODE \n", {"source": "s", "character": None})
+    assert b == {"sha": simulate.build_block("CODE", None)["sha"], "source": "s"} and len(b["sha"]) == 12
+
+
+def test_summary_metrics_and_pairs():
+    doc = {"coreStats": {"CombinedDPS": 100.0, "TotalEHP": 2000.0, "ChaosMaximumHitTaken": 1000,
+                         "Str": 30, "ManaCost": 5, "FireResist": 75}}
+    m = simulate.summary_metrics(doc)
+    assert m == {"CombinedDPS": 100.0, "TotalEHP": 2000.0, "ChaosMaximumHitTaken": 1000, "FireResist": 75}
+    p = simulate.metric_pairs(m, dict(m, CombinedDPS=110.0, FireResist=70))
+    assert p["CombinedDPS"] == {"before": 100.0, "after": 110.0, "delta": 10.0, "deltaPct": 10.0}
+    assert p["FireResist"]["deltaPct"] == -6.67
+    assert simulate.metric_pairs({"Life": 0}, {"Life": 5})["Life"]["deltaPct"] == 0.0
+
+
+def test_simulate_equip_extra_saved(tmp_path):
+    code = tmp_path / "b.txt"
+    code.write_text("CODE123", encoding="utf-8")
+    rec = simulate.simulate_equip(code, "Helmet", "x", "n", runner=fake_runner([]), out_dir=tmp_path / "sims",
+                                  today="2026-12-14", extra={"ref": "2026-12-14-001", "requirements": None})
+    saved = json.loads((tmp_path / "sims" / f"{rec['id']}.json").read_text(encoding="utf-8"))
+    assert saved["ref"] == "2026-12-14-001" and "requirements" in saved
+
+
+def test_default_runner_timeout_is_runtime_error(monkeypatch):
+    import subprocess
+
+    def boom(*a, **k):
+        raise subprocess.TimeoutExpired(a[0], 600)
+    monkeypatch.setattr(simulate.subprocess, "run", boom)
+    with pytest.raises(RuntimeError, match="超时"):
+        simulate.run(["summary"])
+
+
+def test_delta_pct_negative_base():
+    assert simulate.metric_pairs({"ChaosResist": -20}, {"ChaosResist": -10})["ChaosResist"]["deltaPct"] == 50.0

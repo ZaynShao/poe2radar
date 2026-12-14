@@ -24,6 +24,7 @@ MAX_ITEMS = 40
 MOD_KEYS = ("implicitMods", "explicitMods", "fracturedMods", "desecratedMods", "craftedMods", "runeMods", "enchantMods")
 NUM = re.compile(r"[+-]?\d+(?:\.\d+)?")
 MARKUP = re.compile(r"\[[^|\]]*\|([^\]]*)\]")
+PAIR = re.compile(r"(\d+(?:\.\d+)?) to (\d+(?:\.\d+)?)")
 STALE_H = 72          # 挂了这么久还在,建议往快卖价靠
 
 
@@ -45,6 +46,9 @@ def trade_stats(item: Dict) -> List[List]:
             if not n:
                 continue
             v = float(n.group())
+            pair = PAIR.search(desc)
+            if pair:                                  # “Adds 6 to 15 …”:交易站按两数的平均值筛
+                v = (float(pair.group(1)) + float(pair.group(2))) / 2
             if re.search(r"\b(reduced|less)\b", desc):
                 v = -abs(v)
             out.append([m["hash"][5:] if m["hash"].startswith("stat.") else m["hash"], v])

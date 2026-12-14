@@ -1,6 +1,6 @@
 # Dagger(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -9,25 +9,25 @@
 | Bloodletting Dagger | 出血匕首 | 39 | dexterity 46 intelligence 33 level 39 strength 0 | attack_time 588 critical_strike_chance 1500 physical_damage_max 34 physical_damage_min 13 range 14 | Ambushing Hits with this Weapon inflict Corrupted Blood on<br>Hit equal to (21-37)% of Damage dealt | Dagger#1 |
 | Charged Dirk | 充能短劍 | 58 | dexterity 66 intelligence 47 level 58 strength 0 | attack_time 588 critical_strike_chance 1500 physical_damage_max 71 physical_damage_min 13 range 14 | Impales inflicted with this Weapon are Electrified | Dagger#1 |
 | Cinquedea | 五指短劍 | 61 | dexterity 69 intelligence 49 level 61 strength 0 | attack_time 571 critical_strike_chance 1500 physical_damage_max 45 physical_damage_min 15 range 14 | Extracts an additional Impale on Hit | Dagger#1 |
-| Crescent Dagger | — | 79 | dexterity 102 intelligence 82 level 79 strength 0 | attack_time 556 critical_strike_chance 1500 physical_damage_max 50 physical_damage_min 22 range 14 | Ambushing Strikes are Lunaris Boosted | Dagger#1 |
+| Crescent Dagger | 新月匕首 | 79 | dexterity 102 intelligence 82 level 79 strength 0 | attack_time 556 critical_strike_chance 1500 physical_damage_max 50 physical_damage_min 22 range 14 | Ambushing Strikes are Lunaris Boosted | Dagger#1 |
 | Crone Knife | 巫婆小刀 | 5 | dexterity 9 intelligence 8 level 5 strength 0 | attack_time 556 critical_strike_chance 1700 physical_damage_max 13 physical_damage_min 6 range 14 | — | Dagger#1 |
 | Engraved Knife | 紋刻小刀 | 27 | dexterity 33 intelligence 24 level 27 strength 0 | attack_time 625 critical_strike_chance 1500 physical_damage_max 33 physical_damage_min 8 range 14 | Damage of Ambushing Hits with this weapon is Lucky | Dagger#1 |
 | Glass Shank | 玻璃利片 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | attack_time 541 critical_strike_chance 1500 physical_damage_max 7 physical_damage_min 4 range 14 | — | Dagger#1 |
-| Hexed Blade | — | 67 | dexterity 78 intelligence 57 level 67 strength 0 | attack_time 556 critical_strike_chance 1750 physical_damage_max 56 physical_damage_min 27 range 14 | — | Dagger#1 |
-| Honed Dagger | — | 72 | dexterity 88 intelligence 67 level 72 strength 0 | attack_time 526 critical_strike_chance 1500 physical_damage_max 51 physical_damage_min 22 range 14 | — | Dagger#1 |
+| Hexed Blade | 詛咒之刃 | 67 | dexterity 78 intelligence 57 level 67 strength 0 | attack_time 556 critical_strike_chance 1750 physical_damage_max 56 physical_damage_min 27 range 14 | — | Dagger#1 |
+| Honed Dagger | 砥鋒匕首 | 72 | dexterity 88 intelligence 67 level 72 strength 0 | attack_time 526 critical_strike_chance 1500 physical_damage_max 51 physical_damage_min 22 range 14 | — | Dagger#1 |
 | Mail Breaker | 鎖甲破壞者 | 45 | dexterity 52 intelligence 37 level 45 strength 0 | attack_time 556 critical_strike_chance 1500 physical_damage_max 35 physical_damage_min 17 range 14 | Ambushing Hits with this weapon Break (400-500) Armour | Dagger#1 |
-| Midnight Dirk | — | 74 | dexterity 92 intelligence 72 level 74 strength 0 | attack_time 556 critical_strike_chance 1700 physical_damage_max 49 physical_damage_min 16 range 14 | Ambushing Hits with this weapon inflict Bleeding | Dagger#1 |
+| Midnight Dirk | 午夜短劍 | 74 | dexterity 92 intelligence 72 level 74 strength 0 | attack_time 556 critical_strike_chance 1700 physical_damage_max 49 physical_damage_min 16 range 14 | Ambushing Hits with this weapon inflict Bleeding | Dagger#1 |
 | Moon Dagger | 月之匕首 | 20 | dexterity 25 intelligence 19 level 20 strength 0 | attack_time 556 critical_strike_chance 1500 physical_damage_max 20 physical_damage_min 9 range 14 | Ambushing Strikes are Lunaris Boosted | Dagger#1 |
 | Obsidian Dagger | 黑曜石匕首 | 33 | dexterity 39 intelligence 29 level 33 strength 0 | attack_time 556 critical_strike_chance 1600 physical_damage_max 29 physical_damage_min 10 range 14 | Ambushing Hits with this weapon inflict Bleeding | Dagger#1 |
-| Ornate Knife | — | 77 | dexterity 98 intelligence 78 level 77 strength 0 | attack_time 625 critical_strike_chance 1500 physical_damage_max 68 physical_damage_min 17 range 14 | Damage of Ambushing Hits with this weapon is Lucky | Dagger#1 |
+| Ornate Knife | 華麗獵刀 | 77 | dexterity 98 intelligence 78 level 77 strength 0 | attack_time 625 critical_strike_chance 1500 physical_damage_max 68 physical_damage_min 17 range 14 | Damage of Ambushing Hits with this weapon is Lucky | Dagger#1 |
 | Parrying Dagger | 格擋匕首 | 54 | dexterity 62 intelligence 44 level 54 strength 0 | attack_time 556 critical_strike_chance 1500 physical_damage_max 49 physical_damage_min 14 range 14 | — | Dagger#1 |
 | Phantom Kris | 幻影曲刃 | 49 | dexterity 57 intelligence 40 level 49 strength 0 | attack_time 571 critical_strike_chance 1500 physical_damage_max 43 physical_damage_min 14 range 14 | +(5-7) to Maximum Darkness | Dagger#1 |
-| Plate Piercer | — | 75 | dexterity 94 intelligence 74 level 75 strength 0 | attack_time 556 critical_strike_chance 1500 physical_damage_max 50 physical_damage_min 24 range 14 | Ambushing Hits with this weapon Break (1500-2000) Armour | Dagger#1 |
-| Ritual Dagger | — | 78 | dexterity 100 intelligence 80 level 78 strength 0 | attack_time 588 critical_strike_chance 1600 physical_damage_max 53 physical_damage_min 20 range 14 | Ambushing Hits with this Weapon inflict Corrupted Blood on<br>Hit equal to (21-37)% of Damage dealt | Dagger#1 |
+| Plate Piercer | 穿甲匕首 | 75 | dexterity 94 intelligence 74 level 75 strength 0 | attack_time 556 critical_strike_chance 1500 physical_damage_max 50 physical_damage_min 24 range 14 | Ambushing Hits with this weapon Break (1500-2000) Armour | Dagger#1 |
+| Ritual Dagger | 儀式匕首 | 78 | dexterity 100 intelligence 80 level 78 strength 0 | attack_time 588 critical_strike_chance 1600 physical_damage_max 53 physical_damage_min 20 range 14 | Ambushing Hits with this Weapon inflict Corrupted Blood on<br>Hit equal to (21-37)% of Damage dealt | Dagger#1 |
 | Simple Dagger | 簡易匕首 | 10 | dexterity 15 intelligence 11 level 10 strength 0 | attack_time 526 critical_strike_chance 1500 physical_damage_max 14 physical_damage_min 6 range 14 | — | Dagger#1 |
 | Skinning Knife | 剝皮刀 | 16 | dexterity 21 intelligence 16 level 16 strength 0 | attack_time 588 critical_strike_chance 1400 physical_damage_max 21 physical_damage_min 8 range 14 | Gain (8-12) Life per enemy killed | Dagger#1 |
-| Spectral Kris | — | 76 | dexterity 96 intelligence 76 level 76 strength 0 | attack_time 571 critical_strike_chance 1500 physical_damage_max 55 physical_damage_min 18 range 14 | +(5-7) to Maximum Darkness | Dagger#1 |
-| Storm Dagger | — | 77 | dexterity 98 intelligence 78 level 77 strength 0 | attack_time 588 critical_strike_chance 1500 physical_damage_max 86 physical_damage_min 15 range 14 | Impales inflicted with this Weapon are Electrified | Dagger#1 |
+| Spectral Kris | 靈體曲刃 | 76 | dexterity 96 intelligence 76 level 76 strength 0 | attack_time 571 critical_strike_chance 1500 physical_damage_max 55 physical_damage_min 18 range 14 | +(5-7) to Maximum Darkness | Dagger#1 |
+| Storm Dagger | 風暴匕首 | 77 | dexterity 98 intelligence 78 level 77 strength 0 | attack_time 588 critical_strike_chance 1500 physical_damage_max 86 physical_damage_min 15 range 14 | Impales inflicted with this Weapon are Electrified | Dagger#1 |
 
 ## 词缀池 Dagger#1
 
@@ -147,7 +147,7 @@
 
 ### 后缀
 
-#### AdditionalShadeLimit:# to Shade Limit(交易网站 explicit.stat_4085211790;繁中 无)
+#### AdditionalShadeLimit:# to Shade Limit(交易网站 explicit.stat_4085211790;繁中 #幽影上限)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -312,7 +312,7 @@
 | T3 | of the Arid | 38 | Leeches (6-6.9)% of Physical Damage as Mana | 1000 |
 | T4 | of the Parched | 21 | Leeches (5-5.9)% of Physical Damage as Mana | 1000 |
 
-#### MaximumDarkness:# to Maximum Darkness(交易网站 explicit.stat_1953405407;繁中 无)
+#### MaximumDarkness:# to Maximum Darkness(交易网站 explicit.stat_1953405407;繁中 #最大黑暗)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

@@ -1,6 +1,6 @@
 # Wand(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -10,11 +10,11 @@
 | Attuned Wand | 調和法杖 | 2 | dexterity 0 intelligence 0 level 2 strength 0 | — | — | Wand#1 |
 | Bone Wand | 骸骨法杖 | 2 | dexterity 0 intelligence 0 level 2 strength 0 | — | — | Wand#2 |
 | Dueling Wand | 單挑法杖 | 61 | dexterity 0 intelligence 108 level 61 strength 0 | — | — | Wand#1 |
-| Frigid Wand | — | 45 | dexterity 0 intelligence 80 level 45 strength 0 | — | — | Wand#3 |
+| Frigid Wand | 冰冷法杖 | 45 | dexterity 0 intelligence 80 level 45 strength 0 | — | — | Wand#3 |
 | Galvanic Wand | 電能法杖 | 25 | dexterity 0 intelligence 46 level 25 strength 0 | — | — | Wand#4 |
 | Runemastered Runic Fork | 符煉符文尖叉 | 65 | dexterity 0 intelligence 114 level 65 strength 0 | — | (30-50)% chance for Spell Skills to fire 2 additional Projectiles | Wand#1 |
 | Runic Fork | 符文尖叉 | 65 | dexterity 0 intelligence 114 level 65 strength 0 | — | — | Wand#1 |
-| Searing Wand | — | 45 | dexterity 0 intelligence 80 level 45 strength 0 | — | — | Wand#5 |
+| Searing Wand | 熾炎法杖 | 45 | dexterity 0 intelligence 80 level 45 strength 0 | — | — | Wand#5 |
 | Siphoning Wand | 虹吸法杖 | 11 | dexterity 0 intelligence 23 level 11 strength 0 | — | — | Wand#1 |
 | Twisted Wand | 扭曲法杖 | 65 | dexterity 0 intelligence 114 level 65 strength 0 | — | — | Wand#1 |
 | Volatile Wand | 失衡法杖 | 16 | dexterity 0 intelligence 31 level 16 strength 0 | — | — | Wand#5 |
@@ -207,7 +207,7 @@
 | T6 | of Nimbleness | 15 | (13-15)% increased Cast Speed | 1000 |
 | T7 | of Talent | 1 | (9-12)% increased Cast Speed | 未知 |
 
-#### IncreasedDecay:#% increased Decay inflicted(交易网站 explicit.stat_3659499601;繁中 无)
+#### IncreasedDecay:#% increased Decay inflicted(交易网站 explicit.stat_3659499601;繁中 增加#%施加的腐蝕)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1391,7 +1391,7 @@
 | T6 | of Nimbleness | 15 | (13-15)% increased Cast Speed | 1000 |
 | T7 | of Talent | 1 | (9-12)% increased Cast Speed | 未知 |
 
-#### IncreasedDecay:#% increased Decay inflicted(交易网站 explicit.stat_3659499601;繁中 无)
+#### IncreasedDecay:#% increased Decay inflicted(交易网站 explicit.stat_3659499601;繁中 增加#%施加的腐蝕)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

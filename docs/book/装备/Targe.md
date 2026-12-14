@@ -1,12 +1,12 @@
 # Targe(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
 | 底子 | 繁中 | 掉落等级 | 需求 | 基础属性 | 固有词条 | 词缀池 |
 |---|---|---|---|---|---|---|
-| Aureate Targe | — | 57 | dexterity 45 intelligence 0 level 57 strength 45 | armour 99-99 block 25 evasion 90-90 movement_speed -150 | — | Targe#1 |
+| Aureate Targe | 鍍金圓盾 | 57 | dexterity 45 intelligence 0 level 57 strength 45 | armour 99-99 block 25 evasion 90-90 movement_speed -150 | — | Targe#1 |
 | Avian Targe | 飛羽圓盾 | 62 | dexterity 48 intelligence 0 level 62 strength 48 | armour 107-107 block 25 evasion 97-97 movement_speed -150 | — | Targe#1 |
 | Baroque Targe | 巴洛克圓盾 | 70 | dexterity 54 intelligence 0 level 70 strength 54 | armour 123-123 block 25 evasion 112-112 movement_speed -150 | — | Targe#1 |
 | Carved Targe | 雕刻圓盾 | 51 | dexterity 40 intelligence 0 level 51 strength 40 | armour 89-89 block 25 evasion 81-81 movement_speed -150 | — | Targe#1 |
@@ -15,12 +15,12 @@
 | Feathered Targe | 羽毛圓盾 | 37 | dexterity 30 intelligence 0 level 37 strength 30 | armour 67-67 block 25 evasion 60-60 movement_speed -150 | — | Targe#1 |
 | Fur-lined Targe | 皮襯圓盾 | 48 | dexterity 38 intelligence 0 level 48 strength 38 | armour 85-85 block 25 evasion 76-76 movement_speed -150 | — | Targe#1 |
 | Golden Targe | 耀金圓盾 | 80 | dexterity 63 intelligence 0 level 80 strength 63 | armour 145-145 block 25 evasion 132-132 movement_speed -150 | — | Targe#1 |
-| Grand Targe | — | 61 | dexterity 48 intelligence 0 level 61 strength 48 | armour 105-105 block 25 evasion 96-96 movement_speed -150 | — | Targe#1 |
+| Grand Targe | 宏偉圓盾 | 61 | dexterity 48 intelligence 0 level 61 strength 48 | armour 105-105 block 25 evasion 96-96 movement_speed -150 | — | Targe#1 |
 | Hardwood Targe | 硬木圓盾 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | armour 10-10 block 25 evasion 7-7 movement_speed -150 | — | Targe#1 |
 | Ironwood Targe | 鐵木圓盾 | 45 | dexterity 36 intelligence 0 level 45 strength 36 | armour 80-80 block 25 evasion 72-72 movement_speed -150 | — | Targe#1 |
 | Mammoth Targe | 猛獁圓盾 | 65 | dexterity 50 intelligence 0 level 65 strength 50 | armour 112-112 block 25 evasion 102-102 movement_speed -150 | — | Targe#1 |
 | Mercenary Targe | 傭兵圓盾 | 51 | dexterity 40 intelligence 0 level 51 strength 40 | armour 89-89 block 25 evasion 81-81 movement_speed -150 | — | Targe#1 |
-| Mosaic Targe | — | 54 | dexterity 42 intelligence 0 level 54 strength 42 | armour 94-94 block 25 evasion 85-85 movement_speed -150 | — | Targe#1 |
+| Mosaic Targe | 鑲嵌圓盾 | 54 | dexterity 42 intelligence 0 level 54 strength 42 | armour 94-94 block 25 evasion 85-85 movement_speed -150 | — | Targe#1 |
 | Pelage Targe | 毛皮圓盾 | 8 | dexterity 9 intelligence 0 level 8 strength 9 | armour 21-21 block 25 evasion 17-17 movement_speed -150 | — | Targe#1 |
 | Polished Targe | 拋光圓盾 | 54 | dexterity 42 intelligence 0 level 54 strength 42 | armour 94-94 block 25 evasion 85-85 movement_speed -150 | — | Targe#1 |
 | Runeforged Avian Targe | 符鍛飛羽圓盾 | 62 | dexterity 48 intelligence 0 level 62 strength 48 | armour 86-86 block 25 evasion 78-78 movement_speed -150 | — | Targe#1 |

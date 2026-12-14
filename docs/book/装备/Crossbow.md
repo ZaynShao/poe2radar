@@ -1,6 +1,6 @@
 # Crossbow(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -12,18 +12,18 @@
 | Bombard Crossbow | 轟擊十字弓 | 33 | dexterity 34 intelligence 0 level 33 strength 34 | attack_time 645 critical_strike_chance 500 physical_damage_max 55 physical_damage_min 12 range 120 | Grenade Skills Fire an additional Projectile | Crossbow#1 |
 | Cannonade Crossbow | 砲擊十字弓 | 59 | dexterity 58 intelligence 0 level 59 strength 58 | attack_time 645 critical_strike_chance 500 physical_damage_max 90 physical_damage_min 19 range 120 | Grenade Skills Fire an additional Projectile | Crossbow#1 |
 | Construct Crossbow | 絕命十字弓 | 38 | dexterity 39 intelligence 0 level 38 strength 39 | attack_time 645 critical_strike_chance 500 physical_damage_max 63 physical_damage_min 16 range 120 | (15-25)% increased Cooldown Recovery Rate | Crossbow#1 |
-| Cumbrous Crossbow | — | 54 | dexterity 53 intelligence 0 level 54 strength 53 | attack_time 667 critical_strike_chance 500 physical_damage_max 90 physical_damage_min 23 range 120 | +1 to Ballista Totem Limit | Crossbow#1 |
-| Dedalian Crossbow | — | 57 | dexterity 56 intelligence 0 level 57 strength 56 | attack_time 769 critical_strike_chance 700 physical_damage_max 93 physical_damage_min 23 range 120 | Aimed Shot | Crossbow#1 |
+| Cumbrous Crossbow | 笨重十字弓 | 54 | dexterity 53 intelligence 0 level 54 strength 53 | attack_time 667 critical_strike_chance 500 physical_damage_max 90 physical_damage_min 23 range 120 | +1 to Ballista Totem Limit | Crossbow#1 |
+| Dedalian Crossbow | 精巧十字弓 | 57 | dexterity 56 intelligence 0 level 57 strength 56 | attack_time 769 critical_strike_chance 700 physical_damage_max 93 physical_damage_min 23 range 120 | Aimed Shot | Crossbow#1 |
 | Desolate Crossbow | 蒼涼十字弓 | 75 | dexterity 89 intelligence 0 level 75 strength 89 | attack_time 645 critical_strike_chance 500 physical_damage_max 113 physical_damage_min 28 range 120 | (15-25)% increased Cooldown Recovery Rate | Crossbow#1 |
 | Dyad Crossbow | 雙生十字弓 | 20 | dexterity 22 intelligence 0 level 20 strength 22 | attack_time 645 critical_strike_chance 500 physical_damage_max 39 physical_damage_min 10 range 120 | Rain Skills fire an additional Projectile | Crossbow#1 |
 | Elegant Crossbow | 優雅十字弓 | 78 | dexterity 89 intelligence 0 level 78 strength 89 | attack_time 645 critical_strike_chance 850 physical_damage_max 111 physical_damage_min 24 range 120 | Bolts Pierce 1 additional target | Crossbow#1 |
 | Engraved Crossbow | 紋刻十字弓 | 70 | dexterity 79 intelligence 0 level 70 strength 79 | attack_time 625 critical_strike_chance 500 physical_damage_max 90 physical_damage_min 30 range 120 | Loads an additional bolt | Crossbow#1 |
-| Esoteric Crossbow | — | 61 | dexterity 60 intelligence 0 level 61 strength 60 | attack_time 690 critical_strike_chance 500 physical_damage_max 87 physical_damage_min 29 range 120 | (15-20)% chance to double Projectiles of Merging Skills | Crossbow#1 |
-| Extravagant Crossbow | — | 79 | dexterity 89 intelligence 41 level 79 strength 79 | attack_time 714 critical_strike_chance 500 physical_damage_max 111 physical_damage_min 37 range 120 | (15-20)% chance to double Projectiles of Merging Skills | Crossbow#1 |
+| Esoteric Crossbow | 秘傳十字弓 | 61 | dexterity 60 intelligence 0 level 61 strength 60 | attack_time 690 critical_strike_chance 500 physical_damage_max 87 physical_damage_min 29 range 120 | (15-20)% chance to double Projectiles of Merging Skills | Crossbow#1 |
+| Extravagant Crossbow | 奢華十字弓 | 79 | dexterity 89 intelligence 41 level 79 strength 79 | attack_time 714 critical_strike_chance 500 physical_damage_max 111 physical_damage_min 37 range 120 | (15-20)% chance to double Projectiles of Merging Skills | Crossbow#1 |
 | Flexed Crossbow | 屈曲十字弓 | 67 | dexterity 74 intelligence 0 level 67 strength 74 | attack_time 625 critical_strike_chance 500 physical_damage_max 111 physical_damage_min 24 range 120 | (20-30)% increased Bolt Speed | Crossbow#1 |
 | Gemini Crossbow | 雙子十字弓 | 78 | dexterity 89 intelligence 0 level 78 strength 89 | attack_time 645 critical_strike_chance 500 physical_damage_max 118 physical_damage_min 29 range 120 | Rain Skills fire an additional Projectile | Crossbow#1 |
-| Infernal Crossbow | — | 77 | dexterity 89 intelligence 0 level 77 strength 89 | attack_time 667 critical_strike_chance 500 physical_damage_max 164 physical_damage_min 29 range 120 | 20% more Ignite duration | Crossbow#1 |
-| Intricate Crossbow | — | 73 | dexterity 84 intelligence 0 level 73 strength 84 | attack_time 606 critical_strike_chance 500 physical_damage_max 101 physical_damage_min 29 range 120 | (15-10)% reduced Movement Speed Penalty from using Skills while moving | Crossbow#1 |
+| Infernal Crossbow | 煉獄十字弓 | 77 | dexterity 89 intelligence 0 level 77 strength 89 | attack_time 667 critical_strike_chance 500 physical_damage_max 164 physical_damage_min 29 range 120 | 20% more Ignite duration | Crossbow#1 |
+| Intricate Crossbow | 錯綜十字弓 | 73 | dexterity 84 intelligence 0 level 73 strength 84 | attack_time 606 critical_strike_chance 500 physical_damage_max 101 physical_damage_min 29 range 120 | (15-10)% reduced Movement Speed Penalty from using Skills while moving | Crossbow#1 |
 | Makeshift Crossbow | 臨時十字弓 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | attack_time 625 critical_strike_chance 500 physical_damage_max 11 physical_damage_min 6 range 120 | — | Crossbow#1 |
 | Painted Crossbow | 彩繪十字弓 | 51 | dexterity 50 intelligence 0 level 51 strength 50 | attack_time 625 critical_strike_chance 500 physical_damage_max 73 physical_damage_min 28 range 120 | — | Crossbow#1 |
 | Piercing Crossbow | 穿刺十字弓 | 50 | dexterity 49 intelligence 0 level 50 strength 49 | attack_time 645 critical_strike_chance 850 physical_damage_max 78 physical_damage_min 17 range 120 | Bolts Pierce 1 additional target | Crossbow#1 |

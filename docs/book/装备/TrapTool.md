@@ -1,33 +1,33 @@
 # TrapTool(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
 | 底子 | 繁中 | 掉落等级 | 需求 | 基础属性 | 固有词条 | 词缀池 |
 |---|---|---|---|---|---|---|
-| Amphora Trap | — | 72 | dexterity 79 intelligence 79 level 72 strength 0 | attack_time 571 critical_strike_chance 1000 physical_damage_max 69 physical_damage_min 46 range 120 | — | TrapTool#1 |
-| Arsonist's Trap | — | 75 | dexterity 85 intelligence 85 level 75 strength 0 | attack_time 606 critical_strike_chance 1000 physical_damage_max 98 physical_damage_min 59 range 120 | Ignites you inflict spread to other Enemies that<br>stay within 1.5 metres for 0.5 seconds | TrapTool#1 |
-| Basket Trap | — | 1 | dexterity 0 intelligence 0 level 1 strength 0 | attack_time 556 critical_strike_chance 1000 physical_damage_max 9 physical_damage_min 6 range 120 | — | TrapTool#1 |
-| Bladed Trap | — | 26 | dexterity 28 intelligence 28 level 26 strength 0 | attack_time 571 critical_strike_chance 1400 physical_damage_max 33 physical_damage_min 18 range 120 | — | TrapTool#1 |
-| Brazier Trap | — | 21 | dexterity 23 intelligence 23 level 21 strength 0 | attack_time 606 critical_strike_chance 1000 physical_damage_max 37 physical_damage_min 22 range 120 | Ignites you inflict spread to other Enemies that<br>stay within 1.5 metres for 0.5 seconds | TrapTool#1 |
-| Clamping Trap | — | 11 | dexterity 14 intelligence 14 level 11 strength 0 | attack_time 588 critical_strike_chance 1000 physical_damage_max 20 physical_damage_min 11 range 120 | Physical Damage is Pinning | TrapTool#1 |
-| Clay Trap | — | 5 | dexterity 9 intelligence 9 level 5 strength 0 | attack_time 571 critical_strike_chance 1000 physical_damage_max 14 physical_damage_min 8 range 120 | — | TrapTool#1 |
-| Clockwork Trap | — | 57 | dexterity 56 intelligence 56 level 57 strength 0 | attack_time 556 critical_strike_chance 1000 physical_damage_max 58 physical_damage_min 31 range 120 | Skills which Throw Traps have +1 Cooldown Use | TrapTool#1 |
-| Conduit Trap | — | 38 | dexterity 39 intelligence 39 level 38 strength 0 | attack_time 571 critical_strike_chance 1000 physical_damage_max 59 physical_damage_min 20 range 120 | — | TrapTool#1 |
-| Heavy Trap | — | 77 | dexterity 89 intelligence 89 level 77 strength 0 | attack_time 667 critical_strike_chance 1000 physical_damage_max 88 physical_damage_min 59 range 120 | Traps have 100% Surpassing Chance to Rearm<br>Trap Rearm time is 4 seconds | TrapTool#1 |
-| Hook Trap | — | 76 | dexterity 87 intelligence 87 level 76 strength 0 | attack_time 588 critical_strike_chance 1000 physical_damage_max 67 physical_damage_min 40 range 120 | Snares targets Hit | TrapTool#1 |
-| Jaw Trap | — | 67 | dexterity 67 intelligence 67 level 67 strength 0 | attack_time 588 critical_strike_chance 1000 physical_damage_max 73 physical_damage_min 39 range 120 | Physical Damage is Pinning | TrapTool#1 |
-| Lead Trap | — | 48 | dexterity 48 intelligence 48 level 48 strength 0 | attack_time 667 critical_strike_chance 1000 physical_damage_max 61 physical_damage_min 40 range 120 | Traps have 100% Surpassing Chance to Rearm<br>Trap Rearm time is 4 seconds | TrapTool#1 |
-| Lethal Trap | — | 74 | dexterity 83 intelligence 83 level 74 strength 0 | attack_time 571 critical_strike_chance 1400 physical_damage_max 67 physical_damage_min 36 range 120 | — | TrapTool#1 |
-| Masterwork Trap | — | 78 | dexterity 86 intelligence 100 level 78 strength 0 | attack_time 588 critical_strike_chance 1000 physical_damage_max 71 physical_damage_min 43 range 120 | +1 to Trap Limit | TrapTool#1 |
-| Mechanised Trap | — | 79 | dexterity 93 intelligence 93 level 79 strength 0 | attack_time 571 critical_strike_chance 1000 physical_damage_max 75 physical_damage_min 41 range 120 | Skills which Throw Traps have +1 Cooldown Use | TrapTool#1 |
-| Medallion Trap | — | 54 | dexterity 53 intelligence 53 level 54 strength 0 | attack_time 588 critical_strike_chance 1200 physical_damage_max 56 physical_damage_min 34 range 120 | — | TrapTool#1 |
-| Refined Trap | — | 61 | dexterity 54 intelligence 64 level 61 strength 0 | attack_time 588 critical_strike_chance 1000 physical_damage_max 59 physical_damage_min 36 range 120 | +1 to Trap Limit | TrapTool#1 |
-| Snare Trap | — | 45 | dexterity 45 intelligence 45 level 45 strength 0 | attack_time 588 critical_strike_chance 1000 physical_damage_max 47 physical_damage_min 28 range 120 | Snares targets Hit | TrapTool#1 |
-| Spike Trap | — | 33 | dexterity 34 intelligence 34 level 33 strength 0 | attack_time 588 critical_strike_chance 1000 physical_damage_max 43 physical_damage_min 21 range 120 | Impaling Hits with this Weapon Impale +1 time | TrapTool#1 |
-| Urn Trap | — | 16 | dexterity 19 intelligence 19 level 16 strength 0 | attack_time 571 critical_strike_chance 1000 physical_damage_max 20 physical_damage_min 13 range 120 | — | TrapTool#1 |
-| Voltaic Trap | — | 78 | dexterity 91 intelligence 91 level 78 strength 0 | attack_time 571 critical_strike_chance 1000 physical_damage_max 102 physical_damage_min 34 range 120 | — | TrapTool#1 |
+| Amphora Trap | 陶罐陷阱 | 72 | dexterity 79 intelligence 79 level 72 strength 0 | attack_time 571 critical_strike_chance 1000 physical_damage_max 69 physical_damage_min 46 range 120 | — | TrapTool#1 |
+| Arsonist's Trap | 縱火陷阱 | 75 | dexterity 85 intelligence 85 level 75 strength 0 | attack_time 606 critical_strike_chance 1000 physical_damage_max 98 physical_damage_min 59 range 120 | Ignites you inflict spread to other Enemies that<br>stay within 1.5 metres for 0.5 seconds | TrapTool#1 |
+| Basket Trap | 編籠陷阱 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | attack_time 556 critical_strike_chance 1000 physical_damage_max 9 physical_damage_min 6 range 120 | — | TrapTool#1 |
+| Bladed Trap | 刀刃陷阱 | 26 | dexterity 28 intelligence 28 level 26 strength 0 | attack_time 571 critical_strike_chance 1400 physical_damage_max 33 physical_damage_min 18 range 120 | — | TrapTool#1 |
+| Brazier Trap | 火盆陷阱 | 21 | dexterity 23 intelligence 23 level 21 strength 0 | attack_time 606 critical_strike_chance 1000 physical_damage_max 37 physical_damage_min 22 range 120 | Ignites you inflict spread to other Enemies that<br>stay within 1.5 metres for 0.5 seconds | TrapTool#1 |
+| Clamping Trap | 鉗咬陷阱 | 11 | dexterity 14 intelligence 14 level 11 strength 0 | attack_time 588 critical_strike_chance 1000 physical_damage_max 20 physical_damage_min 11 range 120 | Physical Damage is Pinning | TrapTool#1 |
+| Clay Trap | 陶泥陷阱 | 5 | dexterity 9 intelligence 9 level 5 strength 0 | attack_time 571 critical_strike_chance 1000 physical_damage_max 14 physical_damage_min 8 range 120 | — | TrapTool#1 |
+| Clockwork Trap | 發條陷阱 | 57 | dexterity 56 intelligence 56 level 57 strength 0 | attack_time 556 critical_strike_chance 1000 physical_damage_max 58 physical_damage_min 31 range 120 | Skills which Throw Traps have +1 Cooldown Use | TrapTool#1 |
+| Conduit Trap | 導能陷阱 | 38 | dexterity 39 intelligence 39 level 38 strength 0 | attack_time 571 critical_strike_chance 1000 physical_damage_max 59 physical_damage_min 20 range 120 | — | TrapTool#1 |
+| Heavy Trap | 重型陷阱 | 77 | dexterity 89 intelligence 89 level 77 strength 0 | attack_time 667 critical_strike_chance 1000 physical_damage_max 88 physical_damage_min 59 range 120 | Traps have 100% Surpassing Chance to Rearm<br>Trap Rearm time is 4 seconds | TrapTool#1 |
+| Hook Trap | 鉤索陷阱 | 76 | dexterity 87 intelligence 87 level 76 strength 0 | attack_time 588 critical_strike_chance 1000 physical_damage_max 67 physical_damage_min 40 range 120 | Snares targets Hit | TrapTool#1 |
+| Jaw Trap | 捕獸陷阱 | 67 | dexterity 67 intelligence 67 level 67 strength 0 | attack_time 588 critical_strike_chance 1000 physical_damage_max 73 physical_damage_min 39 range 120 | Physical Damage is Pinning | TrapTool#1 |
+| Lead Trap | 誘導陷阱 | 48 | dexterity 48 intelligence 48 level 48 strength 0 | attack_time 667 critical_strike_chance 1000 physical_damage_max 61 physical_damage_min 40 range 120 | Traps have 100% Surpassing Chance to Rearm<br>Trap Rearm time is 4 seconds | TrapTool#1 |
+| Lethal Trap | 致命陷阱 | 74 | dexterity 83 intelligence 83 level 74 strength 0 | attack_time 571 critical_strike_chance 1400 physical_damage_max 67 physical_damage_min 36 range 120 | — | TrapTool#1 |
+| Masterwork Trap | 傑作陷阱 | 78 | dexterity 86 intelligence 100 level 78 strength 0 | attack_time 588 critical_strike_chance 1000 physical_damage_max 71 physical_damage_min 43 range 120 | +1 to Trap Limit | TrapTool#1 |
+| Mechanised Trap | 機械陷阱 | 79 | dexterity 93 intelligence 93 level 79 strength 0 | attack_time 571 critical_strike_chance 1000 physical_damage_max 75 physical_damage_min 41 range 120 | Skills which Throw Traps have +1 Cooldown Use | TrapTool#1 |
+| Medallion Trap | 獎章陷阱 | 54 | dexterity 53 intelligence 53 level 54 strength 0 | attack_time 588 critical_strike_chance 1200 physical_damage_max 56 physical_damage_min 34 range 120 | — | TrapTool#1 |
+| Refined Trap | 精製陷阱 | 61 | dexterity 54 intelligence 64 level 61 strength 0 | attack_time 588 critical_strike_chance 1000 physical_damage_max 59 physical_damage_min 36 range 120 | +1 to Trap Limit | TrapTool#1 |
+| Snare Trap | 絆索陷阱 | 45 | dexterity 45 intelligence 45 level 45 strength 0 | attack_time 588 critical_strike_chance 1000 physical_damage_max 47 physical_damage_min 28 range 120 | Snares targets Hit | TrapTool#1 |
+| Spike Trap | 尖刺陷阱 | 33 | dexterity 34 intelligence 34 level 33 strength 0 | attack_time 588 critical_strike_chance 1000 physical_damage_max 43 physical_damage_min 21 range 120 | Impaling Hits with this Weapon Impale +1 time | TrapTool#1 |
+| Urn Trap | 甕陷阱 | 16 | dexterity 19 intelligence 19 level 16 strength 0 | attack_time 571 critical_strike_chance 1000 physical_damage_max 20 physical_damage_min 13 range 120 | — | TrapTool#1 |
+| Voltaic Trap | 電流陷阱 | 78 | dexterity 91 intelligence 91 level 78 strength 0 | attack_time 571 critical_strike_chance 1000 physical_damage_max 102 physical_damage_min 34 range 120 | — | TrapTool#1 |
 
 ## 词缀池 TrapTool#1
 
@@ -161,7 +161,7 @@
 | T7 | of the Lynx | 11 | +(9-12) to Dexterity | 未知 |
 | T8 | of the Mongoose | 1 | +(5-8) to Dexterity | 未知 |
 
-#### GlobalIncreaseTrapSkillGemLevelWeapon:# to Level of all Trap Skills(交易网站 explicit.stat_239953100;繁中 无)
+#### GlobalIncreaseTrapSkillGemLevelWeapon:# to Level of all Trap Skills(交易网站 explicit.stat_239953100;繁中 全部陷阱技能寶石的等級#)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -286,7 +286,7 @@
 | T3 | of the Arid | 38 | Leeches (6-6.9)% of Physical Damage as Mana | 1000 |
 | T4 | of the Parched | 21 | Leeches (5-5.9)% of Physical Damage as Mana | 1000 |
 
-#### TrapCooldownRecoveryWeapon:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 无)
+#### TrapCooldownRecoveryWeapon:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 增加#%投擲陷阱的 冷卻時間恢復率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -294,7 +294,7 @@
 | T2 | of Recycling | 66 | (24-31)% increased Cooldown Recovery Rate for throwing Traps | 未知 |
 | T3 | of Tinkering | 42 | (15-23)% increased Cooldown Recovery Rate for throwing Traps | 未知 |
 
-#### TrapGlobalLimit:# to Trap Limit(交易网站 explicit.stat_1010044143;繁中 无)
+#### TrapGlobalLimit:# to Trap Limit(交易网站 explicit.stat_1010044143;繁中 #陷阱上限)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

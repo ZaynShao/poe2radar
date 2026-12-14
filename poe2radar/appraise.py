@@ -62,6 +62,11 @@ def _skeleton(s: str) -> str:
     return NUM_RE.sub("#", re.sub(r"\s+", "", s))
 
 
+def _stat(zh: Dict, ref: Optional[str]) -> Dict:
+    """词条记录:一个数值的在 stats,两个数值(附加 # 至 # 伤害)的在 stats_multi。"""
+    return zh["stats"].get(ref) or (zh.get("stats_multi") or {}).get(ref) or {}
+
+
 def prepare(zh: Dict) -> Dict:
     """给对照表建索引(只建一次):繁中写法骨架 → (词条, 是否取反);交易站编号 → 词条;底子按名字长度排序。"""
     if "_index" in zh:
@@ -73,6 +78,17 @@ def prepare(zh: Dict) -> Dict:
             key = re.sub(r"\s+", "", text).replace("+#", "#")
             if key.count("#") == 1 and not NUM_RE.search(key.replace("#", "")):
                 index.setdefault(key, (ref, neg))
+        for dom_ids in s["ids"].values():
+            for i in dom_ids:
+                ids.setdefault(i, ref)
+    for ref, s in (zh.get("stats_multi") or {}).items():
+        # 两个数值的词条只收“# 至 #”这种区间写法:交易站按两数的平均值筛,查价取同样的值
+        keys = [(re.sub(r"\s+", "", text).replace("+#", "#"), neg) for text, neg in s["zh"]]
+        keys = [(k, neg) for k, neg in keys if k.count("#") == 2 and "#至#" in k and not NUM_RE.search(k.replace("#", ""))]
+        if not keys:
+            continue
+        for key, neg in keys:
+            index.setdefault(key, (ref, neg))
         for dom_ids in s["ids"].values():
             for i in dom_ids:
                 ids.setdefault(i, ref)
@@ -90,14 +106,17 @@ def _match_mod(line: str, zh: Dict) -> Optional[Dict]:
             break
     line = RANGE_RE.sub("", line.replace(" — 無法變動的值", ""))
     nums = NUM_RE.findall(re.sub(r"\s+", "", line))
-    if len(nums) != 1:
+    if len(nums) not in (1, 2):
         return None
     hit = zh["_index"].get(_skeleton(line))
     if not hit:
         return None
     ref, neg = hit
-    v = float(nums[0])
-    return {"ref": ref, "value": -v if neg else v, "source": src, "text": line}
+    v = sum(float(n) for n in nums) / len(nums)       # 两个数值的取平均(见 prepare)
+    mod = {"ref": ref, "value": -v if neg else v, "source": src, "text": line}
+    if len(nums) == 2:
+        mod["pair"] = [float(nums[0]), float(nums[1])]
+    return mod
 
 
 # ---------- 解析物品 ----------
@@ -181,7 +200,7 @@ def stat_values(item: Dict, zh: Dict) -> Dict[str, float]:
 
     for m in item["mods"]:
         ref, v, src = m.get("ref"), m["value"], m["source"]
-        ids = [m["id"]] if m.get("id") else (zh["stats"].get(ref, {}).get("ids", {}).get(src) or [])
+        ids = [m["id"]] if m.get("id") else (_stat(zh, ref).get("ids", {}).get(src) or [])
         for i in ids:
             suffix = i.split(".", 1)[1]
             add(f"{src}.{suffix}", v)
@@ -197,6 +216,21 @@ def stat_values(item: Dict, zh: Dict) -> Dict[str, float]:
     if n:
         vals["pseudo.pseudo_count_elemental_resistances"] = float(n)
     return vals
+
+
+def _pairs(item: Dict, zh: Dict) -> Dict[str, List[float]]:
+    """两个数值的词条原值 {交易站编号: [第一个数, 第二个数]}:说明书按第一个数分档,装备门槛提示要用它。"""
+    out: Dict[str, List[float]] = {}
+    for m in item["mods"]:
+        if not m.get("pair"):
+            continue
+        src = m["source"]
+        for i in _stat(zh, m.get("ref")).get("ids", {}).get(src) or []:
+            suffix = i.split(".", 1)[1]
+            out[f"{src}.{suffix}"] = m["pair"]
+            if src in EXPLICIT_LIKE:
+                out[f"explicit.{suffix}"] = m["pair"]
+    return out
 
 
 # ---------- 对模板 ----------
@@ -240,7 +274,9 @@ def step_label(key: str, zh: Dict) -> str:
     if sid in PSEUDO_LABEL:
         return f"{PSEUDO_LABEL[sid]} ≥{v}"
     ref = prepare(zh)["_ids"].get(sid)
-    text = zh["stats"][ref]["zh"][0][0] if ref else sid
+    text = _stat(zh, ref)["zh"][0][0] if ref else sid
+    if text.count("#") == 2:
+        return f"{text}(两数平均 ≥{v})"
     return text.replace("#", f"≥{v}")
 
 
@@ -319,7 +355,7 @@ def appraise(item: Dict, latest: Optional[Dict], zh: Dict) -> Dict:
         res["notes"].append(f"{why},不给价;点依据链接自己看同类挂单")
         return res
     res["verdict"] = "没有匹配的模板"
-    res["notes"].append("大概率不值钱;如果词缀少见或数值很高,自己再查一下")
+    res["notes"].append("现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下")
     return res
 
 
@@ -397,7 +433,7 @@ def gear_notes(item: Dict, gear: Optional[Dict], zh: Dict) -> List[str]:
     out = []
     if not gear or not item.get("base_en"):
         return out
-    vals = stat_values(item, zh)
+    vals, pairs = stat_values(item, zh), _pairs(item, zh)
     for t in gear.get("targets") or []:
         for b in t.get("bases") or []:
             if b["base"] != item["base_en"]:
@@ -414,9 +450,13 @@ def gear_notes(item: Dict, gear: Optional[Dict], zh: Dict) -> List[str]:
                 if v is None:
                     parts.append(f"{m.get('zh') or m['trade_text']} 没有✗")
                     continue
+                pair = pairs.get(m["stat"])
+                shown = f"{pair[0]:g} 至 {pair[1]:g}" if pair else f"{v:g}"
+                if pair and m["need"].startswith("T"):
+                    v = pair[0]                     # 说明书按第一个数分档
                 tier = _tier_of(m, v)
                 ok = _need_ok(m, v)
-                parts.append(f"{m.get('zh') or m['trade_text']} " + (f"T{tier}" if tier else "档外") + f"({v:g})"
+                parts.append(f"{m.get('zh') or m['trade_text']} " + (f"T{tier}" if tier else "档外") + f"({shown})"
                              + ("✓" if ok else "✗"))
             need = "、".join(m["need"] for m in b["mods"])
             il = item.get("ilvl")

@@ -142,3 +142,11 @@ def test_advice_keeps_original_unit_when_comfortable():
     assert stale["target_div"] == 0.5 and stale["target"] == "100E"      # 原标 E,100 个仍舒服 → 沿用 E
     hi = advice(boots_row(2.0, currency="exalted"), latest, ZH, now)
     assert hi["target_div"] == 0.8 and hi["target"] == "16C"             # 160 E 超 100 → 价值规则选 C
+
+
+def test_trade_stats_two_number_mod_takes_average():
+    """“Adds 6 to 15 Physical Damage”:交易站按平均值 10.5 筛(实测:下限 9 的查询返回了这一条),不是取第一个数 6。"""
+    item = {"explicitMods": [{"description": "Adds 6 to 15 [Physical|Physical] Damage",
+                              "hash": "stat.explicit.stat_1940865751"},
+                             {"description": "Grants 2 Life per Enemy Hit", "hash": "stat.explicit.stat_2797971005"}]}
+    assert trade_stats(item) == [["explicit.stat_1940865751", 10.5], ["explicit.stat_2797971005", 2.0]]

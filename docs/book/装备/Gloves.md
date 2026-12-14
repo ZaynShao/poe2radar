@@ -1,13 +1,13 @@
 # Gloves(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
 | 底子 | 繁中 | 掉落等级 | 需求 | 基础属性 | 固有词条 | 词缀池 |
 |---|---|---|---|---|---|---|
 | Adherent Cuffs | 追隨者腕帶 | 80 | dexterity 0 intelligence 55 level 80 strength 55 | armour 98-98 energy_shield 27-27 | — | Gloves#1 |
-| Adorned Gloves | — | 61 | dexterity 0 intelligence 76 level 61 strength 0 | energy_shield 43-43 | — | Gloves#2 |
+| Adorned Gloves | 奢華手套 | 61 | dexterity 0 intelligence 76 level 61 strength 0 | energy_shield 43-43 | — | Gloves#2 |
 | Adorned Wraps | 裝飾裹手 | 59 | dexterity 41 intelligence 41 level 59 strength 0 | energy_shield 23-23 evasion 74-74 | — | Gloves#3 |
 | Aged Cuffs | 陳舊腕帶 | 16 | dexterity 0 intelligence 13 level 16 strength 13 | armour 27-27 energy_shield 10-10 | — | Gloves#1 |
 | Ancient Cuffs | 遠古腕帶 | 70 | dexterity 0 intelligence 48 level 70 strength 48 | armour 89-89 energy_shield 25-25 | — | Gloves#1 |
@@ -26,7 +26,7 @@
 | Captain Gauntlets | 隊長護手 | 51 | dexterity 35 intelligence 0 level 51 strength 35 | armour 72-72 evasion 65-65 | — | Gloves#6 |
 | Commander Gauntlets | 指揮官護手 | 70 | dexterity 48 intelligence 0 level 70 strength 48 | armour 94-94 evasion 85-85 | — | Gloves#6 |
 | Cultist Gauntlets | 教徒護手 | 75 | dexterity 52 intelligence 0 level 75 strength 52 | armour 98-98 evasion 90-90 | — | Gloves#6 |
-| Destroyer Mitts | — | 61 | dexterity 0 intelligence 0 level 61 strength 76 | armour 153-153 | — | Gloves#4 |
+| Destroyer Mitts | 殘毀手套 | 61 | dexterity 0 intelligence 0 level 61 strength 76 | armour 153-153 | — | Gloves#4 |
 | Detailed Mitts | 精細長手套 | 45 | dexterity 0 intelligence 0 level 45 strength 56 | armour 116-116 | — | Gloves#4 |
 | Doubled Gauntlets | 雙層護手 | 33 | dexterity 24 intelligence 0 level 33 strength 24 | armour 49-49 evasion 43-43 | — | Gloves#6 |
 | Elegant Mitts | 優雅長手套 | 51 | dexterity 0 intelligence 0 level 51 strength 64 | armour 130-130 | — | Gloves#4 |
@@ -45,7 +45,7 @@
 | Grand Bracers | 宏偉護腕 | 70 | dexterity 87 intelligence 0 level 70 strength 0 | evasion 155-155 | — | Gloves#5 |
 | Grand Manchettes | 宏偉手鐲 | 65 | dexterity 32 intelligence 32 level 65 strength 32 | armour 60-60 energy_shield 17-17 evasion 54-54 | — | Gloves#7 |
 | Grim Gloves | 冷酷手套 | 65 | dexterity 0 intelligence 80 level 65 strength 0 | energy_shield 45-45 | — | Gloves#2 |
-| Hardened Bracers | — | 54 | dexterity 67 intelligence 0 level 54 strength 0 | evasion 124-124 | — | Gloves#5 |
+| Hardened Bracers | 硬化護腕 | 54 | dexterity 67 intelligence 0 level 54 strength 0 | evasion 124-124 | — | Gloves#5 |
 | Heirloom Cuffs | 家傳腕帶 | 51 | dexterity 0 intelligence 35 level 51 strength 35 | armour 72-72 energy_shield 21-21 | — | Gloves#1 |
 | Hunting Bracers | 狩獵護腕 | 45 | dexterity 56 intelligence 0 level 45 strength 0 | evasion 105-105 | — | Gloves#5 |
 | Intricate Gloves | 精妙手套 | 33 | dexterity 0 intelligence 42 level 33 strength 0 | energy_shield 27-27 | — | Gloves#2 |
@@ -67,12 +67,12 @@
 | Plated Mitts | 鎧甲長手套 | 45 | dexterity 0 intelligence 0 level 45 strength 56 | armour 116-116 | — | Gloves#4 |
 | Polished Bracers | 亮澤護腕 | 80 | dexterity 101 intelligence 0 level 80 strength 0 | evasion 170-170 | — | Gloves#5 |
 | Refined Bracers | 精製護腕 | 54 | dexterity 67 intelligence 0 level 54 strength 0 | evasion 124-124 | — | Gloves#5 |
-| Righteous Cuffs | — | 54 | dexterity 0 intelligence 37 level 54 strength 37 | armour 75-75 energy_shield 21-21 | — | Gloves#1 |
+| Righteous Cuffs | 正義腕帶 | 54 | dexterity 0 intelligence 37 level 54 strength 37 | armour 75-75 energy_shield 21-21 | — | Gloves#1 |
 | Ringmail Gauntlets | 環鎖護手 | 6 | dexterity 6 intelligence 0 level 6 strength 6 | armour 14-14 evasion 11-11 | — | Gloves#6 |
 | Riveted Mitts | 鉚接長手套 | 11 | dexterity 0 intelligence 0 level 11 strength 16 | armour 38-38 | — | Gloves#4 |
 | Rope Cuffs | 繩索腕帶 | 5 | dexterity 0 intelligence 6 level 5 strength 6 | armour 13-13 energy_shield 6-6 | — | Gloves#1 |
 | Runeforged Adherent Cuffs | 符鍛追隨者腕帶 | 80 | dexterity 0 intelligence 55 level 80 strength 55 | armour 39-39 energy_shield 11-11 | — | Gloves#1 |
-| Runeforged Adorned Gloves | — | 61 | dexterity 0 intelligence 76 level 61 strength 0 | energy_shield 39-39 | — | Gloves#2 |
+| Runeforged Adorned Gloves | 符鍛奢華手套 | 61 | dexterity 0 intelligence 76 level 61 strength 0 | energy_shield 39-39 | — | Gloves#2 |
 | Runeforged Adorned Wraps | 符鍛裝飾裹手 | 59 | dexterity 41 intelligence 41 level 59 strength 0 | energy_shield 20-20 evasion 65-65 | — | Gloves#3 |
 | Runeforged Aged Cuffs | 符鍛陳舊腕帶 | 16 | dexterity 0 intelligence 13 level 16 strength 13 | armour 27-27 energy_shield 10-10 | — | Gloves#1 |
 | Runeforged Ancient Cuffs | 符鍛遠古腕帶 | 70 | dexterity 0 intelligence 48 level 70 strength 48 | armour 66-66 energy_shield 18-18 | — | Gloves#1 |
@@ -84,26 +84,26 @@
 | Runeforged Bound Bracers | 符鍛緊縛護腕 | 16 | dexterity 22 intelligence 0 level 16 strength 0 | evasion 42-42 | — | Gloves#5 |
 | Runeforged Bound Cuffs | 符鍛綑綁腕帶 | 65 | dexterity 0 intelligence 44 level 65 strength 44 | armour 84-84 energy_shield 23-23 | — | Gloves#1 |
 | Runeforged Buckled Wraps | 符鍛帶扣裹手 | 45 | dexterity 32 intelligence 32 level 45 strength 0 | energy_shield 19-19 evasion 58-58 | — | Gloves#3 |
-| Runeforged Burnished Gauntlets | — | 54 | dexterity 37 intelligence 0 level 54 strength 37 | armour 75-75 evasion 68-68 | — | Gloves#6 |
+| Runeforged Burnished Gauntlets | 符鍛拋光護手 | 54 | dexterity 37 intelligence 0 level 54 strength 37 | armour 75-75 evasion 68-68 | — | Gloves#6 |
 | Runeforged Commander Gauntlets | 符鍛指揮官護手 | 70 | dexterity 48 intelligence 0 level 70 strength 48 | armour 66-66 evasion 60-60 | — | Gloves#6 |
 | Runeforged Cultist Gauntlets | 符鍛教徒護手 | 75 | dexterity 52 intelligence 0 level 75 strength 52 | armour 89-89 evasion 81-81 | — | Gloves#6 |
-| Runeforged Destroyer Mitts | — | 61 | dexterity 0 intelligence 0 level 61 strength 76 | armour 141-141 | — | Gloves#4 |
+| Runeforged Destroyer Mitts | 符鍛殘毀手套 | 61 | dexterity 0 intelligence 0 level 61 strength 76 | armour 141-141 | — | Gloves#4 |
 | Runeforged Detailed Mitts | 符鍛精細長手套 | 45 | dexterity 0 intelligence 0 level 45 strength 56 | armour 116-116 | — | Gloves#4 |
 | Runeforged Doubled Gauntlets | 符鍛雙層護手 | 33 | dexterity 24 intelligence 0 level 33 strength 24 | armour 49-49 evasion 43-43 | — | Gloves#6 |
 | Runeforged Elegant Wraps | 符鍛優雅裹手 | 70 | dexterity 48 intelligence 48 level 70 strength 0 | energy_shield 18-18 evasion 60-60 | — | Gloves#3 |
-| Runeforged Embroidered Gloves | — | 54 | dexterity 0 intelligence 67 level 54 strength 0 | energy_shield 39-39 | — | Gloves#2 |
-| Runeforged Engraved Bracers | — | 61 | dexterity 76 intelligence 0 level 61 strength 0 | evasion 128-128 | — | Gloves#5 |
+| Runeforged Embroidered Gloves | 符鍛刺繡手套 | 54 | dexterity 0 intelligence 67 level 54 strength 0 | energy_shield 39-39 | — | Gloves#2 |
+| Runeforged Engraved Bracers | 符鍛紋刻護腕 | 61 | dexterity 76 intelligence 0 level 61 strength 0 | evasion 128-128 | — | Gloves#5 |
 | Runeforged Feathered Mitts | 符鍛羽毛長手套 | 59 | dexterity 0 intelligence 0 level 59 strength 73 | armour 137-137 | — | Gloves#4 |
 | Runeforged Fine Bracers | 符鍛精良護腕 | 45 | dexterity 56 intelligence 0 level 45 strength 0 | evasion 105-105 | — | Gloves#5 |
 | Runeforged Firm Bracers | 符鍛穩固護腕 | 11 | dexterity 16 intelligence 0 level 11 strength 0 | evasion 31-31 | — | Gloves#5 |
-| Runeforged Furtive Wraps | — | 54 | dexterity 37 intelligence 37 level 54 strength 0 | energy_shield 21-21 evasion 68-68 | — | Gloves#3 |
+| Runeforged Furtive Wraps | 符鍛隱秘裹手 | 54 | dexterity 37 intelligence 37 level 54 strength 0 | energy_shield 21-21 evasion 68-68 | — | Gloves#3 |
 | Runeforged Gauze Wraps | 符鍛紗布裹手 | 4 | dexterity 6 intelligence 6 level 4 strength 0 | energy_shield 6-6 evasion 9-9 | — | Gloves#3 |
 | Runeforged Gleaming Cuffs | 符鍛輝光腕帶 | 75 | dexterity 0 intelligence 52 level 75 strength 52 | armour 93-93 energy_shield 26-26 | — | Gloves#1 |
 | Runeforged Gold Gloves | 符鍛黃金手套 | 59 | dexterity 0 intelligence 73 level 59 strength 0 | energy_shield 33-33 | — | Gloves#2 |
 | Runeforged Goldcast Cuffs | 符鍛金鑄腕帶 | 33 | dexterity 0 intelligence 24 level 33 strength 24 | armour 49-49 energy_shield 15-15 | — | Gloves#1 |
 | Runeforged Grand Bracers | 符鍛宏偉護腕 | 70 | dexterity 87 intelligence 0 level 70 strength 0 | evasion 109-109 | — | Gloves#5 |
 | Runeforged Grim Gloves | 符鍛冷酷手套 | 65 | dexterity 0 intelligence 80 level 65 strength 0 | energy_shield 42-42 | — | Gloves#2 |
-| Runeforged Hardened Bracers | — | 54 | dexterity 67 intelligence 0 level 54 strength 0 | evasion 124-124 | — | Gloves#5 |
+| Runeforged Hardened Bracers | 符鍛硬化護腕 | 54 | dexterity 67 intelligence 0 level 54 strength 0 | evasion 124-124 | — | Gloves#5 |
 | Runeforged Intricate Gloves | 符鍛精妙手套 | 33 | dexterity 0 intelligence 42 level 33 strength 0 | energy_shield 27-27 | — | Gloves#2 |
 | Runeforged Jewelled Gloves | 符鍛寶石手套 | 26 | dexterity 0 intelligence 34 level 26 strength 0 | energy_shield 23-23 | — | Gloves#2 |
 | Runeforged Kalguuran Cuffs | 符鍛卡爾葛腕帶 | 45 | dexterity 0 intelligence 32 level 45 strength 32 | armour 64-64 energy_shield 19-19 | — | Gloves#1 |
@@ -114,19 +114,19 @@
 | Runeforged Moulded Mitts | 符鍛鑄模長手套 | 33 | dexterity 0 intelligence 0 level 33 strength 42 | armour 89-89 | — | Gloves#4 |
 | Runeforged Opulent Gloves | 符鍛奢靡手套 | 70 | dexterity 0 intelligence 87 level 70 strength 0 | energy_shield 33-33 | — | Gloves#2 |
 | Runeforged Ornate Cuffs | 符鍛華麗腕帶 | 59 | dexterity 0 intelligence 41 level 59 strength 41 | armour 69-69 energy_shield 19-19 | — | Gloves#1 |
-| Runeforged Ornate Gauntlets | — | 61 | dexterity 42 intelligence 0 level 61 strength 42 | armour 78-78 evasion 70-70 | — | Gloves#6 |
+| Runeforged Ornate Gauntlets | 符鍛華麗護手 | 61 | dexterity 42 intelligence 0 level 61 strength 42 | armour 78-78 evasion 70-70 | — | Gloves#6 |
 | Runeforged Ornate Mitts | 符鍛華麗長手套 | 70 | dexterity 0 intelligence 0 level 70 strength 87 | armour 120-120 | — | Gloves#4 |
 | Runeforged Pauascale Gloves | 符鍛海靈鱗手套 | 45 | dexterity 0 intelligence 56 level 45 strength 0 | energy_shield 34-34 | — | Gloves#2 |
 | Runeforged Plate Gauntlets | 符鍛鎧甲護手 | 45 | dexterity 32 intelligence 0 level 45 strength 32 | armour 64-64 evasion 58-58 | — | Gloves#6 |
 | Runeforged Polished Bracers | 符鍛亮澤護腕 | 80 | dexterity 101 intelligence 0 level 80 strength 0 | evasion 77-77 | — | Gloves#5 |
 | Runeforged Refined Bracers | 符鍛精製護腕 | 54 | dexterity 67 intelligence 0 level 54 strength 0 | evasion 119-119 | — | Gloves#5 |
-| Runeforged Righteous Cuffs | — | 54 | dexterity 0 intelligence 37 level 54 strength 37 | armour 75-75 energy_shield 21-21 | — | Gloves#1 |
+| Runeforged Righteous Cuffs | 符鍛正義腕帶 | 54 | dexterity 0 intelligence 37 level 54 strength 37 | armour 75-75 energy_shield 21-21 | — | Gloves#1 |
 | Runeforged Ringmail Gauntlets | 符鍛環鎖護手 | 6 | dexterity 6 intelligence 0 level 6 strength 6 | armour 14-14 evasion 11-11 | — | Gloves#6 |
 | Runeforged Riveted Mitts | 符鍛鉚接長手套 | 11 | dexterity 0 intelligence 0 level 11 strength 16 | armour 38-38 | — | Gloves#4 |
 | Runeforged Rope Cuffs | 符鍛繩索腕帶 | 5 | dexterity 0 intelligence 6 level 5 strength 6 | armour 13-13 energy_shield 6-6 | — | Gloves#1 |
 | Runeforged Sectioned Bracers | 符鍛分段護腕 | 28 | dexterity 36 intelligence 0 level 28 strength 0 | evasion 68-68 | — | Gloves#5 |
 | Runeforged Secured Wraps | 符鍛牢固裹手 | 80 | dexterity 55 intelligence 55 level 80 strength 0 | energy_shield 10-10 evasion 34-34 | — | Gloves#3 |
-| Runeforged Signet Cuffs | — | 61 | dexterity 0 intelligence 42 level 61 strength 42 | armour 78-78 energy_shield 22-22 | — | Gloves#1 |
+| Runeforged Signet Cuffs | 符鍛徽印腕帶 | 61 | dexterity 0 intelligence 42 level 61 strength 42 | armour 78-78 energy_shield 22-22 | — | Gloves#1 |
 | Runeforged Sirenscale Gloves | 符鍛海妖鱗手套 | 80 | dexterity 0 intelligence 101 level 80 strength 0 | energy_shield 21-21 | — | Gloves#2 |
 | Runeforged Sombre Gloves | 符鍛暗淡手套 | 12 | dexterity 0 intelligence 17 level 12 strength 0 | energy_shield 15-15 | — | Gloves#2 |
 | Runeforged Spiked Bracers | 符鍛尖刺護腕 | 59 | dexterity 73 intelligence 0 level 59 strength 0 | evasion 113-113 | — | Gloves#5 |
@@ -138,9 +138,9 @@
 | Runeforged Stocky Mitts | 符鍛結實長手套 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | armour 15-15 | — | Gloves#4 |
 | Runeforged Suede Bracers | 符鍛麂皮護腕 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | evasion 10-10 | — | Gloves#5 |
 | Runeforged Tempered Mitts | 符鍛淬鍊長手套 | 16 | dexterity 0 intelligence 0 level 16 strength 22 | armour 49-49 | — | Gloves#4 |
-| Runeforged Titan Mitts | — | 54 | dexterity 0 intelligence 0 level 54 strength 67 | armour 137-137 | — | Gloves#4 |
+| Runeforged Titan Mitts | 符鍛泰坦長手套 | 54 | dexterity 0 intelligence 0 level 54 strength 67 | armour 137-137 | — | Gloves#4 |
 | Runeforged Torn Gloves | 符鍛撕裂手套 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | energy_shield 9-9 | — | Gloves#2 |
-| Runeforged Utility Wraps | — | 61 | dexterity 42 intelligence 42 level 61 strength 0 | energy_shield 22-22 evasion 70-70 | — | Gloves#3 |
+| Runeforged Utility Wraps | 符鍛實用裹手 | 61 | dexterity 42 intelligence 42 level 61 strength 0 | energy_shield 22-22 evasion 70-70 | — | Gloves#3 |
 | Runeforged Vaal Gloves | 符鍛瓦爾手套 | 75 | dexterity 0 intelligence 94 level 75 strength 0 | energy_shield 49-49 | — | Gloves#2 |
 | Runeforged Vaal Mitts | 符鍛瓦爾長手套 | 75 | dexterity 0 intelligence 0 level 75 strength 94 | armour 169-169 | — | Gloves#4 |
 | Runeforged Vaal Wraps | 符鍛瓦爾裹手 | 75 | dexterity 52 intelligence 52 level 75 strength 0 | energy_shield 26-26 evasion 85-85 | — | Gloves#3 |
@@ -181,7 +181,7 @@
 | Runemastered Verisium Cuffs | 符煉維里西姆腕帶 | 55 | dexterity 0 intelligence 38 level 55 strength 38 | armour 73-73 energy_shield 21-21 | — | Gloves#1 |
 | Sectioned Bracers | 分段護腕 | 28 | dexterity 36 intelligence 0 level 28 strength 0 | evasion 68-68 | — | Gloves#5 |
 | Secured Wraps | 牢固裹手 | 80 | dexterity 55 intelligence 55 level 80 strength 0 | energy_shield 29-29 evasion 94-94 | — | Gloves#3 |
-| Signet Cuffs | — | 61 | dexterity 0 intelligence 42 level 61 strength 42 | armour 84-84 energy_shield 24-24 | — | Gloves#1 |
+| Signet Cuffs | 徽印腕帶 | 61 | dexterity 0 intelligence 42 level 61 strength 42 | armour 84-84 energy_shield 24-24 | — | Gloves#1 |
 | Sirenscale Gloves | 海妖鱗手套 | 80 | dexterity 0 intelligence 101 level 80 strength 0 | energy_shield 54-54 | — | Gloves#2 |
 | Sombre Gloves | 暗淡手套 | 12 | dexterity 0 intelligence 17 level 12 strength 0 | energy_shield 15-15 | — | Gloves#2 |
 | Spiked Bracers | 尖刺護腕 | 59 | dexterity 73 intelligence 0 level 59 strength 0 | evasion 135-135 | — | Gloves#5 |

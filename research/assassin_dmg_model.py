@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""双匕刺客各流派伤害对比模型（PoE2 1.0）。可重跑：python3 assassin_dmg_model.py
+"""双匕刺客伤害模型（PoE2 1.0）。可重跑：python3 assassin_dmg_model.py
 
 2026-12-13 起，天赋点规划是输入：Plan（主天赋点 + 两套武器组天赋点 + 装备给的 Shade 上限）
-决定 Shade 上限和持续时间、各技能吃到的“伤害提高”、攻速、中毒强度和层数。
+决定 Shade 上限和持续时间、各技能吃到的“伤害提高”、攻速。
 同日补：默认输出末尾多一段“武器组分开点值多少”（小波视频里武器组 I 只放暗影突袭、其他技能放武器组 II），
 并加了“从潜行出手的一下夜刃伏击”这个量，用来看武器组 II 的伏击点；再多一段“按小波视频里的宝石算暗影突袭”
 （渐入佳境 I / Crescendo I：终结击连做两次，没有 II 的攻速那条）。前面三个阶段的表没变。
@@ -13,16 +13,13 @@
 
 单位：全部伤害以 H 计。H = 一把匕首一次命中的平均物理伤害，**不含天赋树的伤害提高**
 （武器面板、宝石等级以外的部分由 Plan 给）。两把匕首一样，所以只比倍数。
-不带 Plan 时等于 2026-12-12 的口径（当时把各流派都吃的增伤并进了 H）。
+不带 Plan 时等于 2026-12-12 的口径（当时把各技能都吃的增伤并进了 H）。
 
 数据来源（poe2db 储存副本读于 2026-12-12；天赋树读于 2026-12-13）：
-  中毒      https://poe2db.tw/us/Poison  每秒混沌伤害 = 命中的物理+混沌伤害(减伤前) x 20%，默认 4 秒
-  毒蛇打击  https://poe2db.tw/us/Viper_Strike
   夜刃      https://poe2db.tw/us/Blade_of_Night
   暗影突袭  https://poe2db.tw/us/Shadow_Assault
   虚空匕首  https://poe2db.tw/us/Ethereal_Knives
-  毒蛇之咬  https://poe2db.tw/us/Vipers_Bite
-  辅助宝石  poe2db 各辅助页（Deadly Poison I/II、Swift Affliction I/II、Escalating Poison、
+  辅助宝石  poe2db 各辅助页（
             Brutality I/II、Rapid Attacks I/II、Heavy Swing、Crescendo II、Close Combat II、
             Deliberation、Retreat II）
   Darkness  https://poe2db.tw/us/Darkness  伏击每点 Darkness 伤害总增 2%，默认上限 30
@@ -49,10 +46,6 @@ from pathlib import Path
 
 # ---------------------------------------------------------------- 宝石逐级数值
 # 键 = 宝石等级；值 = 攻击伤害 % / 100（poe2db 逐级表）
-VS = {1: .60, 2: .66, 3: .73, 4: .79, 5: .86, 6: .93, 7: 1.00, 8: 1.06, 9: 1.12, 10: 1.19,
-      11: 1.25, 12: 1.33, 13: 1.41, 14: 1.50, 15: 1.59, 16: 1.69, 17: 1.80, 18: 1.91, 19: 2.04, 20: 2.17}
-VS_BURST = {1: .18, 2: .20, 3: .22, 4: .24, 5: .26, 6: .28, 7: .31, 8: .33, 9: .35, 10: .37,
-            11: .39, 12: .42, 13: .45, 14: .48, 15: .51, 16: .55, 17: .59, 18: .63, 19: .68, 20: .73}
 BON = {3: .67, 4: .73, 5: .78, 6: .84, 7: .90, 8: .96, 9: 1.00, 10: 1.05, 11: 1.11, 12: 1.16,
        13: 1.22, 14: 1.28, 15: 1.34, 16: 1.41, 17: 1.48, 18: 1.56, 19: 1.63, 20: 1.72}
 BON_GRASP = {3: .30, 4: .33, 5: .36, 6: .39, 7: .42, 8: .45, 9: .48, 10: .51, 11: .55, 12: .58,
@@ -64,22 +57,13 @@ SA_DASH = {5: 1.28, 6: 1.38, 7: 1.47, 8: 1.56, 9: 1.64, 10: 1.72, 11: 1.81, 12: 
 EK = {1: .30, 2: .33, 3: .36, 4: .39, 5: .42, 6: .45, 7: .48, 8: .51, 9: .53, 10: .55,
       11: .57, 12: .60, 13: .62, 14: .64, 15: .67, 16: .69, 17: .72, 18: .74, 19: .77, 20: .79}
 EK_PROJ = {lv: (10 if lv < 10 else 11 if lv < 18 else 12) for lv in range(1, 21)}
-VB = {9: 1.82, 10: 1.91, 11: 2.01, 12: 2.11, 13: 2.22, 14: 2.33, 15: 2.44, 16: 2.57, 17: 2.69,
-      18: 2.83, 19: 2.97, 20: 3.12}
 
 # 技能固定数值
-VS_AS, BON_AS, SA_AS, EK_AS, VB_AS = .85, .80, 1.10, .75, .70
-VS_DUAL_LESS = .70          # 双持两把分别命中，各降 30%
-VS_POISON_MORE = 2.20       # 中毒强度总增 120%
-VS_DUAL_EXTRA_POISON = 1    # 双持时本技能可多上 1 层中毒
-BURST_POISON_MORE = 3.00    # Virulent Burst 中毒强度总增 200%
+BON_AS, SA_AS, EK_AS = .80, 1.10, .75
 BON_DUAL_AS_MORE = 1.30     # 普通夜刃：双持攻速总增 30%（交替出手）
 BON_AMB_AS_MORE = 1.40      # 伏击夜刃：攻速总增 40%
 BON_AMB_DUAL_LESS = .65     # 伏击夜刃：两把分别命中，各降 35%
-VB_DUAL_LESS = .65
 EK_DUAL_PROJ_MORE = 1.35
-POISON_BASE = .20           # 每秒 = 命中物理+混沌 x 20%
-POISON_DUR = 4.0
 SHADE_DUR, SHADE_LIMIT = 6.0, 3
 ECHO_LESS = .50
 DARK_PER = .02
@@ -87,11 +71,6 @@ DARK_MAX = 30
 
 # 辅助宝石（poe2db 数值；Rapid Attacks II 按 1.0 补丁 20%）
 SUP = {
-    "DP1": dict(hit_more=.75, poison_more=1.75),
-    "DP2": dict(hit_more=.70, poison_more=2.00),
-    "SwA1": dict(poison_more=1.30, dur_more=.80),
-    "SwA2": dict(poison_more=1.30, dur_more=.90),
-    "EscP": dict(extra_poison=1, dur_more=.80),
     "Brut1": dict(extra_phys=.25),
     "Brut2": dict(extra_phys=.30),
     "RA1": dict(inc_as=.15),
@@ -150,22 +129,12 @@ STAT_RULES = [
     (_N + r"% increased Shade duration", "shade_dur", None),
     (_N + r"% increased Skill Effect Duration", "shade_dur", None),
     (r"\+" + _N + r" to Maximum Darkness", "dark_max", None),
-    (_N + r"% increased Magnitude of Poison you inflict", "poison_mag", None),
-    (_N + r"% increased Magnitude of Ailments you inflict", "poison_mag", None),
-    (_N + r"% increased Magnitude of Damaging Ailments you inflict", "poison_mag", None),
-    (_N + r"% reduced Magnitude of Poison you inflict", "poison_mag_neg", None),
-    (r"Targets can be affected by \+" + _N + r" of your Poisons at the same time", "poison_stacks", None),
-    (_N + r"% increased Poison Duration", "poison_dur", None),
-    (_N + r"% increased Duration of Damaging Ailments on Enemies", "poison_dur", None),
-    (_N + r"% reduced Poison Duration", "poison_dur_neg", None),
-    (r"Poisons you inflict deal Damage " + _N + r"% faster", "poison_faster", None),
-    (r"Damaging Ailments deal damage " + _N + r"% faster", "poison_faster", None),
     (r"Gain " + _N + r"% of Physical Damage as extra Chaos Damage", "extra", None),
     (r"Gain " + _N + r"% of Damage as Extra (?:Chaos|Physical) Damage", "extra", None),
     (r"Attacks Gain " + _N + r"% of Damage as extra Chaos Damage", "extra", None),
 ]
 _RULES = [(re.compile(rx), key, cond) for rx, key, cond in STAT_RULES]
-_PCT = {"shade_limit", "dark_max", "poison_stacks"}      # 这几个是个数，不是百分比
+_PCT = {"shade_limit", "dark_max"}      # 这几个是个数，不是百分比
 _NODE_MODS: dict[str, list] = {}
 
 
@@ -178,15 +147,13 @@ def node_mods(nid: str):
                 m = rx.fullmatch(st)
                 if m:
                     v = float(m.group(1))
-                    if key.endswith("_neg"):
-                        key, v = key[:-4], -v
                     out.append((key, v if key in _PCT else v / 100.0, cond))
                     break
         _NODE_MODS[nid] = out
     return _NODE_MODS[nid]
 
 
-WS1_SKILLS = {"SA", "VS", "VB"}     # 武器组 1 挂单体技能
+WS1_SKILLS = {"SA"}     # 武器组 1 挂单体技能
 WS2_SKILLS = {"BoN", "EK"}          # 武器组 2 挂伏击 / 清图技能
 
 
@@ -286,7 +253,7 @@ COND_DEFAULT = dict(
     hit_recently=0.5,  # “近期被击中”按一半时间算（假设）
     boss=1.0,          # 单体对比默认打稀有 / 传奇怪
     high_alert=0.0,    # High Alert 的触发条件没查到，不算
-    ailment=0.0,       # “近期施加过伤害型异常”：毒路线算 1，其他路线 0
+    ailment=0.0,       # “近期施加过伤害型异常”：这套打法不上伤害型异常，不算
     extract=0.0,       # “近期抽取过穿刺”：循环里带虚空匕首时算 1
 )
 
@@ -296,13 +263,10 @@ class Setup:
     gem: int
     inc_as: float                      # 装备的攻速“增加”（--legacy 两张表里也含天赋）
     supports: dict                     # 技能 -> 辅助列表
-    hit_less_hits_poison: bool = False  # “命中伤害降低”是否也降中毒（未核实，默认否）
     shades_alive: int | None = None    # 给数字 = 固定按这么多个 Shade 算（--legacy 的口径）；None = 按上限、持续时间和出手节奏推
     repeat_dash_is_echo: bool = False  # 其他 Shade 重复冲刺是否按回响降 50%（未核实，默认否）
-    lethal_venom: bool = False
     ek_hits_per_target: float = 5      # 一把扇形飞刀里打中同一个大目标的把数（假设）
     darkness: int = DARK_MAX
-    eclipse_shades_poison_route: int = 1
     plan: Plan | None = None
     cond: dict = field(default_factory=lambda: dict(COND_DEFAULT))
     attack_uptime: float = 1.0         # 能站着输出的时间比例；1 = 打木桩
@@ -333,13 +297,13 @@ def shade_limit(s: Setup, pm) -> int:
 
 
 def mods(s: Setup, skill: str):
-    m = dict(hit_more=1.0, poison_more=1.0, dur_more=1.0, extra_poison=0, extra_phys=0.0,
+    m = dict(hit_more=1.0, extra_phys=0.0,
              inc_as=0.0, as_more=1.0, melee_phys_more=1.0, proj_more=1.0, cres1=False, cres2=False)
     for name in s.supports.get(skill, []):
         for k, v in SUP[name].items():
-            if k in ("hit_more", "poison_more", "dur_more", "as_more", "melee_phys_more", "proj_more"):
+            if k in ("hit_more", "as_more", "melee_phys_more", "proj_more"):
                 m[k] *= v
-            elif k in ("extra_poison", "extra_phys", "inc_as"):
+            elif k in ("extra_phys", "inc_as"):
                 m[k] += v
             else:
                 m[k] = v
@@ -351,118 +315,12 @@ def aps(s: Setup, skill_as: float, m: dict, base=1.75, more=1.0, extra_inc=0.0, 
     return base * skill_as * (1 + s.inc_as + m["inc_as"] + plan_as + extra_inc) * m["as_more"] * more
 
 
-# ---------------------------------------------------------------- 中毒模拟（按事件推进）
-@dataclass
-class Poison:
-    rate: float
-    end: float
-    dur: float
-    necro: bool = False
-
-
-@dataclass
-class Target:
-    limit: int
-    lv: bool = False
-    t: float = 0.0
-    poisons: list = field(default_factory=list)
-    dot: float = 0.0
-    hit: float = 0.0
-
-    def advance(self, until: float):
-        while self.t < until - 1e-12:
-            nxt = min([p.end for p in self.poisons if p.end > self.t] + [until])
-            reg = sorted((p.rate for p in self.poisons if not p.necro), reverse=True)[: self.limit]
-            rate = sum(reg) + sum(p.rate for p in self.poisons if p.necro)
-            self.dot += rate * (1.3 if self.lv else 1.0) * (nxt - self.t)
-            self.t = nxt
-            keep = []
-            for p in self.poisons:
-                if p.end > self.t + 1e-12:
-                    keep.append(p)
-                elif self.lv and not p.necro:
-                    # Lethal Venom：普通中毒过期 50% 几率以 16 秒坏死中毒重上（按期望取一半强度）
-                    keep.append(Poison(p.rate * .5, self.t + 16.0, 16.0, True))
-            self.poisons = keep
-
-    def add(self, rate: float, dur: float):
-        if self.lv:
-            dur /= 1.3
-            if any(not p.necro for p in self.poisons):
-                return  # Lethal Venom：已有普通中毒时不能再上普通中毒
-        self.poisons.append(Poison(rate, self.t + dur, dur))
-        reg = sorted((p for p in self.poisons if not p.necro), key=lambda p: -p.rate)
-        drop = set(id(p) for p in reg[self.limit:])  # 超过上限：最弱的被挤掉（假设）
-        self.poisons = [p for p in self.poisons if id(p) not in drop]
-
-    def convert(self):
-        for p in self.poisons:
-            if not p.necro:
-                p.necro = True
-                p.end = self.t + p.dur  # 毒蛇之咬：转成坏死并刷新持续时间
-
-
 def _off_time(s: Setup) -> float:
     u = min(1.0, max(0.05, s.attack_uptime))
     return s.cycle_on * (1 - u) / u
 
 
-def poison_route(s: Setup, use_vb: bool, eclipse=False, horizon=60.0, warm=10.0):
-    mv = mods(s, "VS")
-    pm = plan_mods(s, "VS", ailment=1.0)
-    dark = 1 + DARK_PER * (s.darkness + pm["dark_max"]) if eclipse else 1.0
-    phys = (1 + mv["extra_phys"] + pm["extra"]) * mv["melee_phys_more"] * hit_inc(pm, ambush=eclipse)
-    per_hit = VS[s.gem] * VS_DUAL_LESS * phys * dark            # 一把匕首一次命中（不含命中降伤）
-    hit_dmg = per_hit * mv["hit_more"]
-    poison_hit = hit_dmg if s.hit_less_hits_poison else per_hit
-    faster = 1 + pm["poison_faster"]
-    rate = POISON_BASE * poison_hit * VS_POISON_MORE * mv["poison_more"] * (1 + pm["poison_mag"]) * faster
-    dur = POISON_DUR * mv["dur_more"] * (1 + pm["poison_dur"]) / faster
-    limit = 1 + VS_DUAL_EXTRA_POISON + mv["extra_poison"] + int(round(pm["poison_stacks"]))
-    t_vs = 1 / aps(s, VS_AS, mv, pm=pm)
-    echo = s.eclipse_shades_poison_route * ECHO_LESS if eclipse else 0.0
-    burst = VS_BURST[s.gem] * phys * dark * mv["hit_more"] if eclipse else 0.0
-    vb_hit = t_vb = 0.0
-    if use_vb:
-        mb = mods(s, "VB")
-        vb_hit = (2 * VB[s.gem] * VB_DUAL_LESS * (1 + mb["extra_phys"] + pm["extra"]) * mb["melee_phys_more"]
-                  * mb["hit_more"] * dark * hit_inc(pm, ambush=eclipse))
-        t_vb = 1 / aps(s, VB_AS, mb, pm=pm)
-    tg = Target(limit=limit, lv=s.lethal_venom)
-    t = 0.0
-    hits_since_vb = 0
-    snap = None
-    off = _off_time(s)
-    on_until = s.cycle_on if off > 0 else math.inf
-    while t < horizon:
-        if t >= warm and snap is None:
-            tg.advance(t)
-            snap = (tg.dot, tg.hit, t)
-        if t >= on_until:                      # 躲技能：这段时间不出手，毒照常跳
-            t += off
-            on_until = t + s.cycle_on
-            continue
-        tg.advance(t)
-        regular = sum(1 for p in tg.poisons if not p.necro)
-        need = 1 if s.lethal_venom else limit
-        if use_vb and regular >= need and hits_since_vb >= 1:
-            tg.convert()
-            tg.hit += vb_hit * (1 + echo)
-            hits_since_vb = 0
-            t += t_vb
-        else:
-            for _ in range(2):  # 两把匕首各命中一次，各上一层毒
-                tg.add(rate, dur)
-            tg.hit += 2 * hit_dmg * (1 + echo) + burst
-            hits_since_vb += 1
-            t += t_vs
-    tg.advance(max(t, horizon))
-    span = tg.t - snap[2]
-    return dict(dot=(tg.dot - snap[0]) / span, hit=(tg.hit - snap[1]) / span,
-                limit=limit, rate_per_poison=rate, dur=dur, t_vs=t_vs, t_vb=t_vb)
-
-
-# ---------------------------------------------------------------- 命中型流派
+# ---------------------------------------------------------------- 各技能
 def bon_route(s: Setup, eclipse=False, shades=None):
     m = mods(s, "BoN")
     pm = plan_mods(s, "BoN")
@@ -551,19 +409,13 @@ def ek_route(s: Setup):
 
 
 # ---------------------------------------------------------------- 清图（很粗，只在 --legacy 里打印）
-PACK_TARGETS = dict(VS=1, VS_burst=3, BoN=3, BoN_grasp=3, SA_strike=2, SA_dash=3, EK=6, VB_serpent=4)
+PACK_TARGETS = dict(BoN=3, BoN_grasp=3, SA_strike=2, SA_dash=3, EK=6)
 
 
 def clear_scores(s: Setup):
     """一群 8 只普通怪时每秒打到所有怪身上的命中伤害之和（H/秒），目标数是按范围猜的。
     不算移动、走位、怪的血量和密度，所以只能看量级，不能当清图快慢的结论。"""
     out = {}
-    mv = mods(s, "VS")
-    phys_v = (1 + mv["extra_phys"]) * mv["melee_phys_more"] * mv["hit_more"]
-    r_vs = aps(s, VS_AS, mv)
-    # 一半出手是冲刺触发 Virulent Burst（假设）；毒的伤害要几秒才打完，清图时不算
-    out["毒蛇打击（只算命中）"] = r_vs * (2 * VS[s.gem] * VS_DUAL_LESS * phys_v * PACK_TARGETS["VS"]
-                                   + .5 * VS_BURST[s.gem] * phys_v * PACK_TARGETS["VS_burst"])
     mb = mods(s, "BoN")
     phys_b = (1 + mb["extra_phys"]) * mb["melee_phys_more"] * mb["hit_more"]
     r_b = aps(s, BON_AS, mb, more=BON_DUAL_AS_MORE)
@@ -585,15 +437,13 @@ def clear_scores(s: Setup):
 
 # ---------------------------------------------------------------- 2026-12-12 的两张表（--legacy）
 STAGES = {
-    "开荒（约 26–30 级，宝石 8 级，每个技能 2 个辅助，无毒蛇之咬和 Eclipse，装备攻速 +0%）": Setup(
+    "开荒（约 26–30 级，宝石 8 级，每个技能 2 个辅助，无 Eclipse，装备攻速 +0%）": Setup(
         gem=8, inc_as=0.0, shades_alive=3,
-        supports={"VS": ["DP1", "SwA1"], "BoN": ["Brut1", "RA1"], "SA": ["Brut1", "RA1"],
+        supports={"BoN": ["Brut1", "RA1"], "SA": ["Brut1", "RA1"],
                   "EK": ["Brut1", "Ret2"]}),
     "进图（约 66 级，宝石 16 级，每个技能 4 个辅助，装备天赋攻速 +30%）": Setup(
         gem=16, inc_as=0.30, shades_alive=3,
-        supports={"VS": ["DP2", "SwA2", "EscP", "Brut2"],
-                  "VB": ["RA2", "Brut2", "CC2", "HS"],
-                  "BoN": ["Brut2", "RA2", "HS", "CC2"],
+        supports={"BoN": ["Brut2", "RA2", "HS", "CC2"],
                   "SA": ["Cres2", "RA2", "Brut2", "HS"],
                   "EK": ["Brut2", "Ret2", "Delib"]}),
 }
@@ -602,55 +452,30 @@ STAGES = {
 def run(stage_name: str, s: Setup, out: dict):
     late = s.gem >= 9
     res = {}
-    p = poison_route(s, use_vb=False)
-    res["毒蛇打击（只用它）"] = p
-    if late:
-        res["毒蛇打击+毒蛇之咬轮换"] = poison_route(s, use_vb=True)
-        s_lv = with_(s, lethal_venom=True)
-        res["毒蛇打击+毒蛇之咬（点 Lethal Venom）"] = poison_route(s_lv, use_vb=True)
-        res["毒蛇打击只用它（点 Lethal Venom）"] = poison_route(s_lv, use_vb=False)
     res["夜刃普通攻击"] = bon_route(s)
     res["暗影突袭（Shade 活 3 个）"] = sa_route(with_(s, shades_alive=3))
     res["暗影突袭（Shade 活 3 个，重复冲刺按回响降半）"] = sa_route(with_(s, shades_alive=3, repeat_dash_is_echo=True))
     res["暗影突袭（Shade 只活新的 1 个）"] = sa_route(with_(s, shades_alive=1))
     res["虚空匕首（大目标中 5 把）"] = ek_route(s)
     if late:
-        res["[Eclipse 开着] 毒蛇打击+毒蛇之咬（1 个 Shade）"] = poison_route(s, use_vb=True, eclipse=True)
         res["[Eclipse 开着] 夜刃伏击（3 个 Shade 回响）"] = bon_route(s, eclipse=True, shades=3)
         res["[Eclipse 开着] 暗影突袭（3 个 Shade）"] = sa_route(with_(s, shades_alive=3), eclipse=True)
         res["[Eclipse 开着] 暗影突袭（只活 1 个 Shade）"] = sa_route(with_(s, shades_alive=1), eclipse=True)
-    sens = {}
-    if late:
-        sens["若 Deadly Poison 的命中降伤也降中毒：毒蛇+毒蛇之咬"] = poison_route(
-            with_(s, hit_less_hits_poison=True), use_vb=True)
-    rows = []
-    for k, v in res.items():
-        dot = v.get("dot", 0.0)
-        rows.append((k, v["hit"], dot, v["hit"] + dot))
-    for k, v in sens.items():
-        rows.append((k, v["hit"], v["dot"], v["hit"] + v["dot"]))
-    out[stage_name] = dict(rows=rows, clear=clear_scores(s),
-                           poison_detail={k: {kk: round(vv, 3) for kk, vv in v.items()}
-                                          for k, v in res.items() if "dot" in v})
+    rows = [(k, v["hit"]) for k, v in res.items()]
+    out[stage_name] = dict(rows=rows, clear=clear_scores(s))
     return rows
 
 
-def best_supports(s: Setup, skill: str, pool: list, k: int = 4):
-    """在已知数值的辅助里挑 k 个，找单体最高的组合（毒路线连同毒蛇之咬轮换一起算）。"""
+def best_supports(s: Setup, pool: list, k: int = 4):
+    """在已知数值的辅助里挑 k 个，找暗影突袭单体最高的组合。"""
     from itertools import combinations
     best = None
     for combo in combinations(pool, k):
         sup = dict(s.supports)
-        sup[skill] = list(combo)
-        t = with_(s, supports=sup)
-        if skill == "VS":
-            r = poison_route(t, use_vb=t.gem >= 9)
-            tot = r["hit"] + r["dot"]
-        else:
-            r = sa_route(t)
-            tot = r["hit"]
-        if best is None or tot > best[0]:
-            best = (tot, combo, r)
+        sup["SA"] = list(combo)
+        r = sa_route(with_(s, supports=sup))
+        if best is None or r["hit"] > best[0]:
+            best = (r["hit"], combo, r)
     return best
 
 
@@ -658,52 +483,36 @@ def legacy(out: dict):
     for name, s in STAGES.items():
         rows = run(name, s, out)
         print(f"\n== {name}")
-        print("单体（H/秒，只比倍数；不算 Reaper's Touch 等各流派一样的加成）")
-        best = max(r[3] for r in rows if not r[0].startswith("[Eclipse") and not r[0].startswith("若"))
-        for k, hit, dot, tot in rows:
-            print(f"  {k:<44s} 命中 {hit:6.2f}  中毒 {dot:6.2f}  合计 {tot:6.2f}  ({tot / best:4.0%} of 非 Eclipse 最高)")
+        print("单体（H/秒，只比倍数；不算 Reaper's Touch 等各技能一样的加成）")
+        best = max(hit for k, hit in rows if not k.startswith("[Eclipse"))
+        for k, hit in rows:
+            print(f"  {k:<44s} 命中 {hit:6.2f}  ({hit / best:4.0%} of 非 Eclipse 最高)")
         print("清图（8 只普通怪一群，每秒打到所有怪的命中伤害合计，目标数是猜的）")
         for k, v in out[name]["clear"].items():
             print(f"  {k:<20s} {v:6.2f}")
         if s.gem >= 9:
-            bv = best_supports(s, "VS", ["DP2", "SwA2", "EscP", "Brut2", "HS", "CC2", "RA2"])
-            bs = best_supports(s, "SA", ["Cres2", "RA2", "Brut2", "HS", "CC2", "Delib"])
-            print(f"  [挑辅助] 毒蛇打击+毒蛇之咬最好的 4 个辅助 {bv[1]}：合计 {bv[0]:.2f}"
-                  f"（命中占 {bv[2]['hit'] / bv[0]:.0%}）")
+            bs = best_supports(s, ["Cres2", "RA2", "Brut2", "HS", "CC2", "Delib"])
             print(f"  [挑辅助] 暗影突袭（3 个 Shade）最好的 4 个辅助 {bs[1]}：合计 {bs[0]:.2f}")
-            out[name]["best"] = dict(VS=[bv[0], bv[1], bv[2]["hit"] / bv[0]], SA=[bs[0], bs[1]])
-        for k, d in out[name]["poison_detail"].items():
-            print(f"  [细节] {k}: 层数上限 {d['limit']}，每层每秒 {d['rate_per_poison']} H，持续 {d['dur']} 秒")
+            out[name]["best"] = dict(SA=[bs[0], bs[1]])
 
 
 # ---------------------------------------------------------------- 带天赋规划的对比
-def route_score(s: Setup, route: str) -> float:
-    if route == "SA":
-        return sa_route(s)["hit"]
-    r = poison_route(s, use_vb=s.gem >= 9, horizon=40.0)
-    return r["hit"] + r["dot"]
+_SA_KEYS = {"inc_hit", "inc_melee", "inc_shade", "inc_as", "shade_limit", "shade_dur", "extra"}
 
 
-_ROUTE_KEYS = {
-    "SA": {"inc_hit", "inc_melee", "inc_shade", "inc_as", "shade_limit", "shade_dur", "extra"},
-    "poison": {"inc_hit", "inc_melee", "inc_as", "extra", "poison_mag", "poison_stacks", "poison_dur", "poison_faster"},
-}
-
-
-def greedy_plan(s: Setup, route: str, main_points: int, ws_points: int = 0, seed: Plan | None = None,
+def greedy_plan(s: Setup, main_points: int, ws_points: int = 0, seed: Plan | None = None,
                 name: str = "", reach: int = 12) -> Plan:
     """贪心配点：每一步在够得着的节点里挑“每点带来的伤害提高”最大的那条路，点完为止。
     不保证最优（看不到两步以后的事），只当“这条路线认真配点大概能到哪”的参照。"""
     T = tree()
     nodes = T["nodes"]
-    keys = _ROUTE_KEYS[route]
-    cands = sorted(n for n in nodes if any(k in keys for k, _, _ in node_mods(n)))
-    plan = Plan(name or f"贪心配点（{route}）", list(seed.main) if seed else [], list(seed.ws1) if seed else [],
+    cands = sorted(n for n in nodes if any(k in _SA_KEYS for k, _, _ in node_mods(n)))
+    plan = Plan(name or "贪心配点", list(seed.main) if seed else [], list(seed.ws1) if seed else [],
                 list(seed.ws2) if seed else [], seed.gear_shade_limit if seed else 0,
                 "模型自己配的（贪心），不是谁的攻略")
 
     def fill(target_list: list, budget: int):
-        cur = route_score(with_(s, plan=plan), route)
+        cur = sa_route(with_(s, plan=plan))["hit"]
         while len(target_list) < budget:
             have = set(plan.main) | set(plan.ws1 if target_list is not plan.ws2 else plan.ws2) | {T["start"]}
             if target_list is plan.main:
@@ -730,7 +539,7 @@ def greedy_plan(s: Setup, route: str, main_points: int, ws_points: int = 0, seed
                 if need:
                     continue
                 target_list.extend(path)
-                sc = route_score(with_(s, plan=plan), route)
+                sc = sa_route(with_(s, plan=plan))["hit"]
                 del target_list[-len(path):]
                 gain = (sc - cur) / len(path)
                 if gain > 1e-9 and (best is None or gain > best[0] + 1e-12):
@@ -746,8 +555,8 @@ def greedy_plan(s: Setup, route: str, main_points: int, ws_points: int = 0, seed
     return plan
 
 
-SUP_A = {"VS": ["DP1", "SwA1"], "BoN": ["Brut1", "RA1"], "SA": ["Brut1", "RA1"], "EK": ["Brut1", "Ret2"]}
-SUP_B = {"VS": ["DP2", "SwA2", "Brut2"], "VB": ["RA2", "Brut2", "HS"], "BoN": ["Brut2", "RA2", "HS"],
+SUP_A = {"BoN": ["Brut1", "RA1"], "SA": ["Brut1", "RA1"], "EK": ["Brut1", "Ret2"]}
+SUP_B = {"BoN": ["Brut2", "RA2", "HS"],
          "SA": ["Brut2", "RA2", "HS"], "EK": ["Brut2", "Ret2", "Delib"]}
 SUP_C = STAGES["进图（约 66 级，宝石 16 级，每个技能 4 个辅助，装备天赋攻速 +30%）"].supports
 
@@ -774,11 +583,10 @@ def stage_plans(i: int, s: Setup, pts: int, ws: int):
         plans.append(KSC_PLANS["act3"])
     else:
         plans.append(KSC_PLANS["act3"])
-        plans.append(greedy_plan(real, "SA", pts, ws, seed=KSC_PLANS["act3"],
+        plans.append(greedy_plan(real, pts, ws, seed=KSC_PLANS["act3"],
                                  name=f"小波第三章图 + 贪心补到 {pts} + {ws}"))
         plans.append(replace(plans[-1], name=plans[-1].name + "，两把匕首各带 Shade 上限 +1", gear_shade_limit=2))
-    plans.append(greedy_plan(real, "SA", pts, ws, name=f"暗影突袭贪心配点 {pts}" + (f" + {ws}" if ws else "")))
-    plans.append(greedy_plan(real, "poison", pts, ws, name=f"中毒贪心配点 {pts}" + (f" + {ws}" if ws else "")))
+    plans.append(greedy_plan(real, pts, ws, name=f"暗影突袭贪心配点 {pts}" + (f" + {ws}" if ws else "")))
     return plans
 
 
@@ -788,13 +596,11 @@ def _pct(x):
 
 def plan_tables(out: dict):
     for i, (name, s, pts, ws) in enumerate(PLAN_STAGES):
-        late = s.gem >= 9
         ecl = s.gem >= 13          # Eclipse 是 52 级技能
         print(f"\n== {name}")
         print("单体合计（H/秒）。木桩 = 一直站着打；实战 = 每打 3 秒躲 2 秒。Shade 列 = 暗影突袭终结击时场上平均个数（含新生成的）/ 上限。")
-        head = "毒蛇打击+毒蛇之咬" if late else "毒蛇打击单用"
-        print(f"  {'天赋规划':<40s} {'暗影突袭 木桩':>9s} {'实战':>7s} {'Shade':>9s} | {head + ' 木桩':>11s} {'实战':>7s} {'毒层':>3s}"
-              + ("  | Eclipse 开着：暗影突袭 / 夜刃伏击 / 毒" if ecl else ""))
+        print(f"  {'天赋规划':<40s} {'暗影突袭 木桩':>9s} {'实战':>7s} {'Shade':>9s}"
+              + ("  | Eclipse 开着：暗影突袭 / 夜刃伏击" if ecl else ""))
         rows = []
         for plan in stage_plans(i, s, pts, ws):
             errs = plan.problems()
@@ -803,7 +609,6 @@ def plan_tables(out: dict):
             sp = with_(s, plan=plan)
             sr = with_(sp, **REAL)
             sa_d, sa_r = sa_route(sp), sa_route(sr)
-            po_d, po_r = poison_route(sp, use_vb=late), poison_route(sr, use_vb=late)
             row = dict(plan=plan.describe(), sa_dummy=sa_d["hit"], sa_real=sa_r["hit"], shades_dummy=sa_d["shades"],
                        shades_real=sa_r["shades"], shade_limit=sa_d["limit"], shade_dur=sa_d["shade_dur"],
                        sa_real_echo=sa_route(with_(sr, repeat_dash_is_echo=True))["hit"],
@@ -811,21 +616,16 @@ def plan_tables(out: dict):
                        sa_real_no_limit=sa_route(with_(sr, ignore=("shade_limit",)))["hit"],
                        sa_real_no_dur=sa_route(with_(sr, ignore=("shade_dur",)))["hit"],
                        sa_dummy_no_limit=sa_route(with_(sp, ignore=("shade_limit",)))["hit"],
-                       poison_dummy=po_d["hit"] + po_d["dot"], poison_real=po_r["hit"] + po_r["dot"],
-                       poison_limit=po_d["limit"], bon=bon_route(sp)["hit"], ek=ek_route(sp)["hit"],
+                       bon=bon_route(sp)["hit"], ek=ek_route(sp)["hit"],
                        sa_real_20s=sa_route(sr, horizon=20.0, warm=0.0)["hit"],
-                       poison_real_20s=sum(poison_route(sr, use_vb=late, horizon=20.0, warm=0.0)[k] for k in ("hit", "dot")),
                        sa_hard=sa_route(with_(sp, **HARD))["hit"],
                        sa_hard_no_dur=sa_route(with_(sp, ignore=("shade_dur",), **HARD))["hit"],
-                       totals_sa={k: round(v, 3) for k, v in plan.totals("SA", s.cond).items() if v},
-                       totals_poison={k: round(v, 3) for k, v in plan.totals("VS", {**s.cond, "ailment": 1.0}).items() if v})
+                       totals_sa={k: round(v, 3) for k, v in plan.totals("SA", s.cond).items() if v})
             line = (f"  {plan.name:<40s} {row['sa_dummy']:9.1f} {row['sa_real']:7.1f} "
-                    f"{row['shades_real']:4.1f} / {row['shade_limit']:<2d} | {row['poison_dummy']:11.1f} {row['poison_real']:7.1f} {row['poison_limit']:3d}")
+                    f"{row['shades_real']:4.1f} / {row['shade_limit']:<2d}")
             if ecl:
-                pe = poison_route(sp, use_vb=True, eclipse=True)
-                row.update(ecl_sa=sa_route(sp, eclipse=True)["hit"], ecl_bon=bon_route(sp, eclipse=True)["hit"],
-                           ecl_poison=pe["hit"] + pe["dot"])
-                line += f"  | {row['ecl_sa']:6.0f} / {row['ecl_bon']:5.0f} / {row['ecl_poison']:5.0f}"
+                row.update(ecl_sa=sa_route(sp, eclipse=True)["hit"], ecl_bon=bon_route(sp, eclipse=True)["hit"])
+                line += f"  | {row['ecl_sa']:6.0f} / {row['ecl_bon']:5.0f}"
             print(line)
             rows.append(row)
         print("  暗影突袭（实战）拆开看：重复冲刺按回响降半 / Shade 只活 2 秒 / 不算 Shade 上限的点 / 不算 Shade 持续时间的点")
@@ -833,16 +633,14 @@ def plan_tables(out: dict):
             b = r["sa_real"]
             print(f"    {r['plan']['name']:<40s} {_pct(r['sa_real_echo'] / b - 1):>6s} / {_pct(r['sa_real_dying'] / b - 1):>6s} / "
                   f"{_pct(r['sa_real_no_limit'] / b - 1):>6s} / {_pct(r['sa_real_no_dur'] / b - 1):>6s}")
-        print("  开打头 20 秒的平均（实战，含叠 Shade / 叠毒的时间）：暗影突袭 / 毒；以及难打的 BOSS（打 2 秒躲 3 秒）下 Shade 持续时间的点值多少")
+        print("  开打头 20 秒的平均（实战，含叠 Shade的时间）：暗影突袭；以及难打的 BOSS（打 2 秒躲 3 秒）下 Shade 持续时间的点值多少")
         for r in rows:
-            print(f"    {r['plan']['name']:<40s} {r['sa_real_20s']:7.1f} / {r['poison_real_20s']:7.1f}；"
+            print(f"    {r['plan']['name']:<40s} {r['sa_real_20s']:7.1f}；"
                   f"难打的 BOSS：暗影突袭 {r['sa_hard']:.1f}，不算持续时间的点 {_pct(r['sa_hard_no_dur'] / r['sa_hard'] - 1)}")
         for r in rows[1:]:
-            d, ts, tp = r["plan"], r["totals_sa"], r["totals_poison"]
+            d, ts = r["plan"], r["totals_sa"]
             print(f"  [规划] {d['name']}：暗影突袭吃到 伤害提高 {ts.get('inc_hit', 0) + ts.get('inc_melee', 0):.0%}、攻速 {ts.get('inc_as', 0):.0%}、"
-                  f"Shade 上限 +{ts.get('shade_limit', 0):.0f}、Shade 持续 +{ts.get('shade_dur', 0):.0%}；"
-                  f"毒吃到 伤害提高 {tp.get('inc_hit', 0) + tp.get('inc_melee', 0):.0%}、中毒强度 {tp.get('poison_mag', 0):+.0%}、"
-                  f"更快 {tp.get('poison_faster', 0):.0%}、持续 {tp.get('poison_dur', 0):+.0%}、层数 +{tp.get('poison_stacks', 0):.0f}")
+                  f"Shade 上限 +{ts.get('shade_limit', 0):.0f}、Shade 持续 +{ts.get('shade_dur', 0):.0%}")
             print(f"         大点：{', '.join(d['notables']) or '无'}"
                   + (f"；武器组 1：{', '.join(d['ws1_notables']) or '只有小点'}" if d["ws1_points"] else ""))
         out[name] = rows
@@ -866,7 +664,7 @@ def weapon_set_tables(out: dict):
         ]
         ecl = s.gem >= 13
         print(f"\n== 武器组分开点值多少：{name}")
-        print(f"  主天赋用“{base.name}”，武器组 {len(base.ws1)} / {len(base.ws2)} 点。暗影突袭、毒在组 1；夜刃、虚空匕首在组 2。")
+        print(f"  主天赋用“{base.name}”，武器组 {len(base.ws1)} / {len(base.ws2)} 点。暗影突袭在组 1；夜刃、虚空匕首在组 2。")
         print(f"  {'武器组点法':<24s} {'暗影突袭 实战':>9s} | {'夜刃伏击一下':>8s} {'目标没致盲':>7s} {'夜刃普通':>7s} {'虚空匕首':>7s}"
               + ("  Eclipse 夜刃伏击" if ecl else ""))
         rows = []
@@ -911,17 +709,15 @@ def ksc_gem_tables(out: dict):
         cands = [("表里原来的辅助（" + " + ".join(s.supports["SA"]) + "）", s.supports["SA"]),
                  ("Crescendo I + Brutality（第三个辅助空着）", ["Cres1", brut]),
                  ("Crescendo I + Brutality + Rapid Attacks", ["Cres1", brut, ra])]
-        late = s.gem >= 9
-        po = poison_route(with_(s, plan=greedy_plan(with_(s, **REAL), "poison", pts, ws), **REAL), use_vb=late)
         print(f"\n== 按小波视频里的宝石算暗影突袭：{name}")
-        print(f"  天赋用“{plan.name}”。对照：中毒贪心配点的毒 实战 {po['hit'] + po['dot']:.1f}。")
+        print(f"  天赋用“{plan.name}”。")
         rows = []
         for cn, sup in cands:
             sp = with_(s, plan=plan, supports={**s.supports, "SA": sup})
             d, r = sa_route(sp), sa_route(with_(sp, **REAL))
             rows.append(dict(supports=sup, sa_dummy=d["hit"], sa_real=r["hit"], combo_time=d["combo_time"]))
             print(f"  {cn:<44s} 木桩 {d['hit']:7.1f}  实战 {r['hit']:7.1f}  一套连段 {d['combo_time']:.2f} 秒")
-        res[name] = dict(rows=rows, poison_real=po["hit"] + po["dot"])
+        res[name] = dict(rows=rows)
     out["ksc_gems"] = res
 
 
@@ -954,9 +750,8 @@ def main():
         print("规划检查：", "能点出来" if not errs else errs)
         for name, s, pts, ws in PLAN_STAGES:
             sp = with_(s, plan=plan, **REAL)
-            sa, po = sa_route(sp), poison_route(sp, use_vb=s.gem >= 9)
-            print(f"{name}\n  暗影突袭 实战 {sa['hit']:.1f}（Shade {sa['shades']:.1f} / {sa['limit']}，持续 {sa['shade_dur']:.1f} 秒）"
-                  f"  毒 实战 {po['hit'] + po['dot']:.1f}（{po['limit']} 层）")
+            sa = sa_route(sp)
+            print(f"{name}\n  暗影突袭 实战 {sa['hit']:.1f}（Shade {sa['shades']:.1f} / {sa['limit']}，持续 {sa['shade_dur']:.1f} 秒）")
         out["plan"] = plan.describe()
     else:
         print("树上和 Shade 有关的大点（从暗影起点最少点数）")

@@ -1,6 +1,6 @@
 # Amulet(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v0.16.5;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
 
 ## 底子
 
@@ -318,7 +318,7 @@
 | T2 | of the Enchanter | 41 | +2 to Level of all Spell Skills | 250 |
 | T3 | of the Mage | 10 | +1 to Level of all Spell Skills | 500 |
 
-#### GlobalIncreaseTrapSkillGemLevel:# to Level of all Trap Skills(交易网站 explicit.stat_239953100;繁中 无)
+#### GlobalIncreaseTrapSkillGemLevel:# to Level of all Trap Skills(交易网站 explicit.stat_239953100;繁中 全部陷阱技能寶石的等級#)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

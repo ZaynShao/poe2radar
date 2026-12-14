@@ -1965,7 +1965,7 @@
   ],
   "trade_text": "# to Level of all Skills with a Strength requirement",
   "weight": null,
-  "zh": null
+  "zh": "#全部具有力量需求的技能等級"
  },
  "AssassinCoinASolidPlan1": {
   "affix": "suffix",
@@ -2007,7 +2007,7 @@
   ],
   "trade_text": "#% of Cold Damage from Hits taken as Fire Damage",
   "weight": null,
-  "zh": null
+  "zh": "承受#%的擊中冰冷傷害視為火焰傷害"
  },
  "AssassinCoinAlteredFleshLightningToFire1": {
   "affix": "suffix",
@@ -2028,7 +2028,7 @@
   ],
   "trade_text": "#% of Lightning Damage from Hits taken as Fire Damage",
   "weight": null,
-  "zh": null
+  "zh": "承受#%的擊中閃電傷害視為火焰傷害"
  },
  "AssassinCoinAlteredFleshPhysToFire1": {
   "affix": "suffix",
@@ -2049,7 +2049,7 @@
   ],
   "trade_text": "#% of Physical Damage from Hits taken as Fire Damage",
   "weight": null,
-  "zh": null
+  "zh": "承受的#%擊中物理傷害視為火焰傷害"
  },
  "AssassinCoinAncestralEmpowerment1": {
   "affix": "suffix",
@@ -2070,7 +2070,7 @@
   ],
   "trade_text": "Ancestrally Boosted Attacks deal #% increased Damage",
   "weight": null,
-  "zh": null
+  "zh": "被先祖強化的攻擊增加#%傷害"
  },
  "AssassinCoinAnvilsWeight1": {
   "affix": "suffix",
@@ -2112,7 +2112,7 @@
   ],
   "trade_text": "Enemies in your Presence are Slowed by #%",
   "weight": null,
-  "zh": null
+  "zh": "處於你的存在範圍中的敵人會被減緩#%"
  },
  "AssassinCoinAvidiy1": {
   "affix": "suffix",
@@ -2154,7 +2154,7 @@
   ],
   "trade_text": "#% of Mana Recovery from Flasks also applies to Life",
   "weight": null,
-  "zh": null
+  "zh": "來自藥劑#%的魔力恢復同時套用至生命"
  },
  "AssassinCoinAzmeriBrew2": {
   "affix": "suffix",
@@ -2175,7 +2175,7 @@
   ],
   "trade_text": "#% of Life Recovery from Flasks also applies to Mana",
   "weight": null,
-  "zh": null
+  "zh": "來自藥劑#%的生命恢復同時套用至魔力"
  },
  "AssassinCoinBackStabs1": {
   "affix": "suffix",
@@ -2196,7 +2196,7 @@
   ],
   "trade_text": "Hits have #% chance to ignore Enemy Monster Physical Damage Reduction",
   "weight": null,
-  "zh": null
+  "zh": "擊中有#%機率無視敵人的物理傷害減免"
  },
  "AssassinCoinBullseye1": {
   "affix": "suffix",
@@ -2217,7 +2217,7 @@
   ],
   "trade_text": "Apply # Critical Weakness to Enemies when Consuming a Mark on them",
   "weight": null,
-  "zh": null
+  "zh": "對敵人消耗印記時，施加#層暴擊弱點"
  },
  "AssassinCoinCalledShots1": {
   "affix": "suffix",
@@ -2280,7 +2280,7 @@
   ],
   "trade_text": "#% of Physical Damage taken as Chaos Damage",
   "weight": null,
-  "zh": null
+  "zh": "#%物理傷害承受為混沌傷害"
  },
  "AssassinCoinChayulasGift2": {
   "affix": "suffix",
@@ -2343,7 +2343,7 @@
   ],
   "trade_text": "Gain additional maximum Life equal to #% of the Item Energy Shield on Equipped Body Armour",
   "weight": null,
-  "zh": null
+  "zh": "獲得等同於已裝備身體護甲的物品能量護盾#%的額外最大生命"
  },
  "AssassinCoinCrushingImpacts1": {
   "affix": "suffix",
@@ -2364,7 +2364,7 @@
   ],
   "trade_text": "#% more Damage against Heavy Stunned Enemies",
   "weight": null,
-  "zh": null
+  "zh": "增加#%對遭沉重暈眩的敵人的傷害"
  },
  "AssassinCoinDefensiveStyles1": {
   "affix": "suffix",
@@ -2574,7 +2574,7 @@
   ],
   "trade_text": "Inflict # Critical Weakness on Enemies within 3 metres of Shades you create",
   "weight": null,
-  "zh": null
+  "zh": "你所創造的幽影會對3公尺內的敵人施加#暴擊弱點"
  },
  "AssassinCoinFarShot1": {
   "affix": "suffix",
@@ -2595,7 +2595,7 @@
   ],
   "trade_text": "Projectiles deal #% more Hit damage to targets in the first 3.5 metres of their movement, scaling down with distance travelled to reach 0% after 7 metres",
   "weight": null,
-  "zh": null
+  "zh": "投射物對最初3.5公尺內目標造成#%更多擊中傷害，隨飛行距離減少，在7公尺後為0%"
  },
  "AssassinCoinForcedOutcome1": {
   "affix": "suffix",
@@ -2731,7 +2731,7 @@
   ],
   "trade_text": "Gain # Tailwind when you enter Stealth",
   "weight": null,
-  "zh": null
+  "zh": "當你進入潛行時獲得#層流順之風"
  },
  "AssassinCoinGraspOfTheVoid1": {
   "affix": "suffix",
@@ -2752,7 +2752,7 @@
   ],
   "trade_text": "#% increased damage with Shades",
   "weight": null,
-  "zh": null
+  "zh": "增加#%幽影所造成的傷害"
  },
  "AssassinCoinGraspOfTheVoid2": {
   "affix": "suffix",
@@ -2794,7 +2794,7 @@
   ],
   "trade_text": "#% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead",
   "weight": null,
-  "zh": null
+  "zh": "避免承受擊中傷害的#%生命損失，改為在4秒內逐漸被扣除"
  },
  "AssassinCoinHarmonyWithin1": {
   "affix": "suffix",
@@ -2920,7 +2920,7 @@
   ],
   "trade_text": "#% increased Damage while Channelling",
   "weight": null,
-  "zh": null
+  "zh": "引導施放時增加#%傷害"
  },
  "AssassinCoinHulkingForm1": {
   "affix": "suffix",
@@ -3025,7 +3025,7 @@
   ],
   "trade_text": "#% chance on Shocking Enemies to created Shocked Ground",
   "weight": null,
-  "zh": null
+  "zh": "感電中的敵人有#%機率產生感電地面"
  },
  "AssassinCoinIdolatry1": {
   "affix": "suffix",
@@ -3046,7 +3046,7 @@
   ],
   "trade_text": "#% increased Reservation Efficiency of Skills per Idol in your Equipment",
   "weight": null,
-  "zh": null
+  "zh": "裝備中每擁有一個魔偶，即增加#%保留效用"
  },
  "AssassinCoinIdolatry2": {
   "affix": "suffix",
@@ -3067,7 +3067,7 @@
   ],
   "trade_text": "Companions deal #% increased damage per Idol in your Equipment",
   "weight": null,
-  "zh": null
+  "zh": "裝備中每擁有一個魔偶，即增加#%盟友造成的傷害"
  },
  "AssassinCoinImpodingImpacts1": {
   "affix": "suffix",
@@ -3109,7 +3109,7 @@
   ],
   "trade_text": "Curse Skills have #% increased Skill Effect Duration",
   "weight": null,
-  "zh": null
+  "zh": "增加#%詛咒技能的技能效果持續時間"
  },
  "AssassinCoinIntoTheBreach1": {
   "affix": "suffix",
@@ -3193,7 +3193,7 @@
   ],
   "trade_text": "Minions cause #% increased Stun Buildup",
   "weight": null,
-  "zh": null
+  "zh": "增加#%召喚物造成的暈眩累積"
  },
  "AssassinCoinKelarisMalediction1": {
   "affix": "suffix",
@@ -3299,7 +3299,7 @@
   ],
   "trade_text": "# to Maximum Darkness",
   "weight": null,
-  "zh": null
+  "zh": "#最大黑暗"
  },
  "AssassinCoinManifestWeapon1": {
   "affix": "suffix",
@@ -3425,7 +3425,7 @@
   ],
   "trade_text": "Slam Skills you use yourself have #% increased Aftershock Area of Effect",
   "weight": null,
-  "zh": null
+  "zh": "你所使用的重擊技能增加#%餘震範圍效果"
  },
  "AssassinCoinMuliplyingSquallsColdLimit1": {
   "affix": "suffix",
@@ -3446,7 +3446,7 @@
   ],
   "trade_text": "# to Limit for Cold Skills",
   "weight": null,
-  "zh": null
+  "zh": "#冰冷技能上限"
  },
  "AssassinCoinMuliplyingSquallsFireLimit1": {
   "affix": "suffix",
@@ -3467,7 +3467,7 @@
   ],
   "trade_text": "# to Limit for Fire Skills",
   "weight": null,
-  "zh": null
+  "zh": "#火焰技能上限"
  },
  "AssassinCoinMuliplyingSquallsLightningLimit1": {
   "affix": "suffix",
@@ -3488,7 +3488,7 @@
   ],
   "trade_text": "# to Limit for Lightning Skills",
   "weight": null,
-  "zh": null
+  "zh": "#閃電技能上限"
  },
  "AssassinCoinMysteriousLineage1": {
   "affix": "suffix",
@@ -3530,7 +3530,7 @@
   ],
   "trade_text": "#% increased bonuses gained from Equipped Rings and Amulets",
   "weight": null,
-  "zh": null
+  "zh": "增加#%自已裝備戒指和項鍊獲得的加成"
  },
  "AssassinCoinNavirasOasis1": {
   "affix": "suffix",
@@ -3593,7 +3593,7 @@
   ],
   "trade_text": "#% increased Magnitude of Poison you inflict per Shade you have",
   "weight": null,
-  "zh": null
+  "zh": "你每擁有一道幽影，即增加#%你施加的中毒幅度"
  },
  "AssassinCoinNowandAgainEcho1": {
   "affix": "suffix",
@@ -3614,7 +3614,7 @@
   ],
   "trade_text": "Cascadable Spells have #% chance to Echo",
   "weight": null,
-  "zh": null
+  "zh": "可爆發的法術有#%機率迴響"
  },
  "AssassinCoinNowandAgainRepeat1": {
   "affix": "suffix",
@@ -3642,7 +3642,7 @@
   ],
   "trade_text": "Cascadable Spells have #% chance to Echo",
   "weight": null,
-  "zh": null
+  "zh": "可爆發的法術有#%機率迴響"
  },
  "AssassinCoinOnewithWinter1": {
   "affix": "suffix",
@@ -3663,7 +3663,7 @@
   ],
   "trade_text": "Enemies take #% increased Cold Damage for each time you have Consumed Freeze from them in the past 8 seconds",
   "weight": null,
-  "zh": null
+  "zh": "你在過去 8 秒內每消耗一名敵人的冰凍一次，即增加#%其承受的冰冷傷害"
  },
  "AssassinCoinOverwhelmingToxicity1": {
   "affix": "suffix",
@@ -3731,7 +3731,7 @@
   ],
   "trade_text": "Projectiles deal 0% more Hit damage to targets in the first 3.5 metres of their movement, scaling up with distance travelled to reach #% after 7 metres",
   "weight": null,
-  "zh": null
+  "zh": "投射物對最初3.5公尺內目標造成0%更多擊中傷害，隨飛行距離增加，在7公尺後為#%"
  },
  "AssassinCoinPrefixAdditionalMaximumImpale1": {
   "affix": "prefix",
@@ -3752,7 +3752,7 @@
   ],
   "trade_text": "You can apply # Maximum Impales on targets",
   "weight": null,
-  "zh": null
+  "zh": "#你可以在目標身上施加的最大穿刺數量"
  },
  "AssassinCoinPrefixAdditionalMaximumImpale2": {
   "affix": "prefix",
@@ -3773,7 +3773,7 @@
   ],
   "trade_text": "You can apply # Maximum Impales on targets",
   "weight": null,
-  "zh": null
+  "zh": "#你可以在目標身上施加的最大穿刺數量"
  },
  "AssassinCoinPrefixAilmentEffect1": {
   "affix": "prefix",
@@ -3878,7 +3878,7 @@
   ],
   "trade_text": "#% increased Damage with Ambushing Skills",
   "weight": null,
-  "zh": null
+  "zh": "增加#%伏擊技能的傷害"
  },
  "AssassinCoinPrefixAmbushDamage2": {
   "affix": "prefix",
@@ -3899,7 +3899,7 @@
   ],
   "trade_text": "#% increased Damage with Ambushing Skills",
   "weight": null,
-  "zh": null
+  "zh": "增加#%伏擊技能的傷害"
  },
  "AssassinCoinPrefixAreaOfEffect1": {
   "affix": "prefix",
@@ -4382,7 +4382,7 @@
   ],
   "trade_text": "#% increased damage with Shades",
   "weight": null,
-  "zh": null
+  "zh": "增加#%幽影所造成的傷害"
  },
  "AssassinCoinPrefixDamageWithShades2": {
   "affix": "prefix",
@@ -4403,7 +4403,7 @@
   ],
   "trade_text": "#% increased damage with Shades",
   "weight": null,
-  "zh": null
+  "zh": "增加#%幽影所造成的傷害"
  },
  "AssassinCoinPrefixDamageasExtraCold1": {
   "affix": "prefix",
@@ -4634,7 +4634,7 @@
   ],
   "trade_text": "#% increased Electrocute Buildup",
   "weight": null,
-  "zh": null
+  "zh": "增加#%觸電累積"
  },
  "AssassinCoinPrefixElectrocuteDamageIncrease2": {
   "affix": "prefix",
@@ -4655,7 +4655,7 @@
   ],
   "trade_text": "#% increased Electrocute Buildup",
   "weight": null,
-  "zh": null
+  "zh": "增加#%觸電累積"
  },
  "AssassinCoinPrefixElectrocuteDuration1": {
   "affix": "prefix",
@@ -4676,7 +4676,7 @@
   ],
   "trade_text": "#% increased Electrocution Duration",
   "weight": null,
-  "zh": null
+  "zh": "增加#%觸電持續時間"
  },
  "AssassinCoinPrefixElectrocuteDuration2": {
   "affix": "prefix",
@@ -4697,7 +4697,7 @@
   ],
   "trade_text": "#% increased Electrocution Duration",
   "weight": null,
-  "zh": null
+  "zh": "增加#%觸電持續時間"
  },
  "AssassinCoinPrefixElementalDamagePercent1": {
   "affix": "prefix",
@@ -5306,7 +5306,7 @@
   ],
   "trade_text": "#% increased Impale Magnitude",
   "weight": null,
-  "zh": null
+  "zh": "增加#%穿刺幅度"
  },
  "AssassinCoinPrefixImpaleEffect2": {
   "affix": "prefix",
@@ -5327,7 +5327,7 @@
   ],
   "trade_text": "#% increased Impale Magnitude",
   "weight": null,
-  "zh": null
+  "zh": "增加#%穿刺幅度"
  },
  "AssassinCoinPrefixImpaleSurpassingChanceExtraction1": {
   "affix": "prefix",
@@ -5348,7 +5348,7 @@
   ],
   "trade_text": "#% Surpassing chance to extract an additional Impale",
   "weight": null,
-  "zh": null
+  "zh": "#%滿溢機率穿刺可以被額外抽取一次"
  },
  "AssassinCoinPrefixImpaleSurpassingChanceExtraction2": {
   "affix": "prefix",
@@ -5369,7 +5369,7 @@
   ],
   "trade_text": "#% Surpassing chance to extract an additional Impale",
   "weight": null,
-  "zh": null
+  "zh": "#%滿溢機率穿刺可以被額外抽取一次"
  },
  "AssassinCoinPrefixIncreasedAccuracyPercent1": {
   "affix": "prefix",
@@ -5894,7 +5894,7 @@
   ],
   "trade_text": "# to Maximum Darkness",
   "weight": null,
-  "zh": null
+  "zh": "#最大黑暗"
  },
  "AssassinCoinPrefixMaximumDarkness2": {
   "affix": "prefix",
@@ -5915,7 +5915,7 @@
   ],
   "trade_text": "# to Maximum Darkness",
   "weight": null,
-  "zh": null
+  "zh": "#最大黑暗"
  },
  "AssassinCoinPrefixMaximumLifeIncreasePercent1": {
   "affix": "prefix",
@@ -6104,7 +6104,7 @@
   ],
   "trade_text": "#% increased Movement Speed while in Stealth",
   "weight": null,
-  "zh": null
+  "zh": "潛行時增加#%移動速度"
  },
  "AssassinCoinPrefixMovementSpeedWhileStealth2": {
   "affix": "prefix",
@@ -6125,7 +6125,7 @@
   ],
   "trade_text": "#% increased Movement Speed while in Stealth",
   "weight": null,
-  "zh": null
+  "zh": "潛行時增加#%移動速度"
  },
  "AssassinCoinPrefixMovementVelocity1": {
   "affix": "prefix",
@@ -6440,7 +6440,7 @@
   ],
   "trade_text": "#% increased Shade duration",
   "weight": null,
-  "zh": null
+  "zh": "增加#%幽影持續時間"
  },
  "AssassinCoinPrefixShadeDuration2": {
   "affix": "prefix",
@@ -6461,7 +6461,7 @@
   ],
   "trade_text": "#% increased Shade duration",
   "weight": null,
-  "zh": null
+  "zh": "增加#%幽影持續時間"
  },
  "AssassinCoinPrefixShadeLife1": {
   "affix": "prefix",
@@ -6482,7 +6482,7 @@
   ],
   "trade_text": "Shades have #% increased maximum Life",
   "weight": null,
-  "zh": null
+  "zh": "增加#%幽影最大生命"
  },
  "AssassinCoinPrefixShadeLife2": {
   "affix": "prefix",
@@ -6503,7 +6503,7 @@
   ],
   "trade_text": "Shades have #% increased maximum Life",
   "weight": null,
-  "zh": null
+  "zh": "增加#%幽影最大生命"
  },
  "AssassinCoinPrefixSkillEffectDuration1": {
   "affix": "prefix",
@@ -6812,7 +6812,7 @@
   ],
   "trade_text": "Adapt to the highest Elemental Damage Type of each Hit you take",
   "weight": null,
-  "zh": null
+  "zh": "根據承受的每一擊中適應最高的元素傷害種類#次"
  },
  "AssassinCoinReaper1": {
   "affix": "suffix",
@@ -6854,7 +6854,7 @@
   ],
   "trade_text": "#% chance when collecting an Elemental Infusion to gain another different Elemental Infusion",
   "weight": null,
-  "zh": null
+  "zh": "拾取元素灌注時，有#%機率獲得另一個不同的元素灌注"
  },
  "AssassinCoinRelentlessPursuit1": {
   "affix": "suffix",
@@ -6917,7 +6917,7 @@
   ],
   "trade_text": "Gain Guard for 4 seconds equal to #% of Damage Blocked",
   "weight": null,
-  "zh": null
+  "zh": "獲得等同於#%已格擋傷害的守護，持續4秒"
  },
  "AssassinCoinRunicMeridians1": {
   "affix": "suffix",
@@ -6938,7 +6938,7 @@
   ],
   "trade_text": "#% to all Elemental Resistances per Rune in your Equipment",
   "weight": null,
-  "zh": null
+  "zh": "裝備中每擁有一個符文，即#%全元素抗性"
  },
  "AssassinCoinRunningAssault1": {
   "affix": "suffix",
@@ -6986,7 +6986,7 @@
   ],
   "trade_text": "Cursed Enemies you kill have a #% chance to explode, dealing a quarter of their maximum Life as Chaos damage",
   "weight": null,
-  "zh": null
+  "zh": "你擊殺的受詛咒敵人有#%機率爆炸，造成等同於其最大生命四分之一的混沌傷害"
  },
  "AssassinCoinSacredFlow1": {
   "affix": "suffix",
@@ -7007,7 +7007,7 @@
   ],
   "trade_text": "# to Spirit for each of your empty Charm slots",
   "weight": null,
-  "zh": null
+  "zh": "每個空的護符欄位#精魂"
  },
  "AssassinCoinSacredRituals1": {
   "affix": "suffix",
@@ -7138,7 +7138,7 @@
   ],
   "trade_text": "# to Shade Limit",
   "weight": null,
-  "zh": null
+  "zh": "#幽影上限"
  },
  "AssassinCoinShaperofStorms1": {
   "affix": "suffix",
@@ -7334,7 +7334,7 @@
   ],
   "trade_text": "#% more Armour from Equipped Body Armour",
   "weight": null,
-  "zh": null
+  "zh": "來自已裝備的身體護甲有#%更多護甲值"
  },
  "AssassinCoinStormsRecollectionRemnantEffect1": {
   "affix": "suffix",
@@ -7404,7 +7404,7 @@
   ],
   "trade_text": "#% increased Magnitude of Critical Weakness inflicted",
   "weight": null,
-  "zh": null
+  "zh": "增加#%施加的暴擊弱點幅度"
  },
  "AssassinCoinStrikeTwice1": {
   "affix": "suffix",
@@ -7495,7 +7495,7 @@
   ],
   "trade_text": "#% of Evasion Rating also grants Elemental Damage reduction",
   "weight": null,
-  "zh": null
+  "zh": "閃避值的#%也會賦予元素傷害減免"
  },
  "AssassinCoinTemperWeapon1": {
   "affix": "suffix",
@@ -7537,7 +7537,7 @@
   ],
   "trade_text": "-# second to base Energy Shield Recharge delay",
   "weight": null,
-  "zh": null
+  "zh": "基礎能量護盾回復延遲-#秒"
  },
  "AssassinCoinTheFourthTeachingRechargeRate1": {
   "affix": "suffix",
@@ -7558,7 +7558,7 @@
   ],
   "trade_text": "#% more Energy Shield Recharge Rate while on Low Energy Shield",
   "weight": null,
-  "zh": null
+  "zh": "你貧能量護盾狀態時擁有#%更多能量護盾充能率"
  },
  "AssassinCoinTheLesserHarmDamage1": {
   "affix": "suffix",
@@ -7598,7 +7598,7 @@
   ],
   "trade_text": "Meta Skills have #% increased Reservation Efficiency",
   "weight": null,
-  "zh": null
+  "zh": "主要技能增加#%保留效用"
  },
  "AssassinCoinTheSoulSpringsEternal2": {
   "affix": "suffix",
@@ -7689,7 +7689,7 @@
   ],
   "trade_text": "Benefits from consuming Frenzy Charges for your Skills have #% chance to be doubled",
   "weight": null,
-  "zh": null
+  "zh": "消耗狂怒球使你的技能獲得的增益有#%機率加倍"
  },
  "AssassinCoinTurningoftheSeasonsDamageAsRandomElement1": {
   "affix": "suffix",
@@ -7710,7 +7710,7 @@
   ],
   "trade_text": "Gain #% of Physical Damage as Extra Damage of a random Element",
   "weight": null,
-  "zh": null
+  "zh": "獲得等同於#%物理傷害的隨機元素額外傷害"
  },
  "AssassinCoinTurningoftheSeasonsExposure1": {
   "affix": "suffix",
@@ -7738,7 +7738,7 @@
   ],
   "trade_text": "Gain #% of Physical Damage as Extra Damage of a random Element",
   "weight": null,
-  "zh": "增加#%曝曬效果"
+  "zh": "獲得等同於#%物理傷害的隨機元素額外傷害"
  },
  "AssassinCoinTurtleCharm1": {
   "affix": "suffix",
@@ -7871,7 +7871,7 @@
   ],
   "trade_text": "#% increased Mana Cost Efficiency of Skills used by Totems",
   "weight": null,
-  "zh": null
+  "zh": "增加#%圖騰使用技能的魔力消耗效用"
  },
  "AssassinCoinVarashtasIntuition1": {
   "affix": "suffix",
@@ -7993,7 +7993,7 @@
   ],
   "trade_text": "#% increased Damage with Unarmed Attacks",
   "weight": null,
-  "zh": null
+  "zh": "增加#%空手攻擊傷害"
  },
  "AssassinCoinWeaponMasteryBombardment1": {
   "affix": "suffix",
@@ -8014,7 +8014,7 @@
   ],
   "trade_text": "Repeatable Attacks have #% chance to Repeat an additional time",
   "weight": null,
-  "zh": null
+  "zh": "可重複攻擊有#%機率額外重複一次"
  },
  "AssassinCoinWeaponMasteryBombardment2": {
   "affix": "suffix",
@@ -8035,7 +8035,7 @@
   ],
   "trade_text": "Projectiles have #% additional chance to Chain",
   "weight": null,
-  "zh": null
+  "zh": "投射物有#%額外機率連鎖"
  },
  "AssassinCoinWeaponMasteryConsideration1": {
   "affix": "suffix",
@@ -8099,7 +8099,7 @@
   ],
   "trade_text": "Fissures Branch an additional time",
   "weight": null,
-  "zh": null
+  "zh": "裂縫有#%滿溢機率額外分支一次"
  },
  "AssassinCoinWeaponMasteryConviction1": {
   "affix": "suffix",
@@ -8120,7 +8120,7 @@
   ],
   "trade_text": "#% of Blood Loss on enemies Leeched as Life on Killing Blow",
   "weight": null,
-  "zh": null
+  "zh": "致命一擊時會偷取等同於#%敵人失血量的生命"
  },
  "AssassinCoinWeaponMasteryConviction2": {
   "affix": "suffix",
@@ -8183,7 +8183,7 @@
   ],
   "trade_text": "#% chance to Intimidate enemies in your Presence on kill",
   "weight": null,
-  "zh": null
+  "zh": "擊殺時有#%機率威嚇處於你存在範圍中的敵人"
  },
  "AssassinCoinWeaponMasteryDetermination2": {
   "affix": "suffix",
@@ -8204,7 +8204,7 @@
   ],
   "trade_text": "Parried Debuff lasts for an additional # second",
   "weight": 100,
-  "zh": null
+  "zh": "受招架減益會額外#秒持續時間"
  },
  "AssassinCoinWeaponMasteryDetermination3": {
   "affix": "suffix",
@@ -8246,7 +8246,7 @@
   ],
   "trade_text": "Hits with Empowered Attacks Impale",
   "weight": null,
-  "zh": null
+  "zh": "賦能攻擊的擊中會穿刺#次"
  },
  "AssassinCoinWeaponMasteryMalice2": {
   "affix": "suffix",
@@ -8267,7 +8267,7 @@
   ],
   "trade_text": "Ambushing Hits are Corrupting",
   "weight": null,
-  "zh": null
+  "zh": "伏擊擊中會施加等同於\n#%擊中傷害的腐化之血"
  },
  "AssassinCoinWeaponMasteryPinpoint1": {
   "affix": "suffix",
@@ -8288,7 +8288,7 @@
   ],
   "trade_text": "#% more Ignite duration",
   "weight": null,
-  "zh": null
+  "zh": "#%更多點燃持續時間"
  },
  "AssassinCoinWeaponMasteryPinpoint2": {
   "affix": "suffix",
@@ -8351,7 +8351,7 @@
   ],
   "trade_text": "Generate # Glory when you kill an enemy",
   "weight": null,
-  "zh": null
+  "zh": "當你擊殺一名敵人時生成#榮耀"
  },
  "AssassinCoinWeaponMasteryRuin3": {
   "affix": "suffix",
@@ -8393,7 +8393,7 @@
   ],
   "trade_text": "Targets Cursed by you have #% increased Life Regeneration Rate",
   "weight": null,
-  "zh": null
+  "zh": "被你詛咒的目標增加#%生命回復率"
  },
  "AssassinCoinWildwoodPersistence1": {
   "affix": "suffix",
@@ -8414,7 +8414,7 @@
   ],
   "trade_text": "#% increased Life Recovery rate per 5% missing Unreserved Life",
   "weight": null,
-  "zh": null
+  "zh": "每損失5%未保留生命，增加#%生命回復率"
  },
  "AssassinCoinWildwoodPersistence2": {
   "affix": "suffix",
@@ -8477,7 +8477,7 @@
   ],
   "trade_text": "Skills deal #% increased Damage per Connected Red Support Gem",
   "weight": null,
-  "zh": null
+  "zh": "增加#%每個連接的紅色輔助寶石使技能傷害"
  },
  "AssassinIntegratedEfficiency2": {
   "affix": "suffix",
@@ -8498,7 +8498,7 @@
   ],
   "trade_text": "Skills have #% increased Skill Speed per Connected Green Support Gem",
   "weight": null,
-  "zh": null
+  "zh": "增加#%每個連接的綠色輔助寶石使技能技能速度"
  },
  "AssassinIntegratedEfficiency3": {
   "affix": "suffix",
@@ -8519,7 +8519,7 @@
   ],
   "trade_text": "Skills have #% increased Critical Hit Chance per Connected Blue Support Gem",
   "weight": null,
-  "zh": null
+  "zh": "增加#%每個連接的藍色輔助寶石使技能暴擊率"
  },
  "AssassinMotoricImplants1": {
   "affix": "suffix",
@@ -8540,7 +8540,7 @@
   ],
   "trade_text": "# to Level of all Skills with an Intelligence requirement",
   "weight": null,
-  "zh": null
+  "zh": "#全部具有智慧需求的技能等級"
  },
  "AssassinNeurologicalImplants1": {
   "affix": "suffix",
@@ -8603,7 +8603,7 @@
   ],
   "trade_text": "Gain #% of Evasion Rating as extra Ailment Threshold",
   "weight": null,
-  "zh": null
+  "zh": "獲得等同於#%閃避值的額外異常狀態門檻"
  },
  "AssassinRightWhereWeWantThem1": {
   "affix": "suffix",
@@ -8666,7 +8666,7 @@
   ],
   "trade_text": "Cannot cause Immobilisation buildup",
   "weight": null,
-  "zh": null
+  "zh": "#%更多禁錮累積"
  },
  "AssassinThaumaturgicalInfusion1": {
   "affix": "suffix",
@@ -8750,7 +8750,7 @@
   ],
   "trade_text": "Banners gain # Glory per second",
   "weight": null,
-  "zh": null
+  "zh": "鬥旗每秒獲得#榮耀"
  },
  "AttackCriticalStrikeChance1": {
   "affix": "suffix",
@@ -12142,7 +12142,7 @@
   ],
   "trade_text": "#% increased Decay inflicted",
   "weight": null,
-  "zh": null
+  "zh": "增加#%施加的腐蝕"
  },
  "DecayGain2": {
   "affix": "suffix",
@@ -12163,7 +12163,7 @@
   ],
   "trade_text": "#% increased Decay inflicted",
   "weight": null,
-  "zh": null
+  "zh": "增加#%施加的腐蝕"
  },
  "Dexterity1": {
   "affix": "suffix",
@@ -12373,7 +12373,7 @@
   ],
   "trade_text": "#% increased bonuses gained from Shapeshifting forms",
   "weight": null,
-  "zh": null
+  "zh": "增加#%在型態之間變形所獲得的加成"
  },
  "DruidShapeshiftEffect2": {
   "affix": "suffix",
@@ -12394,7 +12394,7 @@
   ],
   "trade_text": "#% increased bonuses gained from Shapeshifting forms",
   "weight": null,
-  "zh": null
+  "zh": "增加#%在型態之間變形所獲得的加成"
  },
  "EnergyShieldRechargeRate4": {
   "affix": "suffix",
@@ -16317,7 +16317,7 @@
   ],
   "trade_text": "# to Level of all Trap Skills",
   "weight": null,
-  "zh": null
+  "zh": "全部陷阱技能寶石的等級#"
  },
  "GlobalTrapSkillGemLevel2": {
   "affix": "suffix",
@@ -16338,7 +16338,7 @@
   ],
   "trade_text": "# to Level of all Trap Skills",
   "weight": 250,
-  "zh": null
+  "zh": "全部陷阱技能寶石的等級#"
  },
  "GlobalTrapSkillGemLevel3": {
   "affix": "suffix",
@@ -16359,7 +16359,7 @@
   ],
   "trade_text": "# to Level of all Trap Skills",
   "weight": 100,
-  "zh": null
+  "zh": "全部陷阱技能寶石的等級#"
  },
  "GlobalTrapSkillGemLevelWeapon2": {
   "affix": "suffix",
@@ -16380,7 +16380,7 @@
   ],
   "trade_text": "# to Level of all Trap Skills",
   "weight": null,
-  "zh": null
+  "zh": "全部陷阱技能寶石的等級#"
  },
  "GlobalTrapSkillGemLevelWeapon3": {
   "affix": "suffix",
@@ -16401,7 +16401,7 @@
   ],
   "trade_text": "# to Level of all Trap Skills",
   "weight": null,
-  "zh": null
+  "zh": "全部陷阱技能寶石的等級#"
  },
  "GlobalTrapSkillGemLevelWeapon4": {
   "affix": "suffix",
@@ -16422,7 +16422,7 @@
   ],
   "trade_text": "# to Level of all Trap Skills",
   "weight": null,
-  "zh": null
+  "zh": "全部陷阱技能寶石的等級#"
  },
  "GlobalTrapSkillGemLevelWeapon5": {
   "affix": "suffix",
@@ -16443,7 +16443,7 @@
   ],
   "trade_text": "# to Level of all Trap Skills",
   "weight": null,
-  "zh": null
+  "zh": "全部陷阱技能寶石的等級#"
  },
  "GloryOnKill1": {
   "affix": "suffix",
@@ -16464,7 +16464,7 @@
   ],
   "trade_text": "Generate # Glory when you kill an enemy",
   "weight": null,
-  "zh": null
+  "zh": "當你擊殺一名敵人時生成#榮耀"
  },
  "GloryOnKill2": {
   "affix": "suffix",
@@ -16485,7 +16485,7 @@
   ],
   "trade_text": "Generate # Glory when you kill an enemy",
   "weight": null,
-  "zh": null
+  "zh": "當你擊殺一名敵人時生成#榮耀"
  },
  "GrenadeSkillAdditionalCooldownUse1": {
   "affix": "suffix",
@@ -19748,7 +19748,7 @@
   ],
   "trade_text": "You can apply # Maximum Impales on targets",
   "weight": null,
-  "zh": null
+  "zh": "#你可以在目標身上施加的最大穿刺數量"
  },
  "JewelAilmentChance": {
   "affix": "suffix",
@@ -19832,7 +19832,7 @@
   ],
   "trade_text": "Add #% of maximum Energy Shield to your Ailment Threshold",
   "weight": 100,
-  "zh": null
+  "zh": "增加等同於你#%最大能量護盾的異常狀態門檻"
  },
  "JewelAmbushDamage": {
   "affix": "prefix",
@@ -19853,7 +19853,7 @@
   ],
   "trade_text": "#% increased Damage with Ambushing Skills",
   "weight": null,
-  "zh": null
+  "zh": "增加#%伏擊技能的傷害"
  },
  "JewelAreaofEffect": {
   "affix": "prefix",
@@ -20630,7 +20630,7 @@
   ],
   "trade_text": "#% increased Damage with Daggers",
   "weight": 100,
-  "zh": null
+  "zh": "增加#%匕首傷害"
  },
  "JewelDamageVsRareOrUnique": {
   "affix": "prefix",
@@ -21050,7 +21050,7 @@
   ],
   "trade_text": "Fragment Skills deal #% increased Damage",
   "weight": null,
-  "zh": null
+  "zh": "增加#%碎片技能的傷害"
  },
  "JewelFreezeAmount": {
   "affix": "suffix",
@@ -21134,7 +21134,7 @@
   ],
   "trade_text": "Hazards have #% Surpassing Chance to Rearm",
   "weight": null,
-  "zh": null
+  "zh": "危險有#%滿溢機率再次武裝"
  },
  "JewelHeraldDamage": {
   "affix": "prefix",
@@ -21218,7 +21218,7 @@
   ],
   "trade_text": "#% increased Impale Magnitude",
   "weight": null,
-  "zh": null
+  "zh": "增加#%穿刺幅度"
  },
  "JewelImpaleSurpassingExtract": {
   "affix": "prefix",
@@ -21239,7 +21239,7 @@
   ],
   "trade_text": "#% Surpassing chance to extract an additional Impale",
   "weight": null,
-  "zh": null
+  "zh": "#%滿溢機率穿刺可以被額外抽取一次"
  },
  "JewelIncreasedDuration": {
   "affix": "suffix",
@@ -22457,7 +22457,7 @@
   ],
   "trade_text": "Add #% of maximum Energy Shield to your Ailment Threshold",
   "weight": 100,
-  "zh": null
+  "zh": "增加等同於你#%最大能量護盾的異常狀態門檻"
  },
  "JewelRadiusAmbushDamage": {
   "affix": "prefix",
@@ -22478,7 +22478,7 @@
   ],
   "trade_text": "#% increased Damage with Ambushing Skills",
   "weight": null,
-  "zh": null
+  "zh": "增加#%伏擊技能的傷害"
  },
  "JewelRadiusAreaofEffect": {
   "affix": "prefix",
@@ -23234,7 +23234,7 @@
   ],
   "trade_text": "#% increased Damage with Daggers",
   "weight": 100,
-  "zh": null
+  "zh": "增加#%匕首傷害"
  },
  "JewelRadiusDamageVsRareOrUnique": {
   "affix": "prefix",
@@ -23654,7 +23654,7 @@
   ],
   "trade_text": "Fragment Skills deal #% increased Damage",
   "weight": null,
-  "zh": null
+  "zh": "增加#%碎片技能的傷害"
  },
  "JewelRadiusFreezeAmount": {
   "affix": "suffix",
@@ -23738,7 +23738,7 @@
   ],
   "trade_text": "Hazards have #% Surpassing Chance to Rearm",
   "weight": null,
-  "zh": null
+  "zh": "危險有#%滿溢機率再次武裝"
  },
  "JewelRadiusHeraldDamage": {
   "affix": "prefix",
@@ -23822,7 +23822,7 @@
   ],
   "trade_text": "#% increased Impale Magnitude",
   "weight": null,
-  "zh": null
+  "zh": "增加#%穿刺幅度"
  },
  "JewelRadiusImpaleSurpassingExtract": {
   "affix": "suffix",
@@ -23843,7 +23843,7 @@
   ],
   "trade_text": "#% Surpassing chance to extract an additional Impale",
   "weight": null,
-  "zh": null
+  "zh": "#%滿溢機率穿刺可以被額外抽取一次"
  },
  "JewelRadiusIncreasedDuration": {
   "affix": "suffix",
@@ -25063,7 +25063,7 @@
   ],
   "trade_text": "Sand Disks have #% increased Area of Effect",
   "weight": null,
-  "zh": null
+  "zh": "沙盤增加#%範圍效果"
  },
  "JewelRadiusSanddiskTravelDistance": {
   "affix": "suffix",
@@ -25084,7 +25084,7 @@
   ],
   "trade_text": "#% increased Sand Disk Travel Distance",
   "weight": null,
-  "zh": null
+  "zh": "增加#%沙盤的移動距離"
  },
  "JewelRadiusShadeDuration": {
   "affix": "suffix",
@@ -25105,7 +25105,7 @@
   ],
   "trade_text": "#% increased Shade duration",
   "weight": null,
-  "zh": null
+  "zh": "增加#%幽影持續時間"
  },
  "JewelRadiusShadeLife": {
   "affix": "suffix",
@@ -25126,7 +25126,7 @@
   ],
   "trade_text": "Shades have #% increased maximum Life",
   "weight": null,
-  "zh": null
+  "zh": "增加#%幽影最大生命"
  },
  "JewelRadiusShapeshiftDamage": {
   "affix": "prefix",
@@ -25420,7 +25420,7 @@
   ],
   "trade_text": "Add #% of maximum Energy Shield to your Stun Threshold",
   "weight": 100,
-  "zh": null
+  "zh": "增加等同於你#%最大能量護盾的暈眩門檻"
  },
  "JewelRadiusSurpassingFissure": {
   "affix": "suffix",
@@ -25441,7 +25441,7 @@
   ],
   "trade_text": "#% Surpassing Chance to create an additional Fissure",
   "weight": null,
-  "zh": null
+  "zh": "#%滿溢機率創造一個額外裂縫"
  },
  "JewelRadiusSwordDamage": {
   "affix": "prefix",
@@ -25462,7 +25462,7 @@
   ],
   "trade_text": "#% increased Damage with Swords",
   "weight": 100,
-  "zh": null
+  "zh": "增加#%劍的傷害"
  },
  "JewelRadiusThorns": {
   "affix": "prefix",
@@ -25567,7 +25567,7 @@
   ],
   "trade_text": "#% increased Cooldown Recovery Rate for throwing Traps",
   "weight": null,
-  "zh": null
+  "zh": "增加#%投擲陷阱的 冷卻時間恢復率"
  },
  "JewelRadiusTrapDamage": {
   "affix": "prefix",
@@ -25588,7 +25588,7 @@
   ],
   "trade_text": "#% increased Trap Damage",
   "weight": null,
-  "zh": null
+  "zh": "增加#%陷阱傷害"
  },
  "JewelRadiusTriggeredSpellDamage": {
   "affix": "prefix",
@@ -25756,7 +25756,7 @@
   ],
   "trade_text": "Sand Disks have #% increased Area of Effect",
   "weight": null,
-  "zh": null
+  "zh": "沙盤增加#%範圍效果"
  },
  "JewelSanddiskTravelDistance": {
   "affix": "suffix",
@@ -25777,7 +25777,7 @@
   ],
   "trade_text": "#% increased Sand Disk Travel Distance",
   "weight": null,
-  "zh": null
+  "zh": "增加#%沙盤的移動距離"
  },
  "JewelShadeDuration": {
   "affix": "suffix",
@@ -25798,7 +25798,7 @@
   ],
   "trade_text": "#% increased Shade duration",
   "weight": null,
-  "zh": null
+  "zh": "增加#%幽影持續時間"
  },
  "JewelShadeLife": {
   "affix": "suffix",
@@ -25819,7 +25819,7 @@
   ],
   "trade_text": "Shades have #% increased maximum Life",
   "weight": null,
-  "zh": null
+  "zh": "增加#%幽影最大生命"
  },
  "JewelShapeshiftDamage": {
   "affix": "prefix",
@@ -26092,7 +26092,7 @@
   ],
   "trade_text": "Add #% of maximum Energy Shield to your Stun Threshold",
   "weight": 100,
-  "zh": null
+  "zh": "增加等同於你#%最大能量護盾的暈眩門檻"
  },
  "JewelSurpassingFissure": {
   "affix": "suffix",
@@ -26113,7 +26113,7 @@
   ],
   "trade_text": "#% Surpassing Chance to create an additional Fissure",
   "weight": null,
-  "zh": null
+  "zh": "#%滿溢機率創造一個額外裂縫"
  },
  "JewelSwordDamage": {
   "affix": "prefix",
@@ -26134,7 +26134,7 @@
   ],
   "trade_text": "#% increased Damage with Swords",
   "weight": 100,
-  "zh": null
+  "zh": "增加#%劍的傷害"
  },
  "JewelThorns": {
   "affix": "prefix",
@@ -26239,7 +26239,7 @@
   ],
   "trade_text": "#% increased Cooldown Recovery Rate for throwing Traps",
   "weight": null,
-  "zh": null
+  "zh": "增加#%投擲陷阱的 冷卻時間恢復率"
  },
  "JewelTrapDamage": {
   "affix": "prefix",
@@ -26260,7 +26260,7 @@
   ],
   "trade_text": "#% increased Trap Damage",
   "weight": null,
-  "zh": null
+  "zh": "增加#%陷阱傷害"
  },
  "JewelTriggeredSpellDamage": {
   "affix": "prefix",
@@ -38650,7 +38650,7 @@
   ],
   "trade_text": "# to Maximum Darkness",
   "weight": null,
-  "zh": null
+  "zh": "#最大黑暗"
  },
  "MaximumDarkness2": {
   "affix": "suffix",
@@ -38671,7 +38671,7 @@
   ],
   "trade_text": "# to Maximum Darkness",
   "weight": null,
-  "zh": null
+  "zh": "#最大黑暗"
  },
  "MaximumElementalResistance1": {
   "affix": "suffix",
@@ -39112,7 +39112,7 @@
   ],
   "trade_text": "# to Shade Limit",
   "weight": null,
-  "zh": null
+  "zh": "#幽影上限"
  },
  "MinionLife1": {
   "affix": "suffix",
@@ -45187,7 +45187,7 @@
   ],
   "trade_text": "#% increased Cooldown Recovery Rate for throwing Traps",
   "weight": null,
-  "zh": null
+  "zh": "增加#%投擲陷阱的 冷卻時間恢復率"
  },
  "TrapCooldownRecoveryWeapon2": {
   "affix": "suffix",
@@ -45208,7 +45208,7 @@
   ],
   "trade_text": "#% increased Cooldown Recovery Rate for throwing Traps",
   "weight": null,
-  "zh": null
+  "zh": "增加#%投擲陷阱的 冷卻時間恢復率"
  },
  "TrapCooldownRecoveryWeapon3": {
   "affix": "suffix",
@@ -45229,7 +45229,7 @@
   ],
   "trade_text": "#% increased Cooldown Recovery Rate for throwing Traps",
   "weight": null,
-  "zh": null
+  "zh": "增加#%投擲陷阱的 冷卻時間恢復率"
  },
  "TrapGlobalLimit1": {
   "affix": "suffix",
@@ -45250,7 +45250,7 @@
   ],
   "trade_text": "# to Trap Limit",
   "weight": null,
-  "zh": null
+  "zh": "#陷阱上限"
  },
  "TrapGlobalLimit2": {
   "affix": "suffix",
@@ -45271,7 +45271,7 @@
   ],
   "trade_text": "# to Trap Limit",
   "weight": null,
-  "zh": null
+  "zh": "#陷阱上限"
  },
  "WarcryEmpowerments1": {
   "affix": "suffix",

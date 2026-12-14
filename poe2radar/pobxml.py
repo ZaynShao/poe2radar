@@ -41,17 +41,24 @@ def slot_items(xml: str) -> Dict[str, str]:
     return out
 
 
+def _skill_holder(root: ET.Element) -> Optional[ET.Element]:
+    """当前技能组集合:<Skills activeSkillSet> 指的那个 <SkillSet>;旧导出没有 SkillSet 时就是 <Skills> 本身。"""
+    skills = root.find("Skills")
+    if skills is None:
+        return None
+    sets = skills.findall("SkillSet")
+    if not sets:
+        return skills
+    return next((s for s in sets if s.get("id") == skills.get("activeSkillSet")), sets[0])
+
+
 def _main_group(root: ET.Element) -> Optional[ET.Element]:
-    build, skills = root.find("Build"), root.find("Skills")
-    if build is None or skills is None:
+    build, holder = root.find("Build"), _skill_holder(root)
+    if build is None or holder is None:
         return None
     idx = build.get("mainSocketGroup") or ""
     if not idx.isdigit():
         return None
-    sets = skills.findall("SkillSet")
-    holder = skills
-    if sets:
-        holder = next((s for s in sets if s.get("id") == skills.get("activeSkillSet")), sets[0])
     groups = holder.findall("Skill")
     i = int(idx)
     return groups[i - 1] if 1 <= i <= len(groups) else None
@@ -99,3 +106,40 @@ def swap_support(xml: str, out_skill_id: str, in_attrs: Dict[str, str]) -> str:
             grp.insert(i, new)
             return ET.tostring(root, encoding="unicode")
     raise ValueError(f"主技能组里没有 {out_skill_id}")
+
+
+def _group_names(holder: Optional[ET.Element]) -> List[str]:
+    out = []
+    for grp in holder.findall("Skill") if holder is not None else []:
+        gem = grp.find("Gem")
+        out.append(gem.get("nameSpec") or "" if gem is not None else "")
+    return out
+
+
+def skill_names(xml: str) -> List[str]:
+    """当前技能组集合里每组的技能名(每组第一颗宝石;导入时主动技能排在辅助前面)。"""
+    return _group_names(_skill_holder(ET.fromstring(xml)))
+
+
+def add_skill_groups(xml: str, groups: List[List[Dict[str, str]]]) -> str:
+    """把技能组追加到当前技能组集合;每组是一串 <Gem> 属性,第一颗是主动技能。build 里没有 <Skills> 时原样返回。"""
+    root = ET.fromstring(xml)
+    holder = _skill_holder(root)
+    if holder is None or not groups:
+        return xml
+    for gems in groups:
+        grp = ET.SubElement(holder, "Skill", {"enabled": "true", "set1": "true", "set2": "true", "set3": "true"})
+        for attrs in gems:
+            ET.SubElement(grp, "Gem", dict(attrs))
+    return ET.tostring(root, encoding="unicode")
+
+
+def set_main_skill(xml: str, name: str) -> str:
+    """把主技能组指到技能名为 name 的那一组(模拟的主 DPS 就按它算)。"""
+    root = ET.fromstring(xml)
+    names = _group_names(_skill_holder(root))
+    build = root.find("Build")
+    if build is None or name not in names:
+        raise ValueError(f"build 里没有技能 {name};可选:{'、'.join(n for n in names if n) or '(没有技能宝石)'}")
+    build.set("mainSocketGroup", str(names.index(name) + 1))
+    return ET.tostring(root, encoding="unicode")

@@ -1,0 +1,275 @@
+{
+ "build": {
+  "fetched_at": "2026-12-14T06:21:00Z",
+  "level": 31,
+  "sha": "db019d06d9a5",
+  "source": "data/builds/latest.json"
+ },
+ "calls": {
+  "fetch": 1,
+  "search": 1
+ },
+ "id": "2026-12-14-001",
+ "kind": "market",
+ "league": "Conquerors of Wraeclast",
+ "note": "验证:主手匕首,总 DPS 下限代替手写物理词条条件",
+ "objective": "dps_pct",
+ "query": {
+  "query": {
+   "filters": {
+    "equipment_filters": {
+     "filters": {
+      "dps": {
+       "min": 110.0
+      }
+     }
+    },
+    "misc_filters": {
+     "filters": {
+      "corrupted": {
+       "option": "false"
+      }
+     }
+    },
+    "req_filters": {
+     "filters": {
+      "lvl": {
+       "max": 31
+      }
+     }
+    },
+    "trade_filters": {
+     "filters": {
+      "price": {
+       "max": 5.0,
+       "option": "chaos"
+      }
+     }
+    },
+    "type_filters": {
+     "filters": {
+      "category": {
+       "option": "weapon.dagger"
+      },
+      "rarity": {
+       "option": "rare"
+      }
+     }
+    }
+   },
+   "status": {
+    "option": "securable"
+   }
+  },
+  "sort": {
+   "price": "asc"
+  }
+ },
+ "query_id": "H4sIAAAAAAAAA3VPSw6CMBC9y6yJkRg3XMaM7YBNWlqmU5WQ3l2oicKiq_m9eZ8FoqCkCN0CPojxI3QQSSXGuyXIDfTGCnEByBzotpt3rUKhwfN84HkRBj-eNA4D8cbFyEaOmHW1yuTtSFOF3D7tVhy-obu0BUxTMsHRKJUXHUpxZtVo23P5EUZd8x_YKPqJXJu_QfVAH78OnYmqlt8zpyCkD-F6tLGky_kD1gZwDWkBAAA",
+ "rows": [
+  {
+   "base": "Engraved Knife",
+   "dps": 115.2,
+   "edps": 24,
+   "frontier": false,
+   "id": "dc785a87639f53973314eb777594cd5972334e91d8bab44e7036cc4768ac883c",
+   "ilvl": 31,
+   "name": "Apocalypse Etcher",
+   "pdps": 91.2,
+   "price": "2 chaos",
+   "price_div": 0.09314,
+   "req_level": 27,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 16.33,
+    "ehp_pct": 0.0,
+    "warnings": []
+   },
+   "text": "Rarity: RARE\nApocalypse Etcher\nEngraved Knife\nQuality: +20%\nItem Level: 31\nImplicits: 1\nDamage of Ambushing Hits with this weapon is Lucky\n59% increased Physical Damage\nAdds 2 to 28 Lightning Damage\n+6 to Intelligence\nLeeches 5.11% of Physical Damage as Mana\nGain 8 Mana per enemy killed\nAdds 4 to 10 Physical Damage\n14% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Engraved Knife",
+   "dps": 115.28,
+   "edps": 0,
+   "frontier": false,
+   "id": "c862aef692a2b963fb9fb617aeb30fd7e02fe0fe4f834900349892b0571bc9d3",
+   "ilvl": 31,
+   "name": "Loath Skewer",
+   "pdps": 115.28,
+   "price": "2 chaos",
+   "price_div": 0.09314,
+   "req_level": 27,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 10.38,
+    "ehp_pct": 0.0,
+    "warnings": []
+   },
+   "text": "Rarity: RARE\nLoath Skewer\nEngraved Knife\nQuality: +15%\nItem Level: 31\nImplicits: 1\nDamage of Ambushing Hits with this weapon is Lucky\nAdds 8 to 18 Physical Damage\n64% increased Physical Damage\n10% increased Attack Speed\nGrants 3 Life per Enemy Hit\n"
+  },
+  {
+   "base": "Engraved Knife",
+   "dps": 116.75,
+   "edps": 38.92,
+   "frontier": false,
+   "id": "a108cb2a3778175ab7aebcf59d10136d558e215055d76be726243ec5b4968c41",
+   "ilvl": 32,
+   "name": "Blight Hunger",
+   "pdps": 77.83,
+   "price": "2 chaos",
+   "price_div": 0.09314,
+   "req_level": 27,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 27.48,
+    "ehp_pct": 0.0,
+    "warnings": []
+   },
+   "text": "Rarity: RARE\nBlight Hunger\nEngraved Knife\nQuality: +20%\nItem Level: 32\nImplicits: 1\nDamage of Ambushing Hits with this weapon is Lucky\n+37 to Accuracy Rating\n10% increased Light Radius\n75% increased Physical Damage\nAdds 2 to 20 Lightning Damage\n+114 to Accuracy Rating\n+12% to Critical Damage Bonus\n13% increased Attack Speed\nAdds 1 to 20 Lightning Damage\nBonded: 30% increased Magnitude of Shock you inflict\n"
+  },
+  {
+   "base": "Engraved Knife",
+   "dps": 110.09,
+   "edps": 65.34,
+   "frontier": true,
+   "id": "3250e569a7ec9575ad4d1ce2259608d9590b9062a6e9c60ac95eb83cc0d0c176",
+   "ilvl": 35,
+   "name": "Horror Edge",
+   "pdps": 44.75,
+   "price": "2 chaos",
+   "price_div": 0.09314,
+   "req_level": 27,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 47.68,
+    "ehp_pct": 0.0,
+    "warnings": []
+   },
+   "text": "Rarity: RARE\nHorror Edge\nEngraved Knife\nQuality: +17%\nItem Level: 35\nImplicits: 1\nDamage of Ambushing Hits with this weapon is Lucky\nAdds 3 to 60 Lightning Damage\n60% increased Elemental Damage with Attacks\n12% increased Attack Speed\nGain 4 Life per enemy killed\n+54 to Accuracy Rating\n15% increased Light Radius\nAdds 3 to 7 Cold Damage\n"
+  },
+  {
+   "base": "Engraved Knife",
+   "dps": 111.13,
+   "edps": 21,
+   "frontier": false,
+   "id": "80ae57cba6d8e8490941bf2c775b4691acc2c1111021acdbe8d7278d9c957075",
+   "ilvl": 35,
+   "name": "Demon Song",
+   "pdps": 90.13,
+   "price": "2 chaos",
+   "price_div": 0.09314,
+   "req_level": 27,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 16.14,
+    "ehp_pct": 0.0,
+    "warnings": []
+   },
+   "text": "Rarity: RARE\nDemon Song\nEngraved Knife\nQuality: +20%\nItem Level: 35\nImplicits: 1\nDamage of Ambushing Hits with this weapon is Lucky\n38% increased Physical Damage\n+74 to Accuracy Rating\nAdds 5 to 10 Physical Damage\nAdds 9 to 15 Cold Damage\n9% increased Attack Speed\nGrants 4 Life per Enemy Hit\nGain 6 Mana per enemy killed\n16% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Engraved Knife",
+   "dps": 116.8,
+   "edps": 76.8,
+   "frontier": false,
+   "id": "ec9b7b53aa012e6fe3e77249e4f86c1c6cab2215a900e5e02649d0833a61fc13",
+   "ilvl": 40,
+   "name": "Glyph Thirst",
+   "pdps": 40,
+   "price": "2 chaos",
+   "price_div": 0.09314,
+   "req_level": 27,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 28.91,
+    "ehp_pct": 0.0,
+    "warnings": []
+   },
+   "text": "Rarity: RARE\nGlyph Thirst\nEngraved Knife\nItem Level: 40\nImplicits: 1\nDamage of Ambushing Hits with this weapon is Lucky\nAdds 14 to 23 Fire Damage\nAdds 5 to 7 Cold Damage\nAdds 2 to 45 Lightning Damage\n20% reduced Attribute Requirements\nGain 6 Life per enemy killed\n"
+  },
+  {
+   "base": "Engraved Knife",
+   "dps": 120,
+   "edps": 33.6,
+   "frontier": false,
+   "id": "5f9104f16f01085111e7d36fdf082ce8b4a9f21c8310fb86ae5960552ad497a8",
+   "ilvl": 33,
+   "name": "Sol Thirst",
+   "pdps": 86.4,
+   "price": "3 chaos",
+   "price_div": 0.13971,
+   "req_level": 27,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 21.0,
+    "ehp_pct": 0.0,
+    "warnings": []
+   },
+   "text": "Rarity: RARE\nSol Thirst\nEngraved Knife\nItem Level: 33\nImplicits: 1\nDamage of Ambushing Hits with this weapon is Lucky\n20% increased Physical Damage\nAdds 10 to 16 Physical Damage\nAdds 17 to 25 Fire Damage\n+90 to Accuracy Rating\nGain 4 Life per enemy killed\n15% increased Light Radius\n30% increased Critical Hit Chance\n14% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Engraved Knife",
+   "dps": 112,
+   "edps": 39.2,
+   "frontier": false,
+   "id": "0a04ddc14498e09d30cb94c9c6e75ed31d0dfa6bb991c25316c83550ca59f2ed",
+   "ilvl": 25,
+   "name": "Foe Barb",
+   "pdps": 72.8,
+   "price": "3 chaos",
+   "price_div": 0.13971,
+   "req_level": 27,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 23.39,
+    "ehp_pct": 0.0,
+    "warnings": []
+   },
+   "text": "Rarity: RARE\nFoe Barb\nEngraved Knife\nQuality: +20%\nItem Level: 25\nImplicits: 1\nDamage of Ambushing Hits with this weapon is Lucky\nCauses 35% increased Stun Buildup\n33% increased Physical Damage\nAdds 1 to 27 Lightning Damage\n+58 to Accuracy Rating\n23% increased Critical Hit Chance\nAdds 5 to 11 Physical Damage\nAdds 1 to 20 Lightning Damage\nBonded: 30% increased Magnitude of Shock you inflict\n"
+  },
+  {
+   "base": "Engraved Knife",
+   "dps": 113.6,
+   "edps": 73.6,
+   "frontier": false,
+   "id": "c34377b75d3e953285871c03e382aef6f14c0013de1cb70874ade4a6942a3ced",
+   "ilvl": 38,
+   "name": "Loath Sever",
+   "pdps": 40,
+   "price": "3 chaos",
+   "price_div": 0.13971,
+   "req_level": 27,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 33.61,
+    "ehp_pct": 0.0,
+    "warnings": []
+   },
+   "text": "Rarity: RARE\nLoath Sever\nEngraved Knife\nItem Level: 38\nImplicits: 1\nDamage of Ambushing Hits with this weapon is Lucky\nAdds 16 to 27 Fire Damage\nAdds 2 to 47 Lightning Damage\n15% reduced Attribute Requirements\n+1 to Level of all Melee Skills\n"
+  },
+  {
+   "base": "Skinning Knife",
+   "dps": 112.24,
+   "edps": 58.88,
+   "frontier": false,
+   "id": "5efd9c029b6bcfad6005766fa679266c1c38b1bf121598800f0e3ff0630f12ea",
+   "ilvl": 18,
+   "name": "Dragon Sever",
+   "pdps": 53.36,
+   "price": "3 chaos",
+   "price_div": 0.13971,
+   "req_level": 16,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 24.07,
+    "ehp_pct": 0.0,
+    "warnings": []
+   },
+   "text": "Rarity: RARE\nDragon Sever\nSkinning Knife\nQuality: +20%\nItem Level: 18\nImplicits: 1\nGain 10 Life per enemy killed\n8% increased Attack Speed\nAdds 7 to 12 Physical Damage\nAdds 6 to 14 Cold Damage\nAdds 2 to 21 Lightning Damage\n+13 to Accuracy Rating\nCauses 29% increased Stun Buildup\n5% increased Light Radius\nAdds 1 to 20 Lightning Damage\nBonded: 30% increased Magnitude of Shock you inflict\n"
+  }
+ ],
+ "slot": "Weapon 1",
+ "total": 41,
+ "ts": "2026-12-14T10:05:19Z",
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3VPSw6CMBC9y6yJkRg3XMaM7YBNWlqmU5WQ3l2oicKiq_m9eZ8FoqCkCN0CPojxI3QQSSXGuyXIDfTGCnEByBzotpt3rUKhwfN84HkRBj-eNA4D8cbFyEaOmHW1yuTtSFOF3D7tVhy-obu0BUxTMsHRKJUXHUpxZtVo23P5EUZd8x_YKPqJXJu_QfVAH78OnYmqlt8zpyCkD-F6tLGky_kD1gZwDWkBAAA"
+}

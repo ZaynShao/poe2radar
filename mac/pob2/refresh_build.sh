@@ -14,7 +14,8 @@ if pgrep -f "Contents/MacOS/PathOfBuilding-PoE2" >/dev/null; then
   echo "PoB2 正开着,请先关闭再运行(两个实例同时写设置会让授权失效)"; exit 3
 fi
 rm -rf "$OUT" && mkdir -p "$OUT"
-cd "$OUT"   # PoB2 会把最近一次官方 API 响应写到当前目录的 poe_api_response.json(角色原始数据,不含 token)
+touch "$OUT/.started"
+cd "$OUT"
 env POE2RADAR_AUTOIMPORT=1 POE2RADAR_OUT="$OUT" ${CHAR:+POE2RADAR_CHAR="$CHAR"} ${LEAGUE:+POE2RADAR_LEAGUE="$LEAGUE"} \
   "$BIN" >"$OUT/pob2.log" 2>&1 &
 PID=$!
@@ -24,4 +25,9 @@ for _ in $(seq 1 180); do
 done
 kill "$PID" 2>/dev/null && echo "PoB2 超过 180 秒未退出,已结束进程"
 cd "$REPO"
+# PoB2 会把最近一次官方 API 响应(这里是角色原始数据,不含 token)写到它的工作目录;Mac 版启动后会切到应用包里的 src/。
+# 只收本次运行新写的那份,留在 state/(不进 git):PoB2 认不出的技能宝石靠它补回(见 poe2radar/builds.py)。
+for RAW in "$OUT/poe_api_response.json" "$APP/Contents/Resources/src/poe_api_response.json"; do
+  if [ "$RAW" -nt "$OUT/.started" ]; then cp "$RAW" "$OUT/character.json"; break; fi
+done
 "$REPO/.venv/bin/python" -m poe2radar.builds --pob2-out "$OUT"

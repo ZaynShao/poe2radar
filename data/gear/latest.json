@@ -7,268 +7,194 @@
  },
  "build": {
   "ascendancy": null,
-  "character": "Ciri_Zayn",
-  "class": "Ranger1",
-  "league": "Standard",
-  "level": 90
+  "character": "Zayn_Shao",
+  "class": "Shadow1",
+  "league": "Conquerors of Wraeclast",
+  "level": 27
  },
  "current": {
   "Amulet": {
-   "base": "Gold Amulet",
+   "base": "Jade Amulet",
    "explicits": [
-    "+170 to maximum Life",
-    "+46 to Spirit",
-    "19% increased Rarity of Items found",
-    "+9 to Intelligence",
-    "+35% to Cold Resistance",
-    "18% of Damage taken Recouped as Life"
+    "+51 to maximum Life",
+    "+14 to Dexterity",
+    "+1 metre to Dodge Roll distance",
+    "50% increased Evasion Rating if you've Dodge Rolled Recently",
+    "Skills which leap into the air grant Agility when you land"
    ],
-   "ilvl": 80,
+   "ilvl": 8,
    "implicits": [
-    "{enchant}Allocates Essence of the Mountain",
-    "16% increased Rarity of Items found"
+    "+12 to Dexterity"
    ],
-   "name": "Golem Scarab",
-   "rarity": "RARE"
+   "name": "Surefooted Sigil",
+   "rarity": "UNIQUE"
   },
   "Belt": {
-   "base": "Utility Belt",
+   "base": "Rawhide Belt",
    "explicits": [
-    "+40 to Armour",
-    "+171 to maximum Life",
-    "+10 to Strength",
-    "+9% to Cold Resistance",
-    "+23% to Chaos Resistance",
-    "15 to 22 Physical Thorns damage"
+    "+10 to maximum Mana",
+    "11% increased Flask Life Recovery rate",
+    "+7% to Fire Resistance",
+    "5.9 Life Regeneration per second"
    ],
-   "ilvl": 81,
+   "ilvl": 20,
    "implicits": [
-    "20% of Flask Recovery applied Instantly"
+    "Has 1 Charm Slot",
+    "34% increased Life Recovery from Flasks"
    ],
-   "name": "Ghoul Cord",
+   "name": "Blood Thread",
    "rarity": "RARE"
   },
   "Body Armour": {
-   "base": "Wyrmscale Coat",
+   "base": "Shrouded Vest",
    "explicits": [
-    "+190 to Evasion Rating",
-    "92% increased Evasion Rating",
-    "+43 to Spirit",
-    "+24 to Dexterity",
-    "+34% to Fire Resistance",
-    "49% reduced Poison Duration on you",
-    "Corrupted"
+    "+4 to Evasion Rating",
+    "26% increased Evasion Rating",
+    "+32 to maximum Life",
+    "+20% to Fire Resistance",
+    "+8% to Lightning Resistance"
    ],
-   "ilvl": 81,
-   "implicits": [
-    "{enchant}{rune}48% increased Armour, Evasion and Energy Shield",
-    "{enchant}{rune}Bonded: +60 to maximum Life",
-    "{enchant}{rune}Bonded: +60 to maximum Mana",
-    "32% increased Elemental Ailment Threshold"
-   ],
-   "name": "Rune Cloak",
+   "ilvl": 24,
+   "implicits": [],
+   "name": "Bramble Carapace",
    "rarity": "RARE"
   },
   "Boots": {
-   "base": "Cinched Boots",
+   "base": "Padded Leggings",
    "explicits": [
-    "35% increased Movement Speed",
-    "+110 to maximum Life",
-    "+37 to maximum Mana",
-    "28% increased Rarity of Items found",
-    "+25 to Dexterity",
-    "+18% to Lightning Resistance"
+    "15% increased Movement Speed",
+    "+18 to Armour",
+    "+10 to maximum Energy Shield",
+    "+10 to maximum Mana",
+    "+10% to Lightning Resistance"
    ],
-   "ilvl": 83,
-   "implicits": [
-    "{enchant}{rune}Bonded: +20 to maximum Life",
-    "{enchant}{rune}Bonded: +20 to maximum Mana",
-    "{enchant}{rune}+14% to Cold Resistance"
-   ],
-   "name": "Doom Sole",
+   "ilvl": 22,
+   "implicits": [],
+   "name": "Skull Span",
    "rarity": "RARE"
   },
   "Charm 1": {
-   "base": "Golden Charm",
+   "base": "Silver Charm",
    "explicits": [
-    "Gains 0.15 Charges per Second",
-    "Recover 43 Mana when Used"
+    "Recover 35 Mana when Used",
+    "27% increased Charges gained"
    ],
-   "ilvl": 79,
+   "ilvl": 18,
    "implicits": [
-    "Used when you kill a Rare or Unique enemy"
+    "Used when you are affected by a Slow"
    ],
-   "name": "Raindancer's Golden Charm of the Foliage",
+   "name": "Soaked Silver Charm of the Constant",
    "rarity": "MAGIC"
   },
   "Flask 1": {
-   "base": "Ultimate Life Flask",
+   "base": "Giant Life Flask",
    "explicits": [
-    "62% increased Amount Recovered",
-    "18% reduced Charges per use"
+    "50% increased Amount Recovered",
+    "35% increased Charges gained"
    ],
-   "ilvl": 74,
+   "ilvl": 25,
    "implicits": [],
-   "name": "Substantial Ultimate Life Flask of the Practitioner",
+   "name": "Compact Giant Life Flask of the Continuous",
    "rarity": "MAGIC"
   },
   "Flask 2": {
-   "base": "Ultimate Mana Flask",
+   "base": "Giant Mana Flask",
    "explicits": [
-    "76% increased Mana Recovered",
-    "Removes 15% of Mana Recovered from Life when used",
-    "70% increased Charges"
+    "20% of Recovery applied Instantly",
+    "34% increased maximum Charges"
    ],
-   "ilvl": 84,
+   "ilvl": 23,
    "implicits": [],
-   "name": "Fermented Ultimate Mana Flask of the Ample",
+   "name": "Simmering Giant Mana Flask of the Copious",
    "rarity": "MAGIC"
   },
   "Gloves": {
-   "base": "Furtive Wraps",
+   "base": "Rope Cuffs",
    "explicits": [
-    "+23 to Dexterity",
-    "+16 to Intelligence",
-    "3% increased Attack Speed per 20 Dexterity",
-    "Adds 1 to 10 Lightning Damage to Attacks per 20 Intelligence",
-    "Corrupted"
+    "Adds 2 to 5 Physical Damage to Attacks",
+    "Adds 5 to 8 Fire damage to Attacks",
+    "Adds 4 to 7 Cold damage to Attacks",
+    "7% increased Rarity of Items found",
+    "+6 to Dexterity"
    ],
-   "ilvl": 84,
-   "implicits": [
-    "{enchant}{rune}Bonded: +20 to maximum Life",
-    "{enchant}{rune}Bonded: +20 to maximum Mana",
-    "{enchant}{rune}+14% to Cold Resistance",
-    "{enchant}20% reduced Attribute Requirements"
-   ],
-   "name": "Hand of Wisdom and Action",
-   "rarity": "UNIQUE"
+   "ilvl": 8,
+   "implicits": [],
+   "name": "Blood Fist",
+   "rarity": "RARE"
   },
   "Helmet": {
-   "base": "Soaring Mask",
+   "base": "Visored Helm",
    "explicits": [
-    "41% increased Evasion and Energy Shield",
-    "+48 to maximum Life",
-    "+113 to maximum Mana",
-    "25% increased Rarity of Items found",
-    "+38% to Fire Resistance",
-    "+36% to Cold Resistance",
-    "+34% to Lightning Resistance"
+    "+54 to maximum Life",
+    "11% increased Rarity of Items found",
+    "+11% to Lightning Resistance",
+    "+7% to Chaos Resistance"
    ],
-   "ilvl": 82,
-   "implicits": [
-    "{enchant}{rune}Bonded: +20 to maximum Life",
-    "{enchant}{rune}Bonded: +20 to maximum Mana",
-    "{enchant}{rune}+14% to Lightning Resistance"
-   ],
-   "name": "Gloom Horn",
+   "ilvl": 25,
+   "implicits": [],
+   "name": "Agony Ward",
    "rarity": "RARE"
   },
   "Ring 1": {
-   "base": "Breach Ring",
+   "base": "Sapphire Ring",
    "explicits": [
-    "Adds 4 to 11 Physical Damage to Attacks",
-    "Adds 2 to 49 Lightning damage to Attacks",
-    "17% increased Lightning Damage",
-    "9% increased Rarity of Items found",
-    "+28% to Fire Resistance",
-    "+28% to Lightning Resistance"
+    "+33 to maximum Life",
+    "+11 to Strength",
+    "+13 to Intelligence",
+    "Gain 4 Mana per enemy killed"
    ],
-   "ilvl": 80,
+   "ilvl": 28,
    "implicits": [
-    "Maximum Quality is 50%"
+    "+20% to Cold Resistance"
    ],
-   "name": "Sorrow Coil",
+   "name": "Woe Finger",
    "rarity": "RARE"
   },
   "Ring 2": {
-   "base": "Prismatic Ring",
+   "base": "Amethyst Ring",
    "explicits": [
-    "Adds 12 to 21 Cold damage to Attacks",
-    "+80 to Evasion Rating",
-    "18% increased Rarity of Items found",
-    "+8% to all Elemental Resistances",
-    "+23% to Lightning Resistance",
-    "Gain 21 Mana per enemy killed"
+    "Adds 2 to 8 Physical Damage to Attacks",
+    "+9 to Dexterity",
+    "+5 to Intelligence",
+    "8% increased Mana Regeneration Rate",
+    "5% increased Light Radius"
    ],
-   "ilvl": 77,
+   "ilvl": 20,
    "implicits": [
-    "+7% to all Elemental Resistances"
+    "+7% to Chaos Resistance"
    ],
-   "name": "Brimstone Eye",
+   "name": "Dire Grip",
    "rarity": "RARE"
   },
   "Weapon 1": {
-   "base": "Gemini Bow",
+   "base": "Skinning Knife",
    "explicits": [
-    "108% increased Physical Damage",
-    "Adds 21 to 37 Physical Damage",
-    "Adds 13 to 19 Cold Damage",
-    "5% increased Attack Speed",
-    "+4 to Level of all Projectile Skills",
-    "Leeches 6.53% of Physical Damage as Mana"
+    "Adds 8 to 18 Fire Damage",
+    "Adds 4 to 6 Cold Damage",
+    "+35 to Accuracy Rating",
+    "Gain 9 Life per enemy killed"
    ],
-   "ilvl": 80,
+   "ilvl": 18,
    "implicits": [
-    "{enchant}{rune}32% increased Physical Damage",
-    "{enchant}{rune}Bonded: 40% increased effect of Fully Broken Armour",
-    "+1% Surpassing chance to fire an additional Arrow"
+    "Gain 11 Life per enemy killed"
    ],
-   "name": "Tempest Blast",
-   "rarity": "RARE"
-  },
-  "Weapon 1 Swap": {
-   "base": "Gemini Bow",
-   "explicits": [
-    "122% increased Physical Damage",
-    "Adds 28 to 44 Physical Damage",
-    "Adds 5 to 88 Lightning Damage",
-    "+2.7% to Critical Hit Chance",
-    "+10 to Dexterity",
-    "Leeches 8.37% of Physical Damage as Life"
-   ],
-   "ilvl": 80,
-   "implicits": [
-    "{enchant}{rune}32% increased Physical Damage",
-    "{enchant}{rune}Bonded: 40% increased effect of Fully Broken Armour",
-    "+1% Surpassing chance to fire an additional Arrow"
-   ],
-   "name": "Bramble Arch",
+   "name": "Foe Razor",
    "rarity": "RARE"
   },
   "Weapon 2": {
-   "base": "Blunt Quiver",
+   "base": "Moon Dagger",
    "explicits": [
-    "Adds 9 to 14 Physical Damage to Attacks",
-    "59% increased Damage with Bow Skills",
-    "27% increased Projectile Speed",
-    "+1 to Level of all Projectile Skills",
-    "7% increased Attack Speed",
-    "Gain 9 Mana per enemy killed",
-    "Corrupted"
+    "{fractured}Adds 9 to 16 Physical Damage",
+    "22% increased Physical Damage",
+    "+89 to Accuracy Rating",
+    "Leeches 5.7% of Physical Damage as Mana",
+    "{desecrated}+14 to Intelligence"
    ],
-   "ilvl": 81,
+   "ilvl": 22,
    "implicits": [
-    "28% increased Stun Buildup"
+    "Ambushing Strikes are Lunaris Boosted"
    ],
-   "name": "Corpse Nails",
-   "rarity": "RARE"
-  },
-  "Weapon 2 Swap": {
-   "base": "Volant Quiver",
-   "explicits": [
-    "Adds 17 to 33 Cold damage to Attacks",
-    "34% increased Damage with Bow Skills",
-    "21% increased Projectile Speed",
-    "+1 to Level of all Projectile Skills",
-    "15% increased Critical Hit Chance for Attacks",
-    "Gain 16 Life per enemy killed",
-    "Corrupted"
-   ],
-   "ilvl": 79,
-   "implicits": [
-    "23% increased Arrow Speed"
-   ],
-   "name": "Dire Dart",
+   "name": "Kraken Bane",
    "rarity": "RARE"
   }
  },
@@ -366,7 +292,7 @@
          "zh": "全部近戰技能的等級#"
         },
         {
-         "current": 170.0,
+         "current": 51.0,
          "need": "≥10",
          "need_level": 1,
          "stat": "explicit.stat_3299347043",
@@ -430,7 +356,7 @@
          "zh": "#最大生命"
         }
        ],
-       "current": 170.0,
+       "current": 51.0,
        "need": "任一",
        "need_level": 1,
        "stat": null,
@@ -468,7 +394,7 @@
      "ilvl_min": 1,
      "mods": [
       {
-       "current": 171.0,
+       "current": null,
        "need": "≥10",
        "need_level": 1,
        "stat": "explicit.stat_3299347043",
@@ -540,7 +466,7 @@
       {
        "any_of": [
         {
-         "current": null,
+         "current": 7.0,
          "need": "≥6",
          "need_level": 1,
          "stat": "explicit.stat_3372524247",
@@ -598,7 +524,7 @@
          "zh": "#%火焰抗性"
         },
         {
-         "current": 9.0,
+         "current": null,
          "need": "≥6",
          "need_level": 1,
          "stat": "explicit.stat_4220027924",
@@ -714,7 +640,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 9.0,
+       "current": 7.0,
        "need": "任一",
        "need_level": 1,
        "stat": null,
@@ -752,7 +678,7 @@
      "ilvl_min": 1,
      "mods": [
       {
-       "current": null,
+       "current": 32.0,
        "need": "≥10",
        "need_level": 1,
        "stat": "explicit.stat_3299347043",
@@ -842,7 +768,7 @@
       {
        "any_of": [
         {
-         "current": 34.0,
+         "current": 20.0,
          "need": "≥6",
          "need_level": 1,
          "stat": "explicit.stat_3372524247",
@@ -958,7 +884,7 @@
          "zh": "#%冰冷抗性"
         },
         {
-         "current": null,
+         "current": 8.0,
          "need": "≥6",
          "need_level": 1,
          "stat": "explicit.stat_1671376347",
@@ -1016,7 +942,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 34.0,
+       "current": 20.0,
        "need": "任一",
        "need_level": 1,
        "stat": null,
@@ -1049,7 +975,7 @@
      "ilvl_min": 1,
      "mods": [
       {
-       "current": 35.0,
+       "current": 15.0,
        "need": "≥10",
        "need_level": 1,
        "stat": "explicit.stat_2250533757",
@@ -1554,7 +1480,7 @@
      "ilvl_min": 1,
      "mods": [
       {
-       "current": null,
+       "current": 2.0,
        "need": "T9",
        "need_level": 1,
        "stat": "explicit.stat_3032590688",
@@ -1647,7 +1573,7 @@
      "ilvl_min": 1,
      "mods": [
       {
-       "current": 48.0,
+       "current": 54.0,
        "need": "≥10",
        "need_level": 1,
        "stat": "explicit.stat_3299347043",
@@ -1719,7 +1645,7 @@
       {
        "any_of": [
         {
-         "current": 38.0,
+         "current": null,
          "need": "≥6",
          "need_level": 1,
          "stat": "explicit.stat_3372524247",
@@ -1777,7 +1703,7 @@
          "zh": "#%火焰抗性"
         },
         {
-         "current": 36.0,
+         "current": null,
          "need": "≥6",
          "need_level": 1,
          "stat": "explicit.stat_4220027924",
@@ -1835,7 +1761,7 @@
          "zh": "#%冰冷抗性"
         },
         {
-         "current": 34.0,
+         "current": 11.0,
          "need": "≥6",
          "need_level": 1,
          "stat": "explicit.stat_1671376347",
@@ -1893,7 +1819,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 38.0,
+       "current": 11.0,
        "need": "任一",
        "need_level": 1,
        "stat": null,
@@ -1931,7 +1857,7 @@
      "ilvl_min": 1,
      "mods": [
       {
-       "current": 4.0,
+       "current": null,
        "need": "T9",
        "need_level": 1,
        "stat": "explicit.stat_3032590688",
@@ -2024,7 +1950,7 @@
      "ilvl_min": 1,
      "mods": [
       {
-       "current": null,
+       "current": 2.0,
        "need": "T9",
        "need_level": 1,
        "stat": "explicit.stat_3032590688",
@@ -2111,7 +2037,7 @@
      "ilvl_min": 1,
      "mods": [
       {
-       "current": 21.0,
+       "current": null,
        "need": "T9",
        "need_level": 1,
        "stat": "explicit.stat_1940865751",
@@ -2183,7 +2109,7 @@
      "ilvl_min": 1,
      "mods": [
       {
-       "current": 21.0,
+       "current": null,
        "need": "T9",
        "need_level": 1,
        "stat": "explicit.stat_1940865751",
@@ -2272,7 +2198,7 @@
      "ilvl_min": 1,
      "mods": [
       {
-       "current": null,
+       "current": 9.0,
        "need": "T9",
        "need_level": 1,
        "stat": "explicit.stat_1940865751",
@@ -2344,7 +2270,7 @@
      "ilvl_min": 1,
      "mods": [
       {
-       "current": null,
+       "current": 9.0,
        "need": "T9",
        "need_level": 1,
        "stat": "explicit.stat_1940865751",
@@ -2469,7 +2395,7 @@
          "zh": "全部近戰技能的等級#"
         },
         {
-         "current": 170.0,
+         "current": 51.0,
          "need": "≥30",
          "need_level": 16,
          "stat": "explicit.stat_3299347043",
@@ -2533,7 +2459,7 @@
          "zh": "#最大生命"
         }
        ],
-       "current": 170.0,
+       "current": 51.0,
        "need": "任一",
        "need_level": 5,
        "stat": null,
@@ -2571,7 +2497,7 @@
      "ilvl_min": 16,
      "mods": [
       {
-       "current": 171.0,
+       "current": null,
        "need": "≥30",
        "need_level": 16,
        "stat": "explicit.stat_3299347043",
@@ -2643,7 +2569,7 @@
       {
        "any_of": [
         {
-         "current": null,
+         "current": 7.0,
          "need": "≥11",
          "need_level": 12,
          "stat": "explicit.stat_3372524247",
@@ -2701,7 +2627,7 @@
          "zh": "#%火焰抗性"
         },
         {
-         "current": 9.0,
+         "current": null,
          "need": "≥11",
          "need_level": 14,
          "stat": "explicit.stat_4220027924",
@@ -2817,7 +2743,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 9.0,
+       "current": 7.0,
        "need": "任一",
        "need_level": 12,
        "stat": null,
@@ -2855,7 +2781,7 @@
      "ilvl_min": 16,
      "mods": [
       {
-       "current": null,
+       "current": 32.0,
        "need": "≥30",
        "need_level": 16,
        "stat": "explicit.stat_3299347043",
@@ -2945,7 +2871,7 @@
       {
        "any_of": [
         {
-         "current": 34.0,
+         "current": 20.0,
          "need": "≥11",
          "need_level": 12,
          "stat": "explicit.stat_3372524247",
@@ -3061,7 +2987,7 @@
          "zh": "#%冰冷抗性"
         },
         {
-         "current": null,
+         "current": 8.0,
          "need": "≥11",
          "need_level": 13,
          "stat": "explicit.stat_1671376347",
@@ -3119,7 +3045,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 34.0,
+       "current": 20.0,
        "need": "任一",
        "need_level": 12,
        "stat": null,
@@ -3152,7 +3078,7 @@
      "ilvl_min": 1,
      "mods": [
       {
-       "current": 35.0,
+       "current": 15.0,
        "need": "≥10",
        "need_level": 1,
        "stat": "explicit.stat_2250533757",
@@ -3657,7 +3583,7 @@
      "ilvl_min": 16,
      "mods": [
       {
-       "current": null,
+       "current": 2.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_3032590688",
@@ -3750,7 +3676,7 @@
      "ilvl_min": 16,
      "mods": [
       {
-       "current": 48.0,
+       "current": 54.0,
        "need": "≥30",
        "need_level": 16,
        "stat": "explicit.stat_3299347043",
@@ -3822,7 +3748,7 @@
       {
        "any_of": [
         {
-         "current": 38.0,
+         "current": null,
          "need": "≥11",
          "need_level": 12,
          "stat": "explicit.stat_3372524247",
@@ -3880,7 +3806,7 @@
          "zh": "#%火焰抗性"
         },
         {
-         "current": 36.0,
+         "current": null,
          "need": "≥11",
          "need_level": 14,
          "stat": "explicit.stat_4220027924",
@@ -3938,7 +3864,7 @@
          "zh": "#%冰冷抗性"
         },
         {
-         "current": 34.0,
+         "current": 11.0,
          "need": "≥11",
          "need_level": 13,
          "stat": "explicit.stat_1671376347",
@@ -3996,7 +3922,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 38.0,
+       "current": 11.0,
        "need": "任一",
        "need_level": 12,
        "stat": null,
@@ -4013,99 +3939,6 @@
    "priority": 2,
    "shop_base_alone": false,
    "slot": "Helmet"
-  },
-  {
-   "acquire": [
-    {
-     "evidence": "KN-0094 2026-12-13",
-     "note": "捡到带攻击附加物理的就换",
-     "way": "drop"
-    },
-    {
-     "evidence": "KN-0083 2026-12-13",
-     "note": "商店带正则扫",
-     "way": "buy"
-    }
-   ],
-   "bases": [],
-   "classes": [
-    {
-     "class": "Ring",
-     "ilvl_min": 16,
-     "mods": [
-      {
-       "current": 4.0,
-       "need": "T7",
-       "need_level": 16,
-       "stat": "explicit.stat_3032590688",
-       "tiers": [
-        {
-         "level": 75,
-         "max": 19,
-         "min": 12,
-         "tier": 1
-        },
-        {
-         "level": 65,
-         "max": 15,
-         "min": 10,
-         "tier": 2
-        },
-        {
-         "level": 60,
-         "max": 11,
-         "min": 7,
-         "tier": 3
-        },
-        {
-         "level": 54,
-         "max": 10,
-         "min": 6,
-         "tier": 4
-        },
-        {
-         "level": 46,
-         "max": 7,
-         "min": 5,
-         "tier": 5
-        },
-        {
-         "level": 33,
-         "max": 6,
-         "min": 4,
-         "tier": 6
-        },
-        {
-         "level": 16,
-         "max": 4,
-         "min": 2,
-         "tier": 7
-        },
-        {
-         "level": 8,
-         "max": 3,
-         "min": 2,
-         "tier": 8
-        },
-        {
-         "level": 1,
-         "max": 2,
-         "min": 1,
-         "tier": 9
-        }
-       ],
-       "trade_text": "Adds # to # Physical Damage to Attacks",
-       "zh": null
-      }
-     ],
-     "zh": "戒指"
-    }
-   ],
-   "evidence": "KN-0094(推算)、KN-0113、KN-0102、KN-0082、KN-0032 2026-12-13",
-   "note": "两条路通用。攻击附加物理伤害(T7,第一个数 ≥2),戒指第一词条(KN-0094、KN-0113;毒路线别把附加闪电当同等,KN-0102)。武器和戒指差是第二章掉队的原因(KN-0082)。",
-   "priority": 2,
-   "shop_base_alone": false,
-   "slot": "Ring 1"
   },
   {
    "acquire": [
@@ -4198,6 +4031,99 @@
    "note": "两条路通用。攻击附加物理伤害(T7,第一个数 ≥2),戒指第一词条(KN-0094、KN-0113;毒路线别把附加闪电当同等,KN-0102)。武器和戒指差是第二章掉队的原因(KN-0082)。",
    "priority": 2,
    "shop_base_alone": false,
+   "slot": "Ring 1"
+  },
+  {
+   "acquire": [
+    {
+     "evidence": "KN-0094 2026-12-13",
+     "note": "捡到带攻击附加物理的就换",
+     "way": "drop"
+    },
+    {
+     "evidence": "KN-0083 2026-12-13",
+     "note": "商店带正则扫",
+     "way": "buy"
+    }
+   ],
+   "bases": [],
+   "classes": [
+    {
+     "class": "Ring",
+     "ilvl_min": 16,
+     "mods": [
+      {
+       "current": 2.0,
+       "need": "T7",
+       "need_level": 16,
+       "stat": "explicit.stat_3032590688",
+       "tiers": [
+        {
+         "level": 75,
+         "max": 19,
+         "min": 12,
+         "tier": 1
+        },
+        {
+         "level": 65,
+         "max": 15,
+         "min": 10,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 11,
+         "min": 7,
+         "tier": 3
+        },
+        {
+         "level": 54,
+         "max": 10,
+         "min": 6,
+         "tier": 4
+        },
+        {
+         "level": 46,
+         "max": 7,
+         "min": 5,
+         "tier": 5
+        },
+        {
+         "level": 33,
+         "max": 6,
+         "min": 4,
+         "tier": 6
+        },
+        {
+         "level": 16,
+         "max": 4,
+         "min": 2,
+         "tier": 7
+        },
+        {
+         "level": 8,
+         "max": 3,
+         "min": 2,
+         "tier": 8
+        },
+        {
+         "level": 1,
+         "max": 2,
+         "min": 1,
+         "tier": 9
+        }
+       ],
+       "trade_text": "Adds # to # Physical Damage to Attacks",
+       "zh": null
+      }
+     ],
+     "zh": "戒指"
+    }
+   ],
+   "evidence": "KN-0094(推算)、KN-0113、KN-0102、KN-0082、KN-0032 2026-12-13",
+   "note": "两条路通用。攻击附加物理伤害(T7,第一个数 ≥2),戒指第一词条(KN-0094、KN-0113;毒路线别把附加闪电当同等,KN-0102)。武器和戒指差是第二章掉队的原因(KN-0082)。",
+   "priority": 2,
+   "shop_base_alone": false,
    "slot": "Ring 2"
   },
   {
@@ -4219,7 +4145,7 @@
      "ilvl_min": 16,
      "mods": [
       {
-       "current": 21.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -4313,7 +4239,7 @@
      "ilvl_min": 16,
      "mods": [
       {
-       "current": null,
+       "current": 9.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -4438,7 +4364,7 @@
          "zh": "全部近戰技能的等級#"
         },
         {
-         "current": 170.0,
+         "current": 51.0,
          "need": "≥40",
          "need_level": 24,
          "stat": "explicit.stat_3299347043",
@@ -4502,7 +4428,7 @@
          "zh": "#最大生命"
         }
        ],
-       "current": 170.0,
+       "current": 51.0,
        "need": "任一",
        "need_level": 5,
        "stat": null,
@@ -4540,7 +4466,7 @@
      "ilvl_min": 24,
      "mods": [
       {
-       "current": 171.0,
+       "current": null,
        "need": "≥40",
        "need_level": 24,
        "stat": "explicit.stat_3299347043",
@@ -4612,7 +4538,7 @@
       {
        "any_of": [
         {
-         "current": null,
+         "current": 7.0,
          "need": "≥16",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -4670,7 +4596,7 @@
          "zh": "#%火焰抗性"
         },
         {
-         "current": 9.0,
+         "current": null,
          "need": "≥16",
          "need_level": 26,
          "stat": "explicit.stat_4220027924",
@@ -4786,7 +4712,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 9.0,
+       "current": 7.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,
@@ -4824,7 +4750,7 @@
      "ilvl_min": 24,
      "mods": [
       {
-       "current": null,
+       "current": 32.0,
        "need": "≥40",
        "need_level": 24,
        "stat": "explicit.stat_3299347043",
@@ -4914,7 +4840,7 @@
       {
        "any_of": [
         {
-         "current": 34.0,
+         "current": 20.0,
          "need": "≥16",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -5030,7 +4956,7 @@
          "zh": "#%冰冷抗性"
         },
         {
-         "current": null,
+         "current": 8.0,
          "need": "≥16",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -5088,7 +5014,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 34.0,
+       "current": 20.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,
@@ -5121,7 +5047,7 @@
      "ilvl_min": 1,
      "mods": [
       {
-       "current": 35.0,
+       "current": 15.0,
        "need": "≥10",
        "need_level": 1,
        "stat": "explicit.stat_2250533757",
@@ -5626,7 +5552,7 @@
      "ilvl_min": 16,
      "mods": [
       {
-       "current": null,
+       "current": 2.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_3032590688",
@@ -5719,7 +5645,7 @@
      "ilvl_min": 24,
      "mods": [
       {
-       "current": 48.0,
+       "current": 54.0,
        "need": "≥40",
        "need_level": 24,
        "stat": "explicit.stat_3299347043",
@@ -5791,7 +5717,7 @@
       {
        "any_of": [
         {
-         "current": 38.0,
+         "current": null,
          "need": "≥16",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -5849,7 +5775,7 @@
          "zh": "#%火焰抗性"
         },
         {
-         "current": 36.0,
+         "current": null,
          "need": "≥16",
          "need_level": 26,
          "stat": "explicit.stat_4220027924",
@@ -5907,7 +5833,7 @@
          "zh": "#%冰冷抗性"
         },
         {
-         "current": 34.0,
+         "current": 11.0,
          "need": "≥16",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -5965,7 +5891,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 38.0,
+       "current": 11.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,
@@ -6003,7 +5929,7 @@
      "ilvl_min": 16,
      "mods": [
       {
-       "current": 4.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_3032590688",
@@ -6096,7 +6022,7 @@
      "ilvl_min": 16,
      "mods": [
       {
-       "current": null,
+       "current": 2.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_3032590688",
@@ -6183,7 +6109,7 @@
      "ilvl_min": 16,
      "mods": [
       {
-       "current": 108.0,
+       "current": null,
        "need": "≥50",
        "need_level": 8,
        "stat": "explicit.stat_1509134228",
@@ -6241,7 +6167,7 @@
        "zh": "增加#%物理傷害"
       },
       {
-       "current": 21.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -6313,7 +6239,7 @@
      "ilvl_min": 16,
      "mods": [
       {
-       "current": 108.0,
+       "current": null,
        "need": "≥50",
        "need_level": 8,
        "stat": "explicit.stat_1509134228",
@@ -6371,7 +6297,7 @@
        "zh": "增加#%物理傷害"
       },
       {
-       "current": 21.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -6460,7 +6386,7 @@
      "ilvl_min": 16,
      "mods": [
       {
-       "current": null,
+       "current": 22.0,
        "need": "≥50",
        "need_level": 8,
        "stat": "explicit.stat_1509134228",
@@ -6518,7 +6444,7 @@
        "zh": "增加#%物理傷害"
       },
       {
-       "current": null,
+       "current": 9.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -6590,7 +6516,7 @@
      "ilvl_min": 16,
      "mods": [
       {
-       "current": null,
+       "current": 22.0,
        "need": "≥50",
        "need_level": 8,
        "stat": "explicit.stat_1509134228",
@@ -6648,7 +6574,7 @@
        "zh": "增加#%物理傷害"
       },
       {
-       "current": null,
+       "current": 9.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -6773,7 +6699,7 @@
          "zh": "全部近戰技能的等級#"
         },
         {
-         "current": 170.0,
+         "current": 51.0,
          "need": "≥60",
          "need_level": 33,
          "stat": "explicit.stat_3299347043",
@@ -6837,7 +6763,7 @@
          "zh": "#最大生命"
         }
        ],
-       "current": 170.0,
+       "current": 51.0,
        "need": "任一",
        "need_level": 5,
        "stat": null,
@@ -6875,7 +6801,7 @@
      "ilvl_min": 33,
      "mods": [
       {
-       "current": 171.0,
+       "current": null,
        "need": "≥60",
        "need_level": 33,
        "stat": "explicit.stat_3299347043",
@@ -6947,7 +6873,7 @@
       {
        "any_of": [
         {
-         "current": null,
+         "current": 7.0,
          "need": "≥20",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -7005,7 +6931,7 @@
          "zh": "#%火焰抗性"
         },
         {
-         "current": 9.0,
+         "current": null,
          "need": "≥20",
          "need_level": 26,
          "stat": "explicit.stat_4220027924",
@@ -7121,7 +7047,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 9.0,
+       "current": 7.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,
@@ -7159,7 +7085,7 @@
      "ilvl_min": 33,
      "mods": [
       {
-       "current": null,
+       "current": 32.0,
        "need": "≥60",
        "need_level": 33,
        "stat": "explicit.stat_3299347043",
@@ -7249,7 +7175,7 @@
       {
        "any_of": [
         {
-         "current": 34.0,
+         "current": 20.0,
          "need": "≥20",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -7365,7 +7291,7 @@
          "zh": "#%冰冷抗性"
         },
         {
-         "current": null,
+         "current": 8.0,
          "need": "≥20",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -7423,7 +7349,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 34.0,
+       "current": 20.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,
@@ -7456,7 +7382,7 @@
      "ilvl_min": 33,
      "mods": [
       {
-       "current": 35.0,
+       "current": 15.0,
        "need": "≥20",
        "need_level": 33,
        "stat": "explicit.stat_2250533757",
@@ -7961,7 +7887,7 @@
      "ilvl_min": 16,
      "mods": [
       {
-       "current": null,
+       "current": 2.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_3032590688",
@@ -8163,7 +8089,7 @@
      "ilvl_min": 33,
      "mods": [
       {
-       "current": 48.0,
+       "current": 54.0,
        "need": "≥60",
        "need_level": 33,
        "stat": "explicit.stat_3299347043",
@@ -8235,7 +8161,7 @@
       {
        "any_of": [
         {
-         "current": 38.0,
+         "current": null,
          "need": "≥20",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -8293,7 +8219,7 @@
          "zh": "#%火焰抗性"
         },
         {
-         "current": 36.0,
+         "current": null,
          "need": "≥20",
          "need_level": 26,
          "stat": "explicit.stat_4220027924",
@@ -8351,7 +8277,7 @@
          "zh": "#%冰冷抗性"
         },
         {
-         "current": 34.0,
+         "current": 11.0,
          "need": "≥20",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -8409,7 +8335,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 38.0,
+       "current": 11.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,
@@ -8447,7 +8373,7 @@
      "ilvl_min": 24,
      "mods": [
       {
-       "current": 4.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_3032590688",
@@ -8511,7 +8437,7 @@
        "zh": null
       },
       {
-       "current": null,
+       "current": 33.0,
        "need": "≥50",
        "need_level": 24,
        "stat": "explicit.stat_3299347043",
@@ -8571,7 +8497,7 @@
       {
        "any_of": [
         {
-         "current": 28.0,
+         "current": null,
          "need": "≥20",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -8687,7 +8613,7 @@
          "zh": "#%冰冷抗性"
         },
         {
-         "current": 28.0,
+         "current": null,
          "need": "≥20",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -8745,7 +8671,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 28.0,
+       "current": null,
        "need": "任一",
        "need_level": 24,
        "stat": null,
@@ -8783,7 +8709,7 @@
      "ilvl_min": 24,
      "mods": [
       {
-       "current": null,
+       "current": 2.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_3032590688",
@@ -9023,7 +8949,7 @@
          "zh": "#%冰冷抗性"
         },
         {
-         "current": 23.0,
+         "current": null,
          "need": "≥20",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -9081,7 +9007,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 23.0,
+       "current": null,
        "need": "任一",
        "need_level": 24,
        "stat": null,
@@ -9113,7 +9039,7 @@
      "ilvl_min": 16,
      "mods": [
       {
-       "current": 108.0,
+       "current": null,
        "need": "≥75",
        "need_level": 16,
        "stat": "explicit.stat_1509134228",
@@ -9171,7 +9097,7 @@
        "zh": "增加#%物理傷害"
       },
       {
-       "current": 21.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -9260,7 +9186,7 @@
      "ilvl_min": 16,
      "mods": [
       {
-       "current": null,
+       "current": 22.0,
        "need": "≥75",
        "need_level": 16,
        "stat": "explicit.stat_1509134228",
@@ -9318,7 +9244,7 @@
        "zh": "增加#%物理傷害"
       },
       {
-       "current": null,
+       "current": 9.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",

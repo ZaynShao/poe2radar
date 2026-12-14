@@ -1066,6 +1066,9 @@
      "type": "Adorned Coat"
     },
     {
+     "type": "Runeforged Adorned Coat"
+    },
+    {
      "type": "Runemastered Adorned Coat"
     },
     {
@@ -1211,6 +1214,9 @@
     },
     {
      "type": "Assassin Garb"
+    },
+    {
+     "type": "Runeforged Assassin Garb"
     },
     {
      "type": "Runemastered Assassin Garb"
@@ -1700,6 +1706,9 @@
     },
     {
      "type": "Overclad Armour"
+    },
+    {
+     "type": "Runeforged Overclad Armour"
     },
     {
      "type": "Ring Mail"
@@ -9929,6 +9938,9 @@
      "type": "Legacy of Erian's Cobble"
     },
     {
+     "type": "Legacy of Ervig's Cane"
+    },
+    {
      "type": "Legacy of Eyes of the Runefather"
     },
     {
@@ -9999,6 +10011,9 @@
     },
     {
      "type": "Legacy of Serle's Grit"
+    },
+    {
+     "type": "Legacy of Seske's Spoon"
     },
     {
      "type": "Legacy of Shiversting"
@@ -12469,6 +12484,9 @@
      "type": "Lightning Mastery"
     },
     {
+     "type": "Viridi's Lead"
+    },
+    {
      "type": "Lockdown"
     },
     {
@@ -12706,6 +12724,9 @@
      "type": "Ruthless"
     },
     {
+     "type": "Sand and Death"
+    },
+    {
      "type": "Sandstorm"
     },
     {
@@ -12736,6 +12757,9 @@
      "type": "Second Wind II"
     },
     {
+     "type": "Sevira's Devotion"
+    },
+    {
      "type": "Sharpened Blades"
     },
     {
@@ -12752,6 +12776,9 @@
     },
     {
      "type": "Tectonic Slams"
+    },
+    {
+     "type": "Solerai's Spite"
     },
     {
      "type": "Soul Drain"
@@ -13421,6 +13448,9 @@
     },
     {
      "type": "Medved's Felling"
+    },
+    {
+     "type": "Meginord's Pride"
     },
     {
      "type": "Minion Instability"
@@ -14322,6 +14352,9 @@
     },
     {
      "type": "Plate Piercer"
+    },
+    {
+     "type": "Winged Dagger"
     },
     {
      "type": "Splintered Flail"
@@ -15518,6 +15551,9 @@
      "type": "Arming Longsword"
     },
     {
+     "type": "Covetous Blade"
+    },
+    {
      "type": "Cursed Blade"
     },
     {
@@ -15608,6 +15644,14 @@
      "name": "Atziri's Rule",
      "text": "Atziri's Rule Reflecting Staff",
      "type": "Reflecting Staff"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
+     "name": "Belmund's Bane",
+     "text": "Belmund's Bane Winged Dagger",
+     "type": "Winged Dagger"
     },
     {
      "flags": {
@@ -16031,16 +16075,16 @@
       "unique": true
      },
      "name": "Hrimnor's Hymn",
-     "text": "Hrimnor's Hymn Runeforged Oak Greathammer",
-     "type": "Runeforged Oak Greathammer"
+     "text": "Hrimnor's Hymn Runemastered Oak Greathammer",
+     "type": "Runemastered Oak Greathammer"
     },
     {
      "flags": {
       "unique": true
      },
      "name": "Hrimnor's Hymn",
-     "text": "Hrimnor's Hymn Runemastered Oak Greathammer",
-     "type": "Runemastered Oak Greathammer"
+     "text": "Hrimnor's Hymn Runeforged Oak Greathammer",
+     "type": "Runeforged Oak Greathammer"
     },
     {
      "flags": {
@@ -16595,6 +16639,14 @@
      "name": "Runeseeker's Call",
      "text": "Runeseeker's Call Runic Fork",
      "type": "Runic Fork"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
+     "name": "Sable Edge",
+     "text": "Sable Edge Covetous Blade",
+     "type": "Covetous Blade"
     },
     {
      "flags": {

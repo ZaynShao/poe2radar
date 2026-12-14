@@ -1963,3 +1963,25 @@ entries:
   - Nightmare
   applies_to:
   - qa
+- id: KN-0134
+  claim: 双匕暗影 27 级快照，只把两把现有匕首在主副手间对调：1.0.0 PoB 对照的潜影突袭、夜刃 FullDPS 均变化 0%。这组同刀对调没有显示数值收益。
+  why: 同装同树，分别固定 7 级未连辅助宝石，比较 FullDPS。和 KN-0065 的双手同用取平均攻速及潜影突袭的第一、第三击和幽影冲刺双手分别命中相容。不能据此判断潜影突袭第二击实际用手、交替攻击首击或走位打断后的输出，也不意味着两把武器个别词缀的时序等同。
+  confidence: 模拟
+  evidence:
+  - type: sim
+    ref: 2026-12-14-shadow-dual-hand-order
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Shadow_Assault
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Blade_of_Night
+    date: '2026-12-14'
+  game_version: 1.0.0
+  checked: '2026-12-14'
+  status: 有效
+  refs:
+  - Shadow Assault
+  - Blade of Night
+  applies_to:
+  - qa

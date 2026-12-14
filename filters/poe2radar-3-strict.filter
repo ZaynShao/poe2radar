@@ -1,6 +1,6 @@
 #==============================================================================
 # poe2radar 规则层(自动生成,勿手改;改 strategy/ 下的 YAML)
-# strategy-version: 2495a9c7f3c1  rules: 28
+# strategy-version: 916f4c4827a3  rules: 29
 # prices: Conquerors of Wraeclast @ 2026-12-14T08:05:43Z(poe.ninja)
 # 样式 = 类别主色 × 价位档(S/A/B/C,T1/T2/T3 同 S/A/B);图例 reports/filter-legend.html;其余样式来自下方 NeverSink
 #==============================================================================
@@ -162,7 +162,7 @@ Show # poe2radar:price-currency-a tier=A cat=currency conf=price
 	PlayAlertSound 1 200
 
 Show # poe2radar:price-fragment-a tier=A cat=fragment conf=price
-	BaseType == "An Audience with the King" "Ancient Crisis Fragment" "Breachlord Sac" "Faded Crisis Fragment" "Head of the King" "Kulemak's Invitation" "Origin Core" "Origin Spark" "Sevira's Third Signet" "The Trialmaster's Reliquary Key" "Weathered Crisis Fragment"
+	BaseType == "An Audience with the King" "Ancient Crisis Fragment" "Breachlord Sac" "Faded Crisis Fragment" "Head of the King" "Kulemak's Invitation" "Origin Core" "Origin Spark" "Sevira's First Signet" "Sevira's Second Signet" "Sevira's Third Signet" "The Trialmaster's Reliquary Key" "Weathered Crisis Fragment"
 	SetFontSize 42
 	SetTextColor 196 160 240 255
 	SetBackgroundColor 24 20 17 245
@@ -182,7 +182,7 @@ Show # poe2radar:price-socketable-a tier=A cat=socketable conf=price
 	PlayAlertSound 1 200
 
 Show # poe2radar:price-gem-a tier=A cat=gem conf=price
-	BaseType == "Ahn's Citadel" "Arbiter's Ignition" "Darktongue's Reproach" "Doedre's Undoing" "Dominus' Grasp" "Garukhan's Resolve" "Kaom's Madness" "Medved's Felling" "Olroth's Conviction" "Tangmazu's Thurible" "Tecrod's Revenge" "Uhtred's Augury" "Uncut Skill Gem (Level 20)"
+	BaseType == "Ahn's Citadel" "Arbiter's Ignition" "Darktongue's Reproach" "Doedre's Undoing" "Dominus' Grasp" "Garukhan's Resolve" "Kaom's Madness" "Lundara's Gale" "Medved's Felling" "Olroth's Conviction" "Tangmazu's Thurible" "Tecrod's Revenge" "Uhtred's Augury" "Uncut Skill Gem (Level 20)"
 	SetFontSize 42
 	SetTextColor 96 206 190 255
 	SetBackgroundColor 24 20 17 245
@@ -276,6 +276,15 @@ Show # poe2radar:price-unique-c tier=C cat=unique conf=price
 	BaseType == "Altar Robe" "Amethyst Charm" "Ancestral Mail" "Ancient Leggings" "Ancient Mail" "Ancient Visor" "Antler Focus" "Arcane Raiment" "Arced Blade" "Ascetic Garb" "Assassin Garb" "Barbed Spear" "Barrier Quarterstaff" "Bastard Sword" "Bloodletting Dagger" "Bold Sabatons" "Bolstered Mitts" "Braced Sabatons" "Breach Tablet" "Brimmed Helm" "Burnished Gauntlets" "Changeling Talisman" "Chieftain Cuirass" "Chiming Staff" "Cinched Boots" "Composite Bow" "Corsair Cap" "Corvus Mantle" "Covert Hood" "Crone Knife" "Crumbling Maul" "Death Mask" "Destroyer Mitts" "Doubled Gauntlets" "Druidic Staff" "Dualstring Bow" "Emblem Crest Shield" "Engraved Focus" "Execratus Hammer" "Exquisite Vest" "Face Mask" "Familial Talisman" "Feathered Sandals" "Feathered Tiara" "Firm Bracers" "Frayed Shoes" "Frigid Wand" "Fur Plate" "Gelid Staff" "Gilded Vestments" "Gladiator Armour" "Gold Amulet" "Gold Circlet" "Goldcast Cuffs" "Goliath Greathelm" "Grand Cuisses" "Grand Visage" "Greatbow" "Grounding Charm" "Hardwood Spear" "Havoc Raiment" "Heavy Crown" "Helix Spear" "Heraldric Tower Shield" "Hunter Hood" "Hunting Shoes" "Iron Buckler" "Iron Crown" "Iron Cuirass" "Iron Greaves" "Jade Tiara" "Kalguuran Forgehammer" "Lace Hood" "Layered Gauntlets" "Leaden Greathammer" "Leatherbound Hood" "Lizardscale Boots" "Magus Tiara" "Mail Vestments" "Marabout Garb" "Marching Mace" "Martyr Crown" "Monument Greaves" "Oak Greathammer" "Omen Crest Shield" "Ornate Buckler" "Overseer Tablet" "Pathfinder Coat" "Pauascale Gloves" "Permafrost Staff" "Pilgrim Vestments" "Plated Vestments" "Pointed Maul" "Pyrophyte Staff" "Quilted Vest" "Rattling Sceptre" "Ravenous Staff" "Recurve Bow" "Reflecting Staff" "Revered Vestments" "Ringmail Gauntlets" "Ritual Tablet" "Roaring Staff" "Rope Cuffs" "Rotwood Oar" "Runemastered Venerable Defender" "Runemastered Warding Quarterstaff" "Sacral Quiver" "Sacrificial Regalia" "Scale Mail" "Scholar's Raiment" "Seaglass Spear" "Searing Wand" "Serpentscale Coat" "Shaded Mask" "Shortbow" "Shrouded Vest" "Sickle Sword" "Sombre Gloves" "Spired Greathelm" "Spiritbone Crown" "Stitched Gloves" "Stocky Mitts" "Stone Greaves" "Strider Vest" "Studded Greatclub" "Suede Bracers" "Tattered Robe" "Tempered Mitts" "Tense Crossbow" "Threaded Shoes" "Tideseer Mantle" "Torment Club" "Torn Gloves" "Toxic Quiver" "Transcendent Mana Flask" "Trarthan Cannon" "Trimmed Greaves" "Utility Wraps" "Vaal Cuirass" "Vaal Tower Shield" "Veiled Mask" "Velvet Cap" "Venerable Defender" "Vermeil Circlet" "Vicious Talisman" "Visceral Quiver" "Volant Quiver" "Voodoo Focus" "Votive Raiment" "Warden Bow" "Warding Quarterstaff" "Warrior Greathelm" "Waxed Jacket" "Wide Belt" "Winged Spear" "Wrapped Sandals" "Zealot Bow"
 	SetFontSize 34
 	SetTextColor 180 102 41 230
+	SetBackgroundColor 24 20 17 200
+	SetBorderColor 24 20 17 200
+
+Show # poe2radar:price-base-c-i82 tier=C cat=rare conf=price
+	Rarity Normal
+	BaseType == "Dueling Wand"
+	ItemLevel >= 82
+	SetFontSize 34
+	SetTextColor 192 182 88 230
 	SetBackgroundColor 24 20 17 200
 	SetBorderColor 24 20 17 200
 

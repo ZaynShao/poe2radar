@@ -386,20 +386,20 @@
 "Adds ([2-9]|\d{2,}) to \d+ Physical"
 ```
 
-**Weapon 1 / Weapon 2:紋刻小刀(Engraved Knife)、黑曜石匕首(Obsidian Dagger)**
+**Weapon 1 / Weapon 2:紋刻小刀(Engraved Knife)、黑曜石匕首(Obsidian Dagger)、幻影曲刃(Phantom Kris)**
 
-底子需求等级 27–33(说明书 1.0.0.2.8 数据)。要同时满足:底子是上面之一;#% increased Physical Damage(≥50,门槛 ≥50);Adds # to # Physical Damage(第一个数 ≥6,门槛 T7)。
+底子需求等级 27–49(说明书 1.0.0.2.8 数据)。要同时满足:底子是上面之一;#% increased Physical Damage(≥50,门槛 ≥50);Adds # to # Physical Damage(第一个数 ≥6,门槛 T7)。
 
-繁中(77 字):
-
-```
-"紋刻小刀|黑曜石匕首" "增加.?([5-9]\d|\d{3,})%.?物理傷害" "附加.?([6-9]|\d{2,}).?至.?\d+.?物理傷害"
-```
-
-英文(109 字):
+繁中(82 字):
 
 ```
-"Engraved Knife|Obsidian Dagger" "([5-9]\d|\d{3,})% increased Physical" "Adds ([6-9]|\d{2,}) to \d+ Physical"
+"紋刻小刀|黑曜石匕首|幻影曲刃" "增加.?([5-9]\d|\d{3,})%.?物理傷害" "附加.?([6-9]|\d{2,}).?至.?\d+.?物理傷害"
+```
+
+英文(122 字):
+
+```
+"Engraved Knife|Obsidian Dagger|Phantom Kris" "([5-9]\d|\d{3,})% increased Physical" "Adds ([6-9]|\d{2,}) to \d+ Physical"
 ```
 
 ## 换装点 4:进图前(约 54–65 级)
@@ -534,49 +534,48 @@
 "Adds ([2-9]|\d{2,}) to \d+ Physical" "([5-9]\d|\d{3,}) to maximum Life" "([2-9]\d|\d{3,})% to Fire Resistance|([2-9]\d|\d{3,})% to Cold Resistance|([2-9]\d|\d{3,})% to Lightning Resistance"
 ```
 
-**Weapon 1 / Weapon 2:格擋匕首(Parrying Dagger)**
+**Weapon 1 / Weapon 2:格擋匕首(Parrying Dagger)、充能短劍(Charged Dirk)**
 
-底子需求等级 54(说明书 1.0.0.2.8 数据)。要同时满足:底子是上面之一;#% increased Physical Damage(≥75,门槛 ≥75);Adds # to # Physical Damage(第一个数 ≥6,门槛 T7)。
+底子需求等级 54–58(说明书 1.0.0.2.8 数据)。要同时满足:底子是上面之一;#% increased Physical Damage(≥75,门槛 ≥75);Adds # to # Physical Damage(第一个数 ≥6,门槛 T7)。
 
-繁中(78 字):
-
-```
-"格擋匕首" "增加.?([8-9]\d|7[5-9]|\d{3,})%.?物理傷害" "附加.?([6-9]|\d{2,}).?至.?\d+.?物理傷害"
-```
-
-英文(101 字):
+繁中(83 字):
 
 ```
-"Parrying Dagger" "([8-9]\d|7[5-9]|\d{3,})% increased Physical" "Adds ([6-9]|\d{2,}) to \d+ Physical"
+"格擋匕首|充能短劍" "增加.?([8-9]\d|7[5-9]|\d{3,})%.?物理傷害" "附加.?([6-9]|\d{2,}).?至.?\d+.?物理傷害"
+```
+
+英文(114 字):
+
+```
+"Parrying Dagger|Charged Dirk" "([8-9]\d|7[5-9]|\d{3,})% increased Physical" "Adds ([6-9]|\d{2,}) to \d+ Physical"
 ```
 
 ## 匕首合并版(不知道在哪个换装点时用)
 
 任何一个换装点的匕首底子,并且带下面任一条词条:Adds # to # Physical Damage(有就行,门槛 T9);#% increased Physical Damage(≥50,门槛 ≥50)。比严格版宽,会多亮一些。
 
-繁中(83 字):
+繁中(93 字):
 
 ```
-"巫婆小刀|簡易匕首|剝皮刀|紋刻小刀|黑曜石匕首|格擋匕首" "附加.?\d+.?至.?\d+.?物理傷害|增加.?([5-9]\d|\d{3,})%.?物理傷害"
+"巫婆小刀|簡易匕首|剝皮刀|紋刻小刀|黑曜石匕首|幻影曲刃|格擋匕首|充能短劍" "附加.?\d+.?至.?\d+.?物理傷害|增加.?([5-9]\d|\d{3,})%.?物理傷害"
 ```
 
-英文(153 字):
+英文(179 字):
 
 ```
-"Crone Knife|Simple Dagger|Skinning Knife|Engraved Knife|Obsidian Dagger|Parrying Dagger" "Adds \d+ to \d+ Physical|([5-9]\d|\d{3,})% increased Physical"
+"Crone Knife|Simple Dagger|Skinning Knife|Engraved Knife|Obsidian Dagger|Phantom Kris|Parrying Dagger|Charged Dirk" "Adds \d+ to \d+ Physical|([5-9]\d|\d{3,})% increased Physical"
 ```
 
 ## 门槛表没写的、拿不准的
 
-- Phantom Kris(49 级)、Charged Dirk(58 级):说明书数据还是 0.5.5,没有这两个 1.0 底子,校验不过。它们和第 3–4 章、进图前的匕首同门槛(KN-0094),价格看 dagger-* 模板。
-- 匕首后缀“+1 to Shade Limit”(55 级,KN-0109):说明书的匕首词缀池里没有这条;而且只对暗影突袭路线有用,等选路后再加。
+- 匕首后缀“+1 to Shade Limit”(55 级,KN-0109):1.0 说明书已收录。只在确认幽影路线后纳入路线专用门槛,不放进两条路线通用的清单。
 - 护符(Charm 1–3):知识库没有护符的门槛(KN-0098 只读了生命药剂),没写。
 - 项链的精魂:小波排在近战技能等级之后(KN-0113),但说明书里精魂词缀挂两个交易编号,门槛表暂不支持,没写进项链。
 - 生命药剂的“即时回复比例”(Fubgun 首选,KN-0039)同样挂两个交易编号,写不进;生命药剂先用作者角色上的回复速度和击杀回充(KN-0098)。
 - 魔力药剂的底子等级取自说明书 0.5.5(和生命药剂同一档),知识库只核过生命药剂的等级(KN-0098)。
 - 防具走护甲系还是闪避系两派相反(KN-0069),所以头、胸、手、鞋都不挑底子;你定了再改成具体底子。
 - 鞋子在第 3–4 章、防具和项链的生命抗性数、进图前手套的生命数,知识库没给数,是我按“换装点开始等级能出的最高档”定的(推算)。
-- 说明书底子和分档是 0.5.5.10 的数据,1.0 可能不同;繁中写法来自 EE2 v0.16.5(开服前)。
+- 说明书底子和分档已采用 RePoE 1.0.0.2.8;少数原门槛仍为推算。EE2 v0.16.5 的繁中名不全,缺名的底子用英文核对,不猜译名。
 
 ## 在游戏里核对(核完告诉我结果,我改知识库和生成器)
 

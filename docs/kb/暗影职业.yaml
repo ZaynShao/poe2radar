@@ -2057,3 +2057,49 @@ entries:
   - Embrace the Night
   applies_to:
   - qa
+- id: KN-0137
+  claim: 梅吉諾德的力量泉源（40 级生皮腰带）在 1.0 当前词条为近期用过生命药剂时，需荣耀的技能每秒生成 10 荣耀；200 力量只限制盛怒。稀有腰带的药剂回复、充能或护符能力本身不等于回荣耀。
+  why: 词条写「近期」，通常为 4 秒，单次理论约 40 基础荣耀；正式补丁文字写药剂期间，实际以游戏中的计时测试为准，不保证结算数与脚步，也不假设可在日蚀已启动时给日蚀充能。腰带增加 50% 每次充能消耗与 100% 充能获取，需要考虑无小怪王的续航。先不买，日蚀确定卡在空窗回荣耀再比。
+  confidence: 推算
+  evidence:
+  - type: url
+    ref: https://poe2db.tw/tw/Meginords_Girdle
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/tw/Recently
+    date: '2026-12-14'
+  - type: url
+    ref: https://pathofexile2.com/community/post/683
+    date: '2026-12-14'
+  game_version: 1.0.0
+  checked: '2026-12-14'
+  status: 有效
+  refs:
+  - Meginord's Girdle
+  - Eclipse
+  applies_to:
+  - qa
+- id: KN-0138
+  claim: 双匕直伤腰带有两条独立观察线，稀有腰带优先生命、缺失抗性与实际多出的护符槽；瑞斯拉薩之纏是物理攻击上下限候选，30% 更少最小、30–40% 更多最大物理攻击伤害，不等于总 DPS 提升 30–40%。
+  why: 1.0 新增腰带的每秒药剂充能前缀；精良腰带另有每秒 0.25–0.33 药剂充能的基底词，可观察无小怪长战续航，但不等于给日蚀回荣耀。剧情中宽大腰带给充能获取，生皮腰带给生命药剂回复，不能仅凭底子盖过现装生命抗性。不把图标当词缀或价值判断。瑞斯拉萨需对同装物理与元素实际占比及损失的抗性再做比对，不凭上下限报价或推荐买。
+  confidence: 推算
+  evidence:
+  - type: url
+    ref: https://poe2db.tw/tw/Belts
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/tw/Ryslathas_Coil
+    date: '2026-12-14'
+  - type: url
+    ref: https://pathofexile2.com/community/post/683
+    date: '2026-12-14'
+  game_version: 1.0.0
+  checked: '2026-12-14'
+  status: 有效
+  refs:
+  - Ryslatha's Coil
+  - Fine Belt
+  - Wide Belt
+  - Rawhide Belt
+  applies_to:
+  - qa

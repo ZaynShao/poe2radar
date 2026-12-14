@@ -1377,28 +1377,25 @@ entries:
   applies_to:
   - qa
 - id: KN-0116
-  claim: 暗影突袭路线买匕首:55 级起找带后缀“+1 to Shade Limit”的匕首。两把都带时 Shade 上限从 5 到 7,模型里暗影突袭持续输出
-    +35%(进图 476 → 641),Eclipse 开着 +37%;折到每把约 +16%。前提和 KN-0115 一样:Shade 在 BOSS 战里活得住、重复冲刺是全额。
-  why: 后缀来源见 KN-0109(poe2db);数值来自 research/assassin_dmg_model.py 2026-12-13 版进图档“两把匕首各带
-    Shade 上限 +1”那一行。和物理词条怎么取舍没算(要知道同价位能买到多少物理),待核:有价格抽样后按“每 D 提高多少”比。
+  claim: 匕首“+1 幽影上限”提高容量，不等于提高实战持续伤害。旧模型“两把 +35%”只是幽影存活并全额复制的假设场景，不作为采购依据。
+  why: 本版本说明书 MaximumShades1 是物品等级 55 的后缀（不是角色 55 级门槛）。12-14 用补技能的 31 级快照给同一主手加 +1，PoB2 的暗影突袭和夜刃 CombinedDPS 均未变化，不能用该面板量化幽影复刻、存活与首领开窗。需要同阶段、同预算、有/无词缀的实战或能覆盖该机制的模拟，再决定与点伤的取舍。
   confidence: 推算
   evidence:
   - type: script
     ref: research/assassin_dmg_model.py
     date: '2026-12-13'
-  - type: url
-    ref: https://poe2db.tw/us/Shade
-    date: '2026-12-12'
+  - type: data
+    ref: data/ref/book/mods.json
+    date: '2026-12-14'
   game_version: 1.0.0
-  checked: '2026-12-13'
-  status: 有效
+  checked: '2026-12-14'
+  status: 可能过期
   refs:
+  - MaximumShades1
   - Shadow Assault
-  - Deceptive Coin
-  - Dissimulation
+  - Blade of Night
   applies_to:
-  - gear_targets
-  - templates
+  - qa
 - id: KN-0117
   claim: ksc小波视频(BV1NNyNznEXF,2026-12-12 发,录制时约 42 级、在第三章)口述的总评:纯攻击、不用毒;前三章用了 6 小时十几分钟;打 BOSS 就是按住暗影突袭,第一、二章的 BOSS 都这样过;单体很强,清图很差,要靠 Shroud 走位和 Bloodstalker(KN-0120、KN-0121);想冲第一集团或专门刷异界的不适合,想试新职业的可以;35
     级左右靠赛季玩法做武器容易有强度(KN-0124);52 级是质变点,“获得双荣耀技能”(存疑)。

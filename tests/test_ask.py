@@ -70,7 +70,7 @@ def test_call_and_cli(repo, capsys, monkeypatch):
 
 def test_tools_registry_matches_methods():
     names = [t["name"] for t in ask.TOOLS]
-    assert names == ["lookup", "tier", "base_mods", "which_bases", "diff", "appraise", "digest", "kb_find"]
+    assert names == ["lookup", "tier", "base_mods", "which_bases", "diff", "appraise", "digest", "kb_find", "market"]
     for t in ask.TOOLS:
         assert callable(getattr(ask.Book, t["method"]))
 
@@ -106,3 +106,30 @@ def test_kb_find(repo):
         ask.call(b, "kb_find", {"applies": "瞎写"})
     with pytest.raises(ValueError):
         ask.call(b, "kb_find", {})
+
+
+def test_market_tool_builds_query_and_passes_repo_paths(repo, monkeypatch):
+    """market 工具:参数 → 买家查询;联赛、汇率、限速状态、build 和存档都落在 --repo 指的仓库里。"""
+    from poe2radar import market
+    from pathlib import Path
+    (repo / "data/builds").mkdir(parents=True)
+    (repo / "data/builds/latest.json").write_text(json.dumps({"pob_code": "CODE", "level": 31}), encoding="utf-8")
+    seen = {}
+    monkeypatch.setattr(market, "from_repo", lambda r, league="auto": ("Lg", {"chaos": 0.05}, "CLIENT"))
+
+    def fake_run(client, league, query, rates, fetch, slot, code_file, meta, objective, note, out_dir=None, **kw):
+        seen.update(client=client, league=league, query=query, fetch=fetch, slot=slot, note=note, out_dir=out_dir,
+                    code=Path(code_file).read_text(encoding="utf-8"), meta=meta)
+        return {"id": "2026-12-14-001", "league": league, "total": 0, "rows": [], "url": "u",
+                "calls": {"search": 1, "fetch": 0}}
+
+    monkeypatch.setattr(market, "run", fake_run)
+    res = ask.call(ask.Book(repo), "market", {"category": "weapon.dagger", "mins": "dps=110, explicit.stat_1=65",
+                                              "req_level_max": 31, "price_max": 5, "currency": "chaos",
+                                              "slot": "Weapon 1", "fetch": 10, "note": "测试"})
+    f = seen["query"]["query"]["filters"]
+    assert f["req_filters"]["filters"]["lvl"] == {"max": 31} and f["equipment_filters"]["filters"] == {"dps": {"min": 110.0}}
+    assert seen["query"]["query"]["stats"][0]["filters"] == [{"id": "explicit.stat_1", "value": {"min": 65.0}}]
+    assert seen["client"] == "CLIENT" and seen["slot"] == "Weapon 1" and seen["fetch"] == 10 and seen["code"] == "CODE"
+    assert seen["out_dir"] == repo / "data/research/market" and seen["meta"]["level"] == 31
+    assert res["record"]["id"] == "2026-12-14-001" and "共 0 件" in res["summary"]

@@ -173,6 +173,37 @@ class Book:
         s = f"用途 {applies}:有效 {len(valid)} 条" + (f",可能过期 {len(stale)} 条(不能单独作依据,先复核)" if stale else "")
         return self._out(s + ";依据里写 KN 编号", valid=clean(valid), stale=clean(stale))
 
+    # g 买家视角搜市场 + 在用户 build 上模拟(与 python -m poe2radar.market 相同;会访问交易站)
+    def market(self, category: str, mins: Optional[str] = None, req_level_max: Optional[float] = None,
+               price_max: Optional[float] = None, currency: Optional[str] = None, base: Optional[str] = None,
+               slot: Optional[str] = None, fetch: float = 10, note: str = "") -> Dict:
+        import tempfile
+
+        from poe2radar import market as mk
+        lows = {}
+        for kv in (mins or "").split(","):
+            if kv.strip():
+                k, _, v = kv.partition("=")
+                lows[k.strip()] = float(v)
+        query = mk.build_query(category, base_type=base, mins=lows, price_max=price_max, currency=currency,
+                               req_level_max=int(req_level_max) if req_level_max is not None else None)
+        league, rates, client = mk.from_repo(self.repo)
+        code_file, meta = None, None
+        if slot:
+            bf = self.repo / "data/builds/latest.json"
+            b = json.loads(bf.read_text(encoding="utf-8"))
+            meta = {"source": "data/builds/latest.json", "fetched_at": b.get("fetched_at"), "level": b.get("level")}
+            with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False, encoding="utf-8") as fh:
+                fh.write(b["pob_code"])
+            code_file = Path(fh.name)
+        try:
+            rec = mk.run(client, league, query, rates, int(fetch), slot, code_file, meta, "dps_pct", note,
+                         out_dir=self.repo / "data/research/market")
+        finally:
+            if code_file:
+                code_file.unlink()
+        return self._out(mk.render(rec), record=rec)
+
     def digest(self) -> Dict:
         files = sorted((self.repo / "reports/digest").glob("*.md"))
         if not files:
@@ -199,6 +230,19 @@ TOOLS: List[Dict] = [
      "description": "决策前查知识库:改模板/装备门槛/过滤器规则或给定价建议前,按用途列出有效知识与可能过期知识(KN 编号)",
      "params": [("applies", "string", True, "用途:templates / gear_targets / rules / pricing / qa"),
                 ("q", "string", False, "关键词(匹配结论/理由/问题)"), ("ref", "string", False, "物品或词缀名(匹配 refs)")]},
+    {"name": "market", "method": "market",
+     "description": "买家视角搜市场:按类别、需求等级、预算和下限搜一口价挂单(按价格升序),给了 slot 就在用户 build 上逐件模拟并标出"
+                    "增益对价格的前沿。会访问交易站:每次 1 次搜索 + 最多 2 次取回,和每日抽样共用匿名额度,受限或断网时报错、不重试;"
+                    "可能要等十几秒到几分钟。只评估取回的那几件,不是整个市场。查什么由你定,结果存 data/research/market/",
+     "params": [("category", "string", True, "交易站类别,如 weapon.dagger、armour.boots、accessory.ring"),
+                ("mins", "string", False, "下限,逗号分隔:装备过滤项(dps、pdps、edps、ar、ev、es…)或词条编号,如 dps=110,explicit.stat_123=65"),
+                ("req_level_max", "number", False, "需求等级上限(一般填角色等级)"),
+                ("price_max", "number", False, "预算上限(要同时给 currency)"),
+                ("currency", "string", False, "预算的货币:chaos / exalted / divine"),
+                ("base", "string", False, "指定底子(英文名)"),
+                ("slot", "string", False, "给了就模拟:PoB 槽位名,如 Weapon 1、Helmet"),
+                ("fetch", "number", False, "取回最便宜的多少件,默认 10,最多 20"),
+                ("note", "string", False, "这次为什么查(写进存档)")]},
 ]
 
 

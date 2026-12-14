@@ -1,5 +1,6 @@
 """本机 MCP 服务(stdio,每行一条 JSON-RPC 2.0)。只用标准库(官方 SDK 要求 Python ≥3.10,本机 3.9)。
-不开端口、不联网;工具与 python -m poe2radar.ask 完全相同。
+不开端口;工具与 python -m poe2radar.ask 完全相同。除 market 以外都不联网;market 会访问交易站
+(只读搜索,走 TradeClient 的限速护栏,和每日抽样共用匿名额度)。
 
 登记(Codex,~/.codex/config.toml):
   [mcp_servers.poe2radar]
@@ -41,7 +42,8 @@ def handle(book: Book, msg: Dict) -> Optional[Dict]:
         pv = (msg.get("params") or {}).get("protocolVersion") or DEFAULT_PROTOCOL
         return _ok(mid, {"protocolVersion": pv, "capabilities": {"tools": {}},
                          "serverInfo": {"name": "poe2radar", "version": "1.0"},
-                         "instructions": "PoE2 说明书查询工具。只查不算;权重“未知”时不能算概率。先读 docs/book/数据说明卡.md。"})
+                         "instructions": "PoE2 说明书查询工具。只查不算;权重“未知”时不能算概率。先读 docs/book/数据说明卡.md。"
+                                         "market 工具会访问交易站并花匿名额度(每次 1 次搜索 + 最多 2 次取回),按需要用。"})
     if method == "ping":
         return _ok(mid, {})
     if method == "tools/list":

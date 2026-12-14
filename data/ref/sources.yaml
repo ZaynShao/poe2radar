@@ -97,9 +97,6 @@ sources:
     upstream: {kind: github_tag, repo: Kvan7/Exiled-Exchange-2, match: '^(v\d.*)$'}
     compare: commit
     refresh: python -m poe2radar.zhdata --commit <上游新标签的提交号>(顺手改 zhdata.py 的 EE2_COMMIT),再跑 pytest 和 python -m poe2radar.shopregex。
-    waiting:
-      while_current: ea5ef6ea9db83d4248b4e77a8c8f4f6b91f505b5
-      reason: 同上:EE2 还没出 1.0 后的版本,繁中商店正则暂时写不出幽影上限等 1.0 新词条。
 
   - id: trade2-book
     name: 说明书里的交易网站编号

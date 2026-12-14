@@ -1949,3 +1949,15 @@ entries:
   status: 有效
   refs: [Eclipse, Blade of Night, Shadow Assault, Herald of Ice, Herald of Thunder, Grim Bargain, Polcirkeln]
   applies_to: [qa]
+
+- id: KN-0141
+  claim: KSC 小波的 T15 展示确认成型刺客可用日蝕加冰霜之捷推图，操作是位移与伏击交替；视频内无须靠冰捷清怪也能在一场首领开局从零荣耀进入日蝕爆发。
+  why: 约 00:37–01:10 可见清怪，作者指出冰捷吃怪群密度且非伏击伤害低，伏击持续时间关键。01:10–01:44 作者说明生命药剂触发腰带的荣耀生成，以手套 +50% 荣耀获取放大；他报每口基础 50、放大后 75，隐匿连耗生命辅助以制造可喝药的窗口。01:44–02:02 可见无荣耀开战、先攻击造影、位移并喝药、荣耀就绪后开大接背刺。50/75 属作者口述，不是无其他来源的药剂 A/B；与 KN-0137 按 4 秒推算 40/60 不同，不能确定结算跳数、药剂窗口或是否混入别的来源。手套数值吻合 Rune of Renown，腰带机制吻合梅吉諾德的力量泉源，视频未出可辨物品词条，装备具体识别仍是推定。没有整图覆盖率、长期无小怪王续航、清图技能的准确连接或極圈装备核验；不可把同一段实战外推为 52 级起步门槛、所有图全程无间断，或冰捷独自支持日蝕续航。
+  confidence: 实测
+  evidence:
+  - {type: url, ref: 'https://www.bilibili.com/video/BV1AYCRzHEsD/?t=37', n: 1, date: '2026-12-14'}
+  game_version: 1.0.0
+  checked: '2026-12-14'
+  status: 有效
+  refs: [Eclipse, Herald of Ice, Meginord's Girdle, Rune of Renown]
+  applies_to: [qa]

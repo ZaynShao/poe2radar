@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-14T08:06Z",
+ "checked_at": "2026-12-14T14:05Z",
  "where": "GitHub Actions",
  "results": [
   {
@@ -10,9 +10,10 @@
     "docs/kb(知识库“版本落后”提醒)"
    ],
    "current": "1.0.0 Hotfix 8",
-   "upstream": "1.0.0 Hotfix 8",
-   "note": "各上游:poepatchnotes.com 1.0.0 Hotfix 8;poe2k.com 1.0.0 Hotfix 8。",
-   "status": "最新"
+   "upstream": "1.0.0 Hotfix 9",
+   "action": "读官方补丁说明,改 data/ref/game_version.json:version 写三段(热修不升三段号),patch 写完整热修号 (如“1.0.0 Hotfix 5”);补丁改到数值的,把相关 KN 标“可能过期”。三段号变了,摘要的知识库版本落后提醒会自动列出要复核的条目。",
+   "note": "各上游:poepatchnotes.com 1.0.0 Hotfix 8;poe2k.com 1.0.0 Hotfix 9。",
+   "status": "落后"
   },
   {
    "id": "repoe",
@@ -58,10 +59,9 @@
     "data/ref/book",
     "docs/book(繁中名)"
    ],
-   "current": "v0.16.5",
+   "current": "v1.0.101",
    "upstream": "v1.0.101",
-   "action": "按 docs/book/维护.md 刷新说明书(ee2 版本号随之更新)。",
-   "status": "落后"
+   "status": "最新"
   },
   {
    "id": "zh-hant",
@@ -73,10 +73,9 @@
     "poe2radar.stashregex",
     "poe2radar.listings"
    ],
-   "current": "ea5ef6ea9db8",
+   "current": "dc2a099b925d",
    "upstream": "v1.0.101",
-   "action": "python -m poe2radar.zhdata --commit <上游新标签的提交号>(顺手改 zhdata.py 的 EE2_COMMIT),再跑 pytest 和 python -m poe2radar.shopregex。",
-   "status": "落后"
+   "status": "最新"
   },
   {
    "id": "trade2-book",
@@ -86,7 +85,7 @@
     "docs/book"
    ],
    "current": "7b984ec1ccce",
-   "upstream": "e131f6245fd2",
+   "upstream": "cf9a435e2075",
    "action": "交易网站元数据变了(Mac 每轮刷新 data/ref),按 docs/book/维护.md 刷新说明书。",
    "status": "落后"
   },
@@ -100,7 +99,7 @@
     "poe2radar.filtergen",
     "poe2radar.sample"
    ],
-   "current": "2026-12-14T02:06Z(6 小时前)",
+   "current": "2026-12-14T02:06Z(12 小时前)",
    "upstream": "≤30 小时",
    "status": "最新"
   },
@@ -112,7 +111,7 @@
     "过滤器价位档",
     "摘要 Divine 锚"
    ],
-   "current": "2026-12-14T08:05Z(0 小时前)",
+   "current": "2026-12-14T08:05Z(6 小时前)",
    "upstream": "≤9 小时",
    "status": "最新"
   },
@@ -136,7 +135,7 @@
     "mac/"
    ],
    "current": "0.2.3",
-   "upstream": "0.2.6",
+   "upstream": "0.2.8",
    "action": "在 Mac 上按 nas/README.md「pob4agents 安装与升级」装新版(先验签名和 SHA256), 装在 ~/.local/share/pob4agents2;然后把这里的 current 和下面 pob2-engine 的 current 改成新版本。",
    "status": "落后"
   },
@@ -147,8 +146,8 @@
     "poe2radar.simulate(Mac 本机)"
    ],
    "current": "3a815eba",
-   "upstream": "4fbcaf912de3",
-   "note": "上游比我们多 24 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。",
+   "upstream": "3d6df1a66009",
+   "note": "上游比我们多 25 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。",
    "status": "等上游"
   },
   {

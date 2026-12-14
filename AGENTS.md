@@ -39,7 +39,7 @@
 - 置信度 C 的价格不得进入任何隐藏规则或卖单建议(G4 补充);按阶段变化的规则只加高亮。
 - 改动走新分支加 PR,PR 描述里写清改了什么、依据是什么。
 - 你的提交会以用户的 GitHub 身份出现,所以**分支一律以 `duet/` 开头**,PR 描述写清改了什么、依据是什么;这是区分你和用户改动的唯一办法。
-- 每个 PR 都会自动跑测试和过滤器校验(检查名 `filter / build`)。检查失败的 PR 不要请用户合并,先按报错修好。
+- 常规、范围明确且没有疑问的 PR，核对当前提交与所需 CI（通常 `filter / build`）全部通过后，由 Dot 直接合并并核对结果。CI 待跑或失败、存在冲突、试验草稿、仍有实质疑问、涉及扩权限或改变大方向的 PR 不自动合并；有明确的单次例外以用户最新约定为准。
 
 ## 采样、按需交付与暂停口径
 
@@ -48,7 +48,7 @@
 1. 读 `reports/digest/` 最新一份(程序每天 10:00、16:00、22:00 北京时间前后更新)。给任何定价、卖什么、买什么、调价的建议前,先 `python -m poe2radar.kb find --applies pricing`(装备建议用 `gear_targets`),依据里写 KN 编号;摘要出现「知识库有 N 条知识闲置」时,逐条决定是引用进决策文件,还是把 applies_to 改成 qa。
 2. 写 `reports/brief/<日期>.md` 给用户:今天哪些东西值得卖、建议标多少(只照抄摘要里 active 模板的结论和建议标价,附依据链接);哪些模板还在试运行;用户挂单的调价建议(照抄摘要“你的挂单”里“降价 / 可涨价”的行,改价由用户本人在游戏里做);挂单有没有消失(提醒去 Earnings 页确认);X6 定价验收的当前判定。不要自己估价,不要给摘要里没有的价格。建议标价写成“数量+单位”,如 `70E(同档 8/10 标 E)`:D = Divine、E = Exalted、C = Chaos,单位由程序按同档挂单主流或价值选(规格 docs/specs/2026-12-12-价签货币单位-design.md),照抄即可,不要换算成别的石头;摘要「通货走势」出现 ⚠️ 时在简报里转告。
 3. 需要时提模板或规则的 PR(走 `duet/` 分支)。
-4. 摘要里出现“上游更新”(NeverSink 发了新版)时:看 `bot/neversink-<版本>` 分支的 PR(没有就自己从该分支开),审核白装底子的增减是否合理,CI 通过后请用户合并;合并后把 `reports/neversink.md` 的状态改成“已处理”。
+4. 摘要里出现“上游更新”(NeverSink 发了新版)时:看 `bot/neversink-<版本>` 分支的 PR(没有就自己从该分支开),审核白装底子的增减是否合理,CI 通过后按项目合并规则处理;合并后把 `reports/neversink.md` 的状态改成“已处理”。
 5. 用户说换了装备、或 `data/builds/latest.json` 太旧时:直接在 main 上提交一个文件 `requests/build_refresh`(内容为空,或写角色名)。用户的 Mac 在下一次定时运行时会用 PoB2 自动导入角色、更新 `data/builds/latest.json`(含 build code),然后删掉这个请求文件。这是唯一允许你直接提交到 main 的文件。
 
 6. **备选查价**(用户没开 PC 热键工具时):用户把游戏里 Ctrl+C 复制的物品文字发给你,你把它存成文件后运行 `python -m poe2radar.appraise --text-file <文件>`(在仓库根目录),把输出原样转告用户。跑不了程序时就说“需要用热键工具查”,不要自己估价。
@@ -78,7 +78,7 @@
 - 怎么研究:读 `data/builds/latest.json` 的当前装备(`python -m poe2radar.gear` 会解析进 `data/gear/latest.json` 的 `current`)、说明书(`python -m poe2radar.ask base_mods / tier / which_bases`)、公开攻略和 poe.ninja 同类 BD。
 - 怎么写:每个槽位写 `bases`(说明书里存在的英文底子名,进过滤器)或 `classes`(说明书的整个品类,如 Helmet、Ring,不挑底子、不进过滤器;两者只能写一个)、`mods`(交易网站编号 + `min_tier` 或 `min_value`;几条任一达标就行时写 `{any_of: [两条以上]}`;混合词缀暂不支持;第一条是核心词条,商店正则的全品类合并版只看它)、`acquire`(`buy`/`craft`/`drop` + note + evidence)、`note`、`evidence`。**不写价格**。
 - 字段规则:顶层 `updated`(日期)+ `slots` 列表;`slot` 必须是 PoB 英文槽位名,与 `data/gear/latest.json` 的 `current` 键一致,只能是 Weapon 1、Weapon 2、Weapon 1 Swap、Weapon 2 Swap、Helmet、Body Armour、Gloves、Boots、Amulet、Ring 1、Ring 2、Belt、Flask 1、Flask 2、Charm 1、Charm 2、Charm 3;`priority` 整数,1 = 最先换;`min_tier: 2` 表示“T2 或更好”(T1 最好);`min_value` 会换算成能 roll 出该值的最低档;`mods` 至少一条。可选:槽位的 `shop_base_alone: true`(只能配 bases,合并版里底子本身就亮,用于药剂)、`in_filter: false`(底子不进过滤器);顶层 `stages`(priority → 换装点名字,商店正则用作标题)、`notes`(知识库没依据、程序表达不了的部位,写进商店正则报告)。
-- 提交:`duet/gear-<日期>` 分支 + PR,描述写依据;CI(filter 工作流)会跑 `python -m poe2radar.gear` 校验,失败按报错修;通过后请用户合并。
+- 提交:`duet/gear-<日期>` 分支 + PR,描述写依据;CI(filter 工作流)会跑 `python -m poe2radar.gear` 校验,失败按报错修；通过后按项目合并规则处理。
 - 开荒商店正则跟着门槛表走:main 上 strategy/ 变更时 CI 跑 `python -m poe2radar.shopregex` 重新生成 `reports/shop-regex.md`,不用手改。每个换装点有一条全品类合并版(一段,任一部位核心词条或药剂底子命中就亮)和各部位严格版。用户问商店正则时给他报告里对应换装点那条;报告最后的“在游戏里核对”清单核完前,说明它未经游戏核对。
 - 每日简报恢复后可附装备页变化。用户要求看装备页时，可用 `bash mac/open_gear.sh` 打开本机生成页；用户授权的私有 NAS 指南由 Dot 在原位置更新并回读验证。游戏官网过滤器是独立的发布流程。
 
@@ -93,7 +93,7 @@
 
 ## 过滤器怎么进游戏(你来发布,用户 2026-12-11 决定)
 游戏用的是用户账号下的官网在线过滤器,共 7 个:`poe2radar`(= 第 2 档 SEMI-STRICT)和 `poe2radar-1-regular`、`poe2radar-2-semi-strict`、`poe2radar-3-strict`、`poe2radar-4-very-strict`、`poe2radar-5-uber-strict`、`poe2radar-6-uber-plus-strict`(NeverSink 1–6 档,越往后藏得越多,用户随进度在游戏里切换)。对应文件在 `filters/` 下同名。用户已决定(D10,12-11 放宽):由你在**用户已登录官网的浏览器**里更新这 7 个;首次新建由 Claude 完成。
-1. 规则改动走 `duet/` 分支 + PR;CI(filter / build)通过。正式版:用户同意后合并,main 上的 `filters/poe2radar.filter` 自动重新生成,发布它。试用/演示未合并的 PR:用仓库的生成器(`python -m poe2radar.filtergen --strategy <该分支的 rules.yaml> --out <临时文件>`)生成后发布。
+1. 规则改动走 `duet/` 分支 + PR;CI(filter / build)通过。正式版按项目合并规则进入 main，再由程序生成 `filters/poe2radar.filter`；合并不等于官网发布，仍遵守暂停和单次授权约定。试用/演示未合并的 PR:用仓库的生成器(`python -m poe2radar.filtergen --strategy <该分支的 rules.yaml> --out <临时文件>`)生成后发布。
 2. 发布:打开 pathofexile.com 上用户的过滤器管理页(账号资料页 → Item Filters),逐个找到这 7 个 → Edit → 清空原内容 → **粘贴**对应文件的完整过滤器文本(每个都要贴对应文件的完整内容;约 25 万字符,必须粘贴,不要逐字输入)→ 保存。保存后页面会做官方语法校验,把校验结果(如 “Last Valid Version”)原样告诉用户。
 3. 然后告诉用户:回到游戏,在过滤器下拉框旁点刷新。用户确认生效前,不要说“已生效”。
 4. 遇到登录页或会话失效:停下,请用户自己登录;**不要替用户输入账号、密码或验证码**,也不要完成人机验证。

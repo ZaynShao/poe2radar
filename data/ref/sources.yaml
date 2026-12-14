@@ -123,17 +123,17 @@ sources:
   - id: pob4agents
     name: Mac 模拟引擎 pob4agents
     used_by: [poe2radar.simulate(Mac 本机), mac/]
-    current: {value: "0.2.3"}
+    current: {value: "0.2.8"}
     upstream: {kind: github_tag, repo: Path-of-Agents/pob4agents, match: '^poe2-v(\d.*)$'}
     compare: version
     refresh: >-
-      在 Mac 上按 nas/README.md「pob4agents 安装与升级」装新版(先验签名和 SHA256),
+      在 Mac 上按 mac/README.md「模拟引擎 pob4agents 升级」装新版(先验签名和 SHA256),
       装在 ~/.local/share/pob4agents2;然后把这里的 current 和下面 pob2-engine 的 current 改成新版本。
 
   - id: pob2-engine
     name: Mac 模拟引擎里的 PoB2 数据(dev 提交)
     used_by: [poe2radar.simulate(Mac 本机)]
-    current: {value: 3a815eba}
+    current: {value: 3d6df1a6}
     upstream: {kind: github_branch, repo: PathOfBuildingCommunity/PathOfBuilding-PoE2, branch: dev}
     compare: commit
     lag_is_waiting: PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。

@@ -21,3 +21,16 @@
 
 用 `bash mac/publish_price_labels.sh --dry-run` 先验输入和来源。去掉 `--dry-run` 才发布。日常任务在同步后调用同一入口；价签及最新 CX 源时间从**修改该 CSV 的同一 Git 提交**取，不用发布时间、不用随后才拉到的 CX 小时标旧价。没有可验证来源或共享不可用时失败并留旧版，不阻断采样。
 发布先写不可变内容并回读哈希，再原子换 manifest。Windows 如何取用、开机登录和退出游戏触发、如何回滚，见 [PC README §8](../pc/README.md)。
+
+## 模拟引擎 pob4agents 升级
+
+装在 `~/.local/share/pob4agents2`(程序 `bin/`,引擎数据 `engine/`),`~/.local/bin/pob2` 是指向它的链接。2026-12-14 从 0.2.3 升到 0.2.8 时的做法:
+
+1. 从上游发布页 `Path-of-Agents/pob4agents` 的 `poe2-v<版本>` 下载到一个新的空目录:`SHA256SUMS.txt`、`SHA256SUMS.txt.sig`、`pob4agents2-<版本>-macos-arm64.tar.gz`、`pob2-engine.zip`、`pob2-zh-pack.zip`(引擎和程序之间的桥接数据在这个包里,不只是汉化,缺了装不上)。
+2. 校验:用 `nas/fetch_pob2.sh` 里同一组发布公钥验 `SHA256SUMS.txt` 的 Ed25519 签名,再逐个文件核对 SHA256。不通过就停。
+3. 先在隔离目录试:程序解压到临时目录;两个 zip 解到同一个种子目录,再把程序包里的 `runtime/bin/luajit`、`lua-utf8.so` 复制到种子目录的 `bin/`;然后 `POB2_RUNTIME_DIR=<临时目录> POB2_DAEMON_PORT=<空闲端口> <新 pob2> --offline bootstrap --from-dir <种子目录>`。只设这两个变量:多设 `POB2_DATA_DIR` 会让桥接数据装不进去,报“找不到引擎”。
+4. 用隔离实例跑真引擎测试:`POB2_BIN=<新 pob2> POB2_RUNTIME_DIR=<临时目录> POB2_DAEMON_PORT=<端口> POE2RADAR_REAL_POB=1 python -m pytest -q`,并挑一份存档(`data/research/market/`)新旧各算一遍,看基线和增益变没变。变了就按 RR6、RR7 撤回或重算受影响的结论。
+5. 切换:确认没有模拟在跑(`pgrep -fl "pob2 _daemon"`;别的会话的进程不要停,等它跑完),整个目录备份成 `~/.local/share/pob4agents2.bak-v<旧版本>-<日期>`,替换 `bin/`,再用新程序 `--offline bootstrap --from-dir <种子目录>` 装引擎数据。
+6. 改 `data/ref/sources.yaml` 里 `pob4agents` 和 `pob2-engine` 的 `current`,跑全量测试(带 `POE2RADAR_REAL_POB=1`),开 PR。
+
+回退:停掉 pob2 后台进程,把备份目录换回原位。

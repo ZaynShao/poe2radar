@@ -1985,3 +1985,33 @@ entries:
   - Blade of Night
   applies_to:
   - qa
+- id: KN-0135
+  claim: 同赛季实装对照：PohxSin 71 级快照同时带 Eclipse、Shadow Assault 和无辅助 Nightmare；Shadexile 86 级快照带 Eclipse 和 Shadow Assault、未列
+    Nightmare。Vashthalas 有专门的梦魇 Day 2 更新，作者提醒其 PoB 技能／辅助支持不全。
+  why: 这是两份公开配装快照与一份作者更新，不是使用频率、当前永久配置、最佳键序或 DPS 对照。已知梦魇会转化普通幽影，转化后不再复制主角技能（KN-0130）；日蚀下潜影突袭直接打终结段并令普通幽影冲刺（KN-0131、技能数据）。推断：满普通影并能持续贴王时，同开可能损失重复冲刺，恶魔的独立输出未知，不能直接推成整场必降。要验证时保持同装同首领，对比纯日蚀与只在日蚀空档、首领仍可命中时用梦魇的整场结果。
+  confidence: 传说
+  evidence:
+  - type: url
+    ref: https://mobalytics.gg/poe-2/profile/pohx/characters/PohxSin
+    date: '2026-12-14'
+  - type: url
+    ref: https://mobalytics.gg/poe-2/profile/lazy-exile/characters/Shadexile
+    date: '2026-12-14'
+  - type: url
+    ref: https://pobarchives.com/build/jUNNAE9W
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Nightmare
+    date: '2026-12-14'
+  - type: url
+    ref: https://poe2db.tw/us/Shadow_Assault
+    date: '2026-12-14'
+  game_version: 1.0.0
+  checked: '2026-12-14'
+  status: 有效
+  refs:
+  - Nightmare
+  - Eclipse
+  - Shadow Assault
+  applies_to:
+  - qa

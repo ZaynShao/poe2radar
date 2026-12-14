@@ -138,21 +138,21 @@ def test_fetch_failure_keeps_search_result_and_says_why():
 
 
 SKILL_XML = ('<PathOfBuilding2><Build level="31" mainSocketGroup="1"/><Skills activeSkillSet="1"><SkillSet id="1">'
-             '<Skill><Gem nameSpec="Bloodstalker"/></Skill><Skill><Gem nameSpec="Viper Strike"/></Skill>'
+             '<Skill><Gem nameSpec="Bloodstalker"/></Skill><Skill><Gem nameSpec="Shadow Assault"/></Skill>'
              '</SkillSet></Skills></PathOfBuilding2>')
 NO_SKILL_XML = '<PathOfBuilding2><Build level="31" mainSocketGroup="1"/><Skills activeSkillSet="1"><SkillSet id="1"/></Skills></PathOfBuilding2>'
 
 
 def test_pick_main_skill_requires_an_explicit_choice_when_build_has_skills():
     code = pobxml.encode(SKILL_XML)
-    with pytest.raises(ValueError, match="main_skill.*Bloodstalker、Viper Strike"):
+    with pytest.raises(ValueError, match="main_skill.*Bloodstalker、Shadow Assault"):
         market.pick_main_skill(code, None)                       # 不替调用方猜按哪个技能算
-    picked = market.pick_main_skill(code, "Viper Strike")
-    assert pobxml.build_info(pobxml.decode(picked))["main_skill"] == "Viper Strike"
+    picked = market.pick_main_skill(code, "Shadow Assault")
+    assert pobxml.build_info(pobxml.decode(picked))["main_skill"] == "Shadow Assault"
     bare = pobxml.encode(NO_SKILL_XML)
     assert market.pick_main_skill(bare, None) == bare            # 没有技能宝石的旧导入:原样,按默认攻击算
     with pytest.raises(ValueError, match="没有技能"):
-        market.pick_main_skill(bare, "Viper Strike")
+        market.pick_main_skill(bare, "Shadow Assault")
 
 
 def test_run_checks_main_skill_before_spending_any_trade_call(tmp_path):
@@ -179,14 +179,14 @@ def test_run_simulates_against_chosen_main_skill_and_records_it(tmp_path):
                            "after": {"primaryDpsKey": "CombinedDPS", "primaryDps": 120.0, "totalEhp": 500.0}})
 
     rec = market.run(FakeClient(2), "Lg", market.build_query("weapon.dagger"), RATES, slot="Weapon 1",
-                     build_code_file=build, main_skill="Viper Strike", runner=runner, out_dir=tmp_path / "out",
+                     build_code_file=build, main_skill="Shadow Assault", runner=runner, out_dir=tmp_path / "out",
                      today="2026-12-14")
-    assert loaded == ["Viper Strike"]
-    assert rec["main_skill"] == "Viper Strike" and rec["rows"][0]["sim"]["dps_pct"] == 20.0
+    assert loaded == ["Shadow Assault"]
+    assert rec["main_skill"] == "Shadow Assault" and rec["rows"][0]["sim"]["dps_pct"] == 20.0
     assert rec["build"]["sha"] == simulate.build_block(code, None)["sha"]      # 记的是导入的那份 build,不随主技能变
     assert rec["load_warnings"] == ["[#2536] Main skill calibrated to group #3 'Dagger Stab'"]   # 引擎改了主技能要留痕
     assert rec["baseline"] == {"dps": 100.0}
-    assert "Viper Strike" in market.render(rec) and "Dagger Stab" in market.render(rec)
+    assert "Shadow Assault" in market.render(rec) and "Dagger Stab" in market.render(rec)
 
 
 def test_run_says_so_when_build_has_no_skill_gems(tmp_path):
@@ -199,7 +199,7 @@ def test_run_says_so_when_build_has_no_skill_gems(tmp_path):
 
 
 def test_simulate_rows_keeps_hit_and_dot_changes_so_objective_can_be_either(tmp_path):
-    """主 DPS 之外,引擎还给命中 DPS(TotalDPS)和持续伤害 DPS(TotalDotDPS)的变化;走毒时两者方向可以相反。"""
+    """主 DPS 之外,引擎还给命中 DPS(TotalDPS)和持续伤害 DPS(TotalDotDPS)的变化;持续伤害类技能两者方向可以相反。"""
     code = tmp_path / "b.txt"
     code.write_text("CODE", encoding="utf-8")
     outs = iter([{"ok": True},
@@ -220,7 +220,7 @@ def test_simulate_rows_keeps_hit_and_dot_changes_so_objective_can_be_either(tmp_
     market.mark_frontier(rows, "dot_pct")
     assert [r["id"] for r in rows if r["frontier"]] == ["b"]                           # 按毒伤排,前沿换了一件
     text = market.render({"league": "Lg", "total": 2, "rows": rows, "calls": {"search": 1, "fetch": 1}, "url": "u",
-                          "id": "x", "slot": "Weapon 1", "objective": "dot_pct", "main_skill": "Viper Strike",
+                          "id": "x", "slot": "Weapon 1", "objective": "dot_pct", "main_skill": "Shadow Assault",
                           **info})
     assert "命中 +54.6%" in text and "持续伤害 -36.9%" in text and "按 持续伤害 排" in text
     assert "换装前:主 DPS 26.5、命中 94.0、持续伤害 102.3" in text

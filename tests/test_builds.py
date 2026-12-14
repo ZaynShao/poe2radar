@@ -68,34 +68,34 @@ def _groups(tmp_path):
 
 def test_collect_adds_skill_groups_pob2_could_not_import(tmp_path):
     """Mac 版 PoB2 的宝石数据里查不到的技能会被它整组跳过;入库时按官方角色数据补回去,只写名字、等级、品质。"""
-    skills = [_gem("Viper Strike", 6, socketed=[_gem("Brutality I", support=True)]),
+    skills = [_gem("Shadow Assault", 6, socketed=[_gem("Brutality I", support=True)]),
               _gem("Blade of Night", 8, extra=[{"name": "Quality", "values": [["+5%", 1]]}])]
     r = collect(_pob2_out(tmp_path, skills=skills), tmp_path / "builds")
     latest, groups = _groups(tmp_path)
-    assert r["state"] == "ok" and r["skills_added"] == ["Viper Strike", "Blade of Night"]
-    assert latest["skills_added"] == ["Viper Strike", "Blade of Night"]
-    assert groups[0] == [{"nameSpec": "Viper Strike", "level": "6", "quality": "0", "enabled": "true", "count": "1"},
+    assert r["state"] == "ok" and r["skills_added"] == ["Shadow Assault", "Blade of Night"]
+    assert latest["skills_added"] == ["Shadow Assault", "Blade of Night"]
+    assert groups[0] == [{"nameSpec": "Shadow Assault", "level": "6", "quality": "0", "enabled": "true", "count": "1"},
                          {"nameSpec": "Brutality I", "level": "20", "quality": "0", "enabled": "true", "count": "1"}]
     assert groups[1][0]["quality"] == "5" and groups[1][0]["level"] == "8"
 
 
 def test_collect_keeps_groups_pob2_already_imported(tmp_path):
-    have = '<Skill enabled="true"><Gem nameSpec="Viper Strike" level="6" quality="0" gemId="X"/></Skill>'
-    r = collect(_pob2_out(tmp_path, groups=have, skills=[_gem("Viper Strike", 6), _gem("Shroud", 6)]), tmp_path / "builds")
+    have = '<Skill enabled="true"><Gem nameSpec="Shadow Assault" level="6" quality="0" gemId="X"/></Skill>'
+    r = collect(_pob2_out(tmp_path, groups=have, skills=[_gem("Shadow Assault", 6), _gem("Shroud", 6)]), tmp_path / "builds")
     _, groups = _groups(tmp_path)
     assert r["skills_added"] == ["Shroud"]
-    assert [g[0]["nameSpec"] for g in groups] == ["Viper Strike", "Shroud"] and groups[0][0]["gemId"] == "X"
+    assert [g[0]["nameSpec"] for g in groups] == ["Shadow Assault", "Shroud"] and groups[0][0]["gemId"] == "X"
 
 
 def test_collect_uses_gem_own_level_when_gear_adds_levels(tmp_path):
     """装备加了技能等级时,官方数据的 Level 是加成后的总数,紧跟一条"N Levels from Gem";和 PoB2 一样取宝石自己的等级。"""
     extra = [{"name": "", "values": [["9 Levels from Gem", 0]]}]
-    collect(_pob2_out(tmp_path, skills=[_gem("Viper Strike", 12, extra=extra)]), tmp_path / "builds")
+    collect(_pob2_out(tmp_path, skills=[_gem("Shadow Assault", 12, extra=extra)]), tmp_path / "builds")
     assert _groups(tmp_path)[1][0][0]["level"] == "9"
 
 
 def test_collect_ignores_raw_data_of_another_character(tmp_path):
-    r = collect(_pob2_out(tmp_path, skills=[_gem("Viper Strike", 6)], raw_name="Someone Else"), tmp_path / "builds")
+    r = collect(_pob2_out(tmp_path, skills=[_gem("Shadow Assault", 6)], raw_name="Someone Else"), tmp_path / "builds")
     latest, groups = _groups(tmp_path)
     assert groups == [] and "skills_added" not in latest
     assert "没有技能宝石" in r["warning"]

@@ -127,7 +127,7 @@ def test_market_tool_builds_query_and_passes_repo_paths(repo, monkeypatch):
     monkeypatch.setattr(market, "run", fake_run)
     res = ask.call(ask.Book(repo), "market", {"category": "weapon.dagger", "mins": "dps=110, explicit.stat_1=65",
                                               "req_level_max": 31, "price_max": 5, "currency": "chaos",
-                                              "slot": "Weapon 1", "main_skill": "Viper Strike", "objective": "dot_pct",
+                                              "slot": "Weapon 1", "main_skill": "Shadow Assault", "objective": "dot_pct",
                                               "fetch": 10,
                                               "note": "测试"})
     f = seen["query"]["query"]["filters"]
@@ -135,7 +135,7 @@ def test_market_tool_builds_query_and_passes_repo_paths(repo, monkeypatch):
     assert seen["query"]["query"]["stats"][0]["filters"] == [{"id": "explicit.stat_1", "value": {"min": 65.0}}]
     assert seen["client"] == "CLIENT" and seen["slot"] == "Weapon 1" and seen["fetch"] == 10 and seen["code"] == "CODE"
     assert seen["out_dir"] == repo / "data/research/market" and seen["meta"]["level"] == 31
-    assert seen["main_skill"] == "Viper Strike" and seen["objective"] == "dot_pct"
+    assert seen["main_skill"] == "Shadow Assault" and seen["objective"] == "dot_pct"
     with pytest.raises(ValueError, match="objective"):
         ask.call(ask.Book(repo), "market", {"category": "weapon.dagger", "objective": "vibes"})
     assert res["record"]["id"] == "2026-12-14-001" and "共 0 件" in res["summary"]

@@ -245,8 +245,8 @@ TOOLS: List[Dict] = [
                 ("currency", "string", False, "预算的货币:chaos / exalted / divine"),
                 ("base", "string", False, "指定底子(英文名)"),
                 ("slot", "string", False, "给了就模拟:PoB 槽位名,如 Weapon 1、Helmet"),
-                ("main_skill", "string", False, "增益按哪个技能算(英文技能名,如 Viper Strike);换一个技能,最优件可能不同"),
-                ("objective", "string", False, "前沿按哪项排:dps_pct 主 DPS(默认)、hit_pct 命中、dot_pct 持续伤害(中毒等)、"
+                ("main_skill", "string", False, "增益按哪个技能算(英文技能名,如 Shadow Assault);换一个技能,最优件可能不同"),
+                ("objective", "string", False, "前沿按哪项排:dps_pct 主 DPS(默认)、hit_pct 命中、dot_pct 持续伤害、"
                                                "ehp_pct 有效生命。走持续伤害的技能别用默认:命中涨了持续伤害可能反而掉"),
                 ("fetch", "number", False, "取回最便宜的多少件,默认 10,最多 20"),
                 ("note", "string", False, "这次为什么查(写进存档)")]},

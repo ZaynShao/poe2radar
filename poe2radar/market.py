@@ -12,7 +12,7 @@
 
 用法(在仓库根目录):
   python -m poe2radar.market --category weapon.dagger --req-level-max 31 --price-max 5 --currency chaos \\
-      --min dps=110 --fetch 10 --slot "Weapon 1" --main-skill "Viper Strike" --note "主手升级"
+      --min dps=110 --fetch 10 --slot "Weapon 1" --main-skill "Shadow Assault" --note "主手升级"
 """
 import argparse
 import json
@@ -32,7 +32,7 @@ EQUIP = ("damage", "aps", "crit", "dps", "pdps", "edps", "ar", "ev", "es", "bloc
 MOD_KEYS = ("explicitMods", "fracturedMods", "desecratedMods", "craftedMods", "enchantMods", "runeMods")
 MARKUP = re.compile(r"\[([^\]|]+)(?:\|([^\]]+))?\]")
 MAX_FETCH = 20
-# 排前沿可选的目标:主技能的主 DPS、命中 DPS、持续伤害 DPS(中毒/流血/点燃)、有效生命。后两项伤害直接取引擎给的变化。
+# 排前沿可选的目标:主技能的主 DPS、命中 DPS、持续伤害 DPS、有效生命。后两项伤害直接取引擎给的变化。
 OBJECTIVES = {"dps_pct": "主 DPS", "hit_pct": "命中", "dot_pct": "持续伤害", "ehp_pct": "有效生命"}
 ENGINE_PCT = {"hit_pct": "TotalDPS", "dot_pct": "TotalDotDPS"}
 OUT = Path("data/research/market")
@@ -285,7 +285,7 @@ def main(argv=None) -> int:
     ap.add_argument("--fetch", type=int, default=10, help="取回最便宜的多少件(最多 20)")
     ap.add_argument("--slot", default=None, help="给了就在 build 上逐件模拟,如 \"Weapon 1\"")
     ap.add_argument("--build", default=None, help="build 文件(默认 <repo>/data/builds/latest.json)")
-    ap.add_argument("--main-skill", default=None, help="增益按哪个技能算(build 里有技能宝石时必填,英文名,如 \"Viper Strike\")")
+    ap.add_argument("--main-skill", default=None, help="增益按哪个技能算(build 里有技能宝石时必填,英文名,如 \"Shadow Assault\")")
     ap.add_argument("--objective", default="dps_pct", choices=tuple(OBJECTIVES),
                     help="前沿按哪项排:" + "、".join(f"{k}={v}" for k, v in OBJECTIVES.items()))
     ap.add_argument("--note", default="")

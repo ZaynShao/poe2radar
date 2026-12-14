@@ -229,3 +229,75 @@ def test_gear_notes():
     tip = format_tip({"base": "x", "ilvl": 82, "verdict": "不在查价范围", "notes": [], "flags": [],
                       "gear": ["后续有用:A"]}, {"stats": {}, "bases": {}})
     assert "后续有用:A" in tip
+
+
+# ---------- 两个数值的词条(附加 X 至 Y 伤害)----------
+
+DAGGER_TMPL = {"gate": "trial", "kind": "rare", "category": "weapon.dagger", "rarity": "rare",
+               "exclude_corrupted": True,
+               "steps": {"base": _step([{"stat": "explicit.stat_1509134228", "min": 65},
+                                        {"stat": "explicit.stat_1940865751", "min": 9}], 0.1, 0.15, "B", "需人工")}}
+DAGGER_LATEST = dict(LATEST, templates={"dagger-engraved-knife-phys": DAGGER_TMPL})
+
+RARE_DAGGER = """物品種類: 匕首
+稀有度: 稀有
+痛苦 毒刺
+紋刻小刀
+--------
+物理傷害: 34-57 (augmented)
+--------
+需求:
+等級: 27
+--------
+物品等級: 31
+--------
+附加 9 至 15 物理傷害 (fractured)
+增加 72% 物理傷害
++10 智慧
+增加 30% 暴擊率
+"""
+
+
+def test_two_number_mod_takes_average():
+    """交易站对“附加 # 至 # 伤害”按两个数的平均值筛;查价取值要一致。"""
+    item = ap.parse_text(RARE_DAGGER, ZH)
+    flat = [m for m in item["mods"] if m["ref"] == "Adds # to # Physical Damage"]
+    assert len(flat) == 1 and flat[0]["value"] == 12.0 and flat[0]["source"] == "fractured"
+    vals = ap.stat_values(item, ZH)
+    assert vals["explicit.stat_1940865751"] == 12.0          # 破裂词缀也算 explicit 条件
+    assert vals["fractured.stat_1940865751"] == 12.0
+
+
+def test_dagger_with_added_phys_reaches_its_template():
+    """回归:2026-12-14 Dot 建议买的 3C 匕首,热键曾回“没有匹配的模板”。"""
+    res = ap.appraise(ap.parse_text(RARE_DAGGER, ZH), DAGGER_LATEST, ZH)
+    assert res["verdict"] == "需人工" and res["template"] == "dagger-engraved-knife-phys"
+
+
+def test_advanced_copy_two_number_mod():
+    text = RARE_DAGGER.replace("附加 9 至 15 物理傷害 (fractured)", "附加 9(6-10) 至 15(11-17) 物理傷害")
+    item = ap.parse_text(text, ZH)
+    assert ap.stat_values(item, ZH)["explicit.stat_1940865751"] == 12.0
+
+
+def test_step_label_for_two_number_stat():
+    assert ap.step_label("explicit.stat_1940865751>=9", ZH) == "附加#至#物理傷害(两数平均 ≥9)"
+
+
+def test_no_template_does_not_claim_worthless():
+    """模板只覆盖少数品类;没对上不能说成不值钱(G4:低置信度不能劝人丢)。"""
+    res = ap.appraise(ap.parse_text(RARE_DAGGER, ZH), LATEST, ZH)
+    assert res["verdict"] == "没有匹配的模板"
+    assert not any("大概率不值钱" in n for n in res["notes"])
+    assert any("不代表不值钱" in n for n in res["notes"])
+
+
+def test_gear_notes_tiers_two_number_mod_by_first_number():
+    """说明书对“附加 # 至 # 伤害”的分档按第一个数(下限)的范围;提示要用第一个数分档,不能拿平均值去套。"""
+    from poe2radar.appraise import gear_notes
+    gear = {"targets": [{"slot": "Weapon 1", "bases": [{"base": "Engraved Knife", "ilvl_min": 16, "mods": [
+        {"stat": "explicit.stat_1940865751", "zh": "附加#至#物理傷害", "trade_text": "Adds # to # Physical Damage",
+         "need": "T2", "need_level": 16, "tiers": [{"tier": 1, "level": 30, "min": 10, "max": 14},
+                                                   {"tier": 2, "level": 16, "min": 6, "max": 9}]}]}]}]}
+    notes = gear_notes(ap.parse_text(RARE_DAGGER, ZH), gear, ZH)
+    assert notes[0] == "后续有用:Weapon 1 · 附加#至#物理傷害 T2(9 至 15)✓,目标 T2;物品等级 31 够"

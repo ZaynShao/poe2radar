@@ -1,10 +1,10 @@
 {
- "div_ex": 152.39740109731446,
+ "div_ex": 150.72019795710148,
  "last_round": {
   "errors": [],
-  "results": 12,
-  "stopped": "RateLimitHit: HTTP 429,Retry-After=600;限速头={}",
-  "ts": "2026-12-15T02:05:58Z"
+  "results": 0,
+  "stopped": "NetworkError: URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+  "ts": "2026-12-15T08:06:09Z"
  },
  "league": "Conquerors of Wraeclast",
  "min_list_div": 0.05,
@@ -5635,9 +5635,9 @@
   }
  },
  "unit_div": {
-  "chaos": 0.04235495668179573,
+  "chaos": 0.039204535300051586,
   "divine": 1.0,
-  "exalted": 0.0065617916893572405
+  "exalted": 0.006634810818684192
  },
- "updated": "2026-12-15T02:05:58Z"
+ "updated": "2026-12-15T08:06:09Z"
 }

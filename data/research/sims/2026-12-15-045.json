@@ -1,0 +1,273 @@
+{
+ "build": {
+  "character_level": 43,
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "sha": "2b2deaddf866",
+  "source": "data/builds/latest.json"
+ },
+ "caveats": [
+  "引擎未计月之匕首固有词条 Lunaris Boosted",
+  "任务奖励未计,精魂在引擎里为负",
+  "面板未与游戏校准"
+ ],
+ "cli": "pob4agents 0.2.8",
+ "date": "2026-12-15",
+ "enemy_config": "引擎默认(enemyIsBoss=Pinnacle),另有说明除外",
+ "gamePatch": "1.0.0",
+ "id": "2026-12-15-045",
+ "kind": "tree",
+ "label": "天赋:可达未点天赋轮按每点收益排名(rank-wheels)",
+ "main_skills": [
+  "Shadow Assault",
+  "Blade of Night"
+ ],
+ "note": "sa/bon 是整轮点完的 DPS 变化百分比;路径节点里的 +5 属性引擎默认按力量算;穿透类只对有抗性的目标有效(引擎默认目标元素抗性 50%)",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "results": [
+  {
+   "bon": 35.777,
+   "nodes": [
+    "?: ",
+    "Cold Penetration: Damage Penetrates 6% Cold Resistance",
+    "Attribute: +5 to Strength",
+    "Lightning Penetration: Damage Penetrates 6% Lightning Resistance",
+    "Attribute: +5 to Strength",
+    "Storm Surge: Damage Penetrates 8% Cold Resistance / Damage Penetrates 15% Lightning Resistance"
+   ],
+   "notables": [
+    "Storm Surge",
+    "Storm Swell"
+   ],
+   "points": 6,
+   "sa": 29.466
+  },
+  {
+   "bon": 28.66,
+   "nodes": [
+    "Attribute: +5 to Strength",
+    "Cold Penetration: Damage Penetrates 6% Cold Resistance",
+    "Cold Penetration: Damage Penetrates 6% Cold Resistance",
+    "Exposed to the Cosmos: Damage Penetrates 18% Cold Resistance / 20% increased chance to inflict Ailments against Enemies with Exposure"
+   ],
+   "notables": [
+    "Exposed to the Cosmos"
+   ],
+   "points": 4,
+   "sa": 11.402
+  },
+  {
+   "bon": 13.488,
+   "nodes": [
+    "Lightning Penetration: Damage Penetrates 6% Lightning Resistance",
+    "Attribute: +5 to Strength",
+    "Storm Surge: Damage Penetrates 8% Cold Resistance / Damage Penetrates 15% Lightning Resistance"
+   ],
+   "notables": [
+    "Storm Surge"
+   ],
+   "points": 3,
+   "sa": 16.397
+  },
+  {
+   "bon": 14.512,
+   "nodes": [
+    "Accuracy: 8% increased Accuracy Rating",
+    "Accuracy: 8% increased Accuracy Rating",
+    "Finesse: 10% increased Accuracy Rating / Gain Accuracy Rating equal to your Intelligence"
+   ],
+   "notables": [
+    "Finesse"
+   ],
+   "points": 3,
+   "sa": 14.547
+  },
+  {
+   "bon": 33.302,
+   "nodes": [
+    "Attribute: +5 to Strength",
+    "Attribute: +5 to Strength",
+    "Attribute: +5 to Strength",
+    "Attack Damage: 10% increased Attack Damage",
+    "Attribute: +5 to Strength",
+    "Honed Blade: 15% increased Accuracy Rating / 50% increased Damage with Hits against Rare and Unique Enemies",
+    "Poison Damage: 10% increased Attack Damage"
+   ],
+   "notables": [
+    "Honed Blade"
+   ],
+   "points": 7,
+   "sa": 32.952
+  },
+  {
+   "bon": 33.123,
+   "nodes": [
+    "Chaos Damage: 13% increased Chaos Damage",
+    "Chaos Damage: 13% increased Chaos Damage",
+    "Attribute: +5 to Strength",
+    "Chaos Damage: 13% increased Chaos Damage",
+    "Attribute: +5 to Strength",
+    "Pure Chaos: Gain 11% of Damage as Extra Chaos Damage",
+    "Chaos Damage: 13% increased Chaos Damage",
+    "Attribute: +5 to Strength"
+   ],
+   "notables": [
+    "Pure Chaos"
+   ],
+   "points": 8,
+   "sa": 37.842
+  },
+  {
+   "bon": 22.289,
+   "nodes": [
+    "?: ",
+    "Cold Penetration: Damage Penetrates 6% Cold Resistance",
+    "Attribute: +5 to Strength",
+    "Attribute: +5 to Strength"
+   ],
+   "notables": [
+    "Storm Swell"
+   ],
+   "points": 4,
+   "sa": 13.07
+  },
+  {
+   "bon": 36.922,
+   "nodes": [
+    "Attribute: +5 to Strength",
+    "Lightning Penetration: Damage Penetrates 6% Lightning Resistance",
+    "Lightning Penetration: Damage Penetrates 6% Lightning Resistance",
+    "Breath of Ice: Damage Penetrates 15% Cold Resistance / +10 to Intelligence",
+    "Cold Penetration: Damage Penetrates 6% Cold Resistance",
+    "Attribute: +5 to Strength",
+    "Attribute: +5 to Strength",
+    "Breath of Lightning: Damage Penetrates 15% Lightning Resistance / +10 to Dexterity",
+    "Cold Penetration: Damage Penetrates 6% Cold Resistance"
+   ],
+   "notables": [
+    "Breath of Ice",
+    "Breath of Lightning"
+   ],
+   "points": 9,
+   "sa": 30.889
+  },
+  {
+   "bon": 12.982,
+   "nodes": [
+    "Chaos Resistance: +5% to Chaos Resistance",
+    "Chaos Damage and Resistance: 5% increased Chaos Damage / +3% to Chaos Resistance",
+    "Chaos Damage and Resistance: 5% increased Chaos Damage / +3% to Chaos Resistance",
+    "Distant Dreamer: Gain 5% of Damage as Extra Chaos Damage / +10% to Chaos Resistance / 50% reduced effect of Withered on you"
+   ],
+   "notables": [
+    "Distant Dreamer"
+   ],
+   "points": 4,
+   "sa": 15.21
+  },
+  {
+   "bon": 13.578,
+   "nodes": [
+    "Wild Storm: Gain 4% of Damage as Extra Lightning Damage / Gain 4% of Damage as Extra Cold Damage / +10 to Dexterity",
+    "Lightning Damage: 12% increased Lightning Damage",
+    "Lightning Damage: 12% increased Lightning Damage",
+    "Lightning Damage: 12% increased Lightning Damage",
+    "Lightning Damage: 12% increased Lightning Damage"
+   ],
+   "notables": [
+    "Wild Storm"
+   ],
+   "points": 5,
+   "sa": 21.52
+  },
+  {
+   "bon": 9.423,
+   "nodes": [
+    "?: ",
+    "Critical Damage: 15% increased Critical Damage Bonus",
+    "Moment of Truth: 40% increased Critical Damage Bonus if you haven't dealt a Critical Hit Recently"
+   ],
+   "notables": [
+    "Moment of Truth"
+   ],
+   "points": 3,
+   "sa": 8.392
+  },
+  {
+   "bon": 5.807,
+   "nodes": [
+    "Tenfold Attacks: 4% increased Attack Speed / 6% increased Attack Speed if you've been Hit Recently / +10 to Strength",
+    "Attack Speed: 3% increased Attack Speed"
+   ],
+   "notables": [
+    "Tenfold Attacks"
+   ],
+   "points": 2,
+   "sa": 5.883
+  },
+  {
+   "bon": 15.484,
+   "nodes": [
+    "Mana Regeneration: 10% increased Mana Regeneration Rate",
+    "Attribute: +5 to Strength",
+    "Mana Regeneration and Attack Speed: 2% increased Attack Speed / 5% increased Mana Regeneration Rate",
+    "Mana Regeneration and Attack Speed: 2% increased Attack Speed / 5% increased Mana Regeneration Rate",
+    "Chakra of Thought: 8% of Damage is taken from Mana before Life / 15% increased Attack Speed while not on Low Mana",
+    "Attribute: +5 to Strength"
+   ],
+   "notables": [
+    "Chakra of Thought"
+   ],
+   "points": 6,
+   "sa": 15.968
+  },
+  {
+   "bon": 15.714,
+   "nodes": [
+    "Blinding Strike: 10% increased Stun Buildup / 20% increased Attack Damage / 10% increased Blind Effect",
+    "Attribute: +5 to Strength",
+    "Attribute: +5 to Strength",
+    "Attribute: +5 to Strength",
+    "Attack Damage: 10% increased Attack Damage",
+    "Attack Damage: 10% increased Attack Damage"
+   ],
+   "notables": [
+    "Blinding Strike"
+   ],
+   "points": 6,
+   "sa": 15.304
+  },
+  {
+   "bon": 17.377,
+   "nodes": [
+    "Attack Damage and Combo: 5% increased Attack Damage / 5% Chance to build an additional Combo on Hit",
+    "Attribute: +5 to Strength",
+    "Attribute: +5 to Strength",
+    "Attack Damage: 10% increased Attack Damage",
+    "Attack Damage: 10% increased Attack Damage",
+    "Chakra of Impact: 20% increased Attack Damage / Skills deal 8% increased Damage per Combo consumed, up to 40%",
+    "Attribute: +5 to Strength"
+   ],
+   "notables": [
+    "Chakra of Impact"
+   ],
+   "points": 7,
+   "sa": 16.988
+  },
+  {
+   "bon": null,
+   "nodes": [
+    "Lightning Penetration: Damage Penetrates 6% Lightning Resistance",
+    "Lightning Damage: 12% increased Lightning Damage",
+    "Lightning Penetration: Damage Penetrates 6% Lightning Resistance",
+    "Lightning Damage: 12% increased Lightning Damage",
+    "Exposed to the Storm: Damage Penetrates 18% Lightning Resistance / 20% increased duration of Ailments against enemies with Exposure"
+   ],
+   "notables": [
+    "Exposed to the Storm"
+   ],
+   "points": 5,
+   "sa": 23.789
+  }
+ ],
+ "tool": "pob4agents"
+}

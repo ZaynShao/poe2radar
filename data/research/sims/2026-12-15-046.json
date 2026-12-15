@@ -1,0 +1,92 @@
+{
+ "build": {
+  "character_level": 43,
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "sha": "2b2deaddf866",
+  "source": "data/builds/latest.json"
+ },
+ "cli": "pob4agents 0.2.8",
+ "date": "2026-12-15",
+ "enemy_config": "enemyIsBoss=None",
+ "gamePatch": "1.0.0",
+ "id": "2026-12-15-046",
+ "kind": "sensitivity",
+ "label": "单条词缀敏感度·普通怪口径(enemyIsBoss=None)",
+ "note": "同 044,敌人设为普通怪",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "results": {
+  "+1 to Level of all Melee Skills": {
+   "Blade of Night": {
+    "CombinedDPS": 6.48
+   },
+   "Shadow Assault": {
+    "CombinedDPS": 4.11
+   }
+  },
+  "+100 to Accuracy Rating": {
+   "Blade of Night": {},
+   "Shadow Assault": {}
+  },
+  "+2 to Level of all Melee Skills": {
+   "Blade of Night": {
+    "CombinedDPS": 11.64
+   },
+   "Shadow Assault": {
+    "CombinedDPS": 10.43
+   }
+  },
+  "+20 to Dexterity": {
+   "Blade of Night": {},
+   "Shadow Assault": {}
+  },
+  "10% increased Attack Speed": {
+   "Blade of Night": {
+    "CombinedDPS": 8.39
+   },
+   "Shadow Assault": {
+    "CombinedDPS": 8.43
+   }
+  },
+  "20% increased Critical Hit Chance": {
+   "Blade of Night": {
+    "CombinedDPS": 2.94
+   },
+   "Shadow Assault": {
+    "CombinedDPS": 3.03
+   }
+  },
+  "20% increased Physical Damage": {
+   "Blade of Night": {
+    "CombinedDPS": 4.26
+   },
+   "Shadow Assault": {
+    "CombinedDPS": 4.88
+   }
+  },
+  "Adds 1 to 40 Lightning Damage to Attacks": {
+   "Blade of Night": {
+    "CombinedDPS": 20
+   },
+   "Shadow Assault": {
+    "CombinedDPS": 30.11
+   }
+  },
+  "Adds 10 to 16 Cold Damage to Attacks": {
+   "Blade of Night": {
+    "CombinedDPS": 21.99
+   },
+   "Shadow Assault": {
+    "CombinedDPS": 20.19
+   }
+  },
+  "Adds 10 to 16 Physical Damage to Attacks": {
+   "Blade of Night": {
+    "CombinedDPS": 19.79
+   },
+   "Shadow Assault": {
+    "CombinedDPS": 17.49
+   }
+  }
+ },
+ "tool": "pob4agents"
+}

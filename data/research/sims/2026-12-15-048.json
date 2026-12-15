@@ -1,0 +1,832 @@
+{
+ "build": {
+  "character_level": 43,
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "sha": "2b2deaddf866",
+  "source": "data/builds/latest.json"
+ },
+ "cli": "pob4agents 0.2.8",
+ "date": "2026-12-15",
+ "gamePatch": "1.0.0",
+ "id": "2026-12-15-048",
+ "kind": "support-swap",
+ "label": "辅助宝石替换与加孔对照(暗影突袭、夜刃)",
+ "note": "改存档里的辅助宝石后重新载入算主 DPS;Crescendo I 与 Concentrated Area 在引擎里对暗影突袭主击为 0,所以“换掉它们”的增益是相对引擎口径,游戏里它们的真实作用(终结击连用、Shade 冲刺的范围伤害)没算",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "results": [
+  {
+   "None": {
+    "after": 440.32142863122,
+    "before": 378.08369256753,
+    "deltaPct": 16.46,
+    "gems_after": [
+     "Shadow Assault",
+     "Crescendo I",
+     "Close Combat I",
+     "Lightning Attunement"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.28888
+   },
+   "Pinnacle": {
+    "after": 170.79839973604,
+    "before": 142.3733828129,
+    "deltaPct": 19.97,
+    "gems_after": [
+     "Shadow Assault",
+     "Crescendo I",
+     "Close Combat I",
+     "Lightning Attunement"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.28888
+   },
+   "add": [
+    "Lightning Attunement"
+   ],
+   "config": [],
+   "label": "暗影突袭:Concentrated Area → Lightning Attunement",
+   "remove": [
+    "Concentrated Area"
+   ],
+   "skill": "Shadow Assault"
+  },
+  {
+   "None": {
+    "after": 425.90966034545,
+    "before": 378.08369256753,
+    "deltaPct": 12.65,
+    "gems_after": [
+     "Shadow Assault",
+     "Crescendo I",
+     "Close Combat I",
+     "Rapid Attacks I"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.5773942857143
+   },
+   "Pinnacle": {
+    "after": 160.32133375033,
+    "before": 142.3733828129,
+    "deltaPct": 12.61,
+    "gems_after": [
+     "Shadow Assault",
+     "Crescendo I",
+     "Close Combat I",
+     "Rapid Attacks I"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.5773942857143
+   },
+   "add": [
+    "Rapid Attacks I"
+   ],
+   "config": [],
+   "label": "暗影突袭:Concentrated Area → Rapid Attacks I",
+   "remove": [
+    "Concentrated Area"
+   ],
+   "skill": "Shadow Assault"
+  },
+  {
+   "None": {
+    "after": 420.00490529204,
+    "before": 378.08369256753,
+    "deltaPct": 11.09,
+    "gems_after": [
+     "Shadow Assault",
+     "Crescendo I",
+     "Close Combat I",
+     "Elemental Armament I"
+    ],
+    "mana_after": 16,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.28888
+   },
+   "Pinnacle": {
+    "after": 160.04001927599,
+    "before": 142.3733828129,
+    "deltaPct": 12.41,
+    "gems_after": [
+     "Shadow Assault",
+     "Crescendo I",
+     "Close Combat I",
+     "Elemental Armament I"
+    ],
+    "mana_after": 16,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.28888
+   },
+   "add": [
+    "Elemental Armament I"
+   ],
+   "config": [],
+   "label": "暗影突袭:Concentrated Area → Elemental Armament I",
+   "remove": [
+    "Concentrated Area"
+   ],
+   "skill": "Shadow Assault"
+  },
+  {
+   "None": {
+    "after": 423.21205063122,
+    "before": 378.08369256753,
+    "deltaPct": 11.94,
+    "gems_after": [
+     "Shadow Assault",
+     "Crescendo I",
+     "Close Combat I",
+     "Cold Attunement"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.28888
+   },
+   "Pinnacle": {
+    "after": 163.93082844799,
+    "before": 142.3733828129,
+    "deltaPct": 15.14,
+    "gems_after": [
+     "Shadow Assault",
+     "Crescendo I",
+     "Close Combat I",
+     "Cold Attunement"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.28888
+   },
+   "add": [
+    "Cold Attunement"
+   ],
+   "config": [],
+   "label": "暗影突袭:Concentrated Area → Cold Attunement",
+   "remove": [
+    "Concentrated Area"
+   ],
+   "skill": "Shadow Assault"
+  },
+  {
+   "None": {
+    "after": 473.50137756753,
+    "before": 378.08369256753,
+    "deltaPct": 25.24,
+    "gems_after": [
+     "Shadow Assault",
+     "Crescendo I",
+     "Close Combat I",
+     "Chaos Attunement"
+    ],
+    "mana_after": 16,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.28888
+   },
+   "Pinnacle": {
+    "after": 224.7705822392,
+    "before": 142.3733828129,
+    "deltaPct": 57.87,
+    "gems_after": [
+     "Shadow Assault",
+     "Crescendo I",
+     "Close Combat I",
+     "Chaos Attunement"
+    ],
+    "mana_after": 16,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.28888
+   },
+   "add": [
+    "Chaos Attunement"
+   ],
+   "config": [],
+   "label": "暗影突袭:Concentrated Area → Chaos Attunement(3 阶)",
+   "remove": [
+    "Concentrated Area"
+   ],
+   "skill": "Shadow Assault"
+  },
+  {
+   "None": {
+    "after": 378.08369256753,
+    "before": 378.08369256753,
+    "deltaPct": 0.0,
+    "gems_after": [
+     "Shadow Assault",
+     "Crescendo I",
+     "Close Combat I",
+     "Heightened Accuracy I"
+    ],
+    "mana_after": 15,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.28888
+   },
+   "Pinnacle": {
+    "after": 161.84640311653,
+    "before": 142.3733828129,
+    "deltaPct": 13.68,
+    "gems_after": [
+     "Shadow Assault",
+     "Crescendo I",
+     "Close Combat I",
+     "Heightened Accuracy I"
+    ],
+    "mana_after": 15,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.28888
+   },
+   "add": [
+    "Heightened Accuracy I"
+   ],
+   "config": [],
+   "label": "暗影突袭:Concentrated Area → Heightened Accuracy I",
+   "remove": [
+    "Concentrated Area"
+   ],
+   "skill": "Shadow Assault"
+  },
+  {
+   "None": {
+    "after": 440.32142863122,
+    "before": 378.08369256753,
+    "deltaPct": 16.46,
+    "gems_after": [
+     "Shadow Assault",
+     "Crescendo I",
+     "Concentrated Area",
+     "Close Combat I",
+     "Lightning Attunement"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.28888
+   },
+   "Pinnacle": {
+    "after": 170.79839973604,
+    "before": 142.3733828129,
+    "deltaPct": 19.97,
+    "gems_after": [
+     "Shadow Assault",
+     "Crescendo I",
+     "Concentrated Area",
+     "Close Combat I",
+     "Lightning Attunement"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.28888
+   },
+   "add": [
+    "Lightning Attunement"
+   ],
+   "config": [],
+   "label": "暗影突袭:多一个孔,加 Lightning Attunement",
+   "remove": [],
+   "skill": "Shadow Assault"
+  },
+  {
+   "None": {
+    "after": 495.86042149293,
+    "before": 378.08369256753,
+    "deltaPct": 31.15,
+    "gems_after": [
+     "Shadow Assault",
+     "Crescendo I",
+     "Concentrated Area",
+     "Close Combat I",
+     "Lightning Attunement",
+     "Rapid Attacks I"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.5773942857143
+   },
+   "Pinnacle": {
+    "after": 192.32807161551,
+    "before": 142.3733828129,
+    "deltaPct": 35.09,
+    "gems_after": [
+     "Shadow Assault",
+     "Crescendo I",
+     "Concentrated Area",
+     "Close Combat I",
+     "Lightning Attunement",
+     "Rapid Attacks I"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.5773942857143
+   },
+   "add": [
+    "Lightning Attunement",
+    "Rapid Attacks I"
+   ],
+   "config": [],
+   "label": "暗影突袭:多两个孔,加 Lightning Attunement + Rapid Attacks I",
+   "remove": [],
+   "skill": "Shadow Assault"
+  },
+  {
+   "None": {
+    "after": 457.81457909679,
+    "before": 378.08369256753,
+    "deltaPct": 21.09,
+    "gems_after": [
+     "Shadow Assault",
+     "Concentrated Area",
+     "Close Combat I",
+     "Crescendo II"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.7697371428571
+   },
+   "Pinnacle": {
+    "after": 172.2868490784,
+    "before": 142.3733828129,
+    "deltaPct": 21.01,
+    "gems_after": [
+     "Shadow Assault",
+     "Concentrated Area",
+     "Close Combat I",
+     "Crescendo II"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.7697371428571
+   },
+   "add": [
+    "Crescendo II"
+   ],
+   "config": [],
+   "label": "暗影突袭:Crescendo I → Crescendo II(4 阶,以后)",
+   "remove": [
+    "Crescendo I"
+   ],
+   "skill": "Shadow Assault"
+  },
+  {
+   "None": {
+    "after": 519.7916190633,
+    "before": 501.71401334901,
+    "deltaPct": 3.6,
+    "gems_after": [
+     "Blade of Night",
+     "Ice Bite II",
+     "Lightning Attunement"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.1682285714286
+   },
+   "Pinnacle": {
+    "after": 197.03559730054,
+    "before": 188.82687093883,
+    "deltaPct": 4.35,
+    "gems_after": [
+     "Blade of Night",
+     "Ice Bite II",
+     "Lightning Attunement"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.1682285714286
+   },
+   "add": [
+    "Lightning Attunement"
+   ],
+   "config": [],
+   "label": "夜刃:Cold Attunement → Lightning Attunement(没冻结时)",
+   "remove": [
+    "Cold Attunement"
+   ],
+   "skill": "Blade of Night"
+  },
+  {
+   "None": {
+    "after": 602.07589334901,
+    "before": 666.28256192044,
+    "deltaPct": -9.64,
+    "gems_after": [
+     "Blade of Night",
+     "Ice Bite II",
+     "Lightning Attunement"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.1682285714286
+   },
+   "Pinnacle": {
+    "after": 232.55478733569,
+    "before": 260.37795033711,
+    "deltaPct": -10.69,
+    "gems_after": [
+     "Blade of Night",
+     "Ice Bite II",
+     "Lightning Attunement"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.1682285714286
+   },
+   "add": [
+    "Lightning Attunement"
+   ],
+   "config": [
+    [
+     "conditionFrozenEnemyRecently",
+     "true"
+    ]
+   ],
+   "label": "夜刃:Cold Attunement → Lightning Attunement(冻结生效时)",
+   "remove": [
+    "Cold Attunement"
+   ],
+   "skill": "Blade of Night"
+  },
+  {
+   "None": {
+    "after": 563.26226665869,
+    "before": 501.71401334901,
+    "deltaPct": 12.27,
+    "gems_after": [
+     "Blade of Night",
+     "Cold Attunement",
+     "Rapid Attacks I"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.4340114285714
+   },
+   "Pinnacle": {
+    "after": 211.97396915752,
+    "before": 188.82687093883,
+    "deltaPct": 12.26,
+    "gems_after": [
+     "Blade of Night",
+     "Cold Attunement",
+     "Rapid Attacks I"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.4340114285714
+   },
+   "add": [
+    "Rapid Attacks I"
+   ],
+   "config": [],
+   "label": "夜刃:Ice Bite II → Rapid Attacks I(没冻结时)",
+   "remove": [
+    "Ice Bite II"
+   ],
+   "skill": "Blade of Night"
+  },
+  {
+   "None": {
+    "after": 563.26226665869,
+    "before": 666.28256192044,
+    "deltaPct": -15.46,
+    "gems_after": [
+     "Blade of Night",
+     "Cold Attunement",
+     "Rapid Attacks I"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.4340114285714
+   },
+   "Pinnacle": {
+    "after": 211.97396915752,
+    "before": 260.37795033711,
+    "deltaPct": -18.59,
+    "gems_after": [
+     "Blade of Night",
+     "Cold Attunement",
+     "Rapid Attacks I"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.4340114285714
+   },
+   "add": [
+    "Rapid Attacks I"
+   ],
+   "config": [
+    [
+     "conditionFrozenEnemyRecently",
+     "true"
+    ]
+   ],
+   "label": "夜刃:Ice Bite II → Rapid Attacks I(冻结生效时,等于丢掉 Ice Bite)",
+   "remove": [
+    "Ice Bite II"
+   ],
+   "skill": "Blade of Night"
+  },
+  {
+   "None": {
+    "after": 561.13034241856,
+    "before": 501.71401334901,
+    "deltaPct": 11.84,
+    "gems_after": [
+     "Blade of Night",
+     "Cold Attunement",
+     "Elemental Armament I"
+    ],
+    "mana_after": 15,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.1682285714286
+   },
+   "Pinnacle": {
+    "after": 214.09083316795,
+    "before": 188.82687093883,
+    "deltaPct": 13.38,
+    "gems_after": [
+     "Blade of Night",
+     "Cold Attunement",
+     "Elemental Armament I"
+    ],
+    "mana_after": 15,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.1682285714286
+   },
+   "add": [
+    "Elemental Armament I"
+   ],
+   "config": [],
+   "label": "夜刃:Ice Bite II → Elemental Armament I(没冻结时)",
+   "remove": [
+    "Ice Bite II"
+   ],
+   "skill": "Blade of Night"
+  },
+  {
+   "None": {
+    "after": 452.82937268485,
+    "before": 501.71401334901,
+    "deltaPct": -9.74,
+    "gems_after": [
+     "Blade of Night",
+     "Cold Attunement",
+     "Lightning Attunement"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.1682285714286
+   },
+   "Pinnacle": {
+    "after": 167.72648656,
+    "before": 188.82687093883,
+    "deltaPct": -11.17,
+    "gems_after": [
+     "Blade of Night",
+     "Cold Attunement",
+     "Lightning Attunement"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.1682285714286
+   },
+   "add": [
+    "Lightning Attunement"
+   ],
+   "config": [],
+   "label": "夜刃:Ice Bite II → Lightning Attunement(与 Cold Attunement 并存,没冻结时)",
+   "remove": [
+    "Ice Bite II"
+   ],
+   "skill": "Blade of Night"
+  },
+  {
+   "None": {
+    "after": 583.55583694441,
+    "before": 501.71401334901,
+    "deltaPct": 16.31,
+    "gems_after": [
+     "Blade of Night",
+     "Lightning Attunement",
+     "Rapid Attacks I"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.4340114285714
+   },
+   "Pinnacle": {
+    "after": 221.18892649261,
+    "before": 188.82687093883,
+    "deltaPct": 17.14,
+    "gems_after": [
+     "Blade of Night",
+     "Lightning Attunement",
+     "Rapid Attacks I"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.4340114285714
+   },
+   "add": [
+    "Lightning Attunement",
+    "Rapid Attacks I"
+   ],
+   "config": [],
+   "label": "夜刃:两颗都换成 Lightning Attunement + Rapid Attacks I(换掉月之匕首后的无冻结配置)",
+   "remove": [
+    "Ice Bite II",
+    "Cold Attunement"
+   ],
+   "skill": "Blade of Night"
+  },
+  {
+   "None": {
+    "after": 563.26226665869,
+    "before": 501.71401334901,
+    "deltaPct": 12.27,
+    "gems_after": [
+     "Blade of Night",
+     "Cold Attunement",
+     "Ice Bite II",
+     "Rapid Attacks I"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.4340114285714
+   },
+   "Pinnacle": {
+    "after": 211.97396915752,
+    "before": 188.82687093883,
+    "deltaPct": 12.26,
+    "gems_after": [
+     "Blade of Night",
+     "Cold Attunement",
+     "Ice Bite II",
+     "Rapid Attacks I"
+    ],
+    "mana_after": 13,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.4340114285714
+   },
+   "add": [
+    "Rapid Attacks I"
+   ],
+   "config": [],
+   "label": "夜刃:多一个孔,加 Rapid Attacks I",
+   "remove": [],
+   "skill": "Blade of Night"
+  },
+  {
+   "None": {
+    "after": 561.13034241856,
+    "before": 501.71401334901,
+    "deltaPct": 11.84,
+    "gems_after": [
+     "Blade of Night",
+     "Cold Attunement",
+     "Ice Bite II",
+     "Elemental Armament I"
+    ],
+    "mana_after": 15,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.1682285714286
+   },
+   "Pinnacle": {
+    "after": 214.09083316795,
+    "before": 188.82687093883,
+    "deltaPct": 13.38,
+    "gems_after": [
+     "Blade of Night",
+     "Cold Attunement",
+     "Ice Bite II",
+     "Elemental Armament I"
+    ],
+    "mana_after": 15,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.1682285714286
+   },
+   "add": [
+    "Elemental Armament I"
+   ],
+   "config": [],
+   "label": "夜刃:多一个孔,加 Elemental Armament I",
+   "remove": [],
+   "skill": "Blade of Night"
+  },
+  {
+   "None": {
+    "after": 569.80154990772,
+    "before": 501.71401334901,
+    "deltaPct": 13.57,
+    "gems_after": [
+     "Blade of Night",
+     "Cold Attunement",
+     "Ice Bite II",
+     "Close Combat I"
+    ],
+    "mana_after": 15,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.1682285714286
+   },
+   "Pinnacle": {
+    "after": 212.37453000296,
+    "before": 188.82687093883,
+    "deltaPct": 12.47,
+    "gems_after": [
+     "Blade of Night",
+     "Cold Attunement",
+     "Ice Bite II",
+     "Close Combat I"
+    ],
+    "mana_after": 15,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.1682285714286
+   },
+   "add": [
+    "Close Combat I"
+   ],
+   "config": [],
+   "label": "夜刃:多一个孔,加 Close Combat I",
+   "remove": [],
+   "skill": "Blade of Night"
+  },
+  {
+   "None": {
+    "after": 612.04974477758,
+    "before": 501.71401334901,
+    "deltaPct": 21.99,
+    "gems_after": [
+     "Blade of Night",
+     "Cold Attunement",
+     "Ice Bite II",
+     "Chaos Attunement"
+    ],
+    "mana_after": 15,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.1682285714286
+   },
+   "Pinnacle": {
+    "after": 284.89162275197,
+    "before": 188.82687093883,
+    "deltaPct": 50.87,
+    "gems_after": [
+     "Blade of Night",
+     "Cold Attunement",
+     "Ice Bite II",
+     "Chaos Attunement"
+    ],
+    "mana_after": 15,
+    "mana_before": 13,
+    "new_warnings": [],
+    "speed_after": 2.1682285714286
+   },
+   "add": [
+    "Chaos Attunement"
+   ],
+   "config": [],
+   "label": "夜刃:多一个孔,加 Chaos Attunement(3 阶)",
+   "remove": [],
+   "skill": "Blade of Night"
+  }
+ ],
+ "tool": "pob4agents"
+}

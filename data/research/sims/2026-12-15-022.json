@@ -1,0 +1,527 @@
+{
+ "build": {
+  "character_level": 43,
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "sha": "2b2deaddf866",
+  "source": "data/builds/latest.json"
+ },
+ "caveats": [
+  "引擎未计月之匕首固有词条 Lunaris Boosted",
+  "任务奖励(精魂/抗性/生命)未计,精魂在引擎里为负",
+  "面板未与游戏校准",
+  "候选件是按说明书档位中值构造的假想件,不是市场上的具体物品"
+ ],
+ "cli": "pob4agents 0.2.8",
+ "date": "2026-12-15",
+ "enemy_configs": {
+  "None": "enemyIsBoss=None(普通怪)",
+  "Pinnacle": "引擎默认(enemyIsBoss=Pinnacle)"
+ },
+ "gamePatch": "1.0.0",
+ "id": "2026-12-15-022",
+ "item_text": "Rarity: RARE\nSim W1-D\nPhantom Kris\nItem Level: 50\nImplicits: 1\n+6 to Maximum Darkness\n122% increased Physical Damage\nAdds 12 to 22 Physical Damage\nAdds 2 to 57 Lightning Damage\n18% increased Attack Speed\n\n---\nRarity: RARE\nSim W2-D\nPhantom Kris\nItem Level: 50\nImplicits: 1\n+6 to Maximum Darkness\n122% increased Physical Damage\nAdds 12 to 22 Physical Damage\nAdds 2 to 57 Lightning Damage\n18% increased Attack Speed\n\n---\nRarity: RARE\nSim G-B\nRope Cuffs\nItem Level: 43\nImplicits: 0\nAdds 5 to 10 Physical Damage to Attacks\nAdds 1 to 25 Lightning damage to Attacks\n+70 to maximum Life\n9% increased Attack Speed\n+23% to Cold Resistance\n\n---\nRarity: RARE\nSim R2-A\nSapphire Ring\nItem Level: 43\nImplicits: 1\n+25% to Cold Resistance\nAdds 5 to 10 Physical Damage to Attacks\nAdds 1 to 25 Lightning damage to Attacks\n+70 to maximum Life\n+23% to Cold Resistance\n\n---\nRarity: RARE\nSim R1-A\nRuby Ring\nItem Level: 43\nImplicits: 1\n+25% to Fire Resistance\nAdds 5 to 10 Physical Damage to Attacks\nAdds 1 to 25 Lightning damage to Attacks\n+70 to maximum Life\n+23% to Cold Resistance\n\n---\nRarity: RARE\nSim A-A\nLapis Amulet\nItem Level: 43\nImplicits: 1\n+15 to Intelligence\n+90 to maximum Life\n+1 to Level of all Melee Skills\n+20 to Intelligence\n",
+ "kind": "equip-combo",
+ "label": "套 2:49 级(两把幻影曲刃 + 手套 G-B + 两个戒指 + 项链 +1)",
+ "main_skills": [
+  "Shadow Assault",
+  "Blade of Night"
+ ],
+ "note": "多件同时换",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "results": {
+  "Blade of Night|None": {
+   "baseline_dps": 501.71401334901,
+   "dps_key": "CombinedDPS",
+   "load_warnings": [
+    "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+   ],
+   "metrics": {
+    "AverageDamage": {
+     "after": 598.52342755796,
+     "before": 231.23232179292,
+     "delta": 367.29110576503996,
+     "deltaPct": 158.84
+    },
+    "ColdMaximumHitTaken": {
+     "after": 1924,
+     "before": 719,
+     "delta": 1205,
+     "deltaPct": 167.59
+    },
+    "ColdResist": {
+     "after": 34,
+     "before": -51,
+     "delta": 85,
+     "deltaPct": 166.67
+    },
+    "CombinedDPS": {
+     "after": 1645.3169614197,
+     "before": 501.71401334901,
+     "delta": 1143.60294807069,
+     "deltaPct": 227.94
+    },
+    "Dex": {
+     "after": 56,
+     "before": 62,
+     "delta": -6,
+     "deltaPct": -9.68
+    },
+    "FireMaximumHitTaken": {
+     "after": 941,
+     "before": 829,
+     "delta": 112,
+     "deltaPct": 13.51
+    },
+    "FireResist": {
+     "after": -35,
+     "before": -31,
+     "delta": -4,
+     "deltaPct": -12.9
+    },
+    "Int": {
+     "after": 96,
+     "before": 127,
+     "delta": -31,
+     "deltaPct": -24.41
+    },
+    "Life": {
+     "after": 1130,
+     "before": 946,
+     "delta": 184,
+     "deltaPct": 19.45
+    },
+    "LightningMaximumHitTaken": {
+     "after": 1165,
+     "before": 1724,
+     "delta": -559,
+     "deltaPct": -32.42
+    },
+    "LightningResist": {
+     "after": -9,
+     "before": 37,
+     "delta": -46,
+     "deltaPct": -124.32
+    },
+    "Mana": {
+     "after": 404,
+     "before": 506,
+     "delta": -102,
+     "deltaPct": -20.16
+    },
+    "ManaCost": {
+     "after": 14,
+     "before": 13,
+     "delta": 1,
+     "deltaPct": 7.69
+    },
+    "PhysicalMaximumHitTaken": {
+     "after": 1298,
+     "before": 1114,
+     "delta": 184,
+     "deltaPct": 16.52
+    },
+    "Speed": {
+     "after": 2.74896,
+     "before": 2.1682285714286,
+     "delta": 0.5807314285713998,
+     "deltaPct": 26.78
+    },
+    "TotalDPS": {
+     "after": 1645.3169614197,
+     "before": 501.36452674918,
+     "delta": 1143.95243467052,
+     "deltaPct": 228.17
+    },
+    "TotalEHP": {
+     "after": 1419.123379428,
+     "before": 1114.8870009207,
+     "delta": 304.23637850729983,
+     "deltaPct": 27.29
+    }
+   },
+   "warnings": [
+    "You do not meet the Strength requirement of your total Strength support gems.",
+    "You do not meet the Dexterity requirement of Sim W1-D, Phantom Kris",
+    "Your unreserved Spirit is negative",
+    "You have too many gem groups allocated. Max allowed is 9. You have 11 non-item/non-granted gem groups allocated."
+   ]
+  },
+  "Blade of Night|Pinnacle": {
+   "baseline_dps": 188.82687093883,
+   "dps_key": "CombinedDPS",
+   "load_warnings": [
+    "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+   ],
+   "metrics": {
+    "AverageDamage": {
+     "after": 214.45714564697,
+     "before": 87.086132869407,
+     "delta": 127.371012777563,
+     "deltaPct": 146.26
+    },
+    "ColdMaximumHitTaken": {
+     "after": 1841,
+     "before": 719,
+     "delta": 1122,
+     "deltaPct": 156.05
+    },
+    "ColdResist": {
+     "after": 34,
+     "before": -51,
+     "delta": 85,
+     "deltaPct": 166.67
+    },
+    "CombinedDPS": {
+     "after": 589.5341150977,
+     "before": 188.82687093883,
+     "delta": 400.70724415887,
+     "deltaPct": 212.21
+    },
+    "CritChance": {
+     "after": 11.7,
+     "before": 12.375,
+     "delta": -0.6750000000000007,
+     "deltaPct": -5.45
+    },
+    "Dex": {
+     "after": 56,
+     "before": 62,
+     "delta": -6,
+     "deltaPct": -9.68
+    },
+    "FireMaximumHitTaken": {
+     "after": 941,
+     "before": 829,
+     "delta": 112,
+     "deltaPct": 13.51
+    },
+    "FireResist": {
+     "after": -35,
+     "before": -31,
+     "delta": -4,
+     "deltaPct": -12.9
+    },
+    "HitChance": {
+     "after": 78,
+     "before": 82.5,
+     "delta": -4.5,
+     "deltaPct": -5.45
+    },
+    "Int": {
+     "after": 96,
+     "before": 127,
+     "delta": -31,
+     "deltaPct": -24.41
+    },
+    "Life": {
+     "after": 1130,
+     "before": 946,
+     "delta": 184,
+     "deltaPct": 19.45
+    },
+    "LightningMaximumHitTaken": {
+     "after": 1165,
+     "before": 1645,
+     "delta": -480,
+     "deltaPct": -29.18
+    },
+    "LightningResist": {
+     "after": -9,
+     "before": 37,
+     "delta": -46,
+     "deltaPct": -124.32
+    },
+    "Mana": {
+     "after": 404,
+     "before": 506,
+     "delta": -102,
+     "deltaPct": -20.16
+    },
+    "ManaCost": {
+     "after": 14,
+     "before": 13,
+     "delta": 1,
+     "deltaPct": 7.69
+    },
+    "PhysicalMaximumHitTaken": {
+     "after": 1298,
+     "before": 1114,
+     "delta": 184,
+     "deltaPct": 16.52
+    },
+    "Speed": {
+     "after": 2.74896,
+     "before": 2.1682285714286,
+     "delta": 0.5807314285713998,
+     "deltaPct": 26.78
+    },
+    "TotalDPS": {
+     "after": 589.5341150977,
+     "before": 188.82264146267,
+     "delta": 400.71147363503,
+     "deltaPct": 212.22
+    },
+    "TotalEHP": {
+     "after": 1167.8427207816,
+     "before": 917.41871467584,
+     "delta": 250.4240061057601,
+     "deltaPct": 27.3
+    }
+   },
+   "warnings": [
+    "You do not meet the Strength requirement of your total Strength support gems.",
+    "You do not meet the Dexterity requirement of Sim W1-D, Phantom Kris",
+    "Your unreserved Spirit is negative",
+    "You have too many gem groups allocated. Max allowed is 9. You have 11 non-item/non-granted gem groups allocated."
+   ]
+  },
+  "Shadow Assault|None": {
+   "baseline_dps": 378.08369256753,
+   "dps_key": "CombinedDPS",
+   "load_warnings": [
+    "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+   ],
+   "metrics": {
+    "AverageDamage": {
+     "after": 441.10352742838,
+     "before": 164.66189095143,
+     "delta": 276.44163647695,
+     "deltaPct": 167.88
+    },
+    "ColdMaximumHitTaken": {
+     "after": 1924,
+     "before": 719,
+     "delta": 1205,
+     "deltaPct": 167.59
+    },
+    "ColdResist": {
+     "after": 34,
+     "before": -51,
+     "delta": 85,
+     "deltaPct": 166.67
+    },
+    "CombinedDPS": {
+     "after": 1285.6226969017,
+     "before": 378.08369256753,
+     "delta": 907.5390043341699,
+     "deltaPct": 240.04
+    },
+    "Dex": {
+     "after": 56,
+     "before": 62,
+     "delta": -6,
+     "deltaPct": -9.68
+    },
+    "FireMaximumHitTaken": {
+     "after": 941,
+     "before": 829,
+     "delta": 112,
+     "deltaPct": 13.51
+    },
+    "FireResist": {
+     "after": -35,
+     "before": -31,
+     "delta": -4,
+     "deltaPct": -12.9
+    },
+    "Int": {
+     "after": 96,
+     "before": 127,
+     "delta": -31,
+     "deltaPct": -24.41
+    },
+    "Life": {
+     "after": 1130,
+     "before": 946,
+     "delta": 184,
+     "deltaPct": 19.45
+    },
+    "LightningMaximumHitTaken": {
+     "after": 1165,
+     "before": 1724,
+     "delta": -559,
+     "deltaPct": -32.42
+    },
+    "LightningResist": {
+     "after": -9,
+     "before": 37,
+     "delta": -46,
+     "deltaPct": -124.32
+    },
+    "Mana": {
+     "after": 404,
+     "before": 506,
+     "delta": -102,
+     "deltaPct": -20.16
+    },
+    "ManaCost": {
+     "after": 15,
+     "before": 13,
+     "delta": 2,
+     "deltaPct": 15.38
+    },
+    "PhysicalMaximumHitTaken": {
+     "after": 1298,
+     "before": 1114,
+     "delta": 184,
+     "deltaPct": 16.52
+    },
+    "Speed": {
+     "after": 2.91456,
+     "before": 2.28888,
+     "delta": 0.62568,
+     "deltaPct": 27.34
+    },
+    "TotalDPS": {
+     "after": 1285.6226969017,
+     "before": 376.89130896091,
+     "delta": 908.73138794079,
+     "deltaPct": 241.11
+    },
+    "TotalEHP": {
+     "after": 1419.123379428,
+     "before": 1114.8870009207,
+     "delta": 304.23637850729983,
+     "deltaPct": 27.29
+    }
+   },
+   "warnings": [
+    "You do not meet the Strength requirement of your total Strength support gems.",
+    "You do not meet the Dexterity requirement of Sim W1-D, Phantom Kris",
+    "Your unreserved Spirit is negative",
+    "You have too many gem groups allocated. Max allowed is 9. You have 11 non-item/non-granted gem groups allocated."
+   ]
+  },
+  "Shadow Assault|Pinnacle": {
+   "baseline_dps": 142.3733828129,
+   "dps_key": "CombinedDPS",
+   "load_warnings": [
+    "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+   ],
+   "metrics": {
+    "AverageDamage": {
+     "after": 147.0848123343,
+     "before": 62.1968615625,
+     "delta": 84.8879507718,
+     "deltaPct": 136.48
+    },
+    "ColdMaximumHitTaken": {
+     "after": 1841,
+     "before": 719,
+     "delta": 1122,
+     "deltaPct": 156.05
+    },
+    "ColdResist": {
+     "after": 34,
+     "before": -51,
+     "delta": 85,
+     "deltaPct": 166.67
+    },
+    "CombinedDPS": {
+     "after": 428.68751063706,
+     "before": 142.3733828129,
+     "delta": 286.31412782416,
+     "deltaPct": 201.1
+    },
+    "CritChance": {
+     "after": 11.7,
+     "before": 12.375,
+     "delta": -0.6750000000000007,
+     "deltaPct": -5.45
+    },
+    "Dex": {
+     "after": 56,
+     "before": 62,
+     "delta": -6,
+     "deltaPct": -9.68
+    },
+    "FireMaximumHitTaken": {
+     "after": 941,
+     "before": 829,
+     "delta": 112,
+     "deltaPct": 13.51
+    },
+    "FireResist": {
+     "after": -35,
+     "before": -31,
+     "delta": -4,
+     "deltaPct": -12.9
+    },
+    "HitChance": {
+     "after": 78,
+     "before": 82.5,
+     "delta": -4.5,
+     "deltaPct": -5.45
+    },
+    "Int": {
+     "after": 96,
+     "before": 127,
+     "delta": -31,
+     "deltaPct": -24.41
+    },
+    "Life": {
+     "after": 1130,
+     "before": 946,
+     "delta": 184,
+     "deltaPct": 19.45
+    },
+    "LightningMaximumHitTaken": {
+     "after": 1165,
+     "before": 1645,
+     "delta": -480,
+     "deltaPct": -29.18
+    },
+    "LightningResist": {
+     "after": -9,
+     "before": 37,
+     "delta": -46,
+     "deltaPct": -124.32
+    },
+    "Mana": {
+     "after": 404,
+     "before": 506,
+     "delta": -102,
+     "deltaPct": -20.16
+    },
+    "ManaCost": {
+     "after": 15,
+     "before": 13,
+     "delta": 2,
+     "deltaPct": 15.38
+    },
+    "PhysicalMaximumHitTaken": {
+     "after": 1298,
+     "before": 1114,
+     "delta": 184,
+     "deltaPct": 16.52
+    },
+    "Speed": {
+     "after": 2.91456,
+     "before": 2.28888,
+     "delta": 0.62568,
+     "deltaPct": 27.34
+    },
+    "TotalDPS": {
+     "after": 428.68751063706,
+     "before": 142.36115249318,
+     "delta": 286.32635814388,
+     "deltaPct": 201.13
+    },
+    "TotalEHP": {
+     "after": 1167.8427207816,
+     "before": 917.41871467584,
+     "delta": 250.4240061057601,
+     "deltaPct": 27.3
+    }
+   },
+   "warnings": [
+    "You do not meet the Strength requirement of your total Strength support gems.",
+    "You do not meet the Dexterity requirement of Sim W1-D, Phantom Kris",
+    "Your unreserved Spirit is negative",
+    "You have too many gem groups allocated. Max allowed is 9. You have 11 non-item/non-granted gem groups allocated."
+   ]
+  }
+ },
+ "slot": "Weapon 1+Weapon 2+Gloves+Ring 2+Ring 1+Amulet",
+ "tool": "pob4agents"
+}

@@ -2935,6 +2935,9 @@
      "type": "Runeforged Buckled Wraps"
     },
     {
+     "type": "Runemastered Buckled Wraps"
+    },
+    {
      "type": "Furtive Wraps"
     },
     {
@@ -4430,6 +4433,9 @@
     },
     {
      "type": "Grand Targe"
+    },
+    {
+     "type": "Runeforged Grand Targe"
     },
     {
      "type": "Ironwood Targe"
@@ -6573,6 +6579,14 @@
      "name": "Killjoy",
      "text": "Killjoy Buckled Wraps",
      "type": "Buckled Wraps"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
+     "name": "Killjoy",
+     "text": "Killjoy Runemastered Buckled Wraps",
+     "type": "Runemastered Buckled Wraps"
     },
     {
      "disc": "legacy",

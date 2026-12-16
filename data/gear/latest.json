@@ -9,69 +9,78 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-14T11:58:20Z",
+  "fetched_at": "2026-12-16T12:06:38Z",
   "league": "Conquerors of Wraeclast",
-  "level": 31
+  "level": 55
  },
  "current": {
   "Amulet": {
-   "base": "Jade Amulet",
+   "base": "Lunar Amulet",
    "explicits": [
-    "+51 to maximum Life",
-    "+14 to Dexterity",
-    "+1 metre to Dodge Roll distance",
-    "50% increased Evasion Rating if you've Dodge Rolled Recently",
-    "Skills which leap into the air grant Agility when you land"
+    "26% increased Evasion Rating",
+    "+87 to maximum Life",
+    "+87 to maximum Mana",
+    "+10 to all Attributes",
+    "+19% to Fire Resistance",
+    "{desecrated}+18 to Intelligence"
    ],
-   "ilvl": 8,
+   "ilvl": 49,
    "implicits": [
-    "+12 to Dexterity"
+    "+24 to maximum Energy Shield"
    ],
-   "name": "Surefooted Sigil",
-   "rarity": "UNIQUE"
+   "name": "Blight Choker",
+   "rarity": "RARE"
   },
   "Belt": {
    "base": "Rawhide Belt",
    "explicits": [
-    "+10 to maximum Mana",
-    "11% increased Flask Life Recovery rate",
-    "+7% to Fire Resistance",
-    "5.9 Life Regeneration per second"
+    "+41 to Strength",
+    "+38% to Cold Resistance",
+    "50% increased Flask Charges used",
+    "100% increased Flask Charges gained",
+    "Gain 12 Rage when any Life Flask effect ends if you have at least 200 Strength",
+    "Skills which require Glory generate 10 Glory every",
+    "second if you have used a Life Flask Recently"
    ],
-   "ilvl": 20,
+   "ilvl": 44,
    "implicits": [
-    "Has 1 Charm Slot",
-    "34% increased Life Recovery from Flasks"
+    "Has 2 Charm Slots",
+    "37% increased Life Recovery from Flasks"
    ],
-   "name": "Blood Thread",
-   "rarity": "RARE"
+   "name": "Meginord's Girdle",
+   "rarity": "UNIQUE"
   },
   "Body Armour": {
-   "base": "Shrouded Vest",
+   "base": "Runeforged Waxed Jacket",
    "explicits": [
-    "+4 to Evasion Rating",
-    "26% increased Evasion Rating",
-    "+32 to maximum Life",
-    "+20% to Fire Resistance",
-    "+8% to Lightning Resistance"
+    "+65 to Evasion Rating",
+    "+22 to maximum Energy Shield",
+    "16% increased Evasion and Energy Shield",
+    "+39 to Spirit",
+    "+23% to Fire Resistance",
+    "+13 to Stun Threshold"
    ],
-   "ilvl": 24,
-   "implicits": [],
-   "name": "Bramble Carapace",
+   "ilvl": 48,
+   "implicits": [
+    "{enchant}{rune}+45 to maximum Life",
+    "{enchant}{rune}Bonded: +20 to maximum Life",
+    "{enchant}{rune}Bonded: +20 to maximum Mana"
+   ],
+   "name": "Onslaught Shroud",
    "rarity": "RARE"
   },
   "Boots": {
-   "base": "Padded Leggings",
+   "base": "Steelpoint Shoes",
    "explicits": [
-    "15% increased Movement Speed",
-    "+18 to Armour",
-    "+10 to maximum Energy Shield",
-    "+10 to maximum Mana",
-    "+10% to Lightning Resistance"
+    "25% increased Movement Speed",
+    "40% increased Evasion and Energy Shield",
+    "25% reduced Attribute Requirements",
+    "+28% to Fire Resistance",
+    "13.7 Life Regeneration per second"
    ],
-   "ilvl": 22,
+   "ilvl": 53,
    "implicits": [],
-   "name": "Skull Span",
+   "name": "Oblivion Pace",
    "rarity": "RARE"
   },
   "Charm 1": {
@@ -97,119 +106,134 @@
    "name": "Thawing Charm",
    "rarity": "NORMAL"
   },
-  "Flask 1": {
-   "base": "Colossal Life Flask",
+  "Charm 3": {
+   "base": "Staunching Charm",
    "explicits": [
-    "75% increased Life Recovered",
-    "Removes 15% of Life Recovered from Mana when used",
-    "25% increased Charges gained"
+    "23% increased Duration",
+    "45% increased Charges gained"
    ],
-   "ilvl": 30,
+   "ilvl": 38,
+   "implicits": [
+    "Used when you start Bleeding"
+   ],
+   "name": "Analyst's Staunching Charm of the Endless",
+   "rarity": "MAGIC"
+  },
+  "Flask 1": {
+   "base": "Transcendent Life Flask",
+   "explicits": [
+    "46% increased Recovery rate",
+    "40% increased Charges gained"
+   ],
+   "ilvl": 50,
    "implicits": [],
-   "name": "Dizzying Colossal Life Flask of the Constant",
+   "name": "Undiluted Transcendent Life Flask of the Endless",
    "rarity": "MAGIC"
   },
   "Flask 2": {
-   "base": "Colossal Mana Flask",
+   "base": "Transcendent Mana Flask",
    "explicits": [
-    "55% more Recovery if used while on Low Mana",
-    "46% increased maximum Charges"
+    "63% increased Mana Recovered",
+    "Removes 15% of Mana Recovered from Life when used",
+    "34% increased maximum Charges"
    ],
-   "ilvl": 32,
+   "ilvl": 53,
    "implicits": [],
-   "name": "Sustained Colossal Mana Flask of the Plentiful",
+   "name": "Aged Transcendent Mana Flask of the Copious",
    "rarity": "MAGIC"
   },
   "Gloves": {
-   "base": "Rope Cuffs",
+   "base": "Kalguuran Cuffs",
    "explicits": [
-    "Adds 2 to 5 Physical Damage to Attacks",
-    "Adds 5 to 8 Fire damage to Attacks",
-    "Adds 4 to 7 Cold damage to Attacks",
-    "7% increased Rarity of Items found",
-    "+6 to Dexterity"
+    "Adds 13 to 19 Fire damage to Attacks",
+    "Adds 9 to 16 Cold damage to Attacks",
+    "+10 to maximum Mana",
+    "+35% of Armour also applies to Elemental Damage"
    ],
-   "ilvl": 8,
+   "ilvl": 49,
    "implicits": [],
-   "name": "Blood Fist",
+   "name": "Mind Touch",
    "rarity": "RARE"
   },
   "Helmet": {
-   "base": "Visored Helm",
+   "base": "Closed Helm",
    "explicits": [
-    "+54 to maximum Life",
-    "11% increased Rarity of Items found",
-    "+11% to Lightning Resistance",
-    "+7% to Chaos Resistance"
+    "67% increased Armour and Evasion",
+    "+110 to maximum Life",
+    "+16% to Fire Resistance",
+    "+28% to Cold Resistance",
+    "+24% to Lightning Resistance"
    ],
-   "ilvl": 25,
+   "ilvl": 52,
    "implicits": [],
-   "name": "Agony Ward",
+   "name": "Phoenix Glance",
    "rarity": "RARE"
   },
   "Ring 1": {
-   "base": "Sapphire Ring",
+   "base": "Ruby Ring",
    "explicits": [
-    "+33 to maximum Life",
-    "+11 to Strength",
-    "+13 to Intelligence",
-    "Gain 4 Mana per enemy killed"
+    "Adds 1 to 12 Lightning damage to Attacks",
+    "15% increased Chaos Damage",
+    "+49 to maximum Life",
+    "14% increased Cast Speed",
+    "+20% to Lightning Resistance"
    ],
-   "ilvl": 28,
+   "ilvl": 41,
    "implicits": [
-    "+20% to Cold Resistance"
+    "+29% to Fire Resistance"
    ],
-   "name": "Woe Finger",
+   "name": "Empyrean Knot",
    "rarity": "RARE"
   },
   "Ring 2": {
-   "base": "Amethyst Ring",
+   "base": "Emerald Ring",
    "explicits": [
-    "Adds 2 to 8 Physical Damage to Attacks",
-    "+9 to Dexterity",
-    "+5 to Intelligence",
-    "8% increased Mana Regeneration Rate",
-    "5% increased Light Radius"
+    "{fractured}+7 to Dexterity",
+    "Adds 5 to 9 Physical Damage to Attacks",
+    "+31 to Evasion Rating",
+    "+46 to maximum Life",
+    "+11% to Lightning Resistance",
+    "46% increased Mana Regeneration Rate"
    ],
-   "ilvl": 20,
+   "ilvl": 49,
    "implicits": [
-    "+7% to Chaos Resistance"
+    "+131 to Accuracy Rating"
    ],
-   "name": "Dire Grip",
+   "name": "Maelstrom Hold",
    "rarity": "RARE"
   },
-  "Weapon 1": {
-   "base": "Engraved Knife",
+  "Weapon 1 Swap": {
+   "base": "Glass Shank",
    "explicits": [
-    "{fractured}Adds 6 to 14 Physical Damage",
-    "54% increased Physical Damage",
-    "+77 to Accuracy Rating",
-    "7% increased Attack Speed",
-    "Causes 36% increased Stun Buildup"
+    "No Physical Damage",
+    "Adds 8 to 17 Cold Damage",
+    "Hits with this Weapon Impale Frozen Enemies 5 times",
+    "Treat Cold Damage as though it was Physical for determining Impale Magnitude",
+    "Freezes targets with Opening Blows",
+    "50% less Freeze Duration on Enemies"
    ],
-   "ilvl": 27,
-   "implicits": [
-    "{enchant}{rune}14% increased Physical Damage",
-    "{enchant}{rune}Bonded: 20% increased effect of Fully Broken Armour",
-    "Damage of Ambushing Hits with this weapon is Lucky"
-   ],
-   "name": "Dusk Edge",
-   "rarity": "RARE"
+   "ilvl": 79,
+   "implicits": [],
+   "name": "Winter's Bite",
+   "rarity": "UNIQUE"
   },
-  "Weapon 2": {
-   "base": "Moon Dagger",
+  "Weapon 2 Swap": {
+   "base": "Phantom Kris",
    "explicits": [
-    "{fractured}Adds 9 to 16 Physical Damage",
-    "22% increased Physical Damage",
-    "+89 to Accuracy Rating",
-    "Leeches 5.7% of Physical Damage as Mana",
-    "{desecrated}+14 to Intelligence"
+    "68% increased Physical Damage",
+    "35% increased Physical Damage",
+    "Adds 12 to 25 Physical Damage",
+    "+90 to Accuracy Rating",
+    "+15% to Critical Damage Bonus",
+    "23% increased Critical Hit Chance",
+    "18% increased Physical Damage",
+    "Bonded: 20% increased effect of Fully Broken Armour"
    ],
-   "ilvl": 22,
+   "ilvl": 49,
    "implicits": [
-    "Ambushing Strikes are Lunaris Boosted"
+    "+5 to Maximum Darkness"
    ],
-   "name": "Kraken Bane",
+   "name": "Victory Slicer",
    "rarity": "RARE"
   }
  },
@@ -316,7 +340,7 @@
         },
         {
          "affix": "prefix",
-         "current": 51.0,
+         "current": 87.0,
          "need": "≥10",
          "need_level": 1,
          "stat": "explicit.stat_3299347043",
@@ -380,7 +404,7 @@
          "zh": "#最大生命"
         }
        ],
-       "current": 51.0,
+       "current": 87.0,
        "need": "任一",
        "need_level": 1,
        "stat": null,
@@ -493,7 +517,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": 7.0,
+         "current": null,
          "need": "≥6",
          "need_level": 1,
          "stat": "explicit.stat_3372524247",
@@ -552,7 +576,7 @@
         },
         {
          "affix": "suffix",
-         "current": null,
+         "current": 38.0,
          "need": "≥6",
          "need_level": 1,
          "stat": "explicit.stat_4220027924",
@@ -669,7 +693,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 7.0,
+       "current": 38.0,
        "need": "任一",
        "need_level": 1,
        "stat": null,
@@ -709,7 +733,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 32.0,
+       "current": null,
        "need": "≥10",
        "need_level": 1,
        "stat": "explicit.stat_3299347043",
@@ -800,7 +824,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": 20.0,
+         "current": 23.0,
          "need": "≥6",
          "need_level": 1,
          "stat": "explicit.stat_3372524247",
@@ -918,7 +942,7 @@
         },
         {
          "affix": "suffix",
-         "current": 8.0,
+         "current": null,
          "need": "≥6",
          "need_level": 1,
          "stat": "explicit.stat_1671376347",
@@ -976,7 +1000,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 20.0,
+       "current": 23.0,
        "need": "任一",
        "need_level": 1,
        "stat": null,
@@ -1011,7 +1035,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 15.0,
+       "current": 25.0,
        "need": "≥10",
        "need_level": 1,
        "stat": "explicit.stat_2250533757",
@@ -1084,7 +1108,7 @@
        "any_of": [
         {
          "affix": "prefix",
-         "current": null,
+         "current": 46.0,
          "need": "T6",
          "need_level": 1,
          "stat": "explicit.stat_173226756",
@@ -1159,7 +1183,7 @@
          "zh": "擊殺一名敵人時有#%機率獲得一個充能"
         }
        ],
-       "current": null,
+       "current": 46.0,
        "need": "任一",
        "need_level": 1,
        "stat": null,
@@ -1179,7 +1203,7 @@
        "any_of": [
         {
          "affix": "prefix",
-         "current": null,
+         "current": 46.0,
          "need": "T6",
          "need_level": 1,
          "stat": "explicit.stat_173226756",
@@ -1254,7 +1278,7 @@
          "zh": "擊殺一名敵人時有#%機率獲得一個充能"
         }
        ],
-       "current": null,
+       "current": 46.0,
        "need": "任一",
        "need_level": 1,
        "stat": null,
@@ -1528,7 +1552,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 2.0,
+       "current": null,
        "need": "T9",
        "need_level": 1,
        "stat": "explicit.stat_3032590688",
@@ -1623,7 +1647,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 54.0,
+       "current": 110.0,
        "need": "≥10",
        "need_level": 1,
        "stat": "explicit.stat_3299347043",
@@ -1696,7 +1720,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": null,
+         "current": 16.0,
          "need": "≥6",
          "need_level": 1,
          "stat": "explicit.stat_3372524247",
@@ -1755,7 +1779,7 @@
         },
         {
          "affix": "suffix",
-         "current": null,
+         "current": 28.0,
          "need": "≥6",
          "need_level": 1,
          "stat": "explicit.stat_4220027924",
@@ -1814,7 +1838,7 @@
         },
         {
          "affix": "suffix",
-         "current": 11.0,
+         "current": 24.0,
          "need": "≥6",
          "need_level": 1,
          "stat": "explicit.stat_1671376347",
@@ -1872,7 +1896,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 11.0,
+       "current": 16.0,
        "need": "任一",
        "need_level": 1,
        "stat": null,
@@ -2007,7 +2031,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 2.0,
+       "current": 5.0,
        "need": "T9",
        "need_level": 1,
        "stat": "explicit.stat_3032590688",
@@ -2096,7 +2120,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 6.0,
+       "current": null,
        "need": "T9",
        "need_level": 1,
        "stat": "explicit.stat_1940865751",
@@ -2169,7 +2193,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 6.0,
+       "current": null,
        "need": "T9",
        "need_level": 1,
        "stat": "explicit.stat_1940865751",
@@ -2260,7 +2284,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 9.0,
+       "current": null,
        "need": "T9",
        "need_level": 1,
        "stat": "explicit.stat_1940865751",
@@ -2333,7 +2357,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 9.0,
+       "current": null,
        "need": "T9",
        "need_level": 1,
        "stat": "explicit.stat_1940865751",
@@ -2461,7 +2485,7 @@
         },
         {
          "affix": "prefix",
-         "current": 51.0,
+         "current": 87.0,
          "need": "≥30",
          "need_level": 16,
          "stat": "explicit.stat_3299347043",
@@ -2525,7 +2549,7 @@
          "zh": "#最大生命"
         }
        ],
-       "current": 51.0,
+       "current": 87.0,
        "need": "任一",
        "need_level": 5,
        "stat": null,
@@ -2638,7 +2662,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": 7.0,
+         "current": null,
          "need": "≥11",
          "need_level": 12,
          "stat": "explicit.stat_3372524247",
@@ -2697,7 +2721,7 @@
         },
         {
          "affix": "suffix",
-         "current": null,
+         "current": 38.0,
          "need": "≥11",
          "need_level": 14,
          "stat": "explicit.stat_4220027924",
@@ -2814,7 +2838,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 7.0,
+       "current": 38.0,
        "need": "任一",
        "need_level": 12,
        "stat": null,
@@ -2854,7 +2878,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 32.0,
+       "current": null,
        "need": "≥30",
        "need_level": 16,
        "stat": "explicit.stat_3299347043",
@@ -2945,7 +2969,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": 20.0,
+         "current": 23.0,
          "need": "≥11",
          "need_level": 12,
          "stat": "explicit.stat_3372524247",
@@ -3063,7 +3087,7 @@
         },
         {
          "affix": "suffix",
-         "current": 8.0,
+         "current": null,
          "need": "≥11",
          "need_level": 13,
          "stat": "explicit.stat_1671376347",
@@ -3121,7 +3145,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 20.0,
+       "current": 23.0,
        "need": "任一",
        "need_level": 12,
        "stat": null,
@@ -3156,7 +3180,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 15.0,
+       "current": 25.0,
        "need": "≥10",
        "need_level": 1,
        "stat": "explicit.stat_2250533757",
@@ -3229,7 +3253,7 @@
        "any_of": [
         {
          "affix": "prefix",
-         "current": null,
+         "current": 46.0,
          "need": "T6",
          "need_level": 1,
          "stat": "explicit.stat_173226756",
@@ -3304,7 +3328,7 @@
          "zh": "擊殺一名敵人時有#%機率獲得一個充能"
         }
        ],
-       "current": null,
+       "current": 46.0,
        "need": "任一",
        "need_level": 1,
        "stat": null,
@@ -3324,7 +3348,7 @@
        "any_of": [
         {
          "affix": "prefix",
-         "current": null,
+         "current": 46.0,
          "need": "T6",
          "need_level": 1,
          "stat": "explicit.stat_173226756",
@@ -3399,7 +3423,7 @@
          "zh": "擊殺一名敵人時有#%機率獲得一個充能"
         }
        ],
-       "current": null,
+       "current": 46.0,
        "need": "任一",
        "need_level": 1,
        "stat": null,
@@ -3673,7 +3697,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 2.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_3032590688",
@@ -3768,7 +3792,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 54.0,
+       "current": 110.0,
        "need": "≥30",
        "need_level": 16,
        "stat": "explicit.stat_3299347043",
@@ -3841,7 +3865,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": null,
+         "current": 16.0,
          "need": "≥11",
          "need_level": 12,
          "stat": "explicit.stat_3372524247",
@@ -3900,7 +3924,7 @@
         },
         {
          "affix": "suffix",
-         "current": null,
+         "current": 28.0,
          "need": "≥11",
          "need_level": 14,
          "stat": "explicit.stat_4220027924",
@@ -3959,7 +3983,7 @@
         },
         {
          "affix": "suffix",
-         "current": 11.0,
+         "current": 24.0,
          "need": "≥11",
          "need_level": 13,
          "stat": "explicit.stat_1671376347",
@@ -4017,7 +4041,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 11.0,
+       "current": 16.0,
        "need": "任一",
        "need_level": 12,
        "stat": null,
@@ -4152,7 +4176,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 2.0,
+       "current": 5.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_3032590688",
@@ -4246,7 +4270,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 6.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -4342,7 +4366,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 9.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -4470,7 +4494,7 @@
         },
         {
          "affix": "prefix",
-         "current": 51.0,
+         "current": 87.0,
          "need": "≥40",
          "need_level": 24,
          "stat": "explicit.stat_3299347043",
@@ -4534,7 +4558,7 @@
          "zh": "#最大生命"
         }
        ],
-       "current": 51.0,
+       "current": 87.0,
        "need": "任一",
        "need_level": 5,
        "stat": null,
@@ -4647,7 +4671,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": 7.0,
+         "current": null,
          "need": "≥16",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -4706,7 +4730,7 @@
         },
         {
          "affix": "suffix",
-         "current": null,
+         "current": 38.0,
          "need": "≥16",
          "need_level": 26,
          "stat": "explicit.stat_4220027924",
@@ -4823,7 +4847,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 7.0,
+       "current": 38.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,
@@ -4863,7 +4887,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 32.0,
+       "current": null,
        "need": "≥40",
        "need_level": 24,
        "stat": "explicit.stat_3299347043",
@@ -4954,7 +4978,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": 20.0,
+         "current": 23.0,
          "need": "≥16",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -5072,7 +5096,7 @@
         },
         {
          "affix": "suffix",
-         "current": 8.0,
+         "current": null,
          "need": "≥16",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -5130,7 +5154,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 20.0,
+       "current": 23.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,
@@ -5165,7 +5189,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 15.0,
+       "current": 25.0,
        "need": "≥10",
        "need_level": 1,
        "stat": "explicit.stat_2250533757",
@@ -5238,7 +5262,7 @@
        "any_of": [
         {
          "affix": "prefix",
-         "current": null,
+         "current": 46.0,
          "need": "T6",
          "need_level": 1,
          "stat": "explicit.stat_173226756",
@@ -5313,7 +5337,7 @@
          "zh": "擊殺一名敵人時有#%機率獲得一個充能"
         }
        ],
-       "current": null,
+       "current": 46.0,
        "need": "任一",
        "need_level": 1,
        "stat": null,
@@ -5333,7 +5357,7 @@
        "any_of": [
         {
          "affix": "prefix",
-         "current": null,
+         "current": 46.0,
          "need": "T6",
          "need_level": 1,
          "stat": "explicit.stat_173226756",
@@ -5408,7 +5432,7 @@
          "zh": "擊殺一名敵人時有#%機率獲得一個充能"
         }
        ],
-       "current": null,
+       "current": 46.0,
        "need": "任一",
        "need_level": 1,
        "stat": null,
@@ -5682,7 +5706,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 2.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_3032590688",
@@ -5777,7 +5801,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 54.0,
+       "current": 110.0,
        "need": "≥40",
        "need_level": 24,
        "stat": "explicit.stat_3299347043",
@@ -5850,7 +5874,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": null,
+         "current": 16.0,
          "need": "≥16",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -5909,7 +5933,7 @@
         },
         {
          "affix": "suffix",
-         "current": null,
+         "current": 28.0,
          "need": "≥16",
          "need_level": 26,
          "stat": "explicit.stat_4220027924",
@@ -5968,7 +5992,7 @@
         },
         {
          "affix": "suffix",
-         "current": 11.0,
+         "current": 24.0,
          "need": "≥16",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -6026,7 +6050,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 11.0,
+       "current": 16.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,
@@ -6161,7 +6185,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 2.0,
+       "current": 5.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_3032590688",
@@ -6250,7 +6274,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 54.0,
+       "current": null,
        "need": "≥50",
        "need_level": 8,
        "stat": "explicit.stat_1509134228",
@@ -6309,7 +6333,7 @@
       },
       {
        "affix": "prefix",
-       "current": 6.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -6382,7 +6406,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 54.0,
+       "current": null,
        "need": "≥50",
        "need_level": 8,
        "stat": "explicit.stat_1509134228",
@@ -6441,7 +6465,7 @@
       },
       {
        "affix": "prefix",
-       "current": 6.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -6514,7 +6538,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 54.0,
+       "current": null,
        "need": "≥50",
        "need_level": 8,
        "stat": "explicit.stat_1509134228",
@@ -6573,7 +6597,7 @@
       },
       {
        "affix": "prefix",
-       "current": 6.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -6664,7 +6688,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 22.0,
+       "current": null,
        "need": "≥50",
        "need_level": 8,
        "stat": "explicit.stat_1509134228",
@@ -6723,7 +6747,7 @@
       },
       {
        "affix": "prefix",
-       "current": 9.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -6796,7 +6820,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 22.0,
+       "current": null,
        "need": "≥50",
        "need_level": 8,
        "stat": "explicit.stat_1509134228",
@@ -6855,7 +6879,7 @@
       },
       {
        "affix": "prefix",
-       "current": 9.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -6928,7 +6952,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 22.0,
+       "current": null,
        "need": "≥50",
        "need_level": 8,
        "stat": "explicit.stat_1509134228",
@@ -6987,7 +7011,7 @@
       },
       {
        "affix": "prefix",
-       "current": 9.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -7115,7 +7139,7 @@
         },
         {
          "affix": "prefix",
-         "current": 51.0,
+         "current": 87.0,
          "need": "≥60",
          "need_level": 33,
          "stat": "explicit.stat_3299347043",
@@ -7179,7 +7203,7 @@
          "zh": "#最大生命"
         }
        ],
-       "current": 51.0,
+       "current": 87.0,
        "need": "任一",
        "need_level": 5,
        "stat": null,
@@ -7292,7 +7316,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": 7.0,
+         "current": null,
          "need": "≥20",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -7351,7 +7375,7 @@
         },
         {
          "affix": "suffix",
-         "current": null,
+         "current": 38.0,
          "need": "≥20",
          "need_level": 26,
          "stat": "explicit.stat_4220027924",
@@ -7468,7 +7492,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 7.0,
+       "current": 38.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,
@@ -7508,7 +7532,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 32.0,
+       "current": null,
        "need": "≥60",
        "need_level": 33,
        "stat": "explicit.stat_3299347043",
@@ -7599,7 +7623,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": 20.0,
+         "current": 23.0,
          "need": "≥20",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -7717,7 +7741,7 @@
         },
         {
          "affix": "suffix",
-         "current": 8.0,
+         "current": null,
          "need": "≥20",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -7775,7 +7799,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 20.0,
+       "current": 23.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,
@@ -7810,7 +7834,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 15.0,
+       "current": 25.0,
        "need": "≥20",
        "need_level": 33,
        "stat": "explicit.stat_2250533757",
@@ -7883,7 +7907,7 @@
        "any_of": [
         {
          "affix": "prefix",
-         "current": null,
+         "current": 46.0,
          "need": "T6",
          "need_level": 1,
          "stat": "explicit.stat_173226756",
@@ -7958,7 +7982,7 @@
          "zh": "擊殺一名敵人時有#%機率獲得一個充能"
         }
        ],
-       "current": null,
+       "current": 46.0,
        "need": "任一",
        "need_level": 1,
        "stat": null,
@@ -7978,7 +8002,7 @@
        "any_of": [
         {
          "affix": "prefix",
-         "current": null,
+         "current": 46.0,
          "need": "T6",
          "need_level": 1,
          "stat": "explicit.stat_173226756",
@@ -8053,7 +8077,7 @@
          "zh": "擊殺一名敵人時有#%機率獲得一個充能"
         }
        ],
-       "current": null,
+       "current": 46.0,
        "need": "任一",
        "need_level": 1,
        "stat": null,
@@ -8327,7 +8351,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 2.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_3032590688",
@@ -8533,7 +8557,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 54.0,
+       "current": 110.0,
        "need": "≥60",
        "need_level": 33,
        "stat": "explicit.stat_3299347043",
@@ -8597,6 +8621,690 @@
          "max": 19,
          "min": 10,
          "tier": 10
+        }
+       ],
+       "trade_text": "# to maximum Life",
+       "zh": "#最大生命"
+      },
+      {
+       "any_of": [
+        {
+         "affix": "suffix",
+         "current": 16.0,
+         "need": "≥20",
+         "need_level": 24,
+         "stat": "explicit.stat_3372524247",
+         "tiers": [
+          {
+           "level": 82,
+           "max": 45,
+           "min": 41,
+           "tier": 1
+          },
+          {
+           "level": 71,
+           "max": 40,
+           "min": 36,
+           "tier": 2
+          },
+          {
+           "level": 60,
+           "max": 35,
+           "min": 31,
+           "tier": 3
+          },
+          {
+           "level": 48,
+           "max": 30,
+           "min": 26,
+           "tier": 4
+          },
+          {
+           "level": 36,
+           "max": 25,
+           "min": 21,
+           "tier": 5
+          },
+          {
+           "level": 24,
+           "max": 20,
+           "min": 16,
+           "tier": 6
+          },
+          {
+           "level": 12,
+           "max": 15,
+           "min": 11,
+           "tier": 7
+          },
+          {
+           "level": 1,
+           "max": 10,
+           "min": 6,
+           "tier": 8
+          }
+         ],
+         "trade_text": "#% to Fire Resistance",
+         "zh": "#%火焰抗性"
+        },
+        {
+         "affix": "suffix",
+         "current": 28.0,
+         "need": "≥20",
+         "need_level": 26,
+         "stat": "explicit.stat_4220027924",
+         "tiers": [
+          {
+           "level": 82,
+           "max": 45,
+           "min": 41,
+           "tier": 1
+          },
+          {
+           "level": 71,
+           "max": 40,
+           "min": 36,
+           "tier": 2
+          },
+          {
+           "level": 60,
+           "max": 35,
+           "min": 31,
+           "tier": 3
+          },
+          {
+           "level": 50,
+           "max": 30,
+           "min": 26,
+           "tier": 4
+          },
+          {
+           "level": 38,
+           "max": 25,
+           "min": 21,
+           "tier": 5
+          },
+          {
+           "level": 26,
+           "max": 20,
+           "min": 16,
+           "tier": 6
+          },
+          {
+           "level": 14,
+           "max": 15,
+           "min": 11,
+           "tier": 7
+          },
+          {
+           "level": 1,
+           "max": 10,
+           "min": 6,
+           "tier": 8
+          }
+         ],
+         "trade_text": "#% to Cold Resistance",
+         "zh": "#%冰冷抗性"
+        },
+        {
+         "affix": "suffix",
+         "current": 24.0,
+         "need": "≥20",
+         "need_level": 25,
+         "stat": "explicit.stat_1671376347",
+         "tiers": [
+          {
+           "level": 82,
+           "max": 45,
+           "min": 41,
+           "tier": 1
+          },
+          {
+           "level": 71,
+           "max": 40,
+           "min": 36,
+           "tier": 2
+          },
+          {
+           "level": 60,
+           "max": 35,
+           "min": 31,
+           "tier": 3
+          },
+          {
+           "level": 49,
+           "max": 30,
+           "min": 26,
+           "tier": 4
+          },
+          {
+           "level": 37,
+           "max": 25,
+           "min": 21,
+           "tier": 5
+          },
+          {
+           "level": 25,
+           "max": 20,
+           "min": 16,
+           "tier": 6
+          },
+          {
+           "level": 13,
+           "max": 15,
+           "min": 11,
+           "tier": 7
+          },
+          {
+           "level": 1,
+           "max": 10,
+           "min": 6,
+           "tier": 8
+          }
+         ],
+         "trade_text": "#% to Lightning Resistance",
+         "zh": "#%閃電抗性"
+        }
+       ],
+       "current": 16.0,
+       "need": "任一",
+       "need_level": 24,
+       "stat": null,
+       "tiers": [],
+       "trade_text": "#% to Fire Resistance ≥20 / #% to Cold Resistance ≥20 / #% to Lightning Resistance ≥20",
+       "zh": "#%火焰抗性 / #%冰冷抗性 / #%閃電抗性"
+      }
+     ],
+     "zh": "头盔"
+    }
+   ],
+   "evidence": "KN-0094、KN-0041、KN-0113 2026-12-13",
+   "note": "生命 ≥60 加抗性(KN-0094 原话,目标是火冰电抗打满);抗性单条 ≥20 取自 Fubgun 商店正则的 20–49%(KN-0041)。",
+   "priority": 4,
+   "shop_base_alone": false,
+   "slot": "Helmet",
+   "tag": null
+  },
+  {
+   "acquire": [
+    {
+     "evidence": "KN-0094 2026-12-13",
+     "note": "捡到带攻击附加物理的就换",
+     "way": "drop"
+    },
+    {
+     "evidence": "KN-0083 2026-12-13",
+     "note": "商店带正则扫",
+     "way": "buy"
+    }
+   ],
+   "bases": [],
+   "classes": [
+    {
+     "class": "Ring",
+     "ilvl_min": 24,
+     "mods": [
+      {
+       "affix": "prefix",
+       "current": null,
+       "need": "T7",
+       "need_level": 16,
+       "stat": "explicit.stat_3032590688",
+       "tiers": [
+        {
+         "level": 75,
+         "max": 19,
+         "min": 12,
+         "tier": 1
+        },
+        {
+         "level": 65,
+         "max": 15,
+         "min": 10,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 11,
+         "min": 7,
+         "tier": 3
+        },
+        {
+         "level": 54,
+         "max": 10,
+         "min": 6,
+         "tier": 4
+        },
+        {
+         "level": 46,
+         "max": 7,
+         "min": 5,
+         "tier": 5
+        },
+        {
+         "level": 33,
+         "max": 6,
+         "min": 4,
+         "tier": 6
+        },
+        {
+         "level": 16,
+         "max": 4,
+         "min": 2,
+         "tier": 7
+        },
+        {
+         "level": 8,
+         "max": 3,
+         "min": 2,
+         "tier": 8
+        },
+        {
+         "level": 1,
+         "max": 2,
+         "min": 1,
+         "tier": 9
+        }
+       ],
+       "trade_text": "Adds # to # Physical Damage to Attacks",
+       "zh": null
+      },
+      {
+       "affix": "prefix",
+       "current": 49.0,
+       "need": "≥50",
+       "need_level": 24,
+       "stat": "explicit.stat_3299347043",
+       "tiers": [
+        {
+         "level": 54,
+         "max": 139,
+         "min": 120,
+         "tier": 1
+        },
+        {
+         "level": 46,
+         "max": 119,
+         "min": 100,
+         "tier": 2
+        },
+        {
+         "level": 38,
+         "max": 99,
+         "min": 80,
+         "tier": 3
+        },
+        {
+         "level": 33,
+         "max": 79,
+         "min": 60,
+         "tier": 4
+        },
+        {
+         "level": 24,
+         "max": 59,
+         "min": 40,
+         "tier": 5
+        },
+        {
+         "level": 16,
+         "max": 39,
+         "min": 30,
+         "tier": 6
+        },
+        {
+         "level": 6,
+         "max": 29,
+         "min": 20,
+         "tier": 7
+        },
+        {
+         "level": 1,
+         "max": 19,
+         "min": 10,
+         "tier": 8
+        }
+       ],
+       "trade_text": "# to maximum Life",
+       "zh": "#最大生命"
+      },
+      {
+       "any_of": [
+        {
+         "affix": "suffix",
+         "current": null,
+         "need": "≥20",
+         "need_level": 24,
+         "stat": "explicit.stat_3372524247",
+         "tiers": [
+          {
+           "level": 82,
+           "max": 45,
+           "min": 41,
+           "tier": 1
+          },
+          {
+           "level": 71,
+           "max": 40,
+           "min": 36,
+           "tier": 2
+          },
+          {
+           "level": 60,
+           "max": 35,
+           "min": 31,
+           "tier": 3
+          },
+          {
+           "level": 48,
+           "max": 30,
+           "min": 26,
+           "tier": 4
+          },
+          {
+           "level": 36,
+           "max": 25,
+           "min": 21,
+           "tier": 5
+          },
+          {
+           "level": 24,
+           "max": 20,
+           "min": 16,
+           "tier": 6
+          },
+          {
+           "level": 12,
+           "max": 15,
+           "min": 11,
+           "tier": 7
+          },
+          {
+           "level": 1,
+           "max": 10,
+           "min": 6,
+           "tier": 8
+          }
+         ],
+         "trade_text": "#% to Fire Resistance",
+         "zh": "#%火焰抗性"
+        },
+        {
+         "affix": "suffix",
+         "current": null,
+         "need": "≥20",
+         "need_level": 26,
+         "stat": "explicit.stat_4220027924",
+         "tiers": [
+          {
+           "level": 82,
+           "max": 45,
+           "min": 41,
+           "tier": 1
+          },
+          {
+           "level": 71,
+           "max": 40,
+           "min": 36,
+           "tier": 2
+          },
+          {
+           "level": 60,
+           "max": 35,
+           "min": 31,
+           "tier": 3
+          },
+          {
+           "level": 50,
+           "max": 30,
+           "min": 26,
+           "tier": 4
+          },
+          {
+           "level": 38,
+           "max": 25,
+           "min": 21,
+           "tier": 5
+          },
+          {
+           "level": 26,
+           "max": 20,
+           "min": 16,
+           "tier": 6
+          },
+          {
+           "level": 14,
+           "max": 15,
+           "min": 11,
+           "tier": 7
+          },
+          {
+           "level": 1,
+           "max": 10,
+           "min": 6,
+           "tier": 8
+          }
+         ],
+         "trade_text": "#% to Cold Resistance",
+         "zh": "#%冰冷抗性"
+        },
+        {
+         "affix": "suffix",
+         "current": 20.0,
+         "need": "≥20",
+         "need_level": 25,
+         "stat": "explicit.stat_1671376347",
+         "tiers": [
+          {
+           "level": 82,
+           "max": 45,
+           "min": 41,
+           "tier": 1
+          },
+          {
+           "level": 71,
+           "max": 40,
+           "min": 36,
+           "tier": 2
+          },
+          {
+           "level": 60,
+           "max": 35,
+           "min": 31,
+           "tier": 3
+          },
+          {
+           "level": 49,
+           "max": 30,
+           "min": 26,
+           "tier": 4
+          },
+          {
+           "level": 37,
+           "max": 25,
+           "min": 21,
+           "tier": 5
+          },
+          {
+           "level": 25,
+           "max": 20,
+           "min": 16,
+           "tier": 6
+          },
+          {
+           "level": 13,
+           "max": 15,
+           "min": 11,
+           "tier": 7
+          },
+          {
+           "level": 1,
+           "max": 10,
+           "min": 6,
+           "tier": 8
+          }
+         ],
+         "trade_text": "#% to Lightning Resistance",
+         "zh": "#%閃電抗性"
+        }
+       ],
+       "current": 20.0,
+       "need": "任一",
+       "need_level": 24,
+       "stat": null,
+       "tiers": [],
+       "trade_text": "#% to Fire Resistance ≥20 / #% to Cold Resistance ≥20 / #% to Lightning Resistance ≥20",
+       "zh": "#%火焰抗性 / #%冰冷抗性 / #%閃電抗性"
+      }
+     ],
+     "zh": "戒指"
+    }
+   ],
+   "evidence": "KN-0094(推算)、KN-0113、KN-0082、KN-0032 2026-12-13",
+   "note": "攻击附加物理伤害(T7,第一个数 ≥2),戒指第一词条(KN-0094、KN-0113)。武器和戒指差是第二章掉队的原因(KN-0082)。进图前再要生命 ≥50 和抗性(KN-0094);抗性单条 ≥20 取自 KN-0041。剧情期不用堆满抗性,可以备单抗戒指打对应 BOSS(KN-0032)。",
+   "priority": 4,
+   "shop_base_alone": false,
+   "slot": "Ring 1",
+   "tag": null
+  },
+  {
+   "acquire": [
+    {
+     "evidence": "KN-0094 2026-12-13",
+     "note": "捡到带攻击附加物理的就换",
+     "way": "drop"
+    },
+    {
+     "evidence": "KN-0083 2026-12-13",
+     "note": "商店带正则扫",
+     "way": "buy"
+    }
+   ],
+   "bases": [],
+   "classes": [
+    {
+     "class": "Ring",
+     "ilvl_min": 24,
+     "mods": [
+      {
+       "affix": "prefix",
+       "current": 5.0,
+       "need": "T7",
+       "need_level": 16,
+       "stat": "explicit.stat_3032590688",
+       "tiers": [
+        {
+         "level": 75,
+         "max": 19,
+         "min": 12,
+         "tier": 1
+        },
+        {
+         "level": 65,
+         "max": 15,
+         "min": 10,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 11,
+         "min": 7,
+         "tier": 3
+        },
+        {
+         "level": 54,
+         "max": 10,
+         "min": 6,
+         "tier": 4
+        },
+        {
+         "level": 46,
+         "max": 7,
+         "min": 5,
+         "tier": 5
+        },
+        {
+         "level": 33,
+         "max": 6,
+         "min": 4,
+         "tier": 6
+        },
+        {
+         "level": 16,
+         "max": 4,
+         "min": 2,
+         "tier": 7
+        },
+        {
+         "level": 8,
+         "max": 3,
+         "min": 2,
+         "tier": 8
+        },
+        {
+         "level": 1,
+         "max": 2,
+         "min": 1,
+         "tier": 9
+        }
+       ],
+       "trade_text": "Adds # to # Physical Damage to Attacks",
+       "zh": null
+      },
+      {
+       "affix": "prefix",
+       "current": 46.0,
+       "need": "≥50",
+       "need_level": 24,
+       "stat": "explicit.stat_3299347043",
+       "tiers": [
+        {
+         "level": 54,
+         "max": 139,
+         "min": 120,
+         "tier": 1
+        },
+        {
+         "level": 46,
+         "max": 119,
+         "min": 100,
+         "tier": 2
+        },
+        {
+         "level": 38,
+         "max": 99,
+         "min": 80,
+         "tier": 3
+        },
+        {
+         "level": 33,
+         "max": 79,
+         "min": 60,
+         "tier": 4
+        },
+        {
+         "level": 24,
+         "max": 59,
+         "min": 40,
+         "tier": 5
+        },
+        {
+         "level": 16,
+         "max": 39,
+         "min": 30,
+         "tier": 6
+        },
+        {
+         "level": 6,
+         "max": 29,
+         "min": 20,
+         "tier": 7
+        },
+        {
+         "level": 1,
+         "max": 19,
+         "min": 10,
+         "tier": 8
         }
        ],
        "trade_text": "# to maximum Life",
@@ -8791,690 +9499,6 @@
        "zh": "#%火焰抗性 / #%冰冷抗性 / #%閃電抗性"
       }
      ],
-     "zh": "头盔"
-    }
-   ],
-   "evidence": "KN-0094、KN-0041、KN-0113 2026-12-13",
-   "note": "生命 ≥60 加抗性(KN-0094 原话,目标是火冰电抗打满);抗性单条 ≥20 取自 Fubgun 商店正则的 20–49%(KN-0041)。",
-   "priority": 4,
-   "shop_base_alone": false,
-   "slot": "Helmet",
-   "tag": null
-  },
-  {
-   "acquire": [
-    {
-     "evidence": "KN-0094 2026-12-13",
-     "note": "捡到带攻击附加物理的就换",
-     "way": "drop"
-    },
-    {
-     "evidence": "KN-0083 2026-12-13",
-     "note": "商店带正则扫",
-     "way": "buy"
-    }
-   ],
-   "bases": [],
-   "classes": [
-    {
-     "class": "Ring",
-     "ilvl_min": 24,
-     "mods": [
-      {
-       "affix": "prefix",
-       "current": null,
-       "need": "T7",
-       "need_level": 16,
-       "stat": "explicit.stat_3032590688",
-       "tiers": [
-        {
-         "level": 75,
-         "max": 19,
-         "min": 12,
-         "tier": 1
-        },
-        {
-         "level": 65,
-         "max": 15,
-         "min": 10,
-         "tier": 2
-        },
-        {
-         "level": 60,
-         "max": 11,
-         "min": 7,
-         "tier": 3
-        },
-        {
-         "level": 54,
-         "max": 10,
-         "min": 6,
-         "tier": 4
-        },
-        {
-         "level": 46,
-         "max": 7,
-         "min": 5,
-         "tier": 5
-        },
-        {
-         "level": 33,
-         "max": 6,
-         "min": 4,
-         "tier": 6
-        },
-        {
-         "level": 16,
-         "max": 4,
-         "min": 2,
-         "tier": 7
-        },
-        {
-         "level": 8,
-         "max": 3,
-         "min": 2,
-         "tier": 8
-        },
-        {
-         "level": 1,
-         "max": 2,
-         "min": 1,
-         "tier": 9
-        }
-       ],
-       "trade_text": "Adds # to # Physical Damage to Attacks",
-       "zh": null
-      },
-      {
-       "affix": "prefix",
-       "current": 33.0,
-       "need": "≥50",
-       "need_level": 24,
-       "stat": "explicit.stat_3299347043",
-       "tiers": [
-        {
-         "level": 54,
-         "max": 139,
-         "min": 120,
-         "tier": 1
-        },
-        {
-         "level": 46,
-         "max": 119,
-         "min": 100,
-         "tier": 2
-        },
-        {
-         "level": 38,
-         "max": 99,
-         "min": 80,
-         "tier": 3
-        },
-        {
-         "level": 33,
-         "max": 79,
-         "min": 60,
-         "tier": 4
-        },
-        {
-         "level": 24,
-         "max": 59,
-         "min": 40,
-         "tier": 5
-        },
-        {
-         "level": 16,
-         "max": 39,
-         "min": 30,
-         "tier": 6
-        },
-        {
-         "level": 6,
-         "max": 29,
-         "min": 20,
-         "tier": 7
-        },
-        {
-         "level": 1,
-         "max": 19,
-         "min": 10,
-         "tier": 8
-        }
-       ],
-       "trade_text": "# to maximum Life",
-       "zh": "#最大生命"
-      },
-      {
-       "any_of": [
-        {
-         "affix": "suffix",
-         "current": null,
-         "need": "≥20",
-         "need_level": 24,
-         "stat": "explicit.stat_3372524247",
-         "tiers": [
-          {
-           "level": 82,
-           "max": 45,
-           "min": 41,
-           "tier": 1
-          },
-          {
-           "level": 71,
-           "max": 40,
-           "min": 36,
-           "tier": 2
-          },
-          {
-           "level": 60,
-           "max": 35,
-           "min": 31,
-           "tier": 3
-          },
-          {
-           "level": 48,
-           "max": 30,
-           "min": 26,
-           "tier": 4
-          },
-          {
-           "level": 36,
-           "max": 25,
-           "min": 21,
-           "tier": 5
-          },
-          {
-           "level": 24,
-           "max": 20,
-           "min": 16,
-           "tier": 6
-          },
-          {
-           "level": 12,
-           "max": 15,
-           "min": 11,
-           "tier": 7
-          },
-          {
-           "level": 1,
-           "max": 10,
-           "min": 6,
-           "tier": 8
-          }
-         ],
-         "trade_text": "#% to Fire Resistance",
-         "zh": "#%火焰抗性"
-        },
-        {
-         "affix": "suffix",
-         "current": null,
-         "need": "≥20",
-         "need_level": 26,
-         "stat": "explicit.stat_4220027924",
-         "tiers": [
-          {
-           "level": 82,
-           "max": 45,
-           "min": 41,
-           "tier": 1
-          },
-          {
-           "level": 71,
-           "max": 40,
-           "min": 36,
-           "tier": 2
-          },
-          {
-           "level": 60,
-           "max": 35,
-           "min": 31,
-           "tier": 3
-          },
-          {
-           "level": 50,
-           "max": 30,
-           "min": 26,
-           "tier": 4
-          },
-          {
-           "level": 38,
-           "max": 25,
-           "min": 21,
-           "tier": 5
-          },
-          {
-           "level": 26,
-           "max": 20,
-           "min": 16,
-           "tier": 6
-          },
-          {
-           "level": 14,
-           "max": 15,
-           "min": 11,
-           "tier": 7
-          },
-          {
-           "level": 1,
-           "max": 10,
-           "min": 6,
-           "tier": 8
-          }
-         ],
-         "trade_text": "#% to Cold Resistance",
-         "zh": "#%冰冷抗性"
-        },
-        {
-         "affix": "suffix",
-         "current": null,
-         "need": "≥20",
-         "need_level": 25,
-         "stat": "explicit.stat_1671376347",
-         "tiers": [
-          {
-           "level": 82,
-           "max": 45,
-           "min": 41,
-           "tier": 1
-          },
-          {
-           "level": 71,
-           "max": 40,
-           "min": 36,
-           "tier": 2
-          },
-          {
-           "level": 60,
-           "max": 35,
-           "min": 31,
-           "tier": 3
-          },
-          {
-           "level": 49,
-           "max": 30,
-           "min": 26,
-           "tier": 4
-          },
-          {
-           "level": 37,
-           "max": 25,
-           "min": 21,
-           "tier": 5
-          },
-          {
-           "level": 25,
-           "max": 20,
-           "min": 16,
-           "tier": 6
-          },
-          {
-           "level": 13,
-           "max": 15,
-           "min": 11,
-           "tier": 7
-          },
-          {
-           "level": 1,
-           "max": 10,
-           "min": 6,
-           "tier": 8
-          }
-         ],
-         "trade_text": "#% to Lightning Resistance",
-         "zh": "#%閃電抗性"
-        }
-       ],
-       "current": null,
-       "need": "任一",
-       "need_level": 24,
-       "stat": null,
-       "tiers": [],
-       "trade_text": "#% to Fire Resistance ≥20 / #% to Cold Resistance ≥20 / #% to Lightning Resistance ≥20",
-       "zh": "#%火焰抗性 / #%冰冷抗性 / #%閃電抗性"
-      }
-     ],
-     "zh": "戒指"
-    }
-   ],
-   "evidence": "KN-0094(推算)、KN-0113、KN-0082、KN-0032 2026-12-13",
-   "note": "攻击附加物理伤害(T7,第一个数 ≥2),戒指第一词条(KN-0094、KN-0113)。武器和戒指差是第二章掉队的原因(KN-0082)。进图前再要生命 ≥50 和抗性(KN-0094);抗性单条 ≥20 取自 KN-0041。剧情期不用堆满抗性,可以备单抗戒指打对应 BOSS(KN-0032)。",
-   "priority": 4,
-   "shop_base_alone": false,
-   "slot": "Ring 1",
-   "tag": null
-  },
-  {
-   "acquire": [
-    {
-     "evidence": "KN-0094 2026-12-13",
-     "note": "捡到带攻击附加物理的就换",
-     "way": "drop"
-    },
-    {
-     "evidence": "KN-0083 2026-12-13",
-     "note": "商店带正则扫",
-     "way": "buy"
-    }
-   ],
-   "bases": [],
-   "classes": [
-    {
-     "class": "Ring",
-     "ilvl_min": 24,
-     "mods": [
-      {
-       "affix": "prefix",
-       "current": 2.0,
-       "need": "T7",
-       "need_level": 16,
-       "stat": "explicit.stat_3032590688",
-       "tiers": [
-        {
-         "level": 75,
-         "max": 19,
-         "min": 12,
-         "tier": 1
-        },
-        {
-         "level": 65,
-         "max": 15,
-         "min": 10,
-         "tier": 2
-        },
-        {
-         "level": 60,
-         "max": 11,
-         "min": 7,
-         "tier": 3
-        },
-        {
-         "level": 54,
-         "max": 10,
-         "min": 6,
-         "tier": 4
-        },
-        {
-         "level": 46,
-         "max": 7,
-         "min": 5,
-         "tier": 5
-        },
-        {
-         "level": 33,
-         "max": 6,
-         "min": 4,
-         "tier": 6
-        },
-        {
-         "level": 16,
-         "max": 4,
-         "min": 2,
-         "tier": 7
-        },
-        {
-         "level": 8,
-         "max": 3,
-         "min": 2,
-         "tier": 8
-        },
-        {
-         "level": 1,
-         "max": 2,
-         "min": 1,
-         "tier": 9
-        }
-       ],
-       "trade_text": "Adds # to # Physical Damage to Attacks",
-       "zh": null
-      },
-      {
-       "affix": "prefix",
-       "current": null,
-       "need": "≥50",
-       "need_level": 24,
-       "stat": "explicit.stat_3299347043",
-       "tiers": [
-        {
-         "level": 54,
-         "max": 139,
-         "min": 120,
-         "tier": 1
-        },
-        {
-         "level": 46,
-         "max": 119,
-         "min": 100,
-         "tier": 2
-        },
-        {
-         "level": 38,
-         "max": 99,
-         "min": 80,
-         "tier": 3
-        },
-        {
-         "level": 33,
-         "max": 79,
-         "min": 60,
-         "tier": 4
-        },
-        {
-         "level": 24,
-         "max": 59,
-         "min": 40,
-         "tier": 5
-        },
-        {
-         "level": 16,
-         "max": 39,
-         "min": 30,
-         "tier": 6
-        },
-        {
-         "level": 6,
-         "max": 29,
-         "min": 20,
-         "tier": 7
-        },
-        {
-         "level": 1,
-         "max": 19,
-         "min": 10,
-         "tier": 8
-        }
-       ],
-       "trade_text": "# to maximum Life",
-       "zh": "#最大生命"
-      },
-      {
-       "any_of": [
-        {
-         "affix": "suffix",
-         "current": null,
-         "need": "≥20",
-         "need_level": 24,
-         "stat": "explicit.stat_3372524247",
-         "tiers": [
-          {
-           "level": 82,
-           "max": 45,
-           "min": 41,
-           "tier": 1
-          },
-          {
-           "level": 71,
-           "max": 40,
-           "min": 36,
-           "tier": 2
-          },
-          {
-           "level": 60,
-           "max": 35,
-           "min": 31,
-           "tier": 3
-          },
-          {
-           "level": 48,
-           "max": 30,
-           "min": 26,
-           "tier": 4
-          },
-          {
-           "level": 36,
-           "max": 25,
-           "min": 21,
-           "tier": 5
-          },
-          {
-           "level": 24,
-           "max": 20,
-           "min": 16,
-           "tier": 6
-          },
-          {
-           "level": 12,
-           "max": 15,
-           "min": 11,
-           "tier": 7
-          },
-          {
-           "level": 1,
-           "max": 10,
-           "min": 6,
-           "tier": 8
-          }
-         ],
-         "trade_text": "#% to Fire Resistance",
-         "zh": "#%火焰抗性"
-        },
-        {
-         "affix": "suffix",
-         "current": null,
-         "need": "≥20",
-         "need_level": 26,
-         "stat": "explicit.stat_4220027924",
-         "tiers": [
-          {
-           "level": 82,
-           "max": 45,
-           "min": 41,
-           "tier": 1
-          },
-          {
-           "level": 71,
-           "max": 40,
-           "min": 36,
-           "tier": 2
-          },
-          {
-           "level": 60,
-           "max": 35,
-           "min": 31,
-           "tier": 3
-          },
-          {
-           "level": 50,
-           "max": 30,
-           "min": 26,
-           "tier": 4
-          },
-          {
-           "level": 38,
-           "max": 25,
-           "min": 21,
-           "tier": 5
-          },
-          {
-           "level": 26,
-           "max": 20,
-           "min": 16,
-           "tier": 6
-          },
-          {
-           "level": 14,
-           "max": 15,
-           "min": 11,
-           "tier": 7
-          },
-          {
-           "level": 1,
-           "max": 10,
-           "min": 6,
-           "tier": 8
-          }
-         ],
-         "trade_text": "#% to Cold Resistance",
-         "zh": "#%冰冷抗性"
-        },
-        {
-         "affix": "suffix",
-         "current": null,
-         "need": "≥20",
-         "need_level": 25,
-         "stat": "explicit.stat_1671376347",
-         "tiers": [
-          {
-           "level": 82,
-           "max": 45,
-           "min": 41,
-           "tier": 1
-          },
-          {
-           "level": 71,
-           "max": 40,
-           "min": 36,
-           "tier": 2
-          },
-          {
-           "level": 60,
-           "max": 35,
-           "min": 31,
-           "tier": 3
-          },
-          {
-           "level": 49,
-           "max": 30,
-           "min": 26,
-           "tier": 4
-          },
-          {
-           "level": 37,
-           "max": 25,
-           "min": 21,
-           "tier": 5
-          },
-          {
-           "level": 25,
-           "max": 20,
-           "min": 16,
-           "tier": 6
-          },
-          {
-           "level": 13,
-           "max": 15,
-           "min": 11,
-           "tier": 7
-          },
-          {
-           "level": 1,
-           "max": 10,
-           "min": 6,
-           "tier": 8
-          }
-         ],
-         "trade_text": "#% to Lightning Resistance",
-         "zh": "#%閃電抗性"
-        }
-       ],
-       "current": null,
-       "need": "任一",
-       "need_level": 24,
-       "stat": null,
-       "tiers": [],
-       "trade_text": "#% to Fire Resistance ≥20 / #% to Cold Resistance ≥20 / #% to Lightning Resistance ≥20",
-       "zh": "#%火焰抗性 / #%冰冷抗性 / #%閃電抗性"
-      }
-     ],
      "zh": "戒指"
     }
    ],
@@ -9500,7 +9524,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 54.0,
+       "current": null,
        "need": "≥75",
        "need_level": 16,
        "stat": "explicit.stat_1509134228",
@@ -9559,7 +9583,7 @@
       },
       {
        "affix": "prefix",
-       "current": 6.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -9632,7 +9656,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 54.0,
+       "current": null,
        "need": "≥75",
        "need_level": 16,
        "stat": "explicit.stat_1509134228",
@@ -9691,7 +9715,7 @@
       },
       {
        "affix": "prefix",
-       "current": 6.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -9782,7 +9806,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 22.0,
+       "current": null,
        "need": "≥75",
        "need_level": 16,
        "stat": "explicit.stat_1509134228",
@@ -9841,7 +9865,7 @@
       },
       {
        "affix": "prefix",
-       "current": 9.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -9914,7 +9938,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 22.0,
+       "current": null,
        "need": "≥75",
        "need_level": 16,
        "stat": "explicit.stat_1509134228",
@@ -9973,7 +9997,7 @@
       },
       {
        "affix": "prefix",
-       "current": 9.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",

@@ -4,7 +4,7 @@
 #          没写的槽位 = 现有装备不动。
 # skills 里:只写改动;notes 给页面上的说明。kb_only 是引擎不算、按知识库列出的项,不进模拟。
 title: "暗影刺客 · 暗影突袭 + 夜刃 配装板"
-build: data/builds/latest.json
+build: data/research/builds/2026-12-15-lv43.json   # 12-15 导入的 43 级快照,只作这次研究的输入;不动 data/builds/latest.json
 date: "2026-12-16"
 main_skills: [Shadow Assault, Blade of Night]
 

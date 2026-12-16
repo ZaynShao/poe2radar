@@ -418,7 +418,7 @@
 <p class='note'>配套的可视化页面:<code>docs/research/2026-12-16-配装板.html</code>(PoB2 / ninja 式的装备格、技能连接、面板和天赋树,三个阶段可切换,每一套都整套进引擎算过)。</p>
 <h2>9. 重放信息</h2>
 <ul>
-<li>角色快照:<code>data/builds/latest.json</code>(本分支随报告提交;原始角色数据在 <code>state/</code>,不提交)。</li>
+<li>角色快照:<code>data/research/builds/2026-12-15-lv43.json</code>(12-15 13:47Z 导入的 43 级快照,只作这次研究的输入;存档里 <code>build.source</code> 写的是当时读取的路径 <code>data/builds/latest.json</code>,sha <code>2b2deaddf866</code> 相同。<code>data/builds/latest.json</code> 本分支不改。原始角色数据在 <code>state/</code>,不提交)。</li>
 <li>模拟存档:<code>data/research/sims/2026-12-15-001</code> 到 <code>-052</code>。001–024 换装假想件和组合;025–026 基线;027–029 宝石等级;030–036 条件和配置;037–043 逐颗停用;044、046 敏感度;045、050 天赋;047 市场件离线重算;048 辅助替换;049 逐件卸下;051 辅助宽筛;052 只换副手。</li>
 <li>交易站:<code>data/research/market/2026-12-15-001</code> 到 <code>-003</code>。<b>一共 3 次搜索、4 次成功取回</b>,另有 1 次取回超时(手套那次的第二次,没有重试),时间 22:23–22:26(北京),避开了 22:05 的定时采样;查之前主检出的限速状态里有一条 22:12 记下的 600 秒罚时,等它过期后才查的。</li>
 <li>什么时候要重算:换了任何一件装备、换了辅助或主技能、升到 46 / 49 / 52 级、游戏补丁、引擎升级。交易站价格只在取样当时有效。</li>

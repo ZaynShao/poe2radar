@@ -3,7 +3,7 @@
 把一整套配置(装备 + 技能 + 天赋)按阶段画成一页,版式照 PoB2 / poe.ninja 的角色页:装备格、技能连接、面板数值、可拖动缩放的天赋树。每一套都整套载入本机模拟引擎算一遍,页面上的数是整套同时生效的结果。
 
 - `plan-<日期>.yaml`:方案文件,人写的。每个 loadout 写清换哪几格、技能怎么改、天赋点哪些。没写的槽位 = 现有装备不动。
-- `build.py`:生成器。读方案 + 角色快照(`data/builds/latest.json`)+ market 存档里的实物,调本机 pob4agents 离线计算,输出自包含 HTML,并把每一套的整套模拟存进 `data/research/sims/`。
+- `build.py`:生成器。读方案 + 角色快照(方案文件里 `build:` 指的那份;12-16 这版用 `data/research/builds/2026-12-15-lv43.json`,不读也不改 `data/builds/latest.json`)+ market 存档里的实物,调本机 pob4agents 离线计算,输出自包含 HTML,并把每一套的整套模拟存进 `data/research/sims/`。
 - `engine.py`:改存档 XML 和调引擎的小封装。只用离线命令,不用 pob4agents 的交易、价格、推荐命令。
 - `template.html`:页面模板(纯前端,不联网,不带游戏图标)。
 - `luatable.py`:读引擎天赋树数据用的极简 Lua 表解析。

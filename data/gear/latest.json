@@ -9,9 +9,9 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-16T12:06:38Z",
+  "fetched_at": "2026-12-16T13:08:38Z",
   "league": "Conquerors of Wraeclast",
-  "level": 55
+  "level": 56
  },
  "current": {
   "Amulet": {
@@ -79,7 +79,11 @@
     "13.7 Life Regeneration per second"
    ],
    "ilvl": 53,
-   "implicits": [],
+   "implicits": [
+    "{enchant}{rune}Bonded: +20 to maximum Life",
+    "{enchant}{rune}Bonded: +20 to maximum Mana",
+    "{enchant}{rune}+10% to Lightning Resistance"
+   ],
    "name": "Oblivion Pace",
    "rarity": "RARE"
   },

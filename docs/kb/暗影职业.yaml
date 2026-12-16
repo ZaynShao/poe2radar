@@ -2031,3 +2031,16 @@ entries:
   status: 有效
   refs: [Eclipse, Delayed Gratification, Glorious Carnage, Prolonged Duration II, Quipolatl's Thesis]
   applies_to: [qa]
+
+- id: KN-0146
+  claim: 同一对匕首由两个武器组共用时，当前刺客的导出会把两把实体装备记在 Swap 两格，普通两格为空；该快照不能仅因普通两格为空判作缺失。
+  why: 20:06 的快照显示普通 Weapon 1／2 为空、Weapon 1 Swap 为寒冬嚙蝕底材、Weapon 2 Swap 为 Phantom Kris。玩家于 20:08 确认游戏里两个组共用该对匕首。常驻技能、武器组绑定或镜像逻辑未作独立实战验证；不能把此规则无条件推广到只有一组真正带武器的其他角色，也不能据此把默认攻击当指定技能。
+  confidence: 数据
+  evidence:
+    - {type: data, ref: data/gear/latest.json, n: 1, date: '2026-12-16'}
+    - {type: user, ref: '2026-12-16 玩家确认当前两个武器组共用一对匕首'}
+  game_version: 1.0.0
+  checked: '2026-12-16'
+  status: 有效
+  refs: ["Winter's Bite", Phantom Kris]
+  applies_to: [gear_targets, qa]

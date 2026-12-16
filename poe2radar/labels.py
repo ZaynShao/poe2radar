@@ -17,6 +17,7 @@ from pathlib import Path
 from typing import Dict, List, Optional
 
 from poe2radar.anchor import CH, DIV, EX, _recent_cx, anchor_for, div_ex_vwap, ex_chaos_vwap
+from poe2radar.appraise import snapshot_fresh, tier_index
 from poe2radar.cxarchive import slug
 from poe2radar.units import _trunc, fmt_value, unit_values
 
@@ -85,30 +86,88 @@ def build_label_rows(values: Dict[str, Dict], div_ex: float, unit_div: Optional[
 
 
 def base_label_rows(templates_latest: Dict, div_ex: float, unit_div: Optional[Dict[str, float]] = None) -> List[Dict]:
-    """白装底子标记:通过市场闸的底子模板,名字后面写“该底子 ilvl_min 级白板”的快速成交价。
+    """白装底子:通过市场闸的底子模板,名字后面写“白<物品等级>+<价>”= 该底子达到这个物品等级的白板的快速成交价(实价)。
     只有英文名,metadata_path 由 PC 端用英文名字表换算(pc/merge_labels.py)。"""
     rows = []
     for t in ((templates_latest or {}).get("templates") or {}).values():
         b = (t.get("steps") or {}).get("base") or {}
         if t.get("kind") == "base" and t.get("gate") == "active" and t.get("base_type") and b.get("qf_div"):
-            rows.append({"metadata_path": "", "english_name": t["base_type"], "price": fmt_value(b["qf_div"], unit_div or unit_values(div_ex)),
+            price = fmt_value(b["qf_div"], unit_div or unit_values(div_ex))
+            if price == "<1E":
+                continue
+            lvl = f"{t['ilvl_min']}+" if t.get("ilvl_min") else ""
+            rows.append({"metadata_path": "", "english_name": t["base_type"], "price": f"白{lvl}{price}",
                          "price_div": f"{b['qf_div']:.6g}", "volume": b.get("n_dedup", 0)})
     return rows
 
 
-def star_gear_rows(rows: List[Dict], latest: Optional[Dict]) -> List[Dict]:
-    """装备门槛的目标底子:价签前加 ★(上游工具把价签加在名字后面,名字槽位定长,底子名可能被截短)。"""
+def combo_label_rows(templates_latest: Dict, div_ex: float, unit_div: Optional[Dict[str, float]] = None) -> List[Dict]:
+    """词缀组合:通过市场闸、指定了底子、写了短写法(tag)的稀有装模板,名字后面写“<tag>≈<价>”。
+    ≈ 表示理想价:这件有这几条词缀时的快速成交价,不是这个底子本身的价(名字看不到单件的词缀)。"""
+    rows = []
+    for t in ((templates_latest or {}).get("templates") or {}).values():
+        b = (t.get("steps") or {}).get("base") or {}
+        if t.get("kind", "rare") == "base" or t.get("gate") != "active" or not (t.get("base_type") and t.get("tag") and b.get("qf_div")):
+            continue
+        price = fmt_value(b["qf_div"], unit_div or unit_values(div_ex))
+        if price != "<1E":
+            rows.append({"metadata_path": "", "english_name": t["base_type"], "price": f"{t['tag']}≈{price}",
+                         "price_div": f"{b['qf_div']:.6g}", "volume": b.get("n_dedup", 0)})
+    return rows
+
+
+def _beat_level(base: Dict) -> int:
+    """核心词缀(第一条)要比身上那件高一档,物品等级至少多少;身上没有这条、或是“任一”条件时返回 0。"""
+    m = (base.get("mods") or [{}])[0]
+    tiers = m.get("tiers") or []
+    k = tier_index(tiers, m.get("current"))
+    return tiers[max(k - 1, 0)]["level"] if k is not None else 0
+
+
+def star_gear_rows(rows: List[Dict], latest: Optional[Dict], now=None) -> List[Dict]:
+    """装备门槛的目标底子:名字后面写“★<选它的原因><物品等级>+”,同一个底子的其他后缀(白板价、词缀组合)接在后面,用 | 隔开。
+    物品等级 = 达到门槛所需的;角色快照够新时,再抬到“核心词缀比身上高一档”所需的。
+    同一个底子出现在几个换装点时取最后一个换装点;主副手都要它时取容易超过的那只手。
+    后缀里不带空格:PC 端靠这个认出已经写过的名字(pc/update_price_labels.ps1)。"""
     if not latest:
-        return rows
-    bases = {b["base"] for t in latest.get("targets") or [] for b in t.get("bases") or []}
-    out, seen = [], set()
+        return _merge_same_base(rows)
+    fresh = snapshot_fresh(latest, now)
+    picked: Dict[str, Dict] = {}
+    for t in latest.get("targets") or []:
+        for b in t.get("bases") or []:
+            lvl = max(b.get("ilvl_min") or 0, _beat_level(b) if fresh else 0)
+            cur = picked.get(b["base"])
+            pr = t.get("priority", 99)
+            if cur is None or pr > cur["priority"]:
+                picked[b["base"]] = {"priority": pr, "lvl": lvl, "tag": t.get("tag")}
+            elif pr == cur["priority"]:
+                cur["lvl"], cur["tag"] = min(cur["lvl"], lvl), cur["tag"] or t.get("tag")
+    out, parts = [], {}
     for r in rows:
-        if r.get("english_name") in bases:
-            r = {**r, "price": "★" + (r.get("price") or "")}
-            seen.add(r["english_name"])
-        out.append(r)
-    for b in sorted(bases - seen):
-        out.append({"metadata_path": "", "english_name": b, "price": "★", "price_div": "", "volume": 0})
+        if r.get("english_name") in picked:
+            parts.setdefault(r["english_name"], []).append(r)
+        else:
+            out.append(r)
+    for base, p in sorted(picked.items()):
+        star = "★" + (p["tag"] or "") + (f"{p['lvl']}+" if p["lvl"] > 1 else "")
+        rest = parts.get(base) or []
+        first = rest[0] if rest else {"metadata_path": "", "price_div": "", "volume": 0}
+        out.append({**first, "english_name": base, "price": "|".join([star] + [r["price"] for r in rest])})
+    return _merge_same_base(out)
+
+
+def _merge_same_base(rows: List[Dict]) -> List[Dict]:
+    """一个底子一行:不是目标底子、但同时有白板价和词缀组合的,也并成一行。"""
+    out, seen = [], {}
+    for r in rows:
+        name = r.get("english_name")
+        if name and name in seen:
+            seen[name]["price"] += "|" + r["price"]
+        else:
+            r = dict(r)
+            out.append(r)
+            if name:
+                seen[name] = r
     return out
 
 
@@ -147,7 +206,8 @@ def main(argv=None) -> int:
     rows = build_label_rows(item_values(docs, div_ex, ex_per_chaos=anc.get("ex_per_chaos")), div_ex, unit_div)
     tl = Path("data/templates") / league_slug / "latest.json"
     if tl.exists():
-        rows += base_label_rows(json.loads(tl.read_text(encoding="utf-8")), div_ex, unit_div)
+        latest = json.loads(tl.read_text(encoding="utf-8"))
+        rows += base_label_rows(latest, div_ex, unit_div) + combo_label_rows(latest, div_ex, unit_div)
     gp = Path("data/gear/latest.json")
     rows = star_gear_rows(rows, json.loads(gp.read_text(encoding="utf-8")) if gp.exists() else None)
     out = Path(a.out) / league_slug / "names.csv"

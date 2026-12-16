@@ -143,12 +143,12 @@ try {
         Write-Host '游戏里是本脚本写过的名字表,改从保存的官方原表重新加价'
     }
     else {
-        # 没有记录却带着 ★ = 记录丢了(如删过 pc\work)。上游去不掉 ★,硬写会叠加,也不能把它当原表存
+        # 没有记录却带着本补丁的后缀(★… / …≈… / 白82+…)= 记录丢了(如删过 pc\work)。上游只去得掉纯价格,硬写会叠加,也不能把它当原表存
         $curCsv = Join-Path $work 'names_current.csv'
         & $Python @PythonArgs $py export --source $dat --output $curCsv | Out-Host
         if ($LASTEXITCODE) { throw "导出当前名字表失败(退出码 $LASTEXITCODE)" }
-        $starred = @(Import-Csv -LiteralPath $curCsv -Encoding UTF8 | Where-Object { $_.name -match '\s★\S*$' }).Count
-        if ($starred) { throw "游戏名字表里已有 $starred 个带 ★ 的名字,但本机没有对应的官方原表记录,不写:请在启动器里检查/修复游戏文件后重跑" }
+        $patched = @(Import-Csv -LiteralPath $curCsv -Encoding UTF8 | Where-Object { $_.name -match '\s(?:\S*[★≈]\S*|白\d+\+\S*)$' }).Count
+        if ($patched) { throw "游戏名字表里已有 $patched 个带本补丁后缀(★ / ≈ / 白82+)的名字,但本机没有对应的官方原表记录,不写:请在启动器里检查/修复游戏文件后重跑" }
         Write-Host '游戏里是官方名字表(首次写入,或游戏更新过)'
     }
     # 白装底子行只有英文名:提取英文名字表并导出,用 merge_labels.py 换成 metadata_path

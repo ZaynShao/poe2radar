@@ -17,6 +17,7 @@ from typing import Dict, Iterable, List, Optional, Tuple
 
 from poe2radar.book_db import find_base, group_tiers, load_db
 from poe2radar.pobxml import decode, slot_items
+from poe2radar.templates import tag_error
 
 WAYS = ("buy", "craft", "drop")
 SLOTS = ("Weapon 1", "Weapon 2", "Helmet", "Body Armour", "Gloves", "Boots", "Amulet", "Ring 1", "Ring 2",
@@ -176,6 +177,8 @@ def validate_targets(doc: Dict, db: Dict) -> List[str]:
             errs.append(f"{where}: shop_base_alone 只能和 bases 一起用")
         if t.get("in_filter") is not None and not isinstance(t.get("in_filter"), bool):
             errs.append(f"{where}: in_filter 只能是 true / false")
+        if tag_error(t.get("tag")):
+            errs.append(f"{where}: {tag_error(t.get('tag'))}")
         reqs = []
         for req in t.get("mods") or []:
             if not isinstance(req, dict):
@@ -233,7 +236,7 @@ def _one_mod(db: Dict, pid: str, req: Dict, texts: Dict[str, str], cur: Dict) ->
     top = db["mods"][db["pools"][pid][affix][group][0]]
     tt = texts.get(req["stat"]) or top["trade_text"]
     cv = next((v for v in (line_value(l, tt) for l in cur.get("explicits") or []) if v is not None), None)
-    return {"stat": req["stat"], "trade_text": tt, "zh": top["zh"], "need": need,
+    return {"stat": req["stat"], "trade_text": tt, "zh": top["zh"], "need": need, "affix": affix,
             "need_level": need_level, "tiers": tiers, "current": cv}
 
 
@@ -270,12 +273,12 @@ def compute(doc: Dict, db: Dict, build: Dict, stats_json: Dict, templates_latest
             mods = [_mod_out(db, lambda st, c=c: class_pool_for(db, c, st), req, texts, cur) for req in t.get("mods") or []]
             classes.append({"class": c, "zh": CLASS_ZH.get(c, c), "ilvl_min": max([1] + [m["need_level"] for m in mods]),
                             "mods": mods})
-        targets.append({"slot": t["slot"], "priority": t.get("priority", 99), "note": t.get("note"),
+        targets.append({"slot": t["slot"], "priority": t.get("priority", 99), "note": t.get("note"), "tag": t.get("tag"),
                         "evidence": t.get("evidence"), "acquire": t.get("acquire") or [], "bases": bases,
                         "classes": classes, "shop_base_alone": bool(t.get("shop_base_alone"))})
     return {"updated": (doc or {}).get("updated"), "stages": (doc or {}).get("stages") or {},
             "notes": (doc or {}).get("notes") or [], "build": {k: build.get(k) for k in
-                                                           ("character", "class", "ascendancy", "level", "league")},
+                                                           ("character", "class", "ascendancy", "level", "league", "fetched_at")},
             "book": db.get("sources") or {}, "current": current, "targets": targets,
             "filter": [{"base": b, "ilvl_min": lv} for b, lv in sorted(flt.items())]}
 

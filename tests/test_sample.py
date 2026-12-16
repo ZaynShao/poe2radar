@@ -358,3 +358,10 @@ def test_main_max_requests_zero_means_no_budget(tmp_path, monkeypatch, capsys):
     c = _main_env(tmp_path, monkeypatch, n_templates=20)
     assert main(["--templates", "t.yaml", "--max-requests", "0"]) == 0
     assert len(c.calls) == 120 and "无中断" in capsys.readouterr().out
+
+
+def test_latest_carries_the_name_tag(tmp_path):
+    from poe2radar.sample import _write_latest
+    out = _write_latest(tmp_path, "L", [{"id": "dagger-a", "status": "trial", "category": "weapon.dagger", "rarity": "rare",
+                                         "base_type": "Engraved Knife", "tag": "物傷"}], 200, "2026-12-16T00:00:00Z")
+    assert out["templates"]["dagger-a"]["tag"] == "物傷"

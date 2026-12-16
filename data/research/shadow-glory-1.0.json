@@ -26,9 +26,11 @@
       "alternate_quality_20_extra_grace_seconds": 2,
       "alternate_quality_20_extra_drain_per_second": 2,
       "normal_quality_20_retention_chance_pct": 25,
-      "quality_provenance": "PoB2 的 qualityStats 僅有榮耀保留；altQualityStats 才有緩衝時間與基礎消耗。這些替代品質欄位不是普通寶石品質效果，也不證明可取得或在現版本遊戲生效。",
+      "quality_provenance": "PoB2 將普通 qualityStats（榮耀保留）與 altQualityStats（緩衝與基礎消耗）分列。PoE2DB 的進階奇術頁把後者明確歸於傭兵昇華古靈軍團的進階奇術。普通刺客不適用；未在客戶端計時驗證傭兵方案。",
       "quality_source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/3d6df1a6600976d50131baa5698e606f31e51db5/src/Data/Skills/act_int.lua#L26993-L27003",
-      "quality_checked": "2026-12-16"
+      "quality_checked": "2026-12-16",
+      "alternate_quality_source": "https://poe2db.tw/tw/Advanced_Thaumaturgy",
+      "alternate_quality_ascendancy": "Gemling Legionnaire: Advanced Thaumaturgy"
     },
     "Sorrowshroud": {
       "source": "https://poe2db.tw/us/Sorrowshroud",

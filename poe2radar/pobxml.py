@@ -41,6 +41,31 @@ def slot_items(xml: str) -> Dict[str, str]:
     return out
 
 
+def add_item(xml: str, slot_name: str, item_text: str) -> str:
+    """把一件物品补进当前装备集的指定槽位(槽位原为 itemId=0 或不存在时);已占用则原样返回。
+    新建 <Item> 用最大 id+1,挂到 activeItemSet 的 <Slot name=slot_name> 上——与 slot_items 读的是同一处。"""
+    root = ET.fromstring(xml)
+    inventory = root if root.tag == "Items" else root.find("Items")
+    if inventory is None:
+        inventory = root
+    ids = [int(n.get("id")) for n in inventory.iter("Item") if (n.get("id") or "").isdecimal()]
+    new_id = (max(ids) + 1) if ids else 1
+    active = inventory.get("activeItemSet")
+    scope = inventory
+    if active:
+        scope = next((n for n in inventory.findall("ItemSet") if n.get("id") == active), inventory)
+    slot = next((s for s in scope.iter("Slot") if s.get("name") == slot_name), None)
+    if slot is not None and slot.get("itemId") not in (None, "0"):
+        return xml                                   # 已占用:保留 PoB 导入的那件,不覆盖
+    item = ET.SubElement(inventory, "Item", {"id": str(new_id)})
+    item.text = item_text.strip()
+    if slot is None:
+        ET.SubElement(scope, "Slot", {"name": slot_name, "itemId": str(new_id)})
+    else:
+        slot.set("itemId", str(new_id))
+    return ET.tostring(root, encoding="unicode")
+
+
 def _skill_holder(root: ET.Element) -> Optional[ET.Element]:
     """当前技能组集合:<Skills activeSkillSet> 指的那个 <SkillSet>;旧导出没有 SkillSet 时就是 <Skills> 本身。"""
     skills = root.find("Skills")

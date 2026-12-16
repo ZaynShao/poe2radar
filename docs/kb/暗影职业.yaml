@@ -1721,9 +1721,8 @@ entries:
   applies_to:
   - qa
 - id: KN-0131
-  claim: 日蝕（Eclipse）消耗 100 荣耀，持续时视为潜行发动和消耗最大黑暗，暂停幽影计时。0 品质时前 3 秒不因日蝕损失黑暗，13 级消耗起点 8／秒、每过一秒增幅 100%；持续时黑暗获取少 80%。20
-    品质额外加 2 秒缓冲、2 点基础消耗，另有 25% 概率保留 40% 荣耀。
-  why: 技能数据未证实历史条目使用的连续指数模型。持续期间不能预充同一技能的荣耀；无小怪首领要实测首次充满、实际开启时间、再次充满，不用刷图击杀循环替代。
+  claim: 日蝕（Eclipse）消耗 100 荣耀，持续时视为潜行发动和消耗最大黑暗，暂停幽影计时。普通寶石的基礎緩衝為 3 秒，13 级消耗起点 8／秒、每过一秒增幅 100%；持续时黑暗获取少 80%。普通 20% 品質有 25% 機率在施放時保留 40% 榮耀，不把開始扣黑暗改為 5 秒。
+  why: PoB2 原始資料將普通 qualityStats 的榮耀保留與 altQualityStats 的額外緩衝／基礎消耗分開。PoE2DB 合列，先前把兩種混算；替代品質欄位不證明可取得或已實裝。不再沿用普通 20% 品質的 5 秒緩衝或約 7 秒整體持續估計。技能数据未证实历史条目使用的连续指数模型。持续期间不能预充同一技能的荣耀；无小怪首领要实测首次充满、实际开启时间、再次充满，不用刷图击杀循环替代。
   confidence: 数据
   evidence:
   - type: data
@@ -1736,8 +1735,11 @@ entries:
   - type: url
     ref: https://poe2db.tw/us/Glory
     date: '2026-12-14'
+  - type: url
+    ref: 'https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/3d6df1a6600976d50131baa5698e606f31e51db5/src/Data/Skills/act_int.lua#L26993-L27003'
+    date: '2026-12-16'
   game_version: 1.0.0
-  checked: '2026-12-14'
+  checked: '2026-12-16'
   status: 有效
   refs:
   - Eclipse

@@ -21,11 +21,14 @@
       "drain_per_second_level_13": 8,
       "drain_increase_pct_per_second": 100,
       "less_darkness_gained_pct": 80,
-      "quality_20_extra_grace_seconds": 2,
-      "quality_20_extra_drain_per_second": 2,
-      "quality_20_retention_chance_pct": 25,
       "retained_glory_pct": 40,
-      "glory_rules": "https://poe2db.tw/us/Glory"
+      "glory_rules": "https://poe2db.tw/us/Glory",
+      "alternate_quality_20_extra_grace_seconds": 2,
+      "alternate_quality_20_extra_drain_per_second": 2,
+      "normal_quality_20_retention_chance_pct": 25,
+      "quality_provenance": "PoB2 的 qualityStats 僅有榮耀保留；altQualityStats 才有緩衝時間與基礎消耗。這些替代品質欄位不是普通寶石品質效果，也不證明可取得或在現版本遊戲生效。",
+      "quality_source": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/3d6df1a6600976d50131baa5698e606f31e51db5/src/Data/Skills/act_int.lua#L26993-L27003",
+      "quality_checked": "2026-12-16"
     },
     "Sorrowshroud": {
       "source": "https://poe2db.tw/us/Sorrowshroud",

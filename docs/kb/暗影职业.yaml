@@ -2001,3 +2001,33 @@ entries:
   status: 有效
   refs: [Eclipse, Dark Fortune]
   applies_to: [qa]
+
+- id: KN-0144
+  claim: 普洛斯彼羅之幣可移植部分同名昇華詞綴，不是整個昇華。硬幣「引領聖戰」給需榮耀技能每 2 秒 3 點；「武器專精：信念」有讓終擊連用兩次的獨立詞條；同名「進階奇術」只給全部技能 +6–10% 普通品質，不解鎖日蝕延後扣黑暗。
+  why: 說明書 AssassinCoin 列出終擊後綴物等 76、兩秒榮耀後綴和普通品質後綴。騎士原節點另有條件增減傷，沒有寫在回榮耀硬幣上。萬兵之主的信念原有三部分，不能用詞綴名反推出整套；該終擊詞條可拿來做潛影突襲同武器同裝的「只用逐漸增強／只用硬幣」對照，先關日蝕數 1–2–3–3，再看使用日蝕時；不預設與逐漸增強疊出第三次或取代 II 的非終擊加速。回榮耀不用擊殺或挨打，但給同技能在日蝕活躍期間預充沒有依據。硬幣詞綴資料不代表實際掉落、特定首領詞池或交易供應已驗。
+  confidence: 推算
+  evidence:
+  - {type: url, ref: 'https://poe2db.tw/tw/Glory', date: '2026-12-16'}
+  - {type: url, ref: 'https://poe2db.tw/tw/Quality', date: '2026-12-16'}
+  - {type: url, ref: 'https://poe2db.tw/tw/Final_Strike', date: '2026-12-16'}
+  - {type: url, ref: 'https://poe2db.tw/tw/Gemling_Legionnaire', date: '2026-12-16'}
+  game_version: 1.0.0
+  checked: '2026-12-16'
+  status: 有效
+  refs: [Prospero's Coin, Eclipse, Shadow Assault, FinalStrikesRepeat, UniqueSkillsGainXGloryEvery2Seconds]
+  applies_to: [qa]
+
+- id: KN-0145
+  claim: 「延遲滿足感」是日蝕可用的節奏候選：使用條件難度增加 150%，達標且首次施放後 10 秒內可額外用一次。榮耀屠戮是每擊殺 1 榮耀；普通持續時間輔助不作延後日蝕扣黑暗的依據。
+  why: 1.0 本機引擎 sup_dex.lua 對應三個原始 stat（難度 150%、額外使用 1 次、10000 ms），EclipsePlayer 有 HasUsageCondition、無 Duration 標籤。若 150% 按增加量套用榮耀，100→250，兩次都用到也攤 125，不是回充折扣；未實測實際門檻、第一次結束後第二次是否仍在窗口、黑暗是否夠。靠上限百分比供榮耀的克特帕托的假說是一個反查分支，理論可能讀調整後或基礎上限，但不假設 125、不假設一定選中日蝕。榮耀屠戮只算日蝕關閉且歸屬你的擊殺，不能拿密圖當無小怪王。九個本機 XML 個別保留掛載記錄只證明載入能讀到寶石，不證明連線或遊戲觸發，尤其不能用序列化結果證明普通延長持續可用。
+  confidence: 推算
+  evidence:
+  - {type: url, ref: 'https://vaal.tools/gems/delayed_gratification/', date: '2026-12-16'}
+  - {type: url, ref: 'https://poe2db.tw/tw/Eclipse', date: '2026-12-16'}
+  - {type: url, ref: 'https://poe2db.tw/tw/Glorious_Carnage', date: '2026-12-16'}
+  - {type: url, ref: 'https://poe2db.tw/tw/Quipolatls_Thesis', date: '2026-12-16'}
+  game_version: 1.0.0
+  checked: '2026-12-16'
+  status: 有效
+  refs: [Eclipse, Delayed Gratification, Glorious Carnage, Prolonged Duration II, Quipolatl's Thesis]
+  applies_to: [qa]

@@ -266,6 +266,7 @@ def compute(doc: Dict, db: Dict, build: Dict, stats_json: Dict, templates_latest
             mods = [_mod_out(db, lambda st: pid, req, texts, cur) for req in t.get("mods") or []]
             lvl = max([1] + [m["need_level"] for m in mods])
             bases.append({"base": name, "zh": db["bases"][name]["zh"], "ilvl_min": lvl, "mods": mods,
+                          "drop_level": db["bases"][name].get("drop_level"),
                           "price": _price(templates_latest, name)})
             if t.get("in_filter", True):
                 flt[name] = max(flt.get(name, 0), lvl)

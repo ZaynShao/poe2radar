@@ -277,3 +277,9 @@ def test_output_says_prefix_or_suffix_and_when_the_character_was_read():
     out = gear.compute(_doc(), _db(), {"pob_code": CODE, "fetched_at": "2026-12-16T01:00:00Z"}, STATS, None)
     assert out["targets"][0]["bases"][0]["mods"][0]["affix"] == "prefix"      # 生命是前缀
     assert out["build"]["fetched_at"] == "2026-12-16T01:00:00Z"
+
+
+def test_output_carries_the_level_the_base_starts_dropping_at():
+    db = _db()
+    out = gear.compute(_doc(), db, {"pob_code": CODE}, STATS, None)
+    assert out["targets"][0]["bases"][0]["drop_level"] == db["bases"]["Rusted Cuirass"]["drop_level"]

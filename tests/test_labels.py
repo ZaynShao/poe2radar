@@ -133,15 +133,15 @@ def test_combo_label_rows_mark_the_price_as_ideal():
         {"metadata_path": "", "english_name": "Engraved Knife", "price": "物傷≈24E", "price_div": "0.12", "volume": 9}]
 
 
-# 物理伤害%:T6 是 65–84(物品等级 16),高一档 T5 要物品等级 33
-PHYS = {"stat": "explicit.stat_1509134228", "current": 72.0, "need": "≥75", "need_level": 16,
+# 物理伤害%:T1 170–179(物品等级 82)、T5 85–109(33)、T6 65–84(16)、T7 50–64(8)
+PHYS = {"stat": "explicit.stat_1509134228", "current": 172.0, "need": "≥75", "need_level": 16,
         "tiers": [{"tier": 1, "level": 82, "min": 170, "max": 179}, {"tier": 5, "level": 33, "min": 85, "max": 109},
                   {"tier": 6, "level": 16, "min": 65, "max": 84}, {"tier": 7, "level": 8, "min": 50, "max": 64}]}
 
 
-def _gear(fetched_at="2026-12-16T00:00:00Z", **target):
+def _gear(fetched_at="2026-12-16T00:00:00Z", mods=None, drop_level=54, **target):
     t = {"slot": "Weapon 2", "priority": 4, "tag": "破甲",
-         "bases": [{"base": "Parrying Dagger", "ilvl_min": 16, "mods": [PHYS]}]}
+         "bases": [{"base": "Parrying Dagger", "ilvl_min": 16, "drop_level": drop_level, "mods": mods or [PHYS]}]}
     t.update(target)
     return {"build": {"fetched_at": fetched_at}, "targets": [t]}
 
@@ -153,34 +153,54 @@ def _star(latest, rows=(), now="2026-12-16T02:00:00Z"):
     return {r.get("english_name") or r["metadata_path"]: r["price"] for r in star_gear_rows(list(rows), latest, now=t)}
 
 
-def test_star_says_why_and_the_item_level_that_beats_what_is_worn():
-    assert _star(_gear()) == {"Parrying Dagger": "★破甲33+"}          # 身上 72% 是 T6,要高一档得物品等级 33
+def test_star_gives_the_item_level_needed_to_match_the_tiers_that_are_worn():
+    # 身上这条是 T1(172%),T1 要物品等级 82:这个底子物品等级不到 82 的出不了身上现在的档位
+    assert _star(_gear()) == {"Parrying Dagger": "★破甲物等82+"}
 
 
-def test_star_falls_back_to_the_target_level_when_the_character_snapshot_is_old():
-    assert _star(_gear(), now="2026-12-18T02:00:00Z") == {"Parrying Dagger": "★破甲16+"}
-    assert _star(_gear(fetched_at=None)) == {"Parrying Dagger": "★破甲16+"}
+def test_star_takes_the_most_demanding_core_mod():
+    flat = {"stat": "explicit.stat_1940865751", "current": 14.0, "need": "T7", "need_level": 16,
+            "tiers": [{"tier": 4, "level": 54, "min": 13, "max": 20}, {"tier": 7, "level": 16, "min": 6, "max": 9}]}
+    worn_low = dict(PHYS, current=72.0)                                 # T6,物品等级 16
+    assert _star(_gear(mods=[worn_low, flat], drop_level=20)) == {"Parrying Dagger": "★破甲物等54+"}
+    missing = dict(flat, current=None)                                  # 身上没有这条:按门槛要求的(16),不高于掉落等级
+    assert _star(_gear(mods=[worn_low, missing], drop_level=20)) == {"Parrying Dagger": "★破甲"}
+
+
+def test_star_drops_the_level_when_every_drop_of_the_base_reaches_it():
+    worn_low = dict(PHYS, current=72.0)                                 # T6 只要物品等级 16,这个底子 54 级才掉
+    assert _star(_gear(mods=[worn_low])) == {"Parrying Dagger": "★破甲"}
+
+
+def test_no_star_without_a_fresh_character_snapshot():
+    """用户 12-16:要和身上现在的词缀档位比;比不了就不标,不退回去用门槛表里的数。"""
+    white = [{"metadata_path": "", "english_name": "Parrying Dagger", "price": "白82+13C", "price_div": "0.4", "volume": 19}]
+    assert _star(_gear(), now="2026-12-18T02:00:00Z") == {}
+    assert _star(_gear(fetched_at=None)) == {}
+    assert _star(_gear(fetched_at=None), white) == {"Parrying Dagger": "白82+13C"}
 
 
 def test_star_without_tag_or_level():
-    assert _star(_gear(tag=None)) == {"Parrying Dagger": "★33+"}
-    flask = {"build": {}, "targets": [{"priority": 1, "bases": [{"base": "Giant Life Flask", "ilvl_min": 1, "mods": []}]}]}
+    assert _star(_gear(tag=None)) == {"Parrying Dagger": "★物等82+"}
+    flask = {"build": {"fetched_at": "2026-12-16T00:00:00Z"},
+             "targets": [{"priority": 1, "bases": [{"base": "Giant Life Flask", "ilvl_min": 1, "mods": []}]}]}
     assert _star(flask) == {"Giant Life Flask": "★"}
 
 
 def test_star_uses_the_latest_stage_and_the_weaker_hand():
-    worse = dict(PHYS, current=55.0)                                    # 副手 T7:高一档 T6 只要物品等级 16
-    g = _gear()
-    g["targets"] += [{"slot": "Weapon 1", "priority": 4, "tag": "破甲", "bases": [{"base": "Parrying Dagger", "ilvl_min": 16, "mods": [worse]}]},
-                     {"slot": "Weapon 1", "priority": 2, "tag": "旧", "bases": [{"base": "Parrying Dagger", "ilvl_min": 8, "mods": [PHYS]}]}]
-    assert _star(g) == {"Parrying Dagger": "★破甲16+"}
+    worse = dict(PHYS, current=90.0)                                    # 另一只手是 T5:物品等级 33 就够得上
+    g = _gear(drop_level=20)
+    b = lambda mods, lvl: [{"base": "Parrying Dagger", "ilvl_min": lvl, "drop_level": 20, "mods": mods}]
+    g["targets"] += [{"slot": "Weapon 1", "priority": 4, "tag": "破甲", "bases": b([worse], 16)},
+                     {"slot": "Weapon 1", "priority": 2, "tag": "旧", "bases": b([PHYS], 8)}]
+    assert _star(g) == {"Parrying Dagger": "★破甲物等33+"}
 
 
 def test_one_base_gets_one_row_with_star_first():
     rows = [{"metadata_path": "", "english_name": "Parrying Dagger", "price": "白82+13C", "price_div": "0.4", "volume": 19},
             {"metadata_path": "", "english_name": "Parrying Dagger", "price": "物傷≈24E", "price_div": "0.12", "volume": 9},
             {"metadata_path": "Metadata/X", "price": "170E", "price_div": "1", "volume": 9}]
-    assert _star(_gear(), rows) == {"Parrying Dagger": "★破甲33+|白82+13C|物傷≈24E", "Metadata/X": "170E"}
+    assert _star(_gear(), rows) == {"Parrying Dagger": "★破甲物等82+|白82+13C|物傷≈24E", "Metadata/X": "170E"}
     from poe2radar.labels import star_gear_rows
     assert star_gear_rows(rows[2:], None) == rows[2:]
 

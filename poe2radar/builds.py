@@ -19,6 +19,56 @@ from poe2radar import pobxml
 
 NO_SKILLS = "build 里没有技能宝石,模拟只能按引擎补的默认攻击算;看 state/pob2/ 里有没有 character.json"
 
+# 官方角色数据的 inventoryId → PoB 槽位名(只收能唯一对应单槽位的装备;武器换装组 Weapon2/Offhand2 由 API 明示,不是推断)。
+INV_SLOT = {
+    "Weapon": "Weapon 1", "Offhand": "Weapon 2", "Weapon2": "Weapon 1 Swap", "Offhand2": "Weapon 2 Swap",
+    "Helm": "Helmet", "BodyArmour": "Body Armour", "Gloves": "Gloves", "Boots": "Boots",
+    "Amulet": "Amulet", "Ring": "Ring 1", "Ring2": "Ring 2", "Belt": "Belt",
+}
+# 背包里的东西不是装备,不补也不报。药剂 / 护符 / 天赋珠宝的槽位编号要按 API 顺序推断,红线禁止猜,单独列出不回填。
+IGNORE_INV = {"MainInventory"}
+# item_text 能还原的词条类别;出现别的 *Mods 且非空,说明有还原不了的词条,这件就不静默塞半成品(失败闭合)。
+CONSUMED_MOD_KEYS = {"implicitMods", "explicitMods", "fracturedMods", "desecratedMods",
+                     "craftedMods", "enchantMods", "runeMods"}
+
+
+def _unknown_mod_keys(item: Dict) -> List[str]:
+    return sorted(k for k, v in item.items() if k.endswith("Mods") and k not in CONSUMED_MOD_KEYS and v)
+
+
+def add_missing_equipment(xml: str, items: List[Dict]) -> Tuple[str, List[str], List[Dict]]:
+    """官方角色数据里有、build 里没有的装备补回去,保留原槽位与词缀 / 品质 / 符文;
+    返回(新 XML,补进的槽位名,没能安全补回的说明)。还原靠与 market 共用的 item_text(交易/角色物品 JSON → PoB 文本,已测)。"""
+    from poe2radar.market import item_text          # 延迟引入:只有真有装备要还原时才拉 market/trade 栈
+    filled = set(pobxml.slot_items(xml))             # build 里已占用的槽位(PoB 已导入的,保留不动)
+    added: List[str] = []
+    unfilled: List[Dict] = []
+    for it in items:
+        if not isinstance(it, dict):
+            continue
+        inv = it.get("inventoryId") or ""
+        if inv in IGNORE_INV or inv.startswith("Flask") or "Jewel" in inv or "Charm" in inv:
+            continue
+        name = it.get("name") or it.get("typeLine") or it.get("baseType") or inv
+        slot = INV_SLOT.get(inv)
+        if slot is None:
+            unfilled.append({"inventoryId": inv, "name": name, "reason": f"未知 inventoryId {inv!r},不猜槽位"})
+            continue
+        if slot in filled or slot in added:
+            continue
+        unknown = _unknown_mod_keys(it)
+        if unknown:
+            unfilled.append({"inventoryId": inv, "slot": slot, "name": name,
+                             "reason": "有还原不了的词条类别:" + "、".join(unknown)})
+            continue
+        try:
+            xml = pobxml.add_item(xml, slot, item_text(it))
+        except Exception as e:                       # 还原过程出错一律不静默塞半成品
+            unfilled.append({"inventoryId": inv, "slot": slot, "name": name, "reason": f"还原失败:{e}"[:120]})
+            continue
+        added.append(slot)
+    return xml, added, unfilled
+
 
 def _classes_from_code(code: str) -> Optional[Dict]:
     """解开 build code(base64url + zlib 的 PoB2 XML),读职业与升华;解不开返回 None。"""
@@ -64,13 +114,23 @@ def collect(pob2_out: Path, out_dir: Path) -> Dict:
     if st.get("state") != "ok":
         return st
     code = (Path(pob2_out) / "code.txt").read_text(encoding="utf-8").strip()
-    xml, added = pobxml.decode(code), []
+    xml = pobxml.decode(code)
+    added, added_gear, unfilled_gear = [], [], []
     raw = Path(pob2_out) / "character.json"
     if raw.exists():
-        char = json.loads(raw.read_text(encoding="utf-8")).get("character") or {}
+        data = json.loads(raw.read_text(encoding="utf-8"))
+        char = data.get("character") or {}
         if char.get("name") == st.get("character"):          # 只认这次导入的那个角色
             xml, added = add_missing_skills(xml, char.get("skills") or [])
-    if added:
+            # 官方角色数据里装备在 character.equipment(Dot 2026-12-16 核实真实响应用的是 equipment,不是 items)
+            xml, added_gear, unfilled_gear = add_missing_equipment(xml, char.get("equipment") or [])
+    if unfilled_gear:
+        # 失败闭合(整次刷新):只要有一件装备没能从官方数据安全补回,就不替换 latest.json——
+        # 缺的若是主手,会让所有换装模拟失真,不只是那一个槽位;整份基线一律不发布,保留上一份,返回非零。
+        return {"state": "equipment-incomplete", "character": st.get("character"),
+                "equipment_unfilled": unfilled_gear,
+                "message": "有装备没能从官方角色数据安全补回,整次刷新已放弃,保留上一份 data/builds/latest.json"}
+    if added or added_gear:
         code = pobxml.encode(xml)
     cls = _classes_from_code(code) or {}
     doc = {
@@ -81,9 +141,13 @@ def collect(pob2_out: Path, out_dir: Path) -> Dict:
     }
     if added:
         doc["skills_added"] = added
+    if added_gear:
+        doc["equipment_added"] = added_gear
     Path(out_dir).mkdir(parents=True, exist_ok=True)
     (Path(out_dir) / "latest.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     res = {"state": "ok", "character": doc["character"], "level": doc["level"], "skills_added": added}
+    if added_gear:
+        res["equipment_added"] = added_gear
     if not any(pobxml.skill_names(xml)):
         res["warning"] = NO_SKILLS
     return res
@@ -99,9 +163,17 @@ def main(argv=None) -> int:
         print(f"已更新 data/builds/latest.json:{r['character']}(等级 {r['level']})")
         if r.get("skills_added"):
             print(f"PoB2 没认出、按官方角色数据补回的技能组 {len(r['skills_added'])} 个:{'、'.join(r['skills_added'])}")
+        if r.get("equipment_added"):
+            print(f"PoB2 没导入、按官方角色数据补回的装备 {len(r['equipment_added'])} 件:{'、'.join(r['equipment_added'])}")
         if r.get("warning"):
             print(f"注意:{r['warning']}")
         return 0
+    if r.get("state") == "equipment-incomplete":
+        print(f"刷新已放弃:{r['message']}")
+        print(f"没能安全补回的装备 {len(r['equipment_unfilled'])} 件(先在 PoB2 手动确认或重新导入):")
+        for u in r["equipment_unfilled"]:
+            print(f"  - {u.get('slot') or u.get('inventoryId')}:{u.get('name')}({u.get('reason')})")
+        return 1
     print(f"PoB2 自动导入未成功:{r.get('state')} {r.get('message', '')}")
     return 1
 

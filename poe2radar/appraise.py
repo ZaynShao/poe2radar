@@ -262,6 +262,8 @@ def _template_fits(item: Dict, t: Dict) -> bool:
         return False
     if t.get("kind") == "base":
         return item.get("base_en") == t.get("base_type") and (item.get("ilvl") or 0) >= (t.get("ilvl_min") or 0)
+    if t.get("base_type") and item.get("base_en") != t.get("base_type"):
+        return False                        # 按某个底子抽样的稀有装模板只套到那个底子(同类别别的底子价不一样)
     return True
 
 

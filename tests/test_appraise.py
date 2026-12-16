@@ -459,3 +459,47 @@ def test_tip_puts_my_build_before_the_sell_side_guess():
     res["gear"] = ["后续有用:Boots · 核心 1 条中 1 条;物品等级 79 够"]
     tip = ap.format_tip(res, ZH, 400)
     assert tip.index(res["gear"][0]) < next(i for i, l in enumerate(tip) if l.startswith("接近:"))
+
+
+# ---------- 稀有装模板指定了底子时要核对底子(NL,design 2026-12-16 的后续项)----------
+# 按某个底子抽样的 kind: rare 模板,整套命中时也只能套到那个底子上,不能套到同类别的别的底子。
+
+# RARE_DAGGER 是“紋刻小刀”(Engraved Knife),category weapon.dagger。做一个够得上、已过市场闸的价格档。
+DAGGER_BASE_TMPL = dict(DAGGER_TMPL, gate="active", base_type="Engraved Knife",
+                        steps={"base": _step([{"stat": "explicit.stat_1509134228", "min": 65},
+                                              {"stat": "explicit.stat_1940865751", "min": 9}], 0.5, 0.6)})
+
+
+def test_rare_template_with_base_type_matches_the_exact_base():
+    latest = dict(LATEST, templates={"dagger-engraved-knife-phys": DAGGER_BASE_TMPL})
+    res = ap.appraise(ap.parse_text(RARE_DAGGER, ZH), latest, ZH)
+    assert res["verdict"] == "值得卖" and res["template"] == "dagger-engraved-knife-phys"
+
+
+def test_rare_template_with_base_type_skips_the_wrong_base_in_the_same_category():
+    # 模板按另一种匕首(Stiletto)抽样;这件是 Engraved Knife,同属 weapon.dagger 但不是同一个底子。
+    wrong = dict(DAGGER_BASE_TMPL, base_type="Stiletto")
+    latest = dict(LATEST, templates={"dagger-stiletto-phys": wrong})
+    res = ap.appraise(ap.parse_text(RARE_DAGGER, ZH), latest, ZH)
+    assert res["verdict"] == "没有匹配的模板"
+
+
+def test_rare_template_with_base_type_does_not_match_an_unknown_base():
+    # appraise 对认不出底子的物品会提前返回,所以直接验底子判定:底子未知(None)时指定底子的模板不该命中。
+    item = {"base_en": None, "category": "weapon.dagger", "rarity": "rare", "corrupted": False, "ilvl": 31}
+    assert ap._template_fits(item, DAGGER_BASE_TMPL) is False
+
+
+def test_category_wide_rare_template_without_base_type_still_matches_by_category():
+    # 不指定底子的 kind: rare 模板仍按类别命中整类(DAGGER_TMPL 没有 base_type)。
+    assert "base_type" not in DAGGER_TMPL
+    res = ap.appraise(ap.parse_text(RARE_DAGGER, ZH), DAGGER_LATEST, ZH)
+    assert res["verdict"] == "需人工" and res["template"] == "dagger-engraved-knife-phys"
+
+
+def test_white_base_template_still_gates_on_base_and_item_level():
+    # 回归:kind: base 的白底模板不受本次改动影响,仍按底子名 + 物品等级判定。
+    ok = ap.appraise(ap.parse_text("物品種類: 長矛\n稀有度: 普通\n艾古亞長矛\n--------\n物品等級: 82\n", ZH), LATEST, ZH)
+    assert ok["verdict"] == "值得卖" and ok["template"] == "base-akoyan-spear"
+    low = ap.appraise(ap.parse_text("物品種類: 長矛\n稀有度: 普通\n艾古亞長矛\n--------\n物品等級: 81\n", ZH), LATEST, ZH)
+    assert low["verdict"] == "没有匹配的模板"

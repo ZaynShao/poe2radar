@@ -7,6 +7,26 @@
   "done": "base",
   "fp": "e043a45c44a82970b898d338176e910404fbed2803c3af677d5ba6c9ef252ba2"
  },
+ "belt-campaign-cold-res": {
+  "done": "base",
+  "fp": "d94ff28b750a7ada1c06c3e55f2c0501d1099d1f226f5e1b2664cfbd9032832e"
+ },
+ "belt-campaign-fire-res": {
+  "done": "base",
+  "fp": "8646087491bbc3ff104a9e07b7fe7a04a579267e5ab897949a7204a22c4793a1"
+ },
+ "belt-ele-res-life": {
+  "done": "pseudo.pseudo_total_elemental_resistance>=70",
+  "fp": "d5a4228842cf7f09e95664861599df4bbdd3c7360c2abc4ea412f9fee5342205"
+ },
+ "boots-campaign-ms20-res": {
+  "done": "base",
+  "fp": "0a38a33ee5fc1849ea2393bcb0cb9ed153d86c152559bbfac0a89ad81808061d"
+ },
+ "boots-ms35-life-res": {
+  "done": "base",
+  "fp": "1d0f3f42eff6dbdad181db5445c36fef19a56e9293dc9c9b6e639cc620a3fa38"
+ },
  "dagger-charged-dirk-phys": {
   "done": "base",
   "fp": "5c25ed1c5bb75f475a62fd469a118caf37f122731121bcfb3171286e4e452f6c"
@@ -38,6 +58,14 @@
  "gloves-campaign-attack-phys-speed": {
   "done": "base",
   "fp": "0a45fd590df0eef7bf2107061b9a4e2e7d30143ba739855ad387c38ecbef04ff"
+ },
+ "ring-campaign-cold-res": {
+  "done": "base",
+  "fp": "90331cbfddaefdc29c169d0df585174355680d5e7465f33d5487513a8ffc79f4"
+ },
+ "ring-campaign-fire-res": {
+  "done": "base",
+  "fp": "9a87f93a4587c4806e3e91d3fbe7c7c47c1b9049b967776430f6f63bf371131d"
  },
  "ring-ele-res": {
   "done": "pseudo.pseudo_total_elemental_resistance>=100",

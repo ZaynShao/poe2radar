@@ -5,12 +5,14 @@
 
 守的边界(红线 D5):只在你按查价键时读一次剪贴板;不向游戏发送任何按键,不读屏,不读游戏内存,不碰账号。
 价格数据就是本仓库(data/templates/*/latest.json、data/ref/zh-Hant.json),本机查表,不访问交易网站;
-启动时和之后每 3 小时 git pull --ff-only 一次。只用 Python 标准库(ctypes + tkinter)。
+启动时和之后每 3 小时 git pull --ff-only 一次;拉到新数据或新的查价代码(poe2radar/*.py),下一次查价就用上,不用重启
+(改了本文件自己才要重启)。只用 Python 标准库(ctypes + tkinter)。
 
   pythonw pc\\price_check.pyw [--hotkey F2] [--seconds 8] [--no-pull]
   python  pc\\price_check.pyw --text-file pc\\samples\\rare_boots.txt     (离线自测,打印结果)
 """
 import argparse
+import importlib
 import logging
 import queue
 import subprocess
@@ -22,6 +24,17 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO))
+
+
+def _stamp(files):
+    return tuple((str(f), f.stat().st_mtime_ns, f.stat().st_size) for f in files if f.exists())
+
+
+def _code_stamp():
+    return _stamp(sorted((REPO / "poe2radar").glob("*.py")))
+
+
+CODE_STAMP = _code_stamp()                          # 在导入之前记,之后变了就知道要重新载入
 from poe2radar import appraise as ap  # noqa: E402
 
 MOD_KEYS = {"ALT": 0x1, "CTRL": 0x2, "SHIFT": 0x4, "WIN": 0x8}
@@ -49,17 +62,39 @@ def parse_hotkey(spec: str):
     return mods, vk
 
 
+def reload_appraise() -> bool:
+    """重新载入查价代码;载入失败(如正好拉到一半)就留用旧的,下次查价再试。"""
+    global ap
+    log = logging.getLogger("price_check")
+    old = {k: sys.modules.pop(k) for k in list(sys.modules) if k.startswith("poe2radar.")}
+    importlib.invalidate_caches()
+    try:
+        ap = importlib.import_module("poe2radar.appraise")
+    except Exception:
+        log.exception("新的查价代码载入失败,先用旧的")
+        for k in [k for k in sys.modules if k.startswith("poe2radar.")]:
+            del sys.modules[k]
+        sys.modules.update(old)
+        return False
+    log.info("查价代码有更新,已重新载入")
+    return True
+
+
 class Data:
-    """仓库数据;文件有变化(git pull 之后)就重新读。"""
+    """仓库数据和查价代码;文件有变化(git pull 之后)就重新读。"""
 
     def __init__(self, repo: Path):
-        self.repo, self.ctx, self.stamp = repo, None, None
+        self.repo, self.ctx, self.stamp, self.code = repo, None, None, CODE_STAMP
 
     def _files(self):
-        return [self.repo / "data/ref/zh-Hant.json"] + sorted((self.repo / "data/templates").glob("*/latest.json"))
+        return [self.repo / "data/ref/zh-Hant.json", self.repo / "data/gear/latest.json"] + \
+            sorted((self.repo / "data/templates").glob("*/latest.json"))
 
     def get(self):
-        stamp = tuple((str(f), f.stat().st_mtime) for f in self._files() if f.exists())
+        code = _code_stamp()
+        if code != self.code and reload_appraise():
+            self.code, self.stamp = code, None
+        stamp = _stamp(self._files())
         if stamp != self.stamp:
             self.ctx, self.stamp = ap.load_context(self.repo), stamp
         return self.ctx

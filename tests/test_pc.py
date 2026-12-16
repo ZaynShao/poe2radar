@@ -1,6 +1,9 @@
 """PC 端文件的守门测试:PowerShell 脚本必须 UTF-8 带 BOM;热键工具在非 Windows 上能导入并离线自测。"""
 import importlib.machinery
 import importlib.util
+import shutil
+import subprocess
+import sys
 from pathlib import Path
 
 import pytest
@@ -42,6 +45,39 @@ def test_non_item_clipboard_hint(tmp_path):
     tool = _load_tool()
     lines, url, _ = tool.appraise_lines("hello", tool.Data(tool.REPO), "F2")
     assert "不是物品文字" in lines[0] and url is None
+
+
+def test_tool_picks_up_new_code_and_gear_without_restart(tmp_path):
+    """热键工具常驻几天不重启:git pull 带来新的查价代码或装备门槛后,下一次查价就要用上;新代码载入失败时继续用旧的。"""
+    root = PC.parent
+    for f in [*(root / "poe2radar").glob("*.py"), PC / "price_check.pyw", root / "data/ref/zh-Hant.json", root / "data/gear/latest.json"]:
+        dst = tmp_path / f.relative_to(root)
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy(f, dst)
+    script = tmp_path / "check.py"
+    script.write_text(r"""
+import importlib.machinery, importlib.util, json, pathlib
+repo = pathlib.Path(__file__).parent
+loader = importlib.machinery.SourceFileLoader("price_check", str(repo / "pc/price_check.pyw"))
+tool = importlib.util.module_from_spec(importlib.util.spec_from_loader("price_check", loader))
+loader.exec_module(tool)
+code, gear = repo / "poe2radar/appraise.py", repo / "data/gear/latest.json"
+old = code.read_text(encoding="utf-8")
+data = tool.Data(repo)
+ctx = data.get()
+assert data.get() is ctx and not hasattr(tool.ap, "MARK")          # 没变化就不重读
+code.write_text(old + "\nMARK = 1\n", encoding="utf-8")
+assert data.get() is not ctx and tool.ap.MARK == 1                 # 新代码
+code.write_text("raise RuntimeError('broken')\n", encoding="utf-8")
+assert data.get() and tool.ap.MARK == 1                            # 坏代码:留用旧的
+code.write_text(old + "\nMARK = 22\n", encoding="utf-8")
+assert data.get() and tool.ap.MARK == 22                           # 修好后自动恢复
+gear.write_text(json.dumps({"targets": [], "mark": 1}), encoding="utf-8")
+assert data.get()["gear"]["mark"] == 1                             # 只有装备门槛变了
+print("ok")
+""", encoding="utf-8")
+    r = subprocess.run([sys.executable, str(script)], capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0 and r.stdout.strip() == "ok", r.stderr
 
 
 def test_update_script_recognises_every_kind_of_name_suffix():

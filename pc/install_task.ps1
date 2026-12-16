@@ -8,8 +8,12 @@
 param([switch]$Every3Hours, [switch]$OnGameExit)
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 $script = Join-Path $here 'update_price_labels.ps1'
+. (Join-Path $here 'config.ps1')
+# 用 pythonw 启动,没有窗口(powershell -WindowStyle Hidden 在 Windows Terminal 下仍会弹窗,见 run_hidden.pyw)
+$pyw = if ($Python -eq 'py') { 'pyw' } else { $Python -replace 'python\.exe$', 'pythonw.exe' }
+$runner = ((@($PythonArgs) + "`"$(Join-Path $here 'run_hidden.pyw')`"") | Where-Object { $_ }) -join ' '
 $user = "$env:USERDOMAIN\$env:USERNAME"
-$action = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$script`""
+$action = New-ScheduledTaskAction -Execute $pyw -Argument "$runner `"$script`""
 $t1 = New-ScheduledTaskTrigger -AtLogOn -User $user
 $t1.Delay = 'PT2M'
 $triggers = @($t1)
@@ -23,7 +27,7 @@ Write-Host "已安装计划任务 poe2radar-price-labels($when)。卸载:Unregis
 
 if ($OnGameExit) {
     $watch = Join-Path $here 'watch_game_exit.ps1'
-    $a2 = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$watch`" -FromGit -Apply"
+    $a2 = New-ScheduledTaskAction -Execute $pyw -Argument "$runner `"$watch`" -FromGit -Apply"
     $t2 = New-ScheduledTaskTrigger -AtLogOn -User $user
     # 常驻:不限时长;意外退出后每分钟重试,最多 3 次
     $s2 = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -MultipleInstances IgnoreNew `

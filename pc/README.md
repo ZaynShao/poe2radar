@@ -49,7 +49,7 @@
 7. 关闭游戏,正式跑一次:`powershell -ExecutionPolicy Bypass -File pc\update_price_labels.ps1`。进游戏看混沌石、神圣石等通货名字后面是否带价。
 8. 装定时任务(用户 2026-12-11 决定:**每次开机登录 Windows 时跑一次**,延迟 2 分钟;游戏开着时自动跳过):`powershell -ExecutionPolicy Bypass -File pc\install_task.ps1`。
    **退出游戏时也写一次**(用户 2026-12-16 决定):加 `-OnGameExit`,会多装一个常驻任务 `poe2radar-labels-exit`(`watch_game_exit.ps1 -FromGit -Apply`),
-   每 15 秒看一次游戏进程在不在;全部退出并等 30 秒确认没重开后,跑一次 `update_price_labels.ps1`。从 git 取价签,不需要 NAS。
+   每 15 秒看一次游戏进程在不在;全部退出并等 30 秒确认没重开后,跑一次 `update_price_labels.ps1`。从 git 取价签,不需要 NAS。两个任务都经 `run_hidden.pyw` 启动,没有窗口。
    要恢复“另外每 3 小时一次”加 `-Every3Hours`。不用“系统启动时”触发器:那是 SYSTEM 账户在登录前跑,拿不到用户的 GitHub 凭据和 Python。
    独立客户端写入流程:提取前用 `--ggpk-index-sha256` 记下索引指纹 → 写前确认 `Content.ggpk` 没被占用 →
    `--patch-ggpk <ggpk> <zip> pc\work\ggpk-transaction <指纹>`(指纹变了写入器拒绝写,退出码 3,脚本记“跳过”)→
@@ -78,7 +78,7 @@
 用途:在背包、仓库、商人窗口里查“这件值不值得卖、标多少”。游戏里悬停物品按 **Ctrl+C**(游戏自带的复制物品文字),再按查价键(默认 **F2**),鼠标旁弹出提示;点提示打开依据链接(交易网站搜索页),8 秒后自动关。
 
 - **不改游戏文件**,和上面的名字标价补丁互不影响(补丁加在底子名后的价签,查价时会自动去掉)。
-- 边界(红线 D5):只在用户按查价键时读一次剪贴板;不向游戏发送任何按键,不读屏,不读游戏内存,不碰账号。价格是本仓库的数据,本机查表,不访问交易网站;工具每 3 小时 `git pull --ff-only` 一次。
+- 边界(红线 D5):只在用户按查价键时读一次剪贴板;不向游戏发送任何按键,不读屏,不读游戏内存,不碰账号。价格是本仓库的数据,本机查表,不访问交易网站;工具每 3 小时 `git pull --ff-only` 一次;拉到新数据、装备门槛或查价代码(`poe2radar/*.py`)后,下一次查价自动用上,不用重启。只有 `pc/price_check.pyw` 自己改了才要重启:再跑一次 `install_price_check.ps1 -Uninstall` 和安装。
 - 只用 Python 标准库(ctypes + tkinter),不用装任何包。
 
 安装:
@@ -141,7 +141,7 @@ powershell -ExecutionPolicy Bypass -File pc\install_sync_task.ps1 -Apply     # �
 装两个登录任务:`...-sync-logon`(登录后延迟 2 分钟同步一次,等 SMB/网络就绪)和 `...-sync-watch`(常驻,低开销轮询进程名 `PathOfExile*`,**只检测进程是否存在**,从“在跑”变“全退”时同步一次)。两者共用一把锁防重入;写入前被复用的入口会再查一次游戏没开 = 最后防游戏重开。建议先用默认(演练)装一次,确认 `pc\work\receipts\` 回执正常,再加 `-Apply`。
 - 启用 NAS 后,若不想让旧的 `poe2radar-price-labels` 任务再按 git 数据改游戏:`Disable-ScheduledTask -TaskName poe2radar-price-labels`(可逆,`Enable-ScheduledTask` 恢复)。不启用 NAS 时旧任务行为完全不变。`poe2radar-labels-exit`(第 2 节第 8 条)同理,启用 NAS 后也要停用。
 - **启用前要先修**:`sync_price_labels.ps1` 用 `Content.ggpk` 的大小和修改时间判断游戏有没有更新。2026-12-16 实测一次游戏更新换掉了名字表,这两项却都没变,
-  它会误判“已应用过”而跳过。应改用 `BundleExtractor.exe --ggpk-index-sha256` 的索引指纹。
+  它会误判“已应用过”而跳过。应改用 `BundleExtractor.exe --ggpk-index-sha256` 的索引指纹。另外 `install_sync_task.ps1` 仍用 `-WindowStyle Hidden`,在 Windows Terminal 下会弹窗,也应改用 `run_hidden.pyw`。
 
 **关闭 / 回滚**
 1. 卸载同步任务:`powershell -ExecutionPolicy Bypass -File pc\install_sync_task.ps1 -Uninstall`。

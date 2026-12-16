@@ -868,6 +868,7 @@ entries:
     → Reaper's Touch",攻略摘要把 First Blood 叫稳妥的选择。Reaper's Touch 和 Prospero's Blade 是
     70 级以上角色点得最多的两个(64% / 57%,KN-0088)。这是在 KN-0072"没有共识"之上的取舍,不是实测。12-13:小波的文档前三个顺序和这条一样。12-13:小波视频里第一个升华点也是
     First Blood;它给的技能中文客户端叫“猎血潜行”,提示框和清图连招见 KN-0121。
+    1.0.0b 修复 Dark Fortune 的回黑暗不能给日蝕榮耀的问题（KN-0143）；旧顺序不是日蝕卡启动/续转时的优先级。
   confidence: 推算
   evidence:
   - type: url
@@ -1976,4 +1977,19 @@ entries:
   checked: '2026-12-15'
   status: 有效
   refs: [Eclipse, Meginord's Girdle, Lifetap]
+  applies_to: [qa]
+
+
+- id: KN-0143
+  claim: 1.0.0b 修復了刺客 Dark Fortune 的黑暗回復沒有給日蝕榮耀的問題；每秒回復 3 點黑暗現在是無小怪首領的候選榮耀來源，不再只當兩次日蝕間的補黑暗手段。
+  why: GGG 公告確立修復方向，1.0 引擎天賦資料、刺客技能頁確立 Dark Fortune 的每秒黑暗回復。這不證明黑暗滿值時還會有榮耀、不證明日蝕啟用時可替下一次預充，也不證明榮耀轉換率或完整覆蓋率。用零榮耀、低黑暗、無小怪、不喝藥的對照查是否增長，再驗兩次實際啟動；第二輪前中斷仍視為爆發方案。
+  confidence: 官方
+  evidence:
+  - {type: url, ref: 'https://pathofexile2.com/en/community/post/8442', date: '2026-12-16'}
+  - {type: url, ref: 'https://vaal.tools/patch-notes/1.0.0b/', date: '2026-12-16'}
+  - {type: url, ref: 'https://poe2db.tw/us/Assassin', date: '2026-12-16'}
+  game_version: 1.0.0
+  checked: '2026-12-16'
+  status: 有效
+  refs: [Eclipse, Dark Fortune]
   applies_to: [qa]

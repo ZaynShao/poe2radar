@@ -25,7 +25,15 @@ if "$PY" -m poe2radar.refdata; then REFDATA_OK=1; else REFDATA_OK=0; echo "元�
 # 收到用户的 build 刷新请求时,在 main 上提交 requests/build_refresh(内容可为空或写角色名);这里执行后删除请求
 if [ -f requests/build_refresh ]; then
   CHAR_REQ="$(tr -d '\n' < requests/build_refresh)"
-  if bash mac/pob2/refresh_build.sh ${CHAR_REQ:+"$CHAR_REQ"}; then git rm -q requests/build_refresh; fi
+  REFRESH_EXIT=0
+  bash mac/pob2/refresh_build.sh ${CHAR_REQ:+"$CHAR_REQ"} || REFRESH_EXIT=$?
+  if [ "$REFRESH_EXIT" -eq 0 ]; then
+    git rm -q requests/build_refresh
+  elif [ "$REFRESH_EXIT" -eq 4 ]; then
+    echo "build_refresh: 刷新忙碌(exit 4),保留请求"
+  else
+    echo "build_refresh: 刷新失败(exit $REFRESH_EXIT),保留请求"
+  fi
 fi
 "$PY" -m poe2radar.gear || echo "装备门槛生成失败(目标清单校验没过?见上方原因,请让 Duet 修)"
 for path in data/ref data/templates data/listings reports/digest reports/stash-regex.md data/builds data/gear reports/gear requests; do [ -e "$path" ] && git add -A -- "$path"; done

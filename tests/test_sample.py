@@ -251,6 +251,68 @@ def test_capped_round_resumes_with_the_templates_it_left_out(tmp_path):
     assert {r["template"] for r in rounds[1]["results"]} == {"boots-2"}
 
 
+def test_ladder_steps_eventually_run_when_singletons_eat_the_budget(tmp_path):
+    # 七个单步模板各 3 次请求(21 次),加一个多步阶梯模板;上限 24 时每轮只剩 1 步给阶梯。
+    # 修复前每轮都从 base 重来(所有模板的 ts 相同,排序稳定,顺序不变),阶梯尾部步永远抽不到。
+    singles = [dict(T, id=f"s{i}", ladder={}) for i in range(7)]
+    ladder = dict(T, id="ladder", ladder={"pseudo.pseudo_increased_movement_speed": [30, 35]})
+    templates = singles + [ladder]
+    seen = set()
+    for hour in ("02", "08", "14"):
+        run("Standard", templates, FakeClient(n=16), RATES, div_ex=200, out_dir=tmp_path,
+            ts=f"2026-12-11T{hour}:00:00Z", max_requests=24)
+    rounds = json.loads((tmp_path / "standard" / "2026-12-11.json").read_text())["rounds"]
+    for rd in rounds:
+        seen.update(r["step"] for r in rd["results"] if r["template"] == "ladder")
+    assert seen == {s["key"] for s in expand_steps(ladder)}   # base + 两个阶梯步都抽到了
+
+
+def test_recipe_change_resets_resume_to_base(tmp_path):
+    t1 = dict(T, id="lad", ladder={"pseudo.pseudo_increased_movement_speed": [30]})
+    run("Standard", [t1], FakeClient(n=16), RATES, div_ex=200, out_dir=tmp_path,
+        ts="2026-12-11T02:00:00Z", max_requests=3)          # 只抽到 base,记下进度 done=base
+    t2 = dict(t1, ladder={"pseudo.pseudo_increased_movement_speed": [40]})   # 阶梯值变了 → 步 key 变了
+    run("Standard", [t2], FakeClient(n=16), RATES, div_ex=200, out_dir=tmp_path,
+        ts="2026-12-11T08:00:00Z", max_requests=3)          # 配方变 → 从 base 重开,不跳到不存在的旧步
+    rounds = json.loads((tmp_path / "standard" / "2026-12-11.json").read_text())["rounds"]
+    assert rounds[1]["results"][0]["step"] == "base"
+
+
+def test_base_filter_change_resets_resume_even_when_keys_match(tmp_path):
+    # 阶梯 / 步 key 完全没变,只改了 base 的过滤器(ilvl_min):只比步 key 的旧逻辑会误判“base 抽过了”跳过它,
+    # 可实际查询已经变了。存实际查询指纹后应从 base 重开。
+    t1 = dict(T, id="lad", ladder={"pseudo.pseudo_increased_movement_speed": [30]})
+    run("Standard", [t1], FakeClient(n=16), RATES, div_ex=200, out_dir=tmp_path,
+        ts="2026-12-11T02:00:00Z", max_requests=3)          # 只抽到 base,记下 done=base
+    assert [s["key"] for s in expand_steps(t1)] == [s["key"] for s in expand_steps(dict(t1, ilvl_min=78))]
+    t2 = dict(t1, ilvl_min=78)                              # 底子门槛变了,但步 key / 阶梯不变
+    run("Standard", [t2], FakeClient(n=16), RATES, div_ex=200, out_dir=tmp_path,
+        ts="2026-12-11T08:00:00Z", max_requests=3)          # 查询变了 → 从 base 重开
+    rounds = json.loads((tmp_path / "standard" / "2026-12-11.json").read_text())["rounds"]
+    assert rounds[1]["results"][0]["step"] == "base"
+
+
+def test_old_progress_format_without_fingerprint_resets_to_base(tmp_path):
+    league_dir = tmp_path / "standard"
+    league_dir.mkdir(parents=True)
+    t1 = dict(T, id="lad", ladder={"pseudo.pseudo_increased_movement_speed": [30]})
+    keys = [s["key"] for s in expand_steps(t1)]
+    (league_dir / "progress.json").write_text(                # 旧格式:只有 steps,没有指纹
+        json.dumps({"lad": {"steps": keys, "done": "base"}}), encoding="utf-8")
+    run("Standard", [t1], FakeClient(n=16), RATES, div_ex=200, out_dir=tmp_path,
+        ts="2026-12-11T08:00:00Z", max_requests=3)
+    rounds = json.loads((league_dir / "2026-12-11.json").read_text())["rounds"]
+    assert rounds[0]["results"][0]["step"] == "base"          # 旧缓存无指纹 → 从 base 重来
+
+
+def test_bad_progress_cache_is_ignored(tmp_path):
+    league_dir = tmp_path / "standard"
+    league_dir.mkdir(parents=True)
+    (league_dir / "progress.json").write_text("{坏的 json", encoding="utf-8")
+    s = run("Standard", [T], FakeClient(n=16), RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T02:00:00Z")
+    assert s["results"] == 2                                # 坏缓存被忽略,从 base 正常抽两步
+
+
 def test_round_records_the_last_rate_limit_headers_of_search_and_fetch(tmp_path):
     c = RatedClient(n=16)
     run("Standard", [T], c, RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T02:00:00Z", max_requests=3)

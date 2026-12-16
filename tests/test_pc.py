@@ -42,3 +42,14 @@ def test_non_item_clipboard_hint(tmp_path):
     tool = _load_tool()
     lines, url, _ = tool.appraise_lines("hello", tool.Data(tool.REPO), "F2")
     assert "不是物品文字" in lines[0] and url is None
+
+
+def test_update_script_recognises_every_kind_of_name_suffix():
+    """删过 pc\\work 之后,脚本靠名字后缀认出“游戏里是打过补丁的表”,不能把它当官方原表再叠一层。"""
+    import re
+    text = (PC / "update_price_labels.ps1").read_text(encoding="utf-8-sig")
+    pattern = re.search(r"\$patched = .*-match '([^']+)'", text).group(1)
+    for name in ("雕紋小刀 ★", "格擋匕首 ★破甲54+", "格擋匕首 ★破甲54+|白82+13C", "祭儀頭冠 白82+13C", "雕紋小刀 物傷≈23E"):
+        assert re.search(pattern, name), name
+    for name in ("雕紋小刀", "白色 長袍", "紋刻 小刀"):
+        assert not re.search(pattern, name), name

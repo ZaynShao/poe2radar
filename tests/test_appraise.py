@@ -201,34 +201,147 @@ def test_looks_like_item(text, ok):
     assert ap.looks_like_item(text) is ok
 
 
-def test_gear_notes():
+LIFE = {"stat": "explicit.stat_3299347043", "zh": "+# 最大生命", "trade_text": "# to maximum Life", "need": "T1",
+        "need_level": 80, "affix": "prefix", "current": None,
+        "tiers": [{"tier": 1, "level": 80, "min": 200, "max": 214}, {"tier": 2, "level": 75, "min": 190, "max": 199},
+                  {"tier": 3, "level": 60, "min": 150, "max": 189}]}
+NOZH = {"stats": {}, "bases": {}}
+NOW = datetime(2026, 12, 16, 2, tzinfo=timezone.utc)
+
+
+def _g(mods=None, fetched_at="2026-12-16T00:00:00Z", **target):
+    t = {"slot": "Body Armour", "priority": 1, "bases": [{"base": "Rusted Cuirass", "ilvl_min": 80, "mods": mods or [LIFE]}]}
+    t.update(target)
+    return {"build": {"fetched_at": fetched_at, "level": 54}, "targets": [t]}
+
+
+def _it(value=None, ilvl=76, **over):
+    mods = [] if value is None else [{"id": "explicit.stat_3299347043", "value": value, "source": "explicit"}]
+    return {"base_en": "Rusted Cuirass", "ilvl": ilvl, "mods": mods, "rarity": "rare", **over}
+
+
+def test_gear_notes_say_how_many_core_mods_hit():
+    from poe2radar.appraise import gear_notes
+    n = gear_notes(_it(195), _g(), NOZH, now=NOW)
+    assert n[0] == "后续有用:Body Armour · 核心 1 条中 0 条;物品等级 76 不够(要 ≥80)"
+    assert n[1].startswith("  +# 最大生命 T2(195)✗ 目标 T1")
+    assert gear_notes(_it(205, ilvl=82), _g(), NOZH, now=NOW)[0] == "后续有用:Body Armour · 核心 1 条中 1 条;物品等级 82 够"
+    assert gear_notes({**_it(195), "base_en": "Gold Ring"}, _g(), NOZH, now=NOW) == []
+    assert gear_notes(_it(195), None, NOZH) == []
+
+
+def test_gear_notes_compare_with_what_is_worn_when_snapshot_is_fresh():
+    from poe2radar.appraise import gear_notes
+    worn = dict(LIFE, current=160.0)                                    # 身上 T3
+    assert gear_notes(_it(195), _g([worn]), NOZH, now=NOW)[1].endswith("· 身上 T3(160),这件高 1 档")
+    assert gear_notes(_it(155), _g([worn]), NOZH, now=NOW)[1].endswith("· 身上 T3(160),同档")
+    assert gear_notes(_it(195), _g(), NOZH, now=NOW)[1].endswith("· 身上没有这条")
+
+
+def test_gear_notes_skip_comparison_when_snapshot_is_old():
+    from poe2radar.appraise import gear_notes
+    worn = dict(LIFE, current=160.0)
+    n = gear_notes(_it(195), _g([worn], fetched_at="2026-12-13T02:00:00Z"), NOZH, now=NOW)
+    assert "身上" not in n[1]
+    assert n[-1] == "角色快照是 3 天前的(54 级),没和身上比"
+    n = gear_notes(_it(195), _g([worn], fetched_at=None), NOZH, now=NOW)
+    assert n[-1] == "没有角色快照的时间,没和身上比"
+
+
+def test_gear_notes_say_whether_a_missing_mod_can_still_be_made():
+    from poe2radar.appraise import gear_notes
+    line = lambda item: gear_notes(item, _g(), NOZH, now=NOW)[1]
+    # 高级复制(Ctrl+Alt+C)带前后缀:前缀还有空位,物品等级 76 最高出 T2
+    assert "还能出:前缀有空位,物品等级 76 最高 T2,够不到目标 T1" in line(_it(affixes={"prefix": 2, "suffix": 3}))
+    assert "还能出:前缀有空位,物品等级 82 最高 T1" in line(_it(ilvl=82, affixes={"prefix": 0, "suffix": 0}))
+    assert "前缀已满,出不了" in line(_it(affixes={"prefix": 3, "suffix": 1}))
+    assert "物品等级 50 出不了这条" in line(_it(ilvl=50, affixes={"prefix": 0, "suffix": 0}))
+    assert "已污染,做不了" in line(_it(corrupted=True, affixes={"prefix": 0, "suffix": 0}))
+    # 普通复制不知道前后缀
+    assert "物品等级 76 最高 T2,够不到目标 T1;有没有空位用 Ctrl+Alt+C 复制再查" in line(_it())
+    full = _it()
+    full["mods"] = [{"id": f"explicit.stat_{i}", "value": 1, "source": "explicit"} for i in range(6)]
+    assert "6 条词缀已满,出不了" in line(full)
+
+
+def test_gear_notes_use_the_latest_stage_and_cover_whole_classes():
+    from poe2radar.appraise import gear_notes
+    g = _g()
+    g["targets"].append({"slot": "Body Armour", "priority": 3, "bases": [{"base": "Rusted Cuirass", "ilvl_min": 60,
+                                                                         "mods": [dict(LIFE, need="T3", need_level=60)]}]})
+    n = gear_notes(_it(195), g, NOZH, now=NOW)
+    assert [x for x in n if x.startswith("后续有用")] == ["后续有用:Body Armour · 核心 1 条中 1 条;物品等级 76 够"]
+    ring = {"build": {"fetched_at": "2026-12-16T00:00:00Z"}, "targets": [
+        {"slot": "Ring 1", "priority": 1, "bases": [], "classes": [{"class": "Ring", "ilvl_min": 60, "mods": [dict(LIFE, need="T3", need_level=60)]}]}]}
+    item = {**_it(195), "base_en": "Gold Ring", "category": "accessory.ring"}
+    assert gear_notes(item, ring, NOZH, now=NOW)[0] == "后续有用:Ring 1 · 核心 1 条中 1 条;物品等级 76 够"
+
+
+def test_gear_notes_any_of():
     from poe2radar.appraise import format_tip, gear_notes
-    gear = {"targets": [{"slot": "Body Armour", "bases": [{"base": "Rusted Cuirass", "ilvl_min": 80, "mods": [
-        {"stat": "explicit.stat_3299347043", "zh": "+# 最大生命", "trade_text": "# to maximum Life", "need": "T1",
-         "need_level": 80, "tiers": [{"tier": 1, "level": 80, "min": 200, "max": 214},
-                                     {"tier": 2, "level": 75, "min": 190, "max": 199}]}]}]}]}
-    item = {"base_en": "Rusted Cuirass", "ilvl": 76, "mods": [{"id": "explicit.stat_3299347043", "value": 195,
-                                                               "source": "explicit"}], "rarity": "rare"}
-    notes = gear_notes(item, gear, {"stats": {}, "bases": {}})
-    assert notes[0] == "后续有用:Body Armour · +# 最大生命 T2(195)✗,目标 T1;物品等级 76 不够(要 ≥80)"
-    assert gear_notes({**item, "base_en": "Gold Ring"}, gear, {"stats": {}, "bases": {}}) == []
-    assert gear_notes(item, None, {"stats": {}, "bases": {}}) == []
-    item2 = {**item, "ilvl": 82, "mods": []}
-    assert gear_notes(item2, gear, {"stats": {}, "bases": {}})[0].endswith("+# 最大生命 没有✗,目标 T1;物品等级 82 够")
-    item3 = {**item, "mods": [{"id": "explicit.stat_3299347043", "value": 205, "source": "explicit"}]}
-    assert "+# 最大生命 T1(205)✓" in gear_notes(item3, gear, {"stats": {}, "bases": {}})[0]
-    anyg = {"targets": [{"slot": "Body Armour", "bases": [{"base": "Rusted Cuirass", "ilvl_min": 1, "mods": [
-        {"stat": None, "need": "任一", "any_of": [
-            {"stat": "explicit.stat_3372524247", "zh": "火焰抗性", "trade_text": "#% to Fire Resistance",
-             "need": "≥10", "tiers": []},
-            {"stat": "explicit.stat_3299347043", "zh": "+# 最大生命", "trade_text": "# to maximum Life",
-             "need": "≥100", "tiers": []}]}]}]}]}
-    assert "任一(火焰抗性 / +# 最大生命) 195✓" in gear_notes(item, anyg, {"stats": {}, "bases": {}})[0]
-    low = {**item, "mods": [{"id": "explicit.stat_3299347043", "value": 50, "source": "explicit"}]}
-    assert "任一(火焰抗性 / +# 最大生命)✗" in gear_notes(low, anyg, {"stats": {}, "bases": {}})[0]
+    anyg = _g([{"stat": None, "need": "任一", "any_of": [
+        {"stat": "explicit.stat_3372524247", "zh": "火焰抗性", "trade_text": "#% to Fire Resistance", "need": "≥10", "tiers": []},
+        {"stat": "explicit.stat_3299347043", "zh": "+# 最大生命", "trade_text": "# to maximum Life", "need": "≥100", "tiers": []}]}])
+    assert "  任一(火焰抗性 / +# 最大生命) 195✓" in gear_notes(_it(195), anyg, NOZH, now=NOW)
+    assert "  任一(火焰抗性 / +# 最大生命)✗" in gear_notes(_it(50), anyg, NOZH, now=NOW)
     tip = format_tip({"base": "x", "ilvl": 82, "verdict": "不在查价范围", "notes": [], "flags": [],
-                      "gear": ["后续有用:A"]}, {"stats": {}, "bases": {}})
+                      "gear": ["后续有用:A"]}, NOZH)
     assert "后续有用:A" in tip
+
+
+def test_advanced_copy_tells_prefixes_from_suffixes():
+    text = RARE_BOOTS.replace("增加 30% 移動速度",
+                              '{ 前綴詞綴 "羚羊的" (階層：3) — 速度 }\n增加 25(25-25)% 移動速度').replace(
+        "+33% 冰冷抗性", '{ 後綴詞綴 "北極熊之" (階層：3) }\n+33(31-35)% 冰冷抗性').replace(
+        "+34% 閃電抗性", '{ 後綴詞綴 "雷雲之" (階層：3) }\n+34(31-35)% 閃電抗性')
+    assert ap.parse_text(text, ZH)["affixes"] == {"prefix": 1, "suffix": 2}
+    assert ap.parse_text(RARE_BOOTS, ZH)["affixes"] is None          # 普通复制没有这个信息
+
+
+@pytest.mark.parametrize("suffix", ["2E", "白82+2E", "★", "★破甲33+", "★破甲33+|白82+2E|物傷≈24E", "物傷≈1.5D"])
+def test_name_patch_suffixes_are_removed_from_the_name(suffix):
+    text = f"物品種類: 長矛\n稀有度: 普通\n艾古亞長矛 {suffix}\n--------\n物品等級: 82\n"
+    item = ap.parse_text(text, ZH)
+    assert item["base_en"] == "Akoyan Spear" and item["name"] == "艾古亞長矛"
+
+
+# ---------- 没全中的组合也要说(用户 12-16:热键不要一对一命中)----------
+
+def test_near_miss_lists_what_hit_and_what_is_missing():
+    text = RARE_BOOTS.replace("+34% 閃電抗性", "+10% 閃電抗性")          # 移速 30 ✓,总抗 43 < 60 ✗
+    res = ap.appraise(ap.parse_text(text, ZH), LATEST, ZH)
+    assert res["verdict"] == "没有匹配的模板"
+    near = res["near"][0]
+    assert (near["template"], near["hit"], near["total"]) == ("boots-ms-res", 1, 2)
+    tip = "\n".join(ap.format_tip(res, ZH, 400))
+    assert "接近组合,没全中" in tip
+    assert "接近:boots-ms-res 中 1/2 · ✓移速 ≥25 · ✗总元素抗 ≥60(现 43)" in tip
+
+
+def test_near_miss_from_a_trial_template_gives_no_price():
+    text = "物品種類: 戒指\n稀有度: 稀有\n災禍 之環\n藍玉戒指\n--------\n物品等級: 70\n--------\n+30% 冰冷抗性\n"
+    ring = dict(RING, steps={"base": _step([{"stat": RES, "min": 60}, {"stat": "pseudo.pseudo_total_life", "min": 50}],
+                                           0.2, 0.3, "C", "需人工")})
+    res = ap.appraise(ap.parse_text(text, ZH), dict(LATEST, templates={"ring-ele-res": ring}), ZH)
+    assert res["near"] == []                                           # 一条都没中(总抗 30 < 60)不算接近
+    res = ap.appraise(ap.parse_text(text.replace("+30%", "+30% 火焰抗性\n+31%"), ZH), dict(LATEST, templates={"ring-ele-res": ring}), ZH)
+    assert res["near"][0]["hit"] == 1
+    assert "模板还在试运行,没有价" in "\n".join(ap.format_tip(res, ZH, 400))
+
+
+def test_near_miss_uses_the_name_tag_and_covers_magic_items():
+    text = "物品種類: 鞋子\n稀有度: 魔法\n迅捷的華麗脛甲之北極熊\n--------\n物品等級: 70\n--------\n增加 30% 移動速度\n"
+    latest = dict(LATEST, templates={"boots-ms-res": dict(BOOTS, tag="移速抗")})
+    res = ap.appraise(ap.parse_text(text, ZH), latest, ZH)
+    assert res["near"][0]["hit"] == 1
+    assert "接近:移速抗 中 1/2" in "\n".join(ap.format_tip(res, ZH, 400))
+
+
+def test_white_base_below_the_item_level_says_what_level_is_worth_money():
+    text = "物品種類: 長矛\n稀有度: 普通\n艾古亞長矛 白82+2E\n--------\n物品等級: 79\n"
+    res = ap.appraise(ap.parse_text(text, ZH), LATEST, ZH)
+    assert res["verdict"] == "没有匹配的模板"
+    assert "这个底子的白板要物品等级 ≥82 才值 40E(这件 79)" in "\n".join(ap.format_tip(res, ZH, 400))
 
 
 # ---------- 两个数值的词条(附加 X 至 Y 伤害)----------
@@ -300,4 +413,49 @@ def test_gear_notes_tiers_two_number_mod_by_first_number():
          "need": "T2", "need_level": 16, "tiers": [{"tier": 1, "level": 30, "min": 10, "max": 14},
                                                    {"tier": 2, "level": 16, "min": 6, "max": 9}]}]}]}]}
     notes = gear_notes(ap.parse_text(RARE_DAGGER, ZH), gear, ZH)
-    assert notes[0] == "后续有用:Weapon 1 · 附加#至#物理傷害 T2(9 至 15)✓,目标 T2;物品等级 31 够"
+    assert notes[0] == "后续有用:Weapon 1 · 核心 1 条中 1 条;物品等级 31 够"
+    assert notes[1] == "  附加#至#物理傷害 T2(9 至 15)✓ 目标 T2"
+
+
+def test_near_miss_prices_the_best_rung_the_item_would_reach_once_completed():
+    # 移速 30 ✓、总抗 43 ✗:补上总抗后够得到“移速 ≥30”那一档(0.8 Div),够不到“移速 ≥35”(2 Div)
+    text = RARE_BOOTS.replace("+34% 閃電抗性", "+10% 閃電抗性")
+    res = ap.appraise(ap.parse_text(text, ZH), LATEST, ZH)
+    assert res["near"][0]["qf_div"] == 0.8
+    assert "补齐后理想价 ≈320E(不是这件的实价)" in "\n".join(ap.format_tip(res, ZH, 400))
+
+
+def test_near_miss_says_when_the_completed_item_is_still_cheap_or_unsure():
+    text = RARE_BOOTS.replace("+34% 閃電抗性", "+10% 閃電抗性")
+    f = [{"stat": MS, "min": 25}, {"stat": RES, "min": 60}]
+    cheap = dict(BOOTS, steps={"base": _step(f, 0.01, 0.02, "A", "不值得")})
+    res = ap.appraise(ap.parse_text(text, ZH), dict(LATEST, templates={"boots-ms-res": cheap}), ZH)
+    assert "  补齐后也低于最小计价单位,不值得" in ap.format_tip(res, ZH, 400)
+    unsure = dict(BOOTS, steps={"base": _step(f, 0.3, 0.4, "C", "需人工")})
+    res = ap.appraise(ap.parse_text(text, ZH), dict(LATEST, templates={"boots-ms-res": unsure}), ZH)
+    assert "  可信度不够,没有价" in ap.format_tip(res, ZH, 400)
+
+
+def test_gear_notes_merge_slots_that_read_the_same():
+    from poe2radar.appraise import gear_notes
+    g = _g(fetched_at=None)
+    g["targets"] = [dict(g["targets"][0], slot="Weapon 1"), dict(g["targets"][0], slot="Weapon 2")]
+    n = gear_notes(_it(195), g, NOZH, now=NOW)
+    assert n[0] == "后续有用:Weapon 1 / Weapon 2 · 核心 1 条中 0 条;物品等级 76 不够(要 ≥80)"
+    assert len([x for x in n if x.startswith("  ")]) == 1
+
+
+def test_gear_notes_name_a_mod_in_chinese_when_the_target_data_has_no_translation():
+    from poe2radar.appraise import gear_notes
+    flat = {"stat": "explicit.stat_1940865751", "zh": None, "trade_text": "Adds # to # Physical Damage", "need": "T2",
+            "need_level": 16, "tiers": [{"tier": 1, "level": 30, "min": 10, "max": 14}, {"tier": 2, "level": 16, "min": 6, "max": 9}]}
+    gear = {"targets": [{"slot": "Weapon 1", "priority": 1, "bases": [{"base": "Engraved Knife", "ilvl_min": 16, "mods": [flat]}]}]}
+    assert gear_notes(ap.parse_text(RARE_DAGGER, ZH), gear, ZH, now=NOW)[1].startswith("  附加#至#物理傷害 T2(9 至 15)✓")
+
+
+def test_tip_puts_my_build_before_the_sell_side_guess():
+    text = RARE_BOOTS.replace("+34% 閃電抗性", "+10% 閃電抗性")
+    res = ap.appraise(ap.parse_text(text, ZH), LATEST, ZH)
+    res["gear"] = ["后续有用:Boots · 核心 1 条中 1 条;物品等级 79 够"]
+    tip = ap.format_tip(res, ZH, 400)
+    assert tip.index(res["gear"][0]) < next(i for i, l in enumerate(tip) if l.startswith("接近:"))

@@ -158,3 +158,9 @@ def test_kb_evidence_item_needs_no_source():
     assert validate_templates(doc(t), KNOWN) == []
     t["evidence"] = [{"kb": "KN-0001", "date": "2026-12-12"}]
     assert any("claim" in e for e in validate_templates(doc(t), KNOWN))
+
+
+def test_tag_is_a_short_text_without_spaces():
+    assert errs_for(tag="物傷暴擊") == []
+    for bad in ("物 傷", "超过六个字的短写法", "a|b", 5, ""):
+        assert any("tag" in e for e in errs_for(tag=bad)), bad

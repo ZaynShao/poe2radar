@@ -1,11 +1,11 @@
 """名字标价清单:给 PC 端“物价补丁”用(用户 12-11 决定采用改游戏文件的价签,风险自担)。
 
-数据:官方 Currency Exchange 存档(data/cx,真实成交量),最近 24 小时成交量加权:
-  某物品值多少 Divine = Σ成交的 Divine ÷ Σ成交的件数(与 Divine 的市场);只有对 Exalted 的市场时按 Divine 锚折算。
-  成交件数少于 min_volume 的不标(薄市场会乱跳)。Exalted 本身是计价单位,不标。
+数据:官方 Currency Exchange 存档(data/cx,真实成交量),最近 24 小时:
+  对 Divine / Exalted / Chaos 三个市场的成交按当小时汇率折到一起,取按件数排在中间的价(见 item_values)。
+  成交件数少于 min_volume 的不标(薄市场会乱跳)。Exalted 本身是计价单位,不标;不到 1 Exalted 的也不标。
 输出:data/labels/<联赛 slug>/names.csv,列 metadata_path,price,price_div,volume。
   PC 端用开源工具 weixiao030/poe2_price 的 poe2_name_price_patch.py 按 metadata_path 给中文名字加价,再用其引擎写回游戏
-  (见 pc/README.md)。价格写法见 units.fmt_value:≥1 Div 写 xD,否则在 E/C 里选更值钱的写 xE / xC,不足 1 Exalted 写 <1E。
+  (见 pc/README.md)。价格写法见 units.fmt_value:≥1 Div 写 xD,否则在 E/C 里选更值钱的写 xE / xC。
 
 用法:python -m poe2radar.labels [--league auto] [--hours 24]
 """
@@ -16,7 +16,8 @@ import sys
 from pathlib import Path
 from typing import Dict, List, Optional
 
-from poe2radar.anchor import CH, DIV, EX, _recent_cx, anchor_for
+from poe2radar.anchor import CH, DIV, EX, _recent_cx, anchor_for, div_ex_vwap, ex_chaos_vwap
+from poe2radar.appraise import snapshot_fresh, tier_index
 from poe2radar.cxarchive import slug
 from poe2radar.units import _trunc, fmt_value, unit_values
 
@@ -26,34 +27,45 @@ def fmt_price(div: float, div_ex: float, ex_per_chaos: Optional[float] = None) -
     return fmt_value(div, unit_values(div_ex, ex_per_chaos))
 
 
-def item_values(hour_docs: List[Dict], div_ex: float, min_volume: int = 3) -> Dict[str, Dict]:
-    agg: Dict[str, Dict[str, float]] = {}
+def item_values(hour_docs: List[Dict], div_ex: float, min_volume: int = 3,
+                ex_per_chaos: Optional[float] = None) -> Dict[str, Dict]:
+    """每个物品值多少 Divine:对 Divine / Exalted / Chaos 三个市场的成交一起看,不给哪种货币优先权。
+    每笔按成交那个小时的汇率折到该物品成交件数最多的那种货币,取按件数排在中间的价,再按现在的锚写成 Divine。
+    不取均价:便宜物品在大面额市场只有零星整包成交(最少付 1 个),均价会被拉高(12-16 实测 12 级技能宝石高 22 倍)。"""
+    cells: Dict[str, List] = {}                 # 物品 → [(货币, 件数, 付出的货币数, 当小时各货币值多少 Exalted)]
     for d in hour_docs:
+        rate = {EX: 1.0, DIV: div_ex_vwap([d], window=1) or div_ex}
+        ce = ex_chaos_vwap([d], window=1) or ex_per_chaos
+        if ce:
+            rate[CH] = ce
         for m in d.get("markets", []):
             pair = m.get("market_id", "").split("|")
             v = m.get("volume_traded") or {}
-            if len(pair) != 2 or set(pair) == {EX, DIV}:
+            unit = next((u for u in (DIV, EX, CH) if u in pair), None)
+            if len(pair) != 2 or unit not in rate:
                 continue
-            for unit, div_per_unit in ((DIV, 1.0), (EX, 1.0 / div_ex)):
-                if unit not in pair:
-                    continue
-                item = pair[0] if pair[1] == unit else pair[1]
-                n, paid = v.get(item, 0), v.get(unit, 0)
-                if n <= 0 or paid <= 0:
-                    continue
-                a = agg.setdefault(item, {"n_div": 0, "paid_div": 0.0, "n_ex": 0, "paid_ex_div": 0.0})
-                if unit == DIV:
-                    a["n_div"] += n
-                    a["paid_div"] += paid
-                else:
-                    a["n_ex"] += n
-                    a["paid_ex_div"] += paid * div_per_unit
+            item = pair[0] if pair[1] == unit else pair[1]
+            n, paid = v.get(item, 0), v.get(unit, 0)
+            if item == EX or n <= 0 or paid <= 0:
+                continue
+            cells.setdefault(item, []).append((unit, n, paid, rate))
+    now = {EX: 1.0, DIV: div_ex, CH: ex_per_chaos}
     out = {}
-    for item, a in agg.items():
-        if a["n_div"] >= min_volume:
-            out[item] = {"div": a["paid_div"] / a["n_div"], "volume": a["n_div"]}
-        elif a["n_ex"] >= min_volume:
-            out[item] = {"div": a["paid_ex_div"] / a["n_ex"], "volume": a["n_ex"]}
+    for item, cs in cells.items():
+        by_unit = {u: sum(n for cu, n, _, _ in cs if cu == u) for u in (DIV, EX, CH)}
+        main = max((DIV, EX, CH), key=lambda u: by_unit[u])
+        cs = [c for c in cs if main in c[3]]        # 那个小时折不成主货币的(没有 Chaos 汇率)不参与
+        total = sum(n for _, n, _, _ in cs)
+        if total < min_volume:
+            continue
+        prices = sorted((paid * rate[u] / rate[main] / n, n) for u, n, paid, rate in cs)
+        acc = 0
+        for price, n in prices:
+            acc += n
+            if acc * 2 >= total:
+                break
+        main_ex = now[main] or cs[-1][3][main]      # 现在没有 Chaos 锚时,用最后一个有成交的小时的
+        out[item] = {"div": price * main_ex / div_ex, "volume": total}
     out[DIV] = {"div": 1.0, "volume": 0}
     return out
 
@@ -67,36 +79,96 @@ def build_label_rows(values: Dict[str, Dict], div_ex: float, unit_div: Optional[
             price = fmt_value(v["div"], unit_values(div_ex))      # Chaos 本身不用 C 标,免得在 1C / 1.7E 间跳
         else:
             price = fmt_value(v["div"], unit_div or unit_values(div_ex))
+        if price == "<1E":
+            continue                                              # 不到 1 Exalted 的不写价签(用户 12-16 决定)
         rows.append({"metadata_path": path, "price": price,
                      "price_div": f"{v['div']:.6g}", "volume": int(v["volume"])})
     return rows
 
 
 def base_label_rows(templates_latest: Dict, div_ex: float, unit_div: Optional[Dict[str, float]] = None) -> List[Dict]:
-    """白装底子标记:通过市场闸的底子模板,名字后面写“该底子 ilvl_min 级白板”的快速成交价。
+    """白装底子:通过市场闸的底子模板,名字后面写“白<物品等级>+<价>”= 该底子达到这个物品等级的白板的快速成交价(实价)。
     只有英文名,metadata_path 由 PC 端用英文名字表换算(pc/merge_labels.py)。"""
     rows = []
     for t in ((templates_latest or {}).get("templates") or {}).values():
         b = (t.get("steps") or {}).get("base") or {}
         if t.get("kind") == "base" and t.get("gate") == "active" and t.get("base_type") and b.get("qf_div"):
-            rows.append({"metadata_path": "", "english_name": t["base_type"], "price": fmt_value(b["qf_div"], unit_div or unit_values(div_ex)),
+            price = fmt_value(b["qf_div"], unit_div or unit_values(div_ex))
+            if price == "<1E":
+                continue
+            lvl = f"{t['ilvl_min']}+" if t.get("ilvl_min") else ""
+            rows.append({"metadata_path": "", "english_name": t["base_type"], "price": f"白{lvl}{price}",
                          "price_div": f"{b['qf_div']:.6g}", "volume": b.get("n_dedup", 0)})
     return rows
 
 
-def star_gear_rows(rows: List[Dict], latest: Optional[Dict]) -> List[Dict]:
-    """装备门槛的目标底子:价签前加 ★(上游工具把价签加在名字后面,名字槽位定长,底子名可能被截短)。"""
+def combo_label_rows(templates_latest: Dict, div_ex: float, unit_div: Optional[Dict[str, float]] = None) -> List[Dict]:
+    """词缀组合:通过市场闸、指定了底子、写了短写法(tag)的稀有装模板,名字后面写“<tag>≈<价>”。
+    ≈ 表示理想价:这件有这几条词缀时的快速成交价,不是这个底子本身的价(名字看不到单件的词缀)。"""
+    rows = []
+    for t in ((templates_latest or {}).get("templates") or {}).values():
+        b = (t.get("steps") or {}).get("base") or {}
+        if t.get("kind", "rare") == "base" or t.get("gate") != "active" or not (t.get("base_type") and t.get("tag") and b.get("qf_div")):
+            continue
+        price = fmt_value(b["qf_div"], unit_div or unit_values(div_ex))
+        if price != "<1E":
+            rows.append({"metadata_path": "", "english_name": t["base_type"], "price": f"{t['tag']}≈{price}",
+                         "price_div": f"{b['qf_div']:.6g}", "volume": b.get("n_dedup", 0)})
+    return rows
+
+
+def _beat_level(base: Dict) -> int:
+    """核心词缀(第一条)要比身上那件高一档,物品等级至少多少;身上没有这条、或是“任一”条件时返回 0。"""
+    m = (base.get("mods") or [{}])[0]
+    tiers = m.get("tiers") or []
+    k = tier_index(tiers, m.get("current"))
+    return tiers[max(k - 1, 0)]["level"] if k is not None else 0
+
+
+def star_gear_rows(rows: List[Dict], latest: Optional[Dict], now=None) -> List[Dict]:
+    """装备门槛的目标底子:名字后面写“★<选它的原因><物品等级>+”,同一个底子的其他后缀(白板价、词缀组合)接在后面,用 | 隔开。
+    物品等级 = 达到门槛所需的;角色快照够新时,再抬到“核心词缀比身上高一档”所需的。
+    同一个底子出现在几个换装点时取最后一个换装点;主副手都要它时取容易超过的那只手。
+    后缀里不带空格:PC 端靠这个认出已经写过的名字(pc/update_price_labels.ps1)。"""
     if not latest:
-        return rows
-    bases = {b["base"] for t in latest.get("targets") or [] for b in t.get("bases") or []}
-    out, seen = [], set()
+        return _merge_same_base(rows)
+    fresh = snapshot_fresh(latest, now)
+    picked: Dict[str, Dict] = {}
+    for t in latest.get("targets") or []:
+        for b in t.get("bases") or []:
+            lvl = max(b.get("ilvl_min") or 0, _beat_level(b) if fresh else 0)
+            cur = picked.get(b["base"])
+            pr = t.get("priority", 99)
+            if cur is None or pr > cur["priority"]:
+                picked[b["base"]] = {"priority": pr, "lvl": lvl, "tag": t.get("tag")}
+            elif pr == cur["priority"]:
+                cur["lvl"], cur["tag"] = min(cur["lvl"], lvl), cur["tag"] or t.get("tag")
+    out, parts = [], {}
     for r in rows:
-        if r.get("english_name") in bases:
-            r = {**r, "price": "★" + (r.get("price") or "")}
-            seen.add(r["english_name"])
-        out.append(r)
-    for b in sorted(bases - seen):
-        out.append({"metadata_path": "", "english_name": b, "price": "★", "price_div": "", "volume": 0})
+        if r.get("english_name") in picked:
+            parts.setdefault(r["english_name"], []).append(r)
+        else:
+            out.append(r)
+    for base, p in sorted(picked.items()):
+        star = "★" + (p["tag"] or "") + (f"{p['lvl']}+" if p["lvl"] > 1 else "")
+        rest = parts.get(base) or []
+        first = rest[0] if rest else {"metadata_path": "", "price_div": "", "volume": 0}
+        out.append({**first, "english_name": base, "price": "|".join([star] + [r["price"] for r in rest])})
+    return _merge_same_base(out)
+
+
+def _merge_same_base(rows: List[Dict]) -> List[Dict]:
+    """一个底子一行:不是目标底子、但同时有白板价和词缀组合的,也并成一行。"""
+    out, seen = [], {}
+    for r in rows:
+        name = r.get("english_name")
+        if name and name in seen:
+            seen[name]["price"] += "|" + r["price"]
+        else:
+            r = dict(r)
+            out.append(r)
+            if name:
+                seen[name] = r
     return out
 
 
@@ -132,10 +204,11 @@ def main(argv=None) -> int:
     anc = anchor_for(league_name)
     div_ex = anc["div_ex"]
     unit_div = unit_values(div_ex, anc.get("ex_per_chaos"))
-    rows = build_label_rows(item_values(docs, div_ex), div_ex, unit_div)
+    rows = build_label_rows(item_values(docs, div_ex, ex_per_chaos=anc.get("ex_per_chaos")), div_ex, unit_div)
     tl = Path("data/templates") / league_slug / "latest.json"
     if tl.exists():
-        rows += base_label_rows(json.loads(tl.read_text(encoding="utf-8")), div_ex, unit_div)
+        latest = json.loads(tl.read_text(encoding="utf-8"))
+        rows += base_label_rows(latest, div_ex, unit_div) + combo_label_rows(latest, div_ex, unit_div)
     gp = Path("data/gear/latest.json")
     rows = star_gear_rows(rows, json.loads(gp.read_text(encoding="utf-8")) if gp.exists() else None)
     out = Path(a.out) / league_slug / "names.csv"

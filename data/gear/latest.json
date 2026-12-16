@@ -9,6 +9,7 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
+  "fetched_at": "2026-12-14T11:58:20Z",
   "league": "Conquerors of Wraeclast",
   "level": 31
  },
@@ -285,6 +286,7 @@
       {
        "any_of": [
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥1",
          "need_level": 5,
@@ -313,6 +315,7 @@
          "zh": "全部近戰技能的等級#"
         },
         {
+         "affix": "prefix",
          "current": 51.0,
          "need": "≥10",
          "need_level": 1,
@@ -393,7 +396,8 @@
    "note": "+1 全部近战技能等级优先(KN-0113、KN-0064),没有就看生命 ≥10(和同阶段防具一样,我定的;小波的排序是近战等级 > 精魂 > 生命 > 抗性)。精魂写不进门槛表,见 notes。",
    "priority": 1,
    "shop_base_alone": false,
-   "slot": "Amulet"
+   "slot": "Amulet",
+   "tag": null
   },
   {
    "acquire": [
@@ -415,6 +419,7 @@
      "ilvl_min": 1,
      "mods": [
       {
+       "affix": "prefix",
        "current": null,
        "need": "≥10",
        "need_level": 1,
@@ -487,6 +492,7 @@
       {
        "any_of": [
         {
+         "affix": "suffix",
          "current": 7.0,
          "need": "≥6",
          "need_level": 1,
@@ -545,6 +551,7 @@
          "zh": "#%火焰抗性"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥6",
          "need_level": 1,
@@ -603,6 +610,7 @@
          "zh": "#%冰冷抗性"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥6",
          "need_level": 1,
@@ -677,7 +685,8 @@
    "note": "生命 ≥10 加任一抗性:Fubgun 的开荒门槛(KN-0033)就是有生命有抗性,小波和 Fubgun 都是生命排在抗性前(KN-0113、KN-0029)。腰带 SiahZ 还看力量(KN-0064),双匕刺客力量要得少(KN-0097),不写进门槛。",
    "priority": 1,
    "shop_base_alone": false,
-   "slot": "Belt"
+   "slot": "Belt",
+   "tag": null
   },
   {
    "acquire": [
@@ -699,6 +708,7 @@
      "ilvl_min": 1,
      "mods": [
       {
+       "affix": "prefix",
        "current": 32.0,
        "need": "≥10",
        "need_level": 1,
@@ -789,6 +799,7 @@
       {
        "any_of": [
         {
+         "affix": "suffix",
          "current": 20.0,
          "need": "≥6",
          "need_level": 1,
@@ -847,6 +858,7 @@
          "zh": "#%火焰抗性"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥6",
          "need_level": 1,
@@ -905,6 +917,7 @@
          "zh": "#%冰冷抗性"
         },
         {
+         "affix": "suffix",
          "current": 8.0,
          "need": "≥6",
          "need_level": 1,
@@ -979,7 +992,8 @@
    "note": "生命 ≥10 加任一抗性:Fubgun 的开荒门槛(KN-0033)就是有生命有抗性,小波和 Fubgun 都是生命排在抗性前(KN-0113、KN-0029)。胸甲 Fubgun 还看闪避与能量护盾 %(KN-0033),那是闪避系的说法,系别没定(KN-0069),不写。",
    "priority": 1,
    "shop_base_alone": false,
-   "slot": "Body Armour"
+   "slot": "Body Armour",
+   "tag": null
   },
   {
    "acquire": [
@@ -996,6 +1010,7 @@
      "ilvl_min": 1,
      "mods": [
       {
+       "affix": "prefix",
        "current": 15.0,
        "need": "≥10",
        "need_level": 1,
@@ -1049,7 +1064,8 @@
    "note": "开荒鞋必须带移速,带移速的蓝鞋好过没移速的稀有鞋,每升 1–2 级回商店看(KN-0030);移速 ≥10%(KN-0094 前两章的数)。",
    "priority": 1,
    "shop_base_alone": false,
-   "slot": "Boots"
+   "slot": "Boots",
+   "tag": null
   },
   {
    "acquire": [
@@ -1067,6 +1083,7 @@
       {
        "any_of": [
         {
+         "affix": "prefix",
          "current": null,
          "need": "T6",
          "need_level": 1,
@@ -1113,6 +1130,7 @@
          "zh": "增加#%恢復率"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "T3",
          "need_level": 8,
@@ -1160,6 +1178,7 @@
       {
        "any_of": [
         {
+         "affix": "prefix",
          "current": null,
          "need": "T6",
          "need_level": 1,
@@ -1206,6 +1225,7 @@
          "zh": "增加#%恢復率"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "T3",
          "need_level": 8,
@@ -1252,7 +1272,8 @@
    "note": "生命药剂按等级换底子(4 级、10 级,KN-0098);First Blood 的击杀回血加药剂是开荒主要回血(KN-0098)。词条看回复速度或击杀回充,有就行(作者 65–69 级的药剂带这两条,KN-0098);Fubgun 首选的即时回复比例写不进(见 notes)。",
    "priority": 1,
    "shop_base_alone": true,
-   "slot": "Flask 1"
+   "slot": "Flask 1",
+   "tag": null
   },
   {
    "acquire": [
@@ -1270,6 +1291,7 @@
       {
        "any_of": [
         {
+         "affix": "prefix",
          "current": null,
          "need": "T8",
          "need_level": 1,
@@ -1328,6 +1350,7 @@
          "zh": "增加#%恢復量"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "T3",
          "need_level": 8,
@@ -1375,6 +1398,7 @@
       {
        "any_of": [
         {
+         "affix": "prefix",
          "current": null,
          "need": "T8",
          "need_level": 1,
@@ -1433,6 +1457,7 @@
          "zh": "增加#%恢復量"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "T3",
          "need_level": 8,
@@ -1479,7 +1504,8 @@
    "note": "魔力药剂词条选回复量提高或每秒获得充能,有就行(KN-0039)。底子等级(4 级、10 级)取自说明书 0.5.5,知识库只核过生命药剂(KN-0098)。",
    "priority": 1,
    "shop_base_alone": true,
-   "slot": "Flask 2"
+   "slot": "Flask 2",
+   "tag": null
   },
   {
    "acquire": [
@@ -1501,6 +1527,7 @@
      "ilvl_min": 1,
      "mods": [
       {
+       "affix": "prefix",
        "current": 2.0,
        "need": "T9",
        "need_level": 1,
@@ -1572,7 +1599,8 @@
    "note": "攻击附加物理伤害(有就行),手套第一词条(KN-0094、KN-0113、KN-0064;Fubgun 也说第一章它最重要,KN-0028)。",
    "priority": 1,
    "shop_base_alone": false,
-   "slot": "Gloves"
+   "slot": "Gloves",
+   "tag": null
   },
   {
    "acquire": [
@@ -1594,6 +1622,7 @@
      "ilvl_min": 1,
      "mods": [
       {
+       "affix": "prefix",
        "current": 54.0,
        "need": "≥10",
        "need_level": 1,
@@ -1666,6 +1695,7 @@
       {
        "any_of": [
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥6",
          "need_level": 1,
@@ -1724,6 +1754,7 @@
          "zh": "#%火焰抗性"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥6",
          "need_level": 1,
@@ -1782,6 +1813,7 @@
          "zh": "#%冰冷抗性"
         },
         {
+         "affix": "suffix",
          "current": 11.0,
          "need": "≥6",
          "need_level": 1,
@@ -1856,7 +1888,8 @@
    "note": "生命 ≥10 加任一抗性:Fubgun 的开荒门槛(KN-0033)就是有生命有抗性,小波和 Fubgun 都是生命排在抗性前(KN-0113、KN-0029)。",
    "priority": 1,
    "shop_base_alone": false,
-   "slot": "Helmet"
+   "slot": "Helmet",
+   "tag": null
   },
   {
    "acquire": [
@@ -1878,6 +1911,7 @@
      "ilvl_min": 1,
      "mods": [
       {
+       "affix": "prefix",
        "current": null,
        "need": "T9",
        "need_level": 1,
@@ -1949,7 +1983,8 @@
    "note": "攻击附加物理伤害(有就行),戒指第一词条(KN-0094、KN-0113)。武器和戒指差是第二章掉队的原因(KN-0082)。Iron Ring 的底子自带“攻击附加 1–4 物理”,这一档的正则会让所有 Iron Ring 都亮。",
    "priority": 1,
    "shop_base_alone": false,
-   "slot": "Ring 1"
+   "slot": "Ring 1",
+   "tag": null
   },
   {
    "acquire": [
@@ -1971,6 +2006,7 @@
      "ilvl_min": 1,
      "mods": [
       {
+       "affix": "prefix",
        "current": 2.0,
        "need": "T9",
        "need_level": 1,
@@ -2042,7 +2078,8 @@
    "note": "攻击附加物理伤害(有就行),戒指第一词条(KN-0094、KN-0113)。武器和戒指差是第二章掉队的原因(KN-0082)。Iron Ring 的底子自带“攻击附加 1–4 物理”,这一档的正则会让所有 Iron Ring 都亮。",
    "priority": 1,
    "shop_base_alone": false,
-   "slot": "Ring 2"
+   "slot": "Ring 2",
+   "tag": null
   },
   {
    "acquire": [
@@ -2058,6 +2095,7 @@
      "ilvl_min": 1,
      "mods": [
       {
+       "affix": "prefix",
        "current": 6.0,
        "need": "T9",
        "need_level": 1,
@@ -2130,6 +2168,7 @@
      "ilvl_min": 1,
      "mods": [
       {
+       "affix": "prefix",
        "current": 6.0,
        "need": "T9",
        "need_level": 1,
@@ -2203,7 +2242,8 @@
    "note": "第 1 章两把匕首只看附加物理伤害,有就行。通货先留着,16 级再花(KN-0067)。",
    "priority": 1,
    "shop_base_alone": false,
-   "slot": "Weapon 1"
+   "slot": "Weapon 1",
+   "tag": null
   },
   {
    "acquire": [
@@ -2219,6 +2259,7 @@
      "ilvl_min": 1,
      "mods": [
       {
+       "affix": "prefix",
        "current": 9.0,
        "need": "T9",
        "need_level": 1,
@@ -2291,6 +2332,7 @@
      "ilvl_min": 1,
      "mods": [
       {
+       "affix": "prefix",
        "current": 9.0,
        "need": "T9",
        "need_level": 1,
@@ -2364,7 +2406,8 @@
    "note": "第 1 章两把匕首只看附加物理伤害,有就行。通货先留着,16 级再花(KN-0067)。",
    "priority": 1,
    "shop_base_alone": false,
-   "slot": "Weapon 2"
+   "slot": "Weapon 2",
+   "tag": null
   },
   {
    "acquire": [
@@ -2388,6 +2431,7 @@
       {
        "any_of": [
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥1",
          "need_level": 5,
@@ -2416,6 +2460,7 @@
          "zh": "全部近戰技能的等級#"
         },
         {
+         "affix": "prefix",
          "current": 51.0,
          "need": "≥30",
          "need_level": 16,
@@ -2496,7 +2541,8 @@
    "note": "+1 全部近战技能等级优先(KN-0113、KN-0064),没有就看生命 ≥30(和同阶段防具一样,我定的;小波的排序是近战等级 > 精魂 > 生命 > 抗性)。精魂写不进门槛表,见 notes。",
    "priority": 2,
    "shop_base_alone": false,
-   "slot": "Amulet"
+   "slot": "Amulet",
+   "tag": null
   },
   {
    "acquire": [
@@ -2518,6 +2564,7 @@
      "ilvl_min": 16,
      "mods": [
       {
+       "affix": "prefix",
        "current": null,
        "need": "≥30",
        "need_level": 16,
@@ -2590,6 +2637,7 @@
       {
        "any_of": [
         {
+         "affix": "suffix",
          "current": 7.0,
          "need": "≥11",
          "need_level": 12,
@@ -2648,6 +2696,7 @@
          "zh": "#%火焰抗性"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥11",
          "need_level": 14,
@@ -2706,6 +2755,7 @@
          "zh": "#%冰冷抗性"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥11",
          "need_level": 13,
@@ -2780,7 +2830,8 @@
    "note": "生命 ≥30 加任一抗性 ≥11:16 级能出的最高档的下限(说明书 0.5.5,我定的,推算),往 KN-0094 进图前的 ≥60 过渡。腰带 SiahZ 还看力量(KN-0064),双匕刺客力量要得少(KN-0097),不写进门槛。",
    "priority": 2,
    "shop_base_alone": false,
-   "slot": "Belt"
+   "slot": "Belt",
+   "tag": null
   },
   {
    "acquire": [
@@ -2802,6 +2853,7 @@
      "ilvl_min": 16,
      "mods": [
       {
+       "affix": "prefix",
        "current": 32.0,
        "need": "≥30",
        "need_level": 16,
@@ -2892,6 +2944,7 @@
       {
        "any_of": [
         {
+         "affix": "suffix",
          "current": 20.0,
          "need": "≥11",
          "need_level": 12,
@@ -2950,6 +3003,7 @@
          "zh": "#%火焰抗性"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥11",
          "need_level": 14,
@@ -3008,6 +3062,7 @@
          "zh": "#%冰冷抗性"
         },
         {
+         "affix": "suffix",
          "current": 8.0,
          "need": "≥11",
          "need_level": 13,
@@ -3082,7 +3137,8 @@
    "note": "生命 ≥30 加任一抗性 ≥11:16 级能出的最高档的下限(说明书 0.5.5,我定的,推算),往 KN-0094 进图前的 ≥60 过渡。胸甲 Fubgun 还看闪避与能量护盾 %(KN-0033),那是闪避系的说法,系别没定(KN-0069),不写。",
    "priority": 2,
    "shop_base_alone": false,
-   "slot": "Body Armour"
+   "slot": "Body Armour",
+   "tag": null
   },
   {
    "acquire": [
@@ -3099,6 +3155,7 @@
      "ilvl_min": 1,
      "mods": [
       {
+       "affix": "prefix",
        "current": 15.0,
        "need": "≥10",
        "need_level": 1,
@@ -3152,7 +3209,8 @@
    "note": "开荒鞋必须带移速,带移速的蓝鞋好过没移速的稀有鞋,每升 1–2 级回商店看(KN-0030);移速 ≥10%(KN-0094 前两章的数)。",
    "priority": 2,
    "shop_base_alone": false,
-   "slot": "Boots"
+   "slot": "Boots",
+   "tag": null
   },
   {
    "acquire": [
@@ -3170,6 +3228,7 @@
       {
        "any_of": [
         {
+         "affix": "prefix",
          "current": null,
          "need": "T6",
          "need_level": 1,
@@ -3216,6 +3275,7 @@
          "zh": "增加#%恢復率"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "T3",
          "need_level": 8,
@@ -3263,6 +3323,7 @@
       {
        "any_of": [
         {
+         "affix": "prefix",
          "current": null,
          "need": "T6",
          "need_level": 1,
@@ -3309,6 +3370,7 @@
          "zh": "增加#%恢復率"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "T3",
          "need_level": 8,
@@ -3355,7 +3417,8 @@
    "note": "生命药剂按等级换底子(16 级、23 级,KN-0098);First Blood 的击杀回血加药剂是开荒主要回血(KN-0098)。词条看回复速度或击杀回充,有就行(作者 65–69 级的药剂带这两条,KN-0098);Fubgun 首选的即时回复比例写不进(见 notes)。",
    "priority": 2,
    "shop_base_alone": true,
-   "slot": "Flask 1"
+   "slot": "Flask 1",
+   "tag": null
   },
   {
    "acquire": [
@@ -3373,6 +3436,7 @@
       {
        "any_of": [
         {
+         "affix": "prefix",
          "current": null,
          "need": "T8",
          "need_level": 1,
@@ -3431,6 +3495,7 @@
          "zh": "增加#%恢復量"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "T3",
          "need_level": 8,
@@ -3478,6 +3543,7 @@
       {
        "any_of": [
         {
+         "affix": "prefix",
          "current": null,
          "need": "T8",
          "need_level": 1,
@@ -3536,6 +3602,7 @@
          "zh": "增加#%恢復量"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "T3",
          "need_level": 8,
@@ -3582,7 +3649,8 @@
    "note": "魔力药剂词条选回复量提高或每秒获得充能,有就行(KN-0039)。底子等级(16 级、23 级)取自说明书 0.5.5,知识库只核过生命药剂(KN-0098)。",
    "priority": 2,
    "shop_base_alone": true,
-   "slot": "Flask 2"
+   "slot": "Flask 2",
+   "tag": null
   },
   {
    "acquire": [
@@ -3604,6 +3672,7 @@
      "ilvl_min": 16,
      "mods": [
       {
+       "affix": "prefix",
        "current": 2.0,
        "need": "T7",
        "need_level": 16,
@@ -3675,7 +3744,8 @@
    "note": "攻击附加物理伤害(T7,第一个数 ≥2),手套第一词条(KN-0094、KN-0113、KN-0064;Fubgun 也说第一章它最重要,KN-0028)。",
    "priority": 2,
    "shop_base_alone": false,
-   "slot": "Gloves"
+   "slot": "Gloves",
+   "tag": null
   },
   {
    "acquire": [
@@ -3697,6 +3767,7 @@
      "ilvl_min": 16,
      "mods": [
       {
+       "affix": "prefix",
        "current": 54.0,
        "need": "≥30",
        "need_level": 16,
@@ -3769,6 +3840,7 @@
       {
        "any_of": [
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥11",
          "need_level": 12,
@@ -3827,6 +3899,7 @@
          "zh": "#%火焰抗性"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥11",
          "need_level": 14,
@@ -3885,6 +3958,7 @@
          "zh": "#%冰冷抗性"
         },
         {
+         "affix": "suffix",
          "current": 11.0,
          "need": "≥11",
          "need_level": 13,
@@ -3959,7 +4033,8 @@
    "note": "生命 ≥30 加任一抗性 ≥11:16 级能出的最高档的下限(说明书 0.5.5,我定的,推算),往 KN-0094 进图前的 ≥60 过渡。",
    "priority": 2,
    "shop_base_alone": false,
-   "slot": "Helmet"
+   "slot": "Helmet",
+   "tag": null
   },
   {
    "acquire": [
@@ -3981,6 +4056,7 @@
      "ilvl_min": 16,
      "mods": [
       {
+       "affix": "prefix",
        "current": null,
        "need": "T7",
        "need_level": 16,
@@ -4052,7 +4128,8 @@
    "note": "攻击附加物理伤害(T7,第一个数 ≥2),戒指第一词条(KN-0094、KN-0113)。武器和戒指差是第二章掉队的原因(KN-0082)。",
    "priority": 2,
    "shop_base_alone": false,
-   "slot": "Ring 1"
+   "slot": "Ring 1",
+   "tag": null
   },
   {
    "acquire": [
@@ -4074,6 +4151,7 @@
      "ilvl_min": 16,
      "mods": [
       {
+       "affix": "prefix",
        "current": 2.0,
        "need": "T7",
        "need_level": 16,
@@ -4145,7 +4223,8 @@
    "note": "攻击附加物理伤害(T7,第一个数 ≥2),戒指第一词条(KN-0094、KN-0113)。武器和戒指差是第二章掉队的原因(KN-0082)。",
    "priority": 2,
    "shop_base_alone": false,
-   "slot": "Ring 2"
+   "slot": "Ring 2",
+   "tag": null
   },
   {
    "acquire": [
@@ -4166,6 +4245,7 @@
      "ilvl_min": 16,
      "mods": [
       {
+       "affix": "prefix",
        "current": 6.0,
        "need": "T7",
        "need_level": 16,
@@ -4239,7 +4319,8 @@
    "note": "16 级换 Skinning Knife,看附加物理伤害。T7 是 16 级物品能出的最高一档;知识库只说“看附加物理”,这个档位是我定的。第二章中段容易掉队,武器别拖(KN-0082)。副手攻速不能明显慢于主手(KN-0065)。",
    "priority": 2,
    "shop_base_alone": false,
-   "slot": "Weapon 1"
+   "slot": "Weapon 1",
+   "tag": null
   },
   {
    "acquire": [
@@ -4260,6 +4341,7 @@
      "ilvl_min": 16,
      "mods": [
       {
+       "affix": "prefix",
        "current": 9.0,
        "need": "T7",
        "need_level": 16,
@@ -4333,7 +4415,8 @@
    "note": "16 级换 Skinning Knife,看附加物理伤害。T7 是 16 级物品能出的最高一档;知识库只说“看附加物理”,这个档位是我定的。第二章中段容易掉队,武器别拖(KN-0082)。副手攻速不能明显慢于主手(KN-0065)。",
    "priority": 2,
    "shop_base_alone": false,
-   "slot": "Weapon 2"
+   "slot": "Weapon 2",
+   "tag": null
   },
   {
    "acquire": [
@@ -4357,6 +4440,7 @@
       {
        "any_of": [
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥1",
          "need_level": 5,
@@ -4385,6 +4469,7 @@
          "zh": "全部近戰技能的等級#"
         },
         {
+         "affix": "prefix",
          "current": 51.0,
          "need": "≥40",
          "need_level": 24,
@@ -4465,7 +4550,8 @@
    "note": "+1 全部近战技能等级优先(KN-0113、KN-0064),没有就看生命 ≥40(和同阶段防具一样,我定的;小波的排序是近战等级 > 精魂 > 生命 > 抗性)。精魂写不进门槛表,见 notes。",
    "priority": 3,
    "shop_base_alone": false,
-   "slot": "Amulet"
+   "slot": "Amulet",
+   "tag": null
   },
   {
    "acquire": [
@@ -4487,6 +4573,7 @@
      "ilvl_min": 24,
      "mods": [
       {
+       "affix": "prefix",
        "current": null,
        "need": "≥40",
        "need_level": 24,
@@ -4559,6 +4646,7 @@
       {
        "any_of": [
         {
+         "affix": "suffix",
          "current": 7.0,
          "need": "≥16",
          "need_level": 24,
@@ -4617,6 +4705,7 @@
          "zh": "#%火焰抗性"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥16",
          "need_level": 26,
@@ -4675,6 +4764,7 @@
          "zh": "#%冰冷抗性"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥16",
          "need_level": 25,
@@ -4749,7 +4839,8 @@
    "note": "生命 ≥40 加任一抗性 ≥16:27 级时能出的最高档的下限(说明书 0.5.5,我定的,推算)。腰带 SiahZ 还看力量(KN-0064),双匕刺客力量要得少(KN-0097),不写进门槛。",
    "priority": 3,
    "shop_base_alone": false,
-   "slot": "Belt"
+   "slot": "Belt",
+   "tag": null
   },
   {
    "acquire": [
@@ -4771,6 +4862,7 @@
      "ilvl_min": 24,
      "mods": [
       {
+       "affix": "prefix",
        "current": 32.0,
        "need": "≥40",
        "need_level": 24,
@@ -4861,6 +4953,7 @@
       {
        "any_of": [
         {
+         "affix": "suffix",
          "current": 20.0,
          "need": "≥16",
          "need_level": 24,
@@ -4919,6 +5012,7 @@
          "zh": "#%火焰抗性"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥16",
          "need_level": 26,
@@ -4977,6 +5071,7 @@
          "zh": "#%冰冷抗性"
         },
         {
+         "affix": "suffix",
          "current": 8.0,
          "need": "≥16",
          "need_level": 25,
@@ -5051,7 +5146,8 @@
    "note": "生命 ≥40 加任一抗性 ≥16:27 级时能出的最高档的下限(说明书 0.5.5,我定的,推算)。胸甲 Fubgun 还看闪避与能量护盾 %(KN-0033),那是闪避系的说法,系别没定(KN-0069),不写。",
    "priority": 3,
    "shop_base_alone": false,
-   "slot": "Body Armour"
+   "slot": "Body Armour",
+   "tag": null
   },
   {
    "acquire": [
@@ -5068,6 +5164,7 @@
      "ilvl_min": 1,
      "mods": [
       {
+       "affix": "prefix",
        "current": 15.0,
        "need": "≥10",
        "need_level": 1,
@@ -5121,7 +5218,8 @@
    "note": "开荒鞋必须带移速,带移速的蓝鞋好过没移速的稀有鞋,每升 1–2 级回商店看(KN-0030);移速 ≥10%(KN-0094 只给了前两章 ≥10、进图前 ≥20,第 3–4 章沿用 ≥10)。",
    "priority": 3,
    "shop_base_alone": false,
-   "slot": "Boots"
+   "slot": "Boots",
+   "tag": null
   },
   {
    "acquire": [
@@ -5139,6 +5237,7 @@
       {
        "any_of": [
         {
+         "affix": "prefix",
          "current": null,
          "need": "T6",
          "need_level": 1,
@@ -5185,6 +5284,7 @@
          "zh": "增加#%恢復率"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "T3",
          "need_level": 8,
@@ -5232,6 +5332,7 @@
       {
        "any_of": [
         {
+         "affix": "prefix",
          "current": null,
          "need": "T6",
          "need_level": 1,
@@ -5278,6 +5379,7 @@
          "zh": "增加#%恢復率"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "T3",
          "need_level": 8,
@@ -5324,7 +5426,8 @@
    "note": "生命药剂按等级换底子(30 级、40 级,KN-0098);First Blood 的击杀回血加药剂是开荒主要回血(KN-0098)。词条看回复速度或击杀回充,有就行(作者 65–69 级的药剂带这两条,KN-0098);Fubgun 首选的即时回复比例写不进(见 notes)。",
    "priority": 3,
    "shop_base_alone": true,
-   "slot": "Flask 1"
+   "slot": "Flask 1",
+   "tag": null
   },
   {
    "acquire": [
@@ -5342,6 +5445,7 @@
       {
        "any_of": [
         {
+         "affix": "prefix",
          "current": null,
          "need": "T8",
          "need_level": 1,
@@ -5400,6 +5504,7 @@
          "zh": "增加#%恢復量"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "T3",
          "need_level": 8,
@@ -5447,6 +5552,7 @@
       {
        "any_of": [
         {
+         "affix": "prefix",
          "current": null,
          "need": "T8",
          "need_level": 1,
@@ -5505,6 +5611,7 @@
          "zh": "增加#%恢復量"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "T3",
          "need_level": 8,
@@ -5551,7 +5658,8 @@
    "note": "魔力药剂词条选回复量提高或每秒获得充能,有就行(KN-0039)。底子等级(30 级、40 级)取自说明书 0.5.5,知识库只核过生命药剂(KN-0098)。",
    "priority": 3,
    "shop_base_alone": true,
-   "slot": "Flask 2"
+   "slot": "Flask 2",
+   "tag": null
   },
   {
    "acquire": [
@@ -5573,6 +5681,7 @@
      "ilvl_min": 16,
      "mods": [
       {
+       "affix": "prefix",
        "current": 2.0,
        "need": "T7",
        "need_level": 16,
@@ -5644,7 +5753,8 @@
    "note": "攻击附加物理伤害(T7,第一个数 ≥2;T6 要 33 级),手套第一词条(KN-0094、KN-0113、KN-0064;Fubgun 也说第一章它最重要,KN-0028)。",
    "priority": 3,
    "shop_base_alone": false,
-   "slot": "Gloves"
+   "slot": "Gloves",
+   "tag": null
   },
   {
    "acquire": [
@@ -5666,6 +5776,7 @@
      "ilvl_min": 24,
      "mods": [
       {
+       "affix": "prefix",
        "current": 54.0,
        "need": "≥40",
        "need_level": 24,
@@ -5738,6 +5849,7 @@
       {
        "any_of": [
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥16",
          "need_level": 24,
@@ -5796,6 +5908,7 @@
          "zh": "#%火焰抗性"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥16",
          "need_level": 26,
@@ -5854,6 +5967,7 @@
          "zh": "#%冰冷抗性"
         },
         {
+         "affix": "suffix",
          "current": 11.0,
          "need": "≥16",
          "need_level": 25,
@@ -5928,7 +6042,8 @@
    "note": "生命 ≥40 加任一抗性 ≥16:27 级时能出的最高档的下限(说明书 0.5.5,我定的,推算)。",
    "priority": 3,
    "shop_base_alone": false,
-   "slot": "Helmet"
+   "slot": "Helmet",
+   "tag": null
   },
   {
    "acquire": [
@@ -5950,6 +6065,7 @@
      "ilvl_min": 16,
      "mods": [
       {
+       "affix": "prefix",
        "current": null,
        "need": "T7",
        "need_level": 16,
@@ -6021,7 +6137,8 @@
    "note": "攻击附加物理伤害(T7,第一个数 ≥2;T6 要 33 级),戒指第一词条(KN-0094、KN-0113)。武器和戒指差是第二章掉队的原因(KN-0082)。",
    "priority": 3,
    "shop_base_alone": false,
-   "slot": "Ring 1"
+   "slot": "Ring 1",
+   "tag": null
   },
   {
    "acquire": [
@@ -6043,6 +6160,7 @@
      "ilvl_min": 16,
      "mods": [
       {
+       "affix": "prefix",
        "current": 2.0,
        "need": "T7",
        "need_level": 16,
@@ -6114,7 +6232,8 @@
    "note": "攻击附加物理伤害(T7,第一个数 ≥2;T6 要 33 级),戒指第一词条(KN-0094、KN-0113)。武器和戒指差是第二章掉队的原因(KN-0082)。",
    "priority": 3,
    "shop_base_alone": false,
-   "slot": "Ring 2"
+   "slot": "Ring 2",
+   "tag": null
   },
   {
    "acquire": [
@@ -6130,6 +6249,7 @@
      "ilvl_min": 16,
      "mods": [
       {
+       "affix": "prefix",
        "current": 54.0,
        "need": "≥50",
        "need_level": 8,
@@ -6188,6 +6308,7 @@
        "zh": "增加#%物理傷害"
       },
       {
+       "affix": "prefix",
        "current": 6.0,
        "need": "T7",
        "need_level": 16,
@@ -6260,6 +6381,7 @@
      "ilvl_min": 16,
      "mods": [
       {
+       "affix": "prefix",
        "current": 54.0,
        "need": "≥50",
        "need_level": 8,
@@ -6318,6 +6440,7 @@
        "zh": "增加#%物理傷害"
       },
       {
+       "affix": "prefix",
        "current": 6.0,
        "need": "T7",
        "need_level": 16,
@@ -6390,6 +6513,7 @@
      "ilvl_min": 16,
      "mods": [
       {
+       "affix": "prefix",
        "current": 54.0,
        "need": "≥50",
        "need_level": 8,
@@ -6448,6 +6572,7 @@
        "zh": "增加#%物理傷害"
       },
       {
+       "affix": "prefix",
        "current": 6.0,
        "need": "T7",
        "need_level": 16,
@@ -6521,7 +6646,8 @@
    "note": "第 3–4 章:Engraved Knife(27 级)或 Obsidian Dagger(33 级),每把物理伤害提高 ≥50% 加附加物理伤害。附加物理按 T7 起算,这是三位作者匕首上的最低档(KN-0093),KN-0094 没给数。副手攻速不能明显慢于主手(KN-0065)。后续到 49 级时,Phantom Kris 可按本阶段相同门槛比较(KN-0066、KN-0094),不建议提前购买。",
    "priority": 3,
    "shop_base_alone": false,
-   "slot": "Weapon 1"
+   "slot": "Weapon 1",
+   "tag": null
   },
   {
    "acquire": [
@@ -6537,6 +6663,7 @@
      "ilvl_min": 16,
      "mods": [
       {
+       "affix": "prefix",
        "current": 22.0,
        "need": "≥50",
        "need_level": 8,
@@ -6595,6 +6722,7 @@
        "zh": "增加#%物理傷害"
       },
       {
+       "affix": "prefix",
        "current": 9.0,
        "need": "T7",
        "need_level": 16,
@@ -6667,6 +6795,7 @@
      "ilvl_min": 16,
      "mods": [
       {
+       "affix": "prefix",
        "current": 22.0,
        "need": "≥50",
        "need_level": 8,
@@ -6725,6 +6854,7 @@
        "zh": "增加#%物理傷害"
       },
       {
+       "affix": "prefix",
        "current": 9.0,
        "need": "T7",
        "need_level": 16,
@@ -6797,6 +6927,7 @@
      "ilvl_min": 16,
      "mods": [
       {
+       "affix": "prefix",
        "current": 22.0,
        "need": "≥50",
        "need_level": 8,
@@ -6855,6 +6986,7 @@
        "zh": "增加#%物理傷害"
       },
       {
+       "affix": "prefix",
        "current": 9.0,
        "need": "T7",
        "need_level": 16,
@@ -6928,7 +7060,8 @@
    "note": "第 3–4 章:Engraved Knife(27 级)或 Obsidian Dagger(33 级),每把物理伤害提高 ≥50% 加附加物理伤害。附加物理按 T7 起算,这是三位作者匕首上的最低档(KN-0093),KN-0094 没给数。副手攻速不能明显慢于主手(KN-0065)。后续到 49 级时,Phantom Kris 可按本阶段相同门槛比较(KN-0066、KN-0094),不建议提前购买。",
    "priority": 3,
    "shop_base_alone": false,
-   "slot": "Weapon 2"
+   "slot": "Weapon 2",
+   "tag": null
   },
   {
    "acquire": [
@@ -6952,6 +7085,7 @@
       {
        "any_of": [
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥1",
          "need_level": 5,
@@ -6980,6 +7114,7 @@
          "zh": "全部近戰技能的等級#"
         },
         {
+         "affix": "prefix",
          "current": 51.0,
          "need": "≥60",
          "need_level": 33,
@@ -7060,7 +7195,8 @@
    "note": "+1 全部近战技能等级优先(KN-0113、KN-0064),没有就看生命 ≥60(和同阶段防具一样,我定的;小波的排序是近战等级 > 精魂 > 生命 > 抗性)。精魂写不进门槛表,见 notes。",
    "priority": 4,
    "shop_base_alone": false,
-   "slot": "Amulet"
+   "slot": "Amulet",
+   "tag": null
   },
   {
    "acquire": [
@@ -7082,6 +7218,7 @@
      "ilvl_min": 33,
      "mods": [
       {
+       "affix": "prefix",
        "current": null,
        "need": "≥60",
        "need_level": 33,
@@ -7154,6 +7291,7 @@
       {
        "any_of": [
         {
+         "affix": "suffix",
          "current": 7.0,
          "need": "≥20",
          "need_level": 24,
@@ -7212,6 +7350,7 @@
          "zh": "#%火焰抗性"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥20",
          "need_level": 26,
@@ -7270,6 +7409,7 @@
          "zh": "#%冰冷抗性"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥20",
          "need_level": 25,
@@ -7344,7 +7484,8 @@
    "note": "生命 ≥60 加抗性(KN-0094 原话,目标是火冰电抗打满);抗性单条 ≥20 取自 Fubgun 商店正则的 20–49%(KN-0041)。腰带 SiahZ 还看力量(KN-0064),双匕刺客力量要得少(KN-0097),不写进门槛。",
    "priority": 4,
    "shop_base_alone": false,
-   "slot": "Belt"
+   "slot": "Belt",
+   "tag": null
   },
   {
    "acquire": [
@@ -7366,6 +7507,7 @@
      "ilvl_min": 33,
      "mods": [
       {
+       "affix": "prefix",
        "current": 32.0,
        "need": "≥60",
        "need_level": 33,
@@ -7456,6 +7598,7 @@
       {
        "any_of": [
         {
+         "affix": "suffix",
          "current": 20.0,
          "need": "≥20",
          "need_level": 24,
@@ -7514,6 +7657,7 @@
          "zh": "#%火焰抗性"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥20",
          "need_level": 26,
@@ -7572,6 +7716,7 @@
          "zh": "#%冰冷抗性"
         },
         {
+         "affix": "suffix",
          "current": 8.0,
          "need": "≥20",
          "need_level": 25,
@@ -7646,7 +7791,8 @@
    "note": "生命 ≥60 加抗性(KN-0094 原话,目标是火冰电抗打满);抗性单条 ≥20 取自 Fubgun 商店正则的 20–49%(KN-0041)。胸甲 Fubgun 还看闪避与能量护盾 %(KN-0033),那是闪避系的说法,系别没定(KN-0069),不写。",
    "priority": 4,
    "shop_base_alone": false,
-   "slot": "Body Armour"
+   "slot": "Body Armour",
+   "tag": null
   },
   {
    "acquire": [
@@ -7663,6 +7809,7 @@
      "ilvl_min": 33,
      "mods": [
       {
+       "affix": "prefix",
        "current": 15.0,
        "need": "≥20",
        "need_level": 33,
@@ -7716,7 +7863,8 @@
    "note": "开荒鞋必须带移速,带移速的蓝鞋好过没移速的稀有鞋,每升 1–2 级回商店看(KN-0030);移速 ≥20%(KN-0094 进图前的数)。",
    "priority": 4,
    "shop_base_alone": false,
-   "slot": "Boots"
+   "slot": "Boots",
+   "tag": null
   },
   {
    "acquire": [
@@ -7734,6 +7882,7 @@
       {
        "any_of": [
         {
+         "affix": "prefix",
          "current": null,
          "need": "T6",
          "need_level": 1,
@@ -7780,6 +7929,7 @@
          "zh": "增加#%恢復率"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "T3",
          "need_level": 8,
@@ -7827,6 +7977,7 @@
       {
        "any_of": [
         {
+         "affix": "prefix",
          "current": null,
          "need": "T6",
          "need_level": 1,
@@ -7873,6 +8024,7 @@
          "zh": "增加#%恢復率"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "T3",
          "need_level": 8,
@@ -7919,7 +8071,8 @@
    "note": "生命药剂按等级换底子(50 级、60 级,KN-0098);First Blood 的击杀回血加药剂是开荒主要回血(KN-0098)。词条看回复速度或击杀回充,有就行(作者 65–69 级的药剂带这两条,KN-0098);Fubgun 首选的即时回复比例写不进(见 notes)。",
    "priority": 4,
    "shop_base_alone": true,
-   "slot": "Flask 1"
+   "slot": "Flask 1",
+   "tag": null
   },
   {
    "acquire": [
@@ -7937,6 +8090,7 @@
       {
        "any_of": [
         {
+         "affix": "prefix",
          "current": null,
          "need": "T8",
          "need_level": 1,
@@ -7995,6 +8149,7 @@
          "zh": "增加#%恢復量"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "T3",
          "need_level": 8,
@@ -8042,6 +8197,7 @@
       {
        "any_of": [
         {
+         "affix": "prefix",
          "current": null,
          "need": "T8",
          "need_level": 1,
@@ -8100,6 +8256,7 @@
          "zh": "增加#%恢復量"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "T3",
          "need_level": 8,
@@ -8146,7 +8303,8 @@
    "note": "魔力药剂词条选回复量提高或每秒获得充能,有就行(KN-0039)。底子等级(50 级、60 级)取自说明书 0.5.5,知识库只核过生命药剂(KN-0098)。",
    "priority": 4,
    "shop_base_alone": true,
-   "slot": "Flask 2"
+   "slot": "Flask 2",
+   "tag": null
   },
   {
    "acquire": [
@@ -8168,6 +8326,7 @@
      "ilvl_min": 16,
      "mods": [
       {
+       "affix": "prefix",
        "current": 2.0,
        "need": "T7",
        "need_level": 16,
@@ -8234,6 +8393,7 @@
       {
        "any_of": [
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥5",
          "need_level": 1,
@@ -8268,6 +8428,7 @@
          "zh": "增加#%攻擊速度"
         },
         {
+         "affix": "prefix",
          "current": null,
          "need": "≥50",
          "need_level": 24,
@@ -8348,7 +8509,8 @@
    "note": "攻击附加物理伤害(T7,第一个数 ≥2),手套第一词条(KN-0094、KN-0113、KN-0064;Fubgun 也说第一章它最重要,KN-0028)。进图前再加攻速或生命(KN-0094);生命数 KN-0094 没给,和戒指一样取 ≥50(我定的)。攻速是全局攻速那条(stat_681332047),KN-0028 写的 210067635 是武器本地攻速。",
    "priority": 4,
    "shop_base_alone": false,
-   "slot": "Gloves"
+   "slot": "Gloves",
+   "tag": null
   },
   {
    "acquire": [
@@ -8370,6 +8532,7 @@
      "ilvl_min": 33,
      "mods": [
       {
+       "affix": "prefix",
        "current": 54.0,
        "need": "≥60",
        "need_level": 33,
@@ -8442,6 +8605,7 @@
       {
        "any_of": [
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥20",
          "need_level": 24,
@@ -8500,6 +8664,7 @@
          "zh": "#%火焰抗性"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥20",
          "need_level": 26,
@@ -8558,6 +8723,7 @@
          "zh": "#%冰冷抗性"
         },
         {
+         "affix": "suffix",
          "current": 11.0,
          "need": "≥20",
          "need_level": 25,
@@ -8632,7 +8798,8 @@
    "note": "生命 ≥60 加抗性(KN-0094 原话,目标是火冰电抗打满);抗性单条 ≥20 取自 Fubgun 商店正则的 20–49%(KN-0041)。",
    "priority": 4,
    "shop_base_alone": false,
-   "slot": "Helmet"
+   "slot": "Helmet",
+   "tag": null
   },
   {
    "acquire": [
@@ -8654,6 +8821,7 @@
      "ilvl_min": 24,
      "mods": [
       {
+       "affix": "prefix",
        "current": null,
        "need": "T7",
        "need_level": 16,
@@ -8718,6 +8886,7 @@
        "zh": null
       },
       {
+       "affix": "prefix",
        "current": 33.0,
        "need": "≥50",
        "need_level": 24,
@@ -8778,6 +8947,7 @@
       {
        "any_of": [
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥20",
          "need_level": 24,
@@ -8836,6 +9006,7 @@
          "zh": "#%火焰抗性"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥20",
          "need_level": 26,
@@ -8894,6 +9065,7 @@
          "zh": "#%冰冷抗性"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥20",
          "need_level": 25,
@@ -8968,7 +9140,8 @@
    "note": "攻击附加物理伤害(T7,第一个数 ≥2),戒指第一词条(KN-0094、KN-0113)。武器和戒指差是第二章掉队的原因(KN-0082)。进图前再要生命 ≥50 和抗性(KN-0094);抗性单条 ≥20 取自 KN-0041。剧情期不用堆满抗性,可以备单抗戒指打对应 BOSS(KN-0032)。",
    "priority": 4,
    "shop_base_alone": false,
-   "slot": "Ring 1"
+   "slot": "Ring 1",
+   "tag": null
   },
   {
    "acquire": [
@@ -8990,6 +9163,7 @@
      "ilvl_min": 24,
      "mods": [
       {
+       "affix": "prefix",
        "current": 2.0,
        "need": "T7",
        "need_level": 16,
@@ -9054,6 +9228,7 @@
        "zh": null
       },
       {
+       "affix": "prefix",
        "current": null,
        "need": "≥50",
        "need_level": 24,
@@ -9114,6 +9289,7 @@
       {
        "any_of": [
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥20",
          "need_level": 24,
@@ -9172,6 +9348,7 @@
          "zh": "#%火焰抗性"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥20",
          "need_level": 26,
@@ -9230,6 +9407,7 @@
          "zh": "#%冰冷抗性"
         },
         {
+         "affix": "suffix",
          "current": null,
          "need": "≥20",
          "need_level": 25,
@@ -9304,7 +9482,8 @@
    "note": "攻击附加物理伤害(T7,第一个数 ≥2),戒指第一词条(KN-0094、KN-0113)。武器和戒指差是第二章掉队的原因(KN-0082)。进图前再要生命 ≥50 和抗性(KN-0094);抗性单条 ≥20 取自 KN-0041。剧情期不用堆满抗性,可以备单抗戒指打对应 BOSS(KN-0032)。",
    "priority": 4,
    "shop_base_alone": false,
-   "slot": "Ring 2"
+   "slot": "Ring 2",
+   "tag": null
   },
   {
    "acquire": [
@@ -9320,6 +9499,7 @@
      "ilvl_min": 16,
      "mods": [
       {
+       "affix": "prefix",
        "current": 54.0,
        "need": "≥75",
        "need_level": 16,
@@ -9378,6 +9558,7 @@
        "zh": "增加#%物理傷害"
       },
       {
+       "affix": "prefix",
        "current": 6.0,
        "need": "T7",
        "need_level": 16,
@@ -9450,6 +9631,7 @@
      "ilvl_min": 16,
      "mods": [
       {
+       "affix": "prefix",
        "current": 54.0,
        "need": "≥75",
        "need_level": 16,
@@ -9508,6 +9690,7 @@
        "zh": "增加#%物理傷害"
       },
       {
+       "affix": "prefix",
        "current": 6.0,
        "need": "T7",
        "need_level": 16,
@@ -9581,7 +9764,8 @@
    "note": "进图前:Parrying Dagger(1.0 是 54 级),每把物理伤害提高 ≥75% 加附加物理伤害,或者单把面板 DPS ≥160。副手攻速不能明显慢于主手(KN-0065)。Charged Dirk(58 级,KN-0097)同门槛,购买前确认角色满足属性需求。现有 Phantom Kris 达标则不必仅为换底子而换。",
    "priority": 4,
    "shop_base_alone": false,
-   "slot": "Weapon 1"
+   "slot": "Weapon 1",
+   "tag": null
   },
   {
    "acquire": [
@@ -9597,6 +9781,7 @@
      "ilvl_min": 16,
      "mods": [
       {
+       "affix": "prefix",
        "current": 22.0,
        "need": "≥75",
        "need_level": 16,
@@ -9655,6 +9840,7 @@
        "zh": "增加#%物理傷害"
       },
       {
+       "affix": "prefix",
        "current": 9.0,
        "need": "T7",
        "need_level": 16,
@@ -9727,6 +9913,7 @@
      "ilvl_min": 16,
      "mods": [
       {
+       "affix": "prefix",
        "current": 22.0,
        "need": "≥75",
        "need_level": 16,
@@ -9785,6 +9972,7 @@
        "zh": "增加#%物理傷害"
       },
       {
+       "affix": "prefix",
        "current": 9.0,
        "need": "T7",
        "need_level": 16,
@@ -9858,7 +10046,8 @@
    "note": "进图前:Parrying Dagger(1.0 是 54 级),每把物理伤害提高 ≥75% 加附加物理伤害,或者单把面板 DPS ≥160。副手攻速不能明显慢于主手(KN-0065)。Charged Dirk(58 级,KN-0097)同门槛,购买前确认角色满足属性需求。现有 Phantom Kris 达标则不必仅为换底子而换。",
    "priority": 4,
    "shop_base_alone": false,
-   "slot": "Weapon 2"
+   "slot": "Weapon 2",
+   "tag": null
   }
  ],
  "updated": "2026-12-13"

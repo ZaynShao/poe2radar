@@ -22,8 +22,13 @@ from poe2radar.units import fmt_value, unit_values
 
 SEP = "--------"
 NUM_RE = re.compile(r"[+-]?\d+(?:\.\d+)?")
-# 名字标价补丁(pc/)给底子名加的价签,如“藍玉戒指 3E”“神聖石 <1E”
-PRICE_SUFFIX = re.compile(r"\s+(?:<1|\d+(?:\.\d+)?)[CDE]$")
+# 名字补丁(pc/)加在底子名后面的一段(里面不带空格),如“混沌石 6E”“格擋匕首 ★破甲54+|白82+13C|物傷≈23E”
+LABEL_SUFFIX = re.compile(r"\s+\S*(?:★|≈|(?:<1|\d+(?:\.\d+)?)[CDE])\S*$")
+# 装备门槛写的是说明书的品类名,热键认物品用的是 EE2 的分类
+CLASS_OF = {"accessory.ring": "Ring", "accessory.amulet": "Amulet", "accessory.belt": "Belt", "armour.boots": "Boots",
+            "armour.gloves": "Gloves", "armour.helmet": "Helmet", "armour.chest": "Body Armour", "weapon.dagger": "Dagger"}
+AFFIX_ZH = {"prefix": "前缀", "suffix": "后缀"}
+MAX_AFFIX = 3         # 稀有装前缀、后缀各 3 条;蓝白装升成稀有后也是这个上限
 RANGE_RE = re.compile(r"\([+-]?\d+(?:\.\d+)?-[+-]?\d+(?:\.\d+)?\)")    # 高级复制里的数值区间
 SOURCE_TAGS = (("(added rune)", "rune"), ("(implicit)", "implicit"), ("(rune)", "rune"), ("(enchant)", "enchant"),
                ("(fractured)", "fractured"), ("(desecrated)", "desecrated"), ("(crafted)", "crafted"))
@@ -143,7 +148,8 @@ def parse_text(text: str, zh: Dict) -> Dict:
         elif l:
             sections[-1].append(l)
     item = {"rarity": None, "item_class": None, "name": None, "base_zh": None, "base_en": None, "category": None,
-            "ilvl": None, "corrupted": False, "unidentified": False, "fractured": False, "mods": []}
+            "ilvl": None, "corrupted": False, "unidentified": False, "fractured": False, "mods": [], "affixes": None}
+    affixes = {"prefix": 0, "suffix": 0}      # 高级复制(Ctrl+Alt+C)每条词缀前有一行 { 前綴詞綴 … } / { 後綴詞綴 … }
     names: List[str] = []
     for l in sections[0]:
         if l.startswith("物品種類:"):
@@ -152,7 +158,7 @@ def parse_text(text: str, zh: Dict) -> Dict:
             r = l.split(":", 1)[1].strip()
             item["rarity"] = RARITY.get(r, r)
         else:
-            names.append(PRICE_SUFFIX.sub("", l))
+            names.append(LABEL_SUFFIX.sub("", l))
     item["name"] = " ".join(names) or None
     base = _resolve_base(names, item["rarity"], zh)
     if base:
@@ -169,7 +175,12 @@ def parse_text(text: str, zh: Dict) -> Dict:
                 item["unidentified"] = True
             elif l == "破裂之物":
                 item["fractured"] = True
-            elif not l.startswith("{"):
+            elif l.startswith("{"):
+                kind = "prefix" if "前綴" in l else ("suffix" if "後綴" in l else None)
+                if kind:
+                    affixes[kind] += 1
+                    item["affixes"] = affixes
+            else:
                 m = _match_mod(l, zh)
                 if m:
                     item["mods"].append(m)
@@ -297,6 +308,7 @@ def _craft_flags(item: Dict) -> List[str]:
 def appraise(item: Dict, latest: Optional[Dict], zh: Dict) -> Dict:
     res = {"verdict": None, "price": None, "qf_div": None, "qp_div": None, "confidence": None, "template": None,
            "step": None, "evidence_url": None, "sampled": None, "notes": [], "flags": _craft_flags(item),
+           "near": [], "base_hint": None,
            "base": item.get("base_zh") or item.get("base_en"), "ilvl": item.get("ilvl")}
     if item.get("rarity") in ("currency", "gem", "unique"):
         res["verdict"] = "不在查价范围"
@@ -355,8 +367,57 @@ def appraise(item: Dict, latest: Optional[Dict], zh: Dict) -> Dict:
         res["notes"].append(f"{why},不给价;点依据链接自己看同类挂单")
         return res
     res["verdict"] = "没有匹配的模板"
-    res["notes"].append("现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下")
+    res["near"] = _near(item, latest, vals)
+    res["base_hint"] = _base_hint(item, latest)
+    if res["near"]:
+        res["evidence_url"] = res["near"][0].get("evidence_url")
+    else:
+        res["notes"].append("现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下")
     return res
+
+
+def _near(item: Dict, latest: Dict, vals: Dict[str, float]) -> List[Dict]:
+    """没全中的词缀组合(用户 12-16:整套命中的概率太低,要说中了几条、缺哪条、补齐后值多少)。
+    只看每个组合的基础条件;蓝装按“做成稀有装”算。最多给两个:中的比例高的在前,其次价高的在前。"""
+    out = []
+    for tid, t in sorted((latest.get("templates") or {}).items()):
+        if t.get("kind", "rare") == "base" or (t.get("base_type") and t["base_type"] != item.get("base_en")):
+            continue
+        probe = dict(item, rarity="rare") if item.get("rarity") == "magic" and t.get("rarity") == "rare" else item
+        if not _template_fits(probe, t):
+            continue
+        steps = t.get("steps") or {}
+        s = steps.get("base") or {}
+        fs = [f for f in s.get("filters") or [] if f.get("min") is not None]
+        ok = [f for f in fs if _step_ok({"filters": [f]}, vals)]
+        if not ok or len(ok) == len(fs):
+            continue
+        key = lambda f: f"{f['stat']}>={f['min']:g}"
+        miss = {key(f) for f in fs if f not in ok}
+        # 补齐缺的这几条之后够得到的档位:该档自己多出来的条件这件已经满足
+        reach = [st for st in steps.values()
+                 if {key(f) for f in st.get("filters") or [] if f.get("min") is not None
+                     and not _step_ok({"filters": [f]}, vals)} <= miss]
+        verdicts = {(st.get("verdict") or {}).get("verdict") for st in reach}
+        worth = [st["qf_div"] for st in reach if (st.get("verdict") or {}).get("verdict") == "值得" and st.get("qf_div")]
+        state = ("trial" if t.get("gate") != "active" else "priced" if worth else
+                 "cheap" if verdicts == {"不值得"} else "unsure")
+        out.append({"template": tid, "tag": t.get("tag"), "hit": len(ok), "total": len(fs), "ok": [key(f) for f in ok],
+                    "miss": [{"key": key(f), "have": vals.get(f["stat"], 0.0)} for f in fs if f not in ok],
+                    "state": state, "qf_div": max(worth) if state == "priced" else None,
+                    "evidence_url": s.get("evidence_url")})
+    out.sort(key=lambda n: (-n["hit"] / n["total"], -(n["qf_div"] or 0), n["template"]))
+    return out[:2]
+
+
+def _base_hint(item: Dict, latest: Dict) -> Optional[Dict]:
+    """名字上写着“白82+13C”的底子,这件物品等级不够时说清楚要多少级才值这个价。"""
+    for tid, t in sorted((latest.get("templates") or {}).items()):
+        q = ((t.get("steps") or {}).get("base") or {}).get("qf_div")
+        if (t.get("kind") == "base" and t.get("gate") == "active" and q and t.get("base_type") == item.get("base_en")
+                and item.get("rarity") == "normal" and (item.get("ilvl") or 0) < (t.get("ilvl_min") or 0)):
+            return {"ilvl_min": t["ilvl_min"], "qf_div": q}
+    return None
 
 
 # ---------- 显示 ----------
@@ -367,6 +428,31 @@ def _money(x_div: Optional[float], values: Optional[Dict[str, float]]) -> str:
     if not values:
         return f"{x_div:.3g} Div"
     return fmt_value(x_div, values)
+
+
+FRESH_HOURS = 24      # 角色快照超过这么久就不拿来和身上的装备比(用户 12-16:“前提是人物信息是新的”)
+
+
+def snapshot_age_hours(gear: Optional[Dict], now: Optional[datetime] = None) -> Optional[float]:
+    """角色快照(data/gear/latest.json 的 build.fetched_at)是几小时前读的;没有记录返回 None。"""
+    ts = ((gear or {}).get("build") or {}).get("fetched_at")
+    try:
+        t = datetime.strptime(ts or "", "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+    except ValueError:
+        return None
+    return ((now or datetime.now(timezone.utc)) - t).total_seconds() / 3600
+
+
+def snapshot_fresh(gear: Optional[Dict], now: Optional[datetime] = None) -> bool:
+    age = snapshot_age_hours(gear, now)
+    return age is not None and age <= FRESH_HOURS
+
+
+def tier_index(tiers: List[Dict], value: Optional[float]) -> Optional[int]:
+    """数值够得上的最好一档在 tiers 里的位置(tiers 从 T1 排起);够不上最低档或没有数值返回 None。"""
+    if value is None:
+        return None
+    return next((i for i, t in enumerate(tiers) if abs(value) >= min(t["min"], t["max"])), None)
 
 
 def _ago(ts: Optional[str], now: Optional[datetime] = None) -> str:
@@ -389,13 +475,25 @@ def format_tip(res: Dict, zh: Dict, div_ex: Optional[float] = None, now: Optiona
     if v == "值得卖":
         out.append(f"值得卖 · 建议标价 {res.get('price') or _money(res['qf_div'], values)}(快卖)"
                    f" / 耐心价 {_money(res.get('qp_div'), values)} · 可信度 {res.get('confidence')}")
+    elif v == "没有匹配的模板" and res.get("near"):
+        out.append("接近组合,没全中")
     else:
         out.append(v)
     if res.get("template"):
         out.append(f"依据:{res['template']} · {step_label(res['step'], zh)}"
                    + (f" · {_ago(res.get('sampled'), now)}" if res.get("sampled") else ""))
     out += res.get("notes") or []
-    out += res.get("gear") or []
+    out += res.get("gear") or []            # 和自己 BD 有关的先说,再说能不能卖
+    for n in res.get("near") or []:
+        out.append(" · ".join([f"接近:{n.get('tag') or n['template']} 中 {n['hit']}/{n['total']}"]
+                              + ["✓" + step_label(k, zh) for k in n["ok"]]
+                              + [f"✗{step_label(m['key'], zh)}(现 {m['have']:g})" for m in n["miss"]]))
+        out.append({"priced": f"  补齐后理想价 ≈{_money(n.get('qf_div'), values)}(不是这件的实价)",
+                    "trial": "  模板还在试运行,没有价", "cheap": "  补齐后也低于最小计价单位,不值得",
+                    "unsure": "  可信度不够,没有价"}[n["state"]])
+    h = res.get("base_hint")
+    if h:
+        out.append(f"这个底子的白板要物品等级 ≥{h['ilvl_min']} 才值 {_money(h['qf_div'], values)}(这件 {res.get('ilvl')})")
     if res.get("flags"):
         out.append("做装潜力:" + ";".join(res["flags"]))
     if res.get("evidence_url"):
@@ -428,41 +526,93 @@ def _need_ok(m: Dict, v: float) -> bool:
     return (tier is not None and tier <= int(n[1:])) if n.startswith("T") else abs(v) >= float(n[1:])
 
 
-def gear_notes(item: Dict, gear: Optional[Dict], zh: Dict) -> List[str]:
-    """装备门槛:物品底子是目标底子时,说明哪些词缀后续有用、到第几档、物品等级够不够。"""
-    out = []
+def _can_still_roll(item: Dict, m: Dict) -> str:
+    """缺的这条还能不能做出来:看污染、物品等级够到第几档、这类词缀还有没有空位。"""
+    if item.get("corrupted"):
+        return "已污染,做不了"
+    il = item.get("ilvl") or 0
+    best = next((t for t in m.get("tiers") or [] if t["level"] <= il), None)
+    if best is None:
+        return f"物品等级 {il} 出不了这条"
+    reach = f"物品等级 {il} 最高 T{best['tier']}" + (f",够不到目标 {m['need']}" if il < (m.get("need_level") or 0) else "")
+    counts, kind = item.get("affixes"), m.get("affix")
+    if counts and kind in counts:
+        if counts[kind] >= MAX_AFFIX:
+            return f"{AFFIX_ZH[kind]}已满,出不了"
+        return f"还能出:{AFFIX_ZH[kind]}有空位,{reach}"
+    n = sum(1 for x in item.get("mods") or [] if x.get("source") in EXPLICIT_LIKE)
+    if n >= 2 * MAX_AFFIX:
+        return f"{n} 条词缀已满,出不了"
+    return f"{reach};有没有空位用 Ctrl+Alt+C 复制再查"
+
+
+def _worn(m: Dict, v: float) -> str:
+    """和身上那件的同一条词缀比档位。"""
+    cur, tiers = m.get("current"), m.get("tiers") or []
+    if cur is None:
+        return " · 身上没有这条"
+    kc, ki = tier_index(tiers, cur), tier_index(tiers, v)
+    if kc is None or ki is None:
+        return f" · 身上 {cur:g}"
+    d = kc - ki
+    return f" · 身上 T{tiers[kc]['tier']}({cur:g})," + (f"这件高 {d} 档" if d > 0 else f"这件低 {-d} 档" if d < 0 else "同档")
+
+
+def _mod_line(item: Dict, m: Dict, vals: Dict[str, float], pairs: Dict[str, List[float]], fresh: bool,
+              zh: Dict) -> Tuple[str, bool]:
+    if m.get("any_of"):
+        hit = [(a, vals.get(a["stat"])) for a in m["any_of"]]
+        hit = [v for a, v in hit if v is not None and _need_ok(a, v)]
+        return ("  任一(" + " / ".join(a.get("zh") or a["trade_text"] for a in m["any_of"]) + ")"
+                + (f" {hit[0]:g}✓" if hit else "✗")), bool(hit)
+    ref = zh.get("_ids", {}).get(m["stat"])
+    name = m.get("zh") or (_stat(zh, ref)["zh"][0][0] if ref else None) or m["trade_text"]
+    v = vals.get(m["stat"])
+    if v is None:
+        return f"  {name} 没有✗ 目标 {m['need']} · {_can_still_roll(item, m)}", False
+    pair = pairs.get(m["stat"])
+    shown = f"{pair[0]:g} 至 {pair[1]:g}" if pair else f"{v:g}"
+    if pair and m["need"].startswith("T"):
+        v = pair[0]                         # 说明书按第一个数分档
+    tier, ok = _tier_of(m, v), _need_ok(m, v)
+    return (f"  {name} " + (f"T{tier}" if tier else "档外") + f"({shown})" + ("✓" if ok else "✗") + f" 目标 {m['need']}"
+            + (_worn(m, v) if fresh else "")), ok
+
+
+def gear_notes(item: Dict, gear: Optional[Dict], zh: Dict, now: Optional[datetime] = None) -> List[str]:
+    """装备门槛:这件是目标底子(或目标品类)时,核心词缀逐条说有没有、第几档、缺的还能不能做;
+    角色快照够新才和身上那件比。同一个部位写了几个换装点时只看最后一个。"""
     if not gear or not item.get("base_en"):
-        return out
-    vals, pairs = stat_values(item, zh), _pairs(item, zh)
+        return []
+    cls = CLASS_OF.get(item.get("category") or "")
+    latest: Dict[str, Tuple[int, Dict]] = {}
     for t in gear.get("targets") or []:
-        for b in t.get("bases") or []:
-            if b["base"] != item["base_en"]:
-                continue
-            parts = []
-            for m in b["mods"]:
-                if m.get("any_of"):
-                    sub = [(a, vals.get(a["stat"])) for a in m["any_of"]]
-                    hit = [(a, v) for a, v in sub if v is not None and _need_ok(a, v)]
-                    parts.append("任一(" + " / ".join(a.get("zh") or a["trade_text"] for a in m["any_of"]) + ")"
-                                 + (f" {hit[0][1]:g}✓" if hit else "✗"))
-                    continue
-                v = vals.get(m["stat"])
-                if v is None:
-                    parts.append(f"{m.get('zh') or m['trade_text']} 没有✗")
-                    continue
-                pair = pairs.get(m["stat"])
-                shown = f"{pair[0]:g} 至 {pair[1]:g}" if pair else f"{v:g}"
-                if pair and m["need"].startswith("T"):
-                    v = pair[0]                     # 说明书按第一个数分档
-                tier = _tier_of(m, v)
-                ok = _need_ok(m, v)
-                parts.append(f"{m.get('zh') or m['trade_text']} " + (f"T{tier}" if tier else "档外") + f"({shown})"
-                             + ("✓" if ok else "✗"))
-            need = "、".join(m["need"] for m in b["mods"])
-            il = item.get("ilvl")
-            lv = (f"物品等级 {il} 够" if il is not None and il >= b["ilvl_min"]
-                  else f"物品等级 {il if il is not None else '?'} 不够(要 ≥{b['ilvl_min']})")
-            out.append(f"后续有用:{t['slot']} · {';'.join(parts)},目标 {need};{lv}")
+        entry = next((b for b in t.get("bases") or [] if b["base"] == item["base_en"]), None) or \
+            next((c for c in t.get("classes") or [] if cls and c["class"] == cls), None)
+        if entry and t.get("priority", 99) >= latest.get(t["slot"], (-1, None))[0]:
+            latest[t["slot"]] = (t.get("priority", 99), entry)
+    if not latest:
+        return []
+    fresh = snapshot_fresh(gear, now)
+    vals, pairs = stat_values(item, zh), _pairs(item, zh)
+    blocks: Dict[Tuple, List[str]] = {}      # 写法完全一样的部位(主副手、两个戒指)并成一段
+    for slot, (_, e) in sorted(latest.items()):
+        lines = [_mod_line(item, m, vals, pairs, fresh, zh) for m in e.get("mods") or []]
+        il = item.get("ilvl")
+        lv = (f"物品等级 {il} 够" if il is not None and il >= e["ilvl_min"]
+              else f"物品等级 {il if il is not None else '?'} 不够(要 ≥{e['ilvl_min']})")
+        body = (f"核心 {len(lines)} 条中 {sum(ok for _, ok in lines)} 条;{lv}",) + tuple(text for text, _ in lines)
+        blocks.setdefault(body, []).append(slot)
+    out = []
+    for body, slots in blocks.items():
+        out.append(f"后续有用:{' / '.join(slots)} · {body[0]}")
+        out += body[1:]
+    if not fresh:
+        age = snapshot_age_hours(gear, now)
+        level = (gear.get("build") or {}).get("level")
+        out.append("没有角色快照的时间,没和身上比" if age is None else
+                   "角色快照是 " + (f"{age:.0f} 小时" if age < 48 else f"{age / 24:.0f} 天") + "前的"
+                   + (f"({level} 级)" if level else "") + ",没和身上比")
     return out
 
 

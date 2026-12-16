@@ -24,6 +24,14 @@ MAX_LADDER_DIMS = 3
 MAX_STEPS = 6
 MAX_FILTERS = 6
 ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+TAG_RE = re.compile(r"^[^\s|]{1,6}$")
+
+
+def tag_error(tag) -> str:
+    """tag = 写进游戏物品名的短写法(名字补丁)。不带空格和 |:PC 端靠“后缀里没有空格”认旧价签,| 是各段的分隔。"""
+    if tag is None or (isinstance(tag, str) and TAG_RE.match(tag)):
+        return ""
+    return "tag(进物品名的短写法)必须是 1–6 个字,不带空格和 |"
 
 
 class Known(NamedTuple):
@@ -86,6 +94,8 @@ def _check_one(t: Dict, known: Known) -> List[str]:
             errs.append(p + "底子模板不用阶梯")
     elif not t.get("require"):
         errs.append(p + "稀有装模板至少要一条 require")
+    if tag_error(t.get("tag")):
+        errs.append(p + tag_error(t.get("tag")))
     eh = t.get("every_hours", 0)
     if not isinstance(eh, int) or eh < 0:
         errs.append(p + "every_hours 必须是非负整数")

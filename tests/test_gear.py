@@ -261,3 +261,19 @@ def test_in_filter_false_keeps_base_out_of_filter():
     out = gear.compute(doc, db, {}, STATS, None)
     assert out["filter"] == [] and out["targets"][0]["bases"][0]["base"] == "Rusted Cuirass"
     assert any("in_filter" in e for e in gear.validate_targets(_doc(in_filter="no"), db))
+
+
+def test_tag_is_validated_and_carried_to_output():
+    db = _db()
+    assert gear.validate_targets(_doc(tag="破甲"), db) == []
+    for bad in ("破 甲", "太长了超过六个字", "a|b", 3, ""):
+        assert any("tag" in e for e in gear.validate_targets(_doc(tag=bad), db)), bad
+    out = gear.compute(_doc(tag="破甲"), db, {"pob_code": CODE}, STATS, None)
+    assert out["targets"][0]["tag"] == "破甲"
+    assert gear.compute(_doc(), db, {"pob_code": CODE}, STATS, None)["targets"][0]["tag"] is None
+
+
+def test_output_says_prefix_or_suffix_and_when_the_character_was_read():
+    out = gear.compute(_doc(), _db(), {"pob_code": CODE, "fetched_at": "2026-12-16T01:00:00Z"}, STATS, None)
+    assert out["targets"][0]["bases"][0]["mods"][0]["affix"] == "prefix"      # 生命是前缀
+    assert out["build"]["fetched_at"] == "2026-12-16T01:00:00Z"

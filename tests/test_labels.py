@@ -31,13 +31,64 @@ def test_fmt_price_ladder():
     assert fmt_price(0.004, 200) == "<1E"
 
 
-def test_item_values_vwap_from_div_and_ex_pairs():
+def test_item_values_from_div_and_ex_pairs():
     v = item_values(HOURS, div_ex=200, min_volume=3)
-    assert v[CHAOS]["div"] == pytest.approx(40 / 200)          # Σdiv ÷ Σ件数
+    assert v[CHAOS]["div"] == pytest.approx(40 / 200)          # 每件 0.2 D
     assert v[OMEN]["div"] == pytest.approx(25 / 5)
     assert v[RARE_ONLY_EX]["div"] == pytest.approx(120 / 4 / 200)  # 只有对 Ex 的市场,按锚折算
     assert v[DIV]["div"] == 1.0
     assert EX not in v                                         # 计价单位本身不标
+
+
+GEM = "Metadata/Items/Gems/SkillGemUncut12"
+
+
+def test_cheap_item_follows_bulk_market_not_divine_small_packs():
+    # 12-16 实例:12 级技能宝石对 Exalted 成交 3504 件(每件 0.88 E),对 Divine 只有 98 件整包(每件 0.112 D ≈ 22 E)。
+    # 旧规则只要 Divine 市场够 3 件就只看它,价签高了 22 倍。
+    hours = [{"markets": [market(EX, DIV, 2000, 10), market(GEM, EX, 3504, 3084), market(GEM, DIV, 98, 11),
+                          market(GEM, CHAOS, 470, 180), market(EX, CHAOS, 650, 100)]}]
+    v = item_values(hours, div_ex=200, min_volume=3, ex_per_chaos=6.5)
+    assert v[GEM]["div"] == pytest.approx(3084 / 3504 / 200)
+    assert v[GEM]["volume"] == 3504 + 98 + 470
+
+
+def test_item_only_traded_for_chaos_is_priced():
+    hours = [{"markets": [market(EX, DIV, 2000, 10), market(EX, CHAOS, 650, 100), market(OMEN, CHAOS, 10, 40)]}]
+    v = item_values(hours, div_ex=200, min_volume=3, ex_per_chaos=6.5)
+    assert v[OMEN]["div"] == pytest.approx(4 * 6.5 / 200)       # 每件 4 C,按现在的汇率写回 Divine
+
+
+def test_other_markets_are_converted_at_that_hours_rate():
+    # 主力市场是 Exalted(每件 100 E)。Divine 市场那 3 件成交在 1 D = 100 E 的那个小时:折成 100 E,和主力市场一致;
+    # 要是按现在的锚(200)折,会变成 200 E,把中位价拉高。
+    hours = [{"markets": [market(EX, DIV, 1000, 10), market(OMEN, DIV, 3, 3), market(OMEN, EX, 1, 90)]},
+             {"markets": [market(EX, DIV, 2000, 10), market(OMEN, EX, 3, 330)]}]
+    v = item_values(hours, div_ex=200, min_volume=3)
+    assert v[OMEN]["div"] == pytest.approx(100 / 200)
+
+
+def test_price_is_the_volume_weighted_middle_not_the_mean():
+    # 5 件里 4 件每件 1 E、1 件 21 E:均价 5 E,中间那件是 1 E
+    hours = [{"markets": [market(EX, DIV, 2000, 10), market(OMEN, EX, 4, 4)]},
+             {"markets": [market(EX, DIV, 2000, 10), market(OMEN, EX, 1, 21)]}]
+    v = item_values(hours, div_ex=200, min_volume=3)
+    assert v[OMEN]["div"] == pytest.approx(1 / 200)
+
+
+def test_hour_without_a_chaos_rate_does_not_break_a_chaos_priced_item():
+    # 第 2 个小时没有 Exalted↔Chaos 的成交,也没有现成的 Chaos 锚:那一小时的成交没法折成 Chaos,不参与
+    hours = [{"markets": [market(EX, DIV, 2000, 10), market(EX, CHAOS, 650, 100), market(OMEN, CHAOS, 10, 40)]},
+             {"markets": [market(EX, DIV, 2000, 10), market(OMEN, DIV, 1, 1)]}]
+    v = item_values(hours, div_ex=200, min_volume=3)
+    assert v[OMEN]["div"] == pytest.approx(4 * 6.5 / 200)
+    assert v[OMEN]["volume"] == 10
+
+
+def test_rows_below_one_exalted_get_no_label():
+    values = {OMEN: {"div": 0.004, "volume": 50}, GEM: {"div": 0.03, "volume": 50}, DIV: {"div": 1.0, "volume": 0}}
+    by = {r["metadata_path"]: r["price"] for r in build_label_rows(values, div_ex=200)}
+    assert by == {GEM: "6E", DIV: "200E"}                      # 不到 1 E 的不写(用户 12-16 决定)
 
 
 def test_min_volume_filters_thin_markets():
@@ -56,25 +107,82 @@ def test_build_rows_and_csv(tmp_path):
     assert [g["metadata_path"] for g in got] == sorted(g["metadata_path"] for g in got)
 
 
-def test_base_label_rows_use_english_name():
+def test_base_label_rows_write_item_level_before_price():
     from poe2radar.labels import base_label_rows
     latest = {"templates": {
-        "base-a": {"kind": "base", "gate": "active", "base_type": "Gold Ring", "steps": {"base": {"qf_div": 0.2, "n_dedup": 12}}},
-        "base-b": {"kind": "base", "gate": "trial", "base_type": "Prismatic Ring", "steps": {"base": {"qf_div": 3}}},
+        "base-a": {"kind": "base", "gate": "active", "base_type": "Gold Ring", "ilvl_min": 82,
+                   "steps": {"base": {"qf_div": 0.2, "n_dedup": 12}}},
+        "base-b": {"kind": "base", "gate": "trial", "base_type": "Prismatic Ring", "ilvl_min": 82, "steps": {"base": {"qf_div": 3}}},
     }}
     rows = base_label_rows(latest, div_ex=200)
-    assert rows == [{"metadata_path": "", "english_name": "Gold Ring", "price": "40E", "price_div": "0.2", "volume": 12}]
+    assert rows == [{"metadata_path": "", "english_name": "Gold Ring", "price": "白82+40E", "price_div": "0.2", "volume": 12}]
 
 
-def test_star_gear_rows():
+def test_combo_label_rows_mark_the_price_as_ideal():
+    from poe2radar.labels import combo_label_rows
+    step = {"base": {"qf_div": 0.12, "n_dedup": 9}}
+    latest = {"templates": {
+        "dagger-a": {"kind": "rare", "gate": "active", "base_type": "Engraved Knife", "tag": "物傷", "steps": step},
+        "dagger-trial": {"kind": "rare", "gate": "trial", "base_type": "Obsidian Dagger", "tag": "物傷", "steps": step},
+        "ring-any": {"kind": "rare", "gate": "active", "base_type": None, "tag": "三抗", "steps": step},      # 没指定底子,名字放不了
+        "dagger-notag": {"kind": "rare", "gate": "active", "base_type": "Skinning Knife", "steps": step},      # 没写短写法
+        "dagger-cheap": {"kind": "rare", "gate": "active", "base_type": "Crone Knife", "tag": "物傷",
+                         "steps": {"base": {"qf_div": 0.001}}},                                               # 不到 1 E
+    }}
+    assert combo_label_rows(latest, div_ex=200) == [
+        {"metadata_path": "", "english_name": "Engraved Knife", "price": "物傷≈24E", "price_div": "0.12", "volume": 9}]
+
+
+# 物理伤害%:T6 是 65–84(物品等级 16),高一档 T5 要物品等级 33
+PHYS = {"stat": "explicit.stat_1509134228", "current": 72.0, "need": "≥75", "need_level": 16,
+        "tiers": [{"tier": 1, "level": 82, "min": 170, "max": 179}, {"tier": 5, "level": 33, "min": 85, "max": 109},
+                  {"tier": 6, "level": 16, "min": 65, "max": 84}, {"tier": 7, "level": 8, "min": 50, "max": 64}]}
+
+
+def _gear(fetched_at="2026-12-16T00:00:00Z", **target):
+    t = {"slot": "Weapon 2", "priority": 4, "tag": "破甲",
+         "bases": [{"base": "Parrying Dagger", "ilvl_min": 16, "mods": [PHYS]}]}
+    t.update(target)
+    return {"build": {"fetched_at": fetched_at}, "targets": [t]}
+
+
+def _star(latest, rows=(), now="2026-12-16T02:00:00Z"):
+    from datetime import datetime, timezone
     from poe2radar.labels import star_gear_rows
-    rows = [{"metadata_path": "", "english_name": "Rusted Cuirass", "price": "3E", "price_div": "0.01", "volume": 5},
+    t = datetime.strptime(now, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+    return {r.get("english_name") or r["metadata_path"]: r["price"] for r in star_gear_rows(list(rows), latest, now=t)}
+
+
+def test_star_says_why_and_the_item_level_that_beats_what_is_worn():
+    assert _star(_gear()) == {"Parrying Dagger": "★破甲33+"}          # 身上 72% 是 T6,要高一档得物品等级 33
+
+
+def test_star_falls_back_to_the_target_level_when_the_character_snapshot_is_old():
+    assert _star(_gear(), now="2026-12-18T02:00:00Z") == {"Parrying Dagger": "★破甲16+"}
+    assert _star(_gear(fetched_at=None)) == {"Parrying Dagger": "★破甲16+"}
+
+
+def test_star_without_tag_or_level():
+    assert _star(_gear(tag=None)) == {"Parrying Dagger": "★33+"}
+    flask = {"build": {}, "targets": [{"priority": 1, "bases": [{"base": "Giant Life Flask", "ilvl_min": 1, "mods": []}]}]}
+    assert _star(flask) == {"Giant Life Flask": "★"}
+
+
+def test_star_uses_the_latest_stage_and_the_weaker_hand():
+    worse = dict(PHYS, current=55.0)                                    # 副手 T7:高一档 T6 只要物品等级 16
+    g = _gear()
+    g["targets"] += [{"slot": "Weapon 1", "priority": 4, "tag": "破甲", "bases": [{"base": "Parrying Dagger", "ilvl_min": 16, "mods": [worse]}]},
+                     {"slot": "Weapon 1", "priority": 2, "tag": "旧", "bases": [{"base": "Parrying Dagger", "ilvl_min": 8, "mods": [PHYS]}]}]
+    assert _star(g) == {"Parrying Dagger": "★破甲16+"}
+
+
+def test_one_base_gets_one_row_with_star_first():
+    rows = [{"metadata_path": "", "english_name": "Parrying Dagger", "price": "白82+13C", "price_div": "0.4", "volume": 19},
+            {"metadata_path": "", "english_name": "Parrying Dagger", "price": "物傷≈24E", "price_div": "0.12", "volume": 9},
             {"metadata_path": "Metadata/X", "price": "170E", "price_div": "1", "volume": 9}]
-    latest = {"targets": [{"bases": [{"base": "Rusted Cuirass"}, {"base": "Gold Ring"}]}]}
-    out = star_gear_rows(rows, latest)
-    by = {r.get("english_name") or r["metadata_path"]: r["price"] for r in out}
-    assert by == {"Rusted Cuirass": "★3E", "Gold Ring": "★", "Metadata/X": "170E"}
-    assert star_gear_rows(rows, None) == rows
+    assert _star(_gear(), rows) == {"Parrying Dagger": "★破甲33+|白82+13C|物傷≈24E", "Metadata/X": "170E"}
+    from poe2radar.labels import star_gear_rows
+    assert star_gear_rows(rows[2:], None) == rows[2:]
 
 
 def test_fmt_price_uses_chaos_when_rate_known():

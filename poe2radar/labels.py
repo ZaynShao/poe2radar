@@ -17,8 +17,8 @@ from pathlib import Path
 from typing import Dict, List, Optional
 
 from poe2radar.anchor import CH, DIV, EX, _recent_cx, anchor_for, div_ex_vwap, ex_chaos_vwap
-from poe2radar.appraise import snapshot_fresh, tier_index
 from poe2radar.cxarchive import slug
+from poe2radar.stars import star_bases
 from poe2radar.units import _trunc, fmt_value, unit_values
 
 
@@ -117,37 +117,14 @@ def combo_label_rows(templates_latest: Dict, div_ex: float, unit_div: Optional[D
     return rows
 
 
-def _match_level(base: Dict) -> int:
-    """这个底子要出得了“身上那件现在的词缀档位”,物品等级至少多少:
-    每条核心词缀取身上那一档的物品等级要求,身上没有这条的取门槛要求的,几条里取最高。"""
-    lvl = base.get("ilvl_min") or 0
-    for m in base.get("mods") or []:
-        tiers = m.get("tiers") or []
-        k = tier_index(tiers, m.get("current"))
-        if k is not None:
-            lvl = max(lvl, tiers[k]["level"])
-    return lvl
-
-
 def star_gear_rows(rows: List[Dict], latest: Optional[Dict], now=None) -> List[Dict]:
     """装备门槛的目标底子:名字后面写“★<选它的原因>物等<N>+”,同一个底子的其他后缀(白板价、词缀组合)接在后面,用 | 隔开。
-    N = 出得了身上那件现在的词缀档位所需的物品等级(用户 12-16:要和身上比,不是和门槛表比)。
-    角色快照不够新就比不了,这时一个 ★ 都不写,不退回去用门槛表的数。
-    N 不高于这个底子的最低掉落等级时不写数字(每一件都够)。
-    同一个底子出现在几个换装点时取最后一个换装点;主副手都要它时取容易够上的那只手。
+    标哪些、N 是多少见 stars.star_bases(和过滤器“我的装备”的颜色同一套判断):N = 出得了身上那件现在的词缀档位
+    所需的物品等级;角色快照不够新就一个 ★ 都不写。N 不高于这个底子的最低掉落等级时不写数字(每一件都够)。
     后缀里不带空格:PC 端靠这个认出已经写过的名字(pc/update_price_labels.ps1)。"""
-    if not latest or not snapshot_fresh(latest, now):
+    picked = star_bases(latest, now)
+    if not picked:
         return _merge_same_base(rows)
-    picked: Dict[str, Dict] = {}
-    for t in latest.get("targets") or []:
-        for b in t.get("bases") or []:
-            lvl = _match_level(b)
-            cur = picked.get(b["base"])
-            pr = t.get("priority", 99)
-            if cur is None or pr > cur["priority"]:
-                picked[b["base"]] = {"priority": pr, "lvl": lvl, "tag": t.get("tag"), "drop": b.get("drop_level") or 1}
-            elif pr == cur["priority"]:
-                cur["lvl"], cur["tag"] = min(cur["lvl"], lvl), cur["tag"] or t.get("tag")
     out, parts = [], {}
     for r in rows:
         if r.get("english_name") in picked:

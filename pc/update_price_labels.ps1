@@ -1,7 +1,9 @@
 ﻿<#
 poe2radar 名字标价补丁(PC 端)。说明见 pc\README.md。
 流程:游戏没开才继续 → git pull 本仓库 → 取最新 names.csv → 从游戏提取当前名字表
-      → 用 weixiao030/poe2_price 的脚本按 metadata_path 加价(先去掉旧价)→ 写回游戏。
+      → 用 weixiao030/poe2_price 的脚本按 metadata_path 加价 → 写回游戏。
+每次都从“官方原表”重新加价,不在已加过价签的表上叠加:上游只认得并去掉“3E/<1E”这类价格,
+不认得 ★,在旧表上重写会变成“★ ★”(2026-12-16 实测)。官方原表存在 pc\work\official-table.*。
 支持两种安装:Steam 版(Bundles2\_.index.bin)和官方独立客户端(Content.ggpk),自动识别。
 -DryRun:只生成补丁包和报告,不写游戏。
 -Prices <csv>:用指定价格清单代替仓库里最新的 names.csv(测试用,不写 reports/pc/latest.md、不提交)。
@@ -11,11 +13,14 @@ param([switch]$DryRun, [string]$Prices)
 $ErrorActionPreference = 'Stop'
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 . (Join-Path $here 'config.ps1')
-$logDir = Join-Path $here 'logs'; New-Item -ItemType Directory -Force $logDir | Out-Null
-$stamp = Get-Date -Format 'yyyyMMdd-HHmm'
-Start-Transcript -Path (Join-Path $logDir "labels-$stamp.log") | Out-Null
-$status = '失败'; $detail = ''
 $work = Join-Path $here 'work'; New-Item -ItemType Directory -Force $work | Out-Null
+# 防重入:登录任务、退出游戏触发、手动运行可能撞在一起,它们共用 pc\work 和 Content.ggpk
+try { $lock = [System.IO.File]::Open((Join-Path $work 'update.lock'), 'OpenOrCreate', 'ReadWrite', 'None') }
+catch { Write-Host '跳过:已有一个价签更新在运行'; exit 2 }
+$logDir = Join-Path $here 'logs'; New-Item -ItemType Directory -Force $logDir | Out-Null
+$stamp = Get-Date -Format 'yyyyMMdd-HHmmss'
+Start-Transcript -Path (Join-Path $logDir "labels-$stamp.log") | Out-Null
+$status = '失败'; $detail = ''; $unchanged = $false
 $rep = Join-Path $work 'report.json'
 Remove-Item -LiteralPath $rep -Force -ErrorAction SilentlyContinue   # 不让上一次的报告混进本次状态
 
@@ -62,6 +67,21 @@ function New-SingleEntryZip([string]$Source, [string]$EntryPath, [string]$ZipPat
             $zipArchive, $Source, $EntryPath, [System.IO.Compression.CompressionLevel]::Optimal) | Out-Null
     }
     finally { $zipArchive.Dispose() }
+}
+
+function Get-Sha256([string]$Path) { (Get-FileHash -Algorithm SHA256 -LiteralPath $Path).Hash.ToLower() }
+
+# 补丁包里那份名字表的 sha256(包里只有一个文件)
+function Get-ZipTableSha256([string]$ZipPath) {
+    Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem
+    $z = [System.IO.Compression.ZipFile]::OpenRead($ZipPath)
+    try {
+        $files = @($z.Entries | Where-Object { $_.Name })
+        if ($files.Count -ne 1) { throw "补丁包里应只有 1 个文件,实际 $($files.Count) 个" }
+        $s = $files[0].Open(); $h = [System.Security.Cryptography.SHA256]::Create()
+        try { -join ($h.ComputeHash($s) | ForEach-Object { $_.ToString('x2') }) } finally { $s.Dispose(); $h.Dispose() }
+    }
+    finally { $z.Dispose() }
 }
 
 try {
@@ -111,16 +131,43 @@ try {
     }
 
     if (-not (Export-GameFile $gamePath $dat)) { throw "提取名字表失败(退出码 $LASTEXITCODE),核对语言目录 $Language" }
+    # 找官方原表:游戏里这份是我们写进去的(sha 有记录)→ 用当时存下的原表;否则它就是(更新后的)官方原表
+    $officialDat = Join-Path $work 'official-table.datc64'; $officialState = Join-Path $work 'official-table.json'
+    $datSha = Get-Sha256 $dat; $source = $dat; $appliedShas = @(); $known = $null
+    if ((Test-Path -LiteralPath $officialDat) -and (Test-Path -LiteralPath $officialState)) {
+        try { $known = Get-Content -LiteralPath $officialState -Raw -Encoding UTF8 | ConvertFrom-Json } catch {}
+    }
+    if ($known -and $known.game_path -eq $gamePath -and @($known.applied_sha256) -contains $datSha -and
+        (Get-Sha256 $officialDat) -eq $known.official_sha256) {
+        $source = $officialDat; $appliedShas = @($known.applied_sha256)
+        Write-Host '游戏里是本脚本写过的名字表,改从保存的官方原表重新加价'
+    }
+    else {
+        # 没有记录却带着 ★ = 记录丢了(如删过 pc\work)。上游去不掉 ★,硬写会叠加,也不能把它当原表存
+        $curCsv = Join-Path $work 'names_current.csv'
+        & $Python @PythonArgs $py export --source $dat --output $curCsv | Out-Host
+        if ($LASTEXITCODE) { throw "导出当前名字表失败(退出码 $LASTEXITCODE)" }
+        $starred = @(Import-Csv -LiteralPath $curCsv -Encoding UTF8 | Where-Object { $_.name -match '\s★\S*$' }).Count
+        if ($starred) { throw "游戏名字表里已有 $starred 个带 ★ 的名字,但本机没有对应的官方原表记录,不写:请在启动器里检查/修复游戏文件后重跑" }
+        Write-Host '游戏里是官方名字表(首次写入,或游戏更新过)'
+    }
     # 白装底子行只有英文名:提取英文名字表并导出,用 merge_labels.py 换成 metadata_path
     if (-not (Export-GameFile $EnglishGamePath $enDat)) { throw "提取英文名字表失败(退出码 $LASTEXITCODE),核对 config.ps1 的 EnglishGamePath" }
     & $Python @PythonArgs $py export --source $enDat --output $enCsv
     if ($LASTEXITCODE) { throw "导出英文名字表失败(退出码 $LASTEXITCODE)" }
     & $Python @PythonArgs (Join-Path $here 'merge_labels.py') $csv.FullName $enCsv $merged
     if ($LASTEXITCODE) { throw "合成价格表失败(退出码 $LASTEXITCODE)" }
-    & $Python @PythonArgs $py build --source $dat --prices $merged --output-zip $zip --game-path $gamePath `
+    & $Python @PythonArgs $py build --source $source --prices $merged --output-zip $zip --game-path $gamePath `
         --separator $Separator --keep-existing-price --report $rep
     if ($LASTEXITCODE) { throw "生成补丁包失败(退出码 $LASTEXITCODE),见上方输出" }
     if ($DryRun) { $status = '演练'; $detail = "补丁包 $zip 已生成,未写入游戏;安装类型 $mode;价格清单 $($csv.FullName)"; return }
+
+    $newSha = Get-ZipTableSha256 $zip
+    if ($newSha -eq $datSha) { $unchanged = $true; $status = '完成'; $detail = '游戏里的价签已是最新,不用重写'; return }
+    # 写之前就记下原表和将要写入的 sha:中途断掉也能认出来(没写成的 sha 留在记录里无害)
+    if ($source -eq $dat) { Copy-Item -LiteralPath $dat -Destination $officialDat -Force }
+    @{ game_path = $gamePath; official_sha256 = (Get-Sha256 $officialDat); applied_sha256 = @(@($appliedShas) + $newSha | Select-Object -Unique -Last 50)
+       time = (Get-Date -Format 'yyyy-MM-ddTHH:mm:ssK') } | ConvertTo-Json | Set-Content -LiteralPath $officialState -Encoding UTF8
 
     if ($mode -eq 'GGPK') {
         # 写前再确认:游戏没开,且 Content.ggpk 没被任何程序(游戏、启动器、更新)占用
@@ -179,7 +226,7 @@ finally {
                  prices = $(if ($Prices) { "$Prices" } else { if ($csv) { "$($csv.FullName)" } else { '' } })
                  patched_names = $patched; time = (Get-Date -Format 'yyyy-MM-ddTHH:mm:ssK') }
     try { $lastRun | ConvertTo-Json | Set-Content -Path (Join-Path $work 'last-run.json') -Encoding UTF8 } catch {}
-    if (-not $Prices) {   # 测试用价格清单:不写状态、不提交
+    if (-not $Prices -and -not $unchanged) {   # 测试用价格清单、或价签没变化:不写状态、不提交
         $rp = Join-Path $RepoDir 'reports\pc'; New-Item -ItemType Directory -Force $rp | Out-Null
         $md = "# PC 端名字标价补丁状态`n`n- 时间:$(Get-Date -Format 'yyyy-MM-dd HH:mm') (本机)`n- 结果:$status`n- 说明:$detail`n"
         if (Test-Path $rep) {
@@ -192,6 +239,7 @@ finally {
         Invoke-GitPush   # 推不上去(没权限/没网)就留在本地,下次运行再推
     }
     Stop-Transcript | Out-Null
+    $lock.Close()
     # 退出码:完成/演练=0,失败=1,跳过=2(调用方主要看 last-run.json 的 status,退出码作兜底)
     switch ($status) { '完成' { $code = 0 } '演练' { $code = 0 } '跳过' { $code = 2 } default { $code = 1 } }
     exit $code

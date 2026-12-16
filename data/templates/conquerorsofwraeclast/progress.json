@@ -7,6 +7,10 @@
   "done": "base",
   "fp": "e043a45c44a82970b898d338176e910404fbed2803c3af677d5ba6c9ef252ba2"
  },
+ "dagger-charged-dirk-phys": {
+  "done": "base",
+  "fp": "5c25ed1c5bb75f475a62fd469a118caf37f122731121bcfb3171286e4e452f6c"
+ },
  "dagger-engraved-knife-phys": {
   "done": "base",
   "fp": "ec0ef7ff959caa23025374fdcd8b0382c77b2483523976c86339d326c25bef05"
@@ -23,8 +27,24 @@
   "done": "explicit.stat_1509134228>=75",
   "fp": "6ebf30d4d0b21819730546e330366eb2310550c955653b1acde547908bccd7d8"
  },
+ "dagger-shade-limit-phys": {
+  "done": "explicit.stat_1509134228>=75",
+  "fp": "5b7fac14367eab918d545d550b941b36ee97ace78664321119396617191f62ae"
+ },
  "dagger-skinning-knife-flat-phys": {
   "done": "base",
   "fp": "ee872e7157a24fdb57be788fdfe251d1f88ea97767ced8d66db51a1fc87c66db"
+ },
+ "gloves-campaign-attack-phys-speed": {
+  "done": "base",
+  "fp": "0a45fd590df0eef7bf2107061b9a4e2e7d30143ba739855ad387c38ecbef04ff"
+ },
+ "ring-ele-res": {
+  "done": "pseudo.pseudo_total_elemental_resistance>=100",
+  "fp": "680fed75d036796a298d390b8e7062e688a4f6df18aff92ffaebc144779ad37c"
+ },
+ "trap-campaign-phys-trap-level": {
+  "done": "base",
+  "fp": "83c25125762600a7a4afde57e24aa72d9071b284483d75db6e6007d382bc6e72"
  }
 }

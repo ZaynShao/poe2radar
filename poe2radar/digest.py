@@ -51,6 +51,9 @@ def last_round_section(lr: Optional[Dict]) -> List[str]:
     if lr.get("stopped"):
         out.append(f"⚠️ 最近一轮({lr.get('ts')} UTC)抽样失败或中途停止,完成 {lr.get('results', 0)} 步。"
                    f"原因:{lr['stopped']}。下面的价格沿用此前成功的抽样。")
+    elif lr.get("capped"):
+        out.append(f"最近一轮({lr.get('ts')} UTC)按请求上限主动停:发了 {lr.get('requests', 0)} 次请求,"
+                   f"完成 {lr.get('results', 0)} 步;没抽到的模板下一轮接着抽。")
     else:
         out.append(f"最近一轮({lr.get('ts')} UTC)完成 {lr.get('results', 0)} 步,无中断。")
     errs = lr.get("errors") or []
@@ -242,7 +245,8 @@ def main(argv=None) -> int:
             if hist:
                 r = hist[-1]
                 md += "\n" + "\n".join(last_round_section({"ts": r["ts"], "results": len(r.get("results") or []),
-                                                             "stopped": r.get("stopped"), "errors": r.get("errors")}))
+                                                             "stopped": r.get("stopped"), "errors": r.get("errors"),
+                                                             "capped": r.get("capped"), "requests": r.get("requests")}))
         md += upstream_sections() + kb_section(Path("docs/kb"))
         out = Path(a.out) / f"{a.date}.md"
         out.parent.mkdir(parents=True, exist_ok=True)

@@ -218,3 +218,18 @@ def test_placeholder_shows_failed_round_for_new_league(tmp_path, monkeypatch):
     assert main(["--date", "2026-12-11"]) == 0
     md = (tmp_path / "reports" / "digest" / "2026-12-11.md").read_text()
     assert "还没有抽样数据" in md and "⚠️" in md and "没有 Div:Ex" in md
+
+
+def test_last_round_section_says_capped_round_stopped_on_purpose():
+    from poe2radar.digest import last_round_section
+    text = "\n".join(last_round_section({"ts": "2026-12-15T02:05:00Z", "results": 8, "stopped": None, "errors": [],
+                                         "capped": True, "requests": 24}))
+    assert "主动停" in text and "24 次请求" in text and "8 步" in text
+    assert "⚠️" not in text and "无中断" not in text
+
+
+def test_last_round_section_keeps_warning_for_rate_limited_round():
+    from poe2radar.digest import last_round_section
+    text = "\n".join(last_round_section({"ts": "2026-12-14T14:05:56Z", "results": 13, "errors": [], "capped": False,
+                                         "stopped": "RateLimitHit: HTTP 429,Retry-After=600"}))
+    assert "⚠️" in text and "RateLimitHit" in text and "主动停" not in text

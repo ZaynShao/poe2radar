@@ -40,7 +40,7 @@ CATEGORIES = {
     "rare":       {"rgb": (240, 228, 110), "fx": "White",  "shape": "Diamond",  "label": "稀有装/底子"},
     "gem":        {"rgb": (96, 206, 190),  "fx": "Cyan",   "shape": "Triangle", "label": "宝石"},
     "map":        {"rgb": (236, 140, 186), "fx": "Pink",   "shape": "Square",   "label": "地图/石板"},
-    "gear":       {"rgb": (94, 240, 138),  "fx": "Green",  "shape": "Cross",    "label": "我的装备(下一步要换的底子)"},
+    "gear":       {"rgb": (94, 240, 138),  "fx": "Green",  "shape": "Cross",    "label": "我的装备(名字带 ★,物品等级够得上身上的档位)"},
 }
 DARK_BG = (24, 20, 17)
 
@@ -174,15 +174,21 @@ def render_rule(r: Dict) -> str:
     return "\n".join(lines) + "\n"
 
 
-def gear_rules(latest: Dict) -> List[Dict]:
-    """装备门槛(data/gear/latest.json 的 filter 段)→ 规则:目标底子且物品等级 ≥ 门槛,只高亮(G4)。"""
+def gear_rules(latest: Dict, now=None) -> List[Dict]:
+    """“我的装备”的专用颜色:和名字上的 ★ 同一套判断(stars.star_bases)——目标底子,且这一件的物品等级
+    出得了身上那件现在的词缀档位;角色快照不够新就不加。只高亮(G4)。
+    门槛表里写了 in_filter: false 的底子(药剂)不进过滤器,latest 的 filter 段是允许进的名单。"""
+    from poe2radar.stars import star_bases
+    allowed = {f["base"] for f in (latest or {}).get("filter") or []}
     out = []
-    for f in sorted((latest or {}).get("filter") or [], key=lambda x: x["base"]):
-        rid = "gear-" + re.sub(r"[^a-z0-9]+", "-", f["base"].lower()).strip("-")
+    for base, p in sorted(star_bases(latest, now).items()):
+        if base not in allowed:
+            continue
+        lvl = max(int(p["lvl"]), 1)
+        rid = "gear-" + re.sub(r"[^a-z0-9]+", "-", base.lower()).strip("-")
         out.append({"id": rid[:64], "tier": "S", "category": "gear", "confidence": "high", "action": "highlight",
-                    "match": {"base_type": [f["base"]], "item_level_min": int(f["ilvl_min"]),
-                              "rarity": ["Normal", "Magic", "Rare"]},
-                    "note": f"我的装备:{f['base']} 物品等级 ≥ {f['ilvl_min']}(strategy/gear_targets.yaml)"})
+                    "match": {"base_type": [base], "item_level_min": lvl, "rarity": ["Normal", "Magic", "Rare"]},
+                    "note": f"我的装备(名字带 ★):{base} 物品等级 ≥ {lvl},出得了身上现在的词缀档位"})
     return out
 
 

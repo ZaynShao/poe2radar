@@ -117,23 +117,57 @@ def test_unknown_category_rejected():
     assert any("category" in e for e in validate([rule(category="weapon")], KNOWN))
 
 
+# 生命:T1 200–214(物品等级 80)、T2 190–199(75)、T3 150–189(60)
+_LIFE = {"stat": "explicit.stat_3299347043", "need": "T3", "need_level": 60, "current": 195.0,
+         "tiers": [{"tier": 1, "level": 80, "min": 200, "max": 214}, {"tier": 2, "level": 75, "min": 190, "max": 199},
+                   {"tier": 3, "level": 60, "min": 150, "max": 189}]}
+
+
+def _gear_latest(fetched_at="2026-12-16T00:00:00Z"):
+    b = lambda name, mods: {"base": name, "ilvl_min": 60, "drop_level": 1, "mods": mods}
+    return {"build": {"fetched_at": fetched_at},
+            "targets": [{"slot": "Body Armour", "priority": 1, "bases": [b("Rusted Cuirass", [_LIFE])]},
+                        {"slot": "Ring 1", "priority": 1, "bases": [b("Gold Ring", [dict(_LIFE, current=None)])]},
+                        {"slot": "Flask 1", "priority": 1, "bases": [b("Giant Life Flask", [])]}],
+            "filter": [{"base": "Rusted Cuirass", "ilvl_min": 60}, {"base": "Gold Ring", "ilvl_min": 60}]}   # 药剂 in_filter: false
+
+
+def _now(s="2026-12-16T02:00:00Z"):
+    from datetime import datetime, timezone
+    return datetime.strptime(s, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+
+
 def test_gear_rules_and_order():
     from poe2radar.filtergen import CATEGORIES, build_filter, gear_rules, render_rule
-    latest = {"filter": [{"base": "Rusted Cuirass", "ilvl_min": 80}, {"base": "Gold Ring", "ilvl_min": 75}]}
-    rules = gear_rules(latest)
-    assert [r["id"] for r in rules] == ["gear-gold-ring", "gear-rusted-cuirass"]
+    rules = gear_rules(_gear_latest(), now=_now())
+    assert [r["id"] for r in rules] == ["gear-gold-ring", "gear-rusted-cuirass"]      # 药剂不进过滤器
     r = next(x for x in rules if x["id"] == "gear-rusted-cuirass")
     assert r["category"] == "gear" and r["action"] == "highlight" and r["tier"] == "S"
-    assert r["match"] == {"base_type": ["Rusted Cuirass"], "item_level_min": 80, "rarity": ["Normal", "Magic", "Rare"]}
     assert "gear" in CATEGORIES and CATEGORIES["gear"]["rgb"] not in [c["rgb"] for k, c in CATEGORIES.items() if k != "gear"]
     text = render_rule(r)
     assert text.startswith("Show # poe2radar:gear-rusted-cuirass") and "Continue" not in text
-    assert "ItemLevel >= 80" in text
     other = {"id": "x", "tier": "T2", "confidence": "high", "action": "highlight", "match": {"base_type": ["Gemini Bow"]},
              "note": "n"}
     out = build_filter(rules + [other], "BASE\n", strategy_version="v")
     assert out.index("gear-rusted-cuirass") < out.index("poe2radar:x ") and out.endswith("BASE\n")
     assert gear_rules({}) == [] and gear_rules({"filter": []}) == []
+
+
+def test_gear_highlight_needs_the_item_level_that_matches_what_is_worn():
+    """和名字上的 ★ 同一套判断:这一件的物品等级出不了身上现在的词缀档位,就不亮(用户 12-16)。"""
+    from poe2radar.filtergen import gear_rules, render_rule
+    by = {r["id"]: r for r in gear_rules(_gear_latest(), now=_now())}
+    # 身上生命是 T2(195),T2 要物品等级 75;门槛表只要 T3(60)
+    assert by["gear-rusted-cuirass"]["match"] == {"base_type": ["Rusted Cuirass"], "item_level_min": 75,
+                                                  "rarity": ["Normal", "Magic", "Rare"]}
+    assert "ItemLevel >= 75" in render_rule(by["gear-rusted-cuirass"])
+    assert by["gear-gold-ring"]["match"]["item_level_min"] == 60           # 身上没有这条:按门槛要求的
+
+
+def test_no_gear_highlight_without_a_fresh_character_snapshot():
+    from poe2radar.filtergen import gear_rules
+    assert gear_rules(_gear_latest(), now=_now("2026-12-18T02:00:00Z")) == []
+    assert gear_rules(_gear_latest(fetched_at=None), now=_now()) == []
 
 
 def test_gear_alert_sound_distinct():

@@ -782,6 +782,7 @@
    "bases": [
     {
      "base": "Ultimate Life Flask",
+     "drop_level": 60,
      "ilvl_min": 1,
      "mods": [
       {
@@ -895,6 +896,7 @@
    "bases": [
     {
      "base": "Ultimate Mana Flask",
+     "drop_level": 60,
      "ilvl_min": 1,
      "mods": [
       {
@@ -2199,6 +2201,7 @@
    "bases": [
     {
      "base": "Parrying Dagger",
+     "drop_level": 54,
      "ilvl_min": 33,
      "mods": [
       {
@@ -2331,6 +2334,7 @@
     },
     {
      "base": "Charged Dirk",
+     "drop_level": 58,
      "ilvl_min": 33,
      "mods": [
       {

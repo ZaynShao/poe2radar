@@ -17,8 +17,8 @@ from pathlib import Path
 from typing import Dict, List, Optional
 
 from poe2radar.anchor import CH, DIV, EX, _recent_cx, anchor_for, div_ex_vwap, ex_chaos_vwap
-from poe2radar.appraise import snapshot_fresh, tier_index
 from poe2radar.cxarchive import slug
+from poe2radar.stars import star_bases
 from poe2radar.units import _trunc, fmt_value, unit_values
 
 
@@ -117,32 +117,14 @@ def combo_label_rows(templates_latest: Dict, div_ex: float, unit_div: Optional[D
     return rows
 
 
-def _beat_level(base: Dict) -> int:
-    """核心词缀(第一条)要比身上那件高一档,物品等级至少多少;身上没有这条、或是“任一”条件时返回 0。"""
-    m = (base.get("mods") or [{}])[0]
-    tiers = m.get("tiers") or []
-    k = tier_index(tiers, m.get("current"))
-    return tiers[max(k - 1, 0)]["level"] if k is not None else 0
-
-
 def star_gear_rows(rows: List[Dict], latest: Optional[Dict], now=None) -> List[Dict]:
-    """装备门槛的目标底子:名字后面写“★<选它的原因><物品等级>+”,同一个底子的其他后缀(白板价、词缀组合)接在后面,用 | 隔开。
-    物品等级 = 达到门槛所需的;角色快照够新时,再抬到“核心词缀比身上高一档”所需的。
-    同一个底子出现在几个换装点时取最后一个换装点;主副手都要它时取容易超过的那只手。
+    """装备门槛的目标底子:名字后面写“★<选它的原因>物等<N>+”,同一个底子的其他后缀(白板价、词缀组合)接在后面,用 | 隔开。
+    标哪些、N 是多少见 stars.star_bases(和过滤器“我的装备”的颜色同一套判断):N = 出得了身上那件现在的词缀档位
+    所需的物品等级;角色快照不够新就一个 ★ 都不写。N 不高于这个底子的最低掉落等级时不写数字(每一件都够)。
     后缀里不带空格:PC 端靠这个认出已经写过的名字(pc/update_price_labels.ps1)。"""
-    if not latest:
+    picked = star_bases(latest, now)
+    if not picked:
         return _merge_same_base(rows)
-    fresh = snapshot_fresh(latest, now)
-    picked: Dict[str, Dict] = {}
-    for t in latest.get("targets") or []:
-        for b in t.get("bases") or []:
-            lvl = max(b.get("ilvl_min") or 0, _beat_level(b) if fresh else 0)
-            cur = picked.get(b["base"])
-            pr = t.get("priority", 99)
-            if cur is None or pr > cur["priority"]:
-                picked[b["base"]] = {"priority": pr, "lvl": lvl, "tag": t.get("tag")}
-            elif pr == cur["priority"]:
-                cur["lvl"], cur["tag"] = min(cur["lvl"], lvl), cur["tag"] or t.get("tag")
     out, parts = [], {}
     for r in rows:
         if r.get("english_name") in picked:
@@ -150,7 +132,7 @@ def star_gear_rows(rows: List[Dict], latest: Optional[Dict], now=None) -> List[D
         else:
             out.append(r)
     for base, p in sorted(picked.items()):
-        star = "★" + (p["tag"] or "") + (f"{p['lvl']}+" if p["lvl"] > 1 else "")
+        star = "★" + (p["tag"] or "") + (f"物等{p['lvl']}+" if p["lvl"] > p["drop"] else "")
         rest = parts.get(base) or []
         first = rest[0] if rest else {"metadata_path": "", "price_div": "", "volume": 0}
         out.append({**first, "english_name": base, "price": "|".join([star] + [r["price"] for r in rest])})

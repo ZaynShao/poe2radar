@@ -52,11 +52,12 @@ def item_values(hour_docs: List[Dict], div_ex: float, min_volume: int = 3,
     now = {EX: 1.0, DIV: div_ex, CH: ex_per_chaos}
     out = {}
     for item, cs in cells.items():
+        by_unit = {u: sum(n for cu, n, _, _ in cs if cu == u) for u in (DIV, EX, CH)}
+        main = max((DIV, EX, CH), key=lambda u: by_unit[u])
+        cs = [c for c in cs if main in c[3]]        # 那个小时折不成主货币的(没有 Chaos 汇率)不参与
         total = sum(n for _, n, _, _ in cs)
         if total < min_volume:
             continue
-        by_unit = {u: sum(n for cu, n, _, _ in cs if cu == u) for u in (DIV, EX, CH)}
-        main = max((DIV, EX, CH), key=lambda u: by_unit[u])
         prices = sorted((paid * rate[u] / rate[main] / n, n) for u, n, paid, rate in cs)
         acc = 0
         for price, n in prices:

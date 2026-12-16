@@ -93,6 +93,7 @@
 - 模板太宽(摘要里“地板价等于最小计价单位”)就收窄条件;连续多轮 C 或没人挂单就改成 retired,并在 note 里写理由。
 - 买装备避坑(用户 12-11):新模板默认写 `exclude_corrupted: true`(腐化装不能再改,常有人挂出来等接盘);不要用“总防御值”当条件(会被打孔/符文/品质撑高),用防御词缀或基础值,必要时在 note 里标“可能含品质/符文加成”。详见 docs/book/机制.md「买装备的坑」。
 - 阶梯一维:每次只抬一个维度;每个模板最多 3 个阶梯维度、展开后最多 6 步。
+- 可选 `tag`(2026-12-16):进游戏物品名和热键提示的短写法,1–6 个字,不带空格和 `|`,用游戏里的繁体写法(如 `物傷`、`物傷暴擊`)。指定了 `base_type`、过了市场闸的稀有装模板会在那个底子的名字后面写 `<tag>≈<价>`(≈ = 带这几条词缀时的理想价);热键的“接近组合”用它代替模板编号。没写 tag 的模板不进名字。
 
 ## 装备门槛(strategy/gear_targets.yaml,你维护)
 目标:分析用户接下来要用的装备应满足什么条件,程序据此算物品等级门槛,并体现在过滤器(“我的装备”绿色高亮)、名字补丁(★)、热键查价(“后续有用”)和装备页 `reports/gear/index.html`。
@@ -100,7 +101,7 @@
 - **决策前必查知识库**:动手前先 `python -m poe2radar.kb find --applies gear_targets`,每条目标的 evidence 写 KN 编号(见下方“知识库与模拟”)。
 - 怎么研究：按 RR1–RR4，在当前装备（`python -m poe2radar.gear` 解析至 `data/gear/latest.json`）上对照合规备选，用说明书（`python -m poe2radar.ask base_mods / tier / which_bases`）核可出性，再用明确技能的模拟核收益。攻略只能提假设，不把 poe.ninja 同类角色当门槛依据，不访问其受限页面或接口。
 - 怎么写:每个槽位写 `bases`(说明书里存在的英文底子名,进过滤器)或 `classes`(说明书的整个品类,如 Helmet、Ring,不挑底子、不进过滤器;两者只能写一个)、`mods`(交易网站编号 + `min_tier` 或 `min_value`;几条任一达标就行时写 `{any_of: [两条以上]}`;混合词缀暂不支持;第一条是核心词条,商店正则的全品类合并版只看它)、`acquire`(`buy`/`craft`/`drop` + note + evidence)、`note`、`evidence`。**不写价格**。
-- 字段规则:顶层 `updated`(日期)+ `slots` 列表;`slot` 必须是 PoB 英文槽位名,与 `data/gear/latest.json` 的 `current` 键一致,只能是 Weapon 1、Weapon 2、Weapon 1 Swap、Weapon 2 Swap、Helmet、Body Armour、Gloves、Boots、Amulet、Ring 1、Ring 2、Belt、Flask 1、Flask 2、Charm 1、Charm 2、Charm 3;`priority` 整数,1 = 最先换;`min_tier: 2` 表示“T2 或更好”(T1 最好);`min_value` 会换算成能 roll 出该值的最低档;`mods` 至少一条。可选:槽位的 `shop_base_alone: true`(只能配 bases,合并版里底子本身就亮,用于药剂)、`in_filter: false`(底子不进过滤器);顶层 `stages`(priority → 换装点名字,商店正则用作标题)、`notes`(知识库没依据、程序表达不了的部位,写进商店正则报告)。
+- 字段规则:顶层 `updated`(日期)+ `slots` 列表;`slot` 必须是 PoB 英文槽位名,与 `data/gear/latest.json` 的 `current` 键一致,只能是 Weapon 1、Weapon 2、Weapon 1 Swap、Weapon 2 Swap、Helmet、Body Armour、Gloves、Boots、Amulet、Ring 1、Ring 2、Belt、Flask 1、Flask 2、Charm 1、Charm 2、Charm 3;`priority` 整数,1 = 最先换;`min_tier: 2` 表示“T2 或更好”(T1 最好);`min_value` 会换算成能 roll 出该值的最低档;`mods` 至少一条。可选:槽位的 `tag`(选这个底子的原因,1–6 个字,不带空格和 `|`,繁体,如 `破甲`;名字补丁写成 `★<tag><物品等级>+`,只对 bases 有用)、`shop_base_alone: true`(只能配 bases,合并版里底子本身就亮,用于药剂)、`in_filter: false`(底子不进过滤器);顶层 `stages`(priority → 换装点名字,商店正则用作标题)、`notes`(知识库没依据、程序表达不了的部位,写进商店正则报告)。
 - 提交:`duet/gear-<日期>` 分支 + PR,描述写依据;CI(filter 工作流)会跑 `python -m poe2radar.gear` 校验,失败按报错修；通过后按项目合并规则处理。
 - 开荒商店正则跟着门槛表走:main 上 strategy/ 变更时 CI 跑 `python -m poe2radar.shopregex` 重新生成 `reports/shop-regex.md`,不用手改。每个换装点有一条全品类合并版(一段,任一部位核心词条或药剂底子命中就亮)和各部位严格版。用户问商店正则时给他报告里对应换装点那条;报告最后的“在游戏里核对”清单核完前,说明它未经游戏核对。
 - 每日简报恢复后可附装备页变化。用户要求看装备页时，可用 `bash mac/open_gear.sh` 打开本机生成页；用户授权的私有 NAS 指南由 Dot 在原位置更新并回读验证。游戏官网过滤器是独立的发布流程。

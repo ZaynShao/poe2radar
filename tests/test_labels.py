@@ -76,6 +76,15 @@ def test_price_is_the_volume_weighted_middle_not_the_mean():
     assert v[OMEN]["div"] == pytest.approx(1 / 200)
 
 
+def test_hour_without_a_chaos_rate_does_not_break_a_chaos_priced_item():
+    # 第 2 个小时没有 Exalted↔Chaos 的成交,也没有现成的 Chaos 锚:那一小时的成交没法折成 Chaos,不参与
+    hours = [{"markets": [market(EX, DIV, 2000, 10), market(EX, CHAOS, 650, 100), market(OMEN, CHAOS, 10, 40)]},
+             {"markets": [market(EX, DIV, 2000, 10), market(OMEN, DIV, 1, 1)]}]
+    v = item_values(hours, div_ex=200, min_volume=3)
+    assert v[OMEN]["div"] == pytest.approx(4 * 6.5 / 200)
+    assert v[OMEN]["volume"] == 10
+
+
 def test_rows_below_one_exalted_get_no_label():
     values = {OMEN: {"div": 0.004, "volume": 50}, GEM: {"div": 0.03, "volume": 50}, DIV: {"div": 1.0, "volume": 0}}
     by = {r["metadata_path"]: r["price"] for r in build_label_rows(values, div_ex=200)}

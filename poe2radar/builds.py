@@ -30,10 +30,29 @@ IGNORE_INV = {"MainInventory"}
 # item_text 能还原的词条类别;出现别的 *Mods 且非空,说明有还原不了的词条,这件就不静默塞半成品(失败闭合)。
 CONSUMED_MOD_KEYS = {"implicitMods", "explicitMods", "fracturedMods", "desecratedMods",
                      "craftedMods", "enchantMods", "runeMods"}
+# 刺客的普洛斯彼罗之币:官方数据里两枚共用 inventoryId "AssassinCoins",靠 (x, y) 区分(2026-12-17 真实响应:(0,0) 和 (1,0))。
+# 引擎(PoB2 0.26.0)ItemsTab.lua 的槽位是 Prospero's Coin 1 / 2;它自带的导入(ImportTab.lua slotMap)只认 AssassinCoin1 / 2,
+# 认不出这个共用编号,所以由这里按明确坐标补;坐标对不上就不补(失败闭合),不按数组顺序猜。
+COIN_INV, COIN_BASE = "AssassinCoins", "Prospero's Coin"
+COIN_SLOT = {(0, 0): "Prospero's Coin 1", (1, 0): "Prospero's Coin 2"}
 
 
 def _unknown_mod_keys(item: Dict) -> List[str]:
     return sorted(k for k, v in item.items() if k.endswith("Mods") and k not in CONSUMED_MOD_KEYS and v)
+
+
+def _coin_slot(item: Dict, positions: List[Tuple]) -> Tuple[Optional[str], str]:
+    """一枚硬币 →(槽位,"");定不了槽位时返回(None,原因)。positions 是这次响应里所有硬币的坐标,用来查重。"""
+    x, y = item.get("x"), item.get("y")
+    if item.get("baseType") != COIN_BASE:
+        return None, f"底子 {item.get('baseType')!r} 不是 {COIN_BASE},不猜槽位"
+    if type(x) is not int or type(y) is not int:
+        return None, f"硬币坐标缺失(x={x!r}, y={y!r}),不猜槽位"
+    if (x, y) not in COIN_SLOT:
+        return None, f"硬币坐标 ({x}, {y}) 越界,不猜槽位"
+    if positions.count((x, y)) > 1:
+        return None, f"硬币坐标 ({x}, {y}) 重复,不猜槽位"
+    return COIN_SLOT[(x, y)], ""
 
 
 def add_missing_equipment(xml: str, items: List[Dict]) -> Tuple[str, List[str], List[Dict]]:
@@ -43,6 +62,7 @@ def add_missing_equipment(xml: str, items: List[Dict]) -> Tuple[str, List[str], 
     filled = set(pobxml.slot_items(xml))             # build 里已占用的槽位(PoB 已导入的,保留不动)
     added: List[str] = []
     unfilled: List[Dict] = []
+    coin_pos = [(it.get("x"), it.get("y")) for it in items if isinstance(it, dict) and it.get("inventoryId") == COIN_INV]
     for it in items:
         if not isinstance(it, dict):
             continue
@@ -50,9 +70,12 @@ def add_missing_equipment(xml: str, items: List[Dict]) -> Tuple[str, List[str], 
         if inv in IGNORE_INV or inv.startswith("Flask") or "Jewel" in inv or "Charm" in inv:
             continue
         name = it.get("name") or it.get("typeLine") or it.get("baseType") or inv
-        slot = INV_SLOT.get(inv)
+        if inv == COIN_INV:
+            slot, why = _coin_slot(it, coin_pos)
+        else:
+            slot, why = INV_SLOT.get(inv), f"未知 inventoryId {inv!r},不猜槽位"
         if slot is None:
-            unfilled.append({"inventoryId": inv, "name": name, "reason": f"未知 inventoryId {inv!r},不猜槽位"})
+            unfilled.append({"inventoryId": inv, "name": name, "reason": why})
             continue
         if slot in filled or slot in added:
             continue

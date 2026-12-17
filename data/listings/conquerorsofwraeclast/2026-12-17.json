@@ -1,0 +1,653 @@
+{
+ "league": "Conquerors of Wraeclast",
+ "rounds": [
+  {
+   "gone_since_last": [
+    "17e606ed59f592c89799ca311d5a26945ccde01957e808107a22761dabe33b91",
+    "3b7343186f93d3985724b107cbf4b2002057498df0264fa179d0e9ba48134c0a",
+    "7a4d77a46c9752f759765d0d7a5e367453b726ade9fc903bd2706b61ae5f14eb",
+    "92d3e852498f93ccff4037a45a381b823c96c28fb306f2b230b7ccd2b6a910d2",
+    "9494aaf38a74683e0af4549cae45c1e96c5522d202349609e91775ac400ce8a1",
+    "b3262cdf48172e4c77e9dea0cd58d02fd4de6bc550975807ee136a39dbebdcbb"
+   ],
+   "items": [
+    {
+     "advice": {
+      "advice": "不在模板内",
+      "evidence_url": null,
+      "qf_div": null,
+      "qp_div": null,
+      "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
+      "step": null,
+      "target": null,
+      "target_div": null,
+      "template": null
+     },
+     "base_type": "Long Belt",
+     "corrupted": false,
+     "currency": "exalted",
+     "id": "5ddc3389ee0f42e2cf1ad4fae80a8ebb62b4e15dd821686a5035eca933cfac8a",
+     "ilvl": 28,
+     "indexed": "2026-12-16T20:42:35Z",
+     "mods": [],
+     "name": "Long Belt",
+     "price": "1 Exalted",
+     "price_div": 0.004426003146682376,
+     "price_type": "~b/o",
+     "rarity": "Normal",
+     "stats": [
+      [
+       "implicit.stat_1389754388",
+       16.0
+      ],
+      [
+       "implicit.stat_1416292992",
+       1.0
+      ]
+     ]
+    },
+    {
+     "advice": {
+      "advice": "不在模板内",
+      "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPwW7CQAxEf6XyGUUJZdvAL_TSe4WQm5jU0ia78jptEdp_rwNCSlS4eT3zxrNnSIo6JtidIUTlMMAOEjWj4KcnyCs4sleSi0FPkQ6z92xsUKkLclrk_BDGMBQtdh3JlCUorEuPrexMNrHn1DxKDyJjVGoX6BF9urAGT78w68e1pIk4tDArbwIbDfQbPTesxQQcKlduq-fNel2b9xv9SNOBni3dlRZ7H9puyvrFvbrqH1QXLud93q9uLd6_cNDQP70JJ8h_SAr_2m0BAAA",
+      "qf_div": null,
+      "qp_div": null,
+      "reason": "",
+      "step": null,
+      "target": null,
+      "target_div": null,
+      "template": null
+     },
+     "base_type": "Phantom Kris",
+     "corrupted": false,
+     "currency": "exalted",
+     "id": "1b3c1edf161c0c51d9950c8b0632d7f29ef9c498fcf88f6fb700cae0cf87619e",
+     "ilvl": 50,
+     "indexed": "2026-12-16T14:14:59Z",
+     "mods": [
+      "Adds 10 to 22 [Physical|Physical] Damage",
+      "Adds 19 to 28 [Cold|Cold] Damage",
+      "+20 to [Accuracy|Accuracy] Rating",
+      "+10% to [CriticalDamageBonus|Critical Damage Bonus]",
+      "20% reduced [Attributes|Attribute] Requirements",
+      "Gain 27 Life per enemy killed"
+     ],
+     "name": "Rune Scratch Phantom Kris",
+     "price": "1 Exalted",
+     "price_div": 0.004426003146682376,
+     "price_type": "~price",
+     "rarity": "Rare",
+     "stats": [
+      [
+       "implicit.stat_1953405407",
+       7.0
+      ],
+      [
+       "explicit.stat_1940865751",
+       16.0
+      ],
+      [
+       "explicit.stat_1037193709",
+       23.5
+      ],
+      [
+       "explicit.stat_691932474",
+       20.0
+      ],
+      [
+       "explicit.stat_2694482655",
+       10.0
+      ],
+      [
+       "explicit.stat_3639275092",
+       -20.0
+      ],
+      [
+       "explicit.stat_3695891184",
+       27.0
+      ],
+      [
+       "rune.stat_1037193709",
+       8.0
+      ],
+      [
+       "rune.stat_1817052494",
+       30.0
+      ]
+     ]
+    },
+    {
+     "advice": {
+      "advice": "需人工",
+      "evidence_url": null,
+      "qf_div": null,
+      "qp_div": null,
+      "reason": "通货看名字后的价签;传奇和宝石暂不估价",
+      "step": null,
+      "target": null,
+      "target_div": null,
+      "template": null
+     },
+     "base_type": "Wayfarer Jacket",
+     "corrupted": false,
+     "currency": "exalted",
+     "id": "b5f41ece51ee8be71697ecfaeee41e3d8132961709473e9a59ec9e176753d41a",
+     "ilvl": 42,
+     "indexed": "2026-12-16T13:45:22Z",
+     "mods": [
+      "170% increased [Evasion] and [EnergyShield|Energy Shield]",
+      "+23% to [Resistances|Lightning Resistance]",
+      "20% less Damage taken if you have not been [Hit] [Recently|Recently]",
+      "100% increased [Evasion|Evasion Rating] if you have been [Hit] [Recently|Recently]"
+     ],
+     "name": "Vow of Naoma Wayfarer Jacket",
+     "price": "1 Exalted",
+     "price_div": 0.004426003146682376,
+     "price_type": "~price",
+     "rarity": "Unique",
+     "stats": [
+      [
+       "explicit.stat_1999113824",
+       170.0
+      ],
+      [
+       "explicit.stat_1671376347",
+       23.0
+      ],
+      [
+       "explicit.stat_67637087",
+       -20.0
+      ],
+      [
+       "explicit.stat_1073310669",
+       100.0
+      ]
+     ]
+    },
+    {
+     "advice": {
+      "advice": "不在模板内",
+      "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPQYrDMAxF76J1CUO761XKYBRHHQy2ZSS5UEruPnK6SegMXliy9P7_foEaWle4voCbJa5wBaXYBedMsJ7gnrKRbAv2bBR2_a6MaPTD8jzooBTuMs3MpkNKUJIdV_zJXVYflqTxP3EW6c1oOaB3zLqxDo9P-OrtnXFY1wV22X2QnIam1Bee3ldINQqh0hIKP6hQtaCNaJAPzJ2GXUnudf5ykz8ljA1zoLzRXglp8jA10ofI5byu335-AUYLVEtzAQAA",
+      "qf_div": null,
+      "qp_div": null,
+      "reason": "",
+      "step": null,
+      "target": null,
+      "target_div": null,
+      "template": null
+     },
+     "base_type": "Bold Sabatons",
+     "corrupted": false,
+     "currency": "exalted",
+     "id": "15d8c0cdbefad6a3e2c7c7b658c3ac3a978bd5c94a7b32a499dcdac1e7dbcccf",
+     "ilvl": 65,
+     "indexed": "2026-12-16T20:41:07Z",
+     "mods": [
+      "20% increased Movement Speed",
+      "+104 to maximum Life",
+      "+14 to maximum Mana",
+      "10% increased [ItemRarity|Rarity of Items] found"
+     ],
+     "name": "Dragon Urge Bold Sabatons",
+     "price": "1 Exalted",
+     "price_div": 0.004426003146682376,
+     "price_type": "~b/o",
+     "rarity": "Rare",
+     "stats": [
+      [
+       "explicit.stat_2250533757",
+       20.0
+      ],
+      [
+       "explicit.stat_3299347043",
+       104.0
+      ],
+      [
+       "explicit.stat_1050105434",
+       14.0
+      ],
+      [
+       "explicit.stat_3917489142",
+       10.0
+      ]
+     ]
+    },
+    {
+     "advice": {
+      "advice": "不在模板内",
+      "evidence_url": null,
+      "qf_div": null,
+      "qp_div": null,
+      "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
+      "step": null,
+      "target": null,
+      "target_div": null,
+      "template": null
+     },
+     "base_type": "Crimson Amulet",
+     "corrupted": false,
+     "currency": "exalted",
+     "id": "1faa9fcf406ae3dfba2fa2e2c8a9a1d111c9c075a2cda460be1d046a8182cab9",
+     "ilvl": 56,
+     "indexed": "2026-12-16T15:33:09Z",
+     "mods": [
+      "16% increased [Evasion|Evasion Rating]",
+      "+55 to maximum Mana",
+      "+44 to [Spirit|Spirit]",
+      "18% increased Cast Speed",
+      "+26 to [Dexterity|Dexterity]",
+      "14% increased Mana Regeneration Rate"
+     ],
+     "name": "Corruption Charm Crimson Amulet",
+     "price": "1 Exalted",
+     "price_div": 0.004426003146682376,
+     "price_type": "~b/o",
+     "rarity": "Rare",
+     "stats": [
+      [
+       "implicit.stat_3325883026",
+       3.3
+      ],
+      [
+       "explicit.stat_2106365538",
+       16.0
+      ],
+      [
+       "explicit.stat_1050105434",
+       55.0
+      ],
+      [
+       "explicit.stat_3981240776",
+       44.0
+      ],
+      [
+       "explicit.stat_2891184298",
+       18.0
+      ],
+      [
+       "explicit.stat_3261801346",
+       26.0
+      ],
+      [
+       "explicit.stat_789117908",
+       14.0
+      ]
+     ]
+    },
+    {
+     "advice": {
+      "advice": "不在模板内",
+      "evidence_url": null,
+      "qf_div": null,
+      "qp_div": null,
+      "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
+      "step": null,
+      "target": null,
+      "target_div": null,
+      "template": null
+     },
+     "base_type": "Sentinel Greathelm",
+     "corrupted": false,
+     "currency": "exalted",
+     "id": "43d2245ac1e01435c6ec02e43b30ab9a8bf0ee47a440788955f2992565b8fccc",
+     "ilvl": 59,
+     "indexed": "2026-12-16T17:37:37Z",
+     "mods": [
+      "+78 to maximum Mana",
+      "+22 to [Intelligence|Intelligence]",
+      "+21% to [Resistances|Cold Resistance]",
+      "+9% to [Resistances|Lightning Resistance]"
+     ],
+     "name": "Foe Ward Sentinel Greathelm",
+     "price": "1 Exalted",
+     "price_div": 0.004426003146682376,
+     "price_type": "~b/o",
+     "rarity": "Rare",
+     "stats": [
+      [
+       "explicit.stat_1050105434",
+       78.0
+      ],
+      [
+       "explicit.stat_328541901",
+       22.0
+      ],
+      [
+       "explicit.stat_4220027924",
+       21.0
+      ],
+      [
+       "explicit.stat_1671376347",
+       9.0
+      ]
+     ]
+    },
+    {
+     "advice": {
+      "advice": "不在模板内",
+      "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP2YrDMAxF_8XPQ-g6XX6lFONx1Fbg2EaSy4SSfx-57UNCpvjBi3TPkR-GxUlhc3yYlAVTNEfD4Au5nwBm-DIXDAL0bJA-gx3dR0fvBK6J-gnHUZcKNf4GLBVFjlCmLfqklkGLHbL_BE9EJQu0k-jFBX5mNVw_oa2n14xVHVszml0LqGmTGUqbmtdmJYkLFiLQtbd8Qwg1dHehQDV1qJrlfqGCdxx-c0CP0lSfXR_2y9Vmsdt9z1LrUWjq9KlEsRCgg1jtBIxKix54Rll9grwH_wcyY2y3w3DW9Qdiaj-M6QEAAA",
+      "qf_div": null,
+      "qp_div": null,
+      "reason": "",
+      "step": null,
+      "target": null,
+      "target_div": null,
+      "template": null
+     },
+     "base_type": "Mystic Raiment",
+     "corrupted": false,
+     "currency": "exalted",
+     "id": "951dc4f86ac1e16d8cb835594a0c331a1e92c905499fcc7b11f45eb16c1385d9",
+     "ilvl": 59,
+     "indexed": "2026-12-16T17:49:59Z",
+     "mods": [
+      "+131 to maximum Life",
+      "25% reduced [Attributes|Attribute] Requirements",
+      "+6% to [Resistances|Fire Resistance]",
+      "+19% to [Resistances|Lightning Resistance]"
+     ],
+     "name": "Empyrean Pelt Mystic Raiment",
+     "price": "1 Exalted",
+     "price_div": 0.004426003146682376,
+     "price_type": "~price",
+     "rarity": "Rare",
+     "stats": [
+      [
+       "explicit.stat_3299347043",
+       131.0
+      ],
+      [
+       "explicit.stat_3639275092",
+       -25.0
+      ],
+      [
+       "explicit.stat_3372524247",
+       6.0
+      ],
+      [
+       "explicit.stat_1671376347",
+       19.0
+      ]
+     ]
+    },
+    {
+     "advice": {
+      "advice": "不在模板内",
+      "evidence_url": null,
+      "qf_div": null,
+      "qp_div": null,
+      "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
+      "step": null,
+      "target": null,
+      "target_div": null,
+      "template": null
+     },
+     "base_type": "Kalguuran Cuffs",
+     "corrupted": false,
+     "currency": "exalted",
+     "id": "457518c04b8c65b4d72558b2f3abe15830ddea48d954fd72fbc1e7b47fdd9e0f",
+     "ilvl": 49,
+     "indexed": "2026-12-16T16:59:42Z",
+     "mods": [
+      "Adds 13 to 19 [Fire] damage to [Attack|Attacks]",
+      "Adds 9 to 16 [Cold] damage to [Attack|Attacks]",
+      "+10 to maximum Mana",
+      "7% increased [ItemRarity|Rarity of Items] found",
+      "+35% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]"
+     ],
+     "name": "Mind Touch Kalguuran Cuffs",
+     "price": "1 Exalted",
+     "price_div": 0.004426003146682376,
+     "price_type": "~b/o",
+     "rarity": "Rare",
+     "stats": [
+      [
+       "explicit.stat_1573130764",
+       16.0
+      ],
+      [
+       "explicit.stat_4067062424",
+       12.5
+      ],
+      [
+       "explicit.stat_1050105434",
+       10.0
+      ],
+      [
+       "explicit.stat_3917489142",
+       7.0
+      ],
+      [
+       "explicit.stat_3362812763",
+       35.0
+      ]
+     ]
+    },
+    {
+     "advice": {
+      "advice": "不在模板内",
+      "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP3Q6CMAyF36XXhvAjiLyKMWSMYpYMtmxFJGTvbsEbiJrerD3nO-0W8CRo9FAtYCwpM0AFHuXoRKMRwgk6pQndZqDZYr3rd08pCB_GzYecCYU1Q9SYaQ1ywik6GnjEOwKLvfLyX7RxbrSE7QHthPYby_D6BbbePheyKIYWdpezoJgGfFmtpKJoBeokj69Jdk7Tkr1PoUdcF_SK04uYY39CaRLHxaXI8i-mDOHO9QZrigoIUQEAAA",
+      "qf_div": null,
+      "qp_div": null,
+      "reason": "",
+      "step": null,
+      "target": null,
+      "target_div": null,
+      "template": null
+     },
+     "base_type": "Greatbow",
+     "corrupted": false,
+     "currency": "exalted",
+     "id": "aefd7a56a937df9f476812a29718634fc59a3e974f007751602195947e2a6990",
+     "ilvl": 60,
+     "indexed": "2026-12-16T20:42:35Z",
+     "mods": [
+      "23% increased [Physical] Damage",
+      "Adds 8 to 13 [Physical|Physical] Damage",
+      "Adds 2 to 4 [Cold|Cold] Damage",
+      "+50 to [Accuracy|Accuracy] Rating",
+      "14% increased [Attack] Speed",
+      "Gain 11 Mana per enemy killed",
+      "10% increased [LightRadius|Light Radius]"
+     ],
+     "name": "Dragon Thirst Greatbow",
+     "price": "1 Exalted",
+     "price_div": 0.004426003146682376,
+     "price_type": "~b/o",
+     "rarity": "Rare",
+     "stats": [
+      [
+       "implicit.stat_2039822488",
+       20.0
+      ],
+      [
+       "implicit.stat_3398402065",
+       -50.0
+      ],
+      [
+       "explicit.stat_1509134228",
+       23.0
+      ],
+      [
+       "explicit.stat_1940865751",
+       10.5
+      ],
+      [
+       "explicit.stat_1037193709",
+       3.0
+      ],
+      [
+       "explicit.stat_691932474",
+       50.0
+      ],
+      [
+       "explicit.stat_210067635",
+       14.0
+      ],
+      [
+       "explicit.stat_1368271171",
+       11.0
+      ],
+      [
+       "explicit.stat_1263695895",
+       10.0
+      ]
+     ]
+    },
+    {
+     "advice": {
+      "advice": "不在模板内",
+      "evidence_url": null,
+      "qf_div": null,
+      "qp_div": null,
+      "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
+      "step": null,
+      "target": null,
+      "target_div": null,
+      "template": null
+     },
+     "base_type": "Long Belt",
+     "corrupted": false,
+     "currency": "exalted",
+     "id": "2adbad3cef1c40da78df7ce5b6aca0ce56eeac926a9ae44b5c6d7b365175d78f",
+     "ilvl": 35,
+     "indexed": "2026-12-16T20:42:35Z",
+     "mods": [],
+     "name": "Long Belt",
+     "price": "1 Exalted",
+     "price_div": 0.004426003146682376,
+     "price_type": "~b/o",
+     "rarity": "Normal",
+     "stats": [
+      [
+       "implicit.stat_1389754388",
+       20.0
+      ],
+      [
+       "implicit.stat_1416292992",
+       1.0
+      ]
+     ]
+    },
+    {
+     "advice": {
+      "advice": "不在模板内",
+      "evidence_url": null,
+      "qf_div": null,
+      "qp_div": null,
+      "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
+      "step": null,
+      "target": null,
+      "target_div": null,
+      "template": null
+     },
+     "base_type": "Sacral Quiver",
+     "corrupted": false,
+     "currency": "exalted",
+     "id": "8dfee10c33e5dbf7a7d05eae437481e9ec429d29a7ea52e94d14f50b5b7e9269",
+     "ilvl": 56,
+     "indexed": "2026-12-16T17:37:37Z",
+     "mods": [
+      "Adds 7 to 13 [Physical|Physical] Damage to [Attack|Attacks]",
+      "18% increased Damage with Bow Skills",
+      "31% increased [Projectile] Speed",
+      "16% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"
+     ],
+     "name": "Kraken Skewer Sacral Quiver",
+     "price": "2 Exalted",
+     "price_div": 0.008852006293364752,
+     "price_type": "~b/o",
+     "rarity": "Rare",
+     "stats": [
+      [
+       "implicit.stat_2797971005",
+       2.0
+      ],
+      [
+       "explicit.stat_3032590688",
+       10.0
+      ],
+      [
+       "explicit.stat_1241625305",
+       18.0
+      ],
+      [
+       "explicit.stat_3759663284",
+       31.0
+      ],
+      [
+       "explicit.stat_2194114101",
+       16.0
+      ]
+     ]
+    },
+    {
+     "advice": {
+      "advice": "不在模板内",
+      "evidence_url": null,
+      "qf_div": null,
+      "qp_div": null,
+      "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
+      "step": null,
+      "target": null,
+      "target_div": null,
+      "template": null
+     },
+     "base_type": "Lavish Crown",
+     "corrupted": false,
+     "currency": "exalted",
+     "id": "f88d6e98fabe223b92748fadcd9f4402d87e8f24a6b195273e8573efb7ded9df",
+     "ilvl": 65,
+     "indexed": "2026-12-16T20:16:05Z",
+     "mods": [
+      "17% increased [Armour|Armour] and [EnergyShield|Energy Shield]",
+      "+158 to [Accuracy|Accuracy] Rating",
+      "+12 to maximum Life",
+      "+88 to maximum Mana",
+      "+31% to [Resistances|Fire Resistance]",
+      "+16% to [Resistances|Chaos Resistance]",
+      "11.1 Life Regeneration per second"
+     ],
+     "name": "Dusk Ward Lavish Crown",
+     "price": "2 Exalted",
+     "price_div": 0.008852006293364752,
+     "price_type": "~b/o",
+     "rarity": "Rare",
+     "stats": [
+      [
+       "explicit.stat_3321629045",
+       17.0
+      ],
+      [
+       "explicit.stat_803737631",
+       158.0
+      ],
+      [
+       "explicit.stat_3299347043",
+       12.0
+      ],
+      [
+       "explicit.stat_1050105434",
+       88.0
+      ],
+      [
+       "explicit.stat_3372524247",
+       31.0
+      ],
+      [
+       "explicit.stat_2923486259",
+       16.0
+      ],
+      [
+       "explicit.stat_3325883026",
+       11.1
+      ]
+     ]
+    }
+   ],
+   "league": "Conquerors of Wraeclast",
+   "total": 12,
+   "ts": "2026-12-17T02:07:18Z"
+  }
+ ]
+}

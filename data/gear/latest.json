@@ -9,26 +9,27 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-17T06:00:12Z",
+  "fetched_at": "2026-12-17T07:56:21Z",
   "league": "Conquerors of Wraeclast",
-  "level": 70
+  "level": 73
  },
  "current": {
   "Amulet": {
-   "base": "Lunar Amulet",
+   "base": "Distorted Amulet",
    "explicits": [
-    "26% increased Evasion Rating",
-    "+87 to maximum Life",
-    "+87 to maximum Mana",
-    "+10 to all Attributes",
-    "+19% to Fire Resistance",
-    "{desecrated}+18 to Intelligence"
+    "+47 to maximum Energy Shield",
+    "+83 to maximum Life",
+    "+16 to maximum Mana",
+    "+7 to all Attributes",
+    "+17 to Dexterity"
    ],
-   "ilvl": 49,
+   "ilvl": 68,
    "implicits": [
-    "+24 to maximum Energy Shield"
+    "{enchant}Allocates High Alert",
+    "{enchant}Allocates Dispatch Foes",
+    "-1 Suffix Modifier allowed"
    ],
-   "name": "Blight Choker",
+   "name": "Sorrow Rosary",
    "rarity": "RARE"
   },
   "Belt": {
@@ -157,18 +158,18 @@
    "rarity": "RARE"
   },
   "Helmet": {
-   "base": "Hooded Mask",
+   "base": "Death Mask",
    "explicits": [
-    "68% increased Evasion and Energy Shield",
-    "+103 to Accuracy Rating",
-    "+143 to maximum Life",
-    "+34% to Lightning Resistance",
-    "Gain Deflection Rating equal to 18% of Evasion Rating",
-    "14.9 Life Regeneration per second"
+    "44% increased Evasion and Energy Shield",
+    "+170 to maximum Life",
+    "+68 to maximum Mana",
+    "24% increased Critical Hit Chance",
+    "+29 to Dexterity",
+    "+31% to Lightning Resistance"
    ],
-   "ilvl": 65,
+   "ilvl": 69,
    "implicits": [],
-   "name": "Honour Crown",
+   "name": "Pandemonium Glance",
    "rarity": "RARE"
   },
   "Prospero's Coin 1": {
@@ -352,7 +353,7 @@
         },
         {
          "affix": "prefix",
-         "current": 87.0,
+         "current": 83.0,
          "need": "≥60",
          "need_level": 33,
          "stat": "explicit.stat_3299347043",
@@ -416,7 +417,7 @@
          "zh": "#最大生命"
         }
        ],
-       "current": 87.0,
+       "current": 83.0,
        "need": "任一",
        "need_level": 5,
        "stat": null,
@@ -1281,7 +1282,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 143.0,
+       "current": 170.0,
        "need": "≥60",
        "need_level": 33,
        "stat": "explicit.stat_3299347043",
@@ -1472,7 +1473,7 @@
         },
         {
          "affix": "suffix",
-         "current": 34.0,
+         "current": 31.0,
          "need": "≥20",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -1530,7 +1531,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 34.0,
+       "current": 31.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,

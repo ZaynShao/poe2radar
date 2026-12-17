@@ -9,27 +9,26 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-17T13:59:48Z",
+  "fetched_at": "2026-12-17T17:57:49Z",
   "league": "Conquerors of Wraeclast",
-  "level": 75
+  "level": 76
  },
  "current": {
   "Amulet": {
-   "base": "Distorted Amulet",
+   "base": "Jade Amulet",
    "explicits": [
-    "+47 to maximum Energy Shield",
-    "+83 to maximum Life",
-    "+16 to maximum Mana",
-    "+7 to all Attributes",
-    "+17 to Dexterity"
+    "+121 to Accuracy Rating",
+    "+134 to maximum Life",
+    "+33 to Spirit",
+    "12% increased Rarity of Items found",
+    "+24 to Strength",
+    "+20 to Dexterity"
    ],
-   "ilvl": 68,
+   "ilvl": 71,
    "implicits": [
-    "{enchant}Allocates High Alert",
-    "{enchant}Allocates Dispatch Foes",
-    "-1 Suffix Modifier allowed"
+    "+10 to Dexterity"
    ],
-   "name": "Sorrow Rosary",
+   "name": "Spirit Idol",
    "rarity": "RARE"
   },
   "Belt": {
@@ -52,27 +51,29 @@
    "rarity": "UNIQUE"
   },
   "Body Armour": {
-   "base": "Runeforged Hardleather Coat",
+   "base": "Runeforged Umbral Garb",
    "explicits": [
-    "+219 to Evasion Rating",
-    "47% increased Evasion Rating",
-    "+81 to maximum Life",
-    "+31% to Cold Resistance",
-    "+28% to Lightning Resistance",
-    "+144 to Stun Threshold"
+    "+134 to Evasion Rating",
+    "+39 to maximum Energy Shield",
+    "47% increased Evasion and Energy Shield",
+    "+166 to maximum Life",
+    "25% reduced Attribute Requirements",
+    "+30% to Fire Resistance",
+    "+26% to Lightning Resistance",
+    "+18% to Cold Resistance",
+    "+18% to Lightning Resistance",
+    "Bonded: +40 to maximum Life",
+    "Bonded: +40 to maximum Mana"
    ],
-   "ilvl": 69,
+   "ilvl": 70,
    "implicits": [
-    "{enchant}{rune}Bonded: +40 to maximum Life",
-    "{enchant}{rune}Bonded: +40 to maximum Mana",
-    "{enchant}{rune}+28% to Fire Resistance",
-    "Gain Deflection Rating equal to 20% of Evasion Rating"
+    "Gain Accuracy Rating equal to your Intelligence"
    ],
-   "name": "Vengeance Keep",
+   "name": "Behemoth Sanctuary",
    "rarity": "RARE"
   },
   "Boots": {
-   "base": "Embroidered Boots",
+   "base": "Runeforged Embroidered Boots",
    "explicits": [
     "25% increased Movement Speed",
     "+127 to maximum Life",
@@ -83,20 +84,19 @@
    ],
    "ilvl": 71,
    "implicits": [],
-   "name": "Fate Urge",
+   "name": "Woe Hoof",
    "rarity": "RARE"
   },
   "Charm 1": {
-   "base": "Silver Charm",
+   "base": "Amethyst Charm",
    "explicits": [
-    "Recover 35 Mana when Used",
-    "27% increased Charges gained"
+    "23% increased Duration"
    ],
-   "ilvl": 18,
+   "ilvl": 71,
    "implicits": [
-    "Used when you are affected by a Slow"
+    "Used when you take Chaos damage from a Hit"
    ],
-   "name": "Soaked Silver Charm of the Constant",
+   "name": "Analyst's Amethyst Charm",
    "rarity": "MAGIC"
   },
   "Charm 2": {
@@ -145,7 +145,7 @@
    "rarity": "MAGIC"
   },
   "Gloves": {
-   "base": "Engraved Bracers",
+   "base": "Runeforged Engraved Bracers",
    "explicits": [
     "Adds 11 to 17 Fire damage to Attacks",
     "Adds 1 to 40 Lightning damage to Attacks",
@@ -159,11 +159,11 @@
     "{enchant}{rune}Bonded: Banner Skills have 20% increased Aura Magnitudes",
     "{enchant}{rune}50% increased Glory generation"
    ],
-   "name": "Oblivion Hold",
+   "name": "Chimeric Paw",
    "rarity": "RARE"
   },
   "Helmet": {
-   "base": "Death Mask",
+   "base": "Runeforged Death Mask",
    "explicits": [
     "44% increased Evasion and Energy Shield",
     "+170 to maximum Life",
@@ -178,7 +178,7 @@
     "{enchant}{rune}Bonded: +20 to maximum Mana",
     "{enchant}{rune}+18% to Fire Resistance"
    ],
-   "name": "Pandemonium Glance",
+   "name": "Viper Crest",
    "rarity": "RARE"
   },
   "Prospero's Coin 1": {
@@ -238,21 +238,22 @@
    "rarity": "RARE"
   },
   "Weapon 1 Swap": {
-   "base": "Parrying Dagger",
+   "base": "Cinquedea",
    "explicits": [
-    "Adds 15 to 24 Physical Damage",
-    "Adds 48 to 69 Cold Damage",
-    "+2 to Level of all Melee Skills",
-    "Gain 28 Mana per enemy killed",
-    "33% increased Critical Hit Chance",
-    "{desecrated}Adds 3 to 114 Lightning Damage"
+    "107% increased Physical Damage",
+    "Leeches 6.7% of Physical Damage as Mana",
+    "Causes 56% increased Stun Buildup",
+    "42% increased Critical Hit Chance",
+    "{desecrated}Adds 51 to 89 Fire Damage",
+    "{crafted}Adds 24 to 42 Physical Damage"
    ],
-   "ilvl": 68,
+   "ilvl": 65,
    "implicits": [
     "{enchant}{rune}18% increased Physical Damage",
-    "{enchant}{rune}Bonded: 20% increased effect of Fully Broken Armour"
+    "{enchant}{rune}Bonded: 20% increased effect of Fully Broken Armour",
+    "Extracts an additional Impale on Hit"
    ],
-   "name": "Soul Scalpel",
+   "name": "Ghoul Etcher",
    "rarity": "RARE"
   },
   "Weapon 2": {
@@ -271,23 +272,21 @@
    "rarity": "UNIQUE"
   },
   "Weapon 2 Swap": {
-   "base": "Mail Breaker",
+   "base": "Parrying Dagger",
    "explicits": [
-    "70% increased Physical Damage",
-    "+37 to Accuracy Rating",
-    "+15% to Critical Damage Bonus",
-    "12% increased Attack Speed",
-    "10% increased Light Radius",
-    "{desecrated}Adds 11 to 21 Cold Damage",
-    "{crafted}Adds 17 to 36 Physical Damage"
+    "Adds 15 to 24 Physical Damage",
+    "Adds 48 to 69 Cold Damage",
+    "+2 to Level of all Melee Skills",
+    "Gain 28 Mana per enemy killed",
+    "33% increased Critical Hit Chance",
+    "{desecrated}Adds 3 to 114 Lightning Damage"
    ],
-   "ilvl": 53,
+   "ilvl": 68,
    "implicits": [
     "{enchant}{rune}18% increased Physical Damage",
-    "{enchant}{rune}Bonded: 20% increased effect of Fully Broken Armour",
-    "Ambushing Hits with this weapon Break 419 Armour"
+    "{enchant}{rune}Bonded: 20% increased effect of Fully Broken Armour"
    ],
-   "name": "Onslaught Thirst",
+   "name": "Soul Scalpel",
    "rarity": "RARE"
   }
  },
@@ -354,7 +353,7 @@
         },
         {
          "affix": "prefix",
-         "current": 83.0,
+         "current": 134.0,
          "need": "≥60",
          "need_level": 33,
          "stat": "explicit.stat_3299347043",
@@ -418,7 +417,7 @@
          "zh": "#最大生命"
         }
        ],
-       "current": 83.0,
+       "current": 134.0,
        "need": "任一",
        "need_level": 5,
        "stat": null,
@@ -458,7 +457,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 81.0,
+       "current": 166.0,
        "need": "≥60",
        "need_level": 33,
        "stat": "explicit.stat_3299347043",
@@ -549,7 +548,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": null,
+         "current": 30.0,
          "need": "≥20",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -608,7 +607,7 @@
         },
         {
          "affix": "suffix",
-         "current": 31.0,
+         "current": 18.0,
          "need": "≥20",
          "need_level": 26,
          "stat": "explicit.stat_4220027924",
@@ -667,7 +666,7 @@
         },
         {
          "affix": "suffix",
-         "current": 28.0,
+         "current": 26.0,
          "need": "≥20",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -725,7 +724,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 31.0,
+       "current": 30.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,
@@ -2251,7 +2250,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 70.0,
+       "current": null,
        "need": "T5",
        "need_level": 33,
        "stat": "explicit.stat_1509134228",
@@ -2310,7 +2309,7 @@
       },
       {
        "affix": "prefix",
-       "current": 17.0,
+       "current": 15.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -2384,7 +2383,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 70.0,
+       "current": null,
        "need": "T5",
        "need_level": 33,
        "stat": "explicit.stat_1509134228",
@@ -2443,7 +2442,7 @@
       },
       {
        "affix": "prefix",
-       "current": 17.0,
+       "current": 15.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -2517,7 +2516,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 70.0,
+       "current": null,
        "need": "T5",
        "need_level": 33,
        "stat": "explicit.stat_1509134228",
@@ -2576,7 +2575,7 @@
       },
       {
        "affix": "prefix",
-       "current": 17.0,
+       "current": 15.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",

@@ -9,9 +9,9 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-16T13:08:38Z",
+  "fetched_at": "2026-12-17T06:00:12Z",
   "league": "Conquerors of Wraeclast",
-  "level": 56
+  "level": 70
  },
  "current": {
   "Amulet": {
@@ -51,40 +51,36 @@
    "rarity": "UNIQUE"
   },
   "Body Armour": {
-   "base": "Runeforged Waxed Jacket",
+   "base": "Lamellar Mail",
    "explicits": [
-    "+65 to Evasion Rating",
-    "+22 to maximum Energy Shield",
-    "16% increased Evasion and Energy Shield",
-    "+39 to Spirit",
-    "+23% to Fire Resistance",
-    "+13 to Stun Threshold"
+    "+96 to maximum Life",
+    "+49 to Spirit",
+    "+19% to Fire Resistance",
+    "+27% to Lightning Resistance",
+    "43% reduced Duration of Bleeding on You",
+    "2 to 3 Physical Thorns damage"
    ],
-   "ilvl": 48,
+   "ilvl": 54,
    "implicits": [
-    "{enchant}{rune}+45 to maximum Life",
-    "{enchant}{rune}Bonded: +20 to maximum Life",
-    "{enchant}{rune}Bonded: +20 to maximum Mana"
+    "18% increased Cooldown Recovery Rate"
    ],
-   "name": "Onslaught Shroud",
+   "name": "Apocalypse Cloak",
    "rarity": "RARE"
   },
   "Boots": {
-   "base": "Steelpoint Shoes",
+   "base": "Gilt Leggings",
    "explicits": [
     "25% increased Movement Speed",
-    "40% increased Evasion and Energy Shield",
-    "25% reduced Attribute Requirements",
-    "+28% to Fire Resistance",
-    "13.7 Life Regeneration per second"
+    "14% increased Armour and Energy Shield",
+    "+63 to maximum Mana",
+    "+22 to Intelligence",
+    "+13% to Fire Resistance",
+    "+30% to Cold Resistance",
+    "+15 to Stun Threshold"
    ],
-   "ilvl": 53,
-   "implicits": [
-    "{enchant}{rune}Bonded: +20 to maximum Life",
-    "{enchant}{rune}Bonded: +20 to maximum Mana",
-    "{enchant}{rune}+10% to Lightning Resistance"
-   ],
-   "name": "Oblivion Pace",
+   "ilvl": 59,
+   "implicits": [],
+   "name": "Ambush Spark",
    "rarity": "RARE"
   },
   "Charm 1": {
@@ -124,54 +120,78 @@
    "rarity": "MAGIC"
   },
   "Flask 1": {
-   "base": "Transcendent Life Flask",
+   "base": "Ultimate Life Flask",
    "explicits": [
-    "46% increased Recovery rate",
-    "40% increased Charges gained"
+    "67% increased Amount Recovered",
+    "24% reduced Charges per use"
    ],
-   "ilvl": 50,
+   "ilvl": 61,
    "implicits": [],
-   "name": "Undiluted Transcendent Life Flask of the Endless",
+   "name": "Concentrated Ultimate Life Flask of the Distiller",
    "rarity": "MAGIC"
   },
   "Flask 2": {
-   "base": "Transcendent Mana Flask",
+   "base": "Ultimate Mana Flask",
    "explicits": [
-    "63% increased Mana Recovered",
-    "Removes 15% of Mana Recovered from Life when used",
-    "34% increased maximum Charges"
+    "Gains 0.25 Charges per Second",
+    "47% increased Recovery rate"
    ],
-   "ilvl": 53,
+   "ilvl": 61,
    "implicits": [],
-   "name": "Aged Transcendent Mana Flask of the Copious",
+   "name": "Undiluted Ultimate Mana Flask of the Sylvan",
    "rarity": "MAGIC"
   },
   "Gloves": {
-   "base": "Kalguuran Cuffs",
+   "base": "Engraved Bracers",
    "explicits": [
-    "Adds 13 to 19 Fire damage to Attacks",
-    "Adds 9 to 16 Cold damage to Attacks",
-    "+10 to maximum Mana",
-    "+35% of Armour also applies to Elemental Damage"
+    "Adds 11 to 17 Fire damage to Attacks",
+    "Adds 1 to 40 Lightning damage to Attacks",
+    "+39 to Accuracy Rating",
+    "17% increased Critical Hit Chance",
+    "+21 to Dexterity",
+    "+30% to Lightning Resistance"
    ],
-   "ilvl": 49,
+   "ilvl": 61,
    "implicits": [],
-   "name": "Mind Touch",
+   "name": "Oblivion Hold",
    "rarity": "RARE"
   },
   "Helmet": {
-   "base": "Closed Helm",
+   "base": "Hooded Mask",
    "explicits": [
-    "67% increased Armour and Evasion",
-    "+110 to maximum Life",
-    "+16% to Fire Resistance",
-    "+28% to Cold Resistance",
-    "+24% to Lightning Resistance"
+    "68% increased Evasion and Energy Shield",
+    "+103 to Accuracy Rating",
+    "+143 to maximum Life",
+    "+34% to Lightning Resistance",
+    "Gain Deflection Rating equal to 18% of Evasion Rating",
+    "14.9 Life Regeneration per second"
    ],
-   "ilvl": 52,
+   "ilvl": 65,
    "implicits": [],
-   "name": "Phoenix Glance",
+   "name": "Honour Crown",
    "rarity": "RARE"
+  },
+  "Prospero's Coin 1": {
+   "base": "Prospero's Coin",
+   "explicits": [
+    "+4 to Maximum Darkness",
+    "Physical Damage with Hits is Lucky"
+   ],
+   "ilvl": 51,
+   "implicits": [],
+   "name": "Prospero's Coin - Weapon Mastery: Conviction",
+   "rarity": "MAGIC"
+  },
+  "Prospero's Coin 2": {
+   "base": "Prospero's Coin",
+   "explicits": [
+    "+11% to Fire Resistance",
+    "Hits with Empowered Attacks Impale"
+   ],
+   "ilvl": 81,
+   "implicits": [],
+   "name": "Prospero's Coin - Weapon Mastery: Malice",
+   "rarity": "MAGIC"
   },
   "Ring 1": {
    "base": "Ruby Ring",
@@ -190,23 +210,41 @@
    "rarity": "RARE"
   },
   "Ring 2": {
-   "base": "Emerald Ring",
+   "base": "Prismatic Ring",
    "explicits": [
-    "{fractured}+7 to Dexterity",
-    "Adds 5 to 9 Physical Damage to Attacks",
-    "+31 to Evasion Rating",
-    "+46 to maximum Life",
-    "+11% to Lightning Resistance",
-    "46% increased Mana Regeneration Rate"
+    "Adds 1 to 37 Lightning damage to Attacks",
+    "+55 to Accuracy Rating",
+    "+69 to maximum Mana",
+    "+14 to Dexterity",
+    "+9% to Cold Resistance",
+    "+19% to Lightning Resistance"
    ],
-   "ilvl": 49,
+   "ilvl": 61,
    "implicits": [
-    "+131 to Accuracy Rating"
+    "+8% to all Elemental Resistances"
    ],
-   "name": "Maelstrom Hold",
+   "name": "Storm Loop",
    "rarity": "RARE"
   },
   "Weapon 1 Swap": {
+   "base": "Parrying Dagger",
+   "explicits": [
+    "Adds 15 to 24 Physical Damage",
+    "Adds 48 to 69 Cold Damage",
+    "+2 to Level of all Melee Skills",
+    "Gain 28 Mana per enemy killed",
+    "33% increased Critical Hit Chance",
+    "{desecrated}Adds 3 to 114 Lightning Damage"
+   ],
+   "ilvl": 68,
+   "implicits": [
+    "{enchant}{rune}18% increased Physical Damage",
+    "{enchant}{rune}Bonded: 20% increased effect of Fully Broken Armour"
+   ],
+   "name": "Soul Scalpel",
+   "rarity": "RARE"
+  },
+  "Weapon 2": {
    "base": "Glass Shank",
    "explicits": [
     "No Physical Damage",
@@ -222,22 +260,23 @@
    "rarity": "UNIQUE"
   },
   "Weapon 2 Swap": {
-   "base": "Phantom Kris",
+   "base": "Mail Breaker",
    "explicits": [
-    "68% increased Physical Damage",
-    "35% increased Physical Damage",
-    "Adds 12 to 25 Physical Damage",
-    "+90 to Accuracy Rating",
+    "70% increased Physical Damage",
+    "+37 to Accuracy Rating",
     "+15% to Critical Damage Bonus",
-    "23% increased Critical Hit Chance",
-    "18% increased Physical Damage",
-    "Bonded: 20% increased effect of Fully Broken Armour"
+    "12% increased Attack Speed",
+    "10% increased Light Radius",
+    "{desecrated}Adds 11 to 21 Cold Damage",
+    "{crafted}Adds 17 to 36 Physical Damage"
    ],
-   "ilvl": 49,
+   "ilvl": 53,
    "implicits": [
-    "+5 to Maximum Darkness"
+    "{enchant}{rune}18% increased Physical Damage",
+    "{enchant}{rune}Bonded: 20% increased effect of Fully Broken Armour",
+    "Ambushing Hits with this weapon Break 419 Armour"
    ],
-   "name": "Victory Slicer",
+   "name": "Onslaught Thirst",
    "rarity": "RARE"
   }
  },
@@ -417,7 +456,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": null,
+       "current": 96.0,
        "need": "≥60",
        "need_level": 33,
        "stat": "explicit.stat_3299347043",
@@ -508,7 +547,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": 23.0,
+         "current": 19.0,
          "need": "≥20",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -626,7 +665,7 @@
         },
         {
          "affix": "suffix",
-         "current": null,
+         "current": 27.0,
          "need": "≥20",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -684,7 +723,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 23.0,
+       "current": 19.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,
@@ -793,7 +832,7 @@
        "any_of": [
         {
          "affix": "prefix",
-         "current": 46.0,
+         "current": null,
          "need": "T6",
          "need_level": 1,
          "stat": "explicit.stat_173226756",
@@ -868,7 +907,7 @@
          "zh": "擊殺一名敵人時有#%機率獲得一個充能"
         }
        ],
-       "current": 46.0,
+       "current": null,
        "need": "任一",
        "need_level": 1,
        "stat": null,
@@ -966,7 +1005,7 @@
         },
         {
          "affix": "suffix",
-         "current": null,
+         "current": 0.25,
          "need": "T3",
          "need_level": 8,
          "stat": "explicit.stat_1873752457",
@@ -994,7 +1033,7 @@
          "zh": "每秒獲得#充能"
         }
        ],
-       "current": null,
+       "current": 0.25,
        "need": "任一",
        "need_level": 1,
        "stat": null,
@@ -1242,7 +1281,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 110.0,
+       "current": 143.0,
        "need": "≥60",
        "need_level": 33,
        "stat": "explicit.stat_3299347043",
@@ -1315,7 +1354,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": 16.0,
+         "current": null,
          "need": "≥20",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -1374,7 +1413,7 @@
         },
         {
          "affix": "suffix",
-         "current": 28.0,
+         "current": null,
          "need": "≥20",
          "need_level": 26,
          "stat": "explicit.stat_4220027924",
@@ -1433,7 +1472,7 @@
         },
         {
          "affix": "suffix",
-         "current": 24.0,
+         "current": 34.0,
          "need": "≥20",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -1491,7 +1530,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 16.0,
+       "current": 34.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,
@@ -1873,7 +1912,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 5.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_3032590688",
@@ -1938,7 +1977,7 @@
       },
       {
        "affix": "prefix",
-       "current": 46.0,
+       "current": null,
        "need": "≥50",
        "need_level": 24,
        "stat": "explicit.stat_3299347043",
@@ -2058,7 +2097,7 @@
         },
         {
          "affix": "suffix",
-         "current": null,
+         "current": 9.0,
          "need": "≥20",
          "need_level": 26,
          "stat": "explicit.stat_4220027924",
@@ -2117,7 +2156,7 @@
         },
         {
          "affix": "suffix",
-         "current": 11.0,
+         "current": 19.0,
          "need": "≥20",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -2175,7 +2214,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 11.0,
+       "current": 9.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,
@@ -2210,7 +2249,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 68.0,
+       "current": 70.0,
        "need": "T5",
        "need_level": 33,
        "stat": "explicit.stat_1509134228",
@@ -2269,7 +2308,7 @@
       },
       {
        "affix": "prefix",
-       "current": 12.0,
+       "current": 17.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -2343,7 +2382,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 68.0,
+       "current": 70.0,
        "need": "T5",
        "need_level": 33,
        "stat": "explicit.stat_1509134228",
@@ -2402,7 +2441,7 @@
       },
       {
        "affix": "prefix",
-       "current": 12.0,
+       "current": 17.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",

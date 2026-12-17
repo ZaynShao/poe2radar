@@ -9,9 +9,9 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-17T08:07:57Z",
+  "fetched_at": "2026-12-17T10:00:10Z",
   "league": "Conquerors of Wraeclast",
-  "level": 73
+  "level": 74
  },
  "current": {
   "Amulet": {
@@ -52,20 +52,23 @@
    "rarity": "UNIQUE"
   },
   "Body Armour": {
-   "base": "Lamellar Mail",
+   "base": "Runeforged Hardleather Coat",
    "explicits": [
-    "+96 to maximum Life",
-    "+49 to Spirit",
-    "+19% to Fire Resistance",
-    "+27% to Lightning Resistance",
-    "43% reduced Duration of Bleeding on You",
-    "2 to 3 Physical Thorns damage"
+    "+219 to Evasion Rating",
+    "47% increased Evasion Rating",
+    "+81 to maximum Life",
+    "+31% to Cold Resistance",
+    "+28% to Lightning Resistance",
+    "+144 to Stun Threshold"
    ],
-   "ilvl": 54,
+   "ilvl": 69,
    "implicits": [
-    "18% increased Cooldown Recovery Rate"
+    "{enchant}{rune}Bonded: +40 to maximum Life",
+    "{enchant}{rune}Bonded: +40 to maximum Mana",
+    "{enchant}{rune}+28% to Fire Resistance",
+    "Gain Deflection Rating equal to 20% of Evasion Rating"
    ],
-   "name": "Apocalypse Cloak",
+   "name": "Vengeance Keep",
    "rarity": "RARE"
   },
   "Boots": {
@@ -153,7 +156,10 @@
     "+30% to Lightning Resistance"
    ],
    "ilvl": 61,
-   "implicits": [],
+   "implicits": [
+    "{enchant}{rune}Bonded: Banner Skills have 20% increased Aura Magnitudes",
+    "{enchant}{rune}50% increased Glory generation"
+   ],
    "name": "Oblivion Hold",
    "rarity": "RARE"
   },
@@ -168,7 +174,11 @@
     "+31% to Lightning Resistance"
    ],
    "ilvl": 69,
-   "implicits": [],
+   "implicits": [
+    "{enchant}{rune}Bonded: +20 to maximum Life",
+    "{enchant}{rune}Bonded: +20 to maximum Mana",
+    "{enchant}{rune}+18% to Fire Resistance"
+   ],
    "name": "Pandemonium Glance",
    "rarity": "RARE"
   },
@@ -201,7 +211,9 @@
     "15% increased Chaos Damage",
     "+49 to maximum Life",
     "14% increased Cast Speed",
-    "+20% to Lightning Resistance"
+    "+20% to Lightning Resistance",
+    "22% increased Mana Regeneration Rate",
+    "15% increased Light Radius"
    ],
    "ilvl": 41,
    "implicits": [
@@ -448,7 +460,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 96.0,
+       "current": 81.0,
        "need": "≥60",
        "need_level": 33,
        "stat": "explicit.stat_3299347043",
@@ -539,7 +551,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": 19.0,
+         "current": null,
          "need": "≥20",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -598,7 +610,7 @@
         },
         {
          "affix": "suffix",
-         "current": null,
+         "current": 31.0,
          "need": "≥20",
          "need_level": 26,
          "stat": "explicit.stat_4220027924",
@@ -657,7 +669,7 @@
         },
         {
          "affix": "suffix",
-         "current": 27.0,
+         "current": 28.0,
          "need": "≥20",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -715,7 +727,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 19.0,
+       "current": 31.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,

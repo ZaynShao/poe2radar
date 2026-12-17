@@ -2,6 +2,8 @@ import base64
 import json
 import zlib
 
+import pytest
+
 from poe2radar import pobxml
 from poe2radar.builds import add_missing_equipment, collect, main
 
@@ -232,3 +234,77 @@ def test_add_missing_equipment_ignores_backpack_and_position_ambiguous(tmp_path)
              _item("Charm1", "Charm"), _item("PassiveJewels", "Jewel")]
     xml, added, unfilled = add_missing_equipment(pobxml.decode(pobxml.encode(EQUIP_XML)), items)
     assert added == [] and unfilled == []
+
+
+# —— 普洛斯彼罗之币(刺客):官方数据里两枚共用 inventoryId "AssassinCoins",只能按 (x, y) 定槽位 ——
+
+def _coin(x, y, mastery, mods, base="Prospero's Coin"):
+    # 真实形状(2026-12-17 官方响应):魔法品质、name 为空、typeLine 前面带一个空格、词条是 {"description": …} 对象。
+    it = {"inventoryId": "AssassinCoins", "name": "", "typeLine": f" {base} - Weapon Mastery: {mastery}",
+          "baseType": base, "rarity": "Magic", "frameType": 1, "ilvl": 51, "corrupted": True, "w": 1, "h": 1,
+          "properties": [{"name": "[AssassinCoin|Coin]", "values": [], "displayMode": 0, "type": 109}],
+          "explicitMods": [{"description": m} for m in mods],
+          "mods": {"explicit": [{"id": "AssassinCoinPrefix", "stats": {}}]}}
+    it.update({k: v for k, v in (("x", x), ("y", y)) if v is not None})
+    return it
+
+
+CONVICTION = ("Conviction", ["+4 to Maximum [Darkness]", "[Physical] Damage with [Hit|Hits] is [Lucky]"])
+MALICE = ("Malice", ["+11% to [Resistances|Fire Resistance]", "[Hit|Hits] with [Empowered|Empowered Attacks] [Impale|Impale]"])
+# 引擎自己已经导入了第一枚的 build(今后原生导入认得时就是这样):Prospero's Coin 1 已占用。
+COIN_XML = EQUIP_XML.replace(
+    '<ItemSet id="1">',
+    "<Item id=\"2\">Rarity: MAGIC\nNative Prospero's Coin\nItem Level: 51\nImplicits: 0\n+1 to Maximum Darkness</Item>"
+    '<ItemSet id="1"><Slot name="Prospero\'s Coin 1" itemId="2"/>')
+
+
+def _slots(tmp_path):
+    return pobxml.slot_items(pobxml.decode(json.loads((tmp_path / "builds" / "latest.json").read_text())["pob_code"]))
+
+
+@pytest.mark.parametrize("reverse", [False, True])
+def test_collect_backfills_coins_by_coordinates_not_array_order(tmp_path, reverse):
+    """PoB2 漏掉两枚硬币:x=0 进 Prospero's Coin 1、x=1 进 Prospero's Coin 2,各带各的词缀;数组倒序结果一样。"""
+    coins = [_coin(0, 0, *CONVICTION), _coin(1, 0, *MALICE)]
+    r = collect(_pob2_out_equip(tmp_path, coins[::-1] if reverse else coins), tmp_path / "builds")
+    assert r["state"] == "ok" and sorted(r["equipment_added"]) == ["Prospero's Coin 1", "Prospero's Coin 2"]
+    slots = _slots(tmp_path)
+    c1, c2 = slots["Prospero's Coin 1"], slots["Prospero's Coin 2"]
+    assert "Rarity: MAGIC" in c1 and "Weapon Mastery: Conviction" in c1 and "Item Level: 51" in c1
+    assert "+4 to Maximum Darkness" in c1 and "Physical Damage with Hits is Lucky" in c1
+    assert "Malice" not in c1 and "Fire Resistance" not in c1 and "Impale" not in c1
+    assert "Weapon Mastery: Malice" in c2 and "+11% to Fire Resistance" in c2 and "Hits with Empowered Attacks Impale" in c2
+    assert "Conviction" not in c2 and "Darkness" not in c2 and "Lucky" not in c2
+    assert "Winter's Bite" in slots["Weapon 2 Swap"]     # 其他已导入的槽位不受影响
+
+
+def test_collect_leaves_natively_imported_coin_slot_untouched(tmp_path):
+    """Prospero's Coin 1 已由原生导入填好:不覆盖,只补缺的第二枚。"""
+    coins = [_coin(0, 0, *CONVICTION), _coin(1, 0, *MALICE)]
+    r = collect(_pob2_out_equip(tmp_path, coins, xml=COIN_XML), tmp_path / "builds")
+    assert r["state"] == "ok" and r["equipment_added"] == ["Prospero's Coin 2"]
+    slots = _slots(tmp_path)
+    assert "Native Prospero's Coin" in slots["Prospero's Coin 1"] and "Conviction" not in slots["Prospero's Coin 1"]
+    assert "Weapon Mastery: Malice" in slots["Prospero's Coin 2"]
+
+
+@pytest.mark.parametrize("coins, why", [
+    ([_coin(None, 0, *CONVICTION), _coin(1, 0, *MALICE)], "缺"),                           # x 缺失
+    ([_coin(0, None, *CONVICTION), _coin(1, 0, *MALICE)], "缺"),                           # y 缺失
+    ([_coin("0", 0, *CONVICTION), _coin(1, 0, *MALICE)], "缺"),                            # 不是整数,当作没给
+    ([_coin(0, 0, *CONVICTION), _coin(2, 0, *MALICE)], "越界"),                            # 第三格不存在
+    ([_coin(0, 0, *CONVICTION), _coin(1, 1, *MALICE)], "越界"),                            # 只有一行
+    ([_coin(-1, 0, *CONVICTION), _coin(1, 0, *MALICE)], "越界"),
+    ([_coin(0, 0, *CONVICTION), _coin(0, 0, *MALICE)], "重复"),                            # 两枚挤在同一格
+    ([_coin(0, 0, *CONVICTION), _coin(1, 0, *MALICE, base="Counterfeit Coin")], "底子"),   # 底材不符
+])
+def test_collect_fails_whole_refresh_on_untrustworthy_coin(tmp_path, coins, why):
+    """硬币坐标缺失 / 越界 / 重复或底材不符:定不了槽位就不猜,整次刷新失败,保留上一份基线。"""
+    builds = tmp_path / "builds"
+    builds.mkdir()
+    (builds / "latest.json").write_text('{"pob_code": "old"}', encoding="utf-8")
+    r = collect(_pob2_out_equip(tmp_path, coins), builds)
+    assert r["state"] == "equipment-incomplete" and "equipment_added" not in r
+    bad = [u for u in r["equipment_unfilled"] if why in u["reason"]]
+    assert bad and bad[0]["inventoryId"] == "AssassinCoins" and "slot" not in bad[0]
+    assert json.loads((builds / "latest.json").read_text())["pob_code"] == "old"

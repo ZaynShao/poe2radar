@@ -1,12 +1,12 @@
 {
- "div_ex": 225.93748057987165,
+ "div_ex": 225.79154063507474,
  "last_round": {
   "capped": false,
   "errors": [],
-  "requests": 7,
-  "results": 2,
+  "requests": 4,
+  "results": 1,
   "stopped": "NetworkError: URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
-  "ts": "2026-12-17T02:05:57Z"
+  "ts": "2026-12-17T08:05:47Z"
  },
  "league": "Conquerors of Wraeclast",
  "min_list_div": 0.05,
@@ -191,87 +191,6 @@
    },
    "tag": null
   },
-  "base-akoyan-spear": {
-   "base_type": "Akoyan Spear",
-   "category": "weapon",
-   "exclude_corrupted": false,
-   "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/A,含 C",
-   "ilvl_min": 82,
-   "kind": "base",
-   "note": "白装底子;每天抽一次一口价",
-   "rarity": "normal",
-   "steps": {
-    "base": {
-     "acct_top_share": 0.2,
-     "ask1": 0.04733,
-     "ask3": 0.04733,
-     "ask5": 0.04733,
-     "confidence": "A",
-     "cur_mix": {
-      "chaos": 10
-     },
-     "disp": 1.0,
-     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNMQ6DQAwEvxK5pkqF6PKGPCAyyImsmPPJZxKd0P0dQwVb7XpW6xWKoy8FhhU0O2uCAQpNi-EoBK2DN4uTHQWvmV6nfLITOn3U6mXnT5jDxIihsV9hUptRdsjykx3NHPf-3kLd8Staj69WTLdnJjRoGz0d8rSuAAAA",
-     "fees": [
-      4397,
-      4397,
-      4397,
-      4397,
-      4397,
-      4397,
-      4397,
-      4397,
-      4397,
-      4397,
-      4397,
-      4397,
-      4397,
-      4397,
-      4397,
-      4397,
-      4397,
-      4397,
-      4397,
-      4397
-     ],
-     "filters": [],
-     "floor_ids": [
-      "38acdc527c4fd106e209f0aba10202d912be97b7d8579cb8ea5d4c3e3fc3cd19",
-      "d445e58b4fe1d5bcdd88ac6d53c8e5e87ac77091cf91cf4401fd1196589fac16",
-      "405a4149abba2bb61ce468ce3d5a7363784368a75af8b47b7d482759d30f45d8",
-      "949e74d4b1b0769817bb415eb15afa583361a1f3f4753630e77f98498918c516",
-      "fa34f6c4f14281b70a8285c98c80d6b9c5b9de9a8f3db66c3e2595e299b8240d",
-      "eab4705b56d14311155a101d0950bd333b68f8df7dd86df1c87b14bfb9a92eaf",
-      "b33a1e6b54dbbec5fdfe757dda48cd23ac430f347db862ea55f8c923d55c3b47",
-      "b8109746636f3223d722c73f1b2938fb309085232c09d12cf8dad48ff0f9a572",
-      "79902680fc4b0f05287dc3c413059b389b552b42e6c0d27939dd85ce59b66944",
-      "53db8dc79e4899342114e80ea10fca1a1ce2d250fe4a2cf65bcfc9ee5760f0b8"
-     ],
-     "n_dedup": 16,
-     "qf": [
-      5,
-      "exalted"
-     ],
-     "qf_div": 0.04370848843633232,
-     "qp_div": 0.04733,
-     "query_id": "H4sIAAAAAAAAA1WNMQ6DQAwEvxK5pkqF6PKGPCAyyImsmPPJZxKd0P0dQwVb7XpW6xWKoy8FhhU0O2uCAQpNi-EoBK2DN4uTHQWvmV6nfLITOn3U6mXnT5jDxIihsV9hUptRdsjykx3NHPf-3kLd8Staj69WTLdnJjRoGz0d8rSuAAAA",
-     "saturated": false,
-     "step": "base",
-     "template": "base-akoyan-spear",
-     "total": 52,
-     "ts": "2026-12-14T02:06:03Z",
-     "verdict": {
-      "price": null,
-      "price_div": 0.04370848843633232,
-      "reason": "快速成交价低于最低挂单价 0.05 Div",
-      "verdict": "不值得"
-     },
-     "wall": 0.04733
-    }
-   },
-   "tag": null
-  },
   "base-amber-amulet": {
    "base_type": "Amber Amulet",
    "category": "accessory",
@@ -396,6 +315,87 @@
    },
    "tag": null
   },
+  "base-ancestral-sword": {
+   "base_type": "Ancestral Sword",
+   "category": "weapon",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 1 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {
+    "base": {
+     "acct_top_share": 0.05,
+     "ask1": 0.03123,
+     "ask3": 0.03123,
+     "ask5": 0.06246,
+     "confidence": "A",
+     "cur_mix": {
+      "chaos": 10
+     },
+     "disp": 2.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNMQ6DQAwEvxK5pkoV0eUNPAA5FyeyZM4nnwlC6P4eQwVb7XpW6w2qo88V-g20OGuGHiql2fAlBK2DD4uTHQVfC42nfLIJnb5q62VnISxhYsTQ2K8wq00oO2T5yY4mjvvj3kLd8Staz5youqHchkXtDe0PwVUGCLEAAAA",
+     "fees": [
+      6242,
+      6242,
+      6242,
+      6242,
+      6242,
+      6242,
+      6242,
+      6242,
+      6242,
+      6242,
+      6242,
+      6242,
+      6242,
+      6242,
+      6242,
+      6242,
+      6242,
+      6242,
+      6242,
+      6242
+     ],
+     "filters": [],
+     "floor_ids": [
+      "15c7abb515e3711603ae5f1a16b0433320b4073d631a3f1504bd045ed73db445",
+      "5394633b8ba12fafbec078aa2c2a4df466b8a460a2e4bd713defe657707ecf35",
+      "4e99efb1230098d53941be560a6d08cff526bf409b915bc3746b884e9f8625f1",
+      "4391874fb6bf83d6e05cdb2390b600dbd5597b0cf08c53cf65d21964d3920720",
+      "d9f509ca575445547a9500206170f93c6e51a11cf410ba71f69511a567ba47fb",
+      "75452a2ff51b55d38c0b2321c51ebbf15267da069852c55489099009fcda1607",
+      "bfbcd2878c125e1abb4495a3eccc08ff387650940fbe57c6d275f1528db867d8",
+      "13ef9686e3b69ddadbe9c647dad966f88b1c43b9e4b51e26b3065e10c134b408",
+      "42c37f15731797428dbfccac2decd345f4b0f1b6b390abeb0084b3d9b3e106b9",
+      "58bc160b093312347e5d50b395a38ead6dd2e81c283afe17446ed236732618de"
+     ],
+     "n_dedup": 20,
+     "qf": [
+      7,
+      "exalted"
+     ],
+     "qf_div": 0.031002047199427327,
+     "qp_div": 0.03123,
+     "query_id": "H4sIAAAAAAAAA1WNMQ6DQAwEvxK5pkoV0eUNPAA5FyeyZM4nnwlC6P4eQwVb7XpW6w2qo88V-g20OGuGHiql2fAlBK2DD4uTHQVfC42nfLIJnb5q62VnISxhYsTQ2K8wq00oO2T5yY4mjvvj3kLd8Staz5youqHchkXtDe0PwVUGCLEAAAA",
+     "saturated": false,
+     "step": "base",
+     "template": "base-ancestral-sword",
+     "total": 188,
+     "ts": "2026-12-17T08:05:47Z",
+     "verdict": {
+      "price": null,
+      "price_div": 0.031002047199427327,
+      "reason": "快速成交价低于最低挂单价 0.05 Div",
+      "verdict": "不值得"
+     },
+     "wall": 0.03123
+    }
+   },
+   "tag": null
+  },
   "base-ancestral-tiara": {
    "base_type": "Ancestral Tiara",
    "category": "armour",
@@ -477,56 +477,6 @@
    },
    "tag": null
   },
-  "base-antidote-charm": {
-   "base_type": "Antidote Charm",
-   "category": "flask",
-   "exclude_corrupted": false,
-   "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/C,含 C",
-   "ilvl_min": 82,
-   "kind": "base",
-   "note": "白装底子;每天抽一次一口价",
-   "rarity": "normal",
-   "steps": {
-    "base": {
-     "acct_top_share": 1.0,
-     "ask1": 0.23664999999999997,
-     "ask3": null,
-     "ask5": null,
-     "confidence": "C",
-     "cur_mix": {
-      "chaos": 1
-     },
-     "disp": null,
-     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNsQ6DMAxEfwV5ZupUsaF-SOWCaa06MXIMEkL5dxImuMm-d7rbITn6kqDbQWdnjdBBomEx_AhBbmFicbIz4NtM78t_OQd0-qptt55JMP1rh6Gx31lUCygVsqxSUeDiPx-5qD2nSqqPzqM6Na8fWoB8ACzkE4WvAAAA",
-     "fees": [
-      682
-     ],
-     "filters": [],
-     "floor_ids": [
-      "bf1e4fdc9505b7c3255b4161b608c38402d02012a7c8659538af2c971290e426"
-     ],
-     "n_dedup": 1,
-     "qf": null,
-     "qf_div": null,
-     "qp_div": null,
-     "query_id": "H4sIAAAAAAAAA1WNsQ6DMAxEfwV5ZupUsaF-SOWCaa06MXIMEkL5dxImuMm-d7rbITn6kqDbQWdnjdBBomEx_AhBbmFicbIz4NtM78t_OQd0-qptt55JMP1rh6Gx31lUCygVsqxSUeDiPx-5qD2nSqqPzqM6Na8fWoB8ACzkE4WvAAAA",
-     "saturated": false,
-     "step": "base",
-     "template": "base-antidote-charm",
-     "total": 1,
-     "ts": "2026-12-14T02:06:03Z",
-     "verdict": {
-      "price": null,
-      "price_div": null,
-      "reason": "可信度 C,样本不足或价格太分散",
-      "verdict": "需人工"
-     },
-     "wall": null
-    }
-   },
-   "tag": null
-  },
   "base-azure-amulet": {
    "base_type": "Azure Amulet",
    "category": "accessory",
@@ -575,6 +525,32 @@
      "wall": null
     }
    },
+   "tag": null
+  },
+  "base-balanced-longsword": {
+   "base_type": "Balanced Longsword",
+   "category": "weapon",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 81,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {},
+   "tag": null
+  },
+  "base-blacksteel-sabatons": {
+   "base_type": "Blacksteel Sabatons",
+   "category": "armour",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {},
    "tag": null
   },
   "base-bloodstone-amulet": {
@@ -671,6 +647,32 @@
    },
    "tag": null
   },
+  "base-cinquedea": {
+   "base_type": "Cinquedea",
+   "category": "weapon",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 81,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {},
+   "tag": null
+  },
+  "base-crescent-dagger": {
+   "base_type": "Crescent Dagger",
+   "category": "weapon",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {},
+   "tag": null
+  },
   "base-daggerfoot-shoes": {
    "base_type": "Daggerfoot Shoes",
    "category": "armour",
@@ -752,291 +754,69 @@
    },
    "tag": null
   },
-  "base-dousing-charm": {
-   "base_type": "Dousing Charm",
-   "category": "flask",
-   "exclude_corrupted": false,
-   "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/C,含 C",
-   "ilvl_min": 82,
-   "kind": "base",
-   "note": "白装底子;每天抽一次一口价",
-   "rarity": "normal",
-   "steps": {
-    "base": {
-     "acct_top_share": null,
-     "ask1": null,
-     "ask3": null,
-     "ask5": null,
-     "confidence": "C",
-     "cur_mix": {},
-     "disp": null,
-     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNsQ6DMAxEf6XyzMRUsbb_URlkqFUnQbZTCaH8OwkT3GTfO93tYI6eDYYd0uqcIgxgNGXFUQhKBzOLk54B31b6XP7LOaHTknS79cyC9msdisp-ZzFpQGmQ5S8NBa7-sy9V3TlVU--UjePyeH1RA5QDh1EvP64AAAA",
-     "fees": [],
-     "filters": [],
-     "floor_ids": [],
-     "n_dedup": 0,
-     "qf": null,
-     "qf_div": null,
-     "qp_div": null,
-     "query_id": "H4sIAAAAAAAAA1WNsQ6DMAxEf6XyzMRUsbb_URlkqFUnQbZTCaH8OwkT3GTfO93tYI6eDYYd0uqcIgxgNGXFUQhKBzOLk54B31b6XP7LOaHTknS79cyC9msdisp-ZzFpQGmQ5S8NBa7-sy9V3TlVU--UjePyeH1RA5QDh1EvP64AAAA",
-     "saturated": false,
-     "step": "base",
-     "template": "base-dousing-charm",
-     "total": 0,
-     "ts": "2026-12-14T08:05:56Z",
-     "verdict": {
-      "price": null,
-      "price_div": null,
-      "reason": "可信度 C,样本不足或价格太分散",
-      "verdict": "需人工"
-     },
-     "wall": null
-    }
-   },
-   "tag": null
-  },
-  "base-dueling-wand": {
-   "base_type": "Dueling Wand",
+  "base-desolate-crossbow": {
+   "base_type": "Desolate Crossbow",
    "category": "weapon",
    "exclude_corrupted": false,
-   "gate": "active",
-   "gate_reason": "最近 2 轮置信度 B/A",
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
-   "steps": {
-    "base": {
-     "acct_top_share": 0.1,
-     "ask1": 0.04657,
-     "ask3": 0.04657,
-     "ask5": 0.04657,
-     "confidence": "A",
-     "cur_mix": {
-      "chaos": 10
-     },
-     "disp": 1.0,
-     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNsQ6DMAxEf6XyzNQJMfcfGCtDDbJkkshxihDKv2OY4KY7v9N5h2xoJUO3Q0zGMUAHmcaiOAhBbWBiMdKrYFui7y3f7IhGc9TtsbMSJjc-oqhsTxiiLignZPnLiRb2e_uurub65a1PIeEwv3oMP6gHvkTICa4AAAA",
-     "fees": [
-      3780,
-      3780,
-      3780,
-      3780,
-      3780,
-      3780,
-      3780,
-      3780,
-      3780,
-      3780,
-      3780,
-      4438,
-      3780,
-      3780,
-      3780,
-      4438,
-      4438,
-      3780,
-      3780,
-      3780
-     ],
-     "filters": [],
-     "floor_ids": [
-      "1a0451bc36ce24b7e65e29e27e4c99716cd4f2534965c2039e449f7696308f2b",
-      "31eee03e3d57d4de3038ab3df64d59d017a0e6002cb4d0be612ae5f19c67f0fe",
-      "79bcb186f900a05e399670040b6ab461112786776395604120a506736a7d1f2e",
-      "c2772d2a491e88920fdc5a838993ea03faa71577655c555bcc873109616b7ea2",
-      "0035e158fe64636e011cc5bb1b17f550481bdffde2d66f61fece388689c54d94",
-      "a71dab988d0e07e0f24a7dd3c8772fbb267ac3f4d7647056d35441736ac29355",
-      "745a428db2854a0ac844445e18af5efaafeb669c35afe1ff95b0403087772734",
-      "37d08ab7b72bc8b2c1ee2f0f3d4aebca4c3bf4fdab699350acae6c347e71ed96",
-      "1de08e04672dbbd61967c0f3b1af0f192d61d2c3c40ce2b61ab1692ee9a282ca",
-      "08c39c872c4d4360374897132e2455713b72c0dfb4cd207e89540569e9c98cb4"
-     ],
-     "n_dedup": 19,
-     "qf": [
-      5,
-      "exalted"
-     ],
-     "qf_div": 0.040260491340504426,
-     "qp_div": 0.04657,
-     "query_id": "H4sIAAAAAAAAA1WNsQ6DMAxEf6XyzNQJMfcfGCtDDbJkkshxihDKv2OY4KY7v9N5h2xoJUO3Q0zGMUAHmcaiOAhBbWBiMdKrYFui7y3f7IhGc9TtsbMSJjc-oqhsTxiiLignZPnLiRb2e_uurub65a1PIeEwv3oMP6gHvkTICa4AAAA",
-     "saturated": false,
-     "step": "base",
-     "template": "base-dueling-wand",
-     "total": 105,
-     "ts": "2026-12-14T14:05:56Z",
-     "verdict": {
-      "price": null,
-      "price_div": 0.040260491340504426,
-      "reason": "快速成交价低于最低挂单价 0.05 Div",
-      "verdict": "不值得"
-     },
-     "wall": 0.04657
-    }
-   },
+   "steps": {},
    "tag": null
   },
-  "base-flowing-raiment": {
-   "base_type": "Flowing Raiment",
+  "base-drakeskin-boots": {
+   "base_type": "Drakeskin Boots",
    "category": "armour",
    "exclude_corrupted": false,
    "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/A,含 C",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
-   "steps": {
-    "base": {
-     "acct_top_share": 0.05,
-     "ask1": 0.04657,
-     "ask3": 0.04657,
-     "ask5": 0.04657,
-     "confidence": "A",
-     "cur_mix": {
-      "chaos": 10
-     },
-     "disp": 1.0,
-     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNQQ6DMAwEv1L5zIlTxQP6AD6AXGSQJSdGjtMKofydhBPsyd5Z7R6QHD0nGA7QzVkjDJBozoZfISgdLCxOdgV832i6_bdzRqdVbX_0oAXN1koMjf0Jo1pAaZDlJw0Frv67L1XdtVVTH9E_x_U1IgeKDuUEl-ZP_bEAAAA",
-     "fees": [
-      3632,
-      3632,
-      3632,
-      3632,
-      3850,
-      3632,
-      3632,
-      3632,
-      3632,
-      3632,
-      3632,
-      3632,
-      3632,
-      3632,
-      3632,
-      3632,
-      3886,
-      4576,
-      3632,
-      3632
-     ],
-     "filters": [],
-     "floor_ids": [
-      "578b5901c2edc1d4d6b2489473bfe2a3199d25bb07e166be38b2188fe17dc12d",
-      "ddeaaf9534431131b24026c4113254a2738068e92a3d89a5a7b87e56775b7168",
-      "ce21214ad878c77f1b165d3f3e9b302884660a5be4b5c48b291fbdb708cafa56",
-      "9bbb1326cf90932eae225af862568441ba02683682ebf89c93cbc51b69750a90",
-      "85e2bb07a054e7c42f54eef175b5e22c70ece9d52d13315670e4c6705862bce5",
-      "927a432c72e698fca040cc604af4d75845030d52b9ad3b2066f06814ea710aca",
-      "13173feac9c745fd7a7ac574177ee3f81f7282f51ee5522689cb1b03de36ef1a",
-      "3b7e1c06d485b766060280634e46fd4fda6c2bde8a7b6b7d6c14f17917aba699",
-      "220d6b7d4449cdfe4afad09f077c79445a2e22c6a19a5365cf60c5082f0eaf6b",
-      "ed280a6bdb2c1861eb6c1e33b8ce656dd87971dafdbc3dc0318087e1e6aa3c94"
-     ],
-     "n_dedup": 20,
-     "qf": [
-      5,
-      "exalted"
-     ],
-     "qf_div": 0.040260491340504426,
-     "qp_div": 0.04657,
-     "query_id": "H4sIAAAAAAAAA1WNQQ6DMAwEv1L5zIlTxQP6AD6AXGSQJSdGjtMKofydhBPsyd5Z7R6QHD0nGA7QzVkjDJBozoZfISgdLCxOdgV832i6_bdzRqdVbX_0oAXN1koMjf0Jo1pAaZDlJw0Frv67L1XdtVVTH9E_x_U1IgeKDuUEl-ZP_bEAAAA",
-     "saturated": false,
-     "step": "base",
-     "template": "base-flowing-raiment",
-     "total": 36,
-     "ts": "2026-12-14T14:05:56Z",
-     "verdict": {
-      "price": null,
-      "price_div": 0.040260491340504426,
-      "reason": "快速成交价低于最低挂单价 0.05 Div",
-      "verdict": "不值得"
-     },
-     "wall": 0.04657
-    }
-   },
+   "steps": {},
    "tag": null
   },
-  "base-flying-spear": {
-   "base_type": "Flying Spear",
+  "base-extravagant-crossbow": {
+   "base_type": "Extravagant Crossbow",
    "category": "weapon",
    "exclude_corrupted": false,
    "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/A,含 C",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 81,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {},
+   "tag": null
+  },
+  "base-falconer-s-jacket": {
+   "base_type": "Falconer's Jacket",
+   "category": "armour",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
-   "steps": {
-    "base": {
-     "acct_top_share": 0.1,
-     "ask1": 0.04657,
-     "ask3": 0.04657,
-     "ask5": 0.04657,
-     "confidence": "A",
-     "cur_mix": {
-      "chaos": 10
-     },
-     "disp": 1.0,
-     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNQQqFMAxEryJZu3L18QBewANIvkQJxLak8X-K9O5GVzqrmbxhckA2tD1Df0BMxjFAD5nmXfErBLWFhcVI74KVRNMjP-yMRmvU8tr5EyY3PqKobG8Yom4oF2T5yYU29vunq672_uWtQQqHtRkToUI9AaTQN7yuAAAA",
-     "fees": [
-      4397,
-      4397,
-      4397,
-      4397,
-      4397,
-      4397,
-      4397,
-      4703,
-      4397,
-      4397,
-      4397,
-      4397,
-      4397,
-      4397,
-      4397,
-      4397,
-      4791,
-      4397,
-      4397,
-      4397
-     ],
-     "filters": [],
-     "floor_ids": [
-      "0bda2a86233facafefe0c7fc6dbab3e5bda988502a6c507a735cc9459f6e696b",
-      "d9e215e9a373019cd3b0e235b20ffed1aa105cbd66d9d696c7c383f9a984dcf8",
-      "1e0949ada5b40e56b570de1817a15ae779f87af94ea5d672c6b843219ba0e4da",
-      "6f1b8bef06ac75382af4a255076e8e65a6495c24aad47fd2e89bb0d90eb3190f",
-      "767a61ba711901a4978fe17482a3a070bb5a46bcae590e60bf4b32b28f6f1378",
-      "5c0992833c11b305668b4aeb2bf65db5bffbdfaef40688c59a5d6c78c40ec59f",
-      "f9245d4967a9eb168fea23b4338c2ea6f83193e867dc9ffeafcb8eb3be7cba07",
-      "45170a994d652eba91443623bfa09fb80505d5ee0f9782d33380859cd22509cf",
-      "70ff2655930676909ecf5f3fa67c75fa1b13cdafe3b46da9aa192666b6d2b112",
-      "550e46a5ed6c44b6f7604f354f62fb663edf5d8d87acf6727243a344f38b2184"
-     ],
-     "n_dedup": 19,
-     "qf": [
-      5,
-      "exalted"
-     ],
-     "qf_div": 0.040260491340504426,
-     "qp_div": 0.04657,
-     "query_id": "H4sIAAAAAAAAA1WNQQqFMAxEryJZu3L18QBewANIvkQJxLak8X-K9O5GVzqrmbxhckA2tD1Df0BMxjFAD5nmXfErBLWFhcVI74KVRNMjP-yMRmvU8tr5EyY3PqKobG8Yom4oF2T5yYU29vunq672_uWtQQqHtRkToUI9AaTQN7yuAAAA",
-     "saturated": false,
-     "step": "base",
-     "template": "base-flying-spear",
-     "total": 72,
-     "ts": "2026-12-14T14:05:56Z",
-     "verdict": {
-      "price": null,
-      "price_div": 0.040260491340504426,
-      "reason": "快速成交价低于最低挂单价 0.05 Div",
-      "verdict": "不值得"
-     },
-     "wall": 0.04657
-    }
-   },
+   "steps": {},
+   "tag": null
+  },
+  "base-gemini-bow": {
+   "base_type": "Gemini Bow",
+   "category": "weapon",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {},
    "tag": null
   },
   "base-gemini-crossbow": {
@@ -1250,54 +1030,56 @@
    },
    "tag": null
   },
-  "base-golden-charm": {
-   "base_type": "Golden Charm",
-   "category": "flask",
+  "base-greatsword": {
+   "base_type": "Greatsword",
+   "category": "weapon",
    "exclude_corrupted": false,
    "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/C,含 C",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 79,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {},
+   "tag": null
+  },
+  "base-heavy-trap": {
+   "base_type": "Heavy Trap",
+   "category": "weapon",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
-   "steps": {
-    "base": {
-     "acct_top_share": 1.0,
-     "ask1": 0.09314,
-     "ask3": null,
-     "ask5": null,
-     "confidence": "C",
-     "cur_mix": {
-      "chaos": 1
-     },
-     "disp": null,
-     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNsQ6DMAxEfwV5ZupUsTL0MyoXTGvViZFjkBDKv5MwwU32vdPdDsnRlwTdDjo7a4QOEg2L4UcIcgsTi5OdAd9mel_-yzmg01dtu_VMgulfOwyN_c6iWkCpkGWVigIX__nIRe05VVIvlZFi0__QAuQDFuCCxa0AAAA",
-     "fees": [
-      819
-     ],
-     "filters": [],
-     "floor_ids": [
-      "ef8a0f2b61c79c9e3fdbd61a2b07716b1201f1f4b03cda006581cd4121c980a0"
-     ],
-     "n_dedup": 1,
-     "qf": null,
-     "qf_div": null,
-     "qp_div": null,
-     "query_id": "H4sIAAAAAAAAA1WNsQ6DMAxEfwV5ZupUsTL0MyoXTGvViZFjkBDKv5MwwU32vdPdDsnRlwTdDjo7a4QOEg2L4UcIcgsTi5OdAd9mel_-yzmg01dtu_VMgulfOwyN_c6iWkCpkGWVigIX__nIRe05VVIvlZFi0__QAuQDFuCCxa0AAAA",
-     "saturated": false,
-     "step": "base",
-     "template": "base-golden-charm",
-     "total": 1,
-     "ts": "2026-12-14T14:05:56Z",
-     "verdict": {
-      "price": null,
-      "price_div": null,
-      "reason": "可信度 C,样本不足或价格太分散",
-      "verdict": "需人工"
-     },
-     "wall": null
-    }
-   },
+   "steps": {},
+   "tag": null
+  },
+  "base-holy-longsword": {
+   "base_type": "Holy Longsword",
+   "category": "weapon",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 81,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {},
+   "tag": null
+  },
+  "base-imperial-greathelm": {
+   "base_type": "Imperial Greathelm",
+   "category": "armour",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {},
    "tag": null
   },
   "base-jade-amulet": {
@@ -1355,6 +1137,32 @@
      "wall": null
     }
    },
+   "tag": null
+  },
+  "base-kamasan-tiara": {
+   "base_type": "Kamasan Tiara",
+   "category": "armour",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {},
+   "tag": null
+  },
+  "base-khanda": {
+   "base_type": "Khanda",
+   "category": "weapon",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 81,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {},
    "tag": null
   },
   "base-lapis-amulet": {
@@ -1489,6 +1297,58 @@
    },
    "tag": null
   },
+  "base-maji-talisman": {
+   "base_type": "Maji Talisman",
+   "category": "weapon",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {},
+   "tag": null
+  },
+  "base-massive-mitts": {
+   "base_type": "Massive Mitts",
+   "category": "armour",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 81,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {},
+   "tag": null
+  },
+  "base-masterwork-trap": {
+   "base_type": "Masterwork Trap",
+   "category": "weapon",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {},
+   "tag": null
+  },
+  "base-mechanised-trap": {
+   "base_type": "Mechanised Trap",
+   "category": "weapon",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {},
+   "tag": null
+  },
   "base-obliterator-bow": {
    "base_type": "Obliterator Bow",
    "category": "weapon",
@@ -1571,86 +1431,17 @@
    },
    "tag": null
   },
-  "base-paralysing-staff": {
-   "base_type": "Paralysing Staff",
+  "base-ornate-knife": {
+   "base_type": "Ornate Knife",
    "category": "weapon",
    "exclude_corrupted": false,
    "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/A,含 C",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
-   "steps": {
-    "base": {
-     "acct_top_share": 0.1,
-     "ask1": 0.032808958446786204,
-     "ask3": 0.04104,
-     "ask5": 0.04104,
-     "confidence": "A",
-     "cur_mix": {
-      "chaos": 8,
-      "exalted": 2
-     },
-     "disp": 1.250877868206757,
-     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNwQqEMAxEf0Vy9rSnxa8Q9gOWrKQSiG1J40qR_rvRk85pJm-Y7FAMbS0w7JCycYowQKFpVfwJQeshsBjpVbCa6XvLNzuh0Zy0PnY2wuzGRxSV7Qlj0gXlhCx_OdHCfn-_mqu_fnlrREWphePcfQxDgHYA-MYyirIAAAA",
-     "fees": [
-      6423,
-      5471,
-      5471,
-      5964,
-      6423,
-      5854,
-      5471,
-      6423,
-      5471,
-      5471,
-      5471,
-      5471,
-      5471,
-      5471,
-      5471,
-      5471,
-      5471,
-      7003,
-      5471,
-      5471
-     ],
-     "filters": [],
-     "floor_ids": [
-      "7d09b2e99f957422848940803dbcad614ba383640ded50bbf3f4f651c00ae5e7",
-      "95d01b65845eed90c2e90705944421d10c939266738b83c9b48309d181475d64",
-      "c757c7fb9f908d4d86da8f4198522d806677fe77640c3546aa5efeda5008bec7",
-      "991b7be75fba16b983e9aade2693d3feb9bd0c448dc2fa2e135553d57fb53644",
-      "42488c7468d1b45b13fed6ea7055af6b485d7b75f951b2dc5c1d745ff19e0ef6",
-      "ab914ab3879d6138bf939987aa17e4e50826c96bb4dbe3d841b5452d2cf36bc2",
-      "ef41a6a3ec99ca45386482fa37f86f6e16973354e5c1deee08ad54130ab193c3",
-      "1d3edba648c1eb3f1e7065e9ba6a89718a32cb67e0a3a18ce3cfc9570ad4aa16",
-      "83b42bb290ad5b1c8dd2549ab636ab438686d818885496a587e5e935968512a9",
-      "b5947a6d566f2c266662b212f9025d4bec3ce902545b68f06fb44fb453752a12"
-     ],
-     "n_dedup": 19,
-     "qf": [
-      5,
-      "exalted"
-     ],
-     "qf_div": 0.032808958446786204,
-     "qp_div": 0.04104,
-     "query_id": "H4sIAAAAAAAAA1WNwQqEMAxEf0Vy9rSnxa8Q9gOWrKQSiG1J40qR_rvRk85pJm-Y7FAMbS0w7JCycYowQKFpVfwJQeshsBjpVbCa6XvLNzuh0Zy0PnY2wuzGRxSV7Qlj0gXlhCx_OdHCfn-_mqu_fnlrREWphePcfQxDgHYA-MYyirIAAAA",
-     "saturated": false,
-     "step": "base",
-     "template": "base-paralysing-staff",
-     "total": 49,
-     "ts": "2026-12-15T02:05:58Z",
-     "verdict": {
-      "price": null,
-      "price_div": 0.032808958446786204,
-      "reason": "快速成交价低于最低挂单价 0.05 Div",
-      "verdict": "不值得"
-     },
-     "wall": 0.04104
-    }
-   },
+   "steps": {},
    "tag": null
   },
   "base-pearl-ring": {
@@ -1793,87 +1584,6 @@
    },
    "tag": null
   },
-  "base-polished-bracers": {
-   "base_type": "Polished Bracers",
-   "category": "armour",
-   "exclude_corrupted": false,
-   "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/A,含 C",
-   "ilvl_min": 82,
-   "kind": "base",
-   "note": "白装底子;每天抽一次一口价",
-   "rarity": "normal",
-   "steps": {
-    "base": {
-     "acct_top_share": 0.05,
-     "ask1": 0.04104,
-     "ask3": 0.04104,
-     "ask5": 0.04104,
-     "confidence": "A",
-     "cur_mix": {
-      "chaos": 10
-     },
-     "disp": 1.0,
-     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNsQ6DMAxEfwV5ZupUMfIF_YPKTU1rycHIcZAQyr-TMMFNPr_T3Q7J0XOCYQddnHWGARKFbPgRgtLDxOJkZ8C3hd4XfzkDOv3UtlsPWtRsrcTQ2O9wVosoDbKs0lDk-n8-SlV_btXUS4XTn77daBjaVjkAAsp4hLIAAAA",
-     "fees": [
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2636,
-      2179
-     ],
-     "filters": [],
-     "floor_ids": [
-      "f4865437674f332aec028c64ce4dbaa8020ea0dfcc6c4bf8a28438e044bdc357",
-      "2a3bfd693f32242790fa8e555ffa9ea386db50080c1fc1d9d9c43a766b68b0b1",
-      "2daf0cb92a881835d0f652c0830d4dc285dd290a43a72d932de197ea1276b1c2",
-      "25be797c886513edc2a7c99856d4b13eece3e19243e8153bb1a80f534eebba96",
-      "82243c24ff87037929312eb8b74df242cf8c1b6e8558e8e2a0324133f334e36f",
-      "9de0a8de24f00bc736e9030a83332f3e43272dd1c72cdb422931a8c08996e455",
-      "b44a12711871af78ec9f45f51fc05fe84e917678c5eb798848c53d4574dac1c7",
-      "fd7960722f6187abdbebddd8c2cf3d4ea3d4016705cc878459f0d7134d7e9049",
-      "f61bb4d1b38a7d50b1eb687bd89166ae1cd7f377f1847a449b4a5f8a22cd238a",
-      "f79615e9e254c36d4577b3d0a9b85db71f13f4aa15b0772749352e5e863f0c7f"
-     ],
-     "n_dedup": 20,
-     "qf": [
-      5,
-      "exalted"
-     ],
-     "qf_div": 0.032808958446786204,
-     "qp_div": 0.04104,
-     "query_id": "H4sIAAAAAAAAA1WNsQ6DMAxEfwV5ZupUMfIF_YPKTU1rycHIcZAQyr-TMMFNPr_T3Q7J0XOCYQddnHWGARKFbPgRgtLDxOJkZ8C3hd4XfzkDOv3UtlsPWtRsrcTQ2O9wVosoDbKs0lDk-n8-SlV_btXUS4XTn77daBjaVjkAAsp4hLIAAAA",
-     "saturated": false,
-     "step": "base",
-     "template": "base-polished-bracers",
-     "total": 54,
-     "ts": "2026-12-15T02:05:58Z",
-     "verdict": {
-      "price": null,
-      "price_div": 0.032808958446786204,
-      "reason": "快速成交价低于最低挂单价 0.05 Div",
-      "verdict": "不值得"
-     },
-     "wall": 0.04104
-    }
-   },
-   "tag": null
-  },
   "base-prismatic-ring": {
    "base_type": "Prismatic Ring",
    "category": "accessory",
@@ -1955,71 +1665,17 @@
    },
    "tag": null
   },
-  "base-ruby-charm": {
-   "base_type": "Ruby Charm",
-   "category": "flask",
+  "base-ritual-dagger": {
+   "base_type": "Ritual Dagger",
+   "category": "weapon",
    "exclude_corrupted": false,
    "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/C,含 C",
-   "ilvl_min": 81,
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
-   "steps": {
-    "base": {
-     "acct_top_share": 0.375,
-     "ask1": 0.04104,
-     "ask3": 0.4104,
-     "ask5": 1.0,
-     "confidence": "C",
-     "cur_mix": {
-      "chaos": 2,
-      "divine": 3,
-      "exalted": 1
-     },
-     "disp": 24.366471734892787,
-     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNMQ6EMAwEv4Jc09AhWn7AB04GmcM6hyDHOSlC-TsJFWxl76x2TwiGFgMMJ_jD2O8wQKAlKs5CkFtYWYz0Dlg66PP4H-eCRl-v6dWzCoZf7VBUtjfbvTqUCln-UpHj4vddLmrvqZKa4pyacUN1kC8-ftUJqwAAAA",
-     "fees": [
-      531,
-      531,
-      531,
-      531,
-      531,
-      531,
-      531,
-      546
-     ],
-     "filters": [],
-     "floor_ids": [
-      "ca3b35a307ea08ded61ba285fc3616c9e319c9e15a8f9456d59acab31202c349",
-      "8b81684dc4f44ba2b24480a270ed9fb322f86d674ab6a0124209958cec21a08a",
-      "54b08d25073becf3fa5f3524016883a39ec13c6577ecf86c7e82ae0455681c8a",
-      "6ba4c452e6e008d1ab8876d58bc6d78eb6ba987d478eb48b9955858935b94748",
-      "febcbf341c2e40d6b411c77959170c496deea988eb2002403be22bcca58a72b9",
-      "ff66d179b51ae31fe93b2f01fa5595e12083bd206701ae1cdf15f513b1d5fc25"
-     ],
-     "n_dedup": 6,
-     "qf": [
-      7,
-      "chaos"
-     ],
-     "qf_div": 0.2964846967725701,
-     "qp_div": 1.0,
-     "query_id": "H4sIAAAAAAAAA1WNMQ6EMAwEv4Jc09AhWn7AB04GmcM6hyDHOSlC-TsJFWxl76x2TwiGFgMMJ_jD2O8wQKAlKs5CkFtYWYz0Dlg66PP4H-eCRl-v6dWzCoZf7VBUtjfbvTqUCln-UpHj4vddLmrvqZKa4pyacUN1kC8-ftUJqwAAAA",
-     "saturated": false,
-     "step": "base",
-     "template": "base-ruby-charm",
-     "total": 8,
-     "ts": "2026-12-15T02:05:58Z",
-     "verdict": {
-      "price": null,
-      "price_div": null,
-      "reason": "可信度 C,样本不足或价格太分散",
-      "verdict": "需人工"
-     },
-     "wall": 1.0
-    }
-   },
+   "steps": {},
    "tag": null
   },
   "base-ruby-ring": {
@@ -2085,86 +1741,17 @@
    },
    "tag": null
   },
-  "base-sacred-focus": {
-   "base_type": "Sacred Focus",
-   "category": "armour",
+  "base-sanctified-staff": {
+   "base_type": "Sanctified Staff",
+   "category": "weapon",
    "exclude_corrupted": false,
    "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/A,含 C",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
-   "steps": {
-    "base": {
-     "acct_top_share": 0.1,
-     "ask1": 0.026247166757428962,
-     "ask3": 0.04104,
-     "ask5": 0.04104,
-     "confidence": "A",
-     "cur_mix": {
-      "chaos": 9,
-      "exalted": 1
-     },
-     "disp": 1.5635973352584462,
-     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WOQQqEMAxFrzJk7WpW4gHmAh5giJ0ogdRImg6I9O62rjSr_LzP_zkgOXpOMBygm7OuMECikA0nISgdzCxOdhl83-h707c1oNOitj9y0KJmayGGxv6Eq1pEaZDlLw1Frvf-Xep0V1d1jRiMfq-PhvpjOQHP0rKJrgAAAA",
-     "fees": [
-      2468,
-      2468,
-      2468,
-      2468,
-      2468,
-      2986,
-      2468,
-      2468,
-      2468,
-      2468,
-      2468,
-      2468,
-      2468,
-      2468,
-      2468,
-      2690,
-      2468,
-      2468,
-      2468,
-      2986
-     ],
-     "filters": [],
-     "floor_ids": [
-      "37e03f9b7580da79b0759c14fed8b2cfc183bcc7d7cc6c0a8b7be67b00bed7c9",
-      "dc21dd77742863d0319f8ec22c679296338a71569e01cfba89b2a02488deffff",
-      "6a7a709f751caefd961c914bd4da8169c84a4704c0c074553b01c96ac7a95413",
-      "5d0f049980a9a18b73d46ddccb5bf71b939441af2ee76b65418927c02450f87c",
-      "cc790e932692d17cbd11c3e5837dc195e95bbcea517a6aad8473a692519230f8",
-      "f2803061ffb9b1b4655b47cc351c884127a21d14c84bdef7787a78652c88e541",
-      "c772b78bae0e407921a1a60c474d7f2c9042087987e751ccc2ebcaad6e260b24",
-      "a09a0ebc93fdd63b7caa67dfb46c81c78625d428a865142381788bca267c7588",
-      "9edf4b1f2ec0f3607fa2d7795725aefc0a3b82294e7d3fc0d36f77a38a041581",
-      "49e0ae2ed5499d02155c881c2b8976d78c4e3d1dd285e838f0199fc34e0bfab0"
-     ],
-     "n_dedup": 19,
-     "qf": [
-      5,
-      "exalted"
-     ],
-     "qf_div": 0.032808958446786204,
-     "qp_div": 0.04104,
-     "query_id": "H4sIAAAAAAAAA1WOQQqEMAxFrzJk7WpW4gHmAh5giJ0ogdRImg6I9O62rjSr_LzP_zkgOXpOMBygm7OuMECikA0nISgdzCxOdhl83-h707c1oNOitj9y0KJmayGGxv6Eq1pEaZDlLw1Frvf-Xep0V1d1jRiMfq-PhvpjOQHP0rKJrgAAAA",
-     "saturated": false,
-     "step": "base",
-     "template": "base-sacred-focus",
-     "total": 82,
-     "ts": "2026-12-15T02:05:58Z",
-     "verdict": {
-      "price": null,
-      "price_div": 0.032808958446786204,
-      "reason": "快速成交价低于最低挂单价 0.05 Div",
-      "verdict": "不值得"
-     },
-     "wall": 0.04104
-    }
-   },
+   "steps": {},
    "tag": null
   },
   "base-sapphire-ring": {
@@ -2241,166 +1828,17 @@
    },
    "tag": null
   },
-  "base-sekhema-sandals": {
-   "base_type": "Sekhema Sandals",
-   "category": "armour",
-   "exclude_corrupted": false,
-   "gate": "active",
-   "gate_reason": "最近 2 轮置信度 B/A",
-   "ilvl_min": 82,
-   "kind": "base",
-   "note": "白装底子;每天抽一次一口价",
-   "rarity": "normal",
-   "steps": {
-    "base": {
-     "acct_top_share": 0.1,
-     "ask1": 0.57456,
-     "ask3": 0.6156,
-     "ask5": 0.6156,
-     "confidence": "A",
-     "cur_mix": {
-      "chaos": 10
-     },
-     "disp": 1.0714285714285716,
-     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNQQ6DMAwEv1L5zKmnim_wAORSt1g4MXKcSgjl7yScYE_2zmp3h-ToOUG_g67OGqGHRFM2fAtB6eDL4mRnwLeVxst_OSd0-qlttx60oNlaiaGx32FUCygNsvylocDVfz1LVXdu1dRAy0wBHwPGD0qCcgDC0hXTsQAAAA",
-     "fees": [
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179
-     ],
-     "filters": [],
-     "floor_ids": [
-      "6f9d9035f8ecad1a19516bd0c173e977d7ca71272c67c3ea141f292d7e20b807",
-      "5e1223e1af1eb549da4b9f862c53fed35b88c5353e0f286c7f543ef875ad6692",
-      "7ca22af15eac0a3b2f5cc85d1a4104fb5e53e4f26834114d355e2d6e0b83e25a",
-      "0886381cf91b1954bea30eb84e674e9a23637460f05353edb496a015daf1ee59",
-      "2fbbffbb8814d4e68b8afe2d9b8923421381023639057f2761502b85a5970744",
-      "edb775a22b0cc527316a1461ffd911e372c145250aa0486d9617e6147bbd21ba",
-      "03a5777dd5db190ce1176986cd58dc19d983028e93cb212a1a83c1415026fe35",
-      "dca6e6a39c92bd3c93e5a769ff4705547f391061722fcd23105463adab20c538",
-      "0676ff814c541c67a64e89cfe3f0dd9946186d4ad3efdd0a7a53ed45227323dc",
-      "e59d61f53c5c21ab0943e3abadb855e560a4bc13487a0c977192a0851ed91cd0"
-     ],
-     "n_dedup": 19,
-     "qf": [
-      10,
-      "chaos"
-     ],
-     "qf_div": 0.4235495668179573,
-     "qp_div": 0.6156,
-     "query_id": "H4sIAAAAAAAAA1WNQQ6DMAwEv1L5zKmnim_wAORSt1g4MXKcSgjl7yScYE_2zmp3h-ToOUG_g67OGqGHRFM2fAtB6eDL4mRnwLeVxst_OSd0-qlttx60oNlaiaGx32FUCygNsvylocDVfz1LVXdu1dRAy0wBHwPGD0qCcgDC0hXTsQAAAA",
-     "saturated": false,
-     "step": "base",
-     "template": "base-sekhema-sandals",
-     "total": 53,
-     "ts": "2026-12-15T02:05:58Z",
-     "verdict": {
-      "price": "10C(同档 10/10 标 C)",
-      "price_div": 0.4235495668179573,
-      "reason": "可信度 A",
-      "verdict": "值得"
-     },
-     "wall": 0.6156
-    }
-   },
-   "tag": null
-  },
-  "base-sinister-quarterstaff": {
-   "base_type": "Sinister Quarterstaff",
+  "base-siege-crossbow": {
+   "base_type": "Siege Crossbow",
    "category": "weapon",
    "exclude_corrupted": false,
-   "gate": "active",
-   "gate_reason": "最近 2 轮置信度 B/A",
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
-   "steps": {
-    "base": {
-     "acct_top_share": 0.05,
-     "ask1": 0.03808,
-     "ask3": 0.07616,
-     "ask5": 0.07616,
-     "confidence": "A",
-     "cur_mix": {
-      "chaos": 10
-     },
-     "disp": 2.0,
-     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNQQrDMAwEv1J0zqmnkF-UPKAoQS4CxTay3BKC_145p0Sn1c6ye0AxtFpgOiBl4xRhgkJrVVyEoA0QWIz0DNie6X35L3JFo0_S_dbzI8wuvERR2e4wJt1QOmT5Skcbuz8-m99wbnlq5sjFRx6vitrHDEOA9gdh6TUntwAAAA",
-     "fees": [
-      4860,
-      4860,
-      4860,
-      4860,
-      4860,
-      4860,
-      4860,
-      4860,
-      4860,
-      4860,
-      4860,
-      4860,
-      4860,
-      5978,
-      5151,
-      6075,
-      5880,
-      4860,
-      4860,
-      4860
-     ],
-     "filters": [],
-     "floor_ids": [
-      "4c828224a20d4f254ca2bfdf642989bef78c1f26fcd2ed7e86793275962475a4",
-      "3da34097b9d33f193420abf3e339b2b5830cc3ff9faf2a31b7e617309c670e7f",
-      "d84a183329421366ca27ecbac2a312161e10acfb157ced471013b2b1d18eb989",
-      "f03b97d3248048acd26fa39769f74fef5ac46ed8fe5e4a3a55c801ba32efda63",
-      "6aaa29c1d3240366967cf6c8a2d3da45c9c5806f71a3ea01a82374e69094c221",
-      "b54b7e5380f040f1d37ab3084174a660a4977c2d9b45f078266583e37eb8a600",
-      "d2725d6a930da84088f8cc1e145e94365ff2e4322600890fad9fa349bc74be44",
-      "337311479a1c95dd818992241d6cde60a67b850667358a95c29d0c7f407138ec",
-      "ff9065cd811d7f4933c5286578c31cebf4879e3579f2ba7333b299c7fb6a57e7",
-      "e41e8f21708cb9e482663d2ba1a4863470e91b2bc1da6b0a1b317a06d1f69c81"
-     ],
-     "n_dedup": 20,
-     "qf": [
-      1,
-      "chaos"
-     ],
-     "qf_div": 0.039204535300051586,
-     "qp_div": 0.07616,
-     "query_id": "H4sIAAAAAAAAA1WNQQrDMAwEv1J0zqmnkF-UPKAoQS4CxTay3BKC_145p0Sn1c6ye0AxtFpgOiBl4xRhgkJrVVyEoA0QWIz0DNie6X35L3JFo0_S_dbzI8wuvERR2e4wJt1QOmT5Skcbuz8-m99wbnlq5sjFRx6vitrHDEOA9gdh6TUntwAAAA",
-     "saturated": false,
-     "step": "base",
-     "template": "base-sinister-quarterstaff",
-     "total": 119,
-     "ts": "2026-12-15T14:05:56Z",
-     "verdict": {
-      "price": null,
-      "price_div": 0.039204535300051586,
-      "reason": "快速成交价低于最低挂单价 0.05 Div",
-      "verdict": "不值得"
-     },
-     "wall": 0.07616
-    }
-   },
+   "steps": {},
    "tag": null
   },
   "base-sirenscale-gloves": {
@@ -2566,83 +2004,17 @@
    },
    "tag": null
   },
-  "base-soaring-spear": {
-   "base_type": "Soaring Spear",
-   "category": "weapon",
+  "base-slipstrike-vest": {
+   "base_type": "Slipstrike Vest",
+   "category": "armour",
    "exclude_corrupted": false,
    "gate": "trial",
-   "gate_reason": "地板价等于最小计价单位(模板太宽,需收窄)",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
-   "steps": {
-    "base": {
-     "acct_top_share": 0.1,
-     "ask1": 0.006634810818684192,
-     "ask3": 0.006634810818684192,
-     "ask5": 0.02653924327473677,
-     "confidence": "C",
-     "cur_mix": {
-      "chaos": 4,
-      "exalted": 6
-     },
-     "disp": 4.0,
-     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNQQ6EQAgEv2I4e9rTxm_4AMMaNCQ4TBhcY8z8XfSknBqq6T6gOPpaoDtAs7Mm6KDQuBr-hKC2MLE42W3wPdPw2B9yRKdZbX_lbIQ5RIQYGvsbJrUF5YIsf7nQwnH_fmpMe3eFq9f4THPTZ0KDegIwzUSzrwAAAA",
-     "fees": [
-      3794,
-      3794,
-      3794,
-      3794,
-      3794,
-      3794,
-      3794,
-      3794,
-      3794,
-      3794,
-      3794,
-      4059,
-      3794,
-      3794,
-      3794,
-      3794,
-      3794,
-      3794,
-      3794,
-      3794
-     ],
-     "filters": [],
-     "floor_ids": [
-      "a394b965e50c87b5998070c6ab496c51198ec9bcdaef503b3500e17d55d18d53",
-      "eaceca2a19a95fcbb84feaff14defca121276ca351bb066f188384e4920d5898",
-      "161cb4cfb01b5ed96931dc81909f3a653831a3960442ca69941a12bf12624146",
-      "a4133390fde320daee99cfe3e0bfaf0d4caa32585af7348621f8efc235ebfd7d",
-      "d7e83a3fff4affe021a4c1adf7b35cbfc6db86c813f1bbdcf46f413932f2a014",
-      "fb631b8454677a50c95b9443cd9abcd7b219837212d0febfe1cb9a194e247f4f",
-      "e5d86bebb0a66f5a93859751dcdb82b3b596d90b6e25640aeaf7cf0a17ce0e16",
-      "b51ef1b2edd05728460ab668ba0b40bccb22f9526be7acb904393660cab39d67",
-      "a3819e1d45415ac1bc9bbc6ff3b2490abc31226da42a2a99e06baffca899fc49",
-      "c9b8dadfcc85eb4305a8952eeda4a2e183822004f35ce713eced55ea725c4215"
-     ],
-     "n_dedup": 19,
-     "qf": null,
-     "qf_div": null,
-     "qp_div": 0.006634810818684192,
-     "query_id": "H4sIAAAAAAAAA1WNQQ6EQAgEv2I4e9rTxm_4AMMaNCQ4TBhcY8z8XfSknBqq6T6gOPpaoDtAs7Mm6KDQuBr-hKC2MLE42W3wPdPw2B9yRKdZbX_lbIQ5RIQYGvsbJrUF5YIsf7nQwnH_fmpMe3eFq9f4THPTZ0KDegIwzUSzrwAAAA",
-     "saturated": true,
-     "step": "base",
-     "template": "base-soaring-spear",
-     "total": 104,
-     "ts": "2026-12-15T14:05:56Z",
-     "verdict": {
-      "price": null,
-      "price_div": null,
-      "reason": "可信度 C,样本不足或价格太分散",
-      "verdict": "需人工"
-     },
-     "wall": 0.006634810818684192
-    }
-   },
+   "steps": {},
    "tag": null
   },
   "base-solar-amulet": {
@@ -2721,69 +2093,17 @@
    },
    "tag": null
   },
-  "base-staunching-charm": {
-   "base_type": "Staunching Charm",
-   "category": "flask",
+  "base-spectral-kris": {
+   "base_type": "Spectral Kris",
+   "category": "weapon",
    "exclude_corrupted": false,
    "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/B,含 C",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
-   "steps": {
-    "base": {
-     "acct_top_share": 0.2857142857142857,
-     "ask1": 0.11424000000000001,
-     "ask3": 0.1904,
-     "ask5": 0.41888000000000003,
-     "confidence": "B",
-     "cur_mix": {
-      "chaos": 5,
-      "divine": 1
-     },
-     "disp": 3.6666666666666665,
-     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNsQ6DMAxEfwV5ZmKqWPmEfkBlIgNWnQQ5TiWE8u9NmOAm-97p7oRkaDnBeELcjWOAERK5rDgLQelhYTHSK2DHTp_bfzsdGq1Rj0fPIpi-rUNR2Z4sRPUoDbL8pCHP1X8Npaq_pmrqbZiD2zis3bSheih_uxFNw7EAAAA",
-     "fees": [
-      682,
-      682,
-      682,
-      682,
-      682,
-      682,
-      682
-     ],
-     "filters": [],
-     "floor_ids": [
-      "04deacc8caf5a5dcff715d20b0e42633c856f2e7992bfb2739f4052116c82394",
-      "efc60350e96922f8b125bad56436d9e163434b7208388dd89f3ceec1274833cb",
-      "21422be0edb9a1a583c49ccf2d4edc4625fdd70aa2ef3ffce732679d494e703b",
-      "a206c5a57000488bfb695b37326aaad4eea3bf0859b2c4fb7f4fa537d5a1ad1a",
-      "c676c4c9bcd61667bafa5d315592f8b69fc2a5444772269783d43a0ad4867407",
-      "0ea7b6c729a1e44c5ea6ffb0f89d95d083361b93b59dd697fe5cc0a5da40ffc2"
-     ],
-     "n_dedup": 6,
-     "qf": [
-      3,
-      "chaos"
-     ],
-     "qf_div": 0.11761360590015477,
-     "qp_div": 0.41888000000000003,
-     "query_id": "H4sIAAAAAAAAA1WNsQ6DMAxEfwV5ZmKqWPmEfkBlIgNWnQQ5TiWE8u9NmOAm-97p7oRkaDnBeELcjWOAERK5rDgLQelhYTHSK2DHTp_bfzsdGq1Rj0fPIpi-rUNR2Z4sRPUoDbL8pCHP1X8Npaq_pmrqbZiD2zis3bSheih_uxFNw7EAAAA",
-     "saturated": false,
-     "step": "base",
-     "template": "base-staunching-charm",
-     "total": 7,
-     "ts": "2026-12-15T14:05:56Z",
-     "verdict": {
-      "price": "3C(同档 5/6 标 C)",
-      "price_div": 0.11761360590015477,
-      "reason": "可信度 B",
-      "verdict": "值得"
-     },
-     "wall": null
-    }
-   },
+   "steps": {},
    "tag": null
   },
   "base-stellar-amulet": {
@@ -2860,122 +2180,56 @@
    },
    "tag": null
   },
-  "base-stone-charm": {
-   "base_type": "Stone Charm",
-   "category": "flask",
+  "base-storm-dagger": {
+   "base_type": "Storm Dagger",
+   "category": "weapon",
    "exclude_corrupted": false,
    "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/C,含 C",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
-   "steps": {
-    "base": {
-     "acct_top_share": 0.25,
-     "ask1": 0.1904,
-     "ask3": 0.34272,
-     "ask5": null,
-     "confidence": "C",
-     "cur_mix": {
-      "chaos": 4
-     },
-     "disp": null,
-     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNsQ6DMAxEf6XyzMRUsfYT-gHIRaZYdWLkmEoI5d9JMsFN9r3T3QHJ0bcEwwG6OmuEARJNm-FHCHIHM4uTtYDvK42X_3JO6PRV2289s2D61Q5DY7-zqBZQKmT5S0WBi__sc1HXpkrq7Rrp8VrQAuQTJbmUj6wAAAA",
-     "fees": [
-      546,
-      546,
-      546,
-      546
-     ],
-     "filters": [],
-     "floor_ids": [
-      "288fdb50a88a97094bbdd4ed62cf13370f5e5d4c907371d6fd41dcbb83e8b6b8",
-      "05767c36b5017e89b55db353b0cd249f0bd11d85c45d3bec2b45061ee9a3244f",
-      "9d1f7486c032efb6d913ac1eaf6d2e65868cb3c304f941d00b79446d5b88d511",
-      "dc6909d44450eb46f913f7f6fe495534e9533685f91f66e57e4db3939dec1f05"
-     ],
-     "n_dedup": 4,
-     "qf": [
-      7,
-      "chaos"
-     ],
-     "qf_div": 0.2744317471003611,
-     "qp_div": null,
-     "query_id": "H4sIAAAAAAAAA1WNsQ6DMAxEf6XyzMRUsfYT-gHIRaZYdWLkmEoI5d9JMsFN9r3T3QHJ0bcEwwG6OmuEARJNm-FHCHIHM4uTtYDvK42X_3JO6PRV2289s2D61Q5DY7-zqBZQKmT5S0WBi__sc1HXpkrq7Rrp8VrQAuQTJbmUj6wAAAA",
-     "saturated": false,
-     "step": "base",
-     "template": "base-stone-charm",
-     "total": 4,
-     "ts": "2026-12-15T14:05:56Z",
-     "verdict": {
-      "price": null,
-      "price_div": null,
-      "reason": "可信度 C,样本不足或价格太分散",
-      "verdict": "需人工"
-     },
-     "wall": null
-    }
-   },
+   "steps": {},
    "tag": null
   },
-  "base-thawing-charm": {
-   "base_type": "Thawing Charm",
-   "category": "flask",
+  "base-swiftstalker-coat": {
+   "base_type": "Swiftstalker Coat",
+   "category": "armour",
    "exclude_corrupted": false,
    "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/C,含 C",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 81,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {},
+   "tag": null
+  },
+  "base-tasalian-focus": {
+   "base_type": "Tasalian Focus",
+   "category": "armour",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
-   "steps": {
-    "base": {
-     "acct_top_share": 0.25,
-     "ask1": 0.1904,
-     "ask3": 0.30464,
-     "ask5": null,
-     "confidence": "C",
-     "cur_mix": {
-      "chaos": 4
-     },
-     "disp": null,
-     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNsQ6EMAxDfwVlZmI6sfIL7CiHAkSkLUrDnRDqv9MygafEz7JPiIa2R2hPCJtx8NBCpHFX_ApBqmFiMdI7YMdGw-N_nCMazUGPV88kGNfSoahsb-aDOpQCWX5SkOPsf5qUVd9TOdUv-Gc_V92C6iBdO5M4aa4AAAA",
-     "fees": [
-      682,
-      682,
-      682,
-      682
-     ],
-     "filters": [],
-     "floor_ids": [
-      "7bd843ddf5829906dbccf90434848ffd39e9d27efbbd36f0fbb923fcf5ff9da8",
-      "9aeba10f924225ce8be19c12a250ec48d40b8ac62ba7b18dcabf407de1d0eb52",
-      "5b78c71c3045f640f19a83fed17da0676b354f4682145d528a66453214ef0673",
-      "f005ce90bc81e964dd9953cc6d3cef8502be86d1250fc5ff7ad3297be906cfed"
-     ],
-     "n_dedup": 4,
-     "qf": [
-      7,
-      "chaos"
-     ],
-     "qf_div": 0.2744317471003611,
-     "qp_div": null,
-     "query_id": "H4sIAAAAAAAAA1WNsQ6EMAxDfwVlZmI6sfIL7CiHAkSkLUrDnRDqv9MygafEz7JPiIa2R2hPCJtx8NBCpHFX_ApBqmFiMdI7YMdGw-N_nCMazUGPV88kGNfSoahsb-aDOpQCWX5SkOPsf5qUVd9TOdUv-Gc_V92C6iBdO5M4aa4AAAA",
-     "saturated": false,
-     "step": "base",
-     "template": "base-thawing-charm",
-     "total": 4,
-     "ts": "2026-12-15T14:05:56Z",
-     "verdict": {
-      "price": null,
-      "price_div": null,
-      "reason": "可信度 C,样本不足或价格太分散",
-      "verdict": "需人工"
-     },
-     "wall": null
-    }
-   },
+   "steps": {},
+   "tag": null
+  },
+  "base-tawhoan-tower-shield": {
+   "base_type": "Tawhoan Tower Shield",
+   "category": "armour",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {},
    "tag": null
   },
   "base-topaz-ring": {
@@ -3039,6 +2293,19 @@
      "wall": null
     }
    },
+   "tag": null
+  },
+  "base-tyrant-blade": {
+   "base_type": "Tyrant Blade",
+   "category": "weapon",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {},
    "tag": null
   },
   "base-unset-ring": {
@@ -3203,6 +2470,32 @@
    },
    "tag": null
   },
+  "base-vaal-greaves": {
+   "base_type": "Vaal Greaves",
+   "category": "armour",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {},
+   "tag": null
+  },
+  "base-vaal-mitts": {
+   "base_type": "Vaal Mitts",
+   "category": "armour",
+   "exclude_corrupted": false,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 82,
+   "kind": "base",
+   "note": "白装底子;每天抽一次一口价",
+   "rarity": "normal",
+   "steps": {},
+   "tag": null
+  },
   "base-vile-robe": {
    "base_type": "Vile Robe",
    "category": "armour",
@@ -3285,86 +2578,17 @@
    },
    "tag": null
   },
-  "base-visceral-quiver": {
-   "base_type": "Visceral Quiver",
+  "base-warlord-cuirass": {
+   "base_type": "Warlord Cuirass",
    "category": "armour",
    "exclude_corrupted": false,
    "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/A,含 C",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
-   "steps": {
-    "base": {
-     "acct_top_share": 0.1,
-     "ask1": 0.011843580589991227,
-     "ask3": 0.01776537088498684,
-     "ask5": 0.01776537088498684,
-     "confidence": "A",
-     "cur_mix": {
-      "chaos": 3,
-      "exalted": 7
-     },
-     "disp": 1.5,
-     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNMQrDMAxFr1I0Z-pUcosuXYtq1CKQo_AtB0LI3WtnSjRJ_32eNirBUQuNG_kc6hONVCRV8MeE9oG-aiE4CrHO8j7dpzVxyM-xXjyM7BVdAobGFU6OzNah2mIdZW354763GY5frfXSkgRst2fVRZrrD6gJ7oWxAAAA",
-     "fees": [
-      227,
-      227,
-      227,
-      227,
-      227,
-      227,
-      227,
-      227,
-      227,
-      227,
-      227,
-      227,
-      227,
-      227,
-      227,
-      227,
-      227,
-      227,
-      227,
-      227
-     ],
-     "filters": [],
-     "floor_ids": [
-      "d5885cb9a315ed4fdb1a44d017d54937c89f90b1114547ffcd09fd2c3d1af358",
-      "26b43da86040c085f30e18036f3c2d9db510ab90228a427b2529eb5790aeed8e",
-      "748e355f827a22326a703fbc96a96753669bf1885432fa08b70a6b4f8bda5693",
-      "18e4bcfaba086612e0068a350eb6c15b0b142990f6892c36166ad0f6102099ba",
-      "7300a26e9cfb1361ea65e070f7478cd069f4189a55d6a1a0b2fb729e2a9383e7",
-      "a245e03c6bada0cde89f9d7cd5e1a0ed585cc7aadd33166d6a6385bb0dc6a52d",
-      "c7b5806bc7ab3f1005d3588a25d0025824c27f7e405c573df1519809f8d9ddb9",
-      "c2e6c1672751839f494c5b0d4a7efed66e06f0d6b19c0a5a9216077f54562f09",
-      "f42f5fe736275e64abfb5bdd29e7c8806e21dccd2ae0869d2ded01f45f6f21a1",
-      "7ca2e3f67695fd49b5e7e63004870de5bcbde238be9bd772f2765287ed1daff4"
-     ],
-     "n_dedup": 18,
-     "qf": [
-      2,
-      "exalted"
-     ],
-     "qf_div": 0.011843580589991227,
-     "qp_div": 0.01776537088498684,
-     "query_id": "H4sIAAAAAAAAA1WNMQrDMAxFr1I0Z-pUcosuXYtq1CKQo_AtB0LI3WtnSjRJ_32eNirBUQuNG_kc6hONVCRV8MeE9oG-aiE4CrHO8j7dpzVxyM-xXjyM7BVdAobGFU6OzNah2mIdZW354763GY5frfXSkgRst2fVRZrrD6gJ7oWxAAAA",
-     "saturated": false,
-     "step": "base",
-     "template": "base-visceral-quiver",
-     "total": 92,
-     "ts": "2026-12-16T02:06:02Z",
-     "verdict": {
-      "price": null,
-      "price_div": 0.011843580589991227,
-      "reason": "快速成交价低于最低挂单价 0.05 Div",
-      "verdict": "不值得"
-     },
-     "wall": 0.01776537088498684
-    }
-   },
+   "steps": {},
    "tag": null
   },
   "base-warmonger-bow": {
@@ -3373,7 +2597,7 @@
    "exclude_corrupted": false,
    "gate": "trial",
    "gate_reason": "最近 2 轮置信度 C/A,含 C",
-   "ilvl_min": 82,
+   "ilvl_min": 81,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
@@ -6057,9 +5281,9 @@
   }
  },
  "unit_div": {
-  "chaos": 0.033216976867392625,
+  "chaos": 0.03309826069320529,
   "divine": 1.0,
-  "exalted": 0.004426003146682376
+  "exalted": 0.004428863885632475
  },
- "updated": "2026-12-17T02:05:57Z"
+ "updated": "2026-12-17T08:05:47Z"
 }

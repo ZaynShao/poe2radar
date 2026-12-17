@@ -2044,3 +2044,17 @@ entries:
   status: 有效
   refs: ["Winter's Bite", Phantom Kris]
   applies_to: [gear_targets, qa]
+
+- id: KN-0147
+  claim: 1.0 的穿甲匕首（Plate Piercer，75 級）固有是該武器伏擊命中破壞 1500–2000 護甲；幻影曲刃（Phantom Kris，49 級）和靈體曲刃（Spectral Kris，76 級）各是 +5–7 最大黑暗。
+  why: 本機 PoB2 0.26.0+dev.3d6df1a66009 的 PoE2/Data/Bases/dagger.lua 中核對 implicit 與 req.level，與說明書掉落／需求分欄和 PoE2DB 互證。最大黑暗不是回復速度、額外榮耀或幽影上限；破甲不是無條件增傷。有用的固有底材單獨命中，不代替適用手位、詞綴、價格或清圖實測。2026-12-17 73 級快照的 I 對 II 是共用主手，不是共用副手。
+  confidence: 推算
+  evidence:
+    - {type: url, ref: 'https://poe2db.tw/tw/Plate_Piercer', date: '2026-12-17'}
+    - {type: url, ref: 'https://poe2db.tw/tw/Phantom_Kris', date: '2026-12-17'}
+    - {type: url, ref: 'https://poe2db.tw/tw/Spectral_Kris', date: '2026-12-17'}
+  game_version: 1.0.0
+  checked: '2026-12-17'
+  status: 有效
+  refs: [Plate Piercer, Phantom Kris, Spectral Kris]
+  applies_to: [rules, gear_targets, qa]

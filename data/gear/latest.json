@@ -9,9 +9,9 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-17T11:55:57Z",
+  "fetched_at": "2026-12-17T13:59:48Z",
   "league": "Conquerors of Wraeclast",
-  "level": 74
+  "level": 75
  },
  "current": {
   "Amulet": {
@@ -72,19 +72,18 @@
    "rarity": "RARE"
   },
   "Boots": {
-   "base": "Gilt Leggings",
+   "base": "Embroidered Boots",
    "explicits": [
     "25% increased Movement Speed",
-    "14% increased Armour and Energy Shield",
-    "+63 to maximum Mana",
-    "+22 to Intelligence",
-    "+13% to Fire Resistance",
-    "+30% to Cold Resistance",
-    "+15 to Stun Threshold"
+    "+127 to maximum Life",
+    "+70 to maximum Mana",
+    "+19% to Fire Resistance",
+    "+40% to Cold Resistance",
+    "+71 to Stun Threshold"
    ],
-   "ilvl": 59,
+   "ilvl": 71,
    "implicits": [],
-   "name": "Ambush Spark",
+   "name": "Fate Urge",
    "rarity": "RARE"
   },
   "Charm 1": {
@@ -205,38 +204,37 @@
    "rarity": "MAGIC"
   },
   "Ring 1": {
-   "base": "Ruby Ring",
+   "base": "Amethyst Ring",
    "explicits": [
-    "Adds 1 to 12 Lightning damage to Attacks",
-    "15% increased Chaos Damage",
-    "+49 to maximum Life",
-    "14% increased Cast Speed",
-    "+20% to Lightning Resistance",
-    "22% increased Mana Regeneration Rate",
-    "15% increased Light Radius"
+    "Adds 7 to 15 Physical Damage to Attacks",
+    "Adds 18 to 26 Cold damage to Attacks",
+    "+37 to Evasion Rating",
+    "+20 to Intelligence",
+    "+14% to all Elemental Resistances",
+    "9.4 Life Regeneration per second"
    ],
-   "ilvl": 41,
+   "ilvl": 70,
    "implicits": [
-    "+29% to Fire Resistance"
+    "+7% to Chaos Resistance"
    ],
-   "name": "Empyrean Knot",
+   "name": "Loath Spiral",
    "rarity": "RARE"
   },
   "Ring 2": {
-   "base": "Prismatic Ring",
+   "base": "Lazuli Ring",
    "explicits": [
-    "Adds 1 to 37 Lightning damage to Attacks",
-    "+55 to Accuracy Rating",
-    "+69 to maximum Mana",
-    "+14 to Dexterity",
-    "+9% to Cold Resistance",
-    "+19% to Lightning Resistance"
+    "Adds 9 to 17 Cold damage to Attacks",
+    "+84 to maximum Life",
+    "+89 to maximum Mana",
+    "+7 to Dexterity",
+    "+18 to Intelligence",
+    "+28% to Fire Resistance"
    ],
-   "ilvl": 61,
+   "ilvl": 70,
    "implicits": [
-    "+8% to all Elemental Resistances"
+    "+22 to maximum Mana"
    ],
-   "name": "Storm Loop",
+   "name": "Entropy Finger",
    "rarity": "RARE"
   },
   "Weapon 1 Swap": {
@@ -1574,7 +1572,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": null,
+       "current": 7.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_3032590688",
@@ -1639,7 +1637,7 @@
       },
       {
        "affix": "prefix",
-       "current": 49.0,
+       "current": null,
        "need": "≥50",
        "need_level": 24,
        "stat": "explicit.stat_3299347043",
@@ -1818,7 +1816,7 @@
         },
         {
          "affix": "suffix",
-         "current": 20.0,
+         "current": null,
          "need": "≥20",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -1876,7 +1874,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 20.0,
+       "current": null,
        "need": "任一",
        "need_level": 24,
        "stat": null,
@@ -1981,7 +1979,7 @@
       },
       {
        "affix": "prefix",
-       "current": null,
+       "current": 84.0,
        "need": "≥50",
        "need_level": 24,
        "stat": "explicit.stat_3299347043",
@@ -2042,7 +2040,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": null,
+         "current": 28.0,
          "need": "≥20",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -2101,7 +2099,7 @@
         },
         {
          "affix": "suffix",
-         "current": 9.0,
+         "current": null,
          "need": "≥20",
          "need_level": 26,
          "stat": "explicit.stat_4220027924",
@@ -2160,7 +2158,7 @@
         },
         {
          "affix": "suffix",
-         "current": 19.0,
+         "current": null,
          "need": "≥20",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -2218,7 +2216,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 9.0,
+       "current": 28.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,

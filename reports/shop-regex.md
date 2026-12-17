@@ -1,6 +1,6 @@
 # 开荒商店正则
 
-> 按装备门槛表 strategy/gear_targets.yaml(updated 2026-12-16)自动生成,门槛表一改这里跟着变。繁中词条写法来自 EE2 v1.0.101(个别词条仍缺繁中;未逐条在游戏内核对),底子与分档来自说明书(RePoE 1.0.0.2.8)。
+> 按装备门槛表 strategy/gear_targets.yaml(updated 2026-12-17)自动生成,门槛表一改这里跟着变。繁中词条写法来自 EE2 v1.0.101(个别词条仍缺繁中;未逐条在游戏内核对),底子与分档来自说明书(RePoE 1.0.0.2.8)。
 
 用法:整行复制(含引号)粘进 NPC 商店的搜索框,发亮的就是符合当前门槛的装备。繁中客户端用“繁中”那条,英文客户端用“英文”那条。每个换装点先给一条**全品类合并版**(一条扫全身:任一条命中就亮,比严格版宽),再给**各部位严格版**(底子和每条门槛都要满足)。
 
@@ -138,42 +138,42 @@
 "Adds ([2-9]|\d{2,}) to \d+ Physical" "([5-9]\d|\d{3,}) to maximum Life" "([2-9]\d|\d{3,})% to Fire Resistance|([2-9]\d|\d{3,})% to Cold Resistance|([2-9]\d|\d{3,})% to Lightning Resistance"
 ```
 
-**Weapon 2 Swap:格擋匕首(Parrying Dagger)、充能短劍(Charged Dirk)**
+**Weapon 2 Swap:穿甲匕首(Plate Piercer)、幻影曲刃(Phantom Kris)、靈體曲刃(Spectral Kris)**
 
-底子需求等级 54–58(说明书 1.0.0.2.8 数据)。要同时满足:底子是上面之一;#% increased Physical Damage(≥85,门槛 T5);Adds # to # Physical Damage(第一个数 ≥6,门槛 T7)。
+底子需求等级 49–76(说明书 1.0.0.2.8 数据)。要同时满足:底子是上面之一;#% increased Physical Damage(≥85,门槛 T5);Adds # to # Physical Damage(第一个数 ≥6,门槛 T7)。
 
-繁中(79 字):
-
-```
-"格擋匕首|充能短劍" "增加.?(9\d|8[5-9]|\d{3,})%.?物理傷害" "附加.?([6-9]|\d{2,}).?至.?\d+.?物理傷害"
-```
-
-英文(110 字):
+繁中(84 字):
 
 ```
-"Parrying Dagger|Charged Dirk" "(9\d|8[5-9]|\d{3,})% increased Physical" "Adds ([6-9]|\d{2,}) to \d+ Physical"
+"穿甲匕首|幻影曲刃|靈體曲刃" "增加.?(9\d|8[5-9]|\d{3,})%.?物理傷害" "附加.?([6-9]|\d{2,}).?至.?\d+.?物理傷害"
+```
+
+英文(122 字):
+
+```
+"Plate Piercer|Phantom Kris|Spectral Kris" "(9\d|8[5-9]|\d{3,})% increased Physical" "Adds ([6-9]|\d{2,}) to \d+ Physical"
 ```
 
 ## 匕首合并版(不知道在哪个换装点时用)
 
 任何一个换装点的匕首底子,并且带下面任一条词条:#% increased Physical Damage(≥85,门槛 T5);Adds # to # Physical Damage(第一个数 ≥6,门槛 T7)。比严格版宽,会多亮一些。
 
-繁中(77 字):
+繁中(82 字):
 
 ```
-"格擋匕首|充能短劍" "增加.?(9\d|8[5-9]|\d{3,})%.?物理傷害|附加.?([6-9]|\d{2,}).?至.?\d+.?物理傷害"
+"穿甲匕首|幻影曲刃|靈體曲刃" "增加.?(9\d|8[5-9]|\d{3,})%.?物理傷害|附加.?([6-9]|\d{2,}).?至.?\d+.?物理傷害"
 ```
 
-英文(108 字):
+英文(120 字):
 
 ```
-"Parrying Dagger|Charged Dirk" "(9\d|8[5-9]|\d{3,})% increased Physical|Adds ([6-9]|\d{2,}) to \d+ Physical"
+"Plate Piercer|Phantom Kris|Spectral Kris" "(9\d|8[5-9]|\d{3,})% increased Physical|Adds ([6-9]|\d{2,}) to \d+ Physical"
 ```
 
 ## 门槛表没写的、拿不准的
 
-- 玩家确认武器组 I／II 共用同一对匕首；1.0 快照实际装备记录落在 Swap 两格。按原始槽位对比，不能把未分配的普通槽误判成没有装备（KN-0146）。
-- 寒冬嚙蝕（Weapon 1 Swap）保留起手冻结，用于夜刃＋冰捷；现有稀有目标不应套给该槽（KN-0141）。
+- 玩家确认当前武器组 I／II 共用主手格擋匕首，副手不同；按实装原始槽位核对，不能把未另存的主手误判成没有装备（KN-0146、KN-0147）。
+- 寒冬嚙蝕在 Weapon 2，组 II 副手是破甲匕首（Mail Breaker）。不把组 I 的必冻效果算进组 II，也不把组 II 的稀有目标套给组 I 的传奇（KN-0141、KN-0147）。
 - 梅吉諾德的力量泉源保留为日蝕荣耀来源，不用稀有腰带生命门槛覆盖这件功能装（KN-0137、KN-0141）。
 - 胸甲先保持当前精魂；匕首的额外幽影上限及元素词条先模拟，不设无依据的硬门槛（KN-0109、KN-0139）。
 

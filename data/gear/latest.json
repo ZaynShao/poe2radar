@@ -281,19 +281,10 @@
    "rarity": "RARE"
   }
  },
- "filter": [
-  {
-   "base": "Charged Dirk",
-   "ilvl_min": 33
-  },
-  {
-   "base": "Parrying Dagger",
-   "ilvl_min": 33
-  }
- ],
+ "filter": [],
  "notes": [
-  "玩家确认武器组 I／II 共用同一对匕首；1.0 快照实际装备记录落在 Swap 两格。按原始槽位对比，不能把未分配的普通槽误判成没有装备（KN-0146）。",
-  "寒冬嚙蝕（Weapon 1 Swap）保留起手冻结，用于夜刃＋冰捷；现有稀有目标不应套给该槽（KN-0141）。",
+  "玩家确认当前武器组 I／II 共用主手格擋匕首，副手不同；按实装原始槽位核对，不能把未另存的主手误判成没有装备（KN-0146、KN-0147）。",
+  "寒冬嚙蝕在 Weapon 2，组 II 副手是破甲匕首（Mail Breaker）。不把组 I 的必冻效果算进组 II，也不把组 II 的稀有目标套给组 I 的传奇（KN-0141、KN-0147）。",
   "梅吉諾德的力量泉源保留为日蝕荣耀来源，不用稀有腰带生命门槛覆盖这件功能装（KN-0137、KN-0141）。",
   "胸甲先保持当前精魂；匕首的额外幽影上限及元素词条先模拟，不设无依据的硬门槛（KN-0109、KN-0139）。"
  ],
@@ -2237,15 +2228,15 @@
   {
    "acquire": [
     {
-     "evidence": "KN-0094、KN-0093 2026-12-13",
-     "note": "只比较稀有匕首位；先用指定技能模拟，不因底材名称购买",
-     "way": "buy"
+     "evidence": "KN-0147 2026-12-17",
+     "note": "辨认破甲或黑暗底材；高亮不要求词缀已存在，白蓝黄均可作候选",
+     "way": "drop"
     }
    ],
    "bases": [
     {
-     "base": "Parrying Dagger",
-     "drop_level": 54,
+     "base": "Plate Piercer",
+     "drop_level": 75,
      "ilvl_min": 33,
      "mods": [
       {
@@ -2374,11 +2365,11 @@
       }
      ],
      "price": null,
-     "zh": "格擋匕首"
+     "zh": "穿甲匕首"
     },
     {
-     "base": "Charged Dirk",
-     "drop_level": 58,
+     "base": "Phantom Kris",
+     "drop_level": 49,
      "ilvl_min": 33,
      "mods": [
       {
@@ -2507,17 +2498,150 @@
       }
      ],
      "price": null,
-     "zh": "充能短劍"
+     "zh": "幻影曲刃"
+    },
+    {
+     "base": "Spectral Kris",
+     "drop_level": 76,
+     "ilvl_min": 33,
+     "mods": [
+      {
+       "affix": "prefix",
+       "current": 70.0,
+       "need": "T5",
+       "need_level": 33,
+       "stat": "explicit.stat_1509134228",
+       "tiers": [
+        {
+         "level": 82,
+         "max": 179,
+         "min": 170,
+         "tier": 1
+        },
+        {
+         "level": 75,
+         "max": 169,
+         "min": 155,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 154,
+         "min": 135,
+         "tier": 3
+        },
+        {
+         "level": 46,
+         "max": 134,
+         "min": 110,
+         "tier": 4
+        },
+        {
+         "level": 33,
+         "max": 109,
+         "min": 85,
+         "tier": 5
+        },
+        {
+         "level": 16,
+         "max": 84,
+         "min": 65,
+         "tier": 6
+        },
+        {
+         "level": 8,
+         "max": 64,
+         "min": 50,
+         "tier": 7
+        },
+        {
+         "level": 1,
+         "max": 49,
+         "min": 40,
+         "tier": 8
+        }
+       ],
+       "trade_text": "#% increased Physical Damage",
+       "zh": "增加#%物理傷害"
+      },
+      {
+       "affix": "prefix",
+       "current": 17.0,
+       "need": "T7",
+       "need_level": 16,
+       "stat": "explicit.stat_1940865751",
+       "tiers": [
+        {
+         "level": 75,
+         "max": 39,
+         "min": 26,
+         "tier": 1
+        },
+        {
+         "level": 65,
+         "max": 31,
+         "min": 21,
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 24,
+         "min": 16,
+         "tier": 3
+        },
+        {
+         "level": 54,
+         "max": 20,
+         "min": 13,
+         "tier": 4
+        },
+        {
+         "level": 46,
+         "max": 15,
+         "min": 10,
+         "tier": 5
+        },
+        {
+         "level": 33,
+         "max": 12,
+         "min": 8,
+         "tier": 6
+        },
+        {
+         "level": 16,
+         "max": 9,
+         "min": 6,
+         "tier": 7
+        },
+        {
+         "level": 8,
+         "max": 6,
+         "min": 4,
+         "tier": 8
+        },
+        {
+         "level": 1,
+         "max": 2,
+         "min": 1,
+         "tier": 9
+        }
+       ],
+       "trade_text": "Adds # to # Physical Damage",
+       "zh": null
+      }
+     ],
+     "price": null,
+     "zh": "靈體曲刃"
     }
    ],
    "classes": [],
-   "evidence": "KN-0094(推算)、KN-0093(三位作者 65–69 级时的匕首)、KN-0065、KN-0097；说明书 RePoE 1.0.0.2.8 底子与物理词缀池；KN-0139 2026-12-16",
-   "note": "现有幻影曲刃继续用：格擋匕首是 54 級较快底材，充能短劍是 58 級较高物理上限底材，不能统一写同一个 tag；现装独立本地物伤 68% 为 T6，捡拾目标先看 T5；基础和本地词缀只作捡拾初筛。购入须按暗影突袭、夜刃对照现装，同时保留元素备选（KN-0139）。",
+   "evidence": "KN-0147 2026-12-17；KN-0139（物伤轴不是唯一可选项）",
+   "note": "穿甲匕首（75 級）是伏擊命中破甲；幻影曲刃（49 級）与靈體曲刃（76 級）都是 +5–7 最大黑暗。特定底材命中与物伤两条分别判断，保留原物伤阈值只供热键对照，并不是硬采购条件。主手格擋匕首继续用；移除格擋匕首、充能短劍的个人星标，普通高亮仍在。",
    "priority": 4,
    "shop_base_alone": false,
    "slot": "Weapon 2 Swap",
-   "tag": null
+   "tag": "機制底"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

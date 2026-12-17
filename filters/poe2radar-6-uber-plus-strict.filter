@@ -1,13 +1,12 @@
 #==============================================================================
 # poe2radar 规则层(自动生成,勿手改;改 strategy/ 下的 YAML)
-# strategy-version: 9dda88533054  rules: 22
+# strategy-version: a16c57484834  rules: 22
 # prices: Conquerors of Wraeclast @ 2026-12-17T02:05:35Z(poe.ninja)
 # 样式 = 类别主色 × 价位档(S/A/B/C,T1/T2/T3 同 S/A/B);图例 reports/filter-legend.html;其余样式来自下方 NeverSink
 #==============================================================================
-Show # poe2radar:gear-charged-dirk tier=S cat=gear conf=high
+Show # poe2radar:assassin-daggers-feature-bases tier=T1 cat=gear conf=high
 	Rarity Normal Magic Rare
-	BaseType == "Charged Dirk"
-	ItemLevel >= 60
+	BaseType == "Plate Piercer" "Phantom Kris" "Spectral Kris"
 	SetFontSize 45
 	SetTextColor 20 16 10 255
 	SetBackgroundColor 94 240 138 255
@@ -16,17 +15,14 @@ Show # poe2radar:gear-charged-dirk tier=S cat=gear conf=high
 	MinimapIcon 0 Green Cross
 	PlayAlertSound 12 300
 
-Show # poe2radar:gear-parrying-dagger tier=S cat=gear conf=high
+Show # poe2radar:assassin-daggers-normal-highlight tier=T3 cat=rare conf=high
 	Rarity Normal Magic Rare
-	BaseType == "Parrying Dagger"
-	ItemLevel >= 60
-	SetFontSize 45
-	SetTextColor 20 16 10 255
-	SetBackgroundColor 94 240 138 255
-	SetBorderColor 255 255 255 255
-	PlayEffect Green
-	MinimapIcon 0 Green Cross
-	PlayAlertSound 12 300
+	Class == "Daggers"
+	SetFontSize 38
+	SetTextColor 240 228 110 255
+	SetBackgroundColor 24 20 17 230
+	SetBorderColor 168 159 77 220
+	MinimapIcon 2 White Diamond
 
 Show # poe2radar:price-currency-s tier=S cat=currency conf=price
 	BaseType == "Amanamu's Gaze" "Concentrated Liquid Isolation" "Hinekora's Lock" "Mirror of Kalandra" "Omen of Chance" "Omen of Chaotic Effectiveness" "Omen of Chaotic Quantity" "Omen of Chaotic Rarity" "Omen of Light" "Perfect Flux" "Tecrod's Gaze"

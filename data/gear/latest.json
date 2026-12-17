@@ -9,9 +9,9 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-17T17:57:49Z",
+  "fetched_at": "2026-12-17T20:02:54Z",
   "league": "Conquerors of Wraeclast",
-  "level": 76
+  "level": 77
  },
  "current": {
   "Amulet": {
@@ -51,25 +51,25 @@
    "rarity": "UNIQUE"
   },
   "Body Armour": {
-   "base": "Runeforged Umbral Garb",
+   "base": "Falconer's Jacket",
    "explicits": [
-    "+134 to Evasion Rating",
-    "+39 to maximum Energy Shield",
-    "47% increased Evasion and Energy Shield",
-    "+166 to maximum Life",
-    "25% reduced Attribute Requirements",
-    "+30% to Fire Resistance",
-    "+26% to Lightning Resistance",
-    "+18% to Cold Resistance",
-    "+18% to Lightning Resistance",
-    "Bonded: +40 to maximum Life",
-    "Bonded: +40 to maximum Mana"
+    "{desecrated}+129 to Evasion Rating",
+    "{desecrated}+39 to maximum Energy Shield",
+    "{desecrated}+240 to maximum Life",
+    "{desecrated}+33 to Spirit",
+    "{desecrated}+31% to Fire Resistance",
+    "{desecrated}+14% to Cold Resistance",
+    "{desecrated}51% reduced Poison Duration on you",
+    "Corrupted"
    ],
-   "ilvl": 70,
+   "ilvl": 80,
    "implicits": [
-    "Gain Accuracy Rating equal to your Intelligence"
+    "{enchant}{rune}54% increased Armour, Evasion and Energy Shield",
+    "{enchant}{rune}Bonded: +60 to maximum Life",
+    "{enchant}{rune}Bonded: +60 to maximum Mana",
+    "5% increased Movement Speed"
    ],
-   "name": "Behemoth Sanctuary",
+   "name": "Sorrow Coat",
    "rarity": "RARE"
   },
   "Boots": {
@@ -457,7 +457,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 166.0,
+       "current": 240.0,
        "need": "≥60",
        "need_level": 33,
        "stat": "explicit.stat_3299347043",
@@ -548,7 +548,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": 30.0,
+         "current": 31.0,
          "need": "≥20",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -607,7 +607,7 @@
         },
         {
          "affix": "suffix",
-         "current": 18.0,
+         "current": 14.0,
          "need": "≥20",
          "need_level": 26,
          "stat": "explicit.stat_4220027924",
@@ -666,7 +666,7 @@
         },
         {
          "affix": "suffix",
-         "current": 26.0,
+         "current": null,
          "need": "≥20",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -724,7 +724,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 30.0,
+       "current": 31.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,

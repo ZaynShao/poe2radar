@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-17T14:05Z",
+ "checked_at": "2026-12-17T18:40Z",
  "where": "GitHub Actions",
  "results": [
   {
@@ -24,7 +24,7 @@
     "poe2radar.ask"
    ],
    "current": "1.0.0.2.8",
-   "upstream": "1.0.0.5",
+   "upstream": "1.0.0.5.2",
    "action": "按 scripts/book_interim/README.md 的过渡做法刷新说明书(退役后改回 python -m poe2radar.book refresh),开 duet/book-<日期> PR。",
    "note": "过渡中:RePoE 1.0 的词条翻译导出是空的,说明书的交易编号改用 PoB2 dev 的 1.0 英文词条表按文字匹配,对不上的才用 0.5.5.10 表(scripts/book_interim)。",
    "status": "落后"
@@ -60,7 +60,7 @@
     "docs/book(繁中名)"
    ],
    "current": "v1.0.101",
-   "upstream": "v1.0.102",
+   "upstream": "v1.0.103",
    "action": "仅更新繁中时用 scripts/book_interim/refresh_ee2_locale.py;其他数据更新见 docs/book/维护.md。",
    "status": "落后"
   },
@@ -75,7 +75,7 @@
     "poe2radar.listings"
    ],
    "current": "dc2a099b925d",
-   "upstream": "v1.0.102",
+   "upstream": "v1.0.103",
    "action": "python -m poe2radar.zhdata --commit <上游新标签的提交号>(顺手改 zhdata.py 的 EE2_COMMIT),再跑 pytest 和 python -m poe2radar.shopregex。",
    "status": "落后"
   },
@@ -101,7 +101,7 @@
     "poe2radar.filtergen",
     "poe2radar.sample"
    ],
-   "current": "2026-12-17T02:05Z(12 小时前)",
+   "current": "2026-12-17T14:05Z(5 小时前)",
    "upstream": "≤30 小时",
    "status": "最新"
   },
@@ -113,7 +113,7 @@
     "过滤器价位档",
     "摘要 Divine 锚"
    ],
-   "current": "2026-12-17T14:05Z(0 小时前)",
+   "current": "2026-12-17T17:54Z(1 小时前)",
    "upstream": "≤9 小时",
    "status": "最新"
   },
@@ -137,7 +137,7 @@
     "mac/"
    ],
    "current": "0.2.8",
-   "upstream": "0.2.18",
+   "upstream": "0.2.19",
    "action": "在 Mac 上按 mac/README.md「模拟引擎 pob4agents 升级」装新版(先验签名和 SHA256), 装在 ~/.local/share/pob4agents2;然后把这里的 current 和下面 pob2-engine 的 current 改成新版本。",
    "status": "落后"
   },

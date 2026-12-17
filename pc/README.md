@@ -48,8 +48,10 @@
 6. 先演练(不写游戏):`powershell -ExecutionPolicy Bypass -File pc\update_price_labels.ps1 -DryRun`。看 `pc\work\report.json`:替换了多少行、有无警告。
 7. 关闭游戏,正式跑一次:`powershell -ExecutionPolicy Bypass -File pc\update_price_labels.ps1`。进游戏看混沌石、神圣石等通货名字后面是否带价。
 8. 装定时任务(用户 2026-12-11 决定:**每次开机登录 Windows 时跑一次**,延迟 2 分钟;游戏开着时自动跳过):`powershell -ExecutionPolicy Bypass -File pc\install_task.ps1`。
-   **退出游戏时也写一次**(用户 2026-12-16 决定):加 `-OnGameExit`,会多装一个常驻任务 `poe2radar-labels-exit`(`watch_game_exit.ps1 -FromGit -Apply`),
-   每 15 秒看一次游戏进程在不在;全部退出并等 30 秒确认没重开后,跑一次 `update_price_labels.ps1`。从 git 取价签,不需要 NAS。两个任务都经 `run_hidden.pyw` 启动,没有窗口。
+   **退出游戏时也写一次**(用户 2026-12-16 决定):加 `-OnGameExit`,会多装一个常驻任务 `poe2radar-labels-exit`(`watch_game_exit.ps1 -FromGit -Apply -Ask`),
+   每 15 秒看一次游戏进程在不在;全部退出并等 30 秒确认没重开后,**右下角弹窗问要不要更新**(用户 2026-12-17 要求,`label_prompt.pyw`)。点“更新价签”才跑一次 `update_price_labels.ps1`,
+   写完在同一个窗里提示结果;点“这次不用”就不写,下次退出再问;不点就一直等着,游戏又开了窗口自己关掉。从 git 取价签,不需要 NAS。两个任务都经 `run_hidden.pyw` 启动,除了这个提示没有别的窗口。
+   开机登录那次不弹窗,直接写。
    要恢复“另外每 3 小时一次”加 `-Every3Hours`。不用“系统启动时”触发器:那是 SYSTEM 账户在登录前跑,拿不到用户的 GitHub 凭据和 Python。
    独立客户端写入流程:提取前用 `--ggpk-index-sha256` 记下索引指纹 → 写前确认 `Content.ggpk` 没被占用 →
    `--patch-ggpk <ggpk> <zip> pc\work\ggpk-transaction <指纹>`(指纹变了写入器拒绝写,退出码 3,脚本记“跳过”)→
@@ -57,8 +59,8 @@
 9. 本机 git 要能提交状态:仓库里配好 `user.name/user.email`(`git config --local`);全局代理连不上时在仓库里 `git config --local http.proxy ""`。
 
 ## 3. 日常
-- 定时任务每次开机登录时跑一次,装了 `-OnGameExit` 的话每次退出游戏后也跑一次;用户想立刻更新:关游戏后运行一次 `update_price_labels.ps1`。价签没变化时不重写、不提交状态。
-- 游戏打补丁后,名字表会被官方覆盖,下次运行会自动重新打。
+- 定时任务每次开机登录时跑一次,装了 `-OnGameExit` 的话每次退出游戏后约 30–45 秒弹窗,确认后也跑一次;用户想立刻更新:关游戏后运行一次 `update_price_labels.ps1`。价签没变化时不重写、不提交状态。
+- 游戏打补丁后,名字表会被官方覆盖,下次运行会重新打。补丁打完游戏会自己马上重开,中间没有能写的空档,所以**打完补丁的第一局看不到价签**,退出后在弹窗里点“更新价签”,再开就有(2026-12-17 实测)。
 - 每次都从**官方原表**重新加价签(存在 `pc\work\official-table.*`,不进 git),不在已加过价签的表上叠加:上游只去得掉 `3E`/`<1E` 这类纯价格,去不掉 `★…`、`白82+…`、`…≈…`,
   在旧表上重写会变成“★ ★”(2026-12-16 实测 22 件)。别删 `pc\work\`:删了之后脚本认不出旧价签,会报“已有带本补丁后缀的名字”并拒绝写,要先在启动器里修复游戏文件。
 - 日志在 `pc\logs\`;状态写到仓库 `reports/pc/latest.md`(有推送权限就提交推送,没有就留在本地)。

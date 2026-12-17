@@ -222,7 +222,7 @@ finally {
     # (光看退出码不行:catch 吃掉异常后脚本仍会正常结束)。always 写,-Prices 时也写。
     $patched = $null
     if (Test-Path $rep) { try { $patched = (Get-Content $rep -Raw -Encoding UTF8 | ConvertFrom-Json).patched_names } catch {} }
-    $lastRun = @{ status = $status; detail = $detail; dryRun = [bool]$DryRun
+    $lastRun = @{ status = $status; detail = $detail; dryRun = [bool]$DryRun; unchanged = $unchanged
                  prices = $(if ($Prices) { "$Prices" } else { if ($csv) { "$($csv.FullName)" } else { '' } })
                  patched_names = $patched; time = (Get-Date -Format 'yyyy-MM-ddTHH:mm:ssK') }
     try { $lastRun | ConvertTo-Json | Set-Content -Path (Join-Path $work 'last-run.json') -Encoding UTF8 } catch {}

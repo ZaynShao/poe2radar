@@ -11,9 +11,9 @@ import pytest
 PC = Path(__file__).resolve().parents[1] / "pc"
 
 
-def _load_tool():
-    loader = importlib.machinery.SourceFileLoader("price_check", str(PC / "price_check.pyw"))
-    spec = importlib.util.spec_from_loader("price_check", loader)
+def _load_tool(name="price_check"):
+    loader = importlib.machinery.SourceFileLoader(name, str(PC / f"{name}.pyw"))
+    spec = importlib.util.spec_from_loader(name, loader)
     mod = importlib.util.module_from_spec(spec)
     loader.exec_module(mod)
     return mod
@@ -89,3 +89,25 @@ def test_update_script_recognises_every_kind_of_name_suffix():
         assert re.search(pattern, name), name
     for name in ("雕紋小刀", "白色 長袍", "紋刻 小刀"):
         assert not re.search(pattern, name), name
+
+
+def test_exit_prompt_tells_what_really_happened(tmp_path):
+    """退出游戏后的提示照 last-run.json 说话:没写成绝不能显示成“已更新”。"""
+    tool = _load_tool("label_prompt")
+    title, lines, color = tool.describe({"status": "完成", "patched_names": 642, "unchanged": False}, 0)
+    assert title == "价签已更新" and "642" in lines[0] and color == tool.OK
+    assert tool.describe({"status": "完成", "patched_names": 642, "unchanged": True}, 0)[0] == "价签已是最新"
+    title, lines, color = tool.describe({"status": "跳过", "detail": "游戏正在运行"}, 2)
+    assert title == "这次没写" and "游戏正在运行" in lines and color == tool.NEUTRAL
+    title, lines, color = tool.describe({"status": "失败", "detail": "提取名字表失败"}, 1)
+    assert title == "价签没写成" and "提取名字表失败" in lines and color == tool.BAD
+    assert tool.describe(None, 2)[0] == "这次没写"                    # 被另一次运行的锁挡下,不会写结果文件
+    assert tool.describe(None, 1)[2] == tool.BAD
+    broken = tmp_path / "last-run.json"
+    broken.write_text('{"status": "完', encoding="utf-8")           # 正好写到一半
+    assert tool.read_last_run(broken) is None and tool.read_last_run(tmp_path / "missing.json") is None
+
+
+def test_exit_task_asks_before_writing():
+    """用户 2026-12-17 要求:退出游戏后先弹窗确认,点了才写。"""
+    assert '-FromGit -Apply -Ask"' in (PC / "install_task.ps1").read_text(encoding="utf-8-sig")

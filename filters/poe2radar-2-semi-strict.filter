@@ -1,12 +1,14 @@
 #==============================================================================
 # poe2radar 规则层(自动生成,勿手改;改 strategy/ 下的 YAML)
-# strategy-version: f0d492e86939  rules: 22
+# strategy-version: 82b3fe31f19c  rules: 22
 # prices: Conquerors of Wraeclast @ 2026-12-18T05:15:27Z(poe.ninja)
 # 样式 = 类别主色 × 价位档(S/A/B/C,T1/T2/T3 同 S/A/B);图例 reports/filter-legend.html;其余样式来自下方 NeverSink
 #==============================================================================
-Show # poe2radar:assassin-daggers-feature-bases tier=T1 cat=gear conf=high
-	Rarity Normal Magic Rare
-	BaseType == "Plate Piercer" "Phantom Kris" "Spectral Kris"
+Show # poe2radar:gear-weapon-mods tier=S cat=gear conf=high
+	Identified True
+	Rarity Magic Rare
+	Class == "Daggers"
+	HasExplicitMod >=1 "Merciless" "Tyrannical" "Cruel" "Bloodthirsty" "Vicious" "Flaring" "Tempered" "Razor-sharp" "Annealed" "Gleaming"
 	SetFontSize 45
 	SetTextColor 20 16 10 255
 	SetBackgroundColor 94 240 138 255
@@ -15,14 +17,19 @@ Show # poe2radar:assassin-daggers-feature-bases tier=T1 cat=gear conf=high
 	MinimapIcon 0 Green Cross
 	PlayAlertSound 12 300
 
-Show # poe2radar:assassin-daggers-normal-highlight tier=T3 cat=rare conf=high
-	Rarity Normal Magic Rare
+Show # poe2radar:gear-weapon-unid tier=S cat=gear conf=high
+	Identified False
+	Rarity Rare
 	Class == "Daggers"
-	SetFontSize 38
-	SetTextColor 240 228 110 255
-	SetBackgroundColor 24 20 17 230
-	SetBorderColor 168 159 77 220
-	MinimapIcon 2 White Diamond
+	ItemLevel >= 33
+	UnidentifiedItemTier >= 4
+	SetFontSize 45
+	SetTextColor 20 16 10 255
+	SetBackgroundColor 94 240 138 255
+	SetBorderColor 255 255 255 255
+	PlayEffect Green
+	MinimapIcon 0 Green Cross
+	PlayAlertSound 12 300
 
 Show # poe2radar:price-currency-s tier=S cat=currency conf=price
 	BaseType == "Amanamu's Gaze" "Concentrated Liquid Isolation" "Hinekora's Lock" "Mirror of Kalandra" "Omen of Chance" "Omen of Chaotic Effectiveness" "Omen of Chaotic Quantity" "Omen of Chaotic Rarity" "Omen of Light" "Perfect Flux" "Tecrod's Gaze"

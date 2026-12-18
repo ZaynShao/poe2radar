@@ -1,6 +1,6 @@
 # 开荒商店正则
 
-> 按装备门槛表 strategy/gear_targets.yaml(updated 2026-12-18)自动生成,门槛表一改这里跟着变。繁中词条写法来自 EE2 v1.0.101(个别词条仍缺繁中;未逐条在游戏内核对),底子与分档来自说明书(RePoE 1.0.0.2.8)。
+> 按装备门槛表 strategy/gear_targets.yaml(updated 2026-12-18)自动生成,门槛表一改这里跟着变。繁中词条写法来自 EE2 v1.0.104(个别词条仍缺繁中;未逐条在游戏内核对),底子与分档来自说明书(RePoE 1.0.0.5.2)。
 
 用法:整行复制(含引号)粘进 NPC 商店的搜索框,发亮的就是符合当前门槛的装备。繁中客户端用“繁中”那条,英文客户端用“英文”那条。每个换装点先给一条**全品类合并版**(一条扫全身:任一条命中就亮,比严格版宽),再给**各部位严格版**(底子和每条门槛都要满足)。
 
@@ -76,7 +76,7 @@
 
 **Flask 1:終極生命藥劑(Ultimate Life Flask)**
 
-底子需求等级 60(说明书 1.0.0.2.8 数据)。要同时满足:底子是上面之一;#% increased Recovery rate(≥41,门槛 T6) 或 #% Chance to gain a charge when you kill an enemy(≥21,门槛 T3)。
+底子需求等级 60(说明书 1.0.0.5.2 数据)。要同时满足:底子是上面之一;#% increased Recovery rate(≥41,门槛 T6) 或 #% Chance to gain a charge when you kill an enemy(≥21,门槛 T3)。
 
 繁中(79 字):
 
@@ -92,7 +92,7 @@
 
 **Flask 2:終極魔力藥劑(Ultimate Mana Flask)**
 
-底子需求等级 60(说明书 1.0.0.2.8 数据)。要同时满足:底子是上面之一;#% increased Amount Recovered(≥41,门槛 T8) 或 Gains # Charges per Second(≥9,门槛 T3)。
+底子需求等级 60(说明书 1.0.0.5.2 数据)。要同时满足:底子是上面之一;#% increased Amount Recovered(≥41,门槛 T8) 或 Gains # Charges per Second(≥9,门槛 T3)。
 
 繁中(63 字):
 
@@ -140,7 +140,7 @@
 
 **Weapon 2 Swap:穿甲匕首(Plate Piercer)、幻影曲刃(Phantom Kris)、靈體曲刃(Spectral Kris)**
 
-底子需求等级 49–76(说明书 1.0.0.2.8 数据)。要同时满足:底子是上面之一;#% increased Physical Damage(≥85,门槛 T5);Adds # to # Physical Damage(第一个数 ≥6,门槛 T7)。
+底子需求等级 49–76(说明书 1.0.0.5.2 数据)。要同时满足:底子是上面之一;#% increased Physical Damage(≥85,门槛 T5);Adds # to # Physical Damage(第一个数 ≥6,门槛 T7)。
 
 繁中(84 字):
 

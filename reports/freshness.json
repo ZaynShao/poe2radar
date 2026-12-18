@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-18T14:06Z",
+ "checked_at": "2026-12-18T23:08Z",
  "where": "GitHub Actions",
  "results": [
   {
@@ -37,8 +37,9 @@
     "data/ref/book(交易编号)"
    ],
    "current": "8b7f8153c5a6",
-   "upstream": "8b7f8153c5a6",
-   "status": "最新"
+   "upstream": "e9ff859f941d",
+   "action": "PoB2 dev 的主词条表变了:把 scripts/book_interim/README.md 第 2 步钉的提交换成 dev 最新,按过渡做法重新生成说明书, 看“无交易编号的词缀”数有没有下降;然后把这里的 current 改成新文件的 sha256(钉在 868135a 时的值见 git 历史)。",
+   "status": "落后"
   },
   {
    "id": "coe",
@@ -99,7 +100,7 @@
     "poe2radar.filtergen",
     "poe2radar.sample"
    ],
-   "current": "2026-12-18T08:06Z(6 小时前)",
+   "current": "2026-12-18T08:06Z(15 小时前)",
    "upstream": "≤30 小时",
    "status": "最新"
   },
@@ -111,7 +112,7 @@
     "过滤器价位档",
     "摘要 Divine 锚"
    ],
-   "current": "2026-12-18T14:05Z(0 小时前)",
+   "current": "2026-12-18T19:45Z(3 小时前)",
    "upstream": "≤9 小时",
    "status": "最新"
   },
@@ -135,7 +136,7 @@
     "mac/"
    ],
    "current": "0.2.19",
-   "upstream": "0.2.20",
+   "upstream": "0.2.21",
    "action": "在 Mac 上按 mac/README.md「模拟引擎 pob4agents 升级」装新版(先验签名和 SHA256), 装在 ~/.local/share/pob4agents2;然后把这里的 current 和下面 pob2-engine 的 current 改成新版本。",
    "status": "落后"
   },
@@ -146,8 +147,8 @@
     "poe2radar.simulate(Mac 本机)"
    ],
    "current": "3d6df1a6",
-   "upstream": "18719539359d",
-   "note": "上游比我们多 11 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。",
+   "upstream": "2e216b11fc94",
+   "note": "上游比我们多 21 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。",
    "status": "等上游"
   },
   {
@@ -158,8 +159,9 @@
     "research/assassin_dmg_model.py"
    ],
    "current": "95be1a7d4014",
-   "upstream": "95be1a7d4014",
-   "status": "最新"
+   "upstream": "62ee342dcd7d",
+   "action": "从 PoB2 dev 新的 src/TreeData/1_0/tree.lua 重新生成 research/data/shadow_passive_tree_1_0.json(_meta 写新提交号), 重跑 research/assassin_dmg_model.py 看结论变没变,再把这里的 current 改成新文件的 sha256。",
+   "status": "落后"
   }
  ]
 }

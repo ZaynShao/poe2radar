@@ -9,7 +9,7 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-18T06:05:48Z",
+  "fetched_at": "2026-12-18T08:03:09Z",
   "league": "Conquerors of Wraeclast",
   "level": 77
  },
@@ -237,41 +237,7 @@
    "name": "Entropy Finger",
    "rarity": "RARE"
   },
-  "Weapon 1 Swap": {
-   "base": "Cinquedea",
-   "explicits": [
-    "107% increased Physical Damage",
-    "Leeches 6.7% of Physical Damage as Mana",
-    "Causes 56% increased Stun Buildup",
-    "42% increased Critical Hit Chance",
-    "{desecrated}Adds 51 to 89 Fire Damage",
-    "{crafted}Adds 24 to 42 Physical Damage"
-   ],
-   "ilvl": 65,
-   "implicits": [
-    "{enchant}{rune}18% increased Physical Damage",
-    "{enchant}{rune}Bonded: 20% increased effect of Fully Broken Armour",
-    "Extracts an additional Impale on Hit"
-   ],
-   "name": "Ghoul Etcher",
-   "rarity": "RARE"
-  },
-  "Weapon 2": {
-   "base": "Glass Shank",
-   "explicits": [
-    "No Physical Damage",
-    "Adds 8 to 17 Cold Damage",
-    "Hits with this Weapon Impale Frozen Enemies 5 times",
-    "Treat Cold Damage as though it was Physical for determining Impale Magnitude",
-    "Freezes targets with Opening Blows",
-    "50% less Freeze Duration on Enemies"
-   ],
-   "ilvl": 79,
-   "implicits": [],
-   "name": "Winter's Bite",
-   "rarity": "UNIQUE"
-  },
-  "Weapon 2 Swap": {
+  "Weapon 1": {
    "base": "Parrying Dagger",
    "explicits": [
     "Adds 15 to 24 Physical Damage",
@@ -288,6 +254,32 @@
    ],
    "name": "Soul Scalpel",
    "rarity": "RARE"
+  },
+  "Weapon 1 Swap": {
+   "base": "Falchion",
+   "explicits": [
+    "70% increased Physical Damage",
+    "Gain 10 Life per enemy killed"
+   ],
+   "ilvl": 65,
+   "implicits": [],
+   "name": "Wicked Falchion of Triumph",
+   "rarity": "MAGIC"
+  },
+  "Weapon 2": {
+   "base": "Glass Shank",
+   "explicits": [
+    "No Physical Damage",
+    "Adds 8 to 17 Cold Damage",
+    "Hits with this Weapon Impale Frozen Enemies 5 times",
+    "Treat Cold Damage as though it was Physical for determining Impale Magnitude",
+    "Freezes targets with Opening Blows",
+    "50% less Freeze Duration on Enemies"
+   ],
+   "ilvl": 79,
+   "implicits": [],
+   "name": "Winter's Bite",
+   "rarity": "UNIQUE"
   }
  },
  "filter": [
@@ -2546,7 +2538,7 @@
       },
       {
        "affix": "prefix",
-       "current": 15.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -2697,7 +2689,7 @@
       },
       {
        "affix": "prefix",
-       "current": 15.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -2848,7 +2840,7 @@
       },
       {
        "affix": "prefix",
-       "current": 15.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",

@@ -1,6 +1,6 @@
 # Dagger(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
 
 ## 底子
 
@@ -28,10 +28,11 @@
 | Skinning Knife | 剝皮刀 | 16 | dexterity 21 intelligence 16 level 16 strength 0 | attack_time 588 critical_strike_chance 1400 physical_damage_max 21 physical_damage_min 8 range 14 | Gain (8-12) Life per enemy killed | Dagger#1 |
 | Spectral Kris | 靈體曲刃 | 76 | dexterity 96 intelligence 76 level 76 strength 0 | attack_time 571 critical_strike_chance 1500 physical_damage_max 55 physical_damage_min 18 range 14 | +(5-7) to Maximum Darkness | Dagger#1 |
 | Storm Dagger | 風暴匕首 | 77 | dexterity 98 intelligence 78 level 77 strength 0 | attack_time 588 critical_strike_chance 1500 physical_damage_max 86 physical_damage_min 15 range 14 | Impales inflicted with this Weapon are Electrified | Dagger#1 |
+| Winged Dagger | 羽翼匕首 | 61 | dexterity 69 intelligence 49 level 61 strength 0 | attack_time 714 critical_strike_chance 1500 physical_damage_max 69 physical_damage_min 23 range 14 | Projectile Attacks Chain an additional time | Dagger#1 |
 
 ## 词缀池 Dagger#1
 
-适用底子:Bloodletting Dagger、Charged Dirk、Cinquedea、Crescent Dagger、Crone Knife、Engraved Knife、Glass Shank、Hexed Blade、Honed Dagger、Mail Breaker、Midnight Dirk、Moon Dagger、Obsidian Dagger、Ornate Knife、Parrying Dagger、Phantom Kris、Plate Piercer、Ritual Dagger、Simple Dagger、Skinning Knife、Spectral Kris、Storm Dagger
+适用底子:Bloodletting Dagger、Charged Dirk、Cinquedea、Crescent Dagger、Crone Knife、Engraved Knife、Glass Shank、Hexed Blade、Honed Dagger、Mail Breaker、Midnight Dirk、Moon Dagger、Obsidian Dagger、Ornate Knife、Parrying Dagger、Phantom Kris、Plate Piercer、Ritual Dagger、Simple Dagger、Skinning Knife、Spectral Kris、Storm Dagger、Winged Dagger
 
 ### 前缀
 
@@ -157,8 +158,8 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Degeneration | 70 | (31-45)% increased Magnitude of Damaging Ailments you inflict | 未知 |
-| T2 | of Slow Demise | 55 | (20-30)% increased Magnitude of Damaging Ailments you inflict | 未知 |
+| T1 | of Degeneration | 70 | (31-45)% increased Magnitude of Damaging Ailments you inflict | 500 |
+| T2 | of Slow Demise | 55 | (20-30)% increased Magnitude of Damaging Ailments you inflict | 500 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
@@ -242,10 +243,10 @@
 |---|---|---|---|---|
 | T1 | of Unmaking | 73 | (57-66)% increased Critical Hit Chance | 125 |
 | T2 | of Ruin | 59 | (47-56)% increased Critical Hit Chance | 250 |
-| T3 | of Calamity | 44 | (37-46)% increased Critical Hit Chance | 500 |
-| T4 | of Disaster | 30 | (27-36)% increased Critical Hit Chance | 1000 |
-| T5 | of Havoc | 20 | (17-26)% increased Critical Hit Chance | 1000 |
-| T6 | of Menace | 1 | (10-16)% increased Critical Hit Chance | 未知 |
+| T3 | of Calamity | 44 | (37-46)% increased Critical Hit Chance | 未知 |
+| T4 | of Disaster | 30 | (27-36)% increased Critical Hit Chance | 未知 |
+| T5 | of Havoc | 20 | (17-26)% increased Critical Hit Chance | 未知 |
+| T6 | of Menace | 1 | (10-16)% increased Critical Hit Chance | 1000 |
 
 #### LocalCriticalStrikeMultiplier:#% to Critical Damage Bonus(交易网站 explicit.stat_2694482655;繁中 #%的暴擊傷害加成)
 

@@ -47,7 +47,7 @@ def zh_names(lines: List[Dict], namespace: str) -> Dict[str, str]:
 
 def coe_weights(coe: Dict) -> Dict[str, Optional[int]]:
     """(词缀组|物品等级) → 权重;忽略 0/1 占位后,多个底子给的值不一致、或没有有效值时为 None。"""
-    groups = {m["id_modifier"]: json.loads(m.get("modgroups") or "[]") for m in coe["modifiers"]["seq"]}
+    groups = {m["id_modifier"]: json.loads(m.get("modgroups") or "[]") or [] for m in coe["modifiers"]["seq"]}
     seen: Dict[str, set] = {}
     for mid, per_base in coe.get("tiers", {}).items():
         for tiers in per_base.values():

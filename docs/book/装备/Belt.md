@@ -1,6 +1,6 @@
 # Belt(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
 
 ## 底子
 
@@ -12,6 +12,7 @@
 | Heavy Belt | 重革腰帶 | 50 | — | — | (20-30)% increased Stun Threshold | Belt#1 |
 | Invoking Belt | 祈喚腰帶 | 32 | — | — | Has 1 Charm Slot<br>(8-12)% increased Cast Speed | Belt#1 |
 | Linen Belt | 麻布腰帶 | 1 | — | — | (30-40)% increased Mana Recovery from Flasks | Belt#1 |
+| Loaded Belt | 負載重腰 | 60 | — | — | Grenade Skills have +1 Cooldown Use<br>Ammunition Skills load (100-150)% increased number of Bolts | Belt#1 |
 | Long Belt | 長腰帶 | 20 | — | — | (15-20)% increased Charm Effect Duration | Belt#1 |
 | Mail Belt | 鎖甲腰帶 | 40 | — | — | (15-10)% reduced Flask Charges used | Belt#1 |
 | Ornate Belt | 華麗腰帶 | 31 | — | — | (15-10)% reduced Charm Charges used | Belt#1 |
@@ -25,7 +26,7 @@
 
 ## 词缀池 Belt#1
 
-适用底子:Double Belt、Fine Belt、Forking Belt、Heavy Belt、Invoking Belt、Linen Belt、Long Belt、Mail Belt、Ornate Belt、Plate Belt、Rawhide Belt、Runemastered Heavy Belt、Sinew Belt、Stalking Belt、Utility Belt、Wide Belt
+适用底子:Double Belt、Fine Belt、Forking Belt、Heavy Belt、Invoking Belt、Linen Belt、Loaded Belt、Long Belt、Mail Belt、Ornate Belt、Plate Belt、Rawhide Belt、Runemastered Heavy Belt、Sinew Belt、Stalking Belt、Utility Belt、Wide Belt
 
 ### 前缀
 
@@ -33,11 +34,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Sylvan | 75 | Flasks gain (0.57-0.62) charges per Second | 未知 |
-| T2 | Verdant | 55 | Flasks gain (0.5-0.55) charges per Second | 未知 |
-| T3 | Fecund | 32 | Flasks gain (0.43-0.48) charges per Second | 未知 |
-| T4 | Flourishing | 16 | Flasks gain (0.37-0.42) charges per Second | 未知 |
-| T5 | Lush | 1 | Flasks gain (0.3-0.35) charges per Second | 未知 |
+| T1 | Sylvan | 75 | Flasks gain (0.57-0.62) charges per Second | 800 |
+| T2 | Verdant | 55 | Flasks gain (0.5-0.55) charges per Second | 800 |
+| T3 | Fecund | 32 | Flasks gain (0.43-0.48) charges per Second | 800 |
+| T4 | Flourishing | 16 | Flasks gain (0.37-0.42) charges per Second | 800 |
+| T5 | Lush | 1 | Flasks gain (0.3-0.35) charges per Second | 800 |
 
 #### BeltFlaskLifeRecoveryRate:#% increased Flask Life Recovery rate(交易网站 explicit.stat_51994685;繁中 增加#%藥劑生命恢復率)
 

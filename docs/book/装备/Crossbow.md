@@ -1,6 +1,6 @@
 # Crossbow(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
 
 ## 底子
 
@@ -11,6 +11,7 @@
 | Bleak Crossbow | 無情十字弓 | 62 | dexterity 60 intelligence 0 level 62 strength 60 | attack_time 645 critical_strike_chance 500 physical_damage_max 95 physical_damage_min 24 range 120 | Loads an additional bolt | Crossbow#1 |
 | Bombard Crossbow | 轟擊十字弓 | 33 | dexterity 34 intelligence 0 level 33 strength 34 | attack_time 645 critical_strike_chance 500 physical_damage_max 55 physical_damage_min 12 range 120 | Grenade Skills Fire an additional Projectile | Crossbow#1 |
 | Cannonade Crossbow | 砲擊十字弓 | 59 | dexterity 58 intelligence 0 level 59 strength 58 | attack_time 645 critical_strike_chance 500 physical_damage_max 90 physical_damage_min 19 range 120 | Grenade Skills Fire an additional Projectile | Crossbow#1 |
+| Conscripted Instrument | 徵召樂器 | 65 | dexterity 89 intelligence 0 level 65 strength 89 | attack_time 606 critical_strike_chance 500 physical_damage_max 96 physical_damage_min 28 range 120 | — | Crossbow#1 |
 | Construct Crossbow | 絕命十字弓 | 38 | dexterity 39 intelligence 0 level 38 strength 39 | attack_time 645 critical_strike_chance 500 physical_damage_max 63 physical_damage_min 16 range 120 | (15-25)% increased Cooldown Recovery Rate | Crossbow#1 |
 | Cumbrous Crossbow | 笨重十字弓 | 54 | dexterity 53 intelligence 0 level 54 strength 53 | attack_time 667 critical_strike_chance 500 physical_damage_max 90 physical_damage_min 23 range 120 | +1 to Ballista Totem Limit | Crossbow#1 |
 | Dedalian Crossbow | 精巧十字弓 | 57 | dexterity 56 intelligence 0 level 57 strength 56 | attack_time 769 critical_strike_chance 700 physical_damage_max 93 physical_damage_min 23 range 120 | Aimed Shot | Crossbow#1 |
@@ -44,7 +45,7 @@
 
 ## 词缀池 Crossbow#1
 
-适用底子:Alloy Crossbow、Blackfire Crossbow、Bleak Crossbow、Bombard Crossbow、Cannonade Crossbow、Construct Crossbow、Cumbrous Crossbow、Dedalian Crossbow、Desolate Crossbow、Dyad Crossbow、Elegant Crossbow、Engraved Crossbow、Esoteric Crossbow、Extravagant Crossbow、Flexed Crossbow、Gemini Crossbow、Infernal Crossbow、Intricate Crossbow、Makeshift Crossbow、Painted Crossbow、Piercing Crossbow、Robust Crossbow、Runeforged Dyad Crossbow、Runeforged Makeshift Crossbow、Runeforged Tense Crossbow、Runemastered Dyad Crossbow、Runemastered Tense Crossbow、Siege Crossbow、Stout Crossbow、Sturdy Crossbow、Taut Crossbow、Tense Crossbow、Twin Crossbow、Varnished Crossbow
+适用底子:Alloy Crossbow、Blackfire Crossbow、Bleak Crossbow、Bombard Crossbow、Cannonade Crossbow、Conscripted Instrument、Construct Crossbow、Cumbrous Crossbow、Dedalian Crossbow、Desolate Crossbow、Dyad Crossbow、Elegant Crossbow、Engraved Crossbow、Esoteric Crossbow、Extravagant Crossbow、Flexed Crossbow、Gemini Crossbow、Infernal Crossbow、Intricate Crossbow、Makeshift Crossbow、Painted Crossbow、Piercing Crossbow、Robust Crossbow、Runeforged Dyad Crossbow、Runeforged Makeshift Crossbow、Runeforged Tense Crossbow、Runemastered Dyad Crossbow、Runemastered Tense Crossbow、Siege Crossbow、Stout Crossbow、Sturdy Crossbow、Taut Crossbow、Tense Crossbow、Twin Crossbow、Varnished Crossbow
 
 ### 前缀
 
@@ -172,8 +173,8 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Degeneration | 70 | (31-45)% increased Magnitude of Damaging Ailments you inflict | 未知 |
-| T2 | of Slow Demise | 55 | (20-30)% increased Magnitude of Damaging Ailments you inflict | 未知 |
+| T1 | of Degeneration | 70 | (31-45)% increased Magnitude of Damaging Ailments you inflict | 500 |
+| T2 | of Slow Demise | 55 | (20-30)% increased Magnitude of Damaging Ailments you inflict | 500 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
@@ -201,8 +202,8 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ordnance | 72 | Grenade Skills have +2 Cooldown Uses | 未知 |
-| T2 | of Stockpiling | 65 | Grenade Skills have +1 Cooldown Use | 未知 |
+| T1 | of Ordnance | 72 | Grenade Skills have +2 Cooldown Uses | 500 |
+| T2 | of Stockpiling | 65 | Grenade Skills have +1 Cooldown Use | 500 |
 
 #### LifeGainPerTargetLocal:Grants # Life per Enemy Hit(交易网站 explicit.stat_821021828;繁中 每擊中一名敵人，獲得#生命)
 
@@ -251,10 +252,10 @@
 |---|---|---|---|---|
 | T1 | of Unmaking | 73 | (57-66)% increased Critical Hit Chance | 125 |
 | T2 | of Ruin | 59 | (47-56)% increased Critical Hit Chance | 250 |
-| T3 | of Calamity | 44 | (37-46)% increased Critical Hit Chance | 500 |
-| T4 | of Disaster | 30 | (27-36)% increased Critical Hit Chance | 1000 |
-| T5 | of Havoc | 20 | (17-26)% increased Critical Hit Chance | 1000 |
-| T6 | of Menace | 1 | (10-16)% increased Critical Hit Chance | 未知 |
+| T3 | of Calamity | 44 | (37-46)% increased Critical Hit Chance | 未知 |
+| T4 | of Disaster | 30 | (27-36)% increased Critical Hit Chance | 未知 |
+| T5 | of Havoc | 20 | (17-26)% increased Critical Hit Chance | 未知 |
+| T6 | of Menace | 1 | (10-16)% increased Critical Hit Chance | 1000 |
 
 #### LocalCriticalStrikeMultiplier:#% to Critical Damage Bonus(交易网站 explicit.stat_2694482655;繁中 #%的暴擊傷害加成)
 
@@ -311,7 +312,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Unencumbrance | 55 | (20-10)% reduced Movement Speed Penalty from using Skills while moving | 未知 |
+| T1 | of Unencumbrance | 55 | (20-10)% reduced Movement Speed Penalty from using Skills while moving | 500 |
 
 #### Strength:# to Strength(交易网站 explicit.stat_4080418644;繁中 #點力量)
 
@@ -449,8 +450,8 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Degeneration | 70 | (31-45)% increased Magnitude of Damaging Ailments you inflict | 未知 |
-| T2 | of Slow Demise | 55 | (20-30)% increased Magnitude of Damaging Ailments you inflict | 未知 |
+| T1 | of Degeneration | 70 | (31-45)% increased Magnitude of Damaging Ailments you inflict | 500 |
+| T2 | of Slow Demise | 55 | (20-30)% increased Magnitude of Damaging Ailments you inflict | 500 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
@@ -479,8 +480,8 @@
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Amassing | 81 | Grenade Skills have +3 Cooldown Uses | 未知 |
-| T2 | of Ordnance | 72 | Grenade Skills have +2 Cooldown Uses | 未知 |
-| T3 | of Stockpiling | 65 | Grenade Skills have +1 Cooldown Use | 未知 |
+| T2 | of Ordnance | 72 | Grenade Skills have +2 Cooldown Uses | 500 |
+| T3 | of Stockpiling | 65 | Grenade Skills have +1 Cooldown Use | 500 |
 
 #### GrenadeProjectiles:Grenade Skills Fire an additional Projectile(交易网站 explicit.stat_1980802737;繁中 擲彈技能發射額外#個投射物)
 
@@ -547,10 +548,10 @@
 |---|---|---|---|---|
 | T1 | of Unmaking | 73 | (57-66)% increased Critical Hit Chance | 125 |
 | T2 | of Ruin | 59 | (47-56)% increased Critical Hit Chance | 250 |
-| T3 | of Calamity | 44 | (37-46)% increased Critical Hit Chance | 500 |
-| T4 | of Disaster | 30 | (27-36)% increased Critical Hit Chance | 1000 |
-| T5 | of Havoc | 20 | (17-26)% increased Critical Hit Chance | 1000 |
-| T6 | of Menace | 1 | (10-16)% increased Critical Hit Chance | 未知 |
+| T3 | of Calamity | 44 | (37-46)% increased Critical Hit Chance | 未知 |
+| T4 | of Disaster | 30 | (27-36)% increased Critical Hit Chance | 未知 |
+| T5 | of Havoc | 20 | (17-26)% increased Critical Hit Chance | 未知 |
+| T6 | of Menace | 1 | (10-16)% increased Critical Hit Chance | 1000 |
 
 #### LocalCriticalStrikeMultiplier:#% to Critical Damage Bonus(交易网站 explicit.stat_2694482655;繁中 #%的暴擊傷害加成)
 
@@ -607,7 +608,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Unencumbrance | 55 | (20-10)% reduced Movement Speed Penalty from using Skills while moving | 未知 |
+| T1 | of Unencumbrance | 55 | (20-10)% reduced Movement Speed Penalty from using Skills while moving | 500 |
 
 #### Strength:# to Strength(交易网站 explicit.stat_4080418644;繁中 #點力量)
 

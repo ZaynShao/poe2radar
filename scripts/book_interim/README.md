@@ -21,12 +21,17 @@ python -I scripts/book_interim/sd_build.py <PoB StatDescriptions 目录> <0.5 st
     vendor/book/repoe/mods.json data/ref/stats.json vendor/book/repoe/stat_descriptions.json <报告.json>
 # 3) EE2:raw.githubusercontent.com/Kvan7/Exiled-Exchange-2/<标签>/renderer/public/data/{en,cmn-Hant}/items.ndjson
 #    → vendor/book/ee2/en_items.ndjson、zh_items.ndjson
-# 4) CoE 权重:从 0.5 最后一版说明书反推(同一 coe 版本,权重表不变;用当前说明书会少掉 1.0 删掉的词缀):
-git show 47748dd:data/ref/book/mods.json > /tmp/book05_mods.json
-python -I scripts/book_interim/coe_from_book.py /tmp/book05_mods.json vendor/book/coe/poec_data.json
-# 5) 生成
-python scripts/book_interim/refresh_offline.py 1.0.0.2.8 1781640702 v0.16.5
+# 4) CoE 权重:2026-12-18 起 Craft of Exile 已有 1.0 数据(页面 current_version 1.0.0,v=1797218034),直接下载:
+curl -o vendor/book/coe/poec_data.json "https://www.craftofexile.com/json/poe2/main/poec_data.json?v=<版本>"
+#    (CoE 没有 1.0 数据时的旧做法:从 0.5 最后一版说明书反推,
+#     git show 47748dd:data/ref/book/mods.json > /tmp/book05_mods.json
+#     python -I scripts/book_interim/coe_from_book.py /tmp/book05_mods.json vendor/book/coe/poec_data.json)
+# 5) 生成(参数:repoe 版本、coe 版本、ee2 标签)
+python scripts/book_interim/refresh_offline.py 1.0.0.5.2 1797218034 v1.0.104
 ```
+
+2026-12-18 刷新(repoe 1.0.0.5.2、coe 1797218034、ee2 v1.0.104、PoB2 dev 18719539,主词条表 sha256 未变):
+无交易编号的词缀 34/2044 → 29/2043;有权重的词缀 1234 → 1410(权重换成 CoE 1.0)。RePoE 翻译导出仍为空,过渡做法继续。
 
 2026-12-13 第二版(换成 PoB2 词条表)的结果:无交易编号的词缀 125/2044 → 34/2044。
 还对不上的:暗影刺客钱币 8 条(文字多行或交易网站没有)、护符持续时间 5 条(“#% increased Duration”交易网站有歧义)、

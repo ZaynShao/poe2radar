@@ -1,6 +1,6 @@
 # TowerShield(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
 
 ## 底子
 
@@ -28,9 +28,11 @@
 | Royal Tower Shield | 皇族塔盾 | 65 | dexterity 0 intelligence 0 level 65 strength 91 | armour 203-203 block 26 movement_speed -300 | — | TowerShield#1 |
 | Runeforged Ancestor Tower Shield | 符鍛先祖塔盾 | 50 | dexterity 0 intelligence 0 level 50 strength 71 | armour 160-160 block 26 movement_speed -300 | — | TowerShield#1 |
 | Runeforged Barricade Tower Shield | 符鍛障壁塔盾 | 16 | dexterity 0 intelligence 0 level 16 strength 25 | armour 62-62 block 26 movement_speed -300 | — | TowerShield#1 |
+| Runeforged Blacksteel Tower Shield | 符鍛黑鋼塔盾 | 61 | dexterity 0 intelligence 0 level 61 strength 86 | armour 153-153 block 26 movement_speed -300 | — | TowerShield#1 |
 | Runeforged Braced Tower Shield | 符鍛加固塔盾 | 12 | dexterity 0 intelligence 0 level 12 strength 19 | armour 50-50 block 26 movement_speed -300 | — | TowerShield#1 |
 | Runeforged Bulwark Tower Shield | 符鍛守護塔盾 | 54 | dexterity 0 intelligence 0 level 54 strength 77 | armour 144-144 block 26 movement_speed -300 | — | TowerShield#1 |
 | Runeforged Crucible Tower Shield | 符鍛磨煉塔盾 | 45 | dexterity 0 intelligence 0 level 45 strength 64 | armour 145-145 block 26 movement_speed -300 | — | TowerShield#1 |
+| Runeforged Defiant Tower Shield | 符鍛忤逆塔盾 | 58 | dexterity 0 intelligence 0 level 58 strength 82 | armour 165-165 block 26 movement_speed -300 | — | TowerShield#1 |
 | Runeforged Effigial Tower Shield | 符鍛靈像塔盾 | 21 | dexterity 0 intelligence 0 level 21 strength 32 | armour 76-76 block 26 movement_speed -300 | — | TowerShield#1 |
 | Runeforged Fortress Tower Shield | 符鍛要塞塔盾 | 70 | dexterity 0 intelligence 0 level 70 strength 99 | armour 156-156 block 26 movement_speed -300 | — | TowerShield#1 |
 | Runeforged Goldworked Tower Shield | 符鍛黃金塔盾 | 61 | dexterity 0 intelligence 0 level 61 strength 86 | armour 153-153 block 26 movement_speed -300 | — | TowerShield#1 |
@@ -61,7 +63,7 @@
 
 ## 词缀池 TowerShield#1
 
-适用底子:Aged Tower Shield、Ancestor Tower Shield、Barricade Tower Shield、Blacksteel Tower Shield、Braced Tower Shield、Bulwark Tower Shield、Crucible Tower Shield、Cultist Tower Shield、Defiant Tower Shield、Effigial Tower Shield、Fortress Tower Shield、Glacial Fortress、Goldworked Tower Shield、Heraldric Tower Shield、Metalworked Tower Shield、Noble Tower Shield、Painted Tower Shield、Phalanx Tower Shield、Rampart Tower Shield、Royal Tower Shield、Runeforged Ancestor Tower Shield、Runeforged Barricade Tower Shield、Runeforged Braced Tower Shield、Runeforged Bulwark Tower Shield、Runeforged Crucible Tower Shield、Runeforged Effigial Tower Shield、Runeforged Fortress Tower Shield、Runeforged Goldworked Tower Shield、Runeforged Heraldric Tower Shield、Runeforged Noble Tower Shield、Runeforged Painted Tower Shield、Runeforged Phalanx Tower Shield、Runeforged Rampart Tower Shield、Runeforged Royal Tower Shield、Runeforged Splintered Tower Shield、Runeforged Stone Tower Shield、Runeforged Tawhoan Tower Shield、Runeforged Vaal Tower Shield、Runemastered Barricade Tower Shield、Runemastered Blacksteel Tower Shield、Runemastered Braced Tower Shield、Runemastered Crucible Tower Shield、Runemastered Glacial Fortress、Runemastered Heraldric Tower Shield、Runemastered Painted Tower Shield、Runemastered Rampart Tower Shield、Runemastered Splintered Tower Shield、Runemastered Vaal Tower Shield、Splintered Tower Shield、Stone Tower Shield、Tawhoan Tower Shield、Vaal Tower Shield
+适用底子:Aged Tower Shield、Ancestor Tower Shield、Barricade Tower Shield、Blacksteel Tower Shield、Braced Tower Shield、Bulwark Tower Shield、Crucible Tower Shield、Cultist Tower Shield、Defiant Tower Shield、Effigial Tower Shield、Fortress Tower Shield、Glacial Fortress、Goldworked Tower Shield、Heraldric Tower Shield、Metalworked Tower Shield、Noble Tower Shield、Painted Tower Shield、Phalanx Tower Shield、Rampart Tower Shield、Royal Tower Shield、Runeforged Ancestor Tower Shield、Runeforged Barricade Tower Shield、Runeforged Blacksteel Tower Shield、Runeforged Braced Tower Shield、Runeforged Bulwark Tower Shield、Runeforged Crucible Tower Shield、Runeforged Defiant Tower Shield、Runeforged Effigial Tower Shield、Runeforged Fortress Tower Shield、Runeforged Goldworked Tower Shield、Runeforged Heraldric Tower Shield、Runeforged Noble Tower Shield、Runeforged Painted Tower Shield、Runeforged Phalanx Tower Shield、Runeforged Rampart Tower Shield、Runeforged Royal Tower Shield、Runeforged Splintered Tower Shield、Runeforged Stone Tower Shield、Runeforged Tawhoan Tower Shield、Runeforged Vaal Tower Shield、Runemastered Barricade Tower Shield、Runemastered Blacksteel Tower Shield、Runemastered Braced Tower Shield、Runemastered Crucible Tower Shield、Runemastered Glacial Fortress、Runemastered Heraldric Tower Shield、Runemastered Painted Tower Shield、Runemastered Rampart Tower Shield、Runemastered Splintered Tower Shield、Runemastered Vaal Tower Shield、Splintered Tower Shield、Stone Tower Shield、Tawhoan Tower Shield、Vaal Tower Shield
 
 ### 前缀
 

@@ -1,6 +1,6 @@
 # 传奇装备:weapon
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
 
 注意:本期没有传奇词条文字的数据源(见数据说明卡),这里只有名字和底子。
 
@@ -14,6 +14,7 @@
 | Ashcaller | 灰燼行者 | Searing Wand | 熾炎法杖 |
 | Atziri's Contempt | 阿茲里的輕視 | Pronged Spear | 尖叉長矛 |
 | Atziri's Rule | 阿茲里的統御 | Reflecting Staff | 映像長杖 |
+| Belmund's Bane | 貝爾蒙德之災 | Winged Dagger | 羽翼匕首 |
 | Benevolence | 仁 | Commander Sword | 指揮官劍 |
 | Bluetongue | 藍舌 | Shortsword | 短劍 |
 | Brain Rattler | 腦亂者 | Studded Greatclub | 鑲釘巨棍棒 |
@@ -55,6 +56,7 @@
 | Lifesprig | 生機之記 | Attuned Wand | 調和法杖 |
 | Liminal Coil | 臨界纏繞 | Twisted Wand | 扭曲法杖 |
 | Lioneye's Glare | 獅眼的戰弓 | Heavy Bow | 重弓 |
+| Makoto | 誠 | Cursed Blade | 詛咒之刃 |
 | Marohi Erqi | 爾奇的巨靈之錘 | Totemic Greatclub | 圖騰巨棍棒 |
 | Matsya | 摩蹉 | Crescent Quarterstaff | 新月細杖 |
 | Mist Whisper | 迷霧低語者 | Makeshift Crossbow | 臨時十字弓 |
@@ -64,6 +66,7 @@
 | Olrovasara | 歐洛瓦沙拉 | Torment Club | 磨難棍棒 |
 | Oro's Sacrifice | 歐羅的貢品 | Twilight Longsword | 暮光長劍 |
 | Palm of the Dreamer | 幻夢者之掌 | Shrine Sceptre | 神殿權杖 |
+| Penance | 贖罪 | Conscripted Instrument | 徵召樂器 |
 | Periphery | 邊陲 | Heartwood Shortbow | 赤木之弓 |
 | Pillar of the Caged God | 囚神杵 | Long Quarterstaff | 加長細杖 |
 | Quecholli | 重擊之錘 | Crumbling Maul | 崩毀重錘 |
@@ -73,6 +76,7 @@
 | Redemption | 救贖 | Trarthan Cannon | 特拉特斯巨砲 |
 | Riptide | 碎浪 | Seaglass Spear | 海玻璃長矛 |
 | Runeseeker's Call | 符文探求者之喚 | Runemastered Runic Fork | 符煉符文尖叉 |
+| Sable Edge | 漆黑之刃 | Covetous Blade | 貪婪之劍 |
 | Sacred Flame | 神聖烈焰 | Shrine Sceptre | 神殿權杖 |
 | Sadist's Mercy | 殘虐者的慈悲 | Flanged Mace | 輪緣之錘 |
 | Saitha's Spear | 賽塔的長矛 | Barbed Spear | 鉤刺長矛 |

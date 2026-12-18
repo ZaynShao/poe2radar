@@ -1,6 +1,6 @@
 # Amulet(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
 
 ## 底子
 
@@ -24,6 +24,7 @@
 | Penumbra Amulet | 半影項鍊 | 1 | — | — | +2 Prefix Modifiers allowed<br>-2 Suffix Modifiers allowed | Amulet#1 |
 | Portent Amulet | 惡兆護身符 | 42 | — | — | -1 Suffix Modifier allowed | Amulet#1 |
 | Runemastered Veridical Chain | 符煉幻象鎖鏈 | 65 | — | — | +(30-40) to maximum Runic Ward<br>+(2-3)% to Maximum Cold Resistance | Amulet#1 |
+| Scarlet Pendant | 緋紅吊墜 | 60 | — | — | (15-25)% of Skill Mana Costs Converted to Life Costs | Amulet#1 |
 | Solar Amulet | 日耀項鍊 | 30 | — | — | +(10-15) to Spirit | Amulet#1 |
 | Stellar Amulet | 恆星項鍊 | 25 | — | — | +(5-7) to all Attributes | Amulet#1 |
 | Tenebrous Amulet | 黑暗項鍊 | 1 | — | — | -2 Prefix Modifiers allowed<br>+2 Suffix Modifiers allowed | Amulet#1 |
@@ -32,7 +33,7 @@
 
 ## 词缀池 Amulet#1
 
-适用底子:Absent Amulet、Amber Amulet、Azure Amulet、Bloodstone Amulet、Corona Amulet、Crimson Amulet、Distorted Amulet、Dusk Amulet、Gloam Amulet、Gold Amulet、Jade Amulet、Lament Amulet、Lapis Amulet、Lunar Amulet、Pearlescent Amulet、Penumbra Amulet、Portent Amulet、Runemastered Veridical Chain、Solar Amulet、Stellar Amulet、Tenebrous Amulet、Twisted Amulet、Veridical Chain
+适用底子:Absent Amulet、Amber Amulet、Azure Amulet、Bloodstone Amulet、Corona Amulet、Crimson Amulet、Distorted Amulet、Dusk Amulet、Gloam Amulet、Gold Amulet、Jade Amulet、Lament Amulet、Lapis Amulet、Lunar Amulet、Pearlescent Amulet、Penumbra Amulet、Portent Amulet、Runemastered Veridical Chain、Scarlet Pendant、Solar Amulet、Stellar Amulet、Tenebrous Amulet、Twisted Amulet、Veridical Chain
 
 ### 前缀
 
@@ -233,11 +234,11 @@
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Unmaking | 72 | (35-40)% increased Critical Hit Chance | 125 |
-| T2 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
-| T3 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
-| T4 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
-| T5 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
-| T6 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
+| T2 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 未知 |
+| T3 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 未知 |
+| T4 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 未知 |
+| T5 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 未知 |
+| T6 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 未知 |
 
 #### CriticalStrikeMultiplier:#% increased Critical Damage Bonus(交易网站 explicit.stat_3556824919;繁中 增加#%暴擊傷害加成)
 
@@ -290,7 +291,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Battle | 75 | +3 to Level of all Melee Skills | 100 |
+| T1 | of Battle | 75 | +3 to Level of all Melee Skills | 未知 |
 | T2 | of Dueling | 41 | +2 to Level of all Melee Skills | 250 |
 | T3 | of Combat | 5 | +1 to Level of all Melee Skills | 未知 |
 
@@ -298,7 +299,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of the Overseer | 75 | +3 to Level of all Minion Skills | 100 |
+| T1 | of the Overseer | 75 | +3 to Level of all Minion Skills | 未知 |
 | T2 | of the Despot | 41 | +2 to Level of all Minion Skills | 250 |
 | T3 | of the Taskmaster | 5 | +1 to Level of all Minion Skills | 未知 |
 
@@ -306,7 +307,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of the Sharpshooter | 75 | +3 to Level of all Projectile Skills | 100 |
+| T1 | of the Sharpshooter | 75 | +3 to Level of all Projectile Skills | 未知 |
 | T2 | of the Fletcher | 41 | +2 to Level of all Projectile Skills | 250 |
 | T3 | of the Archer | 5 | +1 to Level of all Projectile Skills | 未知 |
 
@@ -314,7 +315,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of the Sorcerer | 75 | +3 to Level of all Spell Skills | 100 |
+| T1 | of the Sorcerer | 75 | +3 to Level of all Spell Skills | 未知 |
 | T2 | of the Enchanter | 41 | +2 to Level of all Spell Skills | 250 |
 | T3 | of the Mage | 10 | +1 to Level of all Spell Skills | 500 |
 
@@ -322,7 +323,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Sabotage | 75 | +3 to Level of all Trap Skills | 100 |
+| T1 | of Sabotage | 75 | +3 to Level of all Trap Skills | 未知 |
 | T2 | of Shrapnel | 41 | +2 to Level of all Trap Skills | 250 |
 | T3 | of Explosives | 5 | +1 to Level of all Trap Skills | 未知 |
 

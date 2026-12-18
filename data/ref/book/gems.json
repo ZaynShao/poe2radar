@@ -485,6 +485,22 @@
   "type": "active",
   "zh": "先祖戰吼"
  },
+ "Ancestral Inferno": {
+  "attr": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "strength": 100
+  },
+  "color": "r",
+  "support_text": "Supports Fire Spells you cast yourself, providing a powerful Ancestral Boost every few seconds.",
+  "tags": [
+   "support",
+   "spell",
+   "fire"
+  ],
+  "type": "support",
+  "zh": "先祖煉獄"
+ },
  "Ancestral Warrior Totem": {
   "attr": {
    "dexterity": 0,
@@ -2962,7 +2978,7 @@
    "persistent"
   ],
   "type": "active",
-  "zh": null
+  "zh": "Cloak of Darkness"
  },
  "Close Combat I": {
   "attr": {
@@ -3111,6 +3127,21 @@
   "type": "support",
   "zh": "冰冷曝曬"
  },
+ "Cold Inhibitor": {
+  "attr": {
+   "dexterity": 0,
+   "intelligence": 100,
+   "strength": 0
+  },
+  "color": "b",
+  "support_text": "Supports Infusible Spells you use or Trigger yourself, causing them to deal more Fire and Lightning Damage if you have a Cold Infusion but prevents them from consuming Cold Infusions.",
+  "tags": [
+   "support",
+   "cold"
+  ],
+  "type": "support",
+  "zh": "冰冷抑制"
+ },
  "Cold Mastery": {
   "attr": {
    "dexterity": 0,
@@ -3257,7 +3288,7 @@
    "physical"
   ],
   "type": "support",
-  "zh": "殘破"
+  "zh": "破裂累積"
  },
  "Compressed Duration I": {
   "attr": {
@@ -4011,6 +4042,26 @@
   "type": "support",
   "zh": "咒言"
  },
+ "Darktongue's Reproach": {
+  "attr": {
+   "dexterity": 0,
+   "intelligence": 100,
+   "strength": 0
+  },
+  "color": "b",
+  "support_text": "Supports Skills which Hit enemies. Supported Skills cannot cause Pin buildup, but trigger Bone Spire when hitting Pinned enemies, Consuming their Pin and dealing heavy Physical Spell Damage.",
+  "tags": [
+   "support",
+   "grants_active_skill",
+   "lineage",
+   "spell",
+   "trigger",
+   "area",
+   "physical"
+  ],
+  "type": "support",
+  "zh": "禁忌祭者的再現"
+ },
  "Dauntless": {
   "attr": {
    "dexterity": 0,
@@ -4180,7 +4231,7 @@
    "support"
   ],
   "type": "support",
-  "zh": "腐化輔助"
+  "zh": "衰敗"
  },
  "Decaying Hex": {
   "attr": {
@@ -4613,6 +4664,27 @@
   ],
   "type": "support",
   "zh": "肢解 I"
+ },
+ "Dismember II": {
+  "attr": {
+   "dexterity": 100,
+   "intelligence": 0,
+   "strength": 0
+  },
+  "color": "g",
+  "support_text": "Supports Attacks you use yourself that Hit, causing them to carve Flesh Chunks from targets they Dismember.",
+  "tags": [
+   "support",
+   "grants_active_skill",
+   "attack",
+   "trigger",
+   "projectile",
+   "area",
+   "physical",
+   "fragment"
+  ],
+  "type": "support",
+  "zh": "肢解 II"
  },
  "Doedre's Undoing": {
   "attr": {
@@ -5518,6 +5590,21 @@
   "type": "support",
   "zh": "遞增之毒"
  },
+ "Escalating Totems": {
+  "attr": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "strength": 100
+  },
+  "color": "r",
+  "support_text": "Supports Skills which create Totems, causing Totems they create to have increased duration and have their Skill Speed increase over time. ",
+  "tags": [
+   "support",
+   "totem"
+  ],
+  "type": "support",
+  "zh": "劇化圖騰"
+ },
  "Escape Shot": {
   "attr": {
    "dexterity": 100,
@@ -6272,6 +6359,21 @@
   "type": "support",
   "zh": "火焰曝曬"
  },
+ "Fire Inhibitor": {
+  "attr": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "strength": 100
+  },
+  "color": "r",
+  "support_text": "Supports Infusible Spells you use or Trigger yourself, causing them to deal more Cold and Lightning Damage if you have a Fire Infusion but prevents them from consuming Fire Infusions.",
+  "tags": [
+   "support",
+   "fire"
+  ],
+  "type": "support",
+  "zh": "火焰抑制"
+ },
  "Fire Mastery": {
   "attr": {
    "dexterity": 0,
@@ -6941,6 +7043,22 @@
   "type": "support",
   "zh": "全新彈匣"
  },
+ "From the Icy Brink": {
+  "attr": {
+   "dexterity": 0,
+   "intelligence": 100,
+   "strength": 0
+  },
+  "color": "b",
+  "support_text": "Supports Minion Skills which summon Reviving Minions. Supported Minions which have Revived Recently are empowered by the icy cold of death.",
+  "tags": [
+   "support",
+   "minion",
+   "persistent"
+  ],
+  "type": "support",
+  "zh": "死凍邊緣"
+ },
  "Frost Bomb": {
   "attr": {
    "dexterity": 0,
@@ -7483,6 +7601,26 @@
   ],
   "type": "support",
   "zh": "挖鑿"
+ },
+ "Greatwolf's Bane": {
+  "attr": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "strength": 50
+  },
+  "color": "r",
+  "support_text": "Supports Skills which generate Charges. Generating an Endurance Charge with Supported Skills provides a Buff that causes your next Attacks to Trigger Bloodmoon Beams.",
+  "tags": [
+   "support",
+   "grants_active_skill",
+   "lineage",
+   "attack",
+   "trigger",
+   "area",
+   "physical"
+  ],
+  "type": "support",
+  "zh": "巨狼之災"
  },
  "Greatwood II": {
   "attr": {
@@ -8302,6 +8440,22 @@
   "type": "active",
   "zh": "急凍"
  },
+ "Hyrri's Draw": {
+  "attr": {
+   "dexterity": 100,
+   "intelligence": 0,
+   "strength": 0
+  },
+  "color": "g",
+  "support_text": "Supports Bow Attacks, making them fire extra Projectiles but lowering their Attack speed and Projectile speed.",
+  "tags": [
+   "support",
+   "lineage",
+   "projectile"
+  ],
+  "type": "support",
+  "zh": "西里的牽引"
+ },
  "Ice Bite I": {
   "attr": {
    "dexterity": 0,
@@ -8615,6 +8769,26 @@
   ],
   "type": "support",
   "zh": "穿刺利刃 II"
+ },
+ "Impaling Blade III": {
+  "attr": {
+   "dexterity": 100,
+   "intelligence": 0,
+   "strength": 0
+  },
+  "color": "g",
+  "support_text": "Supports Strikes you use yourself, causing a gigantic sword to periodically erupt from the earth on Hitting a target in front of you, Impaling them.",
+  "tags": [
+   "support",
+   "grants_active_skill",
+   "attack",
+   "trigger",
+   "melee",
+   "strike",
+   "area"
+  ],
+  "type": "support",
+  "zh": "穿刺利刃 III"
  },
  "Impending Doom": {
   "attr": {
@@ -9362,6 +9536,21 @@
   "type": "support",
   "zh": "閃電曝曬"
  },
+ "Lightning Inhibitor": {
+  "attr": {
+   "dexterity": 100,
+   "intelligence": 0,
+   "strength": 0
+  },
+  "color": "g",
+  "support_text": "Supports Infusible Spells you use or Trigger yourself, causing them to deal more Fire and Cold Damage if you have a Lightning Infusion but prevents them from consuming Lightning Infusions.",
+  "tags": [
+   "support",
+   "lightning"
+  ],
+  "type": "support",
+  "zh": "閃電抑制"
+ },
  "Lightning Mastery": {
   "attr": {
    "dexterity": 0,
@@ -9677,6 +9866,29 @@
   ],
   "type": "support",
   "zh": "月影轟擊"
+ },
+ "Lundara's Gale": {
+  "attr": {
+   "dexterity": 0,
+   "intelligence": 100,
+   "strength": 0
+  },
+  "color": "b",
+  "support_text": "Supports Storm Skills, causing them to Trigger Gale repeatedly for their duration, firing twisters that deal spell damage and gain extra damage from Elemental Ground Surfaces.",
+  "tags": [
+   "support",
+   "grants_active_skill",
+   "spell",
+   "trigger",
+   "projectile",
+   "area",
+   "physical",
+   "duration",
+   "wind",
+   "storm"
+  ],
+  "type": "support",
+  "zh": "倫達之風"
  },
  "Magma Barrier": {
   "attr": {
@@ -10061,6 +10273,23 @@
   "type": "support",
   "zh": "梅德偉的殞落"
  },
+ "Meginord's Pride": {
+  "attr": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "strength": 100
+  },
+  "color": "r",
+  "support_text": "Supports Melee Attacks you use yourself, causing them to gain a Glory requirement and build Glory when Hitting enemies. Supported Skills deal more Damage and inflict Sundered Armour on targets with Fully Broken Armour. Cannot support skills which already require Glory.",
+  "tags": [
+   "support",
+   "lineage",
+   "attack",
+   "melee"
+  ],
+  "type": "support",
+  "zh": "梅吉諾德的驕傲"
+ },
  "Minion Instability": {
   "attr": {
    "dexterity": 0,
@@ -10403,6 +10632,23 @@
   ],
   "type": "support",
   "zh": "神經超載"
+ },
+ "Ngamahu's Fire": {
+  "attr": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "strength": 100
+  },
+  "color": "r",
+  "support_text": "Supports Fire Spells you cast yourself, causing them to consume an Endurance Charge if possible to provide a powerful Ancestral Boost.",
+  "tags": [
+   "support",
+   "lineage",
+   "spell",
+   "fire"
+  ],
+  "type": "support",
+  "zh": "拿瑪乎之火"
  },
  "Nightmare": {
   "attr": {
@@ -12554,6 +12800,20 @@
   "type": "support",
   "zh": "頑強幽影 I"
  },
+ "Resilient Shades II": {
+  "attr": {
+   "dexterity": 0,
+   "intelligence": 100,
+   "strength": 0
+  },
+  "color": "b",
+  "support_text": "Supports Skills which create Shades, bolstering the Elemental Resistances and maximum life of the Shades created.",
+  "tags": [
+   "support"
+  ],
+  "type": "support",
+  "zh": "頑強幽影 II"
+ },
  "Resonating Shield": {
   "attr": {
    "dexterity": 0,
@@ -13069,6 +13329,23 @@
   "type": "active",
   "zh": "沙塵斬"
  },
+ "Sand and Death": {
+  "attr": {
+   "dexterity": 100,
+   "intelligence": 0,
+   "strength": 0
+  },
+  "color": "g",
+  "support_text": "Supports Melee Skills which Hit enemies. Grants Sand-Ingrained on Killing a Blinded enemy with a Hit from supported Skills.",
+  "tags": [
+   "support",
+   "attack",
+   "melee",
+   "physical"
+  ],
+  "type": "support",
+  "zh": "沙與死"
+ },
  "Sandblast": {
   "attr": {
    "dexterity": 50,
@@ -13372,6 +13649,43 @@
   ],
   "type": "support",
   "zh": "神使之心"
+ },
+ "Sevira's Devotion": {
+  "attr": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "strength": 100
+  },
+  "color": "r",
+  "support_text": "Supports Attacks that Hit, triggering Blood Nova from the struck enemy.",
+  "tags": [
+   "support",
+   "grants_active_skill",
+   "lineage",
+   "attack",
+   "trigger",
+   "area",
+   "physical",
+   "duration"
+  ],
+  "type": "support",
+  "zh": "瑟薇拉的虔誠"
+ },
+ "Sevira's Malice": {
+  "attr": {
+   "dexterity": 0,
+   "intelligence": 100,
+   "strength": 0
+  },
+  "color": "b",
+  "support_text": "Supports any Skill that Hits, causing it to Consume Freeze on the target to inflict Corrupted Blood. Cannot Support Skills that already Consume Freeze.",
+  "tags": [
+   "support",
+   "lineage",
+   "payoff"
+  ],
+  "type": "support",
+  "zh": "瑟薇拉的怨恨"
  },
  "Shadow Assault": {
   "attr": {
@@ -13812,6 +14126,24 @@
   ],
   "type": "active",
   "zh": "圍城爆發"
+ },
+ "Silas' Hunger": {
+  "attr": {
+   "dexterity": 100,
+   "intelligence": 0,
+   "strength": 0
+  },
+  "color": "g",
+  "support_text": "Supports Strikes you use yourself, providing them a powerful Vampiric Boost at the cost of inflicting Corrupted Blood on you.\r\nCannot Support Skills used by Minions.",
+  "tags": [
+   "support",
+   "lineage",
+   "attack",
+   "melee",
+   "strike"
+  ],
+  "type": "support",
+  "zh": "賽拉斯的饑渴"
  },
  "Sin's Lament": {
   "attr": {
@@ -14262,6 +14594,27 @@
   "type": "active",
   "zh": "日耀球"
  },
+ "Solerai's Spite": {
+  "attr": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "strength": 0
+  },
+  "color": "w",
+  "support_text": "Supports Spells you cast yourself which Hit. Supported Skills cannot Ignite and Consumes Ignite on Hit to create Solerai's Sun, which spreads the Consumed Ignite and follows enemies. Cannot Support Skills which already Consume Ignite, or Skills used by Minions.",
+  "tags": [
+   "support",
+   "grants_active_skill",
+   "lineage",
+   "spell",
+   "trigger",
+   "area",
+   "fire",
+   "duration"
+  ],
+  "type": "support",
+  "zh": "索拉萊的憎恨"
+ },
  "Soul Drain": {
   "attr": {
    "dexterity": 100,
@@ -14410,6 +14763,22 @@
   ],
   "type": "support",
   "zh": "靈體錯射"
+ },
+ "Spectral Twinshot": {
+  "attr": {
+   "dexterity": 100,
+   "intelligence": 0,
+   "strength": 0
+  },
+  "color": "g",
+  "support_text": "Supports Bow or Spear Projectile Attacks you use yourself. Supported Skills deal lower damage initially, but generate a Spectral Projectile which will linger and fire a short duration after no new Spectral Projectiles have been created. Cannot Support Channelling Skills, Leaping Skills, or Skills which rain Projectiles from above.",
+  "tags": [
+   "support",
+   "attack",
+   "projectile"
+  ],
+  "type": "support",
+  "zh": "靈體雙射"
  },
  "Spectral Volley": {
   "attr": {
@@ -16276,6 +16645,21 @@
   ],
   "type": "active",
   "zh": "毒蛇噬咬"
+ },
+ "Viridi's Lead": {
+  "attr": {
+   "dexterity": 100,
+   "intelligence": 0,
+   "strength": 0
+  },
+  "color": "g",
+  "support_text": "Supports Companion Skills, causing the Companion to gain Critical Hit Chance and Critical damage Bonus when you Critically Hit with an attack.",
+  "tags": [
+   "support",
+   "lineage"
+  ],
+  "type": "support",
+  "zh": "維里迪的指引"
  },
  "Vitality I": {
   "attr": {

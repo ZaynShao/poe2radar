@@ -1,6 +1,6 @@
 # Focus(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
 
 ## 底子
 
@@ -30,6 +30,7 @@
 | Runeforged Engraved Focus | 符鍛紋刻法器 | 16 | dexterity 0 intelligence 25 level 16 strength 0 | energy_shield 22-22 | — | Focus#1 |
 | Runeforged Hallowed Focus | 符鍛聖潔法器 | 61 | dexterity 0 intelligence 86 level 61 strength 0 | energy_shield 43-43 | — | Focus#1 |
 | Runeforged Leyline Focus | 符鍛地脈法器 | 70 | dexterity 0 intelligence 99 level 70 strength 0 | energy_shield 47-47 | — | Focus#1 |
+| Runeforged Magus Focus | 符鍛瑪格思法器 | 61 | dexterity 0 intelligence 86 level 61 strength 0 | energy_shield 43-43 | — | Focus#1 |
 | Runeforged Plumed Focus | 符鍛羽飾法器 | 36 | dexterity 0 intelligence 52 level 36 strength 0 | energy_shield 36-36 | — | Focus#1 |
 | Runeforged Runed Focus | 符鍛符文法器 | 45 | dexterity 0 intelligence 64 level 45 strength 0 | energy_shield 42-42 | — | Focus#1 |
 | Runeforged Sacred Focus | 符鍛神聖法器 | 75 | dexterity 0 intelligence 107 level 75 strength 0 | energy_shield 68-68 | — | Focus#1 |
@@ -59,7 +60,7 @@
 
 ## 词缀池 Focus#1
 
-适用底子:Antler Focus、Arrayed Focus、Attuned Focus、Crystal Focus、Cultist Focus、Druidic Focus、Engraved Focus、Hallowed Focus、Jingling Focus、Leyline Focus、Oracular Focus、Plumed Focus、Radiant Focus、Runed Focus、Runeforged Antler Focus、Runeforged Arrayed Focus、Runeforged Attuned Focus、Runeforged Crystal Focus、Runeforged Cultist Focus、Runeforged Druidic Focus、Runeforged Elegant Focus、Runeforged Engraved Focus、Runeforged Hallowed Focus、Runeforged Leyline Focus、Runeforged Plumed Focus、Runeforged Runed Focus、Runeforged Sacred Focus、Runeforged Tasalian Focus、Runeforged Tonal Focus、Runeforged Twig Focus、Runeforged Voodoo Focus、Runeforged Whorl Focus、Runeforged Woven Focus、Runemastered Antler Focus、Runemastered Crystal Focus、Runemastered Engraved Focus、Runemastered Plumed Focus、Runemastered Tonal Focus、Runemastered Twig Focus、Runemastered Voodoo Focus、Runemastered Woven Focus、Sacred Focus、Staghorn Focus、Tasalian Focus、Tonal Focus、Twig Focus、Voodoo Focus、Whorl Focus、Woven Focus、Wreath Focus
+适用底子:Antler Focus、Arrayed Focus、Attuned Focus、Crystal Focus、Cultist Focus、Druidic Focus、Engraved Focus、Hallowed Focus、Jingling Focus、Leyline Focus、Oracular Focus、Plumed Focus、Radiant Focus、Runed Focus、Runeforged Antler Focus、Runeforged Arrayed Focus、Runeforged Attuned Focus、Runeforged Crystal Focus、Runeforged Cultist Focus、Runeforged Druidic Focus、Runeforged Elegant Focus、Runeforged Engraved Focus、Runeforged Hallowed Focus、Runeforged Leyline Focus、Runeforged Magus Focus、Runeforged Plumed Focus、Runeforged Runed Focus、Runeforged Sacred Focus、Runeforged Tasalian Focus、Runeforged Tonal Focus、Runeforged Twig Focus、Runeforged Voodoo Focus、Runeforged Whorl Focus、Runeforged Woven Focus、Runemastered Antler Focus、Runemastered Crystal Focus、Runemastered Engraved Focus、Runemastered Plumed Focus、Runemastered Tonal Focus、Runemastered Twig Focus、Runemastered Voodoo Focus、Runemastered Woven Focus、Sacred Focus、Staghorn Focus、Tasalian Focus、Tonal Focus、Twig Focus、Voodoo Focus、Whorl Focus、Woven Focus、Wreath Focus
 
 ### 前缀
 
@@ -67,10 +68,10 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Occultist's | 55 | (20-21)% more Spell Damage | 未知 |
-| T2 | Professor's | 40 | (18-19)% more Spell Damage | 未知 |
-| T3 | Scholar's | 25 | (16-17)% more Spell Damage | 未知 |
-| T4 | Adept's | 12 | (13-15)% more Spell Damage | 未知 |
+| T1 | Occultist's | 55 | (20-21)% more Spell Damage | 400 |
+| T2 | Professor's | 40 | (18-19)% more Spell Damage | 600 |
+| T3 | Scholar's | 25 | (16-17)% more Spell Damage | 1000 |
+| T4 | Adept's | 12 | (13-15)% more Spell Damage | 1000 |
 | T5 | Apprentice's | 1 | (10-12)% more Spell Damage | 未知 |
 
 #### GlobalIncreaseSpellSkillGemLevel:# to Level of all Spell Skills(交易网站 explicit.stat_124131830;繁中 #全部法術技能等級)

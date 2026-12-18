@@ -76,6 +76,14 @@ def test_coe_weights_ignore_placeholders():
     assert w["G|1"] == 1000 and w["H|1"] is None
 
 
+def test_coe_weights_skip_null_modgroups():
+    # CoE 1.0 数据里有词缀的 modgroups 是字符串 "null"(如 7112 Maximum Impales),不该让生成崩溃
+    from poe2radar.book_build import coe_weights
+    coe = {"modifiers": {"seq": [{"id_modifier": "1", "modgroups": "null"}, {"id_modifier": "2", "modgroups": "[\"G\"]"}]},
+           "tiers": {"1": {"10": [{"ilvl": "1", "weighting": "1000"}]}, "2": {"10": [{"ilvl": "1", "weighting": "800"}]}}}
+    assert coe_weights(coe) == {"G|1": 800}
+
+
 def test_zh_falls_back_to_trade_id_for_local_text():
     src = tiny_src()
     src["zh_stats"] = {"# to maximum Life": {"ids": {"explicit": ["explicit.stat_3299347043"]}, "zh": [["+# 最大生命", False]]}}

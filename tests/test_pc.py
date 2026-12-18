@@ -111,3 +111,28 @@ def test_exit_prompt_tells_what_really_happened(tmp_path):
 def test_exit_task_asks_before_writing():
     """用户 2026-12-17 要求:退出游戏后先弹窗确认,点了才写。"""
     assert '-FromGit -Apply -Ask"' in (PC / "install_task.ps1").read_text(encoding="utf-8-sig")
+
+
+def test_game_hook_only_fires_for_the_exact_key_in_the_game():
+    """游戏 1.0.0.5 起在前台时收不到系统热键,改由键盘钩子收;钩子只认查价键本身、修饰键要一模一样、只在游戏在前台时。"""
+    tool = _load_tool()
+    assert tool.held_mods(lambda vk: False) == 0
+    assert tool.held_mods(lambda vk: vk == 0x10) == 0x4                       # 按着 Shift:F2 不算
+    assert tool.held_mods(lambda vk: vk in (0x11, 0x10)) == 0x2 | 0x4
+    assert tool.held_mods(lambda vk: vk == 0x5C) == 0x8                       # 右 Win 也算 Win
+    assert tool.is_game(r"D:\Grinding Gear Games\Path of Exile 2 - poe2_production\PathOfExile.exe")
+    assert tool.is_game("C:/x/PathOfExile_x64.exe")
+    assert not tool.is_game(r"C:\Program Files\Google\Chrome\Application\chrome.exe")
+    assert not tool.is_game(r"D:\Path of Exile 2\notes.exe")                # 只看程序名,不看目录
+
+
+def test_copy_in_game_is_the_lookup_key():
+    """用户 2026-12-18:游戏里按 Ctrl+C 直接出价(工具不替用户按键,只是看到用户自己按了)。"""
+    tool = _load_tool()
+    f2 = 0x71
+    assert tool.which_key(f2, 0, 0, f2) == "hotkey"
+    assert tool.which_key(0x43, 0x2, 0, f2) == "copy"                         # Ctrl+C
+    assert tool.which_key(0x43, 0x2 | 0x1, 0, f2) == "copy"                   # Ctrl+Alt+C 高级复制
+    assert tool.which_key(0x43, 0, 0, f2) is None                             # 只按 C(打字)
+    assert tool.which_key(0x43, 0x2 | 0x4, 0, f2) is None                     # Ctrl+Shift+C
+    assert tool.which_key(f2, 0x4, 0, f2) is None                             # Shift+F2

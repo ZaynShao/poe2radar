@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-17T18:40Z",
+ "checked_at": "2026-12-18T02:06Z",
  "where": "GitHub Actions",
  "results": [
   {
@@ -12,7 +12,7 @@
    "current": "1.0.0b Hotfix 2",
    "upstream": "1.0.0c Hotfix 3",
    "action": "读官方补丁说明,改 data/ref/game_version.json:version 写三段(热修不升三段号),patch 写完整热修号 (如“1.0.0 Hotfix 5”);补丁改到数值的,把相关 KN 标“可能过期”。三段号变了,摘要的知识库版本落后提醒会自动列出要复核的条目。",
-   "note": "各上游:poepatchnotes.com 1.0.0c Hotfix 3;poe2k.com 1.0.0b Hotfix 3。",
+   "note": "各上游:poepatchnotes.com 1.0.0c Hotfix 3;poe2k.com 1.0.0c Hotfix 3。",
    "status": "落后"
   },
   {
@@ -60,7 +60,7 @@
     "docs/book(繁中名)"
    ],
    "current": "v1.0.101",
-   "upstream": "v1.0.103",
+   "upstream": "v1.0.104",
    "action": "仅更新繁中时用 scripts/book_interim/refresh_ee2_locale.py;其他数据更新见 docs/book/维护.md。",
    "status": "落后"
   },
@@ -75,7 +75,7 @@
     "poe2radar.listings"
    ],
    "current": "dc2a099b925d",
-   "upstream": "v1.0.103",
+   "upstream": "v1.0.104",
    "action": "python -m poe2radar.zhdata --commit <上游新标签的提交号>(顺手改 zhdata.py 的 EE2_COMMIT),再跑 pytest 和 python -m poe2radar.shopregex。",
    "status": "落后"
   },
@@ -101,7 +101,7 @@
     "poe2radar.filtergen",
     "poe2radar.sample"
    ],
-   "current": "2026-12-17T14:05Z(5 小时前)",
+   "current": "2026-12-17T14:05Z(12 小时前)",
    "upstream": "≤30 小时",
    "status": "最新"
   },
@@ -113,7 +113,7 @@
     "过滤器价位档",
     "摘要 Divine 锚"
    ],
-   "current": "2026-12-17T17:54Z(1 小时前)",
+   "current": "2026-12-18T02:05Z(0 小时前)",
    "upstream": "≤9 小时",
    "status": "最新"
   },
@@ -148,8 +148,8 @@
     "poe2radar.simulate(Mac 本机)"
    ],
    "current": "3d6df1a6",
-   "upstream": "01b8050f86f9",
-   "note": "上游比我们多 10 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。",
+   "upstream": "18719539359d",
+   "note": "上游比我们多 11 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。",
    "status": "等上游"
   },
   {

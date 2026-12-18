@@ -739,3 +739,67 @@ templates:
         date: 2026-12-18
         claim: "权杖的 +全部召唤物技能等级 第 1 档 +4 要物等 78,第 2 档 +3 要物等 55;+4 是最高档。"
     note: "BM-C1 蓝装单条:+4 = 第 1 档,也是最高档(物等 78+),没有阶梯,约 1 Div。最便宜 20 件里没有 Rattling Sceptre;现有稀有模板 sceptre-rattling-minion-level 因固有技能钉了这个底子,蓝的 Rattling 是否更贵没查。不钉底子。"
+
+  # ---- 蓝装单条高档词缀 · 鞋子 / 项链(BM-C1;12-18 子 agent,中位价 ≥1 Div 才写;鞋子钉底子,同一条换底子不到 1 Div)(2026-12-18 按品类补,全部 trial,待抽样验证)----
+
+  - id: boots-tasalian-blue-ms35
+    status: trial
+    category: armour.boots
+    rarity: magic
+    exclude_corrupted: true
+    base_type: "Tasalian Greaves"
+    tag: "移速35"
+    require:
+      - {stat: explicit.stat_2250533757, min: 35}
+    ladder: {}
+    evidence:
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-armour/2026-12-18-014.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPwQrCMAyGX0VyFhFHEfYCvoA3EYldJoF2HWk6lNF3t1WE7eAtIf_3JZkhKmqK0M4QRuUwQAuRbBK8O4K8hZ6dknwC-hrptugXpUWlR5DXyoPiQ5LdPQSNVSUorOuIxwdbyLlMPUf7zx5E0qjUrdgeXaTKFrh-UaKX75F199DB4vgy4EIDPUfHlnVXgdvhYPamaY7mWLITukR1gedib0zO13zd_nxnjOgYh81JCCcq_7wBam74kTsBAAA)"
+        date: 2026-12-18
+        claim: "只带一条 35% 移速的未腐化蓝塔薩里奧脛甲有 69 件挂单;最便宜 20 件 1.6–4 Div,中位 2 Div(2 Div 10 件、3 Div 2 件、4 Div 7 件)。第二条是属性需求降低、冰冻/感电时间缩短、晕眩门槛的挂 2 Div,空后缀或带稀有度的挂 4 Div;不管第二条是什么都在 1.6 Div 以上。这是挂单价,不是成交价。"
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-armour/2026-12-18-013.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3VPSwqDQAy9SslauuvGC_QC3Zc4xhIYzZBkBBHv3lEKdRbuXl7eJ1nBHD0btCtIcpYJWjAKWbGLBFsDA0cnPQS-JHqf5hMM6PQRXaoc1FGy3jsRtz1KUdlrSaFKy1aWrthfpSflQDsYuZgezd_f88zTL2FkC1fniWpOTn1VPmC0w7vXl98K9ULDyDjdnko4Uzn7C5P_q4siAQAA)"
+        date: 2026-12-18
+        claim: "≥5 Div 的稀有塔薩里奧脛甲 3759 件挂单,最便宜 20 件里 16 件带移速(30% 以上 8 件),是贵护甲鞋里最常见的词缀。"
+      - source: "pob4agents2 引擎 1.0 数据 PoE2/Data/ModItem.lua(MovementVelocity1–6)"
+        date: 2026-12-18
+        claim: "鞋子移速第 1 档 35% 要物等 82,第 2 档 30% 要物等 65;35% 是最高档。"
+    note: "BM-C1 蓝装单条:35% = 第 1 档,也是最高档(物等 82+),没有阶梯。同样的 35% 移速在别的底子上不值钱:龍膚長靴约 0.46 Div、烏鋼鎧靴约 0.25 Div、隱祕護腿约 0.46 Div(存档 016/020/022),所以钉底子。30% 没在这个底子上查。"
+
+  - id: boots-sekhema-blue-ms35
+    status: trial
+    category: armour.boots
+    rarity: magic
+    exclude_corrupted: true
+    base_type: "Sekhema Sandals"
+    tag: "移速35"
+    require:
+      - {stat: explicit.stat_2250533757, min: 35}
+    ladder: {}
+    evidence:
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-armour/2026-12-18-018.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QrCMAxFf0XyLEMcQ_A3fBSRrGYabO1IU1Gk_26qCNuDby2559zkBUlRc4LtC-KoHG-whUQuC_aeoCxhYK8kn4A-RzpO_pOnQ6VzlOfMgxJilqaPUVNVCQrrPBLwzA5KsWng5P7Zo0gelU4zdkCfqLIG1yssuv8uWbtvJ5gsbwM2GugxenasTQWO63W36tp2020se0efqRYENnvblXIoh-XPt6PrhQIudia2XihvQu74pDoBAAA)"
+        date: 2026-12-18
+        claim: "只带一条 35% 移速的未腐化蓝絲克瑪便鞋有 93 件挂单;最便宜 20 件 2–5 Div,中位 4 Div(4 Div 12 件、3 Div 5 件)。第二条词缀(抗性、免疫冰冻、护盾回充、晕眩门槛、智慧等)都在同一价带。这是挂单价,不是成交价。"
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-armour/2026-12-18-017.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3VPSw6DQAi9SsPadNeN1-gBGpzBltSRCcM0Mca7F02T6sLd4_E-MEMxtFqgnUGysYzQQqFQFbuBYGmg58FIN4FNmR67eQcDGj1Fp0MOapKq107EyhqlqGxHiVPesvjSFONZelYOtILEbro1f3_kD4-_hMQlnJ0nqjUbxUN5j0PZvGu9_-bUnd4vSni54xh9C8sXVmq9LSEBAAA)"
+        date: 2026-12-18
+        claim: "≥5 Div 的稀有絲克瑪便鞋 4332 件挂单,最便宜 20 件里 17 件带移速(30% 以上 14 件),是贵能量护盾鞋里最常见的词缀。"
+      - source: "pob4agents2 引擎 1.0 数据 PoE2/Data/ModItem.lua(MovementVelocity1–6)"
+        date: 2026-12-18
+        claim: "鞋子移速第 1 档 35% 要物等 82,第 2 档 30% 要物等 65;35% 是最高档。"
+    note: "BM-C1 蓝装单条:35% = 第 1 档,也是最高档(物等 82+),没有阶梯。只钉絲克瑪便鞋;别的底子的 35% 移速见 boots-tasalian-blue-ms35 的 note。30% 没在这个底子上查。"
+
+  - id: amulet-blue-spell-level
+    status: trial
+    category: accessory.amulet
+    rarity: magic
+    exclude_corrupted: true
+    tag: "法術+3"
+    require:
+      - {stat: explicit.stat_124131830, min: 3}
+    ladder: {}
+    evidence:
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-armour/2026-12-18-048.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPzwrCMAzG3yVnGc55kL2KyIhdNgLtWtpUHKPvbqqX7SC55M_3-5JskAQlJ-g38EHYL9BDIpMjPi1BOcHEVih-BbIGGnb1LjUoNPu4HnzQGEpJuw26bEmqXcTIcpQ5nNlAKTp1nMy_DT7GHITGAzuhTVRZhesnKr3_Dq37lxF2D-iAlQZ6B8uGpanA0F6ubdfeurNKX2gzVX_Hat6V8tD4AMgsE-UjAQAA)"
+        date: 2026-12-18
+        claim: "只带一条 +3 全部法术技能等级的未腐化蓝项链有 813 件挂单;第 2 次取回碰到 429,只拿到最便宜 10 件:2–3 Div 9 件、100 Chaos(约 4.6 Div)1 件,所以最便宜 20 件的中位在 3 Div 以上。底子 8 种,第二条词缀(魔力、能量护盾、命中、护甲%、闪避%)都在同一价带。这是挂单价,不是成交价。"
+      - source: "pob4agents2 引擎 1.0 数据 PoE2/Data/ModItem.lua(GlobalSpellGemsLevel1–3)"
+        date: 2026-12-18
+        claim: "项链的 +全部法术技能等级 第 1 档 +3 要物等 75,第 2 档 +2 要物等 41;+3 是最高档。"
+    note: "BM-C1 蓝装单条:+3 = 第 1 档,也是最高档(物等 75+),没有阶梯。不钉底子。+3 全部投射物技能等级 没测(429 后停止)。"

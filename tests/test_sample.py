@@ -64,8 +64,8 @@ def test_sample_step_does_one_search_two_fetches():
 
 
 def test_run_writes_round_and_latest_and_stops_on_rate_limit(tmp_path):
-    c = FakeClient(n=16, fail_after=1)                     # 第 2 次 search 受限
-    s = run("Standard", [T], c, RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T02:00:00Z")
+    c = FakeClient(n=16, fail_after=1)                     # 第 2 次 search(第二个模板)受限
+    s = run("Standard", [T, dict(T, id="boots-2")], c, RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T02:00:00Z")
     assert s["stopped"].startswith("RateLimitHit") and s["results"] == 1
     day = json.loads((tmp_path / "standard" / "2026-12-11.json").read_text())
     assert len(day["rounds"]) == 1 and day["rounds"][0]["stopped"].startswith("RateLimitHit")
@@ -108,7 +108,8 @@ def test_pick_trade_league_and_rates():
 
 def test_stale_templates_go_first(tmp_path):
     t2 = dict(T, id="ring-x")
-    run("Standard", [T], FakeClient(n=16), RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T02:00:00Z")
+    # 第一轮只有 3 条挂单 → 置信度 C,不算“差一轮过闸”,这里只测“最久没抽的先抽”
+    run("Standard", [T], FakeClient(n=3), RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T02:00:00Z")
     c = FakeClient(n=16, fail_after=1)                     # 只够抽 1 步
     run("Standard", [T, t2], c, RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T08:00:00Z")
     day = json.loads((tmp_path / "standard" / "2026-12-11.json").read_text())
@@ -128,7 +129,7 @@ def test_query_error_skips_template_and_continues(tmp_path):
     bad = dict(T, id="bad-one", require=[{"stat": "explicit.gone", "min": 1}], ladder={})
     s = run("Standard", [bad, T], BadFirst(n=16), RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T02:00:00Z")
     assert s["stopped"] is None and s["errors"][0]["template"] == "bad-one"
-    assert s["results"] == 2                                # T 的 2 步照常抽到
+    assert s["results"] == 1                                # T 照常抽到(没过闸,只抽 base)
 
 
 def test_base_query_has_no_stats_and_daily_cadence(tmp_path):
@@ -221,8 +222,8 @@ class RatedClient(FakeClient):
 
 def test_run_stops_before_a_step_that_would_exceed_the_request_budget(tmp_path):
     c = FakeClient(n=16)                                   # 每步 1 次 search + 2 次 fetch = 3 次请求
-    s = run("Standard", [T, dict(T, id="boots-2")], c, RATES, div_ex=200, out_dir=tmp_path,
-            ts="2026-12-11T02:00:00Z", max_requests=7)
+    s = run("Standard", [T, dict(T, id="boots-2"), dict(T, id="boots-3")], c, RATES, div_ex=200,
+            out_dir=tmp_path, ts="2026-12-11T02:00:00Z", max_requests=7)
     assert s["results"] == 2 and s["capped"] is True and s["stopped"] is None
     assert len(c.calls) == 6                               # 第 3 步要 3 次,6+3>7,一次都不发
     rd = json.loads((tmp_path / "standard" / "2026-12-11.json").read_text())["rounds"][0]
@@ -235,17 +236,17 @@ def test_run_without_budget_samples_everything_and_is_not_capped(tmp_path):
     c = FakeClient(n=16)
     s = run("Standard", [T, dict(T, id="boots-2")], c, RATES, div_ex=200, out_dir=tmp_path,
             ts="2026-12-11T02:00:00Z")
-    assert s["results"] == 4 and s["capped"] is False and len(c.calls) == 12
+    assert s["results"] == 2 and s["capped"] is False and len(c.calls) == 6   # 两个都没过闸,各抽 base
     rd = json.loads((tmp_path / "standard" / "2026-12-11.json").read_text())["rounds"][0]
-    assert rd["capped"] is False and rd["requests"] == 12
+    assert rd["capped"] is False and rd["requests"] == 6
 
 
 def test_capped_round_resumes_with_the_templates_it_left_out(tmp_path):
     ts2 = "2026-12-11T08:00:00Z"
+    run("Standard", [T, dict(T, id="boots-2")], FakeClient(n=3), RATES, div_ex=200, out_dir=tmp_path,
+        ts="2026-12-11T02:00:00Z", max_requests=3)         # 只够第一个模板的 1 步(3 条挂单 → C,不插队)
     run("Standard", [T, dict(T, id="boots-2")], FakeClient(n=16), RATES, div_ex=200, out_dir=tmp_path,
-        ts="2026-12-11T02:00:00Z", max_requests=6)         # 只够第一个模板的 2 步
-    run("Standard", [T, dict(T, id="boots-2")], FakeClient(n=16), RATES, div_ex=200, out_dir=tmp_path,
-        ts=ts2, max_requests=6)
+        ts=ts2, max_requests=3)
     rounds = json.loads((tmp_path / "standard" / "2026-12-11.json").read_text())["rounds"]
     assert {r["template"] for r in rounds[0]["results"]} == {"boots-ms-res"}
     assert {r["template"] for r in rounds[1]["results"]} == {"boots-2"}
@@ -254,8 +255,12 @@ def test_capped_round_resumes_with_the_templates_it_left_out(tmp_path):
 def test_ladder_steps_eventually_run_when_singletons_eat_the_budget(tmp_path):
     # 七个单步模板各 3 次请求(21 次),加一个多步阶梯模板;上限 24 时每轮只剩 1 步给阶梯。
     # 修复前每轮都从 base 重来(所有模板的 ts 相同,排序稳定,顺序不变),阶梯尾部步永远抽不到。
+    # 阶梯步只给过了市场闸的模板抽:先用两轮好的 base 把阶梯模板送过闸。
     singles = [dict(T, id=f"s{i}", ladder={}) for i in range(7)]
     ladder = dict(T, id="ladder", ladder={"pseudo.pseudo_increased_movement_speed": [30, 35]})
+    for hour in ("00", "01"):
+        run("Standard", [ladder], FakeClient(n=16), RATES, div_ex=200, out_dir=tmp_path,
+            ts=f"2026-12-10T{hour}:00:00Z")
     templates = singles + [ladder]
     seen = set()
     for hour in ("02", "08", "14"):
@@ -310,7 +315,7 @@ def test_bad_progress_cache_is_ignored(tmp_path):
     league_dir.mkdir(parents=True)
     (league_dir / "progress.json").write_text("{坏的 json", encoding="utf-8")
     s = run("Standard", [T], FakeClient(n=16), RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T02:00:00Z")
-    assert s["results"] == 2                                # 坏缓存被忽略,从 base 正常抽两步
+    assert s["results"] == 1                                # 坏缓存被忽略,从 base 正常抽(没过闸只抽 base)
 
 
 def test_round_records_the_last_rate_limit_headers_of_search_and_fetch(tmp_path):
@@ -323,7 +328,8 @@ def test_round_records_the_last_rate_limit_headers_of_search_and_fetch(tmp_path)
 
 def test_rate_limit_stop_is_not_reported_as_capped(tmp_path):
     c = FakeClient(n=16, fail_after=1)
-    s = run("Standard", [T], c, RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T02:00:00Z", max_requests=24)
+    s = run("Standard", [T, dict(T, id="boots-2")], c, RATES, div_ex=200, out_dir=tmp_path,
+            ts="2026-12-11T02:00:00Z", max_requests=24)
     assert s["stopped"].startswith("RateLimitHit") and s["capped"] is False
 
 
@@ -357,7 +363,7 @@ def test_main_max_requests_zero_means_no_budget(tmp_path, monkeypatch, capsys):
     from poe2radar.sample import main
     c = _main_env(tmp_path, monkeypatch, n_templates=20)
     assert main(["--templates", "t.yaml", "--max-requests", "0"]) == 0
-    assert len(c.calls) == 120 and "无中断" in capsys.readouterr().out
+    assert len(c.calls) == 60 and "无中断" in capsys.readouterr().out   # 20 个没过闸的模板各抽 base
 
 
 def test_latest_carries_the_name_tag(tmp_path):
@@ -365,3 +371,55 @@ def test_latest_carries_the_name_tag(tmp_path):
     out = _write_latest(tmp_path, "L", [{"id": "dagger-a", "status": "trial", "category": "weapon.dagger", "rarity": "rare",
                                          "base_type": "Engraved Knife", "tag": "物傷"}], 200, "2026-12-16T00:00:00Z")
     assert out["templates"]["dagger-a"]["tag"] == "物傷"
+
+
+# ---------- 没过市场闸的只抽 base(12-18:每天只抽得到约 24 步,阶梯价要等过了闸才用得上)----------
+
+def test_trial_templates_sample_only_the_base_step(tmp_path):
+    c = FakeClient(n=16)
+    s = run("Standard", [T], c, RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T02:00:00Z")
+    assert s["results"] == 1 and len(c.calls) == 3
+    rd = json.loads((tmp_path / "standard" / "2026-12-11.json").read_text())["rounds"][0]
+    assert [r["step"] for r in rd["results"]] == ["base"]
+
+
+def test_active_templates_rotate_through_ladder_steps(tmp_path):
+    for hour in ("02", "08"):                               # 两轮 A/B 的 base → 过闸
+        run("Standard", [T], FakeClient(n=16), RATES, div_ex=200, out_dir=tmp_path, ts=f"2026-12-11T{hour}:00:00Z")
+    run("Standard", [T], FakeClient(n=16), RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T14:00:00Z")
+    rounds = json.loads((tmp_path / "standard" / "2026-12-11.json").read_text())["rounds"]
+    assert [r["step"] for r in rounds[0]["results"]] == ["base"]
+    assert [r["step"] for r in rounds[1]["results"]] == ["base"]
+    assert [r["step"] for r in rounds[2]["results"]] == ["pseudo.pseudo_increased_movement_speed>=30", "base"]
+
+
+def test_trial_base_only_keeps_the_resume_cursor_for_later(tmp_path):
+    # 没过闸时只抽 base,也照样记进度;过闸后从 base 的下一步接着抽,不会再从 base 重来
+    run("Standard", [T], FakeClient(n=16), RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-11T02:00:00Z")
+    prog = json.loads((tmp_path / "standard" / "progress.json").read_text())
+    assert prog["boots-ms-res"]["done"] == "base"
+
+
+def test_one_good_round_from_the_gate_goes_first(tmp_path):
+    # 开服当天那轮是 C、最近一轮已是 A/B 的模板,再抽一轮好的就过闸:排在从没抽过的模板前面
+    d = tmp_path / "standard"
+    d.mkdir(parents=True)
+    row = lambda tid, conf, ts: {"template": tid, "step": "base", "ts": ts, "confidence": conf, "saturated": False}
+    (d / "2026-12-12.json").write_text(json.dumps({"league": "Standard", "rounds": [
+        {"ts": "2026-12-12T02:00:00Z", "results": [row("near", "C", "2026-12-12T02:00:00Z"),
+                                                   row("both-c", "C", "2026-12-12T02:00:00Z")]},
+        {"ts": "2026-12-15T02:00:00Z", "results": [row("near", "A", "2026-12-15T02:00:00Z"),
+                                                   row("both-c", "C", "2026-12-15T02:00:00Z")]}]}))
+    ts = [dict(T, id="fresh", ladder={}), dict(T, id="both-c", ladder={}), dict(T, id="near", ladder={})]
+    c = FakeClient(n=16)
+    run("Standard", ts, c, RATES, div_ex=200, out_dir=tmp_path, ts="2026-12-18T02:00:00Z", max_requests=3)
+    rd = json.loads((d / "2026-12-18.json").read_text())["rounds"][0]
+    assert [r["template"] for r in rd["results"]] == ["near"]
+
+
+def test_latest_carries_the_base_conditions_even_before_the_first_sample(tmp_path):
+    # 热键的“接近组合”靠这份条件:新加的模板在抽到第一轮前也要能提示缺哪条(12-18)
+    from poe2radar.sample import _write_latest
+    out = _write_latest(tmp_path, "L", [T], 200, "2026-12-18T00:00:00Z")
+    assert out["templates"]["boots-ms-res"]["steps"] == {}
+    assert out["templates"]["boots-ms-res"]["require"] == [{"stat": "pseudo.pseudo_increased_movement_speed", "min": 25}]

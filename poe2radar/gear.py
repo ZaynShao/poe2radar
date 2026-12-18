@@ -90,7 +90,8 @@ def _tiers(db: Dict, pid: str, stat: str):
     hit = _group_for(db, pid, stat)
     if not hit:
         return None
-    return [{"tier": t["tier"], "level": t["level"], "min": abs(t["stats"][0]["min"]), "max": abs(t["stats"][0]["max"])}
+    return [{"tier": t["tier"], "level": t["level"], "min": abs(t["stats"][0]["min"]), "max": abs(t["stats"][0]["max"]),
+             "name": t["name"]}                  # 词缀英文名:过滤器按它认单件的实际档位(HasExplicitMod)
             for t in group_tiers(db, pid, hit[0], hit[1])]
 
 
@@ -266,6 +267,7 @@ def compute(doc: Dict, db: Dict, build: Dict, stats_json: Dict, templates_latest
             mods = [_mod_out(db, lambda st: pid, req, texts, cur) for req in t.get("mods") or []]
             lvl = max([1] + [m["need_level"] for m in mods])
             bases.append({"base": name, "zh": db["bases"][name]["zh"], "ilvl_min": lvl, "mods": mods,
+                          "class": db["bases"][name].get("class"),     # 武器高亮按整个类别(用户 12-18)
                           "drop_level": db["bases"][name].get("drop_level"),
                           "price": _price(templates_latest, name)})
             if t.get("in_filter", True):

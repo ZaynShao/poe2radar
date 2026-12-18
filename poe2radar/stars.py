@@ -3,9 +3,71 @@
 名字补丁(labels.py 写 ★)和过滤器(filtergen.py 的“我的装备”专用颜色)共用这一份判断,两边说的是同一件事。
 只用标准库:labels 在装依赖之前就要跑。
 """
-from typing import Dict, Optional
+import re
+from typing import Dict, List, Optional
 
 from poe2radar.appraise import snapshot_fresh, tier_index
+
+PHYS_PCT, PHYS_FLAT = "explicit.stat_1509134228", "explicit.stat_1940865751"   # 物理伤害% / 附加物理(武器本地)
+WEAPON_CORE = (PHYS_PCT, PHYS_FLAT)      # 用户 12-18:武器的核心词缀就这两条
+FALLBACK_TIER = 2                        # 身上没有可比的(或快照过期)就按 T2
+# 说明书底子类别 → 过滤器 Class 名(武器);不在表里的类别不按类别亮,退回按底子
+FILTER_CLASS = {"Dagger": "Daggers", "Claw": "Claws", "One Hand Sword": "One Hand Swords",
+                "Two Hand Sword": "Two Hand Swords", "One Hand Mace": "One Hand Maces", "Two Hand Mace": "Two Hand Maces",
+                "One Hand Axe": "One Hand Axes", "Two Hand Axe": "Two Hand Axes", "Spear": "Spears", "Flail": "Flails",
+                "Warstaff": "Quarterstaves", "Talisman": "Talismans", "Bow": "Bows", "Crossbow": "Crossbows",
+                "Wand": "Wands", "Staff": "Staves", "Sceptre": "Sceptres", "TrapTool": "Traps"}
+
+
+def _worn_weapon_values(latest: Dict) -> Dict[str, List[float]]:
+    """身上武器(稀有 / 魔法)上这两条核心词缀的数值;工艺台、亵渎、符文等带花括号标记的行不算。
+    附加物理按第一个数分档(和说明书一致)。"""
+    out: Dict[str, List[float]] = {}
+    for slot, it in sorted((latest.get("current") or {}).items()):
+        if not slot.startswith("Weapon") or str(it.get("rarity") or "").upper() not in ("RARE", "MAGIC"):
+            continue
+        for line in it.get("explicits") or []:
+            if line.startswith("{"):
+                continue
+            m = re.fullmatch(r"(\d+)% increased Physical Damage", line)
+            if m:
+                out.setdefault(PHYS_PCT, []).append(float(m.group(1)))
+            m = re.fullmatch(r"Adds (\d+) to (\d+) Physical Damage", line)
+            if m:
+                out.setdefault(PHYS_FLAT, []).append(float(m.group(1)))
+    return out
+
+
+def weapon_floor(latest: Optional[Dict], now=None) -> Optional[Dict]:
+    """武器“我的装备”高亮的门槛(用户 12-18):身上武器这两条核心词缀里最差的那一档;单件有任一条达到这档或更高就算。
+    身上一条都比不了、或角色快照不够新,就按 T2。→ {"tier", "worn": {词条: 档}, "names": 够格档位的词缀英文名,
+    "level": 出得了门槛档的最低物品等级(没鉴定的稀有装用), "bases": 武器目标底子};没有武器目标底子返回 None。"""
+    targets = [t for t in (latest or {}).get("targets") or [] if str(t.get("slot", "")).startswith("Weapon") and t.get("bases")]
+    if not targets:
+        return None
+    tables: Dict[str, List[Dict]] = {}
+    for t in targets:
+        for b in t["bases"]:
+            for m in b.get("mods") or []:
+                if m.get("stat") in WEAPON_CORE and m.get("tiers"):
+                    tables.setdefault(m["stat"], m["tiers"])
+    worn: Dict[str, int] = {}
+    if snapshot_fresh(latest, now):
+        for stat, values in _worn_weapon_values(latest).items():
+            tiers = tables.get(stat) or []
+            for v in values:
+                k = tier_index(tiers, v)
+                if k is not None:
+                    worn[stat] = max(worn.get(stat, 0), tiers[k]["tier"])     # 档号越大越差
+    floor = max(worn.values()) if worn else FALLBACK_TIER
+    names = [t["name"] for stat in WEAPON_CORE for t in tables.get(stat) or [] if t["tier"] <= floor and t.get("name")]
+    level = min((t["level"] for stat in WEAPON_CORE for t in tables.get(stat) or [] if t["tier"] == floor), default=1)
+    all_bases = [b for t in targets for b in t["bases"]]
+    classes = {FILTER_CLASS.get(b.get("class")) for b in all_bases}
+    return {"tier": floor, "worn": worn, "names": names, "level": level,
+            "bases": sorted({b["base"] for b in all_bases}),
+            # 用户 12-18:不带 ★ 的同类武器也一样亮,只是名字不带 ★;有底子认不出类别就退回只按底子
+            "classes": sorted(classes) if None not in classes else []}
 
 
 def _mod_level(m: Dict) -> int:

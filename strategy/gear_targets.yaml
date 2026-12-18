@@ -13,7 +13,6 @@ slots:
     priority: 4
     bases: [Plate Piercer, Phantom Kris, Spectral Kris]
     tag: 機制底
-    in_filter: false # 仅关闭依赖快照和物等的通用高亮；rules.yaml 按纯底材命中
     mods:
       - {stat: explicit.stat_1509134228, min_tier: 5}
       - {stat: explicit.stat_1940865751, min_tier: 7}

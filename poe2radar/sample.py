@@ -7,6 +7,9 @@
 每轮有请求上限(--max-requests,默认 ROUND_REQUEST_BUDGET):再抽一步就会超过时主动停,记 capped,不算失败;
 没抽到的模板下一轮按“最久没抽的先抽”接着来。多阶梯模板按 progress.json 记的进度从上次的下一步接着抽
 (到末尾绕回 base,配方变 / 缓存坏就从 base 重来),免得每轮都卡在 base、尾部阶梯步永远抽不到。
+没过市场闸(gate 不是 active)的模板只抽 base:闸只看 base,阶梯价要过了闸才会被用到;每天只抽得到约 24 步,
+先把额度给“让模板过闸”(2026-12-18:白底开服 6 天每个只抽到 1–2 轮)。同理,最近一轮 base 已是 A/B、
+只差一轮就过闸的模板排在最前(常见于开服当天那轮是 C),其余仍按“最久没抽的先抽”。
 输出:
   data/templates/<联赛 slug>/<日期>.json   当天每一轮的全部结果(rounds 列表,追加)
   data/templates/<联赛 slug>/latest.json  每个模板每一步的最新汇总 + 值不值得 + 市场闸状态
@@ -117,6 +120,8 @@ def _write_latest(league_dir: Path, league: str, templates: List[Dict], div_ex: 
                                      "kind": t.get("kind", "rare"), "base_type": t.get("base_type"), "tag": t.get("tag"),
                                      "ilvl_min": t.get("ilvl_min"), "category": t.get("category"),
                                      "rarity": t.get("rarity"), "exclude_corrupted": bool(t.get("exclude_corrupted")),
+                                     # 基础条件:热键“接近组合”在模板抽到第一轮之前就要用(12-18)
+                                     "require": expand_steps(t)[0]["filters"],
                                      "steps": steps}
     (league_dir / "latest.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
                                             encoding="utf-8")
@@ -188,6 +193,21 @@ def is_due(t: Dict, last_ts: Optional[str], now_ts: str) -> bool:
     return gap.total_seconds() >= eh * 3600 - 600
 
 
+def _gate_states(templates: List[Dict], league_dir: Path) -> Dict[str, str]:
+    """抽样前按已有记录算每个模板现在的市场闸状态(和 _write_latest 同一个 gate)。
+    另标 near:没过闸、但最近一轮 base 已是 A/B 且没饱和,再抽一轮好的就过闸。"""
+    rounds = _history(league_dir) if league_dir.exists() else []
+    states = {}
+    for t in templates:
+        base_hist = [r for rd in rounds for r in rd["results"] if r["template"] == t["id"] and r["step"] == "base"]
+        state = gate(t, base_hist)[0]
+        if (state == "trial" and base_hist and base_hist[-1].get("confidence") in ("A", "B")
+                and not base_hist[-1].get("saturated")):
+            state = "near"
+        states[t["id"]] = state
+    return states
+
+
 def run(league: str, templates: List[Dict], client, rates: Dict[str, float], div_ex: float,
         out_dir: Path, ts: Optional[str] = None, values: Optional[Dict[str, float]] = None,
         max_requests: int = 0) -> Dict:
@@ -197,14 +217,20 @@ def run(league: str, templates: List[Dict], client, rates: Dict[str, float], div
     league_dir = Path(out_dir) / slug(league)
     last = _last_sampled(league_dir)
     progress = _load_progress(league_dir)      # 上一轮每个模板抽到哪一步
-    for t in order_by_staleness(templates, league_dir):
+    states = _gate_states(templates, league_dir)
+    ordered = order_by_staleness(templates, league_dir)
+    ordered = [t for t in ordered if states.get(t["id"]) == "near"] + [t for t in ordered if states.get(t["id"]) != "near"]
+    for t in ordered:
         if t.get("status") == "retired" or not is_due(t, last.get(t["id"]), ts):
             continue
         steps = expand_steps(t)
         keys = [s["key"] for s in steps]
         fp = _steps_fingerprint(t, steps)
         start = _resume_index(keys, fp, progress.get(t["id"]))   # 从上次抽到的下一步接着抽(绕回 base)
-        for step in steps[start:] + steps[:start]:
+        todo = steps[start:] + steps[:start]
+        if states.get(t["id"]) != "active":
+            todo = steps[:1]                   # 没过闸只抽 base(见文件头)
+        for step in todo:
             if max_requests and client.sent + STEP_MAX_REQUESTS > max_requests:
                 capped = True              # 再抽一步可能超过本轮上限:主动停,不去撞限速
                 break

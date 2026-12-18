@@ -1,22 +1,8 @@
 # 分级:T1 强高亮 / T2 次级 / T3 提示。G4:隐藏规则必须 confidence=high 且 approved=true。
 # 改完后由生成器校验并生成 filters/poe2radar.filter;校验不过不会发布。
 version: 1
-rules:
-  - id: assassin-daggers-feature-bases
-    tier: T1
-    category: gear
-    confidence: high
-    action: highlight
-    match:
-      base_type: [Plate Piercer, Phantom Kris, Spectral Kris]
-      rarity: [Normal, Magic, Rare]
-    note: "KN-0147：12-17 用户明确指定机制底材本身算命中。穿甲匕首伏击破甲，幻影／靈體曲刃最大黑暗。放在常规匕首之前，不看物品等级或词缀；名字中的物等提示是做装参考，不是这条掉落高亮的条件。"
-  - id: assassin-daggers-normal-highlight
-    tier: T3
-    category: rare
-    confidence: high
-    action: highlight
-    match:
-      class: [Daggers]
-      rarity: [Normal, Magic, Rare]
-    note: "12-17 用户指定普通匕首仅作拾取提示；KN-0147 的三种特别底材走上方优先匹配的绿标／名字 ★。本规则不判断词缀、不出价格、不覆盖暗金。当前无 active 的匕首白底价格规则；新增时应重新检查显示顺序。"
+# 2026-12-18 用户:武器按单件实际词缀档位亮(身上武器物伤% / 附加物理里最差那档,同档和更高档都算;
+# 程序生成在“我的装备”规则里,见 filtergen.gear_rules / stars.weapon_floor),够不上的交给 NeverSink 分档。
+# 原来的两条匕首规则删掉:assassin-daggers-feature-bases(三种机制底子不看词缀一律亮绿)、
+# assassin-daggers-normal-highlight(所有匕首统一黄色提示,会盖住 NeverSink 的梯度)。
+rules: []

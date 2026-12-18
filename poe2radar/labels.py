@@ -102,18 +102,36 @@ def base_label_rows(templates_latest: Dict, div_ex: float, unit_div: Optional[Di
     return rows
 
 
-def combo_label_rows(templates_latest: Dict, div_ex: float, unit_div: Optional[Dict[str, float]] = None) -> List[Dict]:
-    """词缀组合:通过市场闸、指定了底子、写了短写法(tag)的稀有装模板,名字后面写“<tag>≈<价>”。
-    ≈ 表示理想价:这件有这几条词缀时的快速成交价,不是这个底子本身的价(名字看不到单件的词缀)。"""
+def category_bases(zh: Dict) -> Dict[str, List[str]]:
+    """交易站类别 → 这个类别的底子英文名(来自繁中对照表 bases:{繁中名: [英文名, 类别]})。"""
+    out: Dict[str, set] = {}
+    for en, cat in ((zh or {}).get("bases") or {}).values():
+        out.setdefault(cat, set()).add(en)
+    return {k: sorted(v) for k, v in out.items()}
+
+
+def combo_label_rows(templates_latest: Dict, div_ex: float, unit_div: Optional[Dict[str, float]] = None,
+                     category_bases: Optional[Dict[str, List[str]]] = None) -> List[Dict]:
+    """词缀组合:通过市场闸、写了短写法(tag)的模板,名字后面写“<tag>≈<价>”。
+    ≈ 表示理想价:这件有这几条词缀时的快速成交价,不是这个底子本身的价(名字看不到单件的词缀)。
+    指定了底子的写到那个底子;没指定底子的蓝装单条模板(rarity: magic,BM-C1)价不随底子变,写到这个类别的每个底子上;
+    稀有装整类组合不进名字。"""
     rows = []
     for t in ((templates_latest or {}).get("templates") or {}).values():
         b = (t.get("steps") or {}).get("base") or {}
-        if t.get("kind", "rare") == "base" or t.get("gate") != "active" or not (t.get("base_type") and t.get("tag") and b.get("qf_div")):
+        if t.get("kind", "rare") == "base" or t.get("gate") != "active" or not (t.get("tag") and b.get("qf_div")):
+            continue
+        if t.get("base_type"):
+            names = [t["base_type"]]
+        elif t.get("rarity") == "magic" and category_bases and t.get("category"):
+            cat = t["category"]
+            names = sorted({n for c, ns in category_bases.items() if c == cat or c.startswith(cat + ".") for n in ns})
+        else:
             continue
         price = fmt_value(b["qf_div"], unit_div or unit_values(div_ex))
         if price != "<1E":
-            rows.append({"metadata_path": "", "english_name": t["base_type"], "price": f"{t['tag']}≈{price}",
-                         "price_div": f"{b['qf_div']:.6g}", "volume": b.get("n_dedup", 0)})
+            rows += [{"metadata_path": "", "english_name": n, "price": f"{t['tag']}≈{price}",
+                      "price_div": f"{b['qf_div']:.6g}", "volume": b.get("n_dedup", 0)} for n in names]
     return rows
 
 
@@ -132,10 +150,10 @@ def star_gear_rows(rows: List[Dict], latest: Optional[Dict], now=None) -> List[D
         else:
             out.append(r)
     for base, p in sorted(picked.items()):
-        star = "★" + (p["tag"] or "") + (f"物等{p['lvl']}+" if p["lvl"] > p["drop"] else "")
+        star = "★"                                   # 用户 12-18:只写 ★;选它的原因和物品等级不写(单件够不够看过滤器)
         rest = parts.get(base) or []
         first = rest[0] if rest else {"metadata_path": "", "price_div": "", "volume": 0}
-        out.append({**first, "english_name": base, "price": "|".join([star] + [r["price"] for r in rest])})
+        out.append({**first, "english_name": base, "price": star + "|".join(r["price"] for r in rest)})   # ★物%≈5D
     return _merge_same_base(out)
 
 
@@ -190,7 +208,9 @@ def main(argv=None) -> int:
     tl = Path("data/templates") / league_slug / "latest.json"
     if tl.exists():
         latest = json.loads(tl.read_text(encoding="utf-8"))
-        rows += base_label_rows(latest, div_ex, unit_div) + combo_label_rows(latest, div_ex, unit_div)
+        zp = Path("data/ref/zh-Hant.json")
+        cats = category_bases(json.loads(zp.read_text(encoding="utf-8"))) if zp.exists() else None
+        rows += base_label_rows(latest, div_ex, unit_div) + combo_label_rows(latest, div_ex, unit_div, cats)
     gp = Path("data/gear/latest.json")
     rows = star_gear_rows(rows, json.loads(gp.read_text(encoding="utf-8")) if gp.exists() else None)
     out = Path(a.out) / league_slug / "names.csv"

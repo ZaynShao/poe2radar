@@ -22,7 +22,8 @@ from poe2radar.units import fmt_value, unit_values
 
 SEP = "--------"
 NUM_RE = re.compile(r"[+-]?\d+(?:\.\d+)?")
-# 名字补丁(pc/)加在底子名后面的一段(里面不带空格),如“混沌石 6E”“格擋匕首 ★破甲54+|白82+13C|物傷≈23E”
+# 名字补丁(pc/)加在底子名后面的一段(里面不带空格),如“混沌石 6E”“格擋匕首 白82+13C|物傷≈23E”;
+# 12-18 起目标底子的 ★ 放在名字最前面,如“★幻影曲刃 物%≈5D”
 LABEL_SUFFIX = re.compile(r"\s+\S*(?:★|≈|(?:<1|\d+(?:\.\d+)?)[CDE])\S*$")
 # 装备门槛写的是说明书的品类名,热键认物品用的是 EE2 的分类
 CLASS_OF = {"accessory.ring": "Ring", "accessory.amulet": "Amulet", "accessory.belt": "Belt", "armour.boots": "Boots",
@@ -158,7 +159,7 @@ def parse_text(text: str, zh: Dict) -> Dict:
             r = l.split(":", 1)[1].strip()
             item["rarity"] = RARITY.get(r, r)
         else:
-            names.append(LABEL_SUFFIX.sub("", l))
+            names.append(LABEL_SUFFIX.sub("", l).lstrip("★"))      # 12-18 起 ★ 放名字最前面
     item["name"] = " ".join(names) or None
     base = _resolve_base(names, item["rarity"], zh)
     if base:
@@ -332,6 +333,8 @@ def appraise(item: Dict, latest: Optional[Dict], zh: Dict) -> Dict:
         if not _template_fits(item, t):
             continue
         steps = t.get("steps") or {}
+        if "base" not in steps and t.get("require") is not None:
+            steps = {"base": {"filters": t["require"]}}      # 还没抽过的新模板:按基础条件判断命中,没有价
         if "base" not in steps or not _step_ok(steps["base"], vals):
             continue
         ok = [(k, s) for k, s in steps.items() if _step_ok(s, vals)]
@@ -364,9 +367,13 @@ def appraise(item: Dict, latest: Optional[Dict], zh: Dict) -> Dict:
         tid, t, ok = pending[0]
         k, s = max(ok, key=lambda x: x[1].get("qf_div") or 0)
         res.update(verdict="需人工", template=tid, step=k, evidence_url=s.get("evidence_url"), sampled=s.get("ts"),
-                   confidence=s.get("confidence"))
-        why = "模板还在试运行,价格没通过市场闸" if t.get("gate") != "active" else "可信度不够(样本少或价格太散)"
-        res["notes"].append(f"{why},不给价;点依据链接自己看同类挂单")
+                   confidence=s.get("confidence"), tag=t.get("tag"))
+        if not s.get("ts"):
+            res["notes"].append("模板还在试运行,还没抽过样,不给价;" + ("去交易站搜同底子白板看看" if t.get("kind") == "base"
+                                                                      else "去交易站按这几条词缀查一下"))
+        else:
+            why = "模板还在试运行,价格没通过市场闸" if t.get("gate") != "active" else "可信度不够(样本少或价格太散)"
+            res["notes"].append(f"{why},不给价;点依据链接自己看同类挂单")
         return res
     res["verdict"] = "没有匹配的模板"
     res["near"] = _near(item, latest, vals)
@@ -390,9 +397,10 @@ def _near(item: Dict, latest: Dict, vals: Dict[str, float]) -> List[Dict]:
             continue
         steps = t.get("steps") or {}
         s = steps.get("base") or {}
-        fs = [f for f in s.get("filters") or [] if f.get("min") is not None]
+        conds = s.get("filters") if "filters" in s else t.get("require")   # 还没抽过的新模板用 latest 里写的基础条件
+        fs = [f for f in conds or [] if f.get("min") is not None]
         ok = [f for f in fs if _step_ok({"filters": [f]}, vals)]
-        if not ok or len(ok) == len(fs):
+        if not ok or (len(ok) == len(fs) and probe is item):   # 蓝装全中也要说(稀有装全中走主流程)
             continue
         key = lambda f: f"{f['stat']}>={f['min']:g}"
         miss = {key(f) for f in fs if f not in ok}
@@ -478,19 +486,24 @@ def format_tip(res: Dict, zh: Dict, div_ex: Optional[float] = None, now: Optiona
         out.append(f"值得卖 · 建议标价 {res.get('price') or _money(res['qf_div'], values)}(快卖)"
                    f" / 耐心价 {_money(res.get('qp_div'), values)} · 可信度 {res.get('confidence')}")
     elif v == "没有匹配的模板" and res.get("near"):
-        out.append("接近组合,没全中")
+        full = any(n["hit"] == n["total"] for n in res["near"])
+        out.append("蓝装已带齐值钱组合的基础词缀,可以做成稀有装" if full else "接近组合,没全中")
     else:
         out.append(v)
     if res.get("template"):
-        out.append(f"依据:{res['template']} · {step_label(res['step'], zh)}"
+        out.append(f"依据:{res['template']}" + (f"({res['tag']})" if res.get("tag") else "")
+                   + f" · {step_label(res['step'], zh)}"
                    + (f" · {_ago(res.get('sampled'), now)}" if res.get("sampled") else ""))
     out += res.get("notes") or []
     out += res.get("gear") or []            # 和自己 BD 有关的先说,再说能不能卖
     for n in res.get("near") or []:
-        out.append(" · ".join([f"接近:{n.get('tag') or n['template']} 中 {n['hit']}/{n['total']}"]
+        full = n["hit"] == n["total"]
+        name = n.get("tag") or n["template"]
+        out.append(" · ".join([f"蓝装已带齐:{name} {n['hit']}/{n['total']}" if full
+                               else f"接近:{name} 中 {n['hit']}/{n['total']}"]
                               + ["✓" + step_label(k, zh) for k in n["ok"]]
                               + [f"✗{step_label(m['key'], zh)}(现 {m['have']:g})" for m in n["miss"]]))
-        out.append({"priced": f"  补齐后理想价 ≈{_money(n.get('qf_div'), values)}(不是这件的实价)",
+        out.append({"priced": f"  {'做成稀有装后理想价' if full else '补齐后理想价'} ≈{_money(n.get('qf_div'), values)}(不是这件的实价)",
                     "trial": "  模板还在试运行,没有价", "cheap": "  补齐后也低于最小计价单位,不值得",
                     "unsure": "  可信度不够,没有价"}[n["state"]])
     h = res.get("base_hint")
@@ -501,6 +514,116 @@ def format_tip(res: Dict, zh: Dict, div_ex: Optional[float] = None, now: Optiona
     if res.get("evidence_url"):
         out.append("(点这个提示打开依据链接)")
     return out
+
+
+# ---------- 优先词缀(BM-C2/C3,2026-12-18):热键只答“优先看有没有以下词缀”,防具按底子防御类型分开 ----------
+
+DEFENCE = {"str_armour": "ar", "dex_armour": "ev", "int_armour": "es", "str_dex_armour": "ar_ev",
+           "str_int_armour": "ar_es", "dex_int_armour": "ev_es", "str_dex_int_armour": "ar_ev_es"}
+
+
+def defence_of(base_en: Optional[str], bases: Optional[Dict]) -> Optional[str]:
+    """底子的防御类型(说明书底子数据的标签):ar 护甲 / ev 闪避 / es 能量护盾,两两组合用下划线连;不是防具返回 None。"""
+    tags = ((bases or {}).get(base_en or "") or {}).get("tags") or []
+    return next((DEFENCE[t] for t in tags if t in DEFENCE), None)
+
+
+def prepare_priority(doc: Optional[Dict], bases: Optional[Dict]) -> Dict:
+    return {"groups": (doc or {}).get("groups") or [], "bases": bases or {}}
+
+
+def priority_for(item: Dict, prio: Optional[Dict]) -> Optional[Dict]:
+    """这件装备该看哪张优先词缀表:类别对得上;写了 defence 的还要底子防御类型一致;越具体的越优先。"""
+    ic = item.get("category") or ""
+    if not prio or not ic:
+        return None
+    d = defence_of(item.get("base_en"), prio.get("bases"))
+    best = None
+    for g in prio.get("groups") or []:
+        cat = g.get("category") or ""
+        if not (ic == cat or ic.startswith(cat + ".")) or (g.get("defence") and g["defence"] != d):
+            continue
+        score = (bool(g.get("defence")), len(cat))
+        if best is None or score > best[0]:
+            best = (score, g)
+    return best[1] if best else None
+
+
+def priority_lines(item: Dict, group: Dict, zh: Dict) -> List[Dict]:
+    vals = stat_values(item, zh)
+    out = []
+    for p in group.get("priority") or []:
+        seen = [vals[k] for k in [p["stat"]] + list(p.get("also") or []) if vals.get(k) is not None]   # also:等价编号
+        have, need = (max(seen) if seen else None), p.get("min")
+        out.append({"stat": p["stat"], "min": need, "have": have,
+                    "ok": have is not None and (need is None or have >= need)})
+    return out
+
+
+def format_brief(res: Dict, zh: Dict, div_ex: Optional[float] = None, values: Optional[Dict[str, float]] = None) -> List[str]:
+    """热键用的简洁提示(用户 12-18):有价就给价,然后只列这类装备优先看的词缀,这件有的打 ✓。"""
+    values = values or (unit_values(div_ex) if div_ex else None)
+    out = [f"{res.get('base') or '?'}" + (f" · 物品等级 {res['ilvl']}" if res.get("ilvl") else "")]
+    v = res["verdict"]
+    if v in ("认不出底子", "不在查价范围"):
+        return out + [v] + (res.get("notes") or [])
+    if v == "值得卖":
+        out.append(f"值得卖 · 建议标价 {res.get('price') or _money(res['qf_div'], values)}(快卖)"
+                   f" / 耐心价 {_money(res.get('qp_div'), values)} · 可信度 {res.get('confidence')}")
+    p = res.get("priority")
+    if not p:
+        out.append("这类装备还没整理优先词缀")
+    else:
+        out.append(f"优先看有没有以下词缀({p['label']}):")
+        for i, l in enumerate(p["lines"], 1):
+            label = step_label(f"{l['stat']}>={l['min']:g}", zh) if l.get("min") is not None else _bare_label(l["stat"], zh)
+            if l["ok"]:
+                label += f" ✓(这件 {l['have']:g})"
+            elif l["have"] is not None:
+                label += f" · 这件 {l['have']:g},不够"
+            out.append(f"{i}. {label}")
+    if v == "值得卖" and res.get("evidence_url"):
+        out.append("(点这个提示打开依据链接)")
+    return out
+
+
+def _bare_label(sid: str, zh: Dict) -> str:
+    """没写档位门槛的词缀:去掉数字占位,如“#最大生命”→“最大生命”、“攻擊附加#至#物理傷害”→“攻擊附加物理傷害”。"""
+    if sid in PSEUDO_LABEL:
+        return PSEUDO_LABEL[sid]
+    ref = prepare(zh)["_ids"].get(sid)
+    text = _stat(zh, ref)["zh"][0][0] if ref else sid
+    return re.sub(r"#%?(至#%?)?", "", text).strip()
+
+
+PRIORITY_DEFENCE = set(DEFENCE.values())
+
+
+def validate_priority(doc: Dict, known) -> List[str]:
+    """strategy/mod_priority.json 的格式校验(known = templates.load_known)。"""
+    errs, seen = [], set()
+    for g in (doc or {}).get("groups") or []:
+        p = f"[{g.get('id', '?')}] "
+        if g.get("id") in seen:
+            errs.append(p + "id 重复")
+        seen.add(g.get("id"))
+        if not str(g.get("label") or "").strip():
+            errs.append(p + "缺 label(热键里显示的品类名)")
+        if g.get("category") not in known.categories:
+            errs.append(p + f"未知 category:{g.get('category')}")
+        if g.get("defence") is not None and g["defence"] not in PRIORITY_DEFENCE:
+            errs.append(p + f"defence 只能是 {'/'.join(sorted(PRIORITY_DEFENCE))}")
+        if not g.get("priority"):
+            errs.append(p + "priority 至少一条")
+        for x in g.get("priority") or []:
+            for sid in [x.get("stat")] + list(x.get("also") or []):
+                if sid not in known.stats:
+                    errs.append(p + f"未知 stat:{sid}")
+            if x.get("min") is not None and not isinstance(x["min"], (int, float)):
+                errs.append(p + f"min 必须是数字:{x}")
+        if not str(g.get("evidence") or "").strip():
+            errs.append(p + "缺 evidence(依据:搜索存档、出现件数)")
+    return errs
 
 
 # ---------- 读数据 ----------
@@ -516,7 +639,10 @@ def load_context(repo: Path) -> Dict:
             latest = d
     gp = repo / "data/gear/latest.json"
     gear = json.loads(gp.read_text(encoding="utf-8")) if gp.exists() else None
-    return {"zh": zh, "latest": latest, "gear": gear}
+    pp, bp = repo / "strategy/mod_priority.json", repo / "data/ref/book/bases.json"
+    prio = prepare_priority(json.loads(pp.read_text(encoding="utf-8")) if pp.exists() else None,
+                            json.loads(bp.read_text(encoding="utf-8")) if bp.exists() else None)
+    return {"zh": zh, "latest": latest, "gear": gear, "priority": prio}
 
 
 def _tier_of(m: Dict, v: float) -> Optional[int]:
@@ -622,6 +748,8 @@ def appraise_text(text: str, ctx: Dict) -> Dict:
     item = parse_text(text, ctx["zh"])
     res = appraise(item, ctx["latest"], ctx["zh"])
     res["gear"] = gear_notes(item, ctx.get("gear"), ctx["zh"])
+    g = priority_for(item, ctx.get("priority")) if res["verdict"] not in ("认不出底子", "不在查价范围") else None
+    res["priority"] = {"label": g["label"], "lines": priority_lines(item, g, ctx["zh"])} if g else None
     return res
 
 
@@ -634,6 +762,7 @@ def main(argv=None) -> int:
     ap.add_argument("--text-file", required=True)
     ap.add_argument("--repo", default=".")
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--detail", action="store_true", help="详细版(接近组合、和身上装备比等);默认只给价和优先词缀")
     a = ap.parse_args(argv)
     ctx = load_context(Path(a.repo))
     text = Path(a.text_file).read_text(encoding="utf-8-sig")
@@ -645,7 +774,8 @@ def main(argv=None) -> int:
         print(json.dumps(res, ensure_ascii=False, indent=1))
     else:
         print(f"[{(ctx['latest'] or {}).get('league', '?')}]")
-        print("\n".join(format_tip(res, ctx["zh"], (ctx["latest"] or {}).get("div_ex"), values=(ctx["latest"] or {}).get("unit_div"))))
+        fmt = format_tip if a.detail else format_brief
+        print("\n".join(fmt(res, ctx["zh"], (ctx["latest"] or {}).get("div_ex"), values=(ctx["latest"] or {}).get("unit_div"))))
     return 0
 
 

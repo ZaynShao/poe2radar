@@ -503,3 +503,56 @@ def test_white_base_template_still_gates_on_base_and_item_level():
     assert ok["verdict"] == "值得卖" and ok["template"] == "base-akoyan-spear"
     low = ap.appraise(ap.parse_text("物品種類: 長矛\n稀有度: 普通\n艾古亞長矛\n--------\n物品等級: 81\n", ZH), LATEST, ZH)
     assert low["verdict"] == "没有匹配的模板"
+
+
+def test_near_miss_works_for_a_template_that_has_not_been_sampled_yet():
+    # 新模板还没抽过(steps 为空),热键按 latest 里写的基础条件照样说中了几条、缺哪条,不给价
+    text = "物品種類: 鞋子\n稀有度: 魔法\n迅捷的華麗脛甲之北極熊\n--------\n物品等級: 70\n--------\n增加 30% 移動速度\n"
+    fresh = dict(BOOTS, gate="trial", tag="移速抗", steps={},
+                 require=[{"stat": MS, "min": 25}, {"stat": RES, "min": 60}])
+    res = ap.appraise(ap.parse_text(text, ZH), dict(LATEST, templates={"boots-new": fresh}), ZH)
+    assert res["near"][0]["hit"] == 1 and res["near"][0]["total"] == 2
+    tip = "\n".join(ap.format_tip(res, ZH, 400))
+    assert "接近:移速抗 中 1/2" in tip and "模板还在试运行,没有价" in tip
+
+
+def test_full_hit_on_a_template_not_sampled_yet_says_which_combo_without_a_price():
+    # 新模板还没抽过:整套命中时也要说对上了哪个组合(带短写法),但不给价(12-18)
+    fresh = dict(BOOTS, gate="trial", tag="移速", steps={}, require=[{"stat": MS, "min": 25}])
+    res = ap.appraise(ap.parse_text(RARE_BOOTS, ZH), dict(LATEST, templates={"boots-new": fresh}), ZH)
+    assert res["verdict"] == "需人工" and res["template"] == "boots-new" and res["qf_div"] is None
+    tip = "\n".join(ap.format_tip(res, ZH, 400))
+    assert "依据:boots-new(移速)" in tip and "还没抽过样" in tip and "点这个提示" not in tip
+
+
+def test_white_base_not_sampled_yet_is_named_without_a_price():
+    text = "物品種類: 腰帶\n稀有度: 普通\n重革腰帶\n--------\n物品等級: 60\n"
+    chance = {"gate": "trial", "kind": "base", "base_type": "Heavy Belt", "ilvl_min": 50, "category": "accessory",
+              "rarity": "normal", "exclude_corrupted": True, "require": [], "steps": {}}
+    res = ap.appraise(ap.parse_text(text, ZH), dict(LATEST, templates={"base-heavy-belt": chance}), ZH)
+    assert res["verdict"] == "需人工" and res["template"] == "base-heavy-belt"
+    assert "去交易站搜同底子白板看看" in "\n".join(ap.format_tip(res, ZH, 400))
+    low = ap.appraise(ap.parse_text(text.replace("60", "40"), ZH), dict(LATEST, templates={"base-heavy-belt": chance}), ZH)
+    assert low["verdict"] == "没有匹配的模板"                           # 物品等级不够就不算
+
+
+def test_magic_item_that_already_has_every_base_mod_of_a_combo_is_called_out():
+    # 蓝装带齐了某个组合的全部基础词缀(如蓝法杖带高档更多法伤):以前主流程只比稀有装、“接近”又跳过全中,
+    # 结果显示“没有匹配的模板”。现在要说“蓝装已带齐”,有价时给做成稀有装后的理想价(12-18)
+    text = "物品種類: 鞋子\n稀有度: 魔法\n迅捷的華麗脛甲之北極熊\n--------\n物品等級: 70\n--------\n增加 30% 移動速度\n"
+    one = dict(BOOTS, gate="trial", tag="移速", steps={}, require=[{"stat": MS, "min": 25}])
+    res = ap.appraise(ap.parse_text(text, ZH), dict(LATEST, templates={"boots-one": one}), ZH)
+    n = res["near"][0]
+    assert (n["hit"], n["total"], n["miss"]) == (1, 1, [])
+    tip = "\n".join(ap.format_tip(res, ZH, 400))
+    assert "蓝装已带齐:移速 1/1" in tip and "模板还在试运行,没有价" in tip and "接近组合,没全中" not in tip
+    priced = dict(BOOTS, tag="移速", steps={"base": _step([{"stat": MS, "min": 25}], 0.5, 0.6)})
+    res = ap.appraise(ap.parse_text(text, ZH), dict(LATEST, templates={"boots-one": priced}), ZH)
+    assert "做成稀有装后理想价 ≈" in "\n".join(ap.format_tip(res, ZH, 400))
+
+
+@pytest.mark.parametrize("name", ["★艾古亞長矛", "★艾古亞長矛 物%≈5D", "★艾古亞長矛 白82+2E|物%≈5D"])
+def test_leading_star_from_the_name_patch_is_removed(name):
+    # 12-18 起 ★ 放名字最前面(用户要求),热键要照样认出底子
+    item = ap.parse_text(f"物品種類: 長矛\n稀有度: 普通\n{name}\n--------\n物品等級: 82\n", ZH)
+    assert item["base_en"] == "Akoyan Spear" and item["name"] == "艾古亞長矛"

@@ -153,23 +153,23 @@ def _star(latest, rows=(), now="2026-12-16T02:00:00Z"):
     return {r.get("english_name") or r["metadata_path"]: r["price"] for r in star_gear_rows(list(rows), latest, now=t)}
 
 
-def test_star_gives_the_item_level_needed_to_match_the_tiers_that_are_worn():
-    # 身上这条是 T1(172%),T1 要物品等级 82:这个底子物品等级不到 82 的出不了身上现在的档位
-    assert _star(_gear()) == {"Parrying Dagger": "★破甲物等82+"}
+def test_star_is_just_a_star():
+    # 用户 12-18:有 ★ 就够了,不再写选它的原因(tag)和物品等级;单件够不够由过滤器按词缀档位判断
+    assert _star(_gear()) == {"Parrying Dagger": "★"}
 
 
 def test_star_takes_the_most_demanding_core_mod():
     flat = {"stat": "explicit.stat_1940865751", "current": 14.0, "need": "T7", "need_level": 16,
             "tiers": [{"tier": 4, "level": 54, "min": 13, "max": 20}, {"tier": 7, "level": 16, "min": 6, "max": 9}]}
     worn_low = dict(PHYS, current=72.0)                                 # T6,物品等级 16
-    assert _star(_gear(mods=[worn_low, flat], drop_level=20)) == {"Parrying Dagger": "★破甲物等54+"}
+    assert _star(_gear(mods=[worn_low, flat], drop_level=20)) == {"Parrying Dagger": "★"}
     missing = dict(flat, current=None)                                  # 身上没有这条:按门槛要求的(16),不高于掉落等级
-    assert _star(_gear(mods=[worn_low, missing], drop_level=20)) == {"Parrying Dagger": "★破甲"}
+    assert _star(_gear(mods=[worn_low, missing], drop_level=20)) == {"Parrying Dagger": "★"}
 
 
 def test_star_drops_the_level_when_every_drop_of_the_base_reaches_it():
     worn_low = dict(PHYS, current=72.0)                                 # T6 只要物品等级 16,这个底子 54 级才掉
-    assert _star(_gear(mods=[worn_low])) == {"Parrying Dagger": "★破甲"}
+    assert _star(_gear(mods=[worn_low])) == {"Parrying Dagger": "★"}
 
 
 def test_no_star_without_a_fresh_character_snapshot():
@@ -181,7 +181,7 @@ def test_no_star_without_a_fresh_character_snapshot():
 
 
 def test_star_without_tag_or_level():
-    assert _star(_gear(tag=None)) == {"Parrying Dagger": "★物等82+"}
+    assert _star(_gear(tag=None)) == {"Parrying Dagger": "★"}
     flask = {"build": {"fetched_at": "2026-12-16T00:00:00Z"},
              "targets": [{"priority": 1, "bases": [{"base": "Giant Life Flask", "ilvl_min": 1, "mods": []}]}]}
     assert _star(flask) == {"Giant Life Flask": "★"}
@@ -193,14 +193,14 @@ def test_star_uses_the_latest_stage_and_the_weaker_hand():
     b = lambda mods, lvl: [{"base": "Parrying Dagger", "ilvl_min": lvl, "drop_level": 20, "mods": mods}]
     g["targets"] += [{"slot": "Weapon 1", "priority": 4, "tag": "破甲", "bases": b([worse], 16)},
                      {"slot": "Weapon 1", "priority": 2, "tag": "旧", "bases": b([PHYS], 8)}]
-    assert _star(g) == {"Parrying Dagger": "★破甲物等33+"}
+    assert _star(g) == {"Parrying Dagger": "★"}
 
 
 def test_one_base_gets_one_row_with_star_first():
     rows = [{"metadata_path": "", "english_name": "Parrying Dagger", "price": "白82+13C", "price_div": "0.4", "volume": 19},
             {"metadata_path": "", "english_name": "Parrying Dagger", "price": "物傷≈24E", "price_div": "0.12", "volume": 9},
             {"metadata_path": "Metadata/X", "price": "170E", "price_div": "1", "volume": 9}]
-    assert _star(_gear(), rows) == {"Parrying Dagger": "★破甲物等82+|白82+13C|物傷≈24E", "Metadata/X": "170E"}
+    assert _star(_gear(), rows) == {"Parrying Dagger": "★白82+13C|物傷≈24E", "Metadata/X": "170E"}   # 用户 12-18:★ 紧贴后面的价
     from poe2radar.labels import star_gear_rows
     assert star_gear_rows(rows[2:], None) == rows[2:]
 
@@ -237,3 +237,22 @@ def test_main_auto_league_uses_leagues_json_not_mtime(tmp_path, monkeypatch):
     assert labels.main(["--out", "out"]) == 0
     assert (tmp_path / "out/conquerorsofwraeclast/names.csv").exists()
     assert not (tmp_path / "out/earlyaccess").exists()
+
+
+def test_blue_single_mod_templates_go_onto_every_base_of_the_category():
+    # BM-C1(12-18):蓝装单条高档词缀的价不随底子变,名字写到这个品类的每个底子上;稀有装整类组合仍不进名字
+    from poe2radar.labels import category_bases, combo_label_rows
+    step = {"base": {"qf_div": 5.0, "n_dedup": 40}}
+    latest = {"templates": {
+        "dagger-blue-phys": {"kind": "rare", "gate": "active", "rarity": "magic", "category": "weapon.dagger",
+                             "base_type": None, "tag": "物%", "steps": step},
+        "ring-any": {"kind": "rare", "gate": "active", "rarity": "rare", "category": "accessory.ring",
+                     "base_type": None, "tag": "三抗", "steps": step},
+        "amulet-blue-trial": {"kind": "rare", "gate": "trial", "rarity": "magic", "category": "accessory.amulet",
+                              "base_type": None, "tag": "近戰+3", "steps": step},
+    }}
+    cats = category_bases({"bases": {"砥鋒匕首": ["Honed Dagger", "weapon.dagger"], "新月匕首": ["Crescent Dagger", "weapon.dagger"],
+                                      "紅玉戒指": ["Ruby Ring", "accessory.ring"], "琥珀護身符": ["Amber Amulet", "accessory.amulet"]}})
+    rows = combo_label_rows(latest, div_ex=200, category_bases=cats)
+    assert sorted((r["english_name"], r["price"]) for r in rows) == [("Crescent Dagger", "物%≈5D"), ("Honed Dagger", "物%≈5D")]
+    assert combo_label_rows(latest, div_ex=200) == []                    # 没给品类→底子表就不展开

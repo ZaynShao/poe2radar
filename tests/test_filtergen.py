@@ -204,3 +204,28 @@ def test_multi_tier_outputs(tmp_path, monkeypatch):
     assert filtergen.main(args) == 0
     assert (tmp_path / "out/poe2radar-1-regular.filter").read_text(encoding="utf-8") == t1
     assert filtergen.main(args[:-2] + ["--tiers-dir", "none"]) == 0
+
+
+def test_weapon_gear_rules_match_real_mod_tiers_not_just_item_level():
+    """用户 12-18:武器目标底子按实际词缀档位亮最高档;没鉴定的稀有装看物品等级 + 阶段 ≥4;其余交给 NeverSink。"""
+    from poe2radar.filtergen import gear_rules, render_rule, validate
+    from test_stars import _t, _weapons
+    latest = dict(_weapons(), filter=[{"base": "Phantom Kris"}, {"base": "Spectral Kris"}])
+    by = {r["id"]: r for r in gear_rules(latest, now=_t())}
+    mods, unid = by["gear-weapon-mods"], by["gear-weapon-unid"]
+    assert mods["match"] == {"class": ["Daggers"], "rarity": ["Magic", "Rare"], "identified": True,
+                             "explicit_mod_any": ["Merciless", "Tyrannical", "Cruel", "Bloodthirsty", "Vicious",
+                                                  "Flaring", "Tempered", "Razor-sharp", "Annealed", "Gleaming"]}
+    assert unid["match"] == {"class": ["Daggers"], "rarity": ["Rare"], "identified": False,
+                             "item_level_min": 33, "unid_tier_min": 4}
+    text = render_rule(unid)
+    assert "\tIdentified False" in text and "\tUnidentifiedItemTier >= 4" in text and "\tItemLevel >= 33" in text
+    assert 'HasExplicitMod >=1 "Merciless"' in render_rule(mods)
+    assert "gear-phantom-kris" not in by and "gear-spectral-kris" not in by       # 武器不再按物品等级亮
+    assert validate(list(by.values()), KNOWN._replace(classes=KNOWN.classes | {"Daggers"})) == []
+    # 旧的门槛数据没有类别:退回按这几个底子匹配
+    old = dict(latest, targets=[dict(t, bases=[{k: v for k, v in b.items() if k != "class"} for b in t["bases"]])
+                                for t in latest["targets"]])
+    assert {r["id"]: r for r in gear_rules(old, now=_t())}["gear-weapon-mods"]["match"]["base_type"] == \
+        ["Phantom Kris", "Spectral Kris"]
+    assert any("unid_tier_min" in e for e in validate([dict(unid, match=dict(unid["match"], unid_tier_min=9))], KNOWN))

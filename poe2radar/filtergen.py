@@ -27,7 +27,7 @@ TIER_STRENGTH = {"T1": "S", "T2": "A", "T3": "B", "S": "S", "A": "A", "B": "B", 
 CONFIDENCE = ("low", "medium", "high")
 ACTIONS = ("highlight", "hide")
 RARITIES = ("Normal", "Magic", "Rare", "Unique")
-MATCH_KEYS = ("class", "base_type", "rarity", "item_level_min", "explicit_mod_any", "identified")
+MATCH_KEYS = ("class", "base_type", "rarity", "item_level_min", "explicit_mod_any", "identified", "unid_tier_min")
 CONFIDENCE_ALL = CONFIDENCE + ("price",)
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{1,63}$")
 
@@ -132,6 +132,9 @@ def validate(rules: List[Dict], known: Known) -> List[str]:
             elif k == "identified":
                 if not isinstance(v, bool):
                     errs.append(f"{where}: identified 必须是 true/false")
+            elif k == "unid_tier_min":
+                if not isinstance(v, int) or not 1 <= v <= 5:
+                    errs.append(f"{where}: unid_tier_min(未鉴定的阶段)必须是 1–5 的整数")
             else:
                 if not isinstance(v, list) or not v:
                     errs.append(f"{where}: {k} 必须是非空列表")
@@ -169,20 +172,39 @@ def render_rule(r: Dict) -> str:
         lines.append(f"\tItemLevel >= {m['item_level_min']}")
     if "explicit_mod_any" in m:
         lines.append(f"\tHasExplicitMod >=1 {_quoted(m['explicit_mod_any'])}")
+    if "unid_tier_min" in m:
+        lines.append(f"\tUnidentifiedItemTier >= {m['unid_tier_min']}")
     if head == "Show":
         lines += ["\t" + s for s in style_lines(cat, r["tier"])]
     return "\n".join(lines) + "\n"
+
+
+UNID_TIER_MIN = 4      # 没鉴定的稀有装:阶段 ≥4 才算(NeverSink 的 ut->rare anyremaining4gear 从 4 起亮)
 
 
 def gear_rules(latest: Dict, now=None) -> List[Dict]:
     """“我的装备”的专用颜色:和名字上的 ★ 同一套判断(stars.star_bases)——目标底子,且这一件的物品等级
     出得了身上那件现在的词缀档位;角色快照不够新就不加。只高亮(G4)。
     门槛表里写了 in_filter: false 的底子(药剂)不进过滤器,latest 的 filter 段是允许进的名单。"""
-    from poe2radar.stars import star_bases
+    from poe2radar.stars import star_bases, weapon_floor
     allowed = {f["base"] for f in (latest or {}).get("filter") or []}
     out = []
+    wf = weapon_floor(latest, now)
+    weapon_bases = [b for b in (wf or {}).get("bases") or [] if b in allowed]
+    if weapon_bases:
+        scope = {"class": wf["classes"]} if wf["classes"] else {"base_type": weapon_bases}   # 整个武器类别(★ 和不带 ★ 一样亮)
+        # 用户 12-18:武器按单件的实际词缀档位亮,不按物品等级;够不上的交给下面的 NeverSink 分档
+        why = (f"身上武器物伤% / 附加物理最差是 T{wf['tier']}" if wf["worn"] else "身上没有可比的(或快照过期),按 T2")
+        out.append({"id": "gear-weapon-mods", "tier": "S", "category": "gear", "confidence": "high", "action": "highlight",
+                    "match": {**scope, "rarity": ["Magic", "Rare"], "identified": True,
+                              "explicit_mod_any": wf["names"]},
+                    "note": f"我的武器(名字带 ★):物伤% 或附加物理达到 T{wf['tier']} 或更高;{why}"})
+        out.append({"id": "gear-weapon-unid", "tier": "S", "category": "gear", "confidence": "high", "action": "highlight",
+                    "match": {**scope, "rarity": ["Rare"], "identified": False,
+                              "item_level_min": max(int(wf["level"]), 1), "unid_tier_min": UNID_TIER_MIN},
+                    "note": f"我的武器,还没鉴定:物品等级出得了 T{wf['tier']} 且阶段 ≥{UNID_TIER_MIN}(NeverSink 从阶段 4 起亮装备)"})
     for base, p in sorted(star_bases(latest, now).items()):
-        if base not in allowed:
+        if base not in allowed or base in weapon_bases:
             continue
         lvl = max(int(p["lvl"]), 1)
         rid = "gear-" + re.sub(r"[^a-z0-9]+", "-", base.lower()).strip("-")

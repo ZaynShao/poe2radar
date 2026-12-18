@@ -128,7 +128,7 @@ def test_compute_thresholds():
     assert (life["need"], life["need_level"]) == ("T1", 6)            # tiny 数据里 T1 生命要物品等级 6
     assert (fire["need"], fire["need_level"]) == ("≥7", 1)
     assert b["ilvl_min"] == 6
-    assert life["tiers"][0] == {"tier": 1, "level": 6, "min": 20, "max": 29}
+    assert life["tiers"][0] == {"tier": 1, "level": 6, "min": 20, "max": 29, "name": "Healthy"}   # 名字给过滤器认档位
     assert b["price"] is None
     assert out["filter"] == [{"base": "Rusted Cuirass", "ilvl_min": 6}]
     assert "Body Armour" in out["current"]

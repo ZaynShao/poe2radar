@@ -1,6 +1,6 @@
 # Helmet(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
 
 ## 底子
 
@@ -397,11 +397,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
-| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
-| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
-| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
-| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
+| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 未知 |
+| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 未知 |
+| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 未知 |
+| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 未知 |
+| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 未知 |
 
 #### EnergyShieldRegeneration:#% increased Energy Shield Recharge Rate(交易网站 explicit.stat_2339757871;繁中 增加#%能量護盾充能率)
 
@@ -637,11 +637,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
-| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
-| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
-| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
-| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
+| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 未知 |
+| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 未知 |
+| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 未知 |
+| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 未知 |
+| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 未知 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
@@ -907,11 +907,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
-| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
-| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
-| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
-| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
+| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 未知 |
+| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 未知 |
+| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 未知 |
+| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 未知 |
+| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 未知 |
 
 #### EnergyShieldRegeneration:#% increased Energy Shield Recharge Rate(交易网站 explicit.stat_2339757871;繁中 增加#%能量護盾充能率)
 
@@ -1150,11 +1150,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
-| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
-| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
-| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
-| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
+| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 未知 |
+| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 未知 |
+| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 未知 |
+| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 未知 |
+| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 未知 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
@@ -1416,11 +1416,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
-| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
-| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
-| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
-| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
+| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 未知 |
+| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 未知 |
+| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 未知 |
+| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 未知 |
+| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 未知 |
 
 #### FireResistance:#% to Fire Resistance(交易网站 explicit.stat_3372524247;繁中 #%火焰抗性)
 
@@ -1656,11 +1656,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
-| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
-| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
-| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
-| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
+| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 未知 |
+| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 未知 |
+| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 未知 |
+| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 未知 |
+| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 未知 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
@@ -1859,11 +1859,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
-| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
-| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
-| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
-| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
+| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 未知 |
+| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 未知 |
+| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 未知 |
+| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 未知 |
+| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 未知 |
 
 #### FireResistance:#% to Fire Resistance(交易网站 explicit.stat_3372524247;繁中 #%火焰抗性)
 
@@ -2131,11 +2131,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
-| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
-| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
-| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
-| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
+| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 未知 |
+| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 未知 |
+| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 未知 |
+| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 未知 |
+| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 未知 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 

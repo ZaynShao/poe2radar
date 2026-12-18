@@ -1,6 +1,6 @@
 # Buckler(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
 
 ## 底子
 
@@ -25,7 +25,9 @@
 | Plated Buckler | 鋼板輕盾 | 11 | dexterity 18 intelligence 0 level 11 strength 0 | block 20 evasion 31-31 | — | Buckler#1 |
 | Ridged Buckler | 脊狀輕盾 | 22 | dexterity 33 intelligence 0 level 22 strength 0 | block 20 evasion 55-55 | — | Buckler#1 |
 | Ringed Buckler | 環紋輕盾 | 33 | dexterity 48 intelligence 0 level 33 strength 0 | block 20 evasion 79-79 | — | Buckler#1 |
+| Runeforged Aegis Buckler | 符鍛神禦輕盾 | 61 | dexterity 86 intelligence 0 level 61 strength 0 | block 20 evasion 111-111 | — | Buckler#1 |
 | Runeforged Ancient Buckler | 符鍛遠古輕盾 | 75 | dexterity 107 intelligence 0 level 75 strength 0 | block 20 evasion 155-155 | — | Buckler#1 |
+| Runeforged Array Buckler | — | 59 | dexterity 83 intelligence 0 level 59 strength 0 | block 20 evasion 122-122 | — | Buckler#1 |
 | Runeforged Bladeguard Buckler | 符鍛刃衛輕盾 | 61 | dexterity 86 intelligence 0 level 61 strength 0 | block 20 evasion 111-111 | — | Buckler#1 |
 | Runeforged Desert Buckler | 符鍛沙漠輕盾 | 80 | dexterity 115 intelligence 0 level 80 strength 0 | block 20 evasion 87-87 | — | Buckler#1 |
 | Runeforged Edged Buckler | 符鍛刃緣輕盾 | 39 | dexterity 56 intelligence 0 level 39 strength 0 | block 20 evasion 92-92 | — | Buckler#1 |
@@ -56,7 +58,7 @@
 
 ## 词缀池 Buckler#1
 
-适用底子:Aegis Buckler、Ancient Buckler、Array Buckler、Bladeguard Buckler、Coiled Buckler、Desert Buckler、Edged Buckler、Gutspike Buckler、Iron Buckler、Jingling Buckler、Laminate Buckler、Leather Buckler、Oak Buckler、Ornate Buckler、Painted Buckler、Pearl Buckler、Plated Buckler、Ridged Buckler、Ringed Buckler、Runeforged Ancient Buckler、Runeforged Bladeguard Buckler、Runeforged Desert Buckler、Runeforged Edged Buckler、Runeforged Gutspike Buckler、Runeforged Iron Buckler、Runeforged Jingling Buckler、Runeforged Laminate Buckler、Runeforged Leather Buckler、Runeforged Ornate Buckler、Runeforged Pearl Buckler、Runeforged Plated Buckler、Runeforged Ridged Buckler、Runeforged Ringed Buckler、Runeforged Spiked Buckler、Runeforged Spikeward Buckler、Runeforged Wooden Buckler、Runemastered Array Buckler、Runemastered Iron Buckler、Runemastered Leather Buckler、Runemastered Ornate Buckler、Runemastered Plated Buckler、Runemastered Ridged Buckler、Runemastered Spiked Buckler、Runemastered Wooden Buckler、Spiked Buckler、Spikeward Buckler、Wooden Buckler
+适用底子:Aegis Buckler、Ancient Buckler、Array Buckler、Bladeguard Buckler、Coiled Buckler、Desert Buckler、Edged Buckler、Gutspike Buckler、Iron Buckler、Jingling Buckler、Laminate Buckler、Leather Buckler、Oak Buckler、Ornate Buckler、Painted Buckler、Pearl Buckler、Plated Buckler、Ridged Buckler、Ringed Buckler、Runeforged Aegis Buckler、Runeforged Ancient Buckler、Runeforged Array Buckler、Runeforged Bladeguard Buckler、Runeforged Desert Buckler、Runeforged Edged Buckler、Runeforged Gutspike Buckler、Runeforged Iron Buckler、Runeforged Jingling Buckler、Runeforged Laminate Buckler、Runeforged Leather Buckler、Runeforged Ornate Buckler、Runeforged Pearl Buckler、Runeforged Plated Buckler、Runeforged Ridged Buckler、Runeforged Ringed Buckler、Runeforged Spiked Buckler、Runeforged Spikeward Buckler、Runeforged Wooden Buckler、Runemastered Array Buckler、Runemastered Iron Buckler、Runemastered Leather Buckler、Runemastered Ornate Buckler、Runemastered Plated Buckler、Runemastered Ridged Buckler、Runemastered Spiked Buckler、Runemastered Wooden Buckler、Spiked Buckler、Spikeward Buckler、Wooden Buckler
 
 ### 前缀
 

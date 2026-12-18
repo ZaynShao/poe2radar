@@ -1,6 +1,6 @@
 # Body Armour(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
 
 ## 底子
 
@@ -113,10 +113,13 @@
 | Runefather's Grasping Mail | 符文之父的貪婪鎧甲 | 65 | dexterity 57 intelligence 57 level 65 strength 57 | — | Can roll Ring Modifiers<br>Catalysts can be applied to this item | Body Armour#7 |
 | Runeforged Abyssal Cuirass | 符鍛深淵胸甲 | 73 | dexterity 0 intelligence 0 level 73 strength 121 | armour 248-248 movement_speed -500 | — | Body Armour#1 |
 | Runeforged Adherent's Raiment | 符鍛信徒之衣 | 59 | dexterity 0 intelligence 94 level 59 strength 0 | energy_shield 107-107 movement_speed -300 | — | Body Armour#2 |
+| Runeforged Adorned Coat | 符鍛飾裝大衣 | 73 | dexterity 121 intelligence 0 level 73 strength 0 | evasion 203-203 movement_speed -300 | You are Immune to Bleeding | Body Armour#3 |
 | Runeforged Altar Robe | 符鍛祭壇長袍 | 40 | dexterity 0 intelligence 65 level 40 strength 0 | energy_shield 95-95 movement_speed -300 | — | Body Armour#2 |
 | Runeforged Ancestral Mail | 符鍛先祖鎖甲 | 50 | dexterity 44 intelligence 0 level 50 strength 44 | armour 214-214 evasion 194-194 movement_speed -400 | — | Body Armour#4 |
 | Runeforged Anchorite Garb | 符鍛隱者裝束 | 33 | dexterity 31 intelligence 31 level 33 strength 0 | energy_shield 46-46 evasion 132-132 movement_speed -300 | — | Body Armour#5 |
+| Runeforged Arcane Raiment | 符鍛奧術之衣 | 67 | dexterity 0 intelligence 121 level 67 strength 0 | energy_shield 113-113 movement_speed -300 | +1 to maximum number of Elemental Infusions | Body Armour#2 |
 | Runeforged Ascetic Garb | 符鍛苦行者裝束 | 51 | dexterity 45 intelligence 45 level 51 strength 0 | energy_shield 63-63 evasion 197-197 movement_speed -300 | — | Body Armour#5 |
+| Runeforged Assassin Garb | 符鍛刺客裝束 | 73 | dexterity 67 intelligence 67 level 73 strength 0 | energy_shield 38-38 evasion 124-124 movement_speed -300 | — | Body Armour#5 |
 | Runeforged Austere Garb | 符鍛樸素裝束 | 80 | dexterity 67 intelligence 67 level 80 strength 0 | energy_shield 75-75 evasion 246-246 movement_speed -300 | (10-15)% reduced Elemental Ailment Duration on you | Body Armour#5 |
 | Runeforged Belted Coat | 符鍛束帶外套 | 67 | dexterity 121 intelligence 0 level 67 strength 0 | evasion 316-316 movement_speed -300 | Charms applied to you have (15-25)% increased Effect | Body Armour#3 |
 | Runeforged Bone Raiment | 符鍛骸骨之衣 | 16 | dexterity 0 intelligence 28 level 16 strength 0 | energy_shield 54-54 movement_speed -300 | — | Body Armour#2 |
@@ -132,11 +135,13 @@
 | Runeforged Conqueror Plate | 符鍛征服者鎧甲 | 67 | dexterity 0 intelligence 0 level 67 strength 121 | armour 496-496 movement_speed -500 | Intimidate enemies when they Hit you | Body Armour#1 |
 | Runeforged Corsair Coat | 符鍛海盜外套 | 80 | dexterity 121 intelligence 0 level 80 strength 0 | evasion 406-406 movement_speed -300 | 5% increased Movement Speed | Body Armour#3 |
 | Runeforged Corsair Vest | 符鍛海盜背心 | 45 | dexterity 72 intelligence 0 level 45 strength 0 | evasion 320-320 movement_speed -300 | — | Body Armour#3 |
+| Runeforged Corvus Mantle | 符鍛烏鴉披肩 | 67 | dexterity 0 intelligence 67 level 67 strength 67 | armour 223-223 energy_shield 62-62 movement_speed -400 | Temporary Minion Skills have +(1-2) to Limit of Minions summoned | Body Armour#6 |
 | Runeforged Dastard Armour | 符鍛惡徒護甲 | 65 | dexterity 67 intelligence 0 level 65 strength 67 | armour 180-180 evasion 164-164 movement_speed -400 | +(60-80) to maximum Life | Body Armour#4 |
 | Runeforged Death Mail | 符鍛死亡鎖甲 | 75 | dexterity 67 intelligence 0 level 75 strength 67 | armour 120-120 evasion 109-109 movement_speed -400 | — | Body Armour#4 |
 | Runeforged Death Mantle | 符鍛死亡披肩 | 75 | dexterity 0 intelligence 67 level 75 strength 67 | armour 191-191 energy_shield 53-53 movement_speed -400 | +1% to all Maximum Elemental Resistances | Body Armour#6 |
 | Runeforged Elegant Plate | 符鍛優雅鎧甲 | 54 | dexterity 0 intelligence 0 level 54 strength 86 | armour 401-401 movement_speed -500 | — | Body Armour#1 |
 | Runeforged Elementalist Robe | 符鍛元素使長袍 | 45 | dexterity 0 intelligence 72 level 45 strength 0 | energy_shield 103-103 movement_speed -300 | — | Body Armour#2 |
+| Runeforged Enlightened Robe | 符鍛啟蒙長袍 | 73 | dexterity 0 intelligence 121 level 73 strength 0 | energy_shield 62-62 movement_speed -300 | (25-35)% increased effect of Arcane Surge on you | Body Armour#2 |
 | Runeforged Explorer Armour | 符鍛探索者護甲 | 33 | dexterity 31 intelligence 0 level 33 strength 31 | armour 149-149 evasion 132-132 movement_speed -400 | — | Body Armour#4 |
 | Runeforged Exquisite Vest | 符鍛精美背心 | 61 | dexterity 80 intelligence 80 level 61 strength 0 | energy_shield 58-58 evasion 187-187 movement_speed -300 | Ignore all Movement Penalties from Armour | Body Armour#3 |
 | Runeforged Falconer's Jacket | 符鍛訓鷹者外衣 | 75 | dexterity 67 intelligence 67 level 75 strength 0 | energy_shield 57-57 evasion 186-186 movement_speed -300 | 5% increased Movement Speed | Body Armour#5 |
@@ -147,6 +152,7 @@
 | Runeforged Fur Plate | 符鍛毛皮鎧甲 | 4 | dexterity 0 intelligence 0 level 4 strength 10 | armour 66-66 movement_speed -500 | — | Body Armour#1 |
 | Runeforged Garment | 符鍛服裝 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | — | — | Body Armour#7 |
 | Runeforged Gilded Vestments | 符鍛鍍金法衣 | 54 | dexterity 0 intelligence 48 level 54 strength 48 | armour 230-230 energy_shield 65-65 movement_speed -400 | — | Body Armour#6 |
+| Runeforged Gladiator Armour | 符鍛衛士護甲 | 58 | dexterity 51 intelligence 0 level 58 strength 51 | armour 221-221 evasion 201-201 movement_speed -400 | Generate 1 Glory when Hit by an Enemy | Body Armour#4 |
 | Runeforged Glorious Plate | 符鍛榮耀戰鎧 | 61 | dexterity 0 intelligence 0 level 61 strength 113 | armour 351-351 movement_speed -500 | Skills generate (3-5) Glory when you Warcry | Body Armour#1 |
 | Runeforged Golden Mail | 符鍛耀金鎖甲 | 62 | dexterity 54 intelligence 0 level 62 strength 54 | armour 235-235 evasion 214-214 movement_speed -400 | — | Body Armour#4 |
 | Runeforged Grasping Mail | 符鍛貪婪鎧甲 | 65 | dexterity 61 intelligence 0 level 65 strength 61 | armour 232-232 evasion 211-211 movement_speed -400 | Can roll Ring Modifiers<br>Catalysts can be applied to this item | Body Armour#7 |
@@ -178,6 +184,7 @@
 | Runeforged Mystic Raiment | 符鍛神秘之衣 | 49 | dexterity 0 intelligence 78 level 49 strength 0 | energy_shield 110-110 movement_speed -300 | — | Body Armour#2 |
 | Runeforged Occultist Mantle | 符鍛秘術披肩 | 54 | dexterity 0 intelligence 48 level 54 strength 48 | armour 193-193 energy_shield 55-55 movement_speed -400 | — | Body Armour#6 |
 | Runeforged Ornate Plate | 符鍛華麗鎧甲 | 70 | dexterity 0 intelligence 0 level 70 strength 121 | armour 327-327 movement_speed -500 | Regenerate (1.5-2.5)% of maximum Life per second | Body Armour#1 |
+| Runeforged Overclad Armour | 符鍛超載護甲 | 73 | dexterity 67 intelligence 0 level 73 strength 67 | armour 136-136 evasion 124-124 movement_speed -400 | Gain (5-8)% of Evasion Rating as extra Armour | Body Armour#4 |
 | Runeforged Pathfinder Coat | 符鍛追獵者外套 | 11 | dexterity 21 intelligence 0 level 11 strength 0 | evasion 96-96 movement_speed -300 | — | Body Armour#3 |
 | Runeforged Pelt Mantle | 符鍛堅皮披肩 | 10 | dexterity 0 intelligence 12 level 10 strength 12 | armour 59-59 energy_shield 24-24 movement_speed -400 | — | Body Armour#6 |
 | Runeforged Pilgrim Vestments | 符鍛朝聖者法衣 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | armour 25-25 energy_shield 16-16 movement_speed -400 | — | Body Armour#6 |
@@ -185,7 +192,7 @@
 | Runeforged Quilted Vest | 符鍛襯墊背心 | 4 | dexterity 10 intelligence 0 level 4 strength 0 | evasion 49-49 movement_speed -300 | — | Body Armour#3 |
 | Runeforged Raider Plate | 符鍛俠客鎧甲 | 16 | dexterity 0 intelligence 0 level 16 strength 28 | armour 150-150 movement_speed -500 | — | Body Armour#1 |
 | Runeforged Rambler Jacket | 符鍛漫步者外衣 | 70 | dexterity 67 intelligence 67 level 70 strength 0 | energy_shield 68-68 evasion 223-223 movement_speed -300 | +(7-13)% to Chaos Resistance | Body Armour#5 |
-| Runeforged Reckoner Jacket | 符鍛苦難外衣 | 61 | dexterity 62 intelligence 62 level 61 strength 0 | energy_shield 61-61 evasion 199-199 movement_speed -300 | Gain 1 Tailwind when you enter Stealth | Body Armour#5 |
+| Runeforged Reckoner Jacket | 符鍛制裁者外衣 | 61 | dexterity 62 intelligence 62 level 61 strength 0 | energy_shield 61-61 evasion 199-199 movement_speed -300 | Gain 1 Tailwind when you enter Stealth | Body Armour#5 |
 | Runeforged Revered Vestments | 符鍛尊敬法衣 | 61 | dexterity 0 intelligence 62 level 61 strength 62 | armour 193-193 energy_shield 54-54 movement_speed -400 | Immune to Curses | Body Armour#6 |
 | Runeforged Rhoahide Coat | 符鍛恐喙鳥皮外套 | 22 | dexterity 37 intelligence 0 level 22 strength 0 | evasion 168-168 movement_speed -300 | — | Body Armour#3 |
 | Runeforged River Raiment | 符鍛河流之衣 | 54 | dexterity 0 intelligence 86 level 54 strength 0 | energy_shield 114-114 movement_speed -300 | — | Body Armour#2 |
@@ -290,6 +297,7 @@
 | Runemastered Studded Vest | 符煉鑲釘背心 | 40 | dexterity 65 intelligence 0 level 40 strength 0 | evasion 301-301 movement_speed -300 | — | Body Armour#3 |
 | Runemastered Tattered Robe | 符煉殘破長袍 | 38 | dexterity 0 intelligence 61 level 38 strength 0 | energy_shield 9-9 movement_speed -300 | — | Body Armour#2 |
 | Runemastered Tideseer Mantle | 符煉潮汐先知披肩 | 65 | dexterity 0 intelligence 57 level 65 strength 57 | armour 55-55 energy_shield 15-15 movement_speed -400 | — | Body Armour#6 |
+| Runemastered Torment Jacket | 符煉苦難外衣 | 65 | dexterity 67 intelligence 67 level 65 strength 0 | energy_shield 68-68 evasion 223-223 movement_speed -300 | Gain 1 Tailwind when you enter Stealth | Body Armour#5 |
 | Runemastered Vaal Cuirass | 符煉瓦爾胸甲 | 55 | dexterity 0 intelligence 0 level 55 strength 87 | armour 340-340 movement_speed -500 | — | Body Armour#1 |
 | Runemastered Vagabond Armour | 符煉流浪者護甲 | 38 | dexterity 35 intelligence 0 level 38 strength 35 | armour 143-143 evasion 128-128 movement_speed -400 | — | Body Armour#4 |
 | Runemastered Votive Raiment | 符煉還願之衣 | 55 | dexterity 0 intelligence 87 level 55 strength 0 | energy_shield 48-48 movement_speed -300 | — | Body Armour#2 |
@@ -592,7 +600,7 @@
 
 ## 词缀池 Body Armour#2
 
-适用底子:Adherent's Raiment、Altar Robe、Arcane Raiment、Avian Robe、Bone Raiment、Ceremonial Robe、Cursespeaker's Robe、Elementalist Robe、Enlightened Robe、Feathered Raiment、Feathered Robe、Flowing Raiment、Havoc Raiment、Hexer's Robe、Imperial Robe、Keth Raiment、Luxurious Robe、Mystic Raiment、River Raiment、Runeforged Adherent's Raiment、Runeforged Altar Robe、Runeforged Bone Raiment、Runeforged Ceremonial Robe、Runeforged Elementalist Robe、Runeforged Feathered Raiment、Runeforged Feathered Robe、Runeforged Flowing Raiment、Runeforged Havoc Raiment、Runeforged Hexer's Robe、Runeforged Imperial Robe、Runeforged Keth Raiment、Runeforged Mystic Raiment、Runeforged River Raiment、Runeforged Sacramental Robe、Runeforged Scholar's Raiment、Runeforged Silk Robe、Runeforged Tattered Robe、Runeforged Vile Robe、Runeforged Votive Raiment、Runemastered Altar Robe、Runemastered Arcane Raiment、Runemastered Bone Raiment、Runemastered Elementalist Robe、Runemastered Feathered Robe、Runemastered Havoc Raiment、Runemastered Hexer's Robe、Runemastered Keth Raiment、Runemastered Scholar's Raiment、Runemastered Silk Robe、Runemastered Tattered Robe、Runemastered Votive Raiment、Sacramental Robe、Scholar's Raiment、Silk Robe、Tattered Robe、Vile Robe、Votive Raiment
+适用底子:Adherent's Raiment、Altar Robe、Arcane Raiment、Avian Robe、Bone Raiment、Ceremonial Robe、Cursespeaker's Robe、Elementalist Robe、Enlightened Robe、Feathered Raiment、Feathered Robe、Flowing Raiment、Havoc Raiment、Hexer's Robe、Imperial Robe、Keth Raiment、Luxurious Robe、Mystic Raiment、River Raiment、Runeforged Adherent's Raiment、Runeforged Altar Robe、Runeforged Arcane Raiment、Runeforged Bone Raiment、Runeforged Ceremonial Robe、Runeforged Elementalist Robe、Runeforged Enlightened Robe、Runeforged Feathered Raiment、Runeforged Feathered Robe、Runeforged Flowing Raiment、Runeforged Havoc Raiment、Runeforged Hexer's Robe、Runeforged Imperial Robe、Runeforged Keth Raiment、Runeforged Mystic Raiment、Runeforged River Raiment、Runeforged Sacramental Robe、Runeforged Scholar's Raiment、Runeforged Silk Robe、Runeforged Tattered Robe、Runeforged Vile Robe、Runeforged Votive Raiment、Runemastered Altar Robe、Runemastered Arcane Raiment、Runemastered Bone Raiment、Runemastered Elementalist Robe、Runemastered Feathered Robe、Runemastered Havoc Raiment、Runemastered Hexer's Robe、Runemastered Keth Raiment、Runemastered Scholar's Raiment、Runemastered Silk Robe、Runemastered Tattered Robe、Runemastered Votive Raiment、Sacramental Robe、Scholar's Raiment、Silk Robe、Tattered Robe、Vile Robe、Votive Raiment
 
 ### 前缀
 
@@ -836,7 +844,7 @@
 
 ## 词缀池 Body Armour#3
 
-适用底子:Adorned Coat、Belted Coat、Corsair Coat、Corsair Vest、Exquisite Vest、Hardleather Coat、Hunting Coat、Layered Vest、Leather Vest、Lizardscale Coat、Patchwork Vest、Pathfinder Coat、Quilted Vest、Rhoahide Coat、Riding Coat、Runeforged Belted Coat、Runeforged Corsair Coat、Runeforged Corsair Vest、Runeforged Exquisite Vest、Runeforged Hardleather Coat、Runeforged Layered Vest、Runeforged Leather Vest、Runeforged Lizardscale Coat、Runeforged Pathfinder Coat、Runeforged Quilted Vest、Runeforged Rhoahide Coat、Runeforged Runner Vest、Runeforged Scout's Vest、Runeforged Serpentscale Coat、Runeforged Shrouded Vest、Runeforged Slipstrike Vest、Runeforged Smuggler Coat、Runeforged Strider Vest、Runeforged Studded Vest、Runeforged Swiftstalker Coat、Runeforged Wyrmscale Coat、Runemastered Adorned Coat、Runemastered Exquisite Vest、Runemastered Leather Vest、Runemastered Pathfinder Coat、Runemastered Quilted Vest、Runemastered Rhoahide Coat、Runemastered Scout's Vest、Runemastered Serpentscale Coat、Runemastered Shrouded Vest、Runemastered Smuggler Coat、Runemastered Strider Vest、Runemastered Studded Vest、Runner Vest、Scout's Vest、Serpentscale Coat、Shrouded Vest、Slipstrike Vest、Smuggler Coat、Strider Vest、Studded Vest、Swiftstalker Coat、Wyrmscale Coat
+适用底子:Adorned Coat、Belted Coat、Corsair Coat、Corsair Vest、Exquisite Vest、Hardleather Coat、Hunting Coat、Layered Vest、Leather Vest、Lizardscale Coat、Patchwork Vest、Pathfinder Coat、Quilted Vest、Rhoahide Coat、Riding Coat、Runeforged Adorned Coat、Runeforged Belted Coat、Runeforged Corsair Coat、Runeforged Corsair Vest、Runeforged Exquisite Vest、Runeforged Hardleather Coat、Runeforged Layered Vest、Runeforged Leather Vest、Runeforged Lizardscale Coat、Runeforged Pathfinder Coat、Runeforged Quilted Vest、Runeforged Rhoahide Coat、Runeforged Runner Vest、Runeforged Scout's Vest、Runeforged Serpentscale Coat、Runeforged Shrouded Vest、Runeforged Slipstrike Vest、Runeforged Smuggler Coat、Runeforged Strider Vest、Runeforged Studded Vest、Runeforged Swiftstalker Coat、Runeforged Wyrmscale Coat、Runemastered Adorned Coat、Runemastered Exquisite Vest、Runemastered Leather Vest、Runemastered Pathfinder Coat、Runemastered Quilted Vest、Runemastered Rhoahide Coat、Runemastered Scout's Vest、Runemastered Serpentscale Coat、Runemastered Shrouded Vest、Runemastered Smuggler Coat、Runemastered Strider Vest、Runemastered Studded Vest、Runner Vest、Scout's Vest、Serpentscale Coat、Shrouded Vest、Slipstrike Vest、Smuggler Coat、Strider Vest、Studded Vest、Swiftstalker Coat、Wyrmscale Coat
 
 ### 前缀
 
@@ -1083,7 +1091,7 @@
 
 ## 词缀池 Body Armour#4
 
-适用底子:Ancestral Mail、Chain Mail、Cloaked Mail、Dastard Armour、Death Mail、Explorer Armour、Gladiator Armour、Golden Mail、Heroic Armour、Knight Armour、Lamellar Mail、Maji Platemail、Mantled Mail、Overclad Armour、Ring Mail、Rogue Armour、Runeforged Ancestral Mail、Runeforged Chain Mail、Runeforged Cloaked Mail、Runeforged Dastard Armour、Runeforged Death Mail、Runeforged Explorer Armour、Runeforged Golden Mail、Runeforged Heroic Armour、Runeforged Knight Armour、Runeforged Lamellar Mail、Runeforged Mantled Mail、Runeforged Rogue Armour、Runeforged Scale Mail、Runeforged Shrouded Mail、Runeforged Thane Mail、Runeforged Tournament Mail、Runeforged Trailblazer Armour、Runeforged Vagabond Armour、Runemastered Ancestral Mail、Runemastered Chain Mail、Runemastered Cloaked Mail、Runemastered Explorer Armour、Runemastered Heroic Armour、Runemastered Knight Armour、Runemastered Rogue Armour、Runemastered Scale Mail、Runemastered Vagabond Armour、Scale Mail、Scoundrel Armour、Shrouded Mail、Thane Mail、Tournament Mail、Trailblazer Armour、Vagabond Armour、Wanderer Armour
+适用底子:Ancestral Mail、Chain Mail、Cloaked Mail、Dastard Armour、Death Mail、Explorer Armour、Gladiator Armour、Golden Mail、Heroic Armour、Knight Armour、Lamellar Mail、Maji Platemail、Mantled Mail、Overclad Armour、Ring Mail、Rogue Armour、Runeforged Ancestral Mail、Runeforged Chain Mail、Runeforged Cloaked Mail、Runeforged Dastard Armour、Runeforged Death Mail、Runeforged Explorer Armour、Runeforged Gladiator Armour、Runeforged Golden Mail、Runeforged Heroic Armour、Runeforged Knight Armour、Runeforged Lamellar Mail、Runeforged Mantled Mail、Runeforged Overclad Armour、Runeforged Rogue Armour、Runeforged Scale Mail、Runeforged Shrouded Mail、Runeforged Thane Mail、Runeforged Tournament Mail、Runeforged Trailblazer Armour、Runeforged Vagabond Armour、Runemastered Ancestral Mail、Runemastered Chain Mail、Runemastered Cloaked Mail、Runemastered Explorer Armour、Runemastered Heroic Armour、Runemastered Knight Armour、Runemastered Rogue Armour、Runemastered Scale Mail、Runemastered Vagabond Armour、Scale Mail、Scoundrel Armour、Shrouded Mail、Thane Mail、Tournament Mail、Trailblazer Armour、Vagabond Armour、Wanderer Armour
 
 ### 前缀
 
@@ -1351,7 +1359,7 @@
 
 ## 词缀池 Body Armour#5
 
-适用底子:Anchorite Garb、Ascetic Garb、Assassin Garb、Austere Garb、Clandestine Jacket、Evangelist Garb、Falconer's Jacket、Hatungo Garb、Hawker's Jacket、Hermit Garb、Itinerant Jacket、Marabout Garb、Monastic Garb、Oiled Jacket、Primal Markings、Rambler Jacket、Reckoner Jacket、Runeforged Anchorite Garb、Runeforged Ascetic Garb、Runeforged Austere Garb、Runeforged Clandestine Jacket、Runeforged Falconer's Jacket、Runeforged Hatungo Garb、Runeforged Hawker's Jacket、Runeforged Hermit Garb、Runeforged Itinerant Jacket、Runeforged Marabout Garb、Runeforged Monastic Garb、Runeforged Rambler Jacket、Runeforged Reckoner Jacket、Runeforged Scalper's Jacket、Runeforged Scoundrel Jacket、Runeforged Sleek Jacket、Runeforged Umbral Garb、Runeforged Waxed Jacket、Runeforged Wayfarer Jacket、Runemastered Anchorite Garb、Runemastered Assassin Garb、Runemastered Hermit Garb、Runemastered Marabout Garb、Runemastered Primal Markings、Runemastered Scalper's Jacket、Runemastered Waxed Jacket、Runemastered Wayfarer Jacket、Scalper's Jacket、Scoundrel Jacket、Sleek Jacket、Umbral Garb、Waxed Jacket、Wayfarer Jacket
+适用底子:Anchorite Garb、Ascetic Garb、Assassin Garb、Austere Garb、Clandestine Jacket、Evangelist Garb、Falconer's Jacket、Hatungo Garb、Hawker's Jacket、Hermit Garb、Itinerant Jacket、Marabout Garb、Monastic Garb、Oiled Jacket、Primal Markings、Rambler Jacket、Reckoner Jacket、Runeforged Anchorite Garb、Runeforged Ascetic Garb、Runeforged Assassin Garb、Runeforged Austere Garb、Runeforged Clandestine Jacket、Runeforged Falconer's Jacket、Runeforged Hatungo Garb、Runeforged Hawker's Jacket、Runeforged Hermit Garb、Runeforged Itinerant Jacket、Runeforged Marabout Garb、Runeforged Monastic Garb、Runeforged Rambler Jacket、Runeforged Reckoner Jacket、Runeforged Scalper's Jacket、Runeforged Scoundrel Jacket、Runeforged Sleek Jacket、Runeforged Umbral Garb、Runeforged Waxed Jacket、Runeforged Wayfarer Jacket、Runemastered Anchorite Garb、Runemastered Assassin Garb、Runemastered Hermit Garb、Runemastered Marabout Garb、Runemastered Primal Markings、Runemastered Scalper's Jacket、Runemastered Torment Jacket、Runemastered Waxed Jacket、Runemastered Wayfarer Jacket、Scalper's Jacket、Scoundrel Jacket、Sleek Jacket、Umbral Garb、Waxed Jacket、Wayfarer Jacket
 
 ### 前缀
 
@@ -1616,7 +1624,7 @@
 
 ## 词缀池 Body Armour#6
 
-适用底子:Ancient Mail、Bearskin Mantle、Chain Vestments、Cleric Vestments、Conjurer Mantle、Corvus Mantle、Death Mantle、Gilded Vestments、Heartcarver Mantle、Ironclad Vestments、Mail Vestments、Occultist Mantle、Ornate Ringmail、Pelt Mantle、Pilgrim Vestments、Plated Vestments、Revered Vestments、Runeforged Cleric Vestments、Runeforged Conjurer Mantle、Runeforged Death Mantle、Runeforged Gilded Vestments、Runeforged Heartcarver Mantle、Runeforged Ironclad Vestments、Runeforged Mail Vestments、Runeforged Occultist Mantle、Runeforged Pelt Mantle、Runeforged Pilgrim Vestments、Runeforged Plated Vestments、Runeforged Revered Vestments、Runeforged Sacrificial Mantle、Runeforged Seastorm Mantle、Runeforged Shaman Mantle、Runeforged Tideseer Mantle、Runeforged Venerated Mantle、Runeforged Wolfskin Mantle、Runeforged Zenith Vestments、Runemastered Ancient Mail、Runemastered Cleric Vestments、Runemastered Corvus Mantle、Runemastered Gilded Vestments、Runemastered Ironclad Vestments、Runemastered Mail Vestments、Runemastered Ornate Ringmail、Runemastered Pilgrim Vestments、Runemastered Revered Vestments、Runemastered Sacrificial Mantle、Runemastered Shaman Mantle、Runemastered Tideseer Mantle、Sacrificial Mantle、Seastorm Mantle、Shaman Mantle、Templar Vestments、Tideseer Mantle、Venerated Mantle、Wolfskin Mantle、Zenith Vestments
+适用底子:Ancient Mail、Bearskin Mantle、Chain Vestments、Cleric Vestments、Conjurer Mantle、Corvus Mantle、Death Mantle、Gilded Vestments、Heartcarver Mantle、Ironclad Vestments、Mail Vestments、Occultist Mantle、Ornate Ringmail、Pelt Mantle、Pilgrim Vestments、Plated Vestments、Revered Vestments、Runeforged Cleric Vestments、Runeforged Conjurer Mantle、Runeforged Corvus Mantle、Runeforged Death Mantle、Runeforged Gilded Vestments、Runeforged Heartcarver Mantle、Runeforged Ironclad Vestments、Runeforged Mail Vestments、Runeforged Occultist Mantle、Runeforged Pelt Mantle、Runeforged Pilgrim Vestments、Runeforged Plated Vestments、Runeforged Revered Vestments、Runeforged Sacrificial Mantle、Runeforged Seastorm Mantle、Runeforged Shaman Mantle、Runeforged Tideseer Mantle、Runeforged Venerated Mantle、Runeforged Wolfskin Mantle、Runeforged Zenith Vestments、Runemastered Ancient Mail、Runemastered Cleric Vestments、Runemastered Corvus Mantle、Runemastered Gilded Vestments、Runemastered Ironclad Vestments、Runemastered Mail Vestments、Runemastered Ornate Ringmail、Runemastered Pilgrim Vestments、Runemastered Revered Vestments、Runemastered Sacrificial Mantle、Runemastered Shaman Mantle、Runemastered Tideseer Mantle、Sacrificial Mantle、Seastorm Mantle、Shaman Mantle、Templar Vestments、Tideseer Mantle、Venerated Mantle、Wolfskin Mantle、Zenith Vestments
 
 ### 前缀
 

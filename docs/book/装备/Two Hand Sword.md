@@ -1,6 +1,6 @@
 # Two Hand Sword(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
 
 ## 底子
 
@@ -14,6 +14,8 @@
 | Chieftain Sword | 酋長長劍 | 47 | dexterity 39 intelligence 0 level 47 strength 54 | attack_time 800 critical_strike_chance 500 physical_damage_max 72 physical_damage_min 39 range 16 | Buried Blades are Ancestrally Boosted | Two Hand Sword#1 |
 | Claymore | 雙手大劍 | 51 | dexterity 42 intelligence 0 level 51 strength 59 | attack_time 833 critical_strike_chance 500 physical_damage_max 91 physical_damage_min 67 range 16 | Culling Strike against Unique Enemies | Two Hand Sword#1 |
 | Corroded Longsword | 腐蝕長劍 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | attack_time 769 critical_strike_chance 500 physical_damage_max 14 physical_damage_min 9 range 16 | — | Two Hand Sword#1 |
+| Covetous Blade | 貪婪之劍 | 65 | dexterity 59 intelligence 0 level 65 strength 84 | attack_time 800 critical_strike_chance 500 physical_damage_max 104 physical_damage_min 62 range 16 | Leeches (15-20)% of Physical Damage as Life | Two Hand Sword#1 |
+| Cursed Blade | 詛咒之刃 | 65 | dexterity 57 intelligence 0 level 65 strength 79 | attack_time 800 critical_strike_chance 500 physical_damage_max 104 physical_damage_min 62 range 16 | (10-20)% increased Parried Debuff Magnitude | Two Hand Sword#1 |
 | Dread Longsword | 恐懼長劍 | 61 | dexterity 53 intelligence 0 level 61 strength 75 | attack_time 833 critical_strike_chance 500 physical_damage_max 112 physical_damage_min 54 range 16 | Intimidate enemies in your Presence on kill | Two Hand Sword#1 |
 | Flamberge | 焰形巨劍 | 71 | dexterity 62 intelligence 0 level 71 strength 87 | attack_time 800 critical_strike_chance 800 physical_damage_max 118 physical_damage_min 57 range 16 | Hits have (10-15)% chance to refresh Bleeding Duration | Two Hand Sword#1 |
 | Flourished Longsword | 華飾長劍 | 33 | dexterity 29 intelligence 0 level 33 strength 39 | attack_time 833 critical_strike_chance 500 physical_damage_max 60 physical_damage_min 45 range 16 | — | Two Hand Sword#1 |
@@ -37,7 +39,7 @@
 
 ## 词缀池 Two Hand Sword#1
 
-适用底子:Ancestral Sword、Arced Blade、Arming Longsword、Balanced Longsword、Bastard Sword、Chieftain Sword、Claymore、Corroded Longsword、Dread Longsword、Flamberge、Flourished Longsword、Greatsword、Holy Longsword、Hungering Longsword、Khanda、Lithe Blade、Montante、Ornate Longsword、Regalia Longsword、Rippled Longsword、Ritual Sword、Runeforged Arced Blade、Runeforged Bastard Sword、Runemastered Vampiric Longsword、Saw Blade、Twilight Longsword、Tyrant Blade、Vampiric Longsword
+适用底子:Ancestral Sword、Arced Blade、Arming Longsword、Balanced Longsword、Bastard Sword、Chieftain Sword、Claymore、Corroded Longsword、Covetous Blade、Cursed Blade、Dread Longsword、Flamberge、Flourished Longsword、Greatsword、Holy Longsword、Hungering Longsword、Khanda、Lithe Blade、Montante、Ornate Longsword、Regalia Longsword、Rippled Longsword、Ritual Sword、Runeforged Arced Blade、Runeforged Bastard Sword、Runemastered Vampiric Longsword、Saw Blade、Twilight Longsword、Tyrant Blade、Vampiric Longsword
 
 ### 前缀
 
@@ -157,21 +159,21 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Frenzy | 50 | (30-50)% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge | 未知 |
+| T1 | of Frenzy | 50 | (30-50)% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge | 500 |
 
 #### ArmourBreak:Break #% increased Armour(交易网站 explicit.stat_1776411443;繁中 增加#%護甲值破壞)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Shattering | 70 | Break (76-100)% increased Armour | 未知 |
-| T2 | of Cracking | 55 | Break (50-75)% increased Armour | 未知 |
+| T1 | of Shattering | 70 | Break (76-100)% increased Armour | 500 |
+| T2 | of Cracking | 55 | Break (50-75)% increased Armour | 500 |
 
 #### DamagingAilmentEffect:#% increased Magnitude of Damaging Ailments you inflict(交易网站 explicit.stat_1381474422;繁中 增加#%你所施加之傷害型異常狀態的幅度)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Degeneration | 70 | (31-45)% increased Magnitude of Damaging Ailments you inflict | 未知 |
-| T2 | of Slow Demise | 55 | (20-30)% increased Magnitude of Damaging Ailments you inflict | 未知 |
+| T1 | of Degeneration | 70 | (31-45)% increased Magnitude of Damaging Ailments you inflict | 500 |
+| T2 | of Slow Demise | 55 | (20-30)% increased Magnitude of Damaging Ailments you inflict | 500 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
@@ -199,8 +201,8 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of the Champion | 75 | Generate 2 Glory when you kill an enemy | 未知 |
-| T2 | of the Arena | 45 | Generate 1 Glory when you kill an enemy | 未知 |
+| T1 | of the Champion | 75 | Generate 2 Glory when you kill an enemy | 500 |
+| T2 | of the Arena | 45 | Generate 1 Glory when you kill an enemy | 500 |
 
 #### LifeGainPerTargetLocal:Grants # Life per Enemy Hit(交易网站 explicit.stat_821021828;繁中 每擊中一名敵人，獲得#生命)
 
@@ -249,10 +251,10 @@
 |---|---|---|---|---|
 | T1 | of Unmaking | 73 | (57-66)% increased Critical Hit Chance | 125 |
 | T2 | of Ruin | 59 | (47-56)% increased Critical Hit Chance | 250 |
-| T3 | of Calamity | 44 | (37-46)% increased Critical Hit Chance | 500 |
-| T4 | of Disaster | 30 | (27-36)% increased Critical Hit Chance | 1000 |
-| T5 | of Havoc | 20 | (17-26)% increased Critical Hit Chance | 1000 |
-| T6 | of Menace | 1 | (10-16)% increased Critical Hit Chance | 未知 |
+| T3 | of Calamity | 44 | (37-46)% increased Critical Hit Chance | 未知 |
+| T4 | of Disaster | 30 | (27-36)% increased Critical Hit Chance | 未知 |
+| T5 | of Havoc | 20 | (17-26)% increased Critical Hit Chance | 未知 |
+| T6 | of Menace | 1 | (10-16)% increased Critical Hit Chance | 1000 |
 
 #### LocalCriticalStrikeMultiplier:#% to Critical Damage Bonus(交易网站 explicit.stat_2694482655;繁中 #%的暴擊傷害加成)
 
@@ -323,8 +325,8 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Berserking | 75 | +(13-18) to Maximum Rage | 未知 |
-| T2 | of Raging | 55 | +(8-12) to Maximum Rage | 未知 |
+| T1 | of Berserking | 75 | +(13-18) to Maximum Rage | 500 |
+| T2 | of Raging | 55 | +(8-12) to Maximum Rage | 500 |
 
 #### Strength:# to Strength(交易网站 explicit.stat_4080418644;繁中 #點力量)
 

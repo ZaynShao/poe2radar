@@ -1,6 +1,6 @@
 # Boots(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
 
 ## 底子
 
@@ -161,6 +161,7 @@
 | Runemastered Stacked Sabatons | 符煉疊層鎧靴 | 40 | dexterity 30 intelligence 0 level 40 strength 30 | armour 173-173 evasion 155-155 | 10% increased Movement Speed | Boots#3 |
 | Runemastered Stone Greaves | 符煉岩石脛甲 | 55 | dexterity 0 intelligence 0 level 55 strength 73 | armour 157-157 | — | Boots#6 |
 | Runemastered Straw Sandals | 符煉乾草便鞋 | 38 | dexterity 0 intelligence 51 level 38 strength 0 | energy_shield 45-45 | 5% increased Movement Speed | Boots#2 |
+| Runemastered Studded Boots | 符煉鉚釘長靴 | 48 | dexterity 65 intelligence 0 level 48 strength 0 | evasion 133-133 | — | Boots#5 |
 | Runemastered Threaded Shoes | 符煉縫紉輕鞋 | 38 | dexterity 29 intelligence 29 level 38 strength 0 | energy_shield 19-19 evasion 55-55 | 5% increased Movement Speed | Boots#4 |
 | Runemastered Trimmed Greaves | 符煉鑲邊脛甲 | 40 | dexterity 0 intelligence 0 level 40 strength 54 | armour 79-79 | 5% increased Movement Speed | Boots#6 |
 | Runemastered Velour Shoes | 符煉絲絨輕鞋 | 65 | dexterity 47 intelligence 47 level 65 strength 0 | energy_shield 26-26 evasion 85-85 | — | Boots#4 |
@@ -1172,7 +1173,7 @@
 
 ## 词缀池 Boots#5
 
-适用底子:Bound Boots、Cavalry Boots、Cinched Boots、Dragonscale Boots、Drakeskin Boots、Embossed Boots、Embroidered Boots、Featherweight Boots、Flared Boots、Laced Boots、Leatherplate Boots、Lizardscale Boots、Rawhide Boots、Runeforged Cavalry Boots、Runeforged Cinched Boots、Runeforged Dragonscale Boots、Runeforged Drakeskin Boots、Runeforged Embossed Boots、Runeforged Embroidered Boots、Runeforged Flared Boots、Runeforged Laced Boots、Runeforged Leatherplate Boots、Runeforged Lizardscale Boots、Runeforged Rawhide Boots、Runeforged Serpentscale Boots、Runeforged Studded Boots、Runemastered Cinched Boots、Runemastered Embossed Boots、Runemastered Laced Boots、Runemastered Lizardscale Boots、Serpentscale Boots、Sleek Boots、Studded Boots
+适用底子:Bound Boots、Cavalry Boots、Cinched Boots、Dragonscale Boots、Drakeskin Boots、Embossed Boots、Embroidered Boots、Featherweight Boots、Flared Boots、Laced Boots、Leatherplate Boots、Lizardscale Boots、Rawhide Boots、Runeforged Cavalry Boots、Runeforged Cinched Boots、Runeforged Dragonscale Boots、Runeforged Drakeskin Boots、Runeforged Embossed Boots、Runeforged Embroidered Boots、Runeforged Flared Boots、Runeforged Laced Boots、Runeforged Leatherplate Boots、Runeforged Lizardscale Boots、Runeforged Rawhide Boots、Runeforged Serpentscale Boots、Runeforged Studded Boots、Runemastered Cinched Boots、Runemastered Embossed Boots、Runemastered Laced Boots、Runemastered Lizardscale Boots、Runemastered Studded Boots、Serpentscale Boots、Sleek Boots、Studded Boots
 
 ### 前缀
 

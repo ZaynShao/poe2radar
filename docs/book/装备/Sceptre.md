@@ -1,6 +1,6 @@
 # Sceptre(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
 
 ## 底子
 
@@ -95,8 +95,8 @@
 |---|---|---|---|---|
 | T1 | Slavedriver's | 78 | +4 to Level of all Minion Skills | 未知 |
 | T2 | Overseer's | 55 | +3 to Level of all Minion Skills | 未知 |
-| T3 | Despot's | 25 | +2 to Level of all Minion Skills | 未知 |
-| T4 | Taskmaster's | 2 | +1 to Level of all Minion Skills | 未知 |
+| T3 | Despot's | 25 | +2 to Level of all Minion Skills | 750 |
+| T4 | Taskmaster's | 2 | +1 to Level of all Minion Skills | 1000 |
 
 #### IncreasedMana:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
 

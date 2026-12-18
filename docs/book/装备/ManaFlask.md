@@ -1,11 +1,12 @@
 # ManaFlask(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
 
 ## 底子
 
 | 底子 | 繁中 | 掉落等级 | 需求 | 基础属性 | 固有词条 | 词缀池 |
 |---|---|---|---|---|---|---|
+| Anemic Flask | 貧血藥劑 | 60 | — | — | — | ManaFlask#1 |
 | Colossal Mana Flask | 高階魔力藥劑 | 30 | — | — | — | ManaFlask#1 |
 | Gargantuan Mana Flask | 巨大魔力藥劑 | 40 | — | — | — | ManaFlask#1 |
 | Giant Mana Flask | 巨型魔力藥劑 | 23 | — | — | — | ManaFlask#1 |
@@ -18,7 +19,7 @@
 
 ## 词缀池 ManaFlask#1
 
-适用底子:Colossal Mana Flask、Gargantuan Mana Flask、Giant Mana Flask、Grand Mana Flask、Greater Mana Flask、Lesser Mana Flask、Medium Mana Flask、Transcendent Mana Flask、Ultimate Mana Flask
+适用底子:Anemic Flask、Colossal Mana Flask、Gargantuan Mana Flask、Giant Mana Flask、Grand Mana Flask、Greater Mana Flask、Lesser Mana Flask、Medium Mana Flask、Transcendent Mana Flask、Ultimate Mana Flask
 
 ### 前缀
 

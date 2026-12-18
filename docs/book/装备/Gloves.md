@@ -1,6 +1,6 @@
 # Gloves(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
 
 ## 底子
 
@@ -148,6 +148,7 @@
 | Runeforged Zealot Gauntlets | 符鍛狂熱護手 | 59 | dexterity 41 intelligence 0 level 59 strength 41 | armour 78-78 evasion 71-71 | — | Gloves#6 |
 | Runemastered Aged Cuffs | 符煉陳舊腕帶 | 38 | dexterity 0 intelligence 27 level 38 strength 27 | armour 44-44 energy_shield 13-13 | — | Gloves#1 |
 | Runemastered Bolstered Mitts | 符煉加固長手套 | 38 | dexterity 0 intelligence 0 level 38 strength 48 | armour 80-80 | — | Gloves#4 |
+| Runemastered Buckled Wraps | 符煉帶扣裹手 | 65 | dexterity 44 intelligence 44 level 65 strength 0 | energy_shield 19-19 evasion 61-61 | — | Gloves#3 |
 | Runemastered Burnished Gauntlets | 符煉拋光護手 | 52 | dexterity 36 intelligence 0 level 52 strength 36 | armour 36-36 evasion 33-33 | — | Gloves#6 |
 | Runemastered Doubled Gauntlets | 符煉雙層護手 | 55 | dexterity 38 intelligence 0 level 55 strength 38 | armour 61-61 evasion 56-56 | — | Gloves#6 |
 | Runemastered Embroidered Gloves | 符煉刺繡手套 | 52 | dexterity 0 intelligence 64 level 52 strength 0 | energy_shield 26-26 | — | Gloves#2 |
@@ -380,11 +381,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
-| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
-| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
-| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
-| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
+| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 未知 |
+| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 未知 |
+| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 未知 |
+| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 未知 |
+| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 未知 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
@@ -714,11 +715,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
-| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
-| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
-| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
-| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
+| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 未知 |
+| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 未知 |
+| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 未知 |
+| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 未知 |
+| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 未知 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
@@ -868,7 +869,7 @@
 
 ## 词缀池 Gloves#3
 
-适用底子:Adorned Wraps、Bandage Wraps、Buckled Wraps、Cambric Wraps、Elegant Wraps、Furtive Wraps、Gauze Wraps、Linen Wraps、Runeforged Adorned Wraps、Runeforged Buckled Wraps、Runeforged Elegant Wraps、Runeforged Furtive Wraps、Runeforged Gauze Wraps、Runeforged Linen Wraps、Runeforged Secured Wraps、Runeforged Spiral Wraps、Runeforged Utility Wraps、Runeforged Vaal Wraps、Runeforged War Wraps、Runemastered Furtive Wraps、Runemastered Gauze Wraps、Runemastered Linen Wraps、Runemastered Spiral Wraps、Runemastered Utility Wraps、Secured Wraps、Spiral Wraps、Utility Wraps、Vaal Wraps、War Wraps
+适用底子:Adorned Wraps、Bandage Wraps、Buckled Wraps、Cambric Wraps、Elegant Wraps、Furtive Wraps、Gauze Wraps、Linen Wraps、Runeforged Adorned Wraps、Runeforged Buckled Wraps、Runeforged Elegant Wraps、Runeforged Furtive Wraps、Runeforged Gauze Wraps、Runeforged Linen Wraps、Runeforged Secured Wraps、Runeforged Spiral Wraps、Runeforged Utility Wraps、Runeforged Vaal Wraps、Runeforged War Wraps、Runemastered Buckled Wraps、Runemastered Furtive Wraps、Runemastered Gauze Wraps、Runemastered Linen Wraps、Runemastered Spiral Wraps、Runemastered Utility Wraps、Secured Wraps、Spiral Wraps、Utility Wraps、Vaal Wraps、War Wraps
 
 ### 前缀
 
@@ -1032,11 +1033,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
-| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
-| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
-| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
-| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
+| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 未知 |
+| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 未知 |
+| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 未知 |
+| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 未知 |
+| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 未知 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
@@ -1373,11 +1374,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
-| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
-| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
-| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
-| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
+| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 未知 |
+| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 未知 |
+| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 未知 |
+| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 未知 |
+| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 未知 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
@@ -1688,11 +1689,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
-| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
-| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
-| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
-| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
+| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 未知 |
+| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 未知 |
+| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 未知 |
+| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 未知 |
+| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 未知 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
@@ -2007,11 +2008,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
-| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
-| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
-| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
-| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
+| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 未知 |
+| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 未知 |
+| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 未知 |
+| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 未知 |
+| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 未知 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 
@@ -2383,11 +2384,11 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 250 |
-| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 500 |
-| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 1000 |
-| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 1000 |
-| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 1000 |
+| T1 | of Ruin | 58 | (30-34)% increased Critical Hit Chance | 未知 |
+| T2 | of Calamity | 44 | (25-29)% increased Critical Hit Chance | 未知 |
+| T3 | of Disaster | 30 | (20-24)% increased Critical Hit Chance | 未知 |
+| T4 | of Havoc | 20 | (15-19)% increased Critical Hit Chance | 未知 |
+| T5 | of Menace | 5 | (10-14)% increased Critical Hit Chance | 未知 |
 
 #### Dexterity:# to Dexterity(交易网站 explicit.stat_3261801346;繁中 #點敏捷)
 

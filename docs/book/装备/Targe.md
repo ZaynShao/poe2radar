@@ -1,6 +1,6 @@
 # Targe(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
 
 ## 底子
 
@@ -23,6 +23,7 @@
 | Mosaic Targe | 鑲嵌圓盾 | 54 | dexterity 42 intelligence 0 level 54 strength 42 | armour 94-94 block 25 evasion 85-85 movement_speed -150 | — | Targe#1 |
 | Pelage Targe | 毛皮圓盾 | 8 | dexterity 9 intelligence 0 level 8 strength 9 | armour 21-21 block 25 evasion 17-17 movement_speed -150 | — | Targe#1 |
 | Polished Targe | 拋光圓盾 | 54 | dexterity 42 intelligence 0 level 54 strength 42 | armour 94-94 block 25 evasion 85-85 movement_speed -150 | — | Targe#1 |
+| Runeforged Aureate Targe | 符鍛鍍金圓盾 | 57 | dexterity 45 intelligence 0 level 57 strength 45 | armour 89-89 block 25 evasion 81-81 movement_speed -150 | — | Targe#1 |
 | Runeforged Avian Targe | 符鍛飛羽圓盾 | 62 | dexterity 48 intelligence 0 level 62 strength 48 | armour 86-86 block 25 evasion 78-78 movement_speed -150 | — | Targe#1 |
 | Runeforged Baroque Targe | 符鍛巴洛克圓盾 | 70 | dexterity 54 intelligence 0 level 70 strength 54 | armour 86-86 block 25 evasion 78-78 movement_speed -150 | — | Targe#1 |
 | Runeforged Carved Targe | 符鍛雕刻圓盾 | 51 | dexterity 40 intelligence 0 level 51 strength 40 | armour 89-89 block 25 evasion 81-81 movement_speed -150 | — | Targe#1 |
@@ -30,8 +31,10 @@
 | Runeforged Crescent Targe | 符鍛新月圓盾 | 26 | dexterity 22 intelligence 0 level 26 strength 22 | armour 50-50 block 25 evasion 44-44 movement_speed -150 | — | Targe#1 |
 | Runeforged Feathered Targe | 符鍛羽毛圓盾 | 37 | dexterity 30 intelligence 0 level 37 strength 30 | armour 67-67 block 25 evasion 60-60 movement_speed -150 | — | Targe#1 |
 | Runeforged Golden Targe | 符鍛耀金圓盾 | 80 | dexterity 63 intelligence 0 level 80 strength 63 | armour 57-57 block 25 evasion 52-52 movement_speed -150 | — | Targe#1 |
+| Runeforged Grand Targe | 符鍛宏偉圓盾 | 61 | dexterity 48 intelligence 0 level 61 strength 48 | armour 84-84 block 25 evasion 77-77 movement_speed -150 | — | Targe#1 |
 | Runeforged Hardwood Targe | 符鍛硬木圓盾 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | armour 10-10 block 25 evasion 7-7 movement_speed -150 | — | Targe#1 |
 | Runeforged Mammoth Targe | 符鍛猛獁圓盾 | 65 | dexterity 50 intelligence 0 level 65 strength 50 | armour 106-106 block 25 evasion 97-97 movement_speed -150 | — | Targe#1 |
+| Runeforged Mosaic Targe | 符鍛鑲嵌圓盾 | 54 | dexterity 42 intelligence 0 level 54 strength 42 | armour 94-94 block 25 evasion 85-85 movement_speed -150 | — | Targe#1 |
 | Runeforged Pelage Targe | 符鍛毛皮圓盾 | 8 | dexterity 9 intelligence 0 level 8 strength 9 | armour 21-21 block 25 evasion 17-17 movement_speed -150 | — | Targe#1 |
 | Runeforged Polished Targe | 符鍛拋光圓盾 | 54 | dexterity 42 intelligence 0 level 54 strength 42 | armour 79-79 block 25 evasion 72-72 movement_speed -150 | — | Targe#1 |
 | Runeforged Soaring Targe | 符鍛翱翔圓盾 | 75 | dexterity 59 intelligence 0 level 75 strength 59 | armour 113-113 block 25 evasion 103-103 movement_speed -150 | Maintain Ready Stance when you Parry | Targe#1 |
@@ -49,7 +52,7 @@
 
 ## 词缀池 Targe#1
 
-适用底子:Aureate Targe、Avian Targe、Baroque Targe、Carved Targe、Chiseled Targe、Crescent Targe、Feathered Targe、Fur-lined Targe、Golden Targe、Grand Targe、Hardwood Targe、Ironwood Targe、Mammoth Targe、Mercenary Targe、Mosaic Targe、Pelage Targe、Polished Targe、Runeforged Avian Targe、Runeforged Baroque Targe、Runeforged Carved Targe、Runeforged Chiseled Targe、Runeforged Crescent Targe、Runeforged Feathered Targe、Runeforged Golden Targe、Runeforged Hardwood Targe、Runeforged Mammoth Targe、Runeforged Pelage Targe、Runeforged Polished Targe、Runeforged Soaring Targe、Runeforged Stone Targe、Runeforged Stratified Targe、Runeforged Studded Targe、Runemastered Crescent Targe、Runemastered Hardwood Targe、Runemastered Venerable Defender、Soaring Targe、Stone Targe、Stratified Targe、Studded Targe、Venerable Defender
+适用底子:Aureate Targe、Avian Targe、Baroque Targe、Carved Targe、Chiseled Targe、Crescent Targe、Feathered Targe、Fur-lined Targe、Golden Targe、Grand Targe、Hardwood Targe、Ironwood Targe、Mammoth Targe、Mercenary Targe、Mosaic Targe、Pelage Targe、Polished Targe、Runeforged Aureate Targe、Runeforged Avian Targe、Runeforged Baroque Targe、Runeforged Carved Targe、Runeforged Chiseled Targe、Runeforged Crescent Targe、Runeforged Feathered Targe、Runeforged Golden Targe、Runeforged Grand Targe、Runeforged Hardwood Targe、Runeforged Mammoth Targe、Runeforged Mosaic Targe、Runeforged Pelage Targe、Runeforged Polished Targe、Runeforged Soaring Targe、Runeforged Stone Targe、Runeforged Stratified Targe、Runeforged Studded Targe、Runemastered Crescent Targe、Runemastered Hardwood Targe、Runemastered Venerable Defender、Soaring Targe、Stone Targe、Stratified Targe、Studded Targe、Venerable Defender
 
 ### 前缀
 

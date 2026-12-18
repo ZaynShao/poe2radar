@@ -433,6 +433,13 @@
   "stack": 20,
   "zh": "瑞瑟瓦的血瓶"
  },
+ "Bloodvial of Sevira": {
+  "class": "StackableCurrency",
+  "description": "Applies a Bloodmark in place of a suffix modifier of your choice\non an Amulet or Belt",
+  "directions": "Right click this item then left click an amulet or ring to apply it.",
+  "stack": 20,
+  "zh": "瑟薇拉的血瓶"
+ },
  "Boar Idol": {
   "class": "SoulCore",
   "description": "Place into an empty Augment Socket in Gloves or a Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.",
@@ -643,33 +650,12 @@
   "stack": 10,
   "zh": "奎爾珊的守護符文"
  },
- "Crimson Copper": {
-  "class": "StackableCurrency",
-  "description": "Apply an Upgrading Forgemark to a modifier of your choice on a Weapon or Quiver, allowing you to upgrade the tier of the modifier at the Reforging Bench",
-  "directions": "Right click this item then left click a weapon or quiver to apply it.",
-  "stack": 1,
-  "zh": "腥紅銅錠"
- },
  "Crimson Iron": {
   "class": "StackableCurrency",
   "description": "Applies a Forgemark in place of a modifier of your choice\non a Weapon or Quiver",
   "directions": "Right click this item then left click a weapon or quiver to apply it.",
   "stack": 20,
   "zh": "腥紅鐵錠"
- },
- "Crimson Leather": {
-  "class": "StackableCurrency",
-  "description": "Apply an Upgrading Forgemark to a modifier of your choice on an Armour or Belt, allowing you to upgrade the tier of the modifier at the Reforging Bench",
-  "directions": "Right click this item then left click an armour or belt to apply it.",
-  "stack": 20,
-  "zh": "腥紅皮革"
- },
- "Crimson Silver": {
-  "class": "StackableCurrency",
-  "description": "Apply an Upgrading Forgemark to a modifier of your choice on an Amulet or Ring, allowing you to upgrade the tier of the modifier at the Reforging Bench",
-  "directions": "Right click this item then left click an amulet or ring to apply it.",
-  "stack": 20,
-  "zh": "腥紅銀錠"
  },
  "Cryptic Key": {
   "class": "StackableCurrency",
@@ -943,6 +929,13 @@
   "directions": "",
   "stack": 10,
   "zh": "艾斯祖太的康復靈魂核心"
+ },
+ "Eternal Gold": {
+  "class": "StackableCurrency",
+  "description": "Applies a Perfect Forgemark in place of a modifier of your choice\non an Amulet or Ring",
+  "directions": "Right click this item then left click an amulet or ring to apply it.",
+  "stack": 20,
+  "zh": "永恆金錠"
  },
  "Exalted Orb": {
   "class": "StackableCurrency",
@@ -1721,6 +1714,13 @@
   "stack": 1,
   "zh": "傳承．艾多尼亞的自負"
  },
+ "Legacy of Aegis Aurora": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．幻芒聖盾"
+ },
  "Legacy of Alkem Eira": {
   "class": "SoulCore",
   "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
@@ -1748,6 +1748,13 @@
   "directions": "",
   "stack": 1,
   "zh": "傳承．黑辮"
+ },
+ "Legacy of Bluetongue": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a One Hand Sword to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．藍舌"
  },
  "Legacy of Brain Rattler": {
   "class": "SoulCore",
@@ -1889,6 +1896,13 @@
   "stack": 1,
   "zh": "傳承．埃里安的鵝卵石"
  },
+ "Legacy of Ervig's Cane": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Staff to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．厄維格之杖"
+ },
  "Legacy of Eyes of the Runefather": {
   "class": "SoulCore",
   "description": "Place into an empty Augment Socket in a Shield to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
@@ -1923,6 +1937,13 @@
   "directions": "",
   "stack": 1,
   "zh": "傳承．破門者"
+ },
+ "Legacy of Greentusk": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a One Hand Sword to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．綠獠牙"
  },
  "Legacy of Greymake": {
   "class": "SoulCore",
@@ -2029,6 +2050,13 @@
   "stack": 1,
   "zh": "傳承．驟雨之弦"
  },
+ "Legacy of Redbeak": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a One Hand Sword to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．赤紅短刃"
+ },
  "Legacy of Rondel de Ezo": {
   "class": "SoulCore",
   "description": "Place into an empty Augment Socket in a Buckler to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
@@ -2049,6 +2077,13 @@
   "directions": "",
   "stack": 1,
   "zh": "傳承．瑟雷之握"
+ },
+ "Legacy of Seske's Spoon": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Dagger to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．瑟絲可的湯匙"
  },
  "Legacy of Shiversting": {
   "class": "SoulCore",
@@ -2084,6 +2119,13 @@
   "directions": "",
   "stack": 1,
   "zh": "傳承．血棘"
+ },
+ "Legacy of The Fallen Formation": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．殞落之形"
  },
  "Legacy of The Knight-errant": {
   "class": "SoulCore",
@@ -2161,6 +2203,13 @@
   "directions": "",
   "stack": 1,
   "zh": "傳承．凱林之翼"
+ },
+ "Legacy of Winter's Bite": {
+  "class": "SoulCore",
+  "description": "Place into an empty Augment Socket in a Dagger to apply its effect to that item. Once socketed it cannot be retrieved or replaced.",
+  "directions": "",
+  "stack": 1,
+  "zh": "傳承．寒冬嚙蝕"
  },
  "Legacy of Wulfsbane": {
   "class": "SoulCore",
@@ -3597,6 +3646,27 @@
   "stack": 1,
   "zh": "聖綻之花"
  },
+ "Sanguar Oil": {
+  "class": "StackableCurrency",
+  "description": "Apply an Upgrading Forgemark to a modifier of your choice on an Amulet or Ring, allowing you to upgrade the tier of the modifier at the Reforging Bench",
+  "directions": "Right click this item then left click an amulet or ring to apply it.",
+  "stack": 20,
+  "zh": "腥紅銀錠"
+ },
+ "Sanguar Resin": {
+  "class": "StackableCurrency",
+  "description": "Apply an Upgrading Forgemark to a modifier of your choice on a Weapon or Quiver, allowing you to upgrade the tier of the modifier at the Reforging Bench",
+  "directions": "Right click this item then left click a weapon or quiver to apply it.",
+  "stack": 1,
+  "zh": "腥紅銅錠"
+ },
+ "Sanguar Thread": {
+  "class": "StackableCurrency",
+  "description": "Apply an Upgrading Forgemark to a modifier of your choice on an Armour or Belt, allowing you to upgrade the tier of the modifier at the Reforging Bench",
+  "directions": "Right click this item then left click an armour or belt to apply it.",
+  "stack": 20,
+  "zh": "腥紅皮革"
+ },
  "Sanguine Iron": {
   "class": "StackableCurrency",
   "description": "Applies a Greater Forgemark in place of a modifier of your choice\non a Weapon or Quiver",
@@ -4107,6 +4177,13 @@
   "directions": null,
   "stack": null,
   "zh": "烏拉曼的邪眼"
+ },
+ "Undying Hide": {
+  "class": "StackableCurrency",
+  "description": "Applies a Perfect Forgemark in place of a modifier of your choice\non an Armour or Belt",
+  "directions": "Right click this item then left click an armour or belt to apply it.",
+  "stack": 20,
+  "zh": "不死皮革"
  },
  "Uromoti's Soul Core of Attenuation": {
   "class": "SoulCore",

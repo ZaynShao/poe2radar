@@ -19,6 +19,7 @@
    "Penumbra Amulet",
    "Portent Amulet",
    "Runemastered Veridical Chain",
+   "Scarlet Pendant",
    "Solar Amulet",
    "Stellar Amulet",
    "Tenebrous Amulet",
@@ -693,9 +694,6 @@
    "AssassinCoinPriceofPower": [
     "AssassinCoinPriceofPower1"
    ],
-   "AssassinCoinPyromanticPact": [
-    "AssassinCoinPyromanticPact1"
-   ],
    "AssassinCoinReactiveGrowth": [
     "AssassinCoinReactiveGrowth1"
    ],
@@ -812,9 +810,6 @@
    ],
    "ChanceToGenerateAdditionalCombo": [
     "AssassinCoinMartialAdept1"
-   ],
-   "CharmSlots": [
-    "AssassinCoinIntricateSigils1"
    ],
    "ChillEffect": [
     "AssassinCoinHeavySnows1"
@@ -933,9 +928,12 @@
    "FlaskDuration": [
     "AssassinCoinEnduringElixers1"
    ],
+   "GlobalAdditionalCharm": [
+    "AssassinCoinIntricateSigils1"
+   ],
    "GlobalCooldownRecovery": [
-    "AssassinCoinWeaponMasteryPinpoint2",
-    "AssassinCoinGraspOfTheVoid2"
+    "AssassinCoinGraspOfTheVoid2",
+    "AssassinCoinWeaponMasteryPinpoint2"
    ],
    "GlobalDexterityGemLevel": [
     "AssassinNeurologicalImplants1"
@@ -1028,8 +1026,8 @@
     "AssassinCoinForgedInFlame1"
    ],
    "MaximumSpiritPercentage": [
-    "AssassinCoinWeaponMasteryConsideration2",
-    "AssassinCoinLeadMeThroughGrace1"
+    "AssassinCoinLeadMeThroughGrace1",
+    "AssassinCoinWeaponMasteryConsideration2"
    ],
    "MeleeSplash": [
     "AssassinCoinWeaponMasteryRuin1"
@@ -1080,8 +1078,8 @@
     "AssassinCoinNoMercy1"
    ],
    "RemnantEffect": [
-    "AssassinCoinStormsRecollectionRemnantEffect1",
-    "AssassinCoinLucidDreaming1"
+    "AssassinCoinLucidDreaming1",
+    "AssassinCoinStormsRecollectionRemnantEffect1"
    ],
    "RemnantGrantEffectTwiceChance": [
     "AssassinCoinIntoTheBreach1"
@@ -1147,6 +1145,7 @@
    "Heavy Belt",
    "Invoking Belt",
    "Linen Belt",
+   "Loaded Belt",
    "Long Belt",
    "Mail Belt",
    "Ornate Belt",
@@ -1609,9 +1608,11 @@
    "River Raiment",
    "Runeforged Adherent's Raiment",
    "Runeforged Altar Robe",
+   "Runeforged Arcane Raiment",
    "Runeforged Bone Raiment",
    "Runeforged Ceremonial Robe",
    "Runeforged Elementalist Robe",
+   "Runeforged Enlightened Robe",
    "Runeforged Feathered Raiment",
    "Runeforged Feathered Robe",
    "Runeforged Flowing Raiment",
@@ -1848,6 +1849,7 @@
    "Quilted Vest",
    "Rhoahide Coat",
    "Riding Coat",
+   "Runeforged Adorned Coat",
    "Runeforged Belted Coat",
    "Runeforged Corsair Coat",
    "Runeforged Corsair Vest",
@@ -2104,11 +2106,13 @@
    "Runeforged Dastard Armour",
    "Runeforged Death Mail",
    "Runeforged Explorer Armour",
+   "Runeforged Gladiator Armour",
    "Runeforged Golden Mail",
    "Runeforged Heroic Armour",
    "Runeforged Knight Armour",
    "Runeforged Lamellar Mail",
    "Runeforged Mantled Mail",
+   "Runeforged Overclad Armour",
    "Runeforged Rogue Armour",
    "Runeforged Scale Mail",
    "Runeforged Shrouded Mail",
@@ -2358,6 +2362,7 @@
    "Reckoner Jacket",
    "Runeforged Anchorite Garb",
    "Runeforged Ascetic Garb",
+   "Runeforged Assassin Garb",
    "Runeforged Austere Garb",
    "Runeforged Clandestine Jacket",
    "Runeforged Falconer's Jacket",
@@ -2381,6 +2386,7 @@
    "Runemastered Marabout Garb",
    "Runemastered Primal Markings",
    "Runemastered Scalper's Jacket",
+   "Runemastered Torment Jacket",
    "Runemastered Waxed Jacket",
    "Runemastered Wayfarer Jacket",
    "Scalper's Jacket",
@@ -2611,6 +2617,7 @@
    "Revered Vestments",
    "Runeforged Cleric Vestments",
    "Runeforged Conjurer Mantle",
+   "Runeforged Corvus Mantle",
    "Runeforged Death Mantle",
    "Runeforged Gilded Vestments",
    "Runeforged Heartcarver Mantle",
@@ -4007,6 +4014,7 @@
    "Runemastered Embossed Boots",
    "Runemastered Laced Boots",
    "Runemastered Lizardscale Boots",
+   "Runemastered Studded Boots",
    "Serpentscale Boots",
    "Sleek Boots",
    "Studded Boots"
@@ -4890,7 +4898,9 @@
    "Plated Buckler",
    "Ridged Buckler",
    "Ringed Buckler",
+   "Runeforged Aegis Buckler",
    "Runeforged Ancient Buckler",
+   "Runeforged Array Buckler",
    "Runeforged Bladeguard Buckler",
    "Runeforged Desert Buckler",
    "Runeforged Edged Buckler",
@@ -5099,8 +5109,10 @@
    "Quartered Crest Shield",
    "Runeforged Blacksteel Crest Shield",
    "Runeforged Blazon Crest Shield",
+   "Runeforged Deified Crest Shield",
    "Runeforged Dekharan Crest Shield",
    "Runeforged Emblem Crest Shield",
+   "Runeforged Empyreal Crest Shield",
    "Runeforged Glowering Crest Shield",
    "Runeforged Intricate Crest Shield",
    "Runeforged Jingling Crest Shield",
@@ -5110,6 +5122,7 @@
    "Runeforged Seer Crest Shield",
    "Runeforged Sekheman Crest Shield",
    "Runeforged Sigil Crest Shield",
+   "Runeforged Stoic Crest Shield",
    "Runeforged Vaal Crest Shield",
    "Runeforged Wayward Crest Shield",
    "Runemastered Blazon Crest Shield",
@@ -5315,6 +5328,7 @@
    "Bleak Crossbow",
    "Bombard Crossbow",
    "Cannonade Crossbow",
+   "Conscripted Instrument",
    "Construct Crossbow",
    "Cumbrous Crossbow",
    "Dedalian Crossbow",
@@ -5795,7 +5809,8 @@
    "Simple Dagger",
    "Skinning Knife",
    "Spectral Kris",
-   "Storm Dagger"
+   "Storm Dagger",
+   "Winged Dagger"
   ],
   "class": "Dagger",
   "prefix": {
@@ -6254,6 +6269,7 @@
    "Runeforged Engraved Focus",
    "Runeforged Hallowed Focus",
    "Runeforged Leyline Focus",
+   "Runeforged Magus Focus",
    "Runeforged Plumed Focus",
    "Runeforged Runed Focus",
    "Runeforged Sacred Focus",
@@ -7012,6 +7028,7 @@
    "Runeforged Utility Wraps",
    "Runeforged Vaal Wraps",
    "Runeforged War Wraps",
+   "Runemastered Buckled Wraps",
    "Runemastered Furtive Wraps",
    "Runemastered Gauze Wraps",
    "Runemastered Linen Wraps",
@@ -12430,6 +12447,7 @@
  },
  "ManaFlask#1": {
   "bases": [
+   "Anemic Flask",
    "Colossal Mana Flask",
    "Gargantuan Mana Flask",
    "Giant Mana Flask",
@@ -15530,6 +15548,7 @@
    "Mosaic Targe",
    "Pelage Targe",
    "Polished Targe",
+   "Runeforged Aureate Targe",
    "Runeforged Avian Targe",
    "Runeforged Baroque Targe",
    "Runeforged Carved Targe",
@@ -15537,8 +15556,10 @@
    "Runeforged Crescent Targe",
    "Runeforged Feathered Targe",
    "Runeforged Golden Targe",
+   "Runeforged Grand Targe",
    "Runeforged Hardwood Targe",
    "Runeforged Mammoth Targe",
+   "Runeforged Mosaic Targe",
    "Runeforged Pelage Targe",
    "Runeforged Polished Targe",
    "Runeforged Soaring Targe",
@@ -15762,9 +15783,11 @@
    "Royal Tower Shield",
    "Runeforged Ancestor Tower Shield",
    "Runeforged Barricade Tower Shield",
+   "Runeforged Blacksteel Tower Shield",
    "Runeforged Braced Tower Shield",
    "Runeforged Bulwark Tower Shield",
    "Runeforged Crucible Tower Shield",
+   "Runeforged Defiant Tower Shield",
    "Runeforged Effigial Tower Shield",
    "Runeforged Fortress Tower Shield",
    "Runeforged Goldworked Tower Shield",
@@ -16666,6 +16689,8 @@
    "Chieftain Sword",
    "Claymore",
    "Corroded Longsword",
+   "Covetous Blade",
+   "Cursed Blade",
    "Dread Longsword",
    "Flamberge",
    "Flourished Longsword",

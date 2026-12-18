@@ -1,6 +1,6 @@
 # Jewel(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
 
 ## 底子
 
@@ -31,7 +31,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Surprising | 1 | (10-15)% increased Damage with Ambushing Skills | 未知 |
+| T1 | Surprising | 1 | (10-15)% increased Damage with Ambushing Skills | 100 |
 
 #### AreaOfEffect:#% increased Area of Effect(交易网站 explicit.stat_280731498;繁中 增加#%範圍效果)
 
@@ -193,7 +193,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Clustered | 1 | Fragment Skills deal (10-15)% increased Damage | 未知 |
+| T1 | Clustered | 1 | Fragment Skills deal (10-15)% increased Damage | 100 |
 
 #### GlobalEnergyShieldPercent:#% increased maximum Energy Shield(交易网站 explicit.stat_2482852589;繁中 增加#%最大能量護盾)
 
@@ -235,13 +235,13 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Shanking | 1 | (8-12)% increased Impale Magnitude | 未知 |
+| T1 | Shanking | 1 | (8-12)% increased Impale Magnitude | 100 |
 
 #### ImpaleSurpassingChanceExtraction:#% Surpassing chance to extract an additional Impale(交易网站 explicit.stat_2158964500;繁中 #%滿溢機率穿刺可以被額外抽取一次)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Sadistic | 1 | (6-10)% Surpassing chance to extract an additional Impale | 未知 |
+| T1 | Sadistic | 1 | (6-10)% Surpassing chance to extract an additional Impale | 100 |
 
 #### IncreasedAccuracyPercent:#% increased Accuracy Rating(交易网站 explicit.stat_624954515;繁中 增加#%命中值)
 
@@ -451,7 +451,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Trapping | 1 | (9-12)% increased Trap Damage | 未知 |
+| T1 | Trapping | 1 | (9-12)% increased Trap Damage | 100 |
 
 #### WarcryDamage:#% increased Damage with Warcries(交易网站 explicit.stat_1594812856;繁中 增加#%戰吼傷害)
 
@@ -477,7 +477,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Suffering | 1 | You can apply +(1-2) Maximum Impales on targets | 未知 |
+| T1 | of Suffering | 1 | You can apply +(1-2) Maximum Impales on targets | 100 |
 
 #### AilmentChance:#% increased chance to inflict Ailments(交易网站 explicit.stat_1772247089;繁中 增加#%造成異常狀態的機率)
 
@@ -651,7 +651,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Rearming | 1 | Hazards have (4-6)% Surpassing Chance to Rearm | 未知 |
+| T1 | of Rearming | 1 | Hazards have (4-6)% Surpassing Chance to Rearm | 100 |
 
 #### IgniteChanceIncrease:#% increased Flammability Magnitude(交易网站 explicit.stat_2968503605;繁中 增加#%易燃幅度)
 
@@ -879,25 +879,25 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Kinesis | 1 | Sand Disks have (4-6)% increased Area of Effect | 未知 |
+| T1 | of Kinesis | 1 | Sand Disks have (4-6)% increased Area of Effect | 100 |
 
 #### SanddiskTravelDistance:#% increased Sand Disk Travel Distance(交易网站 explicit.stat_2745872050;繁中 增加#%沙盤的移動距離)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Hurling | 1 | (4-6)% increased Sand Disk Travel Distance | 未知 |
+| T1 | of Hurling | 1 | (4-6)% increased Sand Disk Travel Distance | 100 |
 
 #### ShadeDuration:#% increased Shade duration(交易网站 explicit.stat_2401517567;繁中 增加#%幽影持續時間)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Night | 1 | (10-15)% increased Shade duration | 未知 |
+| T1 | of Night | 1 | (10-15)% increased Shade duration | 100 |
 
 #### ShadeLife:Shades have #% increased maximum Life(交易网站 explicit.stat_3725547027;繁中 增加#%幽影最大生命)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Deepening | 1 | Shades have (10-15)% increased maximum Life | 未知 |
+| T1 | Deepening | 1 | Shades have (10-15)% increased maximum Life | 100 |
 
 #### ShockChanceIncrease:#% increased chance to Shock(交易网站 explicit.stat_293638271;繁中 增加#%感電機率)
 
@@ -951,13 +951,13 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Apocalypse | 1 | (6-10)% Surpassing Chance to create an additional Fissure | 未知 |
+| T1 | of Apocalypse | 1 | (6-10)% Surpassing Chance to create an additional Fissure | 100 |
 
 #### TrapCooldownRecovery:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 增加#%投擲陷阱的 冷卻時間恢復率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Scavenging | 1 | (6-10)% increased Cooldown Recovery Rate for throwing Traps | 未知 |
+| T1 | of Scavenging | 1 | (6-10)% increased Cooldown Recovery Rate for throwing Traps | 100 |
 
 #### WarcryCooldownSpeed:#% increased Warcry Cooldown Recovery Rate(交易网站 explicit.stat_4159248054;繁中 增加#%戰吼冷卻時間恢復率)
 
@@ -987,7 +987,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Surprising | 1 | (10-15)% increased Damage with Ambushing Skills | 未知 |
+| T1 | Surprising | 1 | (10-15)% increased Damage with Ambushing Skills | 100 |
 
 #### AttackDamage:#% increased Attack Damage(交易网站 explicit.stat_2843214518;繁中 增加#%攻擊傷害)
 
@@ -1053,7 +1053,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Clustered | 1 | Fragment Skills deal (10-15)% increased Damage | 未知 |
+| T1 | Clustered | 1 | Fragment Skills deal (10-15)% increased Damage | 100 |
 
 #### GlobalEvasionRatingPercent:#% increased Evasion Rating(交易网站 explicit.stat_2106365538;繁中 增加#%閃避值)
 
@@ -1077,13 +1077,13 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Shanking | 1 | (8-12)% increased Impale Magnitude | 未知 |
+| T1 | Shanking | 1 | (8-12)% increased Impale Magnitude | 100 |
 
 #### ImpaleSurpassingChanceExtraction:#% Surpassing chance to extract an additional Impale(交易网站 explicit.stat_2158964500;繁中 #%滿溢機率穿刺可以被額外抽取一次)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Sadistic | 1 | (6-10)% Surpassing chance to extract an additional Impale | 未知 |
+| T1 | Sadistic | 1 | (6-10)% Surpassing chance to extract an additional Impale | 100 |
 
 #### IncreasedAccuracyPercent:#% increased Accuracy Rating(交易网站 explicit.stat_624954515;繁中 增加#%命中值)
 
@@ -1187,7 +1187,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Suffering | 1 | You can apply +(1-2) Maximum Impales on targets | 未知 |
+| T1 | of Suffering | 1 | You can apply +(1-2) Maximum Impales on targets | 100 |
 
 #### AilmentChance:#% increased chance to inflict Ailments(交易网站 explicit.stat_1772247089;繁中 增加#%造成異常狀態的機率)
 
@@ -1289,7 +1289,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Rearming | 1 | Hazards have (4-6)% Surpassing Chance to Rearm | 未知 |
+| T1 | of Rearming | 1 | Hazards have (4-6)% Surpassing Chance to Rearm | 100 |
 
 #### IncreasedAilmentThreshold:#% increased Elemental Ailment Threshold(交易网站 explicit.stat_3544800472;繁中 增加#%元素異常狀態門檻)
 
@@ -1385,25 +1385,25 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Kinesis | 1 | Sand Disks have (4-6)% increased Area of Effect | 未知 |
+| T1 | of Kinesis | 1 | Sand Disks have (4-6)% increased Area of Effect | 100 |
 
 #### SanddiskTravelDistance:#% increased Sand Disk Travel Distance(交易网站 explicit.stat_2745872050;繁中 增加#%沙盤的移動距離)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Hurling | 1 | (4-6)% increased Sand Disk Travel Distance | 未知 |
+| T1 | of Hurling | 1 | (4-6)% increased Sand Disk Travel Distance | 100 |
 
 #### ShadeDuration:#% increased Shade duration(交易网站 explicit.stat_2401517567;繁中 增加#%幽影持續時間)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Night | 1 | (10-15)% increased Shade duration | 未知 |
+| T1 | of Night | 1 | (10-15)% increased Shade duration | 100 |
 
 #### ShadeLife:Shades have #% increased maximum Life(交易网站 explicit.stat_3725547027;繁中 增加#%幽影最大生命)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Deepening | 1 | Shades have (10-15)% increased maximum Life | 未知 |
+| T1 | Deepening | 1 | Shades have (10-15)% increased maximum Life | 100 |
 
 #### ShockChanceIncrease:#% increased chance to Shock(交易网站 explicit.stat_293638271;繁中 增加#%感電機率)
 
@@ -1433,7 +1433,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Scavenging | 1 | (6-10)% increased Cooldown Recovery Rate for throwing Traps | 未知 |
+| T1 | of Scavenging | 1 | (6-10)% increased Cooldown Recovery Rate for throwing Traps | 100 |
 
 ## 词缀池 Jewel#3
 
@@ -1717,13 +1717,13 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Kinesis | 1 | Sand Disks have (4-6)% increased Area of Effect | 未知 |
+| T1 | of Kinesis | 1 | Sand Disks have (4-6)% increased Area of Effect | 100 |
 
 #### SanddiskTravelDistance:#% increased Sand Disk Travel Distance(交易网站 explicit.stat_2745872050;繁中 增加#%沙盤的移動距離)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Hurling | 1 | (4-6)% increased Sand Disk Travel Distance | 未知 |
+| T1 | of Hurling | 1 | (4-6)% increased Sand Disk Travel Distance | 100 |
 
 #### SkillEffectDuration:#% increased Skill Effect Duration(交易网站 explicit.stat_3377888098;繁中 增加#%技能效果持續時間)
 
@@ -1747,7 +1747,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Apocalypse | 1 | (6-10)% Surpassing Chance to create an additional Fissure | 未知 |
+| T1 | of Apocalypse | 1 | (6-10)% Surpassing Chance to create an additional Fissure | 100 |
 
 #### WarcryCooldownSpeed:#% increased Warcry Cooldown Recovery Rate(交易网站 explicit.stat_4159248054;繁中 增加#%戰吼冷卻時間恢復率)
 
@@ -1843,7 +1843,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Clustered | 1 | Fragment Skills deal (10-15)% increased Damage | 未知 |
+| T1 | Clustered | 1 | Fragment Skills deal (10-15)% increased Damage | 100 |
 
 #### GlobalEnergyShieldPercent:#% increased maximum Energy Shield(交易网站 explicit.stat_2482852589;繁中 增加#%最大能量護盾)
 
@@ -1909,7 +1909,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Trapping | 1 | (9-12)% increased Trap Damage | 未知 |
+| T1 | Trapping | 1 | (9-12)% increased Trap Damage | 100 |
 
 #### WeaponSpellDamage:#% increased Spell Damage(交易网站 explicit.stat_2974417149;繁中 增加#%法術傷害)
 
@@ -2001,7 +2001,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Rearming | 1 | Hazards have (4-6)% Surpassing Chance to Rearm | 未知 |
+| T1 | of Rearming | 1 | Hazards have (4-6)% Surpassing Chance to Rearm | 100 |
 
 #### IgniteChanceIncrease:#% increased Flammability Magnitude(交易网站 explicit.stat_2968503605;繁中 增加#%易燃幅度)
 
@@ -2091,13 +2091,13 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Night | 1 | (10-15)% increased Shade duration | 未知 |
+| T1 | of Night | 1 | (10-15)% increased Shade duration | 100 |
 
 #### ShadeLife:Shades have #% increased maximum Life(交易网站 explicit.stat_3725547027;繁中 增加#%幽影最大生命)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Deepening | 1 | Shades have (10-15)% increased maximum Life | 未知 |
+| T1 | Deepening | 1 | Shades have (10-15)% increased maximum Life | 100 |
 
 #### ShockChanceIncrease:#% increased chance to Shock(交易网站 explicit.stat_293638271;繁中 增加#%感電機率)
 
@@ -2127,7 +2127,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Scavenging | 1 | (6-10)% increased Cooldown Recovery Rate for throwing Traps | 未知 |
+| T1 | of Scavenging | 1 | (6-10)% increased Cooldown Recovery Rate for throwing Traps | 100 |
 
 ## 词缀池 Jewel#5
 
@@ -2145,7 +2145,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Surprising | 1 | (2-3)% increased Damage with Ambushing Skills | 未知 |
+| T1 | Surprising | 1 | (2-3)% increased Damage with Ambushing Skills | 100 |
 
 #### AreaOfEffect:#% increased Area of Effect(交易网站 explicit.stat_280731498;繁中 增加#%範圍效果)
 
@@ -2307,7 +2307,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Clustered | 1 | Fragment Skills deal (2-3)% increased Damage | 未知 |
+| T1 | Clustered | 1 | Fragment Skills deal (2-3)% increased Damage | 100 |
 
 #### GlobalEnergyShieldPercent:#% increased maximum Energy Shield(交易网站 explicit.stat_2482852589;繁中 增加#%最大能量護盾)
 
@@ -2349,7 +2349,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Shanking | 1 | (2-3)% increased Impale Magnitude | 未知 |
+| T1 | Shanking | 1 | (2-3)% increased Impale Magnitude | 100 |
 
 #### IncreasedAccuracyPercent:#% increased Accuracy Rating(交易网站 explicit.stat_624954515;繁中 增加#%命中值)
 
@@ -2571,7 +2571,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Trapping | 1 | (1-2)% increased Trap Damage | 未知 |
+| T1 | Trapping | 1 | (1-2)% increased Trap Damage | 100 |
 
 #### WarcryDamage:#% increased Damage with Warcries(交易网站 explicit.stat_1594812856;繁中 增加#%戰吼傷害)
 
@@ -2759,7 +2759,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Rearming | 1 | Hazards have (3-5)% Surpassing Chance to Rearm | 未知 |
+| T1 | of Rearming | 1 | Hazards have (3-5)% Surpassing Chance to Rearm | 100 |
 
 #### IgniteChanceIncrease:#% increased Flammability Magnitude(交易网站 explicit.stat_2968503605;繁中 增加#%易燃幅度)
 
@@ -2771,7 +2771,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Sadistic | 1 | (3-4)% Surpassing chance to extract an additional Impale | 未知 |
+| T1 | Sadistic | 1 | (3-4)% Surpassing chance to extract an additional Impale | 100 |
 
 #### IncreasedAilmentThreshold:#% increased Elemental Ailment Threshold(交易网站 explicit.stat_3544800472;繁中 增加#%元素異常狀態門檻)
 
@@ -2927,7 +2927,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Marshalling | 1 | Minions have (6-9)% increased Critical Hit Chance | 100 |
+| T1 | of Marshalling | 1 | Minions have (6-9)% increased Critical Hit Chance | 未知 |
 
 #### MinionCriticalStrikeMultiplier:Minions have #% increased Critical Damage Bonus(交易网站 explicit.stat_1854213750;繁中 召喚物增加#%暴擊傷害加成)
 
@@ -2993,25 +2993,25 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Kinesis | 1 | Sand Disks have (3-4)% increased Area of Effect | 未知 |
+| T1 | of Kinesis | 1 | Sand Disks have (3-4)% increased Area of Effect | 100 |
 
 #### SanddiskTravelDistance:#% increased Sand Disk Travel Distance(交易网站 explicit.stat_2745872050;繁中 增加#%沙盤的移動距離)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Hurling | 1 | (3-4)% increased Sand Disk Travel Distance | 未知 |
+| T1 | of Hurling | 1 | (3-4)% increased Sand Disk Travel Distance | 100 |
 
 #### ShadeDuration:#% increased Shade duration(交易网站 explicit.stat_2401517567;繁中 增加#%幽影持續時間)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Night | 1 | (2-3)% increased Shade duration | 未知 |
+| T1 | of Night | 1 | (2-3)% increased Shade duration | 100 |
 
 #### ShadeLife:Shades have #% increased maximum Life(交易网站 explicit.stat_3725547027;繁中 增加#%幽影最大生命)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Deepening | 1 | Shades have (2-3)% increased maximum Life | 未知 |
+| T1 | Deepening | 1 | Shades have (2-3)% increased maximum Life | 100 |
 
 #### ShockChanceIncrease:#% increased chance to Shock(交易网站 explicit.stat_293638271;繁中 增加#%感電機率)
 
@@ -3065,13 +3065,13 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Apocalypse | 1 | (3-4)% Surpassing Chance to create an additional Fissure | 未知 |
+| T1 | of Apocalypse | 1 | (3-4)% Surpassing Chance to create an additional Fissure | 100 |
 
 #### TrapCooldownRecovery:#% increased Cooldown Recovery Rate for throwing Traps(交易网站 explicit.stat_3417757416;繁中 增加#%投擲陷阱的 冷卻時間恢復率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Scavenging | 1 | (3-4)% increased Cooldown Recovery Rate for throwing Traps | 未知 |
+| T1 | of Scavenging | 1 | (3-4)% increased Cooldown Recovery Rate for throwing Traps | 100 |
 
 #### WarcryCooldownSpeed:#% increased Warcry Cooldown Recovery Rate(交易网站 explicit.stat_4159248054;繁中 增加#%戰吼冷卻時間恢復率)
 
@@ -3101,7 +3101,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Surprising | 1 | (2-3)% increased Damage with Ambushing Skills | 未知 |
+| T1 | Surprising | 1 | (2-3)% increased Damage with Ambushing Skills | 100 |
 
 #### AttackDamage:#% increased Attack Damage(交易网站 explicit.stat_2843214518;繁中 增加#%攻擊傷害)
 
@@ -3167,7 +3167,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Clustered | 1 | Fragment Skills deal (2-3)% increased Damage | 未知 |
+| T1 | Clustered | 1 | Fragment Skills deal (2-3)% increased Damage | 100 |
 
 #### GlobalEvasionRatingPercent:#% increased Evasion Rating(交易网站 explicit.stat_2106365538;繁中 增加#%閃避值)
 
@@ -3191,7 +3191,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Shanking | 1 | (2-3)% increased Impale Magnitude | 未知 |
+| T1 | Shanking | 1 | (2-3)% increased Impale Magnitude | 100 |
 
 #### IncreasedAccuracyPercent:#% increased Accuracy Rating(交易网站 explicit.stat_624954515;繁中 增加#%命中值)
 
@@ -3403,13 +3403,13 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Rearming | 1 | Hazards have (3-5)% Surpassing Chance to Rearm | 未知 |
+| T1 | of Rearming | 1 | Hazards have (3-5)% Surpassing Chance to Rearm | 100 |
 
 #### ImpaleSurpassingChanceExtraction:#% Surpassing chance to extract an additional Impale(交易网站 explicit.stat_2158964500;繁中 #%滿溢機率穿刺可以被額外抽取一次)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Sadistic | 1 | (3-4)% Surpassing chance to extract an additional Impale | 未知 |
+| T1 | Sadistic | 1 | (3-4)% Surpassing chance to extract an additional Impale | 100 |
 
 #### IncreasedAilmentThreshold:#% increased Elemental Ailment Threshold(交易网站 explicit.stat_3544800472;繁中 增加#%元素異常狀態門檻)
 
@@ -3511,25 +3511,25 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Kinesis | 1 | Sand Disks have (3-4)% increased Area of Effect | 未知 |
+| T1 | of Kinesis | 1 | Sand Disks have (3-4)% increased Area of Effect | 100 |
 
 #### SanddiskTravelDistance:#% increased Sand Disk Travel Distance(交易网站 explicit.stat_2745872050;繁中 增加#%沙盤的移動距離)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Hurling | 1 | (3-4)% increased Sand Disk Travel Distance | 未知 |
+| T1 | of Hurling | 1 | (3-4)% increased Sand Disk Travel Distance | 100 |
 
 #### ShadeDuration:#% increased Shade duration(交易网站 explicit.stat_2401517567;繁中 增加#%幽影持續時間)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Night | 1 | (2-3)% increased Shade duration | 未知 |
+| T1 | of Night | 1 | (2-3)% increased Shade duration | 100 |
 
 #### ShadeLife:Shades have #% increased maximum Life(交易网站 explicit.stat_3725547027;繁中 增加#%幽影最大生命)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Deepening | 1 | Shades have (2-3)% increased maximum Life | 未知 |
+| T1 | Deepening | 1 | Shades have (2-3)% increased maximum Life | 100 |
 
 #### ShockChanceIncrease:#% increased chance to Shock(交易网站 explicit.stat_293638271;繁中 增加#%感電機率)
 
@@ -3559,7 +3559,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Scavenging | 1 | (3-4)% increased Cooldown Recovery Rate for throwing Traps | 未知 |
+| T1 | of Scavenging | 1 | (3-4)% increased Cooldown Recovery Rate for throwing Traps | 100 |
 
 ## 词缀池 Jewel#7
 
@@ -3861,13 +3861,13 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Kinesis | 1 | Sand Disks have (3-4)% increased Area of Effect | 未知 |
+| T1 | of Kinesis | 1 | Sand Disks have (3-4)% increased Area of Effect | 100 |
 
 #### SanddiskTravelDistance:#% increased Sand Disk Travel Distance(交易网站 explicit.stat_2745872050;繁中 增加#%沙盤的移動距離)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Hurling | 1 | (3-4)% increased Sand Disk Travel Distance | 未知 |
+| T1 | of Hurling | 1 | (3-4)% increased Sand Disk Travel Distance | 100 |
 
 #### SkillEffectDuration:#% increased Skill Effect Duration(交易网站 explicit.stat_3377888098;繁中 增加#%技能效果持續時間)
 
@@ -3891,7 +3891,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Apocalypse | 1 | (3-4)% Surpassing Chance to create an additional Fissure | 未知 |
+| T1 | of Apocalypse | 1 | (3-4)% Surpassing Chance to create an additional Fissure | 100 |
 
 #### WarcryCooldownSpeed:#% increased Warcry Cooldown Recovery Rate(交易网站 explicit.stat_4159248054;繁中 增加#%戰吼冷卻時間恢復率)
 
@@ -3987,7 +3987,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Clustered | 1 | Fragment Skills deal (2-3)% increased Damage | 未知 |
+| T1 | Clustered | 1 | Fragment Skills deal (2-3)% increased Damage | 100 |
 
 #### GlobalEnergyShieldPercent:#% increased maximum Energy Shield(交易网站 explicit.stat_2482852589;繁中 增加#%最大能量護盾)
 
@@ -4065,7 +4065,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Trapping | 1 | (1-2)% increased Trap Damage | 未知 |
+| T1 | Trapping | 1 | (1-2)% increased Trap Damage | 100 |
 
 #### WeaponSpellDamage:#% increased Spell Damage(交易网站 explicit.stat_2974417149;繁中 增加#%法術傷害)
 
@@ -4151,7 +4151,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Rearming | 1 | Hazards have (3-5)% Surpassing Chance to Rearm | 未知 |
+| T1 | of Rearming | 1 | Hazards have (3-5)% Surpassing Chance to Rearm | 100 |
 
 #### IgniteChanceIncrease:#% increased Flammability Magnitude(交易网站 explicit.stat_2968503605;繁中 增加#%易燃幅度)
 
@@ -4223,7 +4223,7 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Marshalling | 1 | Minions have (6-9)% increased Critical Hit Chance | 100 |
+| T1 | of Marshalling | 1 | Minions have (6-9)% increased Critical Hit Chance | 未知 |
 
 #### MinionCriticalStrikeMultiplier:Minions have #% increased Critical Damage Bonus(交易网站 explicit.stat_1854213750;繁中 召喚物增加#%暴擊傷害加成)
 
@@ -4253,13 +4253,13 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Night | 1 | (2-3)% increased Shade duration | 未知 |
+| T1 | of Night | 1 | (2-3)% increased Shade duration | 100 |
 
 #### ShadeLife:Shades have #% increased maximum Life(交易网站 explicit.stat_3725547027;繁中 增加#%幽影最大生命)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Deepening | 1 | Shades have (2-3)% increased maximum Life | 未知 |
+| T1 | Deepening | 1 | Shades have (2-3)% increased maximum Life | 100 |
 
 #### ShockChanceIncrease:#% increased chance to Shock(交易网站 explicit.stat_293638271;繁中 增加#%感電機率)
 
@@ -4289,4 +4289,4 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Scavenging | 1 | (3-4)% increased Cooldown Recovery Rate for throwing Traps | 未知 |
+| T1 | of Scavenging | 1 | (3-4)% increased Cooldown Recovery Rate for throwing Traps | 100 |

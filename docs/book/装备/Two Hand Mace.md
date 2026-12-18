@@ -1,6 +1,6 @@
 # Two Hand Mace(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
 
 ## 底子
 
@@ -169,27 +169,27 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Endurance | 50 | (30-50)% chance when you gain an Endurance Charge to gain an additional Endurance Charge | 未知 |
+| T1 | of Endurance | 50 | (30-50)% chance when you gain an Endurance Charge to gain an additional Endurance Charge | 500 |
 
 #### AdditionalFissureChance:Skills which create Fissures have a #% chance to create an additional Fissure(交易网站 explicit.stat_2544540062;繁中 創造裂縫的技能有#%機率創造額外一道裂縫)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Earthshattering | 55 | Skills which create Fissures have a (40-60)% chance to create an additional Fissure | 未知 |
+| T1 | of Earthshattering | 55 | Skills which create Fissures have a (40-60)% chance to create an additional Fissure | 500 |
 
 #### AftershockChance:#% Surpassing chance for Slam Skills you use yourself to cause an Aftershock(交易网站 explicit.stat_2045949233;繁中 由你自身使用的重擊技能有#%滿溢機率造成餘震)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of the Earthquake | 70 | (21-30)% Surpassing chance for Slam Skills you use yourself to cause an Aftershock | 未知 |
-| T2 | of Tremors | 50 | (11-20)% Surpassing chance for Slam Skills you use yourself to cause an Aftershock | 未知 |
+| T1 | of the Earthquake | 70 | (21-30)% Surpassing chance for Slam Skills you use yourself to cause an Aftershock | 500 |
+| T2 | of Tremors | 50 | (11-20)% Surpassing chance for Slam Skills you use yourself to cause an Aftershock | 500 |
 
 #### ArmourBreak:Break #% increased Armour(交易网站 explicit.stat_1776411443;繁中 增加#%護甲值破壞)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Shattering | 70 | Break (76-100)% increased Armour | 未知 |
-| T2 | of Cracking | 55 | Break (50-75)% increased Armour | 未知 |
+| T1 | of Shattering | 70 | Break (76-100)% increased Armour | 500 |
+| T2 | of Cracking | 55 | Break (50-75)% increased Armour | 500 |
 
 #### GlobalIncreaseMeleeSkillGemLevelWeapon:# to Level of all Melee Skills(交易网站 explicit.stat_9187492;繁中 全部近戰技能的等級#)
 
@@ -204,8 +204,8 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of the Champion | 75 | Generate 2 Glory when you kill an enemy | 未知 |
-| T2 | of the Arena | 45 | Generate 1 Glory when you kill an enemy | 未知 |
+| T1 | of the Champion | 75 | Generate 2 Glory when you kill an enemy | 500 |
+| T2 | of the Arena | 45 | Generate 1 Glory when you kill an enemy | 500 |
 
 #### LifeGainPerTargetLocal:Grants # Life per Enemy Hit(交易网站 explicit.stat_821021828;繁中 每擊中一名敵人，獲得#生命)
 
@@ -254,10 +254,10 @@
 |---|---|---|---|---|
 | T1 | of Unmaking | 73 | (57-66)% increased Critical Hit Chance | 125 |
 | T2 | of Ruin | 59 | (47-56)% increased Critical Hit Chance | 250 |
-| T3 | of Calamity | 44 | (37-46)% increased Critical Hit Chance | 500 |
-| T4 | of Disaster | 30 | (27-36)% increased Critical Hit Chance | 1000 |
-| T5 | of Havoc | 20 | (17-26)% increased Critical Hit Chance | 1000 |
-| T6 | of Menace | 1 | (10-16)% increased Critical Hit Chance | 未知 |
+| T3 | of Calamity | 44 | (37-46)% increased Critical Hit Chance | 未知 |
+| T4 | of Disaster | 30 | (27-36)% increased Critical Hit Chance | 未知 |
+| T5 | of Havoc | 20 | (17-26)% increased Critical Hit Chance | 未知 |
+| T6 | of Menace | 1 | (10-16)% increased Critical Hit Chance | 1000 |
 
 #### LocalCriticalStrikeMultiplier:#% to Critical Damage Bonus(交易网站 explicit.stat_2694482655;繁中 #%的暴擊傷害加成)
 
@@ -328,8 +328,8 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Berserking | 75 | +(13-18) to Maximum Rage | 未知 |
-| T2 | of Raging | 55 | +(8-12) to Maximum Rage | 未知 |
+| T1 | of Berserking | 75 | +(13-18) to Maximum Rage | 500 |
+| T2 | of Raging | 55 | +(8-12) to Maximum Rage | 500 |
 
 #### Strength:# to Strength(交易网站 explicit.stat_4080418644;繁中 #點力量)
 
@@ -348,4 +348,4 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | of Roaring | 45 | Warcries Empower an additional Attack | 未知 |
+| T1 | of Roaring | 45 | Warcries Empower an additional Attack | 500 |

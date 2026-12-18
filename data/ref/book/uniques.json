@@ -197,6 +197,18 @@
   "category": "armour",
   "zh": "獸腹"
  },
+ "Belmund's Bandolier": {
+  "base": "Loaded Belt",
+  "base_zh": "負載重腰",
+  "category": "accessory",
+  "zh": "貝爾蒙德的彈袋"
+ },
+ "Belmund's Bane": {
+  "base": "Winged Dagger",
+  "base_zh": "羽翼匕首",
+  "category": "weapon",
+  "zh": "貝爾蒙德之災"
+ },
  "Benevolence": {
   "base": "Commander Sword",
   "base_zh": "指揮官劍",
@@ -417,7 +429,7 @@
   "base": "Titan Mitts",
   "base_zh": "泰坦長手套",
   "category": "armour",
-  "zh": null
+  "zh": "囚籠猛獸"
  },
  "Calgyra's Arc": {
   "base": "Ornate Buckler",
@@ -556,6 +568,12 @@
   "base_zh": "紅玉戒指",
   "category": "accessory",
   "zh": "裂紋怪客"
+ },
+ "Cradle of Blood": {
+  "base": "Anemic Flask",
+  "base_zh": "貧血藥劑",
+  "category": "flask",
+  "zh": "鮮血搖籃"
  },
  "Crest of Ardura": {
   "base": "Jingling Crest Shield",
@@ -1475,6 +1493,12 @@
   "category": "armour",
   "zh": "瑪哈薩多的陰謀"
  },
+ "Makoto": {
+  "base": "Cursed Blade",
+  "base_zh": "詛咒之刃",
+  "category": "weapon",
+  "zh": "誠"
+ },
  "Maligaro's Virtuosity": {
   "base": "Fine Bracers",
   "base_zh": "精良護腕",
@@ -1715,6 +1739,12 @@
   "category": "armour",
   "zh": "草民之擁"
  },
+ "Penance": {
+  "base": "Conscripted Instrument",
+  "base_zh": "徵召樂器",
+  "category": "weapon",
+  "zh": "贖罪"
+ },
  "Perandus Seal": {
   "base": "Gold Ring",
   "base_zh": "金光戒指",
@@ -1764,8 +1794,8 @@
   "zh": "動力圖樣"
  },
  "Pragmatism": {
-  "base": "Runemastered Explorer Armour",
-  "base_zh": "符煉探索者護甲",
+  "base": "Maji Platemail",
+  "base_zh": "聖賢重鎧",
   "category": "armour",
   "zh": "務實主義"
  },
@@ -1865,6 +1895,12 @@
   "category": "armour",
   "zh": "紅焰導體"
  },
+ "Reins of the Lord": {
+  "base": "Scarlet Pendant",
+  "base_zh": "緋紅吊墜",
+  "category": "accessory",
+  "zh": "君主之韁"
+ },
  "Revered Resin": {
   "base": "Amber Amulet",
   "base_zh": "琥珀護身符",
@@ -1918,6 +1954,12 @@
   "base_zh": "華麗腰帶",
   "category": "accessory",
   "zh": "瑞斯拉薩之纏"
+ },
+ "Sable Edge": {
+  "base": "Covetous Blade",
+  "base_zh": "貪婪之劍",
+  "category": "weapon",
+  "zh": "漆黑之刃"
  },
  "Sacred Flame": {
   "base": "Shrine Sceptre",

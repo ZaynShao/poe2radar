@@ -34,3 +34,8 @@
 6. 改 `data/ref/sources.yaml` 里 `pob4agents` 和 `pob2-engine` 的 `current`,跑全量测试(带 `POE2RADAR_REAL_POB=1`),开 PR。
 
 回退:停掉 pob2 后台进程,把备份目录换回原位。
+
+2026-12-18 从 0.2.8 升到 0.2.19:0.2.9–0.2.19 各版的 PoB2 引擎都还钉在 `3d6df1a6`(PobTools-zh `data-30`),引擎数据和 0.2.8 逐字节相同,只换了程序。
+Blade of Night / Shadow Assault 主 DPS 新旧一致。备份在 `~/.local/share/pob4agents2.bak-v0.2.8-2026-12-18`。
+所以 1.0 新词条(暗影上限、Final Strikes、穿刺上限等)仍未解析,要等 pob4agents 换新的 PoB2 钉点。
+重新用官方安装脚本装时设 `POB2_VERSION=0.2.19` 固定版本,别装到未验证的新版。

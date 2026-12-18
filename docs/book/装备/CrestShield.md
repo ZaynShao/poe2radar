@@ -1,6 +1,6 @@
 # CrestShield(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
 
 ## 底子
 
@@ -22,8 +22,10 @@
 | Quartered Crest Shield | 四分紋章盾 | 59 | dexterity 0 intelligence 46 level 59 strength 46 | armour 102-102 block 25 energy_shield 29-29 movement_speed -150 | — | CrestShield#1 |
 | Runeforged Blacksteel Crest Shield | 符鍛烏鋼紋章盾 | 80 | dexterity 0 intelligence 63 level 80 strength 63 | armour 52-52 block 25 energy_shield 15-15 movement_speed -150 | — | CrestShield#1 |
 | Runeforged Blazon Crest Shield | 符鍛家徽紋章盾 | 1 | dexterity 0 intelligence 0 level 1 strength 0 | armour 10-10 block 25 energy_shield 6-6 movement_speed -150 | — | CrestShield#1 |
+| Runeforged Deified Crest Shield | 符鍛神化紋章盾 | 61 | dexterity 0 intelligence 48 level 61 strength 48 | armour 84-84 block 25 energy_shield 24-24 movement_speed -150 | — | CrestShield#1 |
 | Runeforged Dekharan Crest Shield | 符鍛部下紋章盾 | 54 | dexterity 0 intelligence 42 level 54 strength 42 | armour 79-79 block 25 energy_shield 22-22 movement_speed -150 | — | CrestShield#1 |
 | Runeforged Emblem Crest Shield | 符鍛徽印紋章盾 | 16 | dexterity 0 intelligence 15 level 16 strength 15 | armour 34-34 block 25 energy_shield 12-12 movement_speed -150 | — | CrestShield#1 |
+| Runeforged Empyreal Crest Shield | 符鍛蒼天紋章盾 | 57 | dexterity 0 intelligence 45 level 57 strength 45 | armour 89-89 block 25 energy_shield 25-25 movement_speed -150 | — | CrestShield#1 |
 | Runeforged Glowering Crest Shield | 符鍛怒視紋章盾 | 62 | dexterity 0 intelligence 48 level 62 strength 48 | armour 86-86 block 25 energy_shield 24-24 movement_speed -150 | — | CrestShield#1 |
 | Runeforged Intricate Crest Shield | 符鍛錯綜紋章盾 | 65 | dexterity 0 intelligence 50 level 65 strength 50 | armour 106-106 block 25 energy_shield 29-29 movement_speed -150 | — | CrestShield#1 |
 | Runeforged Jingling Crest Shield | 符鍛響聲紋章盾 | 28 | dexterity 0 intelligence 23 level 28 strength 23 | armour 53-53 block 25 energy_shield 17-17 movement_speed -150 | — | CrestShield#1 |
@@ -33,6 +35,7 @@
 | Runeforged Seer Crest Shield | 符鍛先知紋章盾 | 50 | dexterity 0 intelligence 39 level 50 strength 39 | armour 88-88 block 25 energy_shield 25-25 movement_speed -150 | — | CrestShield#1 |
 | Runeforged Sekheman Crest Shield | 符鍛絲克瑪紋章盾 | 70 | dexterity 0 intelligence 54 level 70 strength 54 | armour 86-86 block 25 energy_shield 24-24 movement_speed -150 | — | CrestShield#1 |
 | Runeforged Sigil Crest Shield | 符鍛符印紋章盾 | 7 | dexterity 0 intelligence 8 level 7 strength 8 | armour 20-20 block 25 energy_shield 9-9 movement_speed -150 | — | CrestShield#1 |
+| Runeforged Stoic Crest Shield | 符鍛堅忍紋章盾 | 54 | dexterity 0 intelligence 42 level 54 strength 42 | armour 94-94 block 25 energy_shield 27-27 movement_speed -150 | — | CrestShield#1 |
 | Runeforged Vaal Crest Shield | 符鍛瓦爾紋章盾 | 75 | dexterity 0 intelligence 59 level 75 strength 59 | armour 126-126 block 25 energy_shield 35-35 movement_speed -150 | — | CrestShield#1 |
 | Runeforged Wayward Crest Shield | 符鍛剛愎紋章盾 | 45 | dexterity 0 intelligence 36 level 45 strength 36 | armour 80-80 block 25 energy_shield 23-23 movement_speed -150 | — | CrestShield#1 |
 | Runemastered Blazon Crest Shield | 符煉家徽紋章盾 | 40 | dexterity 0 intelligence 32 level 40 strength 32 | armour 43-43 block 25 energy_shield 13-13 movement_speed -150 | — | CrestShield#1 |
@@ -51,7 +54,7 @@
 
 ## 词缀池 CrestShield#1
 
-适用底子:Blacksteel Crest Shield、Blazon Crest Shield、Deified Crest Shield、Dekharan Crest Shield、Descry Crest Shield、Emblem Crest Shield、Empyreal Crest Shield、Engraved Crest Shield、Glowering Crest Shield、Intricate Crest Shield、Jingling Crest Shield、Omen Crest Shield、Painted Crest Shield、Quartered Crest Shield、Runeforged Blacksteel Crest Shield、Runeforged Blazon Crest Shield、Runeforged Dekharan Crest Shield、Runeforged Emblem Crest Shield、Runeforged Glowering Crest Shield、Runeforged Intricate Crest Shield、Runeforged Jingling Crest Shield、Runeforged Omen Crest Shield、Runeforged Quartered Crest Shield、Runeforged Sectarian Crest Shield、Runeforged Seer Crest Shield、Runeforged Sekheman Crest Shield、Runeforged Sigil Crest Shield、Runeforged Vaal Crest Shield、Runeforged Wayward Crest Shield、Runemastered Blazon Crest Shield、Runemastered Emblem Crest Shield、Runemastered Intricate Crest Shield、Runemastered Jingling Crest Shield、Runemastered Omen Crest Shield、Runemastered Sigil Crest Shield、Sectarian Crest Shield、Seer Crest Shield、Sekheman Crest Shield、Sigil Crest Shield、Stoic Crest Shield、Vaal Crest Shield、Wayward Crest Shield
+适用底子:Blacksteel Crest Shield、Blazon Crest Shield、Deified Crest Shield、Dekharan Crest Shield、Descry Crest Shield、Emblem Crest Shield、Empyreal Crest Shield、Engraved Crest Shield、Glowering Crest Shield、Intricate Crest Shield、Jingling Crest Shield、Omen Crest Shield、Painted Crest Shield、Quartered Crest Shield、Runeforged Blacksteel Crest Shield、Runeforged Blazon Crest Shield、Runeforged Deified Crest Shield、Runeforged Dekharan Crest Shield、Runeforged Emblem Crest Shield、Runeforged Empyreal Crest Shield、Runeforged Glowering Crest Shield、Runeforged Intricate Crest Shield、Runeforged Jingling Crest Shield、Runeforged Omen Crest Shield、Runeforged Quartered Crest Shield、Runeforged Sectarian Crest Shield、Runeforged Seer Crest Shield、Runeforged Sekheman Crest Shield、Runeforged Sigil Crest Shield、Runeforged Stoic Crest Shield、Runeforged Vaal Crest Shield、Runeforged Wayward Crest Shield、Runemastered Blazon Crest Shield、Runemastered Emblem Crest Shield、Runemastered Intricate Crest Shield、Runemastered Jingling Crest Shield、Runemastered Omen Crest Shield、Runemastered Sigil Crest Shield、Sectarian Crest Shield、Seer Crest Shield、Sekheman Crest Shield、Sigil Crest Shield、Stoic Crest Shield、Vaal Crest Shield、Wayward Crest Shield
 
 ### 前缀
 

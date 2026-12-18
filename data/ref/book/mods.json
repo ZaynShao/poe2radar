@@ -1157,7 +1157,7 @@
    "explicit.stat_2544540062"
   ],
   "trade_text": "Skills which create Fissures have a #% chance to create an additional Fissure",
-  "weight": null,
+  "weight": 500,
   "zh": "創造裂縫的技能有#%機率創造額外一道裂縫"
  },
  "AdditionalPhysicalDamageReduction1": {
@@ -1283,7 +1283,7 @@
    "explicit.stat_2045949233"
   ],
   "trade_text": "#% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
-  "weight": null,
+  "weight": 500,
   "zh": "由你自身使用的重擊技能有#%滿溢機率造成餘震"
  },
  "AftershockChance2": {
@@ -1304,7 +1304,7 @@
    "explicit.stat_2045949233"
   ],
   "trade_text": "#% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
-  "weight": null,
+  "weight": 500,
   "zh": "由你自身使用的重擊技能有#%滿溢機率造成餘震"
  },
  "AllAttributes1": {
@@ -1775,7 +1775,7 @@
    "explicit.stat_1776411443"
   ],
   "trade_text": "Break #% increased Armour",
-  "weight": null,
+  "weight": 500,
   "zh": "增加#%護甲值破壞"
  },
  "ArmourBreak2": {
@@ -1796,7 +1796,7 @@
    "explicit.stat_1776411443"
   ],
   "trade_text": "Break #% increased Armour",
-  "weight": null,
+  "weight": 500,
   "zh": "增加#%護甲值破壞"
  },
  "ArrowPierceChance1": {
@@ -1907,7 +1907,7 @@
  "AssassinAdaptiveCapability1": {
   "affix": "suffix",
   "group": "GlobalItemAttributeRequirements",
-  "level": 0,
+  "level": 1,
   "name": "- Adaptive Capability",
   "stats": [
    {
@@ -1928,7 +1928,7 @@
  "AssassinAdvancedThaumaturgy1": {
   "affix": "suffix",
   "group": "GlobalSkillGemQuality",
-  "level": 0,
+  "level": 1,
   "name": "- Advanced Thaumaturgy",
   "stats": [
    {
@@ -1949,7 +1949,7 @@
  "AssassinBolsteringImplants1": {
   "affix": "suffix",
   "group": "GlobalAttributeTypeGemLevel",
-  "level": 0,
+  "level": 1,
   "name": "- Bolstering Implants",
   "stats": [
    {
@@ -1970,7 +1970,7 @@
  "AssassinCoinASolidPlan1": {
   "affix": "suffix",
   "group": "ReducedManaReservationsCost",
-  "level": 0,
+  "level": 1,
   "name": "- A Solid Plan",
   "stats": [
    {
@@ -2054,7 +2054,7 @@
  "AssassinCoinAncestralEmpowerment1": {
   "affix": "suffix",
   "group": "AncestralBoostDamage",
-  "level": 0,
+  "level": 1,
   "name": "- Ancestral Empowerment",
   "stats": [
    {
@@ -2075,7 +2075,7 @@
  "AssassinCoinAnvilsWeight1": {
   "affix": "suffix",
   "group": "ArmourBreak",
-  "level": 0,
+  "level": 1,
   "name": "- Anvil's Weight",
   "stats": [
    {
@@ -2090,13 +2090,13 @@
    "explicit.stat_1776411443"
   ],
   "trade_text": "Break #% increased Armour",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%護甲值破壞"
  },
  "AssassinCoinApexoftheMoment1": {
   "affix": "suffix",
   "group": "AssassinCoinApexoftheMoment",
-  "level": 0,
+  "level": 1,
   "name": "- Apex of the Moment",
   "stats": [
    {
@@ -2117,7 +2117,7 @@
  "AssassinCoinAvidiy1": {
   "affix": "suffix",
   "group": "AdditionalChargeChance",
-  "level": 0,
+  "level": 1,
   "name": "- Avidity",
   "stats": [
    {
@@ -2138,7 +2138,7 @@
  "AssassinCoinAzmeriBrew1": {
   "affix": "suffix",
   "group": "LifeFlaskAppliesToMana",
-  "level": 0,
+  "level": 1,
   "name": "- Azmeri Brew",
   "stats": [
    {
@@ -2159,7 +2159,7 @@
  "AssassinCoinAzmeriBrew2": {
   "affix": "suffix",
   "group": "ManaFlaskAppliesToLife",
-  "level": 0,
+  "level": 1,
   "name": "- Azmeri Brew",
   "stats": [
    {
@@ -2180,7 +2180,7 @@
  "AssassinCoinBackStabs1": {
   "affix": "suffix",
   "group": "BreakArmour",
-  "level": 0,
+  "level": 1,
   "name": "- Back Stab",
   "stats": [
    {
@@ -2201,7 +2201,7 @@
  "AssassinCoinBullseye1": {
   "affix": "suffix",
   "group": "AssassinCoinBullseye",
-  "level": 0,
+  "level": 1,
   "name": "- Bullseye",
   "stats": [
    {
@@ -2222,7 +2222,7 @@
  "AssassinCoinCalledShots1": {
   "affix": "suffix",
   "group": "CurseEffectiveness",
-  "level": 0,
+  "level": 1,
   "name": "- Called Shots",
   "stats": [
    {
@@ -2237,13 +2237,13 @@
    "explicit.stat_712554801"
   ],
   "trade_text": "#% increased Effect of your Mark Skills",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%你的印記技能效果"
  },
  "AssassinCoinCathasBalance1": {
   "affix": "suffix",
   "group": "AssassinCoinCathasBalance",
-  "level": 0,
+  "level": 1,
   "name": "- The Catha's Balance",
   "stats": [
    {
@@ -2264,7 +2264,7 @@
  "AssassinCoinChayulasGift1": {
   "affix": "suffix",
   "group": "PhysicalDamageTakenAsChaos",
-  "level": 0,
+  "level": 1,
   "name": "- Chayulas Gift",
   "stats": [
    {
@@ -2285,7 +2285,7 @@
  "AssassinCoinChayulasGift2": {
   "affix": "suffix",
   "group": "MaximumChaosResistance",
-  "level": 0,
+  "level": 1,
   "name": "- Chayulas Gift",
   "stats": [
    {
@@ -2306,7 +2306,7 @@
  "AssassinCoinCoalStoker1": {
   "affix": "suffix",
   "group": "AllResistances",
-  "level": 0,
+  "level": 1,
   "name": "- Coal Stoker",
   "stats": [
    {
@@ -2327,7 +2327,7 @@
  "AssassinCoinCrimsonPower1": {
   "affix": "suffix",
   "group": "AssassinCoinCrimsonPower",
-  "level": 0,
+  "level": 1,
   "name": "- Crimson Power",
   "stats": [
    {
@@ -2348,7 +2348,7 @@
  "AssassinCoinCrushingImpacts1": {
   "affix": "suffix",
   "group": "AssassinTitanCrushingImpacts",
-  "level": 0,
+  "level": 1,
   "name": "- Crushing Impacts",
   "stats": [
    {
@@ -2369,7 +2369,7 @@
  "AssassinCoinDefensiveStyles1": {
   "affix": "suffix",
   "group": "DeflectGrantsFrenzyCharge",
-  "level": 76,
+  "level": 1,
   "name": "- Defensive Styles",
   "stats": [
    {
@@ -2390,7 +2390,7 @@
  "AssassinCoinDreamersPath1": {
   "affix": "suffix",
   "group": "MinionReviveSpeed",
-  "level": 0,
+  "level": 1,
   "name": "- Dreamer's Path",
   "stats": [
    {
@@ -2411,7 +2411,7 @@
  "AssassinCoinEarthbreaker1": {
   "affix": "suffix",
   "group": "AftershockChance",
-  "level": 0,
+  "level": 1,
   "name": "- Earthbreaker",
   "stats": [
    {
@@ -2432,7 +2432,7 @@
  "AssassinCoinElementalExpression1": {
   "affix": "suffix",
   "group": "PercentageStrength",
-  "level": 0,
+  "level": 1,
   "name": "- Elemental Expression",
   "stats": [
    {
@@ -2453,7 +2453,7 @@
  "AssassinCoinElementalExpression2": {
   "affix": "suffix",
   "group": "PercentageDexterity",
-  "level": 0,
+  "level": 1,
   "name": "- Elemental Expression",
   "stats": [
    {
@@ -2474,7 +2474,7 @@
  "AssassinCoinElementalExpression3": {
   "affix": "suffix",
   "group": "PercentageIntelligence",
-  "level": 0,
+  "level": 1,
   "name": "- Elemental Expression",
   "stats": [
    {
@@ -2495,7 +2495,7 @@
  "AssassinCoinElementalExpression4": {
   "affix": "suffix",
   "group": "DamageWithTriggeredSpells",
-  "level": 0,
+  "level": 1,
   "name": "- Elemental Expression",
   "stats": [
    {
@@ -2510,13 +2510,13 @@
    "explicit.stat_3067892458"
   ],
   "trade_text": "Triggered Spells deal #% increased Spell Damage",
-  "weight": null,
+  "weight": 100,
   "zh": "觸發法術增加#%造成的法術傷害"
  },
  "AssassinCoinEndlessMunitions1": {
   "affix": "suffix",
   "group": "AdditionalProjectileChance",
-  "level": 0,
+  "level": 1,
   "name": "- Endless Munitions",
   "stats": [
    {
@@ -2537,7 +2537,7 @@
  "AssassinCoinEnduringElixers1": {
   "affix": "suffix",
   "group": "FlaskDuration",
-  "level": 0,
+  "level": 1,
   "name": "- Enduring Elixirs",
   "stats": [
    {
@@ -2552,13 +2552,13 @@
    "explicit.stat_3741323227"
   ],
   "trade_text": "#% increased Flask Effect Duration",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%藥劑效果持續時間"
  },
  "AssassinCoinEnterTheDark1": {
   "affix": "suffix",
   "group": "CriticalWeakness",
-  "level": 0,
+  "level": 1,
   "name": "- Enter the Dark",
   "stats": [
    {
@@ -2579,8 +2579,8 @@
  "AssassinCoinFarShot1": {
   "affix": "suffix",
   "group": "AssassinCoinFarShot",
-  "level": 0,
-  "name": "- Far Shot",
+  "level": 1,
+  "name": "- Point Blank",
   "stats": [
    {
     "id": "deadeye_projectile_damage_+%_final_max_as_distance_travelled_decreases",
@@ -2600,7 +2600,7 @@
  "AssassinCoinForcedOutcome1": {
   "affix": "suffix",
   "group": "AssassinCoinForcedOutcome",
-  "level": 0,
+  "level": 1,
   "name": "- Forced Outcome",
   "stats": [
    {
@@ -2633,26 +2633,28 @@
  "AssassinCoinForceofWill1": {
   "affix": "suffix",
   "group": "AssassinCoinForceofWill",
-  "level": 0,
+  "level": 1,
   "name": "- Force of Will",
   "stats": [
    {
     "id": "arcane_surge_effect_on_self_+%_per_10%_missing_mana",
     "max": 10,
     "min": 8,
-    "trade_text": null
+    "trade_text": "#% increased Effect of Arcane Surge on you per ten percent missing Mana"
    }
   ],
-  "text": null,
-  "trade": [],
-  "trade_text": null,
+  "text": "(8-10)% increased Effect of Arcane Surge on you per ten percent missing Mana",
+  "trade": [
+   "explicit.stat_4075649078"
+  ],
+  "trade_text": "#% increased Effect of Arcane Surge on you per ten percent missing Mana",
   "weight": null,
   "zh": null
  },
  "AssassinCoinForgedInFlame1": {
   "affix": "suffix",
   "group": "MaximumResistances",
-  "level": 0,
+  "level": 1,
   "name": "- Forged in Flame",
   "stats": [
    {
@@ -2673,7 +2675,7 @@
  "AssassinCoinFromtheAshes1": {
   "affix": "suffix",
   "group": "GlobalIgniteProlif",
-  "level": 76,
+  "level": 1,
   "name": "- From the Ashes",
   "stats": [
    {
@@ -2694,7 +2696,7 @@
  "AssassinCoinFuriousWellspring1": {
   "affix": "suffix",
   "group": "MaximumRage",
-  "level": 0,
+  "level": 1,
   "name": "- Furious Wellspring",
   "stats": [
    {
@@ -2709,13 +2711,13 @@
    "explicit.stat_1181501418"
   ],
   "trade_text": "# to Maximum Rage",
-  "weight": null,
+  "weight": 100,
   "zh": "#層最大盛怒"
  },
  "AssassinCoinGatheringWinds1": {
   "affix": "suffix",
   "group": "Tailwind",
-  "level": 0,
+  "level": 1,
   "name": "- Gathering Winds",
   "stats": [
    {
@@ -2736,7 +2738,7 @@
  "AssassinCoinGraspOfTheVoid1": {
   "affix": "suffix",
   "group": "DamageWithShades",
-  "level": 0,
+  "level": 1,
   "name": "- Grasp of the Void",
   "stats": [
    {
@@ -2757,7 +2759,7 @@
  "AssassinCoinGraspOfTheVoid2": {
   "affix": "suffix",
   "group": "CooldownRecovery",
-  "level": 0,
+  "level": 1,
   "name": "- Grasp of the Void",
   "stats": [
    {
@@ -2772,13 +2774,13 @@
    "explicit.stat_1004011302"
   ],
   "trade_text": "#% increased Cooldown Recovery Rate",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%冷卻時間恢復率"
  },
  "AssassinCoinGraspingWounds1": {
   "affix": "suffix",
   "group": "AssassinCoinGraspingWounds",
-  "level": 0,
+  "level": 1,
   "name": "- Grasping Wounds",
   "stats": [
    {
@@ -2799,7 +2801,7 @@
  "AssassinCoinHarmonyWithin1": {
   "affix": "suffix",
   "group": "DamageRemovedFromManaBeforeLife",
-  "level": 0,
+  "level": 1,
   "name": "- Harmony Within",
   "stats": [
    {
@@ -2814,13 +2816,13 @@
    "explicit.stat_458438597"
   ],
   "trade_text": "#% of Damage is taken from Mana before Life",
-  "weight": null,
+  "weight": 100,
   "zh": "生命值所受的#%傷害由魔力扣除"
  },
  "AssassinCoinHeavySnows1": {
   "affix": "suffix",
   "group": "ChillEffect",
-  "level": 0,
+  "level": 1,
   "name": "- Heavy Snows",
   "stats": [
    {
@@ -2841,7 +2843,7 @@
  "AssassinCoinHeraldOfTheDreamer1": {
   "affix": "suffix",
   "group": "HeraldDamage",
-  "level": 0,
+  "level": 1,
   "name": "- Herald of the Dreamer",
   "stats": [
    {
@@ -2856,13 +2858,13 @@
    "explicit.stat_21071013"
   ],
   "trade_text": "Herald Skills deal #% increased Damage",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%捷光環技能造成的傷害"
  },
  "AssassinCoinHollowFocus1": {
   "affix": "suffix",
   "group": "SkillEffectDuration",
-  "level": 0,
+  "level": 1,
   "name": "- Hollow Focus",
   "stats": [
    {
@@ -2877,13 +2879,13 @@
    "explicit.stat_3377888098"
   ],
   "trade_text": "#% increased Skill Effect Duration",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%技能效果持續時間"
  },
  "AssassinCoinHollowForm1": {
   "affix": "suffix",
   "group": "ChanceToGainAdditionalPowerCharge",
-  "level": 0,
+  "level": 1,
   "name": "- Hollow Form",
   "stats": [
    {
@@ -2904,7 +2906,7 @@
  "AssassinCoinHollowForm2": {
   "affix": "suffix",
   "group": "ChannelledSkillDamage",
-  "level": 0,
+  "level": 1,
   "name": "- Hollow Form",
   "stats": [
    {
@@ -2925,7 +2927,7 @@
  "AssassinCoinHulkingForm1": {
   "affix": "suffix",
   "group": "AssassinTitanSmallPassiveEffect",
-  "level": 79,
+  "level": 1,
   "name": "- Hulking Form",
   "stats": [
    {
@@ -2946,7 +2948,7 @@
  "AssassinCoinIAmTheBlizzard1": {
   "affix": "suffix",
   "group": "ColdDamage",
-  "level": 0,
+  "level": 1,
   "name": "- I am the Blizzard",
   "stats": [
    {
@@ -2967,7 +2969,7 @@
  "AssassinCoinIAmTheBlizzard2": {
   "affix": "suffix",
   "group": "CreateChilledGroundOnCondition",
-  "level": 0,
+  "level": 1,
   "name": "- I am the Blizzard",
   "stats": [
    {
@@ -2988,7 +2990,7 @@
  "AssassinCoinIAmTheThunder1": {
   "affix": "suffix",
   "group": "LightningDamage",
-  "level": 0,
+  "level": 1,
   "name": "- I am the Thunder",
   "stats": [
    {
@@ -3009,7 +3011,7 @@
  "AssassinCoinIAmTheThunder2": {
   "affix": "suffix",
   "group": "ShockedGroundOnShock",
-  "level": 0,
+  "level": 1,
   "name": "- I am the Thunder",
   "stats": [
    {
@@ -3030,7 +3032,7 @@
  "AssassinCoinIdolatry1": {
   "affix": "suffix",
   "group": "ReservationEfficiencyPerIdol",
-  "level": 0,
+  "level": 1,
   "name": "- Idolatry",
   "stats": [
    {
@@ -3051,7 +3053,7 @@
  "AssassinCoinIdolatry2": {
   "affix": "suffix",
   "group": "CompanionDamagePerIdol",
-  "level": 0,
+  "level": 1,
   "name": "- Idolatry",
   "stats": [
    {
@@ -3072,7 +3074,7 @@
  "AssassinCoinImpodingImpacts1": {
   "affix": "suffix",
   "group": "ArmourBreakEffect",
-  "level": 0,
+  "level": 1,
   "name": "- Imploding Impacts",
   "stats": [
    {
@@ -3093,7 +3095,7 @@
  "AssassinCoinIncessantCacophony1": {
   "affix": "suffix",
   "group": "CurseDuration",
-  "level": 0,
+  "level": 1,
   "name": "- Incessant Cacophony",
   "stats": [
    {
@@ -3114,7 +3116,7 @@
  "AssassinCoinIntoTheBreach1": {
   "affix": "suffix",
   "group": "RemnantGrantEffectTwiceChance",
-  "level": 0,
+  "level": 1,
   "name": "- Into The Breach",
   "stats": [
    {
@@ -3135,19 +3137,19 @@
  "AssassinCoinIntricateSigils1": {
   "affix": "suffix",
   "group": "AdditionalCharm",
-  "level": 0,
+  "level": 1,
   "name": "- Intricate Sigils",
   "stats": [
    {
-    "id": "local_charm_slots",
+    "id": "num_charm_slots",
     "max": 1,
     "min": 1,
     "trade_text": "Has # Charm Slot"
    }
   ],
-  "text": "Has 1 Charm Slot",
+  "text": "+1 Charm Slot",
   "trade": [
-   "explicit.stat_1416292992"
+   "explicit.stat_2582079000"
   ],
   "trade_text": "Has # Charm Slot",
   "weight": null,
@@ -3156,7 +3158,7 @@
  "AssassinCoinKeeperOfTheFlame1": {
   "affix": "suffix",
   "group": "CompanionDamage",
-  "level": 0,
+  "level": 1,
   "name": "- Keeper of the Flame",
   "stats": [
    {
@@ -3171,13 +3173,13 @@
    "explicit.stat_234296660"
   ],
   "trade_text": "Companions deal #% increased Damage",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%盟友造成的傷害"
  },
  "AssassinCoinKelarisJudgement1": {
   "affix": "suffix",
   "group": "MinionStunBuildup",
-  "level": 0,
+  "level": 1,
   "name": "- Kelari's Judgement",
   "stats": [
    {
@@ -3198,7 +3200,7 @@
  "AssassinCoinKelarisMalediction1": {
   "affix": "suffix",
   "group": "BlindEffect",
-  "level": 0,
+  "level": 1,
   "name": "- Kelari's Malediction",
   "stats": [
    {
@@ -3213,13 +3215,13 @@
    "explicit.stat_1585769763"
   ],
   "trade_text": "#% increased Blind Effect",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%致盲效果"
  },
  "AssassinCoinLeadMeThroughGrace1": {
   "affix": "suffix",
   "group": "BaseSpirit",
-  "level": 0,
+  "level": 1,
   "name": "- Lead me through Grace",
   "stats": [
    {
@@ -3262,7 +3264,7 @@
  "AssassinCoinLucidDreaming1": {
   "affix": "suffix",
   "group": "RemnantEffect",
-  "level": 0,
+  "level": 1,
   "name": "- Lucid Dreaming",
   "stats": [
    {
@@ -3283,7 +3285,7 @@
  "AssassinCoinLurkInTheShadows1": {
   "affix": "suffix",
   "group": "MaximumDarkness",
-  "level": 0,
+  "level": 1,
   "name": "- Lurk in the Shadows",
   "stats": [
    {
@@ -3304,7 +3306,7 @@
  "AssassinCoinManifestWeapon1": {
   "affix": "suffix",
   "group": "CompanionDamage",
-  "level": 0,
+  "level": 1,
   "name": "- Manifest Weapon",
   "stats": [
    {
@@ -3319,13 +3321,13 @@
    "explicit.stat_693180608"
   ],
   "trade_text": "#% increased Damage while your Companion is in your Presence",
-  "weight": null,
+  "weight": 100,
   "zh": "當你的盟友位於你的存在範圍內時，增加#%傷害"
  },
  "AssassinCoinMartialAdept1": {
   "affix": "suffix",
   "group": "AdditionalComboChance",
-  "level": 0,
+  "level": 1,
   "name": "- Martial Addept",
   "stats": [
    {
@@ -3346,7 +3348,7 @@
  "AssassinCoinMartialMaster1": {
   "affix": "suffix",
   "group": "GainCombo",
-  "level": 78,
+  "level": 1,
   "name": "- Martial Master",
   "stats": [
    {
@@ -3367,7 +3369,7 @@
  "AssassinCoinMartialMaster2": {
   "affix": "suffix",
   "group": "ShareCombo",
-  "level": 78,
+  "level": 1,
   "name": "- Martial Master",
   "stats": [
    {
@@ -3388,7 +3390,7 @@
  "AssassinCoinMeditate1": {
   "affix": "suffix",
   "group": "EnergyShieldRegeneration",
-  "level": 0,
+  "level": 1,
   "name": "- Meditate",
   "stats": [
    {
@@ -3409,7 +3411,7 @@
  "AssassinCoinMountainsplitter1": {
   "affix": "suffix",
   "group": "AreaOfEffect",
-  "level": 0,
+  "level": 1,
   "name": "- Mountainsplitter",
   "stats": [
    {
@@ -3424,13 +3426,13 @@
    "explicit.stat_4236459278"
   ],
   "trade_text": "Slam Skills you use yourself have #% increased Aftershock Area of Effect",
-  "weight": null,
+  "weight": 100,
   "zh": "你所使用的重擊技能增加#%餘震範圍效果"
  },
  "AssassinCoinMuliplyingSquallsColdLimit1": {
   "affix": "suffix",
   "group": "Limit",
-  "level": 0,
+  "level": 1,
   "name": "- Multiplying Squalls",
   "stats": [
    {
@@ -3451,7 +3453,7 @@
  "AssassinCoinMuliplyingSquallsFireLimit1": {
   "affix": "suffix",
   "group": "Limit",
-  "level": 0,
+  "level": 1,
   "name": "- Multiplying Squalls",
   "stats": [
    {
@@ -3472,7 +3474,7 @@
  "AssassinCoinMuliplyingSquallsLightningLimit1": {
   "affix": "suffix",
   "group": "Limit",
-  "level": 0,
+  "level": 1,
   "name": "- Multiplying Squalls",
   "stats": [
    {
@@ -3493,7 +3495,7 @@
  "AssassinCoinMysteriousLineage1": {
   "affix": "suffix",
   "group": "MaximumLifeIncreasePercent",
-  "level": 0,
+  "level": 1,
   "name": "- Mysterious Lineage",
   "stats": [
    {
@@ -3514,7 +3516,7 @@
  "AssassinCoinMysticAttunement1": {
   "affix": "suffix",
   "group": "AssassinRingEffect",
-  "level": 0,
+  "level": 1,
   "name": "- Mystic Attunement",
   "stats": [
    {
@@ -3535,7 +3537,7 @@
  "AssassinCoinNavirasOasis1": {
   "affix": "suffix",
   "group": "FlaskChargeGeneration",
-  "level": 0,
+  "level": 1,
   "name": "- Navira's Oasis",
   "stats": [
    {
@@ -3550,13 +3552,13 @@
    "explicit.stat_731781020"
   ],
   "trade_text": "Flasks gain # charges per Second",
-  "weight": null,
+  "weight": 800,
   "zh": "藥劑每秒獲得#充能"
  },
  "AssassinCoinNavirasWell1": {
   "affix": "suffix",
   "group": "EnergyShieldRecovery",
-  "level": 0,
+  "level": 1,
   "name": "- Navira's Well",
   "stats": [
    {
@@ -3577,7 +3579,7 @@
  "AssassinCoinNoMercy1": {
   "affix": "suffix",
   "group": "PoisonEffect",
-  "level": 0,
+  "level": 1,
   "name": "- No Mercy",
   "stats": [
    {
@@ -3592,13 +3594,13 @@
    "explicit.stat_4025030804"
   ],
   "trade_text": "#% increased Magnitude of Poison you inflict per Shade you have",
-  "weight": null,
+  "weight": 100,
   "zh": "你每擁有一道幽影，即增加#%你施加的中毒幅度"
  },
  "AssassinCoinNowandAgainEcho1": {
   "affix": "suffix",
   "group": "AssassinCoinNowandAgainEcho",
-  "level": 0,
+  "level": 1,
   "name": "- Now and Again",
   "stats": [
    {
@@ -3619,7 +3621,7 @@
  "AssassinCoinNowandAgainRepeat1": {
   "affix": "suffix",
   "group": "AssassinCoinNowandAgainRepeat",
-  "level": 76,
+  "level": 1,
   "name": "- Now and Again",
   "stats": [
    {
@@ -3668,7 +3670,7 @@
  "AssassinCoinOverwhelmingToxicity1": {
   "affix": "suffix",
   "group": "AssassinCoinOverwhelmingToxicity",
-  "level": 0,
+  "level": 1,
   "name": "- Overwhelming Toxicity",
   "stats": [
    {
@@ -3696,7 +3698,7 @@
  "AssassinCoinPenetrate1": {
   "affix": "suffix",
   "group": "AssassinCoinPenetrate",
-  "level": 0,
+  "level": 1,
   "name": "- Penetrate",
   "stats": [
    {
@@ -3715,8 +3717,8 @@
  "AssassinCoinPointBlank1": {
   "affix": "suffix",
   "group": "AssassinDeadeyePointBlank",
-  "level": 0,
-  "name": "- Point Blank",
+  "level": 1,
+  "name": "- Far Shot",
   "stats": [
    {
     "id": "deadeye_projectile_damage_+%_final_max_as_distance_travelled_increases",
@@ -3736,7 +3738,7 @@
  "AssassinCoinPrefixAdditionalMaximumImpale1": {
   "affix": "prefix",
   "group": "AdditionalMaximumImpale",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -3751,13 +3753,13 @@
    "explicit.stat_3379340589"
   ],
   "trade_text": "You can apply # Maximum Impales on targets",
-  "weight": null,
+  "weight": 100,
   "zh": "#你可以在目標身上施加的最大穿刺數量"
  },
  "AssassinCoinPrefixAdditionalMaximumImpale2": {
   "affix": "prefix",
   "group": "AdditionalMaximumImpale",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -3772,13 +3774,13 @@
    "explicit.stat_3379340589"
   ],
   "trade_text": "You can apply # Maximum Impales on targets",
-  "weight": null,
+  "weight": 100,
   "zh": "#你可以在目標身上施加的最大穿刺數量"
  },
  "AssassinCoinPrefixAilmentEffect1": {
   "affix": "prefix",
   "group": "AilmentEffect",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -3793,13 +3795,13 @@
    "explicit.stat_1303248024"
   ],
   "trade_text": "#% increased Magnitude of Ailments you inflict",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%你所施加之異常狀態的幅度"
  },
  "AssassinCoinPrefixAilmentEffect2": {
   "affix": "prefix",
   "group": "AilmentEffect",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -3814,13 +3816,13 @@
    "explicit.stat_1303248024"
   ],
   "trade_text": "#% increased Magnitude of Ailments you inflict",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%你所施加之異常狀態的幅度"
  },
  "AssassinCoinPrefixAllDefences1": {
   "affix": "prefix",
   "group": "AllDefences",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -3841,7 +3843,7 @@
  "AssassinCoinPrefixAllDefences2": {
   "affix": "prefix",
   "group": "AllDefences",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -3862,7 +3864,7 @@
  "AssassinCoinPrefixAmbushDamage1": {
   "affix": "prefix",
   "group": "AmbushDamage",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -3877,13 +3879,13 @@
    "explicit.stat_4245807640"
   ],
   "trade_text": "#% increased Damage with Ambushing Skills",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%伏擊技能的傷害"
  },
  "AssassinCoinPrefixAmbushDamage2": {
   "affix": "prefix",
   "group": "AmbushDamage",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -3898,13 +3900,13 @@
    "explicit.stat_4245807640"
   ],
   "trade_text": "#% increased Damage with Ambushing Skills",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%伏擊技能的傷害"
  },
  "AssassinCoinPrefixAreaOfEffect1": {
   "affix": "prefix",
   "group": "AreaOfEffect",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -3919,13 +3921,13 @@
    "explicit.stat_280731498"
   ],
   "trade_text": "#% increased Area of Effect",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%範圍效果"
  },
  "AssassinCoinPrefixAreaOfEffect2": {
   "affix": "prefix",
   "group": "AreaOfEffect",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -3940,13 +3942,13 @@
    "explicit.stat_280731498"
   ],
   "trade_text": "#% increased Area of Effect",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%範圍效果"
  },
  "AssassinCoinPrefixAttackDamage1": {
   "affix": "prefix",
   "group": "AttackDamage",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -3961,13 +3963,13 @@
    "explicit.stat_2843214518"
   ],
   "trade_text": "#% increased Attack Damage",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%攻擊傷害"
  },
  "AssassinCoinPrefixAttackDamage2": {
   "affix": "prefix",
   "group": "AttackDamage",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -3982,13 +3984,13 @@
    "explicit.stat_2843214518"
   ],
   "trade_text": "#% increased Attack Damage",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%攻擊傷害"
  },
  "AssassinCoinPrefixBeltFlaskRecovery1": {
   "affix": "prefix",
   "group": "BeltFlaskRecovery",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4009,7 +4011,7 @@
  "AssassinCoinPrefixBeltFlaskRecovery2": {
   "affix": "prefix",
   "group": "BeltFlaskRecovery",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4030,7 +4032,7 @@
  "AssassinCoinPrefixBlindEffect1": {
   "affix": "prefix",
   "group": "BlindEffect",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4045,13 +4047,13 @@
    "explicit.stat_1585769763"
   ],
   "trade_text": "#% increased Blind Effect",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%致盲效果"
  },
  "AssassinCoinPrefixBlindEffect2": {
   "affix": "prefix",
   "group": "BlindEffect",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4066,13 +4068,13 @@
    "explicit.stat_1585769763"
   ],
   "trade_text": "#% increased Blind Effect",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%致盲效果"
  },
  "AssassinCoinPrefixChaosDamage1": {
   "affix": "prefix",
   "group": "ChaosDamage",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4093,7 +4095,7 @@
  "AssassinCoinPrefixChaosDamage2": {
   "affix": "prefix",
   "group": "ChaosDamage",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4114,7 +4116,7 @@
  "AssassinCoinPrefixChaosResistance1": {
   "affix": "prefix",
   "group": "ChaosResistance",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4135,7 +4137,7 @@
  "AssassinCoinPrefixChaosResistance2": {
   "affix": "prefix",
   "group": "ChaosResistance",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4156,7 +4158,7 @@
  "AssassinCoinPrefixColdResistance1": {
   "affix": "prefix",
   "group": "ColdResistance",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4171,13 +4173,13 @@
    "explicit.stat_4220027924"
   ],
   "trade_text": "#% to Cold Resistance",
-  "weight": null,
+  "weight": 1000,
   "zh": "#%冰冷抗性"
  },
  "AssassinCoinPrefixColdResistance2": {
   "affix": "prefix",
   "group": "ColdResistance",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4192,13 +4194,13 @@
    "explicit.stat_4220027924"
   ],
   "trade_text": "#% to Cold Resistance",
-  "weight": null,
+  "weight": 1000,
   "zh": "#%冰冷抗性"
  },
  "AssassinCoinPrefixCriticalStrikeChance1": {
   "affix": "prefix",
   "group": "CriticalStrikeChanceIncrease",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4213,13 +4215,13 @@
    "explicit.stat_587431675"
   ],
   "trade_text": "#% increased Critical Hit Chance",
-  "weight": null,
+  "weight": 1000,
   "zh": "增加#%暴擊率"
  },
  "AssassinCoinPrefixCriticalStrikeChance2": {
   "affix": "prefix",
   "group": "CriticalStrikeChanceIncrease",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4234,13 +4236,13 @@
    "explicit.stat_587431675"
   ],
   "trade_text": "#% increased Critical Hit Chance",
-  "weight": null,
+  "weight": 1000,
   "zh": "增加#%暴擊率"
  },
  "AssassinCoinPrefixCriticalStrikeMultiplier1": {
   "affix": "prefix",
   "group": "CriticalStrikeMultiplier",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4255,13 +4257,13 @@
    "explicit.stat_3556824919"
   ],
   "trade_text": "#% increased Critical Damage Bonus",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%暴擊傷害加成"
  },
  "AssassinCoinPrefixCriticalStrikeMultiplier2": {
   "affix": "prefix",
   "group": "CriticalStrikeMultiplier",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4276,13 +4278,13 @@
    "explicit.stat_3556824919"
   ],
   "trade_text": "#% increased Critical Damage Bonus",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%暴擊傷害加成"
  },
  "AssassinCoinPrefixCurseEffect1": {
   "affix": "prefix",
   "group": "CurseEffectiveness",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4297,13 +4299,13 @@
    "explicit.stat_2353576063"
   ],
   "trade_text": "#% increased Curse Magnitudes",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%詛咒幅度"
  },
  "AssassinCoinPrefixCurseEffect2": {
   "affix": "prefix",
   "group": "CurseEffectiveness",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4318,13 +4320,13 @@
    "explicit.stat_2353576063"
   ],
   "trade_text": "#% increased Curse Magnitudes",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%詛咒幅度"
  },
  "AssassinCoinPrefixDamageVsRareOrUnique1": {
   "affix": "prefix",
   "group": "DamageVsRareOrUnique",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4339,13 +4341,13 @@
    "explicit.stat_1852872083"
   ],
   "trade_text": "#% increased Damage with Hits against Rare and Unique Enemies",
-  "weight": null,
+  "weight": 100,
   "zh": "擊中對稀有和傳奇增加#%傷害"
  },
  "AssassinCoinPrefixDamageVsRareOrUnique2": {
   "affix": "prefix",
   "group": "DamageVsRareOrUnique",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4360,13 +4362,13 @@
    "explicit.stat_1852872083"
   ],
   "trade_text": "#% increased Damage with Hits against Rare and Unique Enemies",
-  "weight": null,
+  "weight": 100,
   "zh": "擊中對稀有和傳奇增加#%傷害"
  },
  "AssassinCoinPrefixDamageWithShades1": {
   "affix": "prefix",
   "group": "DamageWithShades",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4387,7 +4389,7 @@
  "AssassinCoinPrefixDamageWithShades2": {
   "affix": "prefix",
   "group": "DamageWithShades",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4408,7 +4410,7 @@
  "AssassinCoinPrefixDamageasExtraCold1": {
   "affix": "prefix",
   "group": "MartialWeaponGainedDamage",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4429,7 +4431,7 @@
  "AssassinCoinPrefixDamageasExtraCold2": {
   "affix": "prefix",
   "group": "MartialWeaponGainedDamage",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4450,7 +4452,7 @@
  "AssassinCoinPrefixDamageasExtraFire1": {
   "affix": "prefix",
   "group": "MartialWeaponGainedDamage",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4471,7 +4473,7 @@
  "AssassinCoinPrefixDamageasExtraFire2": {
   "affix": "prefix",
   "group": "MartialWeaponGainedDamage",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4492,7 +4494,7 @@
  "AssassinCoinPrefixDamageasExtraLightning1": {
   "affix": "prefix",
   "group": "MartialWeaponGainedDamage",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4513,7 +4515,7 @@
  "AssassinCoinPrefixDamageasExtraLightning2": {
   "affix": "prefix",
   "group": "MartialWeaponGainedDamage",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4534,7 +4536,7 @@
  "AssassinCoinPrefixDamagingAilmentDuration1": {
   "affix": "prefix",
   "group": "DamagingAilmentDuration",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4549,13 +4551,13 @@
    "explicit.stat_1829102168"
   ],
   "trade_text": "#% increased Duration of Damaging Ailments on Enemies",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%敵人身上的傷害型異常狀態持續時間"
  },
  "AssassinCoinPrefixDamagingAilmentDuration2": {
   "affix": "prefix",
   "group": "DamagingAilmentDuration",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4570,13 +4572,13 @@
    "explicit.stat_1829102168"
   ],
   "trade_text": "#% increased Duration of Damaging Ailments on Enemies",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%敵人身上的傷害型異常狀態持續時間"
  },
  "AssassinCoinPrefixDexterity1": {
   "affix": "prefix",
   "group": "Dexterity",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4597,7 +4599,7 @@
  "AssassinCoinPrefixDexterity2": {
   "affix": "prefix",
   "group": "Dexterity",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4618,7 +4620,7 @@
  "AssassinCoinPrefixElectrocuteDamageIncrease1": {
   "affix": "prefix",
   "group": "ElectrocuteDamageIncrease",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4639,7 +4641,7 @@
  "AssassinCoinPrefixElectrocuteDamageIncrease2": {
   "affix": "prefix",
   "group": "ElectrocuteDamageIncrease",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4660,7 +4662,7 @@
  "AssassinCoinPrefixElectrocuteDuration1": {
   "affix": "prefix",
   "group": "ElectrocuteDuration",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4681,7 +4683,7 @@
  "AssassinCoinPrefixElectrocuteDuration2": {
   "affix": "prefix",
   "group": "ElectrocuteDuration",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4702,7 +4704,7 @@
  "AssassinCoinPrefixElementalDamagePercent1": {
   "affix": "prefix",
   "group": "ElementalDamagePercent",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4717,13 +4719,13 @@
    "explicit.stat_3141070085"
   ],
   "trade_text": "#% increased Elemental Damage",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%元素傷害"
  },
  "AssassinCoinPrefixElementalDamagePercent2": {
   "affix": "prefix",
   "group": "ElementalDamagePercent",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4738,13 +4740,13 @@
    "explicit.stat_3141070085"
   ],
   "trade_text": "#% increased Elemental Damage",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%元素傷害"
  },
  "AssassinCoinPrefixElementalPenetration1": {
   "affix": "prefix",
   "group": "ElementalPenetration",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4765,7 +4767,7 @@
  "AssassinCoinPrefixElementalPenetration2": {
   "affix": "prefix",
   "group": "ElementalPenetration",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4786,7 +4788,7 @@
  "AssassinCoinPrefixEnergyGeneration1": {
   "affix": "prefix",
   "group": "Energy",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4801,13 +4803,13 @@
    "explicit.stat_4236566306"
   ],
   "trade_text": "Meta Skills gain #% increased Energy",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%主要技能獲得能量"
  },
  "AssassinCoinPrefixEnergyGeneration2": {
   "affix": "prefix",
   "group": "Energy",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4822,13 +4824,13 @@
    "explicit.stat_4236566306"
   ],
   "trade_text": "Meta Skills gain #% increased Energy",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%主要技能獲得能量"
  },
  "AssassinCoinPrefixEnergyShieldDelay1": {
   "affix": "prefix",
   "group": "EnergyShieldDelay",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4843,13 +4845,13 @@
    "explicit.stat_1782086450"
   ],
   "trade_text": "#% faster start of Energy Shield Recharge",
-  "weight": null,
+  "weight": 100,
   "zh": "能量護盾開始充能速度加快#%"
  },
  "AssassinCoinPrefixEnergyShieldDelay2": {
   "affix": "prefix",
   "group": "EnergyShieldDelay",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4864,13 +4866,13 @@
    "explicit.stat_1782086450"
   ],
   "trade_text": "#% faster start of Energy Shield Recharge",
-  "weight": null,
+  "weight": 100,
   "zh": "能量護盾開始充能速度加快#%"
  },
  "AssassinCoinPrefixEvasionAppliesToDeflection1": {
   "affix": "prefix",
   "group": "EvasionAppliesToDeflection",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4891,7 +4893,7 @@
  "AssassinCoinPrefixEvasionAppliesToDeflection2": {
   "affix": "prefix",
   "group": "EvasionAppliesToDeflection",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4912,7 +4914,7 @@
  "AssassinCoinPrefixExertedAttackDamage1": {
   "affix": "prefix",
   "group": "ExertedAttackDamage",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4927,13 +4929,13 @@
    "explicit.stat_1569101201"
   ],
   "trade_text": "Empowered Attacks deal #% increased Damage",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%強化攻擊造成的傷害"
  },
  "AssassinCoinPrefixExertedAttackDamage2": {
   "affix": "prefix",
   "group": "ExertedAttackDamage",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4948,13 +4950,13 @@
    "explicit.stat_1569101201"
   ],
   "trade_text": "Empowered Attacks deal #% increased Damage",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%強化攻擊造成的傷害"
  },
  "AssassinCoinPrefixFasterAilmentDamageForJewel1": {
   "affix": "prefix",
   "group": "FasterAilmentDamage",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4969,13 +4971,13 @@
    "explicit.stat_538241406"
   ],
   "trade_text": "Damaging Ailments deal damage #% faster",
-  "weight": null,
+  "weight": 100,
   "zh": "傷害型異常狀態造成傷害加速#%"
  },
  "AssassinCoinPrefixFasterAilmentDamageForJewel2": {
   "affix": "prefix",
   "group": "FasterAilmentDamage",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -4990,13 +4992,13 @@
    "explicit.stat_538241406"
   ],
   "trade_text": "Damaging Ailments deal damage #% faster",
-  "weight": null,
+  "weight": 100,
   "zh": "傷害型異常狀態造成傷害加速#%"
  },
  "AssassinCoinPrefixFireResistance1": {
   "affix": "prefix",
   "group": "FireResistance",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5011,13 +5013,13 @@
    "explicit.stat_3372524247"
   ],
   "trade_text": "#% to Fire Resistance",
-  "weight": null,
+  "weight": 1000,
   "zh": "#%火焰抗性"
  },
  "AssassinCoinPrefixFireResistance2": {
   "affix": "prefix",
   "group": "FireResistance",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5032,13 +5034,13 @@
    "explicit.stat_3372524247"
   ],
   "trade_text": "#% to Fire Resistance",
-  "weight": null,
+  "weight": 1000,
   "zh": "#%火焰抗性"
  },
  "AssassinCoinPrefixFreezeDamageIncrease1": {
   "affix": "prefix",
   "group": "FreezeDamageIncrease",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5053,13 +5055,13 @@
    "explicit.stat_473429811"
   ],
   "trade_text": "#% increased Freeze Buildup",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%冰凍累積"
  },
  "AssassinCoinPrefixFreezeDamageIncrease2": {
   "affix": "prefix",
   "group": "FreezeDamageIncrease",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5074,13 +5076,13 @@
    "explicit.stat_473429811"
   ],
   "trade_text": "#% increased Freeze Buildup",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%冰凍累積"
  },
  "AssassinCoinPrefixFreezeDuration1": {
   "affix": "prefix",
   "group": "FreezeDuration",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5101,7 +5103,7 @@
  "AssassinCoinPrefixFreezeDuration2": {
   "affix": "prefix",
   "group": "FreezeDuration",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5122,7 +5124,7 @@
  "AssassinCoinPrefixGlobalCooldownRecovery1": {
   "affix": "prefix",
   "group": "CooldownRecovery",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5137,13 +5139,13 @@
    "explicit.stat_1004011302"
   ],
   "trade_text": "#% increased Cooldown Recovery Rate",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%冷卻時間恢復率"
  },
  "AssassinCoinPrefixGlobalCooldownRecovery2": {
   "affix": "prefix",
   "group": "CooldownRecovery",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5158,13 +5160,13 @@
    "explicit.stat_1004011302"
   ],
   "trade_text": "#% increased Cooldown Recovery Rate",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%冷卻時間恢復率"
  },
  "AssassinCoinPrefixGlobalEnergyShieldPercent1": {
   "affix": "prefix",
   "group": "EnergyShieldPercent",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5179,13 +5181,13 @@
    "explicit.stat_2482852589"
   ],
   "trade_text": "#% increased maximum Energy Shield",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%最大能量護盾"
  },
  "AssassinCoinPrefixGlobalEnergyShieldPercent2": {
   "affix": "prefix",
   "group": "EnergyShieldPercent",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5200,13 +5202,13 @@
    "explicit.stat_2482852589"
   ],
   "trade_text": "#% increased maximum Energy Shield",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%最大能量護盾"
  },
  "AssassinCoinPrefixGlobalEvasionRatingPercent1": {
   "affix": "prefix",
   "group": "EvasionRatingPercent",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5221,13 +5223,13 @@
    "explicit.stat_2106365538"
   ],
   "trade_text": "#% increased Evasion Rating",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%閃避值"
  },
  "AssassinCoinPrefixGlobalEvasionRatingPercent2": {
   "affix": "prefix",
   "group": "EvasionRatingPercent",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5242,13 +5244,13 @@
    "explicit.stat_2106365538"
   ],
   "trade_text": "#% increased Evasion Rating",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%閃避值"
  },
  "AssassinCoinPrefixGloryGeneration1": {
   "affix": "prefix",
   "group": "GloryGeneration",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5269,7 +5271,7 @@
  "AssassinCoinPrefixGloryGeneration2": {
   "affix": "prefix",
   "group": "GloryGeneration",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5290,7 +5292,7 @@
  "AssassinCoinPrefixImpaleEffect1": {
   "affix": "prefix",
   "group": "ImpaleEffect",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5305,13 +5307,13 @@
    "explicit.stat_859094198"
   ],
   "trade_text": "#% increased Impale Magnitude",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%穿刺幅度"
  },
  "AssassinCoinPrefixImpaleEffect2": {
   "affix": "prefix",
   "group": "ImpaleEffect",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5326,13 +5328,13 @@
    "explicit.stat_859094198"
   ],
   "trade_text": "#% increased Impale Magnitude",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%穿刺幅度"
  },
  "AssassinCoinPrefixImpaleSurpassingChanceExtraction1": {
   "affix": "prefix",
   "group": "ImpaleSurpassingChanceExtraction",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5347,13 +5349,13 @@
    "explicit.stat_2158964500"
   ],
   "trade_text": "#% Surpassing chance to extract an additional Impale",
-  "weight": null,
+  "weight": 100,
   "zh": "#%滿溢機率穿刺可以被額外抽取一次"
  },
  "AssassinCoinPrefixImpaleSurpassingChanceExtraction2": {
   "affix": "prefix",
   "group": "ImpaleSurpassingChanceExtraction",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5368,13 +5370,13 @@
    "explicit.stat_2158964500"
   ],
   "trade_text": "#% Surpassing chance to extract an additional Impale",
-  "weight": null,
+  "weight": 100,
   "zh": "#%滿溢機率穿刺可以被額外抽取一次"
  },
  "AssassinCoinPrefixIncreasedAccuracyPercent1": {
   "affix": "prefix",
   "group": "IncreasedAccuracyPercent",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5389,13 +5391,13 @@
    "explicit.stat_624954515"
   ],
   "trade_text": "#% increased Accuracy Rating",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%命中值"
  },
  "AssassinCoinPrefixIncreasedAccuracyPercent2": {
   "affix": "prefix",
   "group": "IncreasedAccuracyPercent",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5410,13 +5412,13 @@
    "explicit.stat_624954515"
   ],
   "trade_text": "#% increased Accuracy Rating",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%命中值"
  },
  "AssassinCoinPrefixIncreasedAilmentThreshold1": {
   "affix": "prefix",
   "group": "AilmentThreshold",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5431,13 +5433,13 @@
    "explicit.stat_3544800472"
   ],
   "trade_text": "#% increased Elemental Ailment Threshold",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%元素異常狀態門檻"
  },
  "AssassinCoinPrefixIncreasedAilmentThreshold2": {
   "affix": "prefix",
   "group": "AilmentThreshold",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5452,13 +5454,13 @@
    "explicit.stat_3544800472"
   ],
   "trade_text": "#% increased Elemental Ailment Threshold",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%元素異常狀態門檻"
  },
  "AssassinCoinPrefixIncreasedBlockChance1": {
   "affix": "prefix",
   "group": "IncreasedBlockChance",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5473,13 +5475,13 @@
    "explicit.stat_4147897060"
   ],
   "trade_text": "#% increased Block chance",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%格擋率"
  },
  "AssassinCoinPrefixIncreasedBlockChance2": {
   "affix": "prefix",
   "group": "IncreasedBlockChance",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5494,13 +5496,13 @@
    "explicit.stat_4147897060"
   ],
   "trade_text": "#% increased Block chance",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%格擋率"
  },
  "AssassinCoinPrefixIncreasedStunThreshold1": {
   "affix": "prefix",
   "group": "IncreasedStunThreshold",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5515,13 +5517,13 @@
    "explicit.stat_680068163"
   ],
   "trade_text": "#% increased Stun Threshold",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%暈眩門檻"
  },
  "AssassinCoinPrefixIncreasedStunThreshold2": {
   "affix": "prefix",
   "group": "IncreasedStunThreshold",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5536,13 +5538,13 @@
    "explicit.stat_680068163"
   ],
   "trade_text": "#% increased Stun Threshold",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%暈眩門檻"
  },
  "AssassinCoinPrefixIntelligence1": {
   "affix": "prefix",
   "group": "Intelligence",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5563,7 +5565,7 @@
  "AssassinCoinPrefixIntelligence2": {
   "affix": "prefix",
   "group": "Intelligence",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5584,7 +5586,7 @@
  "AssassinCoinPrefixLifeLeechAmount1": {
   "affix": "prefix",
   "group": "LifeLeech",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5599,13 +5601,13 @@
    "explicit.stat_2112395885"
   ],
   "trade_text": "#% increased amount of Life Leeched",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%生命偷取量"
  },
  "AssassinCoinPrefixLifeLeechAmount2": {
   "affix": "prefix",
   "group": "LifeLeech",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5620,13 +5622,13 @@
    "explicit.stat_2112395885"
   ],
   "trade_text": "#% increased amount of Life Leeched",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%生命偷取量"
  },
  "AssassinCoinPrefixLifeRecoupForJewel1": {
   "affix": "prefix",
   "group": "DamageTakenGainedAsLife",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5641,13 +5643,13 @@
    "explicit.stat_1444556985"
   ],
   "trade_text": "#% of Damage taken Recouped as Life",
-  "weight": null,
+  "weight": 100,
   "zh": "承受的#%傷害補償為生命"
  },
  "AssassinCoinPrefixLifeRecoupForJewel2": {
   "affix": "prefix",
   "group": "DamageTakenGainedAsLife",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5662,13 +5664,13 @@
    "explicit.stat_1444556985"
   ],
   "trade_text": "#% of Damage taken Recouped as Life",
-  "weight": null,
+  "weight": 100,
   "zh": "承受的#%傷害補償為生命"
  },
  "AssassinCoinPrefixLifeRegenerationRate1": {
   "affix": "prefix",
   "group": "LifeRegenerationRate",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5683,13 +5685,13 @@
    "explicit.stat_44972811"
   ],
   "trade_text": "#% increased Life Regeneration rate",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%生命回復率"
  },
  "AssassinCoinPrefixLifeRegenerationRate2": {
   "affix": "prefix",
   "group": "LifeRegenerationRate",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5704,13 +5706,13 @@
    "explicit.stat_44972811"
   ],
   "trade_text": "#% increased Life Regeneration rate",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%生命回復率"
  },
  "AssassinCoinPrefixLightningResistance1": {
   "affix": "prefix",
   "group": "LightningResistance",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5725,13 +5727,13 @@
    "explicit.stat_1671376347"
   ],
   "trade_text": "#% to Lightning Resistance",
-  "weight": null,
+  "weight": 1000,
   "zh": "#%閃電抗性"
  },
  "AssassinCoinPrefixLightningResistance2": {
   "affix": "prefix",
   "group": "LightningResistance",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5746,13 +5748,13 @@
    "explicit.stat_1671376347"
   ],
   "trade_text": "#% to Lightning Resistance",
-  "weight": null,
+  "weight": 1000,
   "zh": "#%閃電抗性"
  },
  "AssassinCoinPrefixManaCostEfficiency1": {
   "affix": "prefix",
   "group": "ManaCostEfficiency",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5773,7 +5775,7 @@
  "AssassinCoinPrefixManaCostEfficiency2": {
   "affix": "prefix",
   "group": "ManaCostEfficiency",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5794,7 +5796,7 @@
  "AssassinCoinPrefixManaRegeneration1": {
   "affix": "prefix",
   "group": "ManaRegeneration",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5815,7 +5817,7 @@
  "AssassinCoinPrefixManaRegeneration2": {
   "affix": "prefix",
   "group": "ManaRegeneration",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5836,7 +5838,7 @@
  "AssassinCoinPrefixMarkEffect1": {
   "affix": "prefix",
   "group": "CurseEffectiveness",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5851,13 +5853,13 @@
    "explicit.stat_712554801"
   ],
   "trade_text": "#% increased Effect of your Mark Skills",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%你的印記技能效果"
  },
  "AssassinCoinPrefixMarkEffect2": {
   "affix": "prefix",
   "group": "CurseEffectiveness",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5872,13 +5874,13 @@
    "explicit.stat_712554801"
   ],
   "trade_text": "#% increased Effect of your Mark Skills",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%你的印記技能效果"
  },
  "AssassinCoinPrefixMaximumDarkness1": {
   "affix": "prefix",
   "group": "MaximumDarkness",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5899,7 +5901,7 @@
  "AssassinCoinPrefixMaximumDarkness2": {
   "affix": "prefix",
   "group": "MaximumDarkness",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5920,7 +5922,7 @@
  "AssassinCoinPrefixMaximumLifeIncreasePercent1": {
   "affix": "prefix",
   "group": "MaximumLifeIncreasePercent",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5941,7 +5943,7 @@
  "AssassinCoinPrefixMaximumLifeIncreasePercent2": {
   "affix": "prefix",
   "group": "MaximumLifeIncreasePercent",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5962,7 +5964,7 @@
  "AssassinCoinPrefixMaximumLifeOnKillPercent1": {
   "affix": "prefix",
   "group": "MaximumLifeOnKillPercent",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5977,13 +5979,13 @@
    "explicit.stat_2023107756"
   ],
   "trade_text": "Recover #% of maximum Life on Kill",
-  "weight": null,
+  "weight": 100,
   "zh": "擊殺時恢復#%生命"
  },
  "AssassinCoinPrefixMaximumLifeOnKillPercent2": {
   "affix": "prefix",
   "group": "MaximumLifeOnKillPercent",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -5998,13 +6000,13 @@
    "explicit.stat_2023107756"
   ],
   "trade_text": "Recover #% of maximum Life on Kill",
-  "weight": null,
+  "weight": 100,
   "zh": "擊殺時恢復#%生命"
  },
  "AssassinCoinPrefixMaximumManaIncreasePercent1": {
   "affix": "prefix",
   "group": "MaximumManaIncreasePercent",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6025,7 +6027,7 @@
  "AssassinCoinPrefixMaximumManaIncreasePercent2": {
   "affix": "prefix",
   "group": "MaximumManaIncreasePercent",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6046,7 +6048,7 @@
  "AssassinCoinPrefixMaximumManaOnKillPercent1": {
   "affix": "prefix",
   "group": "MaximumManaOnKillPercent",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6067,7 +6069,7 @@
  "AssassinCoinPrefixMaximumManaOnKillPercent2": {
   "affix": "prefix",
   "group": "MaximumManaOnKillPercent",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6088,7 +6090,7 @@
  "AssassinCoinPrefixMovementSpeedWhileStealth1": {
   "affix": "prefix",
   "group": "MovementSpeedWhileStealth",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6109,7 +6111,7 @@
  "AssassinCoinPrefixMovementSpeedWhileStealth2": {
   "affix": "prefix",
   "group": "MovementSpeedWhileStealth",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6130,7 +6132,7 @@
  "AssassinCoinPrefixMovementVelocity1": {
   "affix": "prefix",
   "group": "MovementVelocity",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6151,7 +6153,7 @@
  "AssassinCoinPrefixMovementVelocity2": {
   "affix": "prefix",
   "group": "MovementVelocity",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6172,7 +6174,7 @@
  "AssassinCoinPrefixPhysicalDamagePercent1": {
   "affix": "prefix",
   "group": "PhysicalDamagePercent",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6187,13 +6189,13 @@
    "explicit.stat_1310194496"
   ],
   "trade_text": "#% increased Global Physical Damage",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%全域物理傷害"
  },
  "AssassinCoinPrefixPhysicalDamagePercent2": {
   "affix": "prefix",
   "group": "PhysicalDamagePercent",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6208,13 +6210,13 @@
    "explicit.stat_1310194496"
   ],
   "trade_text": "#% increased Global Physical Damage",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%全域物理傷害"
  },
  "AssassinCoinPrefixPinBuildup1": {
   "affix": "prefix",
   "group": "PinBuildup",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6229,13 +6231,13 @@
    "explicit.stat_3473929743"
   ],
   "trade_text": "#% increased Pin Buildup",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%釘身累積"
  },
  "AssassinCoinPrefixPinBuildup2": {
   "affix": "prefix",
   "group": "PinBuildup",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6250,13 +6252,13 @@
    "explicit.stat_3473929743"
   ],
   "trade_text": "#% increased Pin Buildup",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%釘身累積"
  },
  "AssassinCoinPrefixPinDuration1": {
   "affix": "prefix",
   "group": "PinDuration",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6277,7 +6279,7 @@
  "AssassinCoinPrefixPinDuration2": {
   "affix": "prefix",
   "group": "PinDuration",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6298,7 +6300,7 @@
  "AssassinCoinPrefixProjectileSpeed1": {
   "affix": "prefix",
   "group": "ProjectileSpeed",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6313,13 +6315,13 @@
    "explicit.stat_3759663284"
   ],
   "trade_text": "#% increased Projectile Speed",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%投射物速度"
  },
  "AssassinCoinPrefixProjectileSpeed2": {
   "affix": "prefix",
   "group": "ProjectileSpeed",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6334,13 +6336,13 @@
    "explicit.stat_3759663284"
   ],
   "trade_text": "#% increased Projectile Speed",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%投射物速度"
  },
  "AssassinCoinPrefixRemnantEffect1": {
   "affix": "prefix",
   "group": "RemnantEffect",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6361,7 +6363,7 @@
  "AssassinCoinPrefixRemnantEffect2": {
   "affix": "prefix",
   "group": "RemnantEffect",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6382,7 +6384,7 @@
  "AssassinCoinPrefixRemnantPickupRadiusIncrease1": {
   "affix": "prefix",
   "group": "RemnantPickupRadius",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6403,7 +6405,7 @@
  "AssassinCoinPrefixRemnantPickupRadiusIncrease2": {
   "affix": "prefix",
   "group": "RemnantPickupRadius",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6424,7 +6426,7 @@
  "AssassinCoinPrefixShadeDuration1": {
   "affix": "prefix",
   "group": "ShadeDuration",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6439,13 +6441,13 @@
    "explicit.stat_2401517567"
   ],
   "trade_text": "#% increased Shade duration",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%幽影持續時間"
  },
  "AssassinCoinPrefixShadeDuration2": {
   "affix": "prefix",
   "group": "ShadeDuration",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6460,13 +6462,13 @@
    "explicit.stat_2401517567"
   ],
   "trade_text": "#% increased Shade duration",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%幽影持續時間"
  },
  "AssassinCoinPrefixShadeLife1": {
   "affix": "prefix",
   "group": "ShadeLife",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6481,13 +6483,13 @@
    "explicit.stat_3725547027"
   ],
   "trade_text": "Shades have #% increased maximum Life",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%幽影最大生命"
  },
  "AssassinCoinPrefixShadeLife2": {
   "affix": "prefix",
   "group": "ShadeLife",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6502,13 +6504,13 @@
    "explicit.stat_3725547027"
   ],
   "trade_text": "Shades have #% increased maximum Life",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%幽影最大生命"
  },
  "AssassinCoinPrefixSkillEffectDuration1": {
   "affix": "prefix",
   "group": "SkillEffectDuration",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6523,13 +6525,13 @@
    "explicit.stat_3377888098"
   ],
   "trade_text": "#% increased Skill Effect Duration",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%技能效果持續時間"
  },
  "AssassinCoinPrefixSkillEffectDuration2": {
   "affix": "prefix",
   "group": "SkillEffectDuration",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6544,13 +6546,13 @@
    "explicit.stat_3377888098"
   ],
   "trade_text": "#% increased Skill Effect Duration",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%技能效果持續時間"
  },
  "AssassinCoinPrefixStrength1": {
   "affix": "prefix",
   "group": "Strength",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6571,7 +6573,7 @@
  "AssassinCoinPrefixStrength2": {
   "affix": "prefix",
   "group": "Strength",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6592,7 +6594,7 @@
  "AssassinCoinPrefixStunDamageIncrease1": {
   "affix": "prefix",
   "group": "StunDamageIncrease",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6607,13 +6609,13 @@
    "explicit.stat_239367161"
   ],
   "trade_text": "#% increased Stun Buildup",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%暈眩累積"
  },
  "AssassinCoinPrefixStunDamageIncrease2": {
   "affix": "prefix",
   "group": "StunDamageIncrease",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6628,13 +6630,13 @@
    "explicit.stat_239367161"
   ],
   "trade_text": "#% increased Stun Buildup",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%暈眩累積"
  },
  "AssassinCoinPrefixWarcrySpeed1": {
   "affix": "prefix",
   "group": "WarcrySpeed",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6649,13 +6651,13 @@
    "explicit.stat_1316278494"
   ],
   "trade_text": "#% increased Warcry Speed",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%戰吼速度"
  },
  "AssassinCoinPrefixWarcrySpeed2": {
   "affix": "prefix",
   "group": "WarcrySpeed",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6670,13 +6672,13 @@
    "explicit.stat_1316278494"
   ],
   "trade_text": "#% increased Warcry Speed",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%戰吼速度"
  },
  "AssassinCoinPrefixWitheredEffect1": {
   "affix": "prefix",
   "group": "WitheredEffect",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6691,13 +6693,13 @@
    "explicit.stat_3973629633"
   ],
   "trade_text": "#% increased Withered Magnitude",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%凋零幅度"
  },
  "AssassinCoinPrefixWitheredEffect2": {
   "affix": "prefix",
   "group": "WitheredEffect",
-  "level": 0,
+  "level": 1,
   "name": "",
   "stats": [
    {
@@ -6712,32 +6714,34 @@
    "explicit.stat_3973629633"
   ],
   "trade_text": "#% increased Withered Magnitude",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%凋零幅度"
  },
  "AssassinCoinPriceofPower1": {
   "affix": "suffix",
   "group": "AssassinCoinPriceofPower",
-  "level": 0,
+  "level": 1,
   "name": "- Price of Power",
   "stats": [
    {
     "id": "ascendancy_lich_spells_consume_power_charges_for_spell_damage_+%_final",
     "max": 15,
     "min": 10,
-    "trade_text": null
+    "trade_text": "Spells which do not already consume Power Charges consume a Power Charge if able to deal #% more Damage"
    }
   ],
-  "text": null,
-  "trade": [],
-  "trade_text": null,
+  "text": "Spells which do not already consume Power Charges consume a Power Charge if able to deal (10-15)% more Damage",
+  "trade": [
+   "explicit.stat_582172718"
+  ],
+  "trade_text": "Spells which do not already consume Power Charges consume a Power Charge if able to deal #% more Damage",
   "weight": null,
   "zh": null
  },
  "AssassinCoinProtectMeFromHarm1": {
   "affix": "suffix",
   "group": "EvasionRatingAsExtraArmour",
-  "level": 0,
+  "level": 1,
   "name": "- Protect me from Harm",
   "stats": [
    {
@@ -6755,35 +6759,10 @@
   "weight": null,
   "zh": "獲得等同於#%閃避值的額外護甲值"
  },
- "AssassinCoinPyromanticPact1": {
-  "affix": "suffix",
-  "group": "AssassinCoinPyromanticPact",
-  "level": 0,
-  "name": "- Pyromantic Pact",
-  "stats": [
-   {
-    "id": "pyromantic_pact_all_damage_%_to_gain_as_fire_to_grant_to_non_channelling_spells_per_100_current_mana",
-    "max": 1,
-    "min": 1,
-    "trade_text": null
-   },
-   {
-    "id": "pyromantic_pact_max_mana_permyriad_to_add_to_non_channelled_spell_mana_cost",
-    "max": 2,
-    "min": 2,
-    "trade_text": null
-   }
-  ],
-  "text": null,
-  "trade": [],
-  "trade_text": null,
-  "weight": null,
-  "zh": null
- },
  "AssassinCoinReactiveGrowth1": {
   "affix": "suffix",
   "group": "AssassinCoinReactiveGrowth",
-  "level": 0,
+  "level": 1,
   "name": "- Reactive Growth",
   "stats": [
    {
@@ -6817,7 +6796,7 @@
  "AssassinCoinReaper1": {
   "affix": "suffix",
   "group": "AssassinCoinReaper",
-  "level": 0,
+  "level": 1,
   "name": "- Reaper",
   "stats": [
    {
@@ -6838,7 +6817,7 @@
  "AssassinCoinRefractedInfusion1": {
   "affix": "suffix",
   "group": "AssassinCoinRefractedInfusion",
-  "level": 0,
+  "level": 1,
   "name": "- Refracted Infusion",
   "stats": [
    {
@@ -6859,7 +6838,7 @@
  "AssassinCoinRelentlessPursuit1": {
   "affix": "suffix",
   "group": "SlowPotency",
-  "level": 0,
+  "level": 1,
   "name": "- Relentless Pursuit",
   "stats": [
    {
@@ -6874,13 +6853,13 @@
    "explicit.stat_924253255"
   ],
   "trade_text": "#% increased Slowing Potency of Debuffs on You",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%你身上的減益效果緩速程度"
  },
  "AssassinCoinRenlysTraining1": {
   "affix": "suffix",
   "group": "GlobalShieldBlockChanceIncrease",
-  "level": 0,
+  "level": 1,
   "name": "- Renly's Training",
   "stats": [
    {
@@ -6922,7 +6901,7 @@
  "AssassinCoinRunicMeridians1": {
   "affix": "suffix",
   "group": "AllResistances",
-  "level": 0,
+  "level": 1,
   "name": "- Runic Meridians",
   "stats": [
    {
@@ -6943,7 +6922,7 @@
  "AssassinCoinRunningAssault1": {
   "affix": "suffix",
   "group": "MovementVelocityPenalty",
-  "level": 0,
+  "level": 1,
   "name": "- Running Assault",
   "stats": [
    {
@@ -6964,7 +6943,7 @@
  "AssassinCoinRupturetheSoul1": {
   "affix": "suffix",
   "group": "AssassinCoinRupturetheSoul",
-  "level": 0,
+  "level": 1,
   "name": "- Rupture the Soul",
   "stats": [
    {
@@ -6991,7 +6970,7 @@
  "AssassinCoinSacredFlow1": {
   "affix": "suffix",
   "group": "AssassinCoinSacredFlow",
-  "level": 0,
+  "level": 1,
   "name": "- Sacred Flow",
   "stats": [
    {
@@ -7012,7 +6991,7 @@
  "AssassinCoinSacredRituals1": {
   "affix": "suffix",
   "group": "AssassinCoinSacredRituals",
-  "level": 0,
+  "level": 1,
   "name": "- Sacred Rituals",
   "stats": [
    {
@@ -7031,7 +7010,7 @@
  "AssassinCoinSanguimancy1": {
   "affix": "suffix",
   "group": "LifeCost",
-  "level": 0,
+  "level": 1,
   "name": "- Sanguimancy",
   "stats": [
    {
@@ -7046,13 +7025,13 @@
    "explicit.stat_2480498143"
   ],
   "trade_text": "#% of Skill Mana Costs Converted to Life Costs",
-  "weight": null,
+  "weight": 100,
   "zh": "#%技能魔力消耗轉換為生命消耗"
  },
  "AssassinCoinSanguineTides1": {
   "affix": "suffix",
   "group": "AssassinCoinSanguineTides",
-  "level": 0,
+  "level": 1,
   "name": "- Sanguine Tides",
   "stats": [
    {
@@ -7080,7 +7059,7 @@
  "AssassinCoinSapOfNightmares1": {
   "affix": "suffix",
   "group": "ManaLeechAmount",
-  "level": 0,
+  "level": 1,
   "name": "- Sap of Nightmares",
   "stats": [
    {
@@ -7095,13 +7074,13 @@
    "explicit.stat_2839066308"
   ],
   "trade_text": "#% increased amount of Mana Leeched",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%魔力偷取量"
  },
  "AssassinCoinSapOfNightmares2": {
   "affix": "suffix",
   "group": "LifeLeech",
-  "level": 0,
+  "level": 1,
   "name": "- Sap of Nightmares",
   "stats": [
    {
@@ -7116,13 +7095,13 @@
    "explicit.stat_2112395885"
   ],
   "trade_text": "#% increased amount of Life Leeched",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%生命偷取量"
  },
  "AssassinCoinShademaster1": {
   "affix": "suffix",
   "group": "AdditionalShadeLimit",
-  "level": 0,
+  "level": 1,
   "name": "- Shademaster",
   "stats": [
    {
@@ -7143,7 +7122,7 @@
  "AssassinCoinShaperofStorms1": {
   "affix": "suffix",
   "group": "PhysicalDamageCanShock",
-  "level": 0,
+  "level": 1,
   "name": "- Shaper of Storms",
   "stats": [
    {
@@ -7164,7 +7143,7 @@
  "AssassinCoinShaperofWinter1": {
   "affix": "suffix",
   "group": "PhysicalDamageCanChill",
-  "level": 0,
+  "level": 1,
   "name": "- Shaper of Winter",
   "stats": [
    {
@@ -7185,7 +7164,7 @@
  "AssassinCoinSlinkAway1": {
   "affix": "suffix",
   "group": "EvasionAppliesToDeflection",
-  "level": 0,
+  "level": 1,
   "name": "- Slink Away",
   "stats": [
    {
@@ -7213,7 +7192,7 @@
  "AssassinCoinSmithsMasterwork1": {
   "affix": "suffix",
   "group": "BodyArmourFromBodyArmour",
-  "level": 0,
+  "level": 1,
   "name": "- Smith's Masterwork",
   "stats": [
    {
@@ -7234,7 +7213,7 @@
  "AssassinCoinSmithsMasterwork2": {
   "affix": "suffix",
   "group": "EvasionRatingFromBodyArmour",
-  "level": 0,
+  "level": 1,
   "name": "- Smith's Masterwork",
   "stats": [
    {
@@ -7255,7 +7234,7 @@
  "AssassinCoinSmithsMasterwork3": {
   "affix": "suffix",
   "group": "MaximumEnergyShieldFromBodyArmour",
-  "level": 0,
+  "level": 1,
   "name": "- Smith's Masterwork",
   "stats": [
    {
@@ -7276,7 +7255,7 @@
  "AssassinCoinSoullessFormDamageBypassEnergyShield1": {
   "affix": "suffix",
   "group": "DamageBypassEnergyShield",
-  "level": 0,
+  "level": 1,
   "name": "- Soulless Form",
   "stats": [
    {
@@ -7297,7 +7276,7 @@
  "AssassinCoinSoullessFormManaRecoveryBasedOnLife1": {
   "affix": "suffix",
   "group": "AssassinCoinSoullessFormManaRecoveryBasedOnLife",
-  "level": 0,
+  "level": 1,
   "name": "- Soulless Form",
   "stats": [
    {
@@ -7318,7 +7297,7 @@
  "AssassinCoinStoneSkin1": {
   "affix": "suffix",
   "group": "AssassinTitanBodyArmourFinal",
-  "level": 0,
+  "level": 1,
   "name": "- Stone Skin",
   "stats": [
    {
@@ -7339,7 +7318,7 @@
  "AssassinCoinStormsRecollectionRemnantEffect1": {
   "affix": "suffix",
   "group": "RemnantEffect",
-  "level": 79,
+  "level": 1,
   "name": "- Storm's Recollection",
   "stats": [
    {
@@ -7360,7 +7339,7 @@
  "AssassinCoinStormsRecollectionRemnantReach1": {
   "affix": "suffix",
   "group": "RemnantEffect",
-  "level": 0,
+  "level": 1,
   "name": "- Storm's Recollection",
   "stats": [
    {
@@ -7388,7 +7367,7 @@
  "AssassinCoinStrikeTrue1": {
   "affix": "suffix",
   "group": "CriticalWeaknessEffect",
-  "level": 0,
+  "level": 1,
   "name": "- Strike True",
   "stats": [
    {
@@ -7409,7 +7388,7 @@
  "AssassinCoinStrikeTwice1": {
   "affix": "suffix",
   "group": "ShockEffect",
-  "level": 0,
+  "level": 1,
   "name": "- Strike Twice",
   "stats": [
    {
@@ -7424,13 +7403,13 @@
    "explicit.stat_2527686725"
   ],
   "trade_text": "#% increased Magnitude of Shock you inflict",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%你所施加之感電的幅度"
  },
  "AssassinCoinSunderMyEnemies1": {
   "affix": "suffix",
   "group": "ElementalPenetration",
-  "level": 0,
+  "level": 1,
   "name": "- Sunder my Enemies",
   "stats": [
    {
@@ -7451,7 +7430,7 @@
  "AssassinCoinSundertheFlesh1": {
   "affix": "suffix",
   "group": "AssassinCoinSunderTheFlesh",
-  "level": 0,
+  "level": 1,
   "name": "- Sunder the Flesh",
   "stats": [
    {
@@ -7479,7 +7458,7 @@
  "AssassinCoinSustainablePractices1": {
   "affix": "suffix",
   "group": "AssassinCoinSustainablePractices",
-  "level": 0,
+  "level": 1,
   "name": "- Sustainable Practices",
   "stats": [
    {
@@ -7500,7 +7479,7 @@
  "AssassinCoinTemperWeapon1": {
   "affix": "suffix",
   "group": "ExertedAttackDamage",
-  "level": 0,
+  "level": 1,
   "name": "- Temper Weapon",
   "stats": [
    {
@@ -7515,13 +7494,13 @@
    "explicit.stat_1569101201"
   ],
   "trade_text": "Empowered Attacks deal #% increased Damage",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%強化攻擊造成的傷害"
  },
  "AssassinCoinTheFourthTeachingBaseRechargeTime1": {
   "affix": "suffix",
   "group": "AssassinCoinTheFourthTeachingBaseRechargeTime",
-  "level": 0,
+  "level": 1,
   "name": "- The Fourth Teaching",
   "stats": [
    {
@@ -7542,7 +7521,7 @@
  "AssassinCoinTheFourthTeachingRechargeRate1": {
   "affix": "suffix",
   "group": "AssassinCoinTheFourthTeachingRechargeRate",
-  "level": 0,
+  "level": 1,
   "name": "- The Fourth Teaching",
   "stats": [
    {
@@ -7563,26 +7542,28 @@
  "AssassinCoinTheLesserHarmDamage1": {
   "affix": "suffix",
   "group": "CritChanceAgainstYouUnlucky",
-  "level": 0,
+  "level": 1,
   "name": "- The Lesser Harm",
   "stats": [
    {
     "id": "critical_chance_vs_self_is_unlucky",
     "max": 1,
     "min": 1,
-    "trade_text": null
+    "trade_text": "Enemy Critical Hit Chance against you is Unlucky"
    }
   ],
-  "text": null,
-  "trade": [],
-  "trade_text": null,
+  "text": "Enemy Critical Hit Chance against you is Unlucky",
+  "trade": [
+   "explicit.stat_1994321115"
+  ],
+  "trade_text": "Enemy Critical Hit Chance against you is Unlucky",
   "weight": null,
   "zh": null
  },
  "AssassinCoinTheSoulSpringsEternal1": {
   "affix": "suffix",
   "group": "MetaReservationEfficiency",
-  "level": 0,
+  "level": 1,
   "name": "- The Soul Springs Eternal",
   "stats": [
    {
@@ -7603,7 +7584,7 @@
  "AssassinCoinTheSoulSpringsEternal2": {
   "affix": "suffix",
   "group": "Energy",
-  "level": 0,
+  "level": 1,
   "name": "- The Soul Springs Eternal",
   "stats": [
    {
@@ -7618,13 +7599,13 @@
    "explicit.stat_4236566306"
   ],
   "trade_text": "Meta Skills gain #% increased Energy",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%主要技能獲得能量"
  },
  "AssassinCoinTheStormLord1": {
   "affix": "suffix",
   "group": "LightningDamageElectrocute",
-  "level": 76,
+  "level": 1,
   "name": "- The Storm Lord",
   "stats": [
    {
@@ -7652,7 +7633,7 @@
  "AssassinCoinThreadsOfChaos1": {
   "affix": "suffix",
   "group": "DamagePerElementalAilment",
-  "level": 0,
+  "level": 1,
   "name": "- Threads of Chaos",
   "stats": [
    {
@@ -7673,7 +7654,7 @@
  "AssassinCoinThrillingChase1": {
   "affix": "suffix",
   "group": "AssassinCoinThrillingChase",
-  "level": 0,
+  "level": 1,
   "name": "- Thrilling Chase",
   "stats": [
    {
@@ -7694,7 +7675,7 @@
  "AssassinCoinTurningoftheSeasonsDamageAsRandomElement1": {
   "affix": "suffix",
   "group": "DamageAsExtraDamage",
-  "level": 0,
+  "level": 1,
   "name": "- Turning of the Seasons",
   "stats": [
    {
@@ -7715,7 +7696,7 @@
  "AssassinCoinTurningoftheSeasonsExposure1": {
   "affix": "suffix",
   "group": "DamageAsExtraDamage",
-  "level": 76,
+  "level": 1,
   "name": "- Turning of the Seasons",
   "stats": [
    {
@@ -7743,7 +7724,7 @@
  "AssassinCoinTurtleCharm1": {
   "affix": "suffix",
   "group": "MaximumBlockChance",
-  "level": 75,
+  "level": 1,
   "name": "- Turtle Charm",
   "stats": [
    {
@@ -7764,7 +7745,7 @@
  "AssassinCoinUnboundAvatar1": {
   "affix": "suffix",
   "group": "ElementalDamagePercent",
-  "level": 0,
+  "level": 1,
   "name": "- Unbound Avatar",
   "stats": [
    {
@@ -7779,13 +7760,13 @@
    "explicit.stat_3141070085"
   ],
   "trade_text": "#% increased Elemental Damage",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%元素傷害"
  },
  "AssassinCoinUnboundAvatar2": {
   "affix": "suffix",
   "group": "AilmentChance",
-  "level": 0,
+  "level": 1,
   "name": "- Unbound Avatar",
   "stats": [
    {
@@ -7800,13 +7781,13 @@
    "explicit.stat_1772247089"
   ],
   "trade_text": "#% increased chance to inflict Ailments",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%造成異常狀態的機率"
  },
  "AssassinCoinUnnammedHeartwoodCombined1": {
   "affix": "suffix",
   "group": "TotemCostEfficiency",
-  "level": 79,
+  "level": 1,
   "name": "- Unnamed Heartwood",
   "stats": [
    {
@@ -7834,7 +7815,7 @@
  "AssassinCoinUnnammedHeartwoodMaximumTotem1": {
   "affix": "suffix",
   "group": "AdditionalTotems",
-  "level": 0,
+  "level": 1,
   "name": "- Unnamed Heartwood",
   "stats": [
    {
@@ -7855,7 +7836,7 @@
  "AssassinCoinUnnammedHeartwoodTotemCostEfficiency1": {
   "affix": "suffix",
   "group": "TotemCostEfficiency",
-  "level": 0,
+  "level": 1,
   "name": "- Unnamed Heartwood",
   "stats": [
    {
@@ -7876,26 +7857,28 @@
  "AssassinCoinVarashtasIntuition1": {
   "affix": "suffix",
   "group": "DamageRemovedFromManaBeforeLife",
-  "level": 0,
+  "level": 1,
   "name": "- Varashta's Intuition",
   "stats": [
    {
     "id": "elemental_damage_removed_from_mana_before_life_%",
     "max": 50,
     "min": 30,
-    "trade_text": null
+    "trade_text": "#% of Elemental Damage is taken from Mana before Life"
    }
   ],
-  "text": null,
-  "trade": [],
-  "trade_text": null,
-  "weight": null,
+  "text": "(30-50)% of Elemental Damage is taken from Mana before Life",
+  "trade": [
+   "explicit.stat_2776884566"
+  ],
+  "trade_text": "#% of Elemental Damage is taken from Mana before Life",
+  "weight": 100,
   "zh": null
  },
  "AssassinCoinVitalitySiphon1": {
   "affix": "suffix",
   "group": "AssassinCoinVitalitySiphon",
-  "level": 0,
+  "level": 1,
   "name": "- Vitality Siphon",
   "stats": [
    {
@@ -7916,7 +7899,7 @@
  "AssassinCoinWarcallersBellow1": {
   "affix": "suffix",
   "group": "WarcryBonus",
-  "level": 0,
+  "level": 1,
   "name": "- Warcaller's Bellow",
   "stats": [
    {
@@ -7937,7 +7920,7 @@
  "AssassinCoinWatchHowIDoIt1": {
   "affix": "suffix",
   "group": "AuraAddedDamageFromEquippedWeapon",
-  "level": 0,
+  "level": 1,
   "name": "- Watch How I Do It",
   "stats": [
    {
@@ -7956,7 +7939,7 @@
  "AssassinCoinWayOfTheMountain1": {
   "affix": "suffix",
   "group": "Immobilise",
-  "level": 0,
+  "level": 1,
   "name": "- Way of the Mountain",
   "stats": [
    {
@@ -7977,7 +7960,7 @@
  "AssassinCoinWayOfTheStonefist1": {
   "affix": "suffix",
   "group": "UnarmedDamage",
-  "level": 0,
+  "level": 1,
   "name": "- Way of the Stonefist",
   "stats": [
    {
@@ -7998,7 +7981,7 @@
  "AssassinCoinWeaponMasteryBombardment1": {
   "affix": "suffix",
   "group": "RepeatAttack",
-  "level": 76,
+  "level": 1,
   "name": "- Weapon Mastery: Bombardment",
   "stats": [
    {
@@ -8061,7 +8044,7 @@
  "AssassinCoinWeaponMasteryConsideration2": {
   "affix": "suffix",
   "group": "BaseSpirit",
-  "level": 79,
+  "level": 1,
   "name": "- Weapon Mastery: Consideration",
   "stats": [
    {
@@ -8098,7 +8081,7 @@
    "explicit.stat_2439995214"
   ],
   "trade_text": "Fissures Branch an additional time",
-  "weight": null,
+  "weight": 100,
   "zh": "裂縫有#%滿溢機率額外分支一次"
  },
  "AssassinCoinWeaponMasteryConviction1": {
@@ -8146,7 +8129,7 @@
  "AssassinCoinWeaponMasteryConviction3": {
   "affix": "suffix",
   "group": "FinalStrikesRepeat",
-  "level": 76,
+  "level": 1,
   "name": "- Weapon Mastery: Conviction",
   "stats": [
    {
@@ -8314,7 +8297,7 @@
  "AssassinCoinWeaponMasteryRuin1": {
   "affix": "suffix",
   "group": "MeleeSplash",
-  "level": 0,
+  "level": 1,
   "name": "- Weapon Mastery: Ruin",
   "stats": [
    {
@@ -8377,7 +8360,7 @@
  "AssassinCoinWhispersoftheFlesh1": {
   "affix": "suffix",
   "group": "AssassinCoinWhispersoftheFlesh",
-  "level": 0,
+  "level": 1,
   "name": "- Whispers of the Flesh",
   "stats": [
    {
@@ -8398,7 +8381,7 @@
  "AssassinCoinWildwoodPersistence1": {
   "affix": "suffix",
   "group": "LifeRecoveryPerMissingLife",
-  "level": 0,
+  "level": 1,
   "name": "- Wildwood Persistence",
   "stats": [
    {
@@ -8419,7 +8402,7 @@
  "AssassinCoinWildwoodPersistence2": {
   "affix": "suffix",
   "group": "CorruptedBlood",
-  "level": 0,
+  "level": 1,
   "name": "- Wildwood Persistence",
   "stats": [
    {
@@ -8440,7 +8423,7 @@
  "AssassinCoinWoodenWall1": {
   "affix": "suffix",
   "group": "TotemTakeDamageBeforeYou",
-  "level": 0,
+  "level": 1,
   "name": "- Wooden Wall",
   "stats": [
    {
@@ -8461,7 +8444,7 @@
  "AssassinIntegratedEfficiency1": {
   "affix": "suffix",
   "group": "AssassinIntegratedEfficiencyDamage",
-  "level": 0,
+  "level": 1,
   "name": "- Integrated Efficiency",
   "stats": [
    {
@@ -8482,7 +8465,7 @@
  "AssassinIntegratedEfficiency2": {
   "affix": "suffix",
   "group": "AssassinIntegratedEfficiencySkillSpeed",
-  "level": 0,
+  "level": 1,
   "name": "- Integrated Efficiency",
   "stats": [
    {
@@ -8503,7 +8486,7 @@
  "AssassinIntegratedEfficiency3": {
   "affix": "suffix",
   "group": "AssassinIntegratedEfficiencyMovementSpeed",
-  "level": 0,
+  "level": 1,
   "name": "- Integrated Efficiency",
   "stats": [
    {
@@ -8524,7 +8507,7 @@
  "AssassinMotoricImplants1": {
   "affix": "suffix",
   "group": "GlobalAttributeTypeGemLevel",
-  "level": 0,
+  "level": 1,
   "name": "- Motoric Implants",
   "stats": [
    {
@@ -8545,7 +8528,7 @@
  "AssassinNeurologicalImplants1": {
   "affix": "suffix",
   "group": "GlobalAttributeTypeGemLevel",
-  "level": 0,
+  "level": 1,
   "name": "- Neurological Implants",
   "stats": [
    {
@@ -8566,7 +8549,7 @@
  "AssassinPolishThatGear1": {
   "affix": "suffix",
   "group": "ArmourAppliesToDeflection",
-  "level": 0,
+  "level": 1,
   "name": "- Polish That Gear",
   "stats": [
    {
@@ -8587,7 +8570,7 @@
  "AssassinPolishThatGear2": {
   "affix": "suffix",
   "group": "AssassinTacticianPolishThatGear",
-  "level": 0,
+  "level": 1,
   "name": "- Polish That Gear",
   "stats": [
    {
@@ -8608,7 +8591,7 @@
  "AssassinRightWhereWeWantThem1": {
   "affix": "suffix",
   "group": "PhysicalDamagePin",
-  "level": 0,
+  "level": 1,
   "name": "- Right Where We Want Them",
   "stats": [
    {
@@ -8629,7 +8612,7 @@
  "AssassinRightWhereWeWantThem2": {
   "affix": "suffix",
   "group": "AssassinTacticianRightWhereWeWantThem",
-  "level": 0,
+  "level": 1,
   "name": "- Right Where We Want Them",
   "stats": [
    {
@@ -8650,7 +8633,7 @@
  "AssassinSuppressingFire1": {
   "affix": "suffix",
   "group": "AssassinTacticianSupressingFire",
-  "level": 0,
+  "level": 1,
   "name": "- Suppressing Fire",
   "stats": [
    {
@@ -8671,7 +8654,7 @@
  "AssassinThaumaturgicalInfusion1": {
   "affix": "suffix",
   "group": "AssassinThaumaturgicalInfusionFire",
-  "level": 76,
+  "level": 1,
   "name": "- Thaumaturgical Infusion",
   "stats": [
    {
@@ -8692,7 +8675,7 @@
  "AssassinThaumaturgicalInfusion2": {
   "affix": "suffix",
   "group": "AssassinThaumaturgicalInfusionCold",
-  "level": 76,
+  "level": 1,
   "name": "- Thaumaturgical Infusion",
   "stats": [
    {
@@ -8713,7 +8696,7 @@
  "AssassinThaumaturgicalInfusion3": {
   "affix": "suffix",
   "group": "AssassinThaumaturgicalInfusionLightning",
-  "level": 76,
+  "level": 1,
   "name": "- Thaumaturgical Infusion",
   "stats": [
    {
@@ -8734,7 +8717,7 @@
  "AssassinWhoeverPaysBest1": {
   "affix": "suffix",
   "group": "GloryGeneration",
-  "level": 0,
+  "level": 1,
   "name": "- Whoever Pays Best",
   "stats": [
    {
@@ -8770,7 +8753,7 @@
    "explicit.stat_2194114101"
   ],
   "trade_text": "#% increased Critical Hit Chance for Attacks",
-  "weight": 1000,
+  "weight": null,
   "zh": "增加#%攻擊暴擊率"
  },
  "AttackCriticalStrikeChance2": {
@@ -8791,7 +8774,7 @@
    "explicit.stat_2194114101"
   ],
   "trade_text": "#% increased Critical Hit Chance for Attacks",
-  "weight": 1000,
+  "weight": null,
   "zh": "增加#%攻擊暴擊率"
  },
  "AttackCriticalStrikeChance3": {
@@ -8812,7 +8795,7 @@
    "explicit.stat_2194114101"
   ],
   "trade_text": "#% increased Critical Hit Chance for Attacks",
-  "weight": 1000,
+  "weight": null,
   "zh": "增加#%攻擊暴擊率"
  },
  "AttackCriticalStrikeChance4": {
@@ -8833,7 +8816,7 @@
    "explicit.stat_2194114101"
   ],
   "trade_text": "#% increased Critical Hit Chance for Attacks",
-  "weight": 500,
+  "weight": null,
   "zh": "增加#%攻擊暴擊率"
  },
  "AttackCriticalStrikeChance5": {
@@ -8854,7 +8837,7 @@
    "explicit.stat_2194114101"
   ],
   "trade_text": "#% increased Critical Hit Chance for Attacks",
-  "weight": 250,
+  "weight": null,
   "zh": "增加#%攻擊暴擊率"
  },
  "AttackCriticalStrikeChance6": {
@@ -9211,7 +9194,7 @@
    "explicit.stat_731781020"
   ],
   "trade_text": "Flasks gain # charges per Second",
-  "weight": null,
+  "weight": 800,
   "zh": "藥劑每秒獲得#充能"
  },
  "BeltFlaskChargeGeneration2": {
@@ -9232,7 +9215,7 @@
    "explicit.stat_731781020"
   ],
   "trade_text": "Flasks gain # charges per Second",
-  "weight": null,
+  "weight": 800,
   "zh": "藥劑每秒獲得#充能"
  },
  "BeltFlaskChargeGeneration3": {
@@ -9253,7 +9236,7 @@
    "explicit.stat_731781020"
   ],
   "trade_text": "Flasks gain # charges per Second",
-  "weight": null,
+  "weight": 800,
   "zh": "藥劑每秒獲得#充能"
  },
  "BeltFlaskChargeGeneration4": {
@@ -9274,7 +9257,7 @@
    "explicit.stat_731781020"
   ],
   "trade_text": "Flasks gain # charges per Second",
-  "weight": null,
+  "weight": 800,
   "zh": "藥劑每秒獲得#充能"
  },
  "BeltFlaskChargeGeneration5": {
@@ -9295,7 +9278,7 @@
    "explicit.stat_731781020"
   ],
   "trade_text": "Flasks gain # charges per Second",
-  "weight": null,
+  "weight": 800,
   "zh": "藥劑每秒獲得#充能"
  },
  "BeltFlaskLifeRecoveryRate1": {
@@ -10303,7 +10286,7 @@
    "explicit.stat_1228682002"
   ],
   "trade_text": "#% chance when you gain an Endurance Charge to gain an additional Endurance Charge",
-  "weight": null,
+  "weight": 500,
   "zh": "當你獲得一顆耐力球時，有#%機率獲得一顆額外的耐力球"
  },
  "ChanceForAdditionalFrenzy1": {
@@ -10324,7 +10307,7 @@
    "explicit.stat_2916861134"
   ],
   "trade_text": "#% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge",
-  "weight": null,
+  "weight": 500,
   "zh": "當你獲得一顆狂怒球時，有#%機率獲得一顆額外的狂怒球"
  },
  "ChanceForAdditionalPower1": {
@@ -10345,7 +10328,7 @@
    "explicit.stat_3537994888"
   ],
   "trade_text": "#% chance when you gain a Power Charge to gain an additional Power Charge",
-  "weight": null,
+  "weight": 500,
   "zh": "當你獲得一顆暴擊球時，有#%機率獲得一顆額外的暴擊球"
  },
  "ChaosDamagePercent1": {
@@ -11595,7 +11578,7 @@
    "explicit.stat_587431675"
   ],
   "trade_text": "#% increased Critical Hit Chance",
-  "weight": 1000,
+  "weight": null,
   "zh": "增加#%暴擊率"
  },
  "CriticalStrikeChance2": {
@@ -11616,7 +11599,7 @@
    "explicit.stat_587431675"
   ],
   "trade_text": "#% increased Critical Hit Chance",
-  "weight": 1000,
+  "weight": null,
   "zh": "增加#%暴擊率"
  },
  "CriticalStrikeChance3": {
@@ -11637,7 +11620,7 @@
    "explicit.stat_587431675"
   ],
   "trade_text": "#% increased Critical Hit Chance",
-  "weight": 1000,
+  "weight": null,
   "zh": "增加#%暴擊率"
  },
  "CriticalStrikeChance4": {
@@ -11658,7 +11641,7 @@
    "explicit.stat_587431675"
   ],
   "trade_text": "#% increased Critical Hit Chance",
-  "weight": 500,
+  "weight": null,
   "zh": "增加#%暴擊率"
  },
  "CriticalStrikeChance5": {
@@ -11679,7 +11662,7 @@
    "explicit.stat_587431675"
   ],
   "trade_text": "#% increased Critical Hit Chance",
-  "weight": 250,
+  "weight": null,
   "zh": "增加#%暴擊率"
  },
  "CriticalStrikeChance6": {
@@ -11721,7 +11704,7 @@
    "explicit.stat_2353576063"
   ],
   "trade_text": "#% increased Curse Magnitudes",
-  "weight": null,
+  "weight": 500,
   "zh": "增加#%詛咒幅度"
  },
  "CurseMagnitude2": {
@@ -11742,7 +11725,7 @@
    "explicit.stat_2353576063"
   ],
   "trade_text": "#% increased Curse Magnitudes",
-  "weight": null,
+  "weight": 500,
   "zh": "增加#%詛咒幅度"
  },
  "DamageTakenGainedAsLife1___": {
@@ -12099,7 +12082,7 @@
    "explicit.stat_1381474422"
   ],
   "trade_text": "#% increased Magnitude of Damaging Ailments you inflict",
-  "weight": null,
+  "weight": 500,
   "zh": "增加#%你所施加之傷害型異常狀態的幅度"
  },
  "DamagingAilmentMagnitude2": {
@@ -12120,7 +12103,7 @@
    "explicit.stat_1381474422"
   ],
   "trade_text": "#% increased Magnitude of Damaging Ailments you inflict",
-  "weight": null,
+  "weight": 500,
   "zh": "增加#%你所施加之傷害型異常狀態的幅度"
  },
  "DecayGain1": {
@@ -12141,7 +12124,7 @@
    "explicit.stat_3659499601"
   ],
   "trade_text": "#% increased Decay inflicted",
-  "weight": null,
+  "weight": 500,
   "zh": "增加#%施加的腐蝕"
  },
  "DecayGain2": {
@@ -12162,7 +12145,7 @@
    "explicit.stat_3659499601"
   ],
   "trade_text": "#% increased Decay inflicted",
-  "weight": null,
+  "weight": 500,
   "zh": "增加#%施加的腐蝕"
  },
  "Dexterity1": {
@@ -12372,7 +12355,7 @@
    "explicit.stat_1745542449"
   ],
   "trade_text": "#% increased bonuses gained from Shapeshifting forms",
-  "weight": null,
+  "weight": 500,
   "zh": "增加#%在型態之間變形所獲得的加成"
  },
  "DruidShapeshiftEffect2": {
@@ -12393,7 +12376,7 @@
    "explicit.stat_1745542449"
   ],
   "trade_text": "#% increased bonuses gained from Shapeshifting forms",
-  "weight": null,
+  "weight": 500,
   "zh": "增加#%在型態之間變形所獲得的加成"
  },
  "EnergyShieldRechargeRate4": {
@@ -12603,7 +12586,7 @@
    "explicit.stat_2074866941"
   ],
   "trade_text": "#% increased Exposure Effect",
-  "weight": null,
+  "weight": 500,
   "zh": "增加#%曝曬效果"
  },
  "ExposureEffect2": {
@@ -12624,7 +12607,7 @@
    "explicit.stat_2074866941"
   ],
   "trade_text": "#% increased Exposure Effect",
-  "weight": null,
+  "weight": 500,
   "zh": "增加#%曝曬效果"
  },
  "FireDamagePercent1": {
@@ -14531,7 +14514,7 @@
    "explicit.stat_4226189338"
   ],
   "trade_text": "# to Level of all Chaos Spell Skills",
-  "weight": null,
+  "weight": 1000,
   "zh": "#全部混沌法術技能等級"
  },
  "GlobalChaosSpellGemsLevelTwoHandWeaponPrefix2": {
@@ -14636,7 +14619,7 @@
    "explicit.stat_4226189338"
   ],
   "trade_text": "# to Level of all Chaos Spell Skills",
-  "weight": null,
+  "weight": 1000,
   "zh": "#全部混沌法術技能等級"
  },
  "GlobalChaosSpellGemsLevelWeaponPrefix2": {
@@ -14657,7 +14640,7 @@
    "explicit.stat_4226189338"
   ],
   "trade_text": "# to Level of all Chaos Spell Skills",
-  "weight": null,
+  "weight": 750,
   "zh": "#全部混沌法術技能等級"
  },
  "GlobalChaosSpellGemsLevelWeaponPrefix3": {
@@ -14678,7 +14661,7 @@
    "explicit.stat_4226189338"
   ],
   "trade_text": "# to Level of all Chaos Spell Skills",
-  "weight": null,
+  "weight": 500,
   "zh": "#全部混沌法術技能等級"
  },
  "GlobalChaosSpellGemsLevelWeaponPrefix4": {
@@ -14699,7 +14682,7 @@
    "explicit.stat_4226189338"
   ],
   "trade_text": "# to Level of all Chaos Spell Skills",
-  "weight": 100,
+  "weight": null,
   "zh": "#全部混沌法術技能等級"
  },
  "GlobalColdSpellGemsLevelTwoHandWeaponPrefix1": {
@@ -14720,7 +14703,7 @@
    "explicit.stat_2254480358"
   ],
   "trade_text": "# to Level of all Cold Spell Skills",
-  "weight": null,
+  "weight": 1000,
   "zh": "#全部冰冷法術技能等級"
  },
  "GlobalColdSpellGemsLevelTwoHandWeaponPrefix2": {
@@ -14825,7 +14808,7 @@
    "explicit.stat_2254480358"
   ],
   "trade_text": "# to Level of all Cold Spell Skills",
-  "weight": null,
+  "weight": 1000,
   "zh": "#全部冰冷法術技能等級"
  },
  "GlobalColdSpellGemsLevelWeaponPrefix2": {
@@ -14846,7 +14829,7 @@
    "explicit.stat_2254480358"
   ],
   "trade_text": "# to Level of all Cold Spell Skills",
-  "weight": null,
+  "weight": 750,
   "zh": "#全部冰冷法術技能等級"
  },
  "GlobalColdSpellGemsLevelWeaponPrefix3": {
@@ -14867,7 +14850,7 @@
    "explicit.stat_2254480358"
   ],
   "trade_text": "# to Level of all Cold Spell Skills",
-  "weight": null,
+  "weight": 500,
   "zh": "#全部冰冷法術技能等級"
  },
  "GlobalColdSpellGemsLevelWeaponPrefix4": {
@@ -14888,7 +14871,7 @@
    "explicit.stat_2254480358"
   ],
   "trade_text": "# to Level of all Cold Spell Skills",
-  "weight": 100,
+  "weight": null,
   "zh": "#全部冰冷法術技能等級"
  },
  "GlobalFireSpellGemsLevelTwoHandWeaponPrefix1": {
@@ -14909,7 +14892,7 @@
    "explicit.stat_591105508"
   ],
   "trade_text": "# to Level of all Fire Spell Skills",
-  "weight": null,
+  "weight": 1000,
   "zh": "#全部火焰法術技能等級"
  },
  "GlobalFireSpellGemsLevelTwoHandWeaponPrefix2": {
@@ -15014,7 +14997,7 @@
    "explicit.stat_591105508"
   ],
   "trade_text": "# to Level of all Fire Spell Skills",
-  "weight": null,
+  "weight": 1000,
   "zh": "#全部火焰法術技能等級"
  },
  "GlobalFireSpellGemsLevelWeaponPrefix2": {
@@ -15035,7 +15018,7 @@
    "explicit.stat_591105508"
   ],
   "trade_text": "# to Level of all Fire Spell Skills",
-  "weight": null,
+  "weight": 750,
   "zh": "#全部火焰法術技能等級"
  },
  "GlobalFireSpellGemsLevelWeaponPrefix3": {
@@ -15056,7 +15039,7 @@
    "explicit.stat_591105508"
   ],
   "trade_text": "# to Level of all Fire Spell Skills",
-  "weight": null,
+  "weight": 500,
   "zh": "#全部火焰法術技能等級"
  },
  "GlobalFireSpellGemsLevelWeaponPrefix4": {
@@ -15077,7 +15060,7 @@
    "explicit.stat_591105508"
   ],
   "trade_text": "# to Level of all Fire Spell Skills",
-  "weight": 100,
+  "weight": null,
   "zh": "#全部火焰法術技能等級"
  },
  "GlobalLightningSpellGemsLevelTwoHandWeaponPrefix1": {
@@ -15098,7 +15081,7 @@
    "explicit.stat_1545858329"
   ],
   "trade_text": "# to Level of all Lightning Spell Skills",
-  "weight": null,
+  "weight": 1000,
   "zh": "#全部閃電法術技能等級"
  },
  "GlobalLightningSpellGemsLevelTwoHandWeaponPrefix2": {
@@ -15203,7 +15186,7 @@
    "explicit.stat_1545858329"
   ],
   "trade_text": "# to Level of all Lightning Spell Skills",
-  "weight": null,
+  "weight": 1000,
   "zh": "#全部閃電法術技能等級"
  },
  "GlobalLightningSpellGemsLevelWeaponPrefix2": {
@@ -15224,7 +15207,7 @@
    "explicit.stat_1545858329"
   ],
   "trade_text": "# to Level of all Lightning Spell Skills",
-  "weight": null,
+  "weight": 750,
   "zh": "#全部閃電法術技能等級"
  },
  "GlobalLightningSpellGemsLevelWeaponPrefix3": {
@@ -15245,7 +15228,7 @@
    "explicit.stat_1545858329"
   ],
   "trade_text": "# to Level of all Lightning Spell Skills",
-  "weight": null,
+  "weight": 500,
   "zh": "#全部閃電法術技能等級"
  },
  "GlobalLightningSpellGemsLevelWeaponPrefix4": {
@@ -15266,7 +15249,7 @@
    "explicit.stat_1545858329"
   ],
   "trade_text": "# to Level of all Lightning Spell Skills",
-  "weight": 100,
+  "weight": null,
   "zh": "#全部閃電法術技能等級"
  },
  "GlobalMeleeSkillGemLevel1": {
@@ -15329,7 +15312,7 @@
    "explicit.stat_9187492"
   ],
   "trade_text": "# to Level of all Melee Skills",
-  "weight": 100,
+  "weight": null,
   "zh": "全部近戰技能的等級#"
  },
  "GlobalMeleeSkillGemLevelTwoHandWeapon2": {
@@ -15560,7 +15543,7 @@
    "explicit.stat_2162097452"
   ],
   "trade_text": "# to Level of all Minion Skills",
-  "weight": 100,
+  "weight": null,
   "zh": "#全部召喚物技能等級"
  },
  "GlobalMinionSpellSkillGemLevelWeaponPrefix1": {
@@ -15581,7 +15564,7 @@
    "explicit.stat_2162097452"
   ],
   "trade_text": "# to Level of all Minion Skills",
-  "weight": null,
+  "weight": 1000,
   "zh": "#全部召喚物技能等級"
  },
  "GlobalMinionSpellSkillGemLevelWeaponPrefix2": {
@@ -15602,7 +15585,7 @@
    "explicit.stat_2162097452"
   ],
   "trade_text": "# to Level of all Minion Skills",
-  "weight": null,
+  "weight": 750,
   "zh": "#全部召喚物技能等級"
  },
  "GlobalMinionSpellSkillGemLevelWeaponPrefix3": {
@@ -15665,7 +15648,7 @@
    "explicit.stat_1600707273"
   ],
   "trade_text": "# to Level of all Physical Spell Skills",
-  "weight": null,
+  "weight": 1000,
   "zh": "#全部物理法術技能等級"
  },
  "GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix2": {
@@ -15770,7 +15753,7 @@
    "explicit.stat_1600707273"
   ],
   "trade_text": "# to Level of all Physical Spell Skills",
-  "weight": null,
+  "weight": 1000,
   "zh": "#全部物理法術技能等級"
  },
  "GlobalPhysicalSpellGemsLevelWeaponPrefix2": {
@@ -15791,7 +15774,7 @@
    "explicit.stat_1600707273"
   ],
   "trade_text": "# to Level of all Physical Spell Skills",
-  "weight": null,
+  "weight": 750,
   "zh": "#全部物理法術技能等級"
  },
  "GlobalPhysicalSpellGemsLevelWeaponPrefix3": {
@@ -15812,7 +15795,7 @@
    "explicit.stat_1600707273"
   ],
   "trade_text": "# to Level of all Physical Spell Skills",
-  "weight": null,
+  "weight": 500,
   "zh": "#全部物理法術技能等級"
  },
  "GlobalPhysicalSpellGemsLevelWeaponPrefix4": {
@@ -15833,7 +15816,7 @@
    "explicit.stat_1600707273"
   ],
   "trade_text": "# to Level of all Physical Spell Skills",
-  "weight": 100,
+  "weight": null,
   "zh": "#全部物理法術技能等級"
  },
  "GlobalProjectileSkillGemLevel1": {
@@ -15896,7 +15879,7 @@
    "explicit.stat_1202301673"
   ],
   "trade_text": "# to Level of all Projectile Skills",
-  "weight": 100,
+  "weight": null,
   "zh": "#全部投射物技能等級"
  },
  "GlobalProjectileSkillGemLevelTwoHandWeapon2": {
@@ -16127,7 +16110,7 @@
    "explicit.stat_124131830"
   ],
   "trade_text": "# to Level of all Spell Skills",
-  "weight": 100,
+  "weight": null,
   "zh": "#全部法術技能等級"
  },
  "GlobalSpellGemsLevelFociPrefix1": {
@@ -16274,7 +16257,7 @@
    "explicit.stat_124131830"
   ],
   "trade_text": "# to Level of all Spell Skills",
-  "weight": null,
+  "weight": 150,
   "zh": "#全部法術技能等級"
  },
  "GlobalSpellGemsLevelWeaponPrefix3": {
@@ -16295,7 +16278,7 @@
    "explicit.stat_124131830"
   ],
   "trade_text": "# to Level of all Spell Skills",
-  "weight": null,
+  "weight": 100,
   "zh": "#全部法術技能等級"
  },
  "GlobalTrapSkillGemLevel1": {
@@ -16358,7 +16341,7 @@
    "explicit.stat_239953100"
   ],
   "trade_text": "# to Level of all Trap Skills",
-  "weight": 100,
+  "weight": null,
   "zh": "全部陷阱技能寶石的等級#"
  },
  "GlobalTrapSkillGemLevelWeapon2": {
@@ -16463,7 +16446,7 @@
    "explicit.stat_1702986429"
   ],
   "trade_text": "Generate # Glory when you kill an enemy",
-  "weight": null,
+  "weight": 500,
   "zh": "當你擊殺一名敵人時生成#榮耀"
  },
  "GloryOnKill2": {
@@ -16484,7 +16467,7 @@
    "explicit.stat_1702986429"
   ],
   "trade_text": "Generate # Glory when you kill an enemy",
-  "weight": null,
+  "weight": 500,
   "zh": "當你擊殺一名敵人時生成#榮耀"
  },
  "GrenadeSkillAdditionalCooldownUse1": {
@@ -16505,7 +16488,7 @@
    "explicit.stat_2250681686"
   ],
   "trade_text": "Grenade Skills have +# Cooldown Use",
-  "weight": null,
+  "weight": 500,
   "zh": "擲彈技能有+#次冷卻使用次數"
  },
  "GrenadeSkillAdditionalCooldownUse2": {
@@ -16526,7 +16509,7 @@
    "explicit.stat_2250681686"
   ],
   "trade_text": "Grenade Skills have +# Cooldown Use",
-  "weight": null,
+  "weight": 500,
   "zh": "擲彈技能有+#次冷卻使用次數"
  },
  "GrenadeSkillAdditionalCooldownUse3": {
@@ -19747,7 +19730,7 @@
    "explicit.stat_3379340589"
   ],
   "trade_text": "You can apply # Maximum Impales on targets",
-  "weight": null,
+  "weight": 100,
   "zh": "#你可以在目標身上施加的最大穿刺數量"
  },
  "JewelAilmentChance": {
@@ -19852,7 +19835,7 @@
    "explicit.stat_4245807640"
   ],
   "trade_text": "#% increased Damage with Ambushing Skills",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%伏擊技能的傷害"
  },
  "JewelAreaofEffect": {
@@ -21049,7 +21032,7 @@
    "explicit.stat_3127297696"
   ],
   "trade_text": "Fragment Skills deal #% increased Damage",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%碎片技能的傷害"
  },
  "JewelFreezeAmount": {
@@ -21133,7 +21116,7 @@
    "explicit.stat_3459470913"
   ],
   "trade_text": "Hazards have #% Surpassing Chance to Rearm",
-  "weight": null,
+  "weight": 100,
   "zh": "危險有#%滿溢機率再次武裝"
  },
  "JewelHeraldDamage": {
@@ -21217,7 +21200,7 @@
    "explicit.stat_859094198"
   ],
   "trade_text": "#% increased Impale Magnitude",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%穿刺幅度"
  },
  "JewelImpaleSurpassingExtract": {
@@ -21238,7 +21221,7 @@
    "explicit.stat_2158964500"
   ],
   "trade_text": "#% Surpassing chance to extract an additional Impale",
-  "weight": null,
+  "weight": 100,
   "zh": "#%滿溢機率穿刺可以被額外抽取一次"
  },
  "JewelIncreasedDuration": {
@@ -22477,7 +22460,7 @@
    "explicit.stat_4245807640"
   ],
   "trade_text": "#% increased Damage with Ambushing Skills",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%伏擊技能的傷害"
  },
  "JewelRadiusAreaofEffect": {
@@ -23653,7 +23636,7 @@
    "explicit.stat_3127297696"
   ],
   "trade_text": "Fragment Skills deal #% increased Damage",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%碎片技能的傷害"
  },
  "JewelRadiusFreezeAmount": {
@@ -23737,7 +23720,7 @@
    "explicit.stat_3459470913"
   ],
   "trade_text": "Hazards have #% Surpassing Chance to Rearm",
-  "weight": null,
+  "weight": 100,
   "zh": "危險有#%滿溢機率再次武裝"
  },
  "JewelRadiusHeraldDamage": {
@@ -23821,7 +23804,7 @@
    "explicit.stat_859094198"
   ],
   "trade_text": "#% increased Impale Magnitude",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%穿刺幅度"
  },
  "JewelRadiusImpaleSurpassingExtract": {
@@ -23842,7 +23825,7 @@
    "explicit.stat_2158964500"
   ],
   "trade_text": "#% Surpassing chance to extract an additional Impale",
-  "weight": null,
+  "weight": 100,
   "zh": "#%滿溢機率穿刺可以被額外抽取一次"
  },
  "JewelRadiusIncreasedDuration": {
@@ -24495,7 +24478,7 @@
    "explicit.stat_491450213"
   ],
   "trade_text": "Minions have #% increased Critical Hit Chance",
-  "weight": 100,
+  "weight": null,
   "zh": "增加#%召喚物的暴擊率"
  },
  "JewelRadiusMinionCriticalMultiplier": {
@@ -25062,7 +25045,7 @@
    "explicit.stat_1876670776"
   ],
   "trade_text": "Sand Disks have #% increased Area of Effect",
-  "weight": null,
+  "weight": 100,
   "zh": "沙盤增加#%範圍效果"
  },
  "JewelRadiusSanddiskTravelDistance": {
@@ -25083,7 +25066,7 @@
    "explicit.stat_2745872050"
   ],
   "trade_text": "#% increased Sand Disk Travel Distance",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%沙盤的移動距離"
  },
  "JewelRadiusShadeDuration": {
@@ -25104,7 +25087,7 @@
    "explicit.stat_2401517567"
   ],
   "trade_text": "#% increased Shade duration",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%幽影持續時間"
  },
  "JewelRadiusShadeLife": {
@@ -25125,7 +25108,7 @@
    "explicit.stat_3725547027"
   ],
   "trade_text": "Shades have #% increased maximum Life",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%幽影最大生命"
  },
  "JewelRadiusShapeshiftDamage": {
@@ -25440,7 +25423,7 @@
    "explicit.stat_202130147"
   ],
   "trade_text": "#% Surpassing Chance to create an additional Fissure",
-  "weight": null,
+  "weight": 100,
   "zh": "#%滿溢機率創造一個額外裂縫"
  },
  "JewelRadiusSwordDamage": {
@@ -25566,7 +25549,7 @@
    "explicit.stat_3417757416"
   ],
   "trade_text": "#% increased Cooldown Recovery Rate for throwing Traps",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%投擲陷阱的 冷卻時間恢復率"
  },
  "JewelRadiusTrapDamage": {
@@ -25587,7 +25570,7 @@
    "explicit.stat_2941585404"
   ],
   "trade_text": "#% increased Trap Damage",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%陷阱傷害"
  },
  "JewelRadiusTriggeredSpellDamage": {
@@ -25755,7 +25738,7 @@
    "explicit.stat_1876670776"
   ],
   "trade_text": "Sand Disks have #% increased Area of Effect",
-  "weight": null,
+  "weight": 100,
   "zh": "沙盤增加#%範圍效果"
  },
  "JewelSanddiskTravelDistance": {
@@ -25776,7 +25759,7 @@
    "explicit.stat_2745872050"
   ],
   "trade_text": "#% increased Sand Disk Travel Distance",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%沙盤的移動距離"
  },
  "JewelShadeDuration": {
@@ -25797,7 +25780,7 @@
    "explicit.stat_2401517567"
   ],
   "trade_text": "#% increased Shade duration",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%幽影持續時間"
  },
  "JewelShadeLife": {
@@ -25818,7 +25801,7 @@
    "explicit.stat_3725547027"
   ],
   "trade_text": "Shades have #% increased maximum Life",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%幽影最大生命"
  },
  "JewelShapeshiftDamage": {
@@ -26112,7 +26095,7 @@
    "explicit.stat_202130147"
   ],
   "trade_text": "#% Surpassing Chance to create an additional Fissure",
-  "weight": null,
+  "weight": 100,
   "zh": "#%滿溢機率創造一個額外裂縫"
  },
  "JewelSwordDamage": {
@@ -26238,7 +26221,7 @@
    "explicit.stat_3417757416"
   ],
   "trade_text": "#% increased Cooldown Recovery Rate for throwing Traps",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%投擲陷阱的 冷卻時間恢復率"
  },
  "JewelTrapDamage": {
@@ -26259,7 +26242,7 @@
    "explicit.stat_2941585404"
   ],
   "trade_text": "#% increased Trap Damage",
-  "weight": null,
+  "weight": 100,
   "zh": "增加#%陷阱傷害"
  },
  "JewelTriggeredSpellDamage": {
@@ -34035,7 +34018,7 @@
    "explicit.stat_587431675"
   ],
   "trade_text": "#% increased Critical Hit Chance",
-  "weight": null,
+  "weight": 1000,
   "zh": "增加#%暴擊率"
  },
  "LocalIncreasedCriticalStrikeChance2": {
@@ -34056,7 +34039,7 @@
    "explicit.stat_587431675"
   ],
   "trade_text": "#% increased Critical Hit Chance",
-  "weight": 1000,
+  "weight": null,
   "zh": "增加#%暴擊率"
  },
  "LocalIncreasedCriticalStrikeChance3": {
@@ -34077,7 +34060,7 @@
    "explicit.stat_587431675"
   ],
   "trade_text": "#% increased Critical Hit Chance",
-  "weight": 1000,
+  "weight": null,
   "zh": "增加#%暴擊率"
  },
  "LocalIncreasedCriticalStrikeChance4": {
@@ -34098,7 +34081,7 @@
    "explicit.stat_587431675"
   ],
   "trade_text": "#% increased Critical Hit Chance",
-  "weight": 500,
+  "weight": null,
   "zh": "增加#%暴擊率"
  },
  "LocalIncreasedCriticalStrikeChance5": {
@@ -38796,7 +38779,7 @@
    "explicit.stat_4097212302"
   ],
   "trade_text": "# to maximum number of Elemental Infusions",
-  "weight": null,
+  "weight": 500,
   "zh": "#最大元素灌注數量"
  },
  "MaximumInfusions2": {
@@ -38817,7 +38800,7 @@
    "explicit.stat_4097212302"
   ],
   "trade_text": "# to maximum number of Elemental Infusions",
-  "weight": null,
+  "weight": 500,
   "zh": "#最大元素灌注數量"
  },
  "MaximumLifeIncrease1": {
@@ -39027,7 +39010,7 @@
    "explicit.stat_1181501418"
   ],
   "trade_text": "# to Maximum Rage",
-  "weight": null,
+  "weight": 500,
   "zh": "#層最大盛怒"
  },
  "MaximumRage2": {
@@ -39048,7 +39031,7 @@
    "explicit.stat_1181501418"
   ],
   "trade_text": "# to Maximum Rage",
-  "weight": null,
+  "weight": 500,
   "zh": "#層最大盛怒"
  },
  "MaximumRageTwoHand1": {
@@ -39069,7 +39052,7 @@
    "explicit.stat_1181501418"
   ],
   "trade_text": "# to Maximum Rage",
-  "weight": null,
+  "weight": 500,
   "zh": "#層最大盛怒"
  },
  "MaximumRageTwoHand2": {
@@ -39090,7 +39073,7 @@
    "explicit.stat_1181501418"
   ],
   "trade_text": "# to Maximum Rage",
-  "weight": null,
+  "weight": 500,
   "zh": "#層最大盛怒"
  },
  "MaximumShades1": {
@@ -39345,7 +39328,7 @@
    "explicit.stat_1050105434"
   ],
   "trade_text": "# to maximum Mana",
-  "weight": 600,
+  "weight": null,
   "zh": "#最大魔力"
  },
  "MoreSpellDamageAndManaOnTwoHandWeapon5": {
@@ -39372,7 +39355,7 @@
    "explicit.stat_1050105434"
   ],
   "trade_text": "# to maximum Mana",
-  "weight": 400,
+  "weight": null,
   "zh": "#最大魔力"
  },
  "MoreSpellDamageAndManaOnTwoHandWeapon6": {
@@ -39399,7 +39382,7 @@
    "explicit.stat_1050105434"
   ],
   "trade_text": "# to maximum Mana",
-  "weight": 200,
+  "weight": null,
   "zh": "#最大魔力"
  },
  "MoreSpellDamageAndManaOnTwoHandWeapon7": {
@@ -39426,7 +39409,7 @@
    "explicit.stat_1050105434"
   ],
   "trade_text": "# to maximum Mana",
-  "weight": 100,
+  "weight": null,
   "zh": "#最大魔力"
  },
  "MoreSpellDamageAndManaOnWeapon1": {
@@ -39534,7 +39517,7 @@
    "explicit.stat_1050105434"
   ],
   "trade_text": "# to maximum Mana",
-  "weight": 600,
+  "weight": null,
   "zh": "#最大魔力"
  },
  "MoreSpellDamageAndManaOnWeapon5": {
@@ -39653,7 +39636,7 @@
   "text": "(13-15)% more Spell Damage",
   "trade": [],
   "trade_text": null,
-  "weight": null,
+  "weight": 1000,
   "zh": null
  },
  "MoreSpellDamageOnFocus3": {
@@ -39672,7 +39655,7 @@
   "text": "(16-17)% more Spell Damage",
   "trade": [],
   "trade_text": null,
-  "weight": null,
+  "weight": 1000,
   "zh": null
  },
  "MoreSpellDamageOnFocus4": {
@@ -39691,7 +39674,7 @@
   "text": "(18-19)% more Spell Damage",
   "trade": [],
   "trade_text": null,
-  "weight": null,
+  "weight": 600,
   "zh": null
  },
  "MoreSpellDamageOnFocus5": {
@@ -39710,7 +39693,7 @@
   "text": "(20-21)% more Spell Damage",
   "trade": [],
   "trade_text": null,
-  "weight": null,
+  "weight": 400,
   "zh": null
  },
  "MoreSpellDamageOnTwoHandWeapon1": {
@@ -42876,7 +42859,7 @@
    "explicit.stat_2590797182"
   ],
   "trade_text": "#% increased Movement Speed Penalty from using Skills while moving",
-  "weight": null,
+  "weight": 500,
   "zh": "增加#%在移動時使用技能的移動速度懲罰"
  },
  "ReducedPoisonDuration1": {
@@ -43212,7 +43195,7 @@
    "explicit.stat_2910761524"
   ],
   "trade_text": "#% chance for Spell Skills to fire 2 additional Projectiles",
-  "weight": null,
+  "weight": 500,
   "zh": "法術技能有#%機率發射額外2個投射物"
  },
  "SpellChanceForTwoAdditionalProjectiles2": {
@@ -43233,7 +43216,7 @@
    "explicit.stat_2910761524"
   ],
   "trade_text": "#% chance for Spell Skills to fire 2 additional Projectiles",
-  "weight": null,
+  "weight": 500,
   "zh": "法術技能有#%機率發射額外2個投射物"
  },
  "SpellCriticalStrikeChance1": {
@@ -45291,7 +45274,7 @@
    "explicit.stat_1434716233"
   ],
   "trade_text": "Warcries Empower an additional Attack",
-  "weight": null,
+  "weight": 500,
   "zh": "戰吼賦能額外#次攻擊"
  },
  "WeaponElementalDamage1": {
@@ -45564,7 +45547,7 @@
    "explicit.stat_3973629633"
   ],
   "trade_text": "#% increased Withered Magnitude",
-  "weight": null,
+  "weight": 500,
   "zh": "增加#%凋零幅度"
  },
  "WitherEffect2": {
@@ -45585,7 +45568,7 @@
    "explicit.stat_3973629633"
   ],
   "trade_text": "#% increased Withered Magnitude",
-  "weight": null,
+  "weight": 500,
   "zh": "增加#%凋零幅度"
  }
 }

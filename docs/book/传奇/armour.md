@@ -1,6 +1,6 @@
 # 传奇装备:armour
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
 
 注意:本期没有传奇词条文字的数据源(见数据说明卡),这里只有名字和底子。
 
@@ -43,7 +43,7 @@
 | Bronzebeard | 銅鬚 | Horned Crown | 犄角之冠 |
 | Bushwhack | 突襲 | Lizardscale Boots | 蜥蜴鱗長靴 |
 | Cadiro's Gambit | 卡迪羅的詭計 | Primed Quiver | 灌注箭袋 |
-| Caged Mammoth | — | Titan Mitts | 泰坦長手套 |
+| Caged Mammoth | 囚籠猛獸 | Titan Mitts | 泰坦長手套 |
 | Calgyra's Arc | 凱爾捷拉之弧 | Ornate Buckler | 華麗輕盾 |
 | Candlemaker | 製燭者 | Sombre Gloves | 暗淡手套 |
 | Carrion Call | 腐肉呼喚 | Engraved Focus | 紋刻法器 |
@@ -160,7 +160,7 @@
 | Plaguefinger | 瘟疫之指 | Gauze Wraps | 紗布裹手 |
 | Pledge of Absolution | — | Burnished Gauntlets | 拋光護手 |
 | Powertread | 動力圖樣 | Hunting Shoes | 狩獵輕鞋 |
-| Pragmatism | 務實主義 | Runemastered Explorer Armour | 符煉探索者護甲 |
+| Pragmatism | 務實主義 | Maji Platemail | 聖賢重鎧 |
 | Prayers for Rain | 祈雨禱言 | Keth Raiment | 凱斯之衣 |
 | Prism Guardian | 元素的庇護 | Intricate Crest Shield | 錯綜紋章盾 |
 | Quatl's Molt | 夸特之帶 | Serpentscale Coat | 蛇鱗外套 |

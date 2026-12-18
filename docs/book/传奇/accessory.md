@@ -1,6 +1,6 @@
 # 传奇装备:accessory
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
 
 注意:本期没有传奇词条文字的数据源(见数据说明卡),这里只有名字和底子。
 
@@ -9,6 +9,7 @@
 | Andvarius | 貪慾之記 | Gold Ring | 金光戒指 |
 | Astramentis | 均衡之符 | Stellar Amulet | 恆星項鍊 |
 | Beacon of Azis | 阿基斯的信標 | Solar Amulet | 日耀項鍊 |
+| Belmund's Bandolier | 貝爾蒙德的彈袋 | Loaded Belt | 負載重腰 |
 | Berek's Grip | 貝雷克的冰與雷之曲 | Two-Stone Ring | 雙玉戒指 |
 | Berek's Pass | 貝雷克的冰與火之歌 | Two-Stone Ring | 雙玉戒指 |
 | Berek's Respite | 貝雷克的火與雷之樂 | Two-Stone Ring | 雙玉戒指 |
@@ -66,6 +67,7 @@
 | Perandus Seal | 普蘭德斯之印 | Gold Ring | 金光戒指 |
 | Polcirkeln | 極圈 | Sapphire Ring | 藍玉戒指 |
 | Prized Pain | 珍貴苦痛 | Iron Ring | 鍛鐵戒指 |
+| Reins of the Lord | 君主之韁 | Scarlet Pendant | 緋紅吊墜 |
 | Revered Resin | 崇敬樹脂 | Amber Amulet | 琥珀護身符 |
 | Rondel of Fragility | 弱化圓飾 | Lunar Amulet | 月神項鍊 |
 | Ryslatha's Coil | 瑞斯拉薩之纏 | Ornate Belt | 華麗腰帶 |

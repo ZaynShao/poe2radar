@@ -1,6 +1,6 @@
 # Quiver(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1781640702;ee2 v1.0.101;repoe 1.0.0.2.8;trade2 7b984ec1ccce
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
 
 ## 底子
 
@@ -126,11 +126,11 @@
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | of Unmaking | 72 | (35-38)% increased Critical Hit Chance for Attacks | 125 |
-| T2 | of Ruin | 58 | (30-34)% increased Critical Hit Chance for Attacks | 250 |
-| T3 | of Calamity | 44 | (25-29)% increased Critical Hit Chance for Attacks | 500 |
-| T4 | of Disaster | 30 | (20-24)% increased Critical Hit Chance for Attacks | 1000 |
-| T5 | of Havoc | 20 | (15-19)% increased Critical Hit Chance for Attacks | 1000 |
-| T6 | of Menace | 5 | (10-14)% increased Critical Hit Chance for Attacks | 1000 |
+| T2 | of Ruin | 58 | (30-34)% increased Critical Hit Chance for Attacks | 未知 |
+| T3 | of Calamity | 44 | (25-29)% increased Critical Hit Chance for Attacks | 未知 |
+| T4 | of Disaster | 30 | (20-24)% increased Critical Hit Chance for Attacks | 未知 |
+| T5 | of Havoc | 20 | (15-19)% increased Critical Hit Chance for Attacks | 未知 |
+| T6 | of Menace | 5 | (10-14)% increased Critical Hit Chance for Attacks | 未知 |
 
 #### AttackCriticalStrikeMultiplier:#% increased Critical Damage Bonus for Attack Damage(交易网站 explicit.stat_3714003708;繁中 增加#%攻擊傷害的暴擊傷害加成)
 

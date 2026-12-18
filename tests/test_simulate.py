@@ -137,7 +137,8 @@ def test_smoke_real_tool(tmp_path):
     code = tmp_path / "b.txt"
     code.write_text(json.loads((repo / "data/builds/latest.json").read_text(encoding="utf-8"))["pob_code"],
                     encoding="utf-8")
-    item = "Rarity: RARE\nTest Shell\nWyrmscale Coat\nItem Level: 82\nImplicits: 0\n+190 to maximum Life\n"
+    # 生命要远大于任何现装胸甲:latest.json 随角色更新,现装胸甲变好后 +190 生命会让 EHP/生命 下降(2026-12-18 就是这样)
+    item = "Rarity: RARE\nTest Shell\nWyrmscale Coat\nItem Level: 82\nImplicits: 0\n+2000 to maximum Life\n"
     rec = simulate.simulate_equip(code, "Body Armour", item, "冒烟", out_dir=tmp_path / "sims", today="2026-12-12")
     try:
         # pob4agents 0.2.3 的 delta 只列有变化的指标:换胸甲不动 DPS,所以只验生存类

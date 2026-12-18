@@ -123,7 +123,7 @@ sources:
   - id: pob4agents
     name: Mac 模拟引擎 pob4agents
     used_by: [poe2radar.simulate(Mac 本机), mac/]
-    current: {value: "0.2.8"}
+    current: {value: "0.2.19"}
     upstream: {kind: github_tag, repo: Path-of-Agents/pob4agents, match: '^poe2-v(\d.*)$'}
     compare: version
     refresh: >-

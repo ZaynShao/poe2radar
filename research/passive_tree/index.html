@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'">
+<title>天赋规划 · PoE2 Radar</title>
+<style>
+:root{color-scheme:dark;--bg:#0a1016;--pane:#131b24;--line:#2b3642;--muted:#a1afbd;--text:#f2f3f5;--gold:#f2c782;--blue:#7cbcf7;--violet:#bc9beb;--green:#69d8b6;--red:#ff9a88}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}header,section,.tools,.row,nav,.brand,.toggles,.flex,.legend{display:flex;align-items:center;gap:10px}.row,header{justify-content:space-between}button,input,select,textarea{border-radius:6px;border:1px solid #354353;background:#1a2531;color:var(--text);padding:8px 13px;font:inherit;min-width:0}button,select{cursor:pointer}button{white-space:nowrap}button:disabled{opacity:.45;cursor:default}button:hover:enabled,select:hover{border-color:var(--gold)}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--gold)}button.primary{background:var(--gold);border:1px solid var(--gold);color:#28211a;font-weight:650}button.primary:hover:enabled{background:#ffda9f}button.remove{color:#ffbcaa;background:#452d2b;border-color:#704038}button.quiet{background:none;border-color:transparent;color:#becad8;padding:5px 7px}button.quiet:hover:enabled{background:#1d2b3a;border-color:transparent}input::placeholder,textarea::placeholder{color:#8999a9}small,.muted{color:var(--muted);font-size:12px}h1,h2,h3,p{margin:0}h1{font-size:18px;letter-spacing:.06em;font-weight:600}h2{font-size:17px;font-weight:600}h3{font-size:14px}header{padding:0 24px;height:70px;background:#111821;border-bottom:1px solid var(--line)}.brand{gap:13px}.logo{width:33px;color:var(--gold)}.word{font:600 15px Georgia,serif;letter-spacing:.06em;color:var(--gold)}.divide{width:1px;height:21px;background:#394350;margin:0 4px}#character{font-size:13px;color:var(--muted)}main{display:grid;grid-template-columns:minmax(0,1fr) 336px;height:calc(100dvh - 70px);min-height:610px}
+#stage{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 44%,#14202c,#090f16 82%)}#map{position:absolute;width:100%;height:100%;inset:0;touch-action:none;cursor:grab}#map:active{cursor:grabbing}
+.tools{position:absolute;top:16px;left:17px;right:17px;justify-content:space-between;pointer-events:none;gap:12px}.tools>*{pointer-events:auto}
+.float,#results{background:#101923f7;border:1px solid #344252;border-radius:8px;box-shadow:0 4px 14px #0005}.search{position:relative;width:min(300px,43%)}.search svg{position:absolute;left:13px;top:12px;color:var(--muted)}#search{width:100%;font-size:13px;padding:10px 12px 10px 38px}#results{position:absolute;top:48px;left:0;width:max(100%,270px);z-index:10;max-height:300px;overflow:auto}#results button{display:flex;justify-content:space-between;align-items:center;white-space:normal;text-align:left;width:100%;border:0;border-radius:0;background:transparent;padding:9px 12px}#results button:hover{background:#233345;color:var(--gold)}.toggles{gap:3px;padding:4px}.toggles button{font-size:13px;color:#bac5d2;border:1px solid transparent;padding:6px 11px;background:transparent}.toggles .on{background:#293746;color:#ffda9a}
+#tip{position:absolute;pointer-events:none;max-width:min(282px,80%);white-space:pre-line;padding:10px 14px;background:#0d151ff7;box-shadow:0 4px 20px #0009;border:1px solid #465469;border-radius:6px;font-size:13px;color:#d4dfed}#tip b{font-size:14px;color:var(--gold)}
+#zoom{position:absolute;right:18px;bottom:16px;gap:1px;padding:4px}#zoom button{font-size:18px;line-height:1.2;padding:4px 8px}#scale{min-width:47px;text-align:center}.legend{position:absolute;bottom:16px;left:17px;gap:14px;font-size:12px;color:#d2dce7;padding:10px 13px;pointer-events:none}.legend i{display:inline-block;margin-right:5px;width:8px;height:8px;border-radius:50%;background:currentColor}.legend .ring{background:transparent;border:1px solid var(--green)}
+#mini{position:absolute;bottom:69px;left:17px;width:137px;height:137px;cursor:crosshair;background:#0b121cdb}
+aside{background:var(--pane);border-left:1px solid var(--line);overflow:auto}section{padding:17px 20px;display:block;border-bottom:1px solid var(--line)}.meters{display:grid;grid-template-columns:1fr 1fr;gap:20px}.meters b{font-size:23px;line-height:1.2;font-weight:600;color:var(--gold)}.meters .row{align-items:baseline;gap:4px}.meters small{font-size:13px}.bar{height:4px;background:#34404e;border-radius:3px;overflow:hidden;margin:9px 0 15px}.bar i{height:100%;display:block;background:var(--gold)}.budget{display:flex;align-items:center;justify-content:space-between;gap:5px;color:var(--muted);font-size:12px}.budget label{display:flex;align-items:center;gap:6px}.budget input{width:58px;background:#0f1720;font-size:13px;padding:4px 5px;text-align:center}
+#modes{margin:9px 0;gap:6px}#modes button{flex:1;color:var(--accent);padding:7px 2px;font-size:13px;background:#0d151e}#modes button.on{border-color:var(--accent);background:#27303a}#modes b{display:block;font-size:17px}#countInfo{line-height:1.6}
+#badge{font-size:12px;color:var(--green)}#node{gap:11px;margin:12px 0}#nodeIcon{width:49px;height:49px;flex-shrink:0}#nodeTitle{font-size:17px;color:#f6d7a5;line-height:1.4}#nodeEn{font-size:12px;word-break:break-word}.stats{font-size:14px;white-space:pre-line;line-height:1.65;min-height:45px;color:#dce7f6}#choice{width:100%;margin:7px 0}#action{margin-top:12px;padding:9px;width:100%}#reason{font-size:12px;margin-top:8px;color:var(--muted)}#reason.error,.error{color:var(--red)}#history{gap:8px}#history button{flex:1;font-size:13px;padding:6px 7px}.help{margin-top:12px;font-size:12px;line-height:1.75;color:var(--muted)}#message{position:absolute;bottom:77px;left:50%;transform:translateX(-50%);max-width:80%;font-size:13px;padding:8px 15px;color:var(--gold);pointer-events:none;z-index:3}dialog{color:var(--text);background:var(--pane);padding:22px;border:1px solid #3d4a59;border-radius:12px;width:min(480px,94vw)}dialog::backdrop{background:#030811bb}dialog p{margin:14px 0}textarea{width:100%;resize:vertical;background:#0c131c}#importErr{font-size:13px;margin:10px 0}#file{display:none}.link{color:var(--gold);border:none;padding:4px 0;background:none}#filename{overflow-wrap:anywhere}
+@media(max-height:790px){section{padding:13px 17px}#node{margin:8px 0}.bar{margin-bottom:11px}#action{margin-top:8px}.help{margin-top:9px}}
+@media(max-width:1050px){main{grid-template-columns:minmax(0,1fr) 310px}.word,.divide{display:none}.toggles button{padding:6px 7px}.legend{gap:9px}header{padding:0 15px}.brand{gap:9px}}
+@media(max-width:800px){header{min-height:62px;height:auto;flex-wrap:wrap;padding:12px;gap:8px}header button{padding:7px 9px;font-size:12px}.logo{width:25px}main{display:block;height:auto}#stage{height:59dvh;min-height:410px}aside{border-left:0;border-top:1px solid var(--line);display:flex;flex-direction:column}section{padding:13px 17px}#inspector{order:-1}#mini{width:88px;height:88px;bottom:58px;left:10px}.legend{left:9px;bottom:10px;padding:7px 9px;font-size:11px}#zoom{bottom:10px;right:9px;padding:2px}.tools{top:10px;left:9px;right:9px}.search{width:42%}.toggles button{font-size:12px;padding:6px}#search{font-size:12px;padding-left:30px}.search svg{left:8px}#tip{display:none}#scale{display:none}.help{font-size:13px}#message{bottom:56px;width:max-content}}
+@media(max-width:510px){#character{display:block;font-size:11px}.brand{gap:7px}header nav{gap:6px}h1{font-size:16px}.logo{display:none}.search{flex:1;min-width:0}.tools{gap:5px}.legend{gap:6px}.toggles{gap:1px}}
+</style>
+</head><body>
+<header>
+<div class="brand"><svg class="logo" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="18" cy="18" r="15"/><circle cx="18" cy="18" r="10" opacity=".45"/><path d="M5 25 18 18l9-12M18 18l8 10"/><g fill="currentColor"><circle cx="18" cy="18" r="3"/><circle cx="27" cy="6" r="2"/><circle cx="26" cy="28" r="1.8"/></g></svg>
+<div class="word">PoE2 RADAR</div><i class="divide"></i><div><h1>天赋规划</h1><span id="character"></span></div></div>
+<nav><button id="save">保存方案</button><button id="import" class="primary">导入方案</button></nav>
+</header>
+<main>
+<div id="stage">
+<canvas id="map" aria-label="天赋树，拖动平移、滚轮缩放，单击查看节点"></canvas>
+<div class="tools"><div class="search">
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="6.5" cy="6.5" r="5"/><path d="m10 10 4.5 4.5"/></svg>
+<input type="search" class="float" id="search" placeholder="查找天赋、词条或编号" aria-label="搜索天赋" autocomplete="off"><div id="results" hidden></div></div>
+<div class="float toggles"><button id="world">全树</button><button id="mine">我的配点</button><button id="ascend">升华</button></div></div>
+<canvas class="float" id="mini" title="点击总览移动视野"></canvas>
+<div class="float legend"><span><i style="color:var(--gold)"></i>共享</span><span><i style="color:var(--blue)"></i>武器 I</span><span><i style="color:var(--violet)"></i>武器 II</span><span><i class="ring"></i>可连接</span></div>
+<div id="zoom" class="float flex"><button class="quiet" id="out" aria-label="缩小">−</button><small id="scale"></small><button class="quiet" id="in" aria-label="放大">＋</button></div>
+<div id="tip" hidden></div><div class="float" id="message" role="status" hidden></div>
+</div>
+<aside>
+<section><div class="meters">
+<div><div class="row"><span>普通点</span><div><b id="spent"></b><small id="limit"></small></div></div><div class="bar"><i id="spentBar"></i></div></div>
+<div><div class="row"><span>升华点</span><div><b id="asc"></b><small> / 8</small></div></div><div class="bar"><i id="ascBar"></i></div></div>
+</div>
+<div class="budget"><label>规划等级<input id="level" type="number" min="1" max="100"></label><label>任务点<input id="quests" type="number" min="0" max="24"></label></div>
+</section>
+<section><div class="row"><h3>分配到</h3><small id="remaining"></small></div>
+<div id="modes" class="flex"></div><div id="countInfo" class="muted"></div></section>
+<section id="inspector">
+<div class="row"><small id="nodeType"></small><span id="badge"></span></div>
+<div id="node" class="flex"><canvas width="98" height="98" id="nodeIcon"></canvas><div><h2 id="nodeTitle"></h2><div id="nodeEn" class="muted"></div></div></div>
+<div class="stats" id="stats"></div><select id="choice" aria-label="节点属性或升华选择" hidden></select>
+<button id="action" class="primary"></button><div id="reason" role="status"></div>
+</section>
+<section><div id="history" class="flex"><button id="undo">↶ 撤销</button><button id="redo">↷ 重做</button><button id="reset" class="quiet">还原方案</button></div>
+<p class="help">单击节点查看详情，双击加点或退点。拖动平移，滚轮缩放。任务奖励默认按 24 点规划，可按进度修改。<br>按标准天赋路径校验，不含特殊珠宝跨区和伤害模拟。保存为本工具的天赋 JSON。</p></section>
+</aside>
+</main>
+<dialog id="modal"><div class="row"><h2>导入天赋方案</h2><button id="close" class="quiet" aria-label="关闭">✕</button></div>
+<p class="muted">支持 PoB2 1_0 分享码、XML、poe2radar 角色快照和本工具保存的 JSON。多套方案读取当前激活的一套。仅在本机解析，成功后替换当前编辑。</p>
+<textarea rows="6" id="code" aria-label="方案内容" placeholder="在这里粘贴分享码、XML 或 JSON"></textarea>
+<div class="row"><button id="choose" class="link">选择本地文件…</button><small id="filename"></small></div><input type="file" id="file" accept=".xml,.txt,.json">
+<p class="error" id="importErr" role="alert"></p><div class="row"><button id="original">载入内置角色</button><button class="primary" id="confirm">导入并校验</button></div>
+</dialog>
+<script id="payload" type="application/json">__PAYLOAD__</script>
+<script>
+'use strict';
+/* rules.js */
+/* app.js */
+</script></body></html>

@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-18T07:16Z",
+ "checked_at": "2026-12-18T14:06Z",
  "where": "GitHub Actions",
  "results": [
   {
@@ -12,7 +12,7 @@
    "current": "1.0.0b Hotfix 2",
    "upstream": "1.0.0c Hotfix 5",
    "action": "读官方补丁说明,改 data/ref/game_version.json:version 写三段(热修不升三段号),patch 写完整热修号 (如“1.0.0 Hotfix 5”);补丁改到数值的,把相关 KN 标“可能过期”。三段号变了,摘要的知识库版本落后提醒会自动列出要复核的条目。",
-   "note": "各上游:poepatchnotes.com 1.0.0c Hotfix 4;poe2k.com 1.0.0c Hotfix 5。",
+   "note": "各上游:poepatchnotes.com 1.0.0c Hotfix 5;poe2k.com 1.0.0c Hotfix 5。",
    "status": "落后"
   },
   {
@@ -85,8 +85,9 @@
     "docs/book"
    ],
    "current": "667a34877d48",
-   "upstream": "667a34877d48",
-   "status": "最新"
+   "upstream": "a04bde043c8b",
+   "action": "交易网站元数据变了(Mac 每轮刷新 data/ref),按 docs/book/维护.md 刷新说明书。",
+   "status": "落后"
   },
   {
    "id": "trade-meta",
@@ -98,7 +99,7 @@
     "poe2radar.filtergen",
     "poe2radar.sample"
    ],
-   "current": "2026-12-18T02:05Z(5 小时前)",
+   "current": "2026-12-18T08:06Z(6 小时前)",
    "upstream": "≤30 小时",
    "status": "最新"
   },
@@ -110,7 +111,7 @@
     "过滤器价位档",
     "摘要 Divine 锚"
    ],
-   "current": "2026-12-18T05:15Z(2 小时前)",
+   "current": "2026-12-18T14:05Z(0 小时前)",
    "upstream": "≤9 小时",
    "status": "最新"
   },
@@ -134,8 +135,9 @@
     "mac/"
    ],
    "current": "0.2.19",
-   "upstream": "0.2.19",
-   "status": "最新"
+   "upstream": "0.2.20",
+   "action": "在 Mac 上按 mac/README.md「模拟引擎 pob4agents 升级」装新版(先验签名和 SHA256), 装在 ~/.local/share/pob4agents2;然后把这里的 current 和下面 pob2-engine 的 current 改成新版本。",
+   "status": "落后"
   },
   {
    "id": "pob2-engine",

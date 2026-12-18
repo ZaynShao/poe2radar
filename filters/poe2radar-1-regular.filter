@@ -1,6 +1,6 @@
 #==============================================================================
 # poe2radar 规则层(自动生成,勿手改;改 strategy/ 下的 YAML)
-# strategy-version: e5488aeb5b2d  rules: 22
+# strategy-version: d4b6bd0713e3  rules: 24
 # prices: Conquerors of Wraeclast @ 2026-12-18T08:05:44Z(poe.ninja)
 # 样式 = 类别主色 × 价位档(S/A/B/C,T1/T2/T3 同 S/A/B);图例 reports/filter-legend.html;其余样式来自下方 NeverSink
 #==============================================================================
@@ -207,6 +207,25 @@ Show # poe2radar:price-unique-c tier=C cat=unique conf=price
 	BaseType == "Adorned Coat" "Aeonic Quarterstaff" "Altar Robe" "Amethyst Charm" "Ancient Leggings" "Ancient Visor" "Assassin Garb" "Bloodletting Dagger" "Breach Tablet" "Broadhead Quiver" "Champion Cuirass" "Chronal Sceptre" "Cinched Boots" "Closed Helm" "Conscripted Instrument" "Deified Crest Shield" "Delirium Tablet" "Desolate Crossbow" "Dousing Charm" "Explorer Armour" "Fanatic Bow" "Feathered Sandals" "Fine Belt" "Fine Bracers" "Flanged Mace" "Fur Plate" "Gauze Wraps" "Gold Amulet" "Gold Ring" "Grand Cuisses" "Grand Visage" "Grounding Charm" "Hardwood Spear" "Hardwood Targe" "Heavy Bow" "Heavy Crown" "Heraldric Tower Shield" "Heroic Armour" "Iron Crown" "Jade Tiara" "Lapis Amulet" "Lattice Sandals" "Lazuli Ring" "Loaded Belt" "Oak Greathammer" "Penetrating Quiver" "Perching Staff" "Permafrost Staff" "Piercing Crossbow" "Plate Belt" "Pointed Maul" "Primal Markings" "Pronged Spear" "Pyrophyte Staff" "Rotwood Oar" "Runeforged Felled Greatclub" "Runeforged Warden Bow" "Runemastered Bone Raiment" "Runemastered Cloaked Mail" "Runemastered Dyad Crossbow" "Runemastered Face Mask" "Runemastered Steel Plate" "Runemastered Suede Bracers" "Runemastered Twig Circlet" "Runemastered Venerable Defender" "Runemastered Warding Quarterstaff" "Runemastered Wrapped Greathelm" "Sacral Quiver" "Sacrificial Regalia" "Sanctuary Sword" "Scarlet Pendant" "Seaglass Spear" "Searing Wand" "Shaded Mask" "Shaman Mantle" "Siphoning Wand" "Smuggler Coat" "Spiked Club" "Spined Bracers" "Spiral Wraps" "Spired Greathelm" "Staunching Charm" "Stocky Mitts" "Tattered Robe" "Tenebrous Crown" "Totemic Greatclub" "Trimmed Greaves" "Twisted Wand" "Velvet Cap" "Vermeil Circlet" "Wide Belt"
 	SetFontSize 34
 	SetTextColor 180 102 41 230
+	SetBackgroundColor 24 20 17 200
+	SetBorderColor 24 20 17 200
+
+Show # poe2radar:price-base-b-i82 tier=B cat=rare conf=price
+	Rarity Normal
+	BaseType == "Ancestral Tiara"
+	ItemLevel >= 82
+	SetFontSize 38
+	SetTextColor 240 228 110 255
+	SetBackgroundColor 24 20 17 230
+	SetBorderColor 168 159 77 220
+	MinimapIcon 2 White Diamond
+
+Show # poe2radar:price-base-c-i82 tier=C cat=rare conf=price
+	Rarity Normal
+	BaseType == "Amethyst Ring" "Daggerfoot Shoes"
+	ItemLevel >= 82
+	SetFontSize 34
+	SetTextColor 192 182 88 230
 	SetBackgroundColor 24 20 17 200
 	SetBorderColor 24 20 17 200
 

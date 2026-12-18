@@ -85,7 +85,8 @@ def test_update_script_recognises_every_kind_of_name_suffix():
     import re
     text = (PC / "update_price_labels.ps1").read_text(encoding="utf-8-sig")
     pattern = re.search(r"\$patched = .*-match '([^']+)'", text).group(1)
-    for name in ("雕紋小刀 ★", "格擋匕首 ★破甲54+", "格擋匕首 ★破甲54+|白82+13C", "祭儀頭冠 白82+13C", "雕紋小刀 物傷≈23E"):
+    for name in ("雕紋小刀 ★", "格擋匕首 ★破甲54+", "格擋匕首 ★破甲54+|白82+13C", "祭儀頭冠 白82+13C", "雕紋小刀 物傷≈23E",
+                 "★幻影曲刃", "★幻影曲刃 物%≈5D"):                      # 12-18 起 ★ 放最前面
         assert re.search(pattern, name), name
     for name in ("雕紋小刀", "白色 長袍", "紋刻 小刀"):
         assert not re.search(pattern, name), name

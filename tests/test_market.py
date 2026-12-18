@@ -291,3 +291,13 @@ def test_simulate_rows_keeps_hit_and_dot_changes_so_objective_can_be_either(tmp_
                           **info})
     assert "命中 +54.6%" in text and "持续伤害 -36.9%" in text and "按 持续伤害 排" in text
     assert "换装前:主 DPS 26.5、命中 94.0、持续伤害 102.3" in text
+
+
+def test_build_query_price_floor_to_look_at_the_expensive_end():
+    # 12-18 用户:先看“特别贵的稀有装”都有哪些词缀 → 按最低价筛,再从这个价往上取最便宜的几件
+    q = market.build_query("weapon.dagger", price_min=5, currency="divine")
+    assert q["query"]["filters"]["trade_filters"]["filters"] == {"price": {"min": 5, "option": "divine"}}
+    q = market.build_query("weapon.dagger", price_min=5, price_max=50, currency="divine")
+    assert q["query"]["filters"]["trade_filters"]["filters"] == {"price": {"min": 5, "max": 50, "option": "divine"}}
+    with pytest.raises(ValueError):
+        market.build_query("weapon.dagger", price_min=5)

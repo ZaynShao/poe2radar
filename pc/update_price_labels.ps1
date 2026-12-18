@@ -147,7 +147,7 @@ try {
         $curCsv = Join-Path $work 'names_current.csv'
         & $Python @PythonArgs $py export --source $dat --output $curCsv | Out-Host
         if ($LASTEXITCODE) { throw "导出当前名字表失败(退出码 $LASTEXITCODE)" }
-        $patched = @(Import-Csv -LiteralPath $curCsv -Encoding UTF8 | Where-Object { $_.name -match '\s(?:\S*[★≈]\S*|白\d+\+\S*)$' }).Count
+        $patched = @(Import-Csv -LiteralPath $curCsv -Encoding UTF8 | Where-Object { $_.name -match '^★|\s(?:\S*[★≈]\S*|白\d+\+\S*)$' }).Count
         if ($patched) { throw "游戏名字表里已有 $patched 个带本补丁后缀(★ / ≈ / 白82+)的名字,但本机没有对应的官方原表记录,不写:请在启动器里检查/修复游戏文件后重跑" }
         Write-Host '游戏里是官方名字表(首次写入,或游戏更新过)'
     }
@@ -155,7 +155,11 @@ try {
     if (-not (Export-GameFile $EnglishGamePath $enDat)) { throw "提取英文名字表失败(退出码 $LASTEXITCODE),核对 config.ps1 的 EnglishGamePath" }
     & $Python @PythonArgs $py export --source $enDat --output $enCsv
     if ($LASTEXITCODE) { throw "导出英文名字表失败(退出码 $LASTEXITCODE)" }
-    & $Python @PythonArgs (Join-Path $here 'merge_labels.py') $csv.FullName $enCsv $merged
+    # ★ 放名字最前面(用户 12-18):合成时要官方原表的繁中名,导出一份给 merge_labels.py 拼整名(上游 new_name 列)
+    $srcCsv = Join-Path $work 'names_source.csv'
+    & $Python @PythonArgs $py export --source $source --output $srcCsv | Out-Host
+    if ($LASTEXITCODE) { throw "导出官方原表失败(退出码 $LASTEXITCODE)" }
+    & $Python @PythonArgs (Join-Path $here 'merge_labels.py') $csv.FullName $enCsv $merged $srcCsv $Separator
     if ($LASTEXITCODE) { throw "合成价格表失败(退出码 $LASTEXITCODE)" }
     & $Python @PythonArgs $py build --source $source --prices $merged --output-zip $zip --game-path $gamePath `
         --separator $Separator --keep-existing-price --report $rep

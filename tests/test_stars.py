@@ -101,3 +101,52 @@ def test_star_bases_fresh_uses_match_level():
     assert out["Jade Amulet"]["lvl"] == 16
     assert out["Jade Amulet"]["drop"] == 1
     assert out["Jade Amulet"]["tag"] == "近战"
+
+
+# ---- 武器“我的装备”高亮的门槛(用户 12-18):身上武器的 物伤% / 附加物理 两条里最差那档,同档和更高档都算 ----
+_PCT = [{"tier": i, "level": lv, "min": mn, "max": mx, "name": nm} for i, lv, mn, mx, nm in
+        [(1, 82, 170, 179, "Merciless"), (2, 75, 155, 169, "Tyrannical"), (3, 60, 135, 154, "Cruel"),
+         (4, 46, 110, 134, "Bloodthirsty"), (5, 33, 85, 109, "Vicious"), (6, 16, 65, 84, "Wicked")]]
+_FLAT = [{"tier": i, "level": lv, "min": mn, "max": mx, "name": nm} for i, lv, mn, mx, nm in
+         [(1, 75, 26, 39, "Flaring"), (2, 65, 21, 31, "Tempered"), (3, 60, 16, 24, "Razor-sharp"),
+          (4, 54, 13, 20, "Annealed"), (5, 46, 10, 15, "Gleaming"), (6, 33, 8, 12, "Honed")]]
+
+
+def _weapons(fetched_at="2026-12-18T01:00:00Z", current=None):
+    mods = [{"stat": "explicit.stat_1509134228", "tiers": _PCT}, {"stat": "explicit.stat_1940865751", "tiers": _FLAT}]
+    return {"build": {"fetched_at": fetched_at},
+            "targets": [{"slot": "Weapon 2 Swap", "priority": 4,
+                         "bases": [{"base": b, "class": "Dagger", "mods": mods} for b in ("Phantom Kris", "Spectral Kris")]}],
+            "current": current if current is not None else {
+                "Weapon 1 Swap": {"base": "Cinquedea", "rarity": "RARE",
+                                  "explicits": ["107% increased Physical Damage", "{crafted}Adds 24 to 42 Physical Damage"]},
+                "Weapon 2": {"base": "Glass Shank", "rarity": "UNIQUE", "explicits": ["No Physical Damage"]},
+                "Weapon 2 Swap": {"base": "Parrying Dagger", "rarity": "RARE",
+                                  "explicits": ["Adds 15 to 24 Physical Damage", "+2 to Level of all Melee Skills"]}}}
+
+
+def _t(s="2026-12-18T02:00:00Z"):
+    from datetime import datetime, timezone
+    return datetime.strptime(s, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+
+
+def test_weapon_floor_is_the_worst_tier_of_the_two_core_mods_on_worn_weapons():
+    from poe2radar.stars import weapon_floor
+    f = weapon_floor(_weapons(), now=_t())
+    # 物伤% 107 = T5(Cinquedea);附加物理 15 至 24 = T4(Parrying);工艺台做的那条不算;两条里最差是 T5
+    assert f["tier"] == 5 and f["worn"] == {"explicit.stat_1509134228": 5, "explicit.stat_1940865751": 4}
+    assert f["bases"] == ["Phantom Kris", "Spectral Kris"]
+    assert f["classes"] == ["Daggers"]          # 用户 12-18:不带 ★ 的匕首也一样亮,按整个武器类别
+    assert f["names"] == ["Merciless", "Tyrannical", "Cruel", "Bloodthirsty", "Vicious",
+                          "Flaring", "Tempered", "Razor-sharp", "Annealed", "Gleaming"]
+    assert f["level"] == 33                     # T5 物伤% 物品等级 33 就能出(附加物理 T5 要 46),取低的
+
+
+def test_weapon_floor_falls_back_to_t2_when_nothing_to_compare():
+    from poe2radar.stars import weapon_floor
+    stale = weapon_floor(_weapons(fetched_at="2026-12-10T00:00:00Z"), now=_t())
+    assert stale["tier"] == 2 and stale["worn"] == {} and stale["level"] == 65
+    assert stale["names"] == ["Merciless", "Tyrannical", "Flaring", "Tempered"]
+    bare = weapon_floor(_weapons(current={}), now=_t())
+    assert bare["tier"] == 2
+    assert weapon_floor({"targets": [{"slot": "Helmet", "bases": [{"base": "X", "mods": []}]}]}, now=_t()) is None

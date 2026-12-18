@@ -41,7 +41,7 @@ OUT = Path("data/research/market")
 def build_query(category: str, rarity: Optional[str] = "rare", base_type: Optional[str] = None,
                 req_level_max: Optional[int] = None, price_max: Optional[float] = None,
                 currency: Optional[str] = None, mins: Optional[Dict[str, float]] = None,
-                exclude_corrupted: bool = True) -> Dict:
+                exclude_corrupted: bool = True, price_min: Optional[float] = None) -> Dict:
     """mins 的键:交易站装备过滤项(dps、pdps、edps、ar、ev、es…,见 EQUIP)或词条编号(explicit.stat_X、pseudo.…)。"""
     type_filters = {"category": {"option": category}}
     if rarity:
@@ -59,10 +59,13 @@ def build_query(category: str, rarity: Optional[str] = "rare", base_type: Option
             raise ValueError(f"不认识的下限 {k}:要么是装备过滤项 {EQUIP},要么是词条编号(如 explicit.stat_123)")
     if equip:
         filters["equipment_filters"] = {"filters": equip}
-    if price_max is not None:
+    if price_max is not None or price_min is not None:
         if not currency:
-            raise ValueError("给了 price_max 就要给 currency(chaos / exalted / divine)")
-        filters["trade_filters"] = {"filters": {"price": {"max": price_max, "option": currency}}}
+            raise ValueError("给了 price_max / price_min 就要给 currency(chaos / exalted / divine)")
+        price = {"min": price_min} if price_min is not None else {}       # 最低价:看贵的那一头(按价升序,从这个价往上取)
+        if price_max is not None:
+            price["max"] = price_max
+        filters["trade_filters"] = {"filters": {"price": dict(price, option=currency)}}
     if exclude_corrupted:
         filters["misc_filters"] = {"filters": {"corrupted": {"option": "false"}}}
     q: Dict = {"status": {"option": "securable"}, "filters": filters}
@@ -305,6 +308,7 @@ def main(argv=None) -> int:
     ap.add_argument("--base", default=None)
     ap.add_argument("--req-level-max", type=int, default=None)
     ap.add_argument("--price-max", type=float, default=None)
+    ap.add_argument("--price-min", type=float, default=None, help="最低价(要同时给 currency):看贵的那一头")
     ap.add_argument("--currency", default=None)
     ap.add_argument("--min", action="append", default=[], metavar="键=值", help="下限,可多次:dps=110、explicit.stat_X=65")
     ap.add_argument("--fetch", type=int, default=10, help="取回最便宜的多少件(最多 20)")
@@ -320,7 +324,8 @@ def main(argv=None) -> int:
     for kv in a.min:
         k, _, v = kv.partition("=")
         mins[k] = float(v)
-    query = build_query(a.category, a.rarity or None, a.base, a.req_level_max, a.price_max, a.currency, mins)
+    query = build_query(a.category, a.rarity or None, a.base, a.req_level_max, a.price_max, a.currency, mins,
+                        price_min=a.price_min)
     league, rates, client = from_repo(Path(a.repo), a.league)
     code_file, meta = None, None
     if a.slot:

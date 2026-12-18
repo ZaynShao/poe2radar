@@ -229,7 +229,7 @@ templates:
     note: "第一周试验；与法术项链分别采样。"
 
   - id: chest-es-spirit-double-res
-    status: trial
+    status: retired
     category: armour.chest
     rarity: rare
     exclude_corrupted: true
@@ -243,7 +243,7 @@ templates:
       - source: "研究报告 Q-A 表 · 早期图鉴 · ES 胸甲带 Spirit 与双抗（https://github.com/ZaynShao/poe2radar/blob/main/docs/research/2026-12-10-%E9%98%B6%E6%AE%B5%E6%80%A7%E4%BB%B7%E5%80%BC%E4%B8%8E%E7%9C%9F%E5%AE%9E%E6%88%90%E4%BA%A4-%E7%A0%94%E7%A9%B6.html）"
         date: 2026-12-10
         claim: "调研列出 ES、Spirit、双抗的组合，但来源偏弱；只借组合，不用其价格或利润。"
-    note: "ES 与 Spirit 下限为试验值；抗性数量按 trade2 pseudo 统计，不保证两条天然抗性后缀。"
+    note: "ES 与 Spirit 下限为试验值；抗性数量按 trade2 pseudo 统计，不保证两条天然抗性后缀。2026-12-18 退役:12-12、12-14 两轮挂单都是 0 条;pseudo_total_energy_shield 看起来只加词缀上的固定能量护盾(胸甲最多约 126),180 凑不到(推断,未在交易站核实)。"
 
   # ---- 2026-12-13:双匕刺客要买的匕首(买方参考价;依据见 docs/kb/暗影职业.yaml)----
   # 抽样查询筛不了面板 DPS 和需求等级,所以按底子分开抽:底子决定几级能用。
@@ -401,3 +401,341 @@ templates:
         date: 2026-12-13
         claim: "潜伏者占 8.7%,开荒手套的买家多;双匕刺客的手套也找同样的词条(KN-0094),所以也能当用户自己的买方参考。"
     note: "卖方模板。攻速用的是全局攻速编号 681332047(说明书的手套词缀池对的是它);KN-0028 的备注写的是武器本地攻速 210067635,没核实哪个对:抽到 0 个样本就先查这个编号。"
+
+  # ---- 机会石底子(白板,有人买去点机会石;kind: base,放这里免得 basecands 重生成 bases.yaml 时被冲掉)(2026-12-18 按品类补,全部 trial,待抽样验证)----
+
+  - id: base-heavy-belt
+    kind: base
+    status: trial
+    category: accessory
+    rarity: normal
+    exclude_corrupted: true
+    base_type: "Heavy Belt"
+    ilvl_min: 50
+    every_hours: 24
+    evidence:
+      - source: "NeverSink 1.0.1a 过滤器(filters/poe2radar.filter 内嵌)$type->chancing $tier->chancea"
+        date: 2026-12-18
+        claim: "NeverSink 把白板 Heavy Belt 列为机会石底子 A 档(和 Utility Belt 同档);条件只有白板、未腐化、未镜像,不限物品等级。这是社区分档,只能说明有人关注,不能证明白板卖得出价"
+      - source: "poe.ninja 暗金价快照 data/prices/conquerorsofwraeclast/latest.json(fetched_at 2026-12-18T02:05:38Z)"
+        date: 2026-12-18
+        claim: "目标暗金 Headhunter(獵首)357.9 Div,67 条挂单(12-12 时 85.5 Div,一直在涨)。同底子另两件 Waistgate 0.009 Div、Zerphi's Genesis 0.004 Div。证明点中值钱,不证明白板本身有成交"
+      - source: "引擎 PoB2 0.26.0+dev.3d6df1a6 Data/Uniques/belt.lua 与 Data/Bases/belt.lua;poe2db.tw/us/Headhunter、/us/Heavy_Belt"
+        date: 2026-12-18
+        claim: "掉落限制核对:Headhunter 没有 Source 行(不限首领掉落),也没有单独的 Requires Level,所以机会石能点出。Zerphi's Genesis 有 Source,只由 Trial of Chaos 的 Trialmaster 掉落,点不出。底子最低掉落等级 50(poe2db DropLevel 50,引擎 req.level 50)。没找到暗金对物品等级的要求,所以 ilvl_min 取 50"
+      - source: "maxroll.gg/poe2/meta/best-unique-items-to-chance(页面写 2026-12-11 更新、适用 1.0)"
+        date: 2026-12-18
+        claim: "攻略把 Headhunter 列为机会石目标,只算假设。买白板 Heavy Belt 去点的需求还要抽样验证"
+    note: "机会石底子;ilvl_min 50 = 底子最低掉落等级(等于不限物品等级)。排除腐化:腐化白板点不了机会石。名字会写成“白50+价”"
+
+  - id: base-utility-belt-chance
+    kind: base
+    status: trial
+    category: accessory
+    rarity: normal
+    exclude_corrupted: true
+    base_type: "Utility Belt"
+    ilvl_min: 54
+    every_hours: 24
+    evidence:
+      - source: "NeverSink 1.0.1a 过滤器(filters/poe2radar.filter 内嵌)$type->chancing $tier->chancea"
+        date: 2026-12-18
+        claim: "NeverSink 把白板 Utility Belt 列为机会石底子 A 档;条件只有白板、未腐化、未镜像,不限物品等级。现有 base-utility-belt 测的是 82 级做装底子(依据 NeverSink 首饰 jt2 分档),和机会石需求是两个市场"
+      - source: "poe.ninja 暗金价快照 data/prices/conquerorsofwraeclast/latest.json(fetched_at 2026-12-18T02:05:38Z)"
+        date: 2026-12-18
+        claim: "目标暗金 Mageblood(魔血)383.9 Div,811 条挂单(12-12 时 76.6 Div)。同底子 Cat O' Nine Tails 0.006 Div、Ingenuity 0.043 Div。证明点中值钱,不证明白板本身有成交"
+      - source: "引擎 PoB2 0.26.0+dev.3d6df1a6 Data/Uniques/belt.lua 与 Data/Bases/belt.lua;poe2db.tw/us/Mageblood、/us/Utility_Belt"
+        date: 2026-12-18
+        claim: "掉落限制核对:Mageblood 只有 League 行(Runes of Aldur,0.5 引入),没有 Source 行,也没有单独的 Requires Level,所以机会石能点出;poe2db 也没写 Dropped by。Ingenuity 只由 King in the Mists 掉落,点不出。底子最低掉落等级:poe2db 1.0 和说明书都是 54,引擎 req.level 是 55,取 54"
+      - source: "maxroll.gg/poe2/meta/best-unique-items-to-chance(页面写 2026-12-11 更新、适用 1.0)"
+        date: 2026-12-18
+        claim: "攻略把 Mageblood 列为机会石目标(远期赌博),只算假设。不限物品等级的白板价要抽样验证,而且必然不高于 82 级做装白板价"
+    note: "机会石底子;ilvl_min 54 = 底子最低掉落等级(等于不限物品等级),和 base-utility-belt(82 级做装)并存。两个都过闸时,名字会并成“白54+价|白82+价”"
+
+  - id: base-silver-charm
+    kind: base
+    status: trial
+    category: flask
+    rarity: normal
+    exclude_corrupted: true
+    base_type: "Silver Charm"
+    ilvl_min: 10
+    every_hours: 24
+    evidence:
+      - source: "NeverSink 1.0.1a 过滤器(filters/poe2radar.filter 内嵌)$type->chancing $tier->chanceany"
+        date: 2026-12-18
+        claim: "NeverSink 把白板 Silver Charm 列为机会石底子 B 档(chanceany,比腰带低一档);条件只有白板、未腐化、未镜像,不限物品等级"
+      - source: "poe.ninja 暗金价快照 data/prices/conquerorsofwraeclast/latest.json(fetched_at 2026-12-18T02:05:38Z)"
+        date: 2026-12-18
+        claim: "目标暗金 The Fall of the Axe(斧頭之隕)6.53 Div,121 条挂单。它是这个底子唯一的暗金,价格波动大(12-12 时 0.87,12-15 时 7.0,12-16 时 4.95 Div)"
+      - source: "引擎 PoB2 0.26.0+dev.3d6df1a6 Data/Uniques/flask.lua 与 Data/Bases/flask.lua;poe2db.tw/us/The_Fall_of_the_Axe、/us/Silver_Charm"
+        date: 2026-12-18
+        claim: "掉落限制核对:The Fall of the Axe 只有 League 行(Dawn of the Hunt),没有 Source 行,也没有单独的 Requires Level;poe2db 没写 Dropped by,所以机会石能点出。底子最低掉落等级 10(poe2db DropLevel 10,引擎 req.level 10)"
+      - source: "无市场证据"
+        date: 2026-12-18
+        claim: "有没有人买白板 Silver Charm 去点机会石,只是假设,待抽样验证"
+    note: "机会石底子;ilvl_min 10 = 底子最低掉落等级(等于不限物品等级)。目标暗金只值几 Div,白板很可能低于 1E,不会进名字"
+
+  - id: base-tribal-mask
+    kind: base
+    status: trial
+    category: armour
+    rarity: normal
+    exclude_corrupted: true
+    base_type: "Tribal Mask"
+    ilvl_min: 33
+    every_hours: 24
+    evidence:
+      - source: "NeverSink 1.0.1a 过滤器(filters/poe2radar.filter 内嵌)$type->exotic->exceptional $tier->chancingoverqual / chancingoversocket2"
+        date: 2026-12-18
+        claim: "NeverSink 把 Tribal Mask 放进机会石底子名单,但只在白板品质 ≥24 或孔 ≥2 时才显示;普通白板不在 chancea、chanceany 这两档"
+      - source: "poe.ninja 暗金价快照 data/prices/conquerorsofwraeclast/latest.json(fetched_at 2026-12-18T02:05:38Z)"
+        date: 2026-12-18
+        claim: "目标暗金 The Vertex(謎容)8.11 Div,231 条挂单(12-12 时 0.2,12-15、12-16 时 10 Div,波动大)。同底子 Glimpse of Chaos 0.007 Div"
+      - source: "引擎 PoB2 0.26.0+dev.3d6df1a6 Data/Uniques/helmet.lua 与 Data/Bases/helmet.lua;poe2db.tw/us/The_Vertex、/us/Tribal_Mask"
+        date: 2026-12-18
+        claim: "掉落限制核对:The Vertex 没有 Source 或 League 行,没有单独的等级要求(poe2db 写 Requires Level 33),所以机会石能点出。Glimpse of Chaos 只由 Trialmaster 掉落,点不出,所以点中暗金就是 The Vertex。The Vertex 掉落时随机定两种版本之一,ninja 的价可能混了两种版本。底子最低掉落等级 33(poe2db DropLevel 33,引擎 req.level 33)"
+      - source: "无市场证据"
+        date: 2026-12-18
+        claim: "买白板 Tribal Mask 去点机会石的需求只是假设,待抽样验证。四个模板里它证据最弱"
+    note: "机会石底子;ilvl_min 33 = 底子最低掉落等级(等于不限物品等级)。普通白板不会被过滤器高亮,过闸后名字照样会写价"
+
+  # ---- 蓝装单条高档词缀(BM-C1;12-18 用户方法试点,名字写“短写法≈价”)(2026-12-18 按品类补,全部 trial,待抽样验证)----
+
+  - id: dagger-blue-phys-pct
+    status: trial
+    category: weapon.dagger
+    rarity: magic
+    exclude_corrupted: true
+    tag: "物%"
+    require:
+      - {stat: explicit.stat_1509134228, min: 155}
+    ladder:
+      explicit.stat_1509134228: [170]
+    evidence:
+      - source: "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0Q6CMAxF_6XPhghKovyKMaSOQpoMtmxFJWT_bqcv8GD60ubec9uuEAVljtCs4Lywm6CBSGYO-LAE6QA9W6HwNcjiqd3Mm9ag0ODCsst5EXo3FR0OA4WcFTCw7D0jDmwgJVVHjuZfvAth9kLdju3RRsqswvkNtd5-V6qIUweb61VgpYHe3rJhKTLQlvXxWp7OVXVR7xPtTHnByJpe1nVKd60PgrtEayMBAAA"
+        date: 2026-12-18
+        claim: "蓝匕首只带一条物理伤害提高 ≥155%(第 2 档起,物等 75):699 件挂单,最低 4 Div、多数 5–6 Div;后缀和底子不影响价(挂单价,不是成交)。"
+      - source: "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0Q6CMAxF_6XPxghIovyKMaSOQpoMtmxFJWT_bqcv8GD60ubec9uuEAVljtCs4Lywm6CBSGYO-LAE6QA9W6HwNcjiqd3Mm9ag0ODCsst5EXo3HTscBgo5K2Bg2XtGHNhASqqOHM2_eBfC7IW6HdujjZRZhfMbar39rlQRpw4216vASgO9vWXDcsxAW9Sna1Gdy_Ki3ifamfKCkTW9qOqU7lofBbIrrSMBAAA"
+        date: 2026-12-18
+        claim: "放宽到 ≥135%(第 3 档起):1224 件,第 3 档地板约 3 Div;名字按第 2 档起的价写,第 3 档交给热键。"
+    note: "BM-C1 蓝装单条:第 2 档 155–169(物等 75)、第 1 档 170–179(物等 82)。不钉底子,名字写到所有匕首底子。"
+
+  - id: amulet-blue-melee-level
+    status: trial
+    category: accessory.amulet
+    rarity: magic
+    exclude_corrupted: true
+    tag: "近戰+3"
+    require:
+      - {stat: explicit.stat_9187492, min: 3}
+    ladder: {}
+    evidence:
+      - source: "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP2wrCMAyG3yXXMvAAur2KyIhdNgLtWtpUHKPvbqo324XkJof_-5OskAQlJ-hW8EHYz9BBIpMjPi1BOcDIVih-BbIE6jf1JjUoNPm47HzQGEpJuw26bEmqXcTIspc5nNhAKTp1nMy_DT7GHISGHTuiTVRZhesnKr3_Dq375wE2D-iAlQZ6B8uGpalA3x5v10t7UuELbabq7litz6U8ND7fIJJSIQEAAA"
+        date: 2026-12-18
+        claim: "蓝项链只带一条 +3 近战技能等级(第 1 档,物等 75):478 件挂单,4–7 Div;另一条词缀(魔力、命中等)不影响价(挂单价)。"
+      - source: "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP3Q6CMAyF36XXhviDoryKMaSOQppsQLbOSMje3U5v4ML0Zm3Pd866QBCUGKBeYJyExwFqCGSix6clSDvo2Ar5r0DmiZpVv3oaFOpHP2980BgKQacFumhJsp1Hz7KVOezZQEq6dRzMv4TR-zgJtRu2QxsoswrnS1R6_3005w8trA7QBSsN9J4sG5YiA83pdj0cy31VXVT7QhspBzhW9_Kc0kPrA2aJ2jQlAQAA"
+        date: 2026-12-18
+        claim: "对照:蓝项链单条精魂 45–48 有 6033 件,只值 2–5 E,所以精魂不写名字。"
+    note: "BM-C1 蓝装单条:+3 是项链上近战等级的最高档。不钉底子,名字写到所有项链底子。法术 / 投射物等级的蓝装价没查,暂不写。"
+
+  - id: boots-daggerfoot-blue-ms35
+    status: trial
+    category: armour.boots
+    rarity: magic
+    exclude_corrupted: true
+    base_type: "Daggerfoot Shoes"
+    tag: "移速35"
+    require:
+      - {stat: explicit.stat_2250533757, min: 35}
+    ladder: {}
+    evidence:
+      - source: "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPwQrCMAyGX0VyliGOIezsG3gUkaxmM9DZkaaiSN_dVBG2g7eW_N-X_C-IipoitC8Ik3K4QQuRXBLsPEFeQ89eST4BfU50nv1nT4dKQ5DnwoMyhiRVF4LGohIU1mVkxIEd5GzTkaP7Zw8iaVK6LNgefaTCGlxaWPT4PbLsvl1gdrwN2Gigx-TZsVYFOG-3zaap612zs-wdfaKyYGSz103Op3xa_3x7HAaS3qqsDtdA1ucNPSR7CTsBAAA"
+        date: 2026-12-18
+        claim: "蓝捷足輕鞋只带一条 35% 移速(第 1 档,物等 82):139 件挂单,大多 20 Chaos–1 Div(挂单价)。"
+      - source: "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPwQrCMAyGX0VyliGOIezsG3gUkaxmM9DZkaaiSN_dVBG2g7eW_N-X_C-IipoitC8Ik3K4QQuRXBLsPEFeQ89eST4BfU50nv1nT4dKQ5DnwoMyhiRVF4LGohIU1mVkxIEd5GzTkaP7Zw8iaVK6LNgefaTCGlxaWPT4PbLsvl1gdrwN2Gigx-TZsVYFOG-3zaap612zs-wdfaKyYGSz15ucT_m0_vn2OAwkvVVZHa6BrM8bAvdD5DsBAAA"
+        date: 2026-12-18
+        claim: "对照:单条 30% 移速(第 2 档)有 594 件,只值 1–7 E,所以只认 35%。"
+    note: "BM-C1/C3:鞋子按底子防御类型分开,闪避+能量护盾先查了终局底子捷足輕鞋(需求 80);名字只写这个底子。"
+
+  # ---- 蓝装单条高档词缀 · 武器(BM-C1;12-18 子 agent 按用户方法查,中位价 ≥1 Div 才写)(2026-12-18 按品类补,全部 trial,待抽样验证)----
+
+  - id: bow-blue-phys-pct
+    status: trial
+    category: weapon.bow
+    rarity: magic
+    exclude_corrupted: true
+    tag: "物%"
+    require:
+      - {stat: explicit.stat_1509134228, min: 155}
+    ladder:
+      explicit.stat_1509134228: [170]
+    evidence:
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-weapons/2026-12-18-002.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QrCMAxF_yXPMtx0oPsVkZHVKIFuLW3qHNJ_N9WX7UHyknDvuUneEAUlReje4Lywm6CDSCYFHCxB3sGdrVD4GmTx1K_mVWtQ6OHCssmZCb2bqsHNJShgYNkaRnywgZxVHTmaf9kuhOSFbhv2jjZSYRUuP6j18jtRRZxusDpdBVYa6OUtG5aqAH3d7s_14dg0J_U-0SYqC0bW9Lptc75qfQDa_8upIAEAAA)"
+        date: 2026-12-18
+        claim: "只带一条物伤 % ≥155 的未腐化蓝弓有 648 件挂单;最便宜 20 件最低 2 Div,中位 3 Div(10 件正好 3 Div),165–169 的高值和一件 160 挂 4 Div。底子 7 种、第二条词缀(击杀回魔/回血、属性需求降低、命中等)都在同一价带,不影响价格。这是挂单价,不是成交价。"
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-weapons/2026-12-18-001.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOwQqEMAxE_yVnWXav_swS27gEalPSdEWk_75VhNWDt0ky8yYrZEMrGfoVJBlLhB4yuaI4BILawcjBSHeDLYnep_kkHRp9RJcLZyZMEh-DzBtIUdmuhrZqHbUdTdHfsZOyo01M3EKvZ_cHeP5yPBATZ3f3naiWZOQv7SOGvGdr_QFuWFKyBwEAAA)"
+        date: 2026-12-18
+        claim: "≥10 Div 的稀有弓 6170 件挂单,最便宜 20 件里 15 件带物伤 %(去掉符文的 18%/36%),是贵弓里最常见的词缀;其次是附加闪电 11、命中 8、暴击率 8、攻速 7。"
+      - source: "pob4agents2 引擎 1.0 数据 PoE2/Data/ModItem.lua(LocalIncreasedPhysicalDamagePercent7/8、LocalIncreasedPhysicalDamagePercentAndAccuracyRating1–8)"
+        date: 2026-12-18
+        claim: "物伤 % 第 2 档 Tyrannical 155–169 要物等 75,第 1 档 Merciless 170–179 要物等 82;“物伤 %+命中”混合前缀最高 79%,蓝装只有一个前缀,所以 ≥155 只会是纯物伤 %。"
+    note: "BM-C1 蓝装单条:require ≥155 = 第 2 档(物等 75+),约 3 Div;ladder 170 = 第 1 档(物等 82+),前 20 件便宜货里没出现,价应在 4 Div 以上。第 3 档 135–154 没查到价(那次搜索断网),门槛不往下放。不钉底子。"
+
+  - id: staff-blue-spell-level
+    status: trial
+    category: weapon.staff
+    rarity: magic
+    exclude_corrupted: true
+    tag: "法術+4"
+    require:
+      - {stat: explicit.stat_124131830, min: 4}
+    ladder: {}
+    evidence:
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-weapons/2026-12-18-009.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPQQvCMAyF_0vOIk53kP0VkRG7dAS6tbSpOkb_u6letoPk0vDe-_K6QhKUnKBbwQdhP0MHiUyO-HAE5QCWnVD8GmQJ1G_2zdOg0OjjsuO8CIOfj3rB2oqKGFn2lglHNlCKqhMn84_uY8xBaNhlLbpENavh-gu13n4lVcR5gE15FVjTQO_g2LDUUtI357a5NNfLSa1PdJkqf2KFt6XcdT52r7AJHwEAAA)"
+        date: 2026-12-18
+        claim: "只带一条 +4 全部法术技能等级的未腐化蓝长杖有 207 件挂单;最便宜 20 件 7–11 Div,中位 9.5 Div(9 Div 6 件、10 Div 9 件)。底子 6 种(Reaping 12 件,另有 Sanctified、Rending、Pyrophyte、Roaring、Druidic)、第二条词缀(智慧、回魔、属性需求降低、击杀回血等)都在同一价带。这是挂单价,不是成交价。"
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-weapons/2026-12-18-008.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3VPzQqDMAx-l5zHEBnqfJUxJKtRAtWWNm4T6bsv3S56GLkkfL_ZIArKEqHdwHlhN0MLkcwS8GEJ0gkGtkLhS5DVU7e7d6tBodGF9eDzIvRuPmvCMGSrgIHlSJlwZAMpKTpxNP_cXQiLF-oP2gFtpKxVcf5CqbdfSQVx7mFXXgFWNdDbWzYsuZR0ZdNU1-pSFKVyn2gXygETq3tdp3TX-QAw4yWjIQEAAA)"
+        date: 2026-12-18
+        claim: "对照:只带一条更多法术伤害 ≥77(第 2 档)的蓝长杖有 1408 件,最便宜 20 件 1–3 Exalted,是地板价;所以蓝长杖值钱的是 +4 全部法术等级,不是更多法伤。"
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-weapons/2026-12-18-007.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQrDMAwE_6JzKMk1nymqLReBYxtZbgnBf68TAo0Pua2k3VltkBW1ZJg3iEk5BpghkymCL09QB3DsleQw6JroeZkv0qDSO8racb6EKYZHa3BuRwkKa29pq9ZS21EF7R09CRvaxcItNI3DH2D5w-FELJzN3X9RpCQl27U79PnI1voDPf8zEgkBAAA)"
+        date: 2026-12-18
+        claim: "≥10 Div 的稀有长杖 9445 件挂单,最便宜 20 件里 +X 元素法术等级 14 件、更多法伤 12、施法速度 10;+全部法术等级的真词缀(去掉 +1 符文行)5 件。"
+      - source: "pob4agents2 引擎 1.0 数据 PoE2/Data/ModItem.lua(GlobalIncreaseSpellSkillGemLevelWeapon,staff 权重)"
+        date: 2026-12-18
+        claim: "长杖的 +全部法术技能等级 第 1 档 +4 要物等 78,第 2 档 +3 要物等 55;+4 是最高档。"
+    note: "BM-C1 蓝装单条:+4 = 第 1 档,也是最高档(物等 78+),所以没有阶梯。+3(第 2 档,物等 55)没查价。不钉底子。"
+
+  - id: twomace-blue-melee-level
+    status: trial
+    category: weapon.twomace
+    rarity: magic
+    exclude_corrupted: true
+    tag: "近戰+5"
+    require:
+      - {stat: explicit.stat_9187492, min: 5}
+    ladder: {}
+    evidence:
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-weapons/2026-12-18-018.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QrCMAxF_yXPIiiKbr8iMmKXjUC7ljZzjtF_N50v24PkpeHec0gXSIIyJqgX8EHYD1BDIjNGfFmCfICOrVBcCzIHajb75mlQqPdx3nkmwuCHo0zeoVllESPLvuSwZwM5a-o4mX9-H-MYhNod26FNVFiFyz-0-vidqSEOLWzO14CVBvoEy4blWICmOt1vl-qsxTfakYrdsaqvOT91viZBVX0fAQAA)"
+        date: 2026-12-18
+        claim: "只带一条 +5 全部近战技能等级的未腐化蓝双手锤有 108 件挂单;最便宜 20 件 1–3 Div,中位 2 Div(1 Div 4 件、2 Div 10 件、3 Div 5 件)。底子 Fanatic Greathammer 13、Ruination Maul 6、Precise Greathammer 1;第二条前缀(附加火/冰/闪电、命中或没有)不影响价格。这是挂单价,不是成交价。"
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-weapons/2026-12-18-017.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPQQqDQAxF75J1kWortF6lFEnHKIHRGWZircjcvdFudFGySfj__SQLREEZI1QLOC_sBqggkhkDvixBOkHLVihsBpk91bt51xoU6lyYDzkToXdDJpPr0WxhAQPL0dRjxwZSUrXnaP7luxBGL9Qc2BZtpJVVeP1DrY_fmSri0MDufBVYaaCPt2xYshWo8_J8zy_Xorip9412pHVBz5qel2VKT60vXqtXeyQBAAA)"
+        date: 2026-12-18
+        claim: "对照:只带一条物伤 % ≥155 的蓝双手锤 418 件,最便宜 20 件 0.32–0.92 Div,中位 0.62 Div,比 +5 近战等级便宜。"
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-weapons/2026-12-18-016.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQrDMAwE_6JzKO01nymqrRSBHRlZbgjBf68xhcaH3Fba3ZEOyIZWMswHSDKWFWbI5IriKxDUCRYORtoDtid6nuaTdGj0Ft0HzkaYZL3ZJhFdhykq2xhqq2bVZpqiv-In5UZoInIrPe7TH-D5w-sPETm7qw9FtSQjP1xfMOTerfUL59GkmQsBAAA)"
+        date: 2026-12-18
+        claim: "≥10 Div 的稀有双手锤 2009 件,最便宜 20 件里物伤 % 13、附加火焰 11、攻速 11、+近战技能等级 8(其中 +5 的 3 件)。"
+      - source: "pob4agents2 引擎 1.0 数据 PoE2/Data/ModItem.lua(GlobalIncreaseMeleeSkillGemLevelWeapon,two_hand_weapon 权重)"
+        date: 2026-12-18
+        claim: "双手武器的 +全部近战技能等级 第 1 档 +5 要物等 81,第 2 档 +4 要物等 55;+5 是最高档。"
+    note: "BM-C1 蓝装单条:+5 = 第 1 档,也是最高档(物等 81+),没有阶梯。+4(第 2 档)没在双手锤上查;同为双手的蓝战杖 +4 有 2751 件、地板价(存档 011),所以门槛不往下放。不钉底子。"
+
+  - id: onemace-blue-melee-level
+    status: trial
+    category: weapon.onemace
+    rarity: magic
+    exclude_corrupted: true
+    tag: "近戰+4"
+    require:
+      - {stat: explicit.stat_9187492, min: 4}
+    ladder: {}
+    evidence:
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-weapons/2026-12-18-021.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QqDMAxF_yXPQ9gQNv2VMSSrUQK1LW26TaT_vuhe9GHkpeHec0gXSIKSE7QL-CDsHbSQyOSIT0tQTjCwFYpbQeZA3W7fPQ0KjT7OB8-bMHhXeUcTmk0WMbIcSxOObKAUTSdO5p_fx5iDUH9gB7SJVlbh9R9avf_O1BBdD7vzNWClgT7BsmGpVqBrzrdr3Vy0-EKbabVPrOq6lIfOF73Npi0fAQAA)"
+        date: 2026-12-18
+        claim: "只带一条 +4 全部近战技能等级的未腐化蓝单手锤有 64 件挂单;最便宜 20 件 2–8 Div,中位 5.5 Div(5 Div 7 件、8 Div 5 件)。底子 8 种(Crown、Akoyan、Molten、Torment、Flanged、Marauding、Strife、Lumen),第二条前缀(附加元素、物伤小值+命中或没有)和价格没有对应关系,挂单本身比较分散。这是挂单价,不是成交价。"
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-weapons/2026-12-18-019.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQrDMAwE_6JzKO01nymqrRSBbRlZbgnBf68JgcaH3Fba3ZE2KIZWC8wbSDaWBDMUclXxFQjaBAsHI90DtmZ6nuaTdGj0Fl0HzpcwS7pJoohuhykq2xjqq261bpqiv-Jn5U7oInIvPe7TH-D5w-lARC7u6kNRrdnID9cXDGXvtvYD96Ip7AsBAAA)"
+        date: 2026-12-18
+        claim: "≥10 Div 的稀有单手锤 1315 件,最便宜 20 件里物伤 % 14、命中 11、附加物理 10、+近战技能等级 9(其中 +4 的 5 件)。"
+      - source: "pob4agents2 引擎 1.0 数据 PoE2/Data/ModItem.lua(GlobalIncreaseMeleeSkillGemLevel,one_hand_weapon 权重)"
+        date: 2026-12-18
+        claim: "单手武器的 +全部近战技能等级 第 1 档 +4 要物等 81,第 2 档 +3 要物等 55;+4 是最高档。"
+    note: "BM-C1 蓝装单条:+4 = 第 1 档,也是最高档(物等 81+),没有阶梯。挂单只有 64 件,量偏少;+3 没查价。不钉底子。"
+
+  - id: onemace-blue-phys-pct
+    status: trial
+    category: weapon.onemace
+    rarity: magic
+    exclude_corrupted: true
+    tag: "物%"
+    require:
+      - {stat: explicit.stat_1509134228, min: 155}
+    ladder:
+      explicit.stat_1509134228: [170]
+    evidence:
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-weapons/2026-12-18-020.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0Q6CMAxF_6XPhghKovyKMaaOQpoMtmydSsj-3YIv8GD60ubec9vOEAUlRWhmcF7YjdBAJJMCPi1BPkDHViisBpk8PTbzpjUo1Lsw7XLehN6NhRtpQLOGBQwse9OAPRvIWdWBo_mX70JIXqjdsR3aSAur8PKHWm-_M1XEsYXN-Sqw0kAfb9mwFAvwKOvjtTydq-qi3hfaRMuCgTW9rOuc71pfbmiS7CQBAAA)"
+        date: 2026-12-18
+        claim: "只带一条物伤 % ≥155 的未腐化蓝单手锤有 195 件挂单;最便宜 20 件 0.4–1.37 Div,中位 1 Div(13 件正好 1 Div)。底子 7 种(Strife Pick、Torment Club、Lumen、Execratus、Flanged、Molten、Crown),第二条词缀不影响价格。这是挂单价,不是成交价。"
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-weapons/2026-12-18-019.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQrDMAwE_6JzKO01nymqrRSBbRlZbgnBf68JgcaH3Fba3ZE2KIZWC8wbSDaWBDMUclXxFQjaBAsHI90DtmZ6nuaTdGj0Fl0HzpcwS7pJoohuhykq2xjqq261bpqiv-Jn5U7oInIvPe7TH-D5w-lARC7u6kNRrdnID9cXDGXvtvYD96Ip7AsBAAA)"
+        date: 2026-12-18
+        claim: "≥10 Div 的稀有单手锤里物伤 % 出现 14/20,≥155 的 6 件,是最常见的词缀。"
+      - source: "pob4agents2 引擎 1.0 数据 PoE2/Data/ModItem.lua(LocalIncreasedPhysicalDamagePercent7/8、LocalIncreasedPhysicalDamagePercentAndAccuracyRating1–8)"
+        date: 2026-12-18
+        claim: "物伤 % 第 2 档 Tyrannical 155–169 要物等 75,第 1 档 Merciless 170–179 要物等 82;“物伤 %+命中”混合前缀最高 79%,蓝装只有一个前缀,所以 ≥155 只会是纯物伤 %。"
+    note: "BM-C1 蓝装单条:require ≥155 = 第 2 档(物等 75+),约 1 Div;ladder 170 = 第 1 档(物等 82+),价未知。挂单 195 件,量中等。同类的 +4 近战等级更贵(约 5 Div),两条都写。不钉底子。"
+
+  - id: twosword-blue-phys-pct
+    status: trial
+    category: weapon.twosword
+    rarity: magic
+    exclude_corrupted: true
+    tag: "物%"
+    require:
+      - {stat: explicit.stat_1509134228, min: 155}
+    ladder:
+      explicit.stat_1509134228: [170]
+    evidence:
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-weapons/2026-12-18-026.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0Q6CMAxF_6XPhghKovyKMaaOQpoMtmxFJGT_bqcv8GD60ubec9uuEAVlitCs4LywG6GBSGYK-LQE6QAdW6HwNcji6bGZN61Bod6FZZczE3o3FjK7OLvQ5rSAgWXvGrBnAympOnA0_xa4ECYv1O7YDm2kzCqcH1Hr7Xeniji2sLlfBVYa6O0tG5YiA4-yPl7L07mqLup9oZ0oLxhY08u6Tumu9QFsmMD3JQEAAA)"
+        date: 2026-12-18
+        claim: "只带一条物伤 % ≥155 的未腐化蓝双手剑有 1161 件挂单;最便宜 20 件 2–4 Div,中位 4 Div(14 件正好 4 Div)。底子 Ornate Longsword 8、Ancestral Sword 5、Tyrant Blade 3 等,第二条词缀(偷取、击杀回血、命中等)不影响价格。这是挂单价,不是成交价。"
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-weapons/2026-12-18-025.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQrDMAwE_6JzKO01nymqrRSBYxlZrgnBf68TCk0Oua2k3VmtkA2tZBhXkGQsEUbI5IriKxC0ASYORrobbEn0PMwH6dDoLbqcOJUwSbxZlVxF_UZTVLazq696UetHU_RXBUnZ0SZm7qHHffgDPH84_hAzZ3f1oqiWZORP7ROGvGdb-wKIThZ9DAEAAA)"
+        date: 2026-12-18
+        claim: "≥10 Div 的稀有双手剑超过 1 万件,最便宜 20 件里物伤 % 17、命中 12、附加物理 11、+近战技能等级 11。"
+      - source: "pob4agents2 引擎 1.0 数据 PoE2/Data/ModItem.lua(LocalIncreasedPhysicalDamagePercent7/8、LocalIncreasedPhysicalDamagePercentAndAccuracyRating1–8)"
+        date: 2026-12-18
+        claim: "物伤 % 第 2 档 Tyrannical 155–169 要物等 75,第 1 档 Merciless 170–179 要物等 82;“物伤 %+命中”混合前缀最高 79%,蓝装只有一个前缀,所以 ≥155 只会是纯物伤 %。"
+    note: "BM-C1 蓝装单条:require ≥155 = 第 2 档(物等 75+),约 4 Div;ladder 170 = 第 1 档(物等 82+),价未知。不钉底子。"
+
+  - id: twosword-blue-melee-level
+    status: trial
+    category: weapon.twosword
+    rarity: magic
+    exclude_corrupted: true
+    tag: "近戰+5"
+    require:
+      - {stat: explicit.stat_9187492, min: 5}
+    ladder: {}
+    evidence:
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-weapons/2026-12-18-027.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QrCMAxF_yXPMlAU3X5FZMQuG4FuLW3qHKP_bqov24PkJeHec5OsEAUlRWhWcF7YTdBAJJMCPi1BPkDPVih8DbJ4ajfzpjUoNLiw7HJmQu-mSmYXZxe6khYwsOxdIw5sIGdVR47m3wIXQvJC3Y7t0UYqrMLlEbXef3eqiFMHm_tVYKWB3t6yYakK0NbH2_Vcn9T4QpuopI-s0ZecH1ofjWY5hiABAAA)"
+        date: 2026-12-18
+        claim: "只带一条 +5 全部近战技能等级的未腐化蓝双手剑有 539 件挂单;最便宜 20 件 2.06–4 Div,中位 3 Div(3 Div 9 件、4 Div 9 件)。底子 Ancestral Sword 9、Ornate Longsword 4 等;第二条前缀一半是攻击元素伤害,其余是附加元素或命中,价格一样。这是挂单价,不是成交价。"
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-weapons/2026-12-18-025.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQrDMAwE_6JzKO01nymqrRSBYxlZrgnBf68TCk0Oua2k3VmtkA2tZBhXkGQsEUbI5IriKxC0ASYORrobbEn0PMwH6dDoLbqcOJUwSbxZlVxF_UZTVLazq696UetHU_RXBUnZ0SZm7qHHffgDPH84_hAzZ3f1oqiWZORP7ROGvGdb-wKIThZ9DAEAAA)"
+        date: 2026-12-18
+        claim: "≥10 Div 的稀有双手剑最便宜 20 件里 +近战技能等级 11 件(+5 的 1 件,+4 的 6 件)。"
+      - source: "pob4agents2 引擎 1.0 数据 PoE2/Data/ModItem.lua(GlobalIncreaseMeleeSkillGemLevelWeapon,two_hand_weapon 权重)"
+        date: 2026-12-18
+        claim: "双手武器的 +全部近战技能等级 第 1 档 +5 要物等 81,第 2 档 +4 要物等 55;+5 是最高档。"
+    note: "BM-C1 蓝装单条:+5 = 第 1 档,也是最高档(物等 81+),没有阶梯。+4 没在双手剑上查价。不钉底子。"
+
+  - id: sceptre-blue-minion-level
+    status: trial
+    category: weapon.sceptre
+    rarity: magic
+    exclude_corrupted: true
+    tag: "召喚+4"
+    require:
+      - {stat: explicit.stat_2162097452, min: 4}
+    ladder: {}
+    evidence:
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-weapons/2026-12-18-032.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0Q6CMAxF_6XPhihBjfyKMaSOQpoMtmxFJWT_bocv8GD60ubec9suEAVlilAv4LywG6GGSGYK-LQE6QAdW6GwGmT21GzmTWtQqHdh3uW8Cb0bi2jIS1jDAgaWvWnAng2kpOrA0fzLdyFMXqjdsR3aSJlVOP-h1vvvTBVxbGFzvgqsNNDHWzYsRQaa8nQpj7drdS7V-0I7UV4wsKZXKT20vhnNsuwiAQAA)"
+        date: 2026-12-18
+        claim: "只带一条 +4 全部召唤物技能等级的未腐化蓝权杖有 843 件挂单;最便宜 20 件 0.12–1.37 Div,中位 1 Div(17–30 Chaos 和 1 Div 为主)。底子 Wrath Sceptre 13、Shrine 3、Omen 2、Clasped 2,第二条后缀(回魔、友方回血、智慧、属性需求降低等)不影响价格。这是挂单价,不是成交价。"
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-weapons/2026-12-18-033.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPwQqDMAyG3yXn4WUqzlcZQ7IaJVBtaeM2kb77UnfRw8gl4f-_P8kGUVCWCO0Gzgu7GVqIZJaAT0uQLjCwFQq7QVZP3WE-tAaFRhfWU86b0Lu5iIa8hD0sYGA5myYc2UBKqk4czb98F8LihfoTO6CNlFmF8x9qvf_OVBHnHg7nq8BKA328ZcNSZKC73pqyqaumKtX7QrtQXjCxpld1Sg-tL0XVF3UjAQAA)"
+        date: 2026-12-18
+        claim: "对照:只带一条精魂 % ≥56(第 2 档)的蓝权杖 742 件,最便宜 20 件约 1 Chaos,地板价。"
+      - source: "交易站搜索存档 /private/tmp/claude-501/s/457641732952/scratchpad/market-weapons/2026-12-18-031.json(https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQrDMAwE_6JzKO01nymqrRSBYwtZbgnBf69rCo0Pua20uyPtkA2tZJh3SGKcIsyQyRXFRyCoEywcjLQHbBO6H-aDdGj0TLoNnDehpHjJjsS0wxSVbQy1VbNqM03Rn_FF2dFXrNxKt-v0B3h-cfwhVs7u7MOkWsTID9cXDLl3a_0A2s3h_wsBAAA)"
+        date: 2026-12-18
+        claim: "≥10 Div 的稀有权杖 6612 件,最便宜 20 件里友方回血 13、精魂 % 12、友方增伤 11、+召唤物技能等级 11(其中 +4 的 4 件)。"
+      - source: "pob4agents2 引擎 1.0 数据 PoE2/Data/ModItem.lua(GlobalIncreaseMinionSpellSkillGemLevelWeapon)"
+        date: 2026-12-18
+        claim: "权杖的 +全部召唤物技能等级 第 1 档 +4 要物等 78,第 2 档 +3 要物等 55;+4 是最高档。"
+    note: "BM-C1 蓝装单条:+4 = 第 1 档,也是最高档(物等 78+),没有阶梯,约 1 Div。最便宜 20 件里没有 Rattling Sceptre;现有稀有模板 sceptre-rattling-minion-level 因固有技能钉了这个底子,蓝的 Rattling 是否更贵没查。不钉底子。"

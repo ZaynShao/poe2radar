@@ -1,0 +1,810 @@
+{
+ "_说明": "热键“优先看有没有以下词缀”的顺序表(BM-C2/C3,docs/specs/2026-12-18-蓝装词缀与热键优先级-design.md)。按“贵的稀有装里出现多少”加“蓝装单条值不值钱”排;防具按底子防御类型分开(defence: ar/ev/es/ar_ev/ar_es/ev_es)。min 是有价值的档位下限,可不写。PC 热键只用 Python 标准库,所以用 JSON。",
+ "version": 1,
+ "groups": [
+  {
+   "id": "dagger",
+   "label": "匕首",
+   "category": "weapon.dagger",
+   "priority": [
+    {
+     "stat": "explicit.stat_1509134228",
+     "min": 135,
+     "note": "物理伤害提高 第 3 档起(物等 60);第 2 档 ≥155(物等 75)"
+    },
+    {
+     "stat": "explicit.stat_1940865751",
+     "min": 22,
+     "note": "附加物理 第 3 档起(两数平均)"
+    },
+    {
+     "stat": "explicit.stat_9187492",
+     "min": 3,
+     "note": "+近战技能等级 第 2 档(物等 55)"
+    },
+    {
+     "stat": "explicit.stat_210067635",
+     "min": 20,
+     "note": "攻速 第 3 档起"
+    }
+   ],
+   "evidence": "2026-12-18 交易站:≥5 Div 稀有匕首最便宜 20 件里物伤% 21 次、附加物理 12、+近战等级 7、攻速 7;蓝匕首单条物伤% ≥155 有 699 件、多数 5–6 Div,第 3 档约 3 Div(挂单价)。见驾驶舱 2026-12-18 日志。"
+  },
+  {
+   "id": "amulet",
+   "label": "项链",
+   "category": "accessory.amulet",
+   "priority": [
+    {
+     "stat": "explicit.stat_9187492",
+     "min": 3,
+     "note": "+3 近战技能等级(第 1 档,物等 75)"
+    },
+    {
+     "stat": "explicit.stat_124131830",
+     "min": 3,
+     "note": "+3 法术技能等级"
+    },
+    {
+     "stat": "explicit.stat_1202301673",
+     "min": 3,
+     "note": "+3 投射物技能等级"
+    },
+    {
+     "stat": "explicit.stat_2482852589",
+     "note": "能量护盾%"
+    },
+    {
+     "stat": "explicit.stat_3981240776",
+     "note": "精魂(单条在蓝装上不值钱,配别的才有用)"
+    }
+   ],
+   "evidence": "2026-12-18 交易站:≥10 Div 稀有项链最便宜 20 件里各类 +技能等级合计约 12 件、能量护盾% 10、施速 8、精魂 6;蓝项链单条 +3 近战等级 478 件、4–7 Div;单条精魂 45–48 有 6033 件、2–5 E(挂单价)。法术 / 投射物等级的蓝装价没单独查。"
+  },
+  {
+   "id": "ring",
+   "label": "戒指",
+   "category": "accessory.ring",
+   "priority": [
+    {
+     "stat": "explicit.stat_3032590688",
+     "note": "攻击附加物理"
+    },
+    {
+     "stat": "explicit.stat_1754445556",
+     "note": "攻击附加闪电"
+    },
+    {
+     "stat": "explicit.stat_3299347043",
+     "note": "最大生命"
+    },
+    {
+     "stat": "pseudo.pseudo_total_elemental_resistance",
+     "note": "元素抗性合计"
+    },
+    {
+     "stat": "explicit.stat_3917489142",
+     "note": "物品稀有度"
+    }
+   ],
+   "evidence": "2026-12-18 交易站:≥10 Div 稀有戒指最便宜 20 件里攻击附加物理 9、火抗 9、冰抗 9、生命 7、稀有度 7、攻击附加闪电 6;戒指价值在多条叠加,蓝戒指单条第 1 档攻击附加物理有 6090 件、只值 1–3 E(挂单价),所以没写档位门槛。"
+  },
+  {
+   "id": "chest-ev-es",
+   "label": "衣服·闪避+能量护盾",
+   "category": "armour.chest",
+   "defence": "ev_es",
+   "priority": [
+    {
+     "stat": "explicit.stat_1999113824",
+     "min": 92,
+     "note": "闪避与能量护盾% 第 2 档起(物等 65);第 1 档 101–110(物等 75)"
+    },
+    {
+     "stat": "explicit.stat_3299347043",
+     "note": "最大生命"
+    },
+    {
+     "stat": "explicit.stat_3981240776",
+     "note": "精魂"
+    },
+    {
+     "stat": "pseudo.pseudo_total_elemental_resistance",
+     "note": "元素抗性合计"
+    }
+   ],
+   "evidence": "2026-12-18 交易站(刺客裝束):≥5 Div 稀有件最便宜 20 件里闪避能盾% 20/20(多在 100% 以上)、生命 13、火抗 11、冰抗 9、精魂 7;蓝件单条闪避能盾% ≥92 有 191 件、多数 8–18 Chaos;单条精魂 52–60 只值 1–5 Chaos(挂单价)。"
+  },
+  {
+   "id": "boots-ev-es",
+   "label": "鞋子·闪避+能量护盾",
+   "category": "armour.boots",
+   "defence": "ev_es",
+   "priority": [
+    {
+     "stat": "explicit.stat_2250533757",
+     "min": 30,
+     "note": "移速 第 2 档 30%(物等 65);第 1 档 35%(物等 82)蓝装就值约 1 Div"
+    },
+    {
+     "stat": "explicit.stat_1999113824",
+     "note": "闪避与能量护盾%"
+    },
+    {
+     "stat": "pseudo.pseudo_total_elemental_resistance",
+     "note": "元素抗性合计"
+    },
+    {
+     "stat": "explicit.stat_3299347043",
+     "note": "最大生命"
+    }
+   ],
+   "evidence": "2026-12-18 交易站(捷足輕鞋):≥5 Div 稀有件最便宜 20 件里移速 19、闪避能盾% 19、火抗 12、冰抗 9;蓝件单条移速 35% 有 139 件、大多 20 Chaos–1 Div,单条 30% 有 594 件、只值 1–7 E(挂单价)。"
+  },
+  {
+   "id": "bow",
+   "label": "弓",
+   "category": "weapon.bow",
+   "priority": [
+    {
+     "stat": "explicit.stat_1509134228",
+     "min": 155,
+     "note": "第 2 档 Tyrannical 155–169(物等 75);第 1 档 170–179(物等 82)。蓝弓实测:≥155 有 648 件,中位 3 Div"
+    },
+    {
+     "stat": "explicit.stat_3336890334",
+     "min": 79,
+     "note": "弓第 2 档 (1–10)~(157–196),按两数平均 ≥79(物等 75)"
+    },
+    {
+     "stat": "explicit.stat_691932474",
+     "min": 451,
+     "note": "弓第 2 档 451–550(物等 76)"
+    },
+    {
+     "stat": "explicit.stat_2375316951",
+     "min": 47,
+     "note": "第 2 档 47–56(物等 59)"
+    },
+    {
+     "stat": "explicit.stat_210067635",
+     "min": 14,
+     "note": "弓第 2 档 14–16(物等 30;弓攻速只有 5 档,第 1 档 17–19 物等 37)"
+    }
+   ],
+   "evidence": "2026-12-18 交易站搜索(≥10 Div 稀有装最便宜 20 件,https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOwQqEMAxE_yVnWXav_swS27gEalPSdEWk_75VhNWDt0ky8yYrZEMrGfoVJBlLhB4yuaI4BILawcjBSHeDLYnep_kkHRp9RJcLZyZMEh-DzBtIUdmuhrZqHbUdTdHfsZOyo01M3EKvZ_cHeP5yPBATZ3f3naiWZOQv7SOGvGdr_QFuWFKyBwEAAA);出现件数:增加#%物理傷害 15/20(≥155 的 4 件);附加#至#閃電傷害 11/20(≥79 的 5 件);#命中值 8/20(≥451 的 1 件);增加#%暴擊率 8/20(≥47 的 2 件);增加#%攻擊速度 7/20(≥14 的 5 件)"
+  },
+  {
+   "id": "wand",
+   "label": "法杖",
+   "category": "weapon.wand",
+   "priority": [
+    {
+     "stat": "explicit.stat_2254480358",
+     "also": [
+      "explicit.stat_591105508",
+      "explicit.stat_1545858329",
+      "explicit.stat_4226189338",
+      "explicit.stat_1600707273"
+     ],
+     "min": 4,
+     "note": "第 1 档 +4(物等 75),第 2 档 +3(物等 48)。五种元素各是一个编号,见 also;蓝装没测(三次额度用完),是蓝法杖下一个该测的"
+    },
+    {
+     "stat": "explicit.stat_586295982",
+     "min": 47,
+     "note": "第 2 档 47–51(物等 70)。蓝法杖实测 ≥47 有 853 件,地板价"
+    },
+    {
+     "stat": "explicit.stat_2505884597",
+     "min": 25,
+     "note": "第 2 档 25–27(物等 60)。蓝法杖实测 ≥25 有 1756 件,地板价"
+    },
+    {
+     "stat": "explicit.stat_1050105434",
+     "min": 125,
+     "note": "法杖第 2 档 125–149(物等 65)"
+    },
+    {
+     "stat": "explicit.stat_2891184298",
+     "min": 25,
+     "note": "法杖第 2 档 25–27(物等 70);法术暴击率、法术暴击伤害也各出现 7 件"
+    }
+   ],
+   "evidence": "2026-12-18 交易站搜索(≥10 Div 稀有装最便宜 20 件,https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQrDMAwE_6JzKO01nymqrRSBYwtZbgjBf68TCo0Pua2k3VltkA2tZBg3SGKcIoyQyRXFVyCoA0wcjPQw2Cr0PM0n6dDonXTtOAuhpHhbMPqdpKhsvaOtWkltR1P0V3BRdrSLmVvocR_-AM8fjj_EzNldvZdUixj5rn3CkI9srV8D65HWCAEAAA);出现件数:#全部冰冷/火焰/閃電/混沌/物理法術技能等級 15/20(≥4 的 12 件);#%更多法術傷害 10/20(≥47 的 2 件);獲得等同於傷害#%的額外冰冷傷害 10/20(≥25 的 6 件);#最大魔力 8/20(≥125 的 6 件);增加#%施法速度 7/20(≥25 的 4 件)"
+  },
+  {
+   "id": "staff",
+   "label": "长杖",
+   "category": "weapon.staff",
+   "priority": [
+    {
+     "stat": "explicit.stat_2254480358",
+     "also": [
+      "explicit.stat_591105508",
+      "explicit.stat_1545858329",
+      "explicit.stat_4226189338",
+      "explicit.stat_1600707273"
+     ],
+     "min": 5,
+     "note": "长杖第 1 档 +5(物等 78),第 2 档 +4(物等 55)。见 also;蓝装没测"
+    },
+    {
+     "stat": "explicit.stat_2886964002",
+     "min": 77,
+     "note": "长杖第 2 档 77–87(物等 70)。蓝长杖实测 ≥77 有 1408 件,地板价"
+    },
+    {
+     "stat": "explicit.stat_2891184298",
+     "min": 38,
+     "note": "长杖第 2 档 38–42(物等 70)"
+    },
+    {
+     "stat": "explicit.stat_1050105434",
+     "min": 249,
+     "note": "长杖第 2 档 249–298(物等 65)"
+    },
+    {
+     "stat": "explicit.stat_3278136794",
+     "min": 49,
+     "note": "长杖第 2 档 49–54(物等 60)"
+    },
+    {
+     "stat": "explicit.stat_124131830",
+     "min": 4,
+     "note": "长杖第 1 档 +4(物等 78),也是最高档。按件数排第 6(去掉 +1 符文行后 5 件),但蓝长杖实测 +4 有 207 件、中位 9.5 Div,是长杖唯一有价的蓝装词缀,所以留在表里"
+    }
+   ],
+   "evidence": "2026-12-18 交易站搜索(≥10 Div 稀有装最便宜 20 件,https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQrDMAwE_6JzKMk1nymqLReBYxtZbgnBf68TAo0Pua2k3VltkBW1ZJg3iEk5BpghkymCL09QB3DsleQw6JroeZkv0qDSO8racb6EKYZHa3BuRwkKa29pq9ZS21EF7R09CRvaxcItNI3DH2D5w-FELJzN3X9RpCQl27U79PnI1voDPf8zEgkBAAA);出现件数:#全部冰冷/火焰/閃電/混沌/物理法術技能等級 14/20(≥5 的 7 件);#%更多法術傷害 12/20(≥77 的 4 件);增加#%施法速度 10/20(≥38 的 4 件);#最大魔力 9/20(≥249 的 4 件);獲得等同於傷害#%的額外閃電傷害 8/20(≥49 的 4 件);#全部法術技能等級 5/20(≥4 的 1 件)"
+  },
+  {
+   "id": "warstaff",
+   "label": "战杖",
+   "category": "weapon.warstaff",
+   "priority": [
+    {
+     "stat": "explicit.stat_1037193709",
+     "min": 96,
+     "note": "双手第 2 档 (77–98)~(115–148),平均 ≥96(物等 75)"
+    },
+    {
+     "stat": "explicit.stat_1509134228",
+     "min": 155,
+     "note": "第 2 档 Tyrannical 155–169(物等 75);第 1 档 170–179(物等 82)。蓝战杖实测 ≥155 有 835 件,约 1 Chaos"
+    },
+    {
+     "stat": "explicit.stat_9187492",
+     "min": 5,
+     "note": "双手第 1 档 +5(物等 81),第 2 档 +4(物等 55)。蓝战杖实测 +4 有 2751 件,地板价;+5 没测"
+    },
+    {
+     "stat": "explicit.stat_691932474",
+     "min": 347,
+     "note": "第 2 档 347–450(物等 67)"
+    },
+    {
+     "stat": "explicit.stat_1940865751",
+     "min": 36.5,
+     "note": "双手第 2 档 (27–41)~(46–69),平均 ≥36.5(物等 65)"
+    }
+   ],
+   "evidence": "2026-12-18 交易站搜索(≥10 Div 稀有装最便宜 20 件,https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQrDMAwE_6JzKM01nymqLReBYxtZTgjBf68TCo0Pua2k3R3tkBW1ZJh2iEk5BpggkymCb09QB3DsleQ06JbodZkv0qDSJ8rW9ayEKYbHitIgzh1tgsLau9qqgWo7qqC9AyRhQ4eYuYXG5_AvsLxw-FXMnM3di1GkJCXb0R36fGZr_QIIAo9GDAEAAA);出现件数:附加#至#冰冷傷害 14/20(≥96 的 4 件);增加#%物理傷害 12/20(≥155 的 3 件);全部近戰技能的等級# 11/20(≥5 的 3 件);#命中值 9/20(≥347 的 1 件);附加#至#物理傷害 7/20(≥36.5 的 2 件)"
+  },
+  {
+   "id": "spear",
+   "label": "长矛",
+   "category": "weapon.spear",
+   "priority": [
+    {
+     "stat": "explicit.stat_3336890334",
+     "min": 79,
+     "note": "单手第 2 档 (1–10)~(157–196),平均 ≥79(物等 75)。蓝长矛实测 ≥79 有 1720 件,地板价"
+    },
+    {
+     "stat": "explicit.stat_1509134228",
+     "min": 155,
+     "note": "第 2 档 Tyrannical 155–169(物等 75);第 1 档 170–179(物等 82)。蓝长矛实测 ≥155 有 808 件,约 1 Chaos"
+    },
+    {
+     "stat": "explicit.stat_709508406",
+     "min": 81.5,
+     "note": "单手第 2 档 (62–85)~(101–129),平均 ≥81.5(物等 75)"
+    },
+    {
+     "stat": "explicit.stat_210067635",
+     "min": 23,
+     "note": "第 2 档 23–25(物等 60)"
+    },
+    {
+     "stat": "explicit.stat_2375316951",
+     "min": 47,
+     "note": "第 2 档 47–56(物等 59);附加冰冷、敏捷、命中、晕眩累积也各 6 件"
+    }
+   ],
+   "evidence": "2026-12-18 交易站搜索(≥10 Div 稀有装最便宜 20 件,https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQrDMAwE_6JzKO01nymqrRSBYwtZbgnBf68TAo0Pua2k3VmtkA2tZBhXSGKcIoyQyRXFVyCoA0wcjHQ32CL0PM0n6dDonXTpOF9CSfGWhVA3lKKy9Za2ai21HU3RX9FF2dEmZm6hx334Azx_OB6ImbO7-i-pFjHyXfuEIe_ZWn_trAQmCQEAAA);出现件数:附加#至#閃電傷害 15/20(≥79 的 5 件);增加#%物理傷害 12/20(≥155 的 4 件);附加#至#火焰傷害 9/20(≥81.5 的 1 件);增加#%攻擊速度 9/20(≥23 的 3 件);增加#%暴擊率 6/20(≥47 的 4 件)"
+  },
+  {
+   "id": "twomace",
+   "label": "双手锤",
+   "category": "weapon.twomace",
+   "priority": [
+    {
+     "stat": "explicit.stat_1509134228",
+     "min": 155,
+     "note": "第 2 档 Tyrannical 155–169(物等 75);第 1 档 170–179(物等 82)。蓝双手锤实测 ≥155 有 418 件,中位 0.62 Div"
+    },
+    {
+     "stat": "explicit.stat_709508406",
+     "min": 117.5,
+     "note": "双手第 2 档 (93–119)~(142–182),平均 ≥117.5(物等 75)"
+    },
+    {
+     "stat": "explicit.stat_210067635",
+     "min": 23,
+     "note": "第 2 档 23–25(物等 60)"
+    },
+    {
+     "stat": "explicit.stat_9187492",
+     "min": 5,
+     "note": "双手第 1 档 +5(物等 81)。蓝双手锤实测 +5 有 108 件,中位 2 Div"
+    },
+    {
+     "stat": "explicit.stat_1940865751",
+     "min": 36.5,
+     "note": "双手第 2 档,平均 ≥36.5(物等 65)"
+    }
+   ],
+   "evidence": "2026-12-18 交易站搜索(≥10 Div 稀有装最便宜 20 件,https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQrDMAwE_6JzKO01nymqrRSBHRlZbgjBf68xhcaH3Fba3ZEOyIZWMswHSDKWFWbI5IriKxDUCRYORtoDtid6nuaTdGj0Ft0HzkaYZL3ZJhFdhykq2xhqq2bVZpqiv-In5UZoInIrPe7TH-D5w-sPETm7qw9FtSQjP1xfMOTerfUL59GkmQsBAAA);出现件数:增加#%物理傷害 13/20(≥155 的 3 件);附加#至#火焰傷害 11/20(≥117.5 的 3 件);增加#%攻擊速度 11/20(≥23 的 5 件);全部近戰技能的等級# 8/20(≥5 的 3 件);附加#至#物理傷害 7/20(≥36.5 的 4 件)"
+  },
+  {
+   "id": "onemace",
+   "label": "单手锤",
+   "category": "weapon.onemace",
+   "priority": [
+    {
+     "stat": "explicit.stat_1509134228",
+     "min": 155,
+     "note": "第 2 档 Tyrannical 155–169(物等 75);第 1 档 170–179(物等 82)。蓝单手锤实测 ≥155 有 195 件,中位 1 Div"
+    },
+    {
+     "stat": "explicit.stat_691932474",
+     "min": 347,
+     "note": "第 2 档 347–450(物等 67)"
+    },
+    {
+     "stat": "explicit.stat_1940865751",
+     "min": 28.5,
+     "note": "单手第 2 档 (21–31)~(36–53),平均 ≥28.5(物等 65)"
+    },
+    {
+     "stat": "explicit.stat_9187492",
+     "min": 4,
+     "note": "单手第 1 档 +4(物等 81),第 2 档 +3(物等 55)。蓝单手锤实测 +4 有 64 件,中位 5.5 Div"
+    }
+   ],
+   "evidence": "2026-12-18 交易站搜索(≥10 Div 稀有装最便宜 20 件,https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQrDMAwE_6JzKO01nymqrRSBbRlZbgnBf68JgcaH3Fba3ZE2KIZWC8wbSDaWBDMUclXxFQjaBAsHI90DtmZ6nuaTdGj0Fl0HzpcwS7pJoohuhykq2xjqq261bpqiv-Jn5U7oInIvPe7TH-D5w-lARC7u6kNRrdnID9cXDGXvtvYD96Ip7AsBAAA);出现件数:增加#%物理傷害 14/20(≥155 的 6 件);#命中值 11/20(≥347 的 1 件);附加#至#物理傷害 10/20(≥28.5 的 5 件);全部近戰技能的等級# 9/20(≥4 的 5 件)"
+  },
+  {
+   "id": "onesword",
+   "label": "单手剑",
+   "category": "weapon.onesword",
+   "priority": [
+    {
+     "stat": "explicit.stat_1509134228",
+     "min": 155,
+     "note": "第 2 档 Tyrannical 155–169(物等 75);第 1 档 170–179(物等 82)。蓝单手剑实测 ≥155 有 721 件,中位 0.23 Div"
+    },
+    {
+     "stat": "explicit.stat_9187492",
+     "min": 4,
+     "note": "单手第 1 档 +4(物等 81)。蓝单手剑实测 +4 有 288 件,中位 0.59 Div"
+    },
+    {
+     "stat": "explicit.stat_1940865751",
+     "min": 28.5,
+     "note": "单手第 2 档,平均 ≥28.5(物等 65)"
+    },
+    {
+     "stat": "explicit.stat_210067635",
+     "min": 23,
+     "note": "第 2 档 23–25(物等 60);附加冰冷、附加火焰、命中也各 8 件"
+    }
+   ],
+   "evidence": "2026-12-18 交易站搜索(≥10 Div 稀有装最便宜 20 件,https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQrDMAwE_6JzKO01nymqrRSBYxlZbgjBf68TCo0Pua2k3VltkA2tZBg3kGQsEUbI5IriKxDUASYORnoYbE30PM0n6dDoLbp2nIUwSbxJpLyI-p2mqGy9q61aUW1HU_RXBUnZ0S5mbqHHffgDPH84_hAzZ3f1oqiWZOS79glDPrK1fgGf09RgDAEAAA);出现件数:增加#%物理傷害 10/20(≥155 的 4 件);全部近戰技能的等級# 9/20(≥4 的 4 件);附加#至#物理傷害 9/20(≥28.5 的 4 件);增加#%攻擊速度 8/20(≥23 的 7 件)"
+  },
+  {
+   "id": "twosword",
+   "label": "双手剑",
+   "category": "weapon.twosword",
+   "priority": [
+    {
+     "stat": "explicit.stat_1509134228",
+     "min": 155,
+     "note": "第 2 档 Tyrannical 155–169(物等 75);第 1 档 170–179(物等 82)。蓝双手剑实测 ≥155 有 1161 件,中位 4 Div"
+    },
+    {
+     "stat": "explicit.stat_691932474",
+     "min": 347,
+     "note": "第 2 档 347–450(物等 67)"
+    },
+    {
+     "stat": "explicit.stat_1940865751",
+     "min": 36.5,
+     "note": "双手第 2 档,平均 ≥36.5(物等 65)"
+    },
+    {
+     "stat": "explicit.stat_9187492",
+     "min": 5,
+     "note": "双手第 1 档 +5(物等 81)。蓝双手剑实测 +5 有 539 件,中位 3 Div"
+    },
+    {
+     "stat": "explicit.stat_3336890334",
+     "min": 110,
+     "note": "双手第 2 档 (1–15)~(219–275),平均 ≥110(物等 75)"
+    }
+   ],
+   "evidence": "2026-12-18 交易站搜索(≥10 Div 稀有装最便宜 20 件,https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQrDMAwE_6JzKO01nymqrRSBYxlZrgnBf68TCk0Oua2k3VmtkA2tZBhXkGQsEUbI5IriKxC0ASYORrobbEn0PMwH6dDoLbqcOJUwSbxZlVxF_UZTVLazq696UetHU_RXBUnZ0SZm7qHHffgDPH84_hAzZ3f1oqiWZORP7ROGvGdb-wKIThZ9DAEAAA);出现件数:增加#%物理傷害 17/20(≥155 的 4 件);#命中值 12/20(≥347 的 0 件);附加#至#物理傷害 11/20(≥36.5 的 2 件);全部近戰技能的等級# 11/20(≥5 的 1 件);附加#至#閃電傷害 8/20(≥110 的 4 件)"
+  },
+  {
+   "id": "crossbow",
+   "label": "弩",
+   "category": "weapon.crossbow",
+   "priority": [
+    {
+     "stat": "explicit.stat_709508406",
+     "min": 117.5,
+     "note": "双手第 2 档,平均 ≥117.5(物等 75)"
+    },
+    {
+     "stat": "explicit.stat_1509134228",
+     "min": 155,
+     "note": "第 2 档 Tyrannical 155–169(物等 75);第 1 档 170–179(物等 82)。蓝弩实测 ≥155 有 727 件,中位 0.32 Div(几乎都是 Trarthan Cannon)"
+    },
+    {
+     "stat": "explicit.stat_387439868",
+     "min": 100,
+     "note": "弩第 2 档 100–119(物等 60)"
+    },
+    {
+     "stat": "explicit.stat_1940865751",
+     "min": 36.5,
+     "note": "双手第 2 档,平均 ≥36.5(物等 65)"
+    },
+    {
+     "stat": "explicit.stat_3336890334",
+     "min": 110,
+     "note": "双手第 2 档,平均 ≥110(物等 75);+投射物技能等级 6 件(蓝弩 +5 实测 458 件,中位 0.69 Div)"
+    }
+   ],
+   "evidence": "2026-12-18 交易站搜索(≥10 Div 稀有装最便宜 20 件,https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOwQqDQAxE_yVnKe3VnylxjSWwmiXJVkT237uKUD14myQzb7KCOXo2aFeQ5CwTtGAUsmIXCUoDA0cn3Q2-JHqf5pMM6PQRXS6cmTDJ9AgqZp3MG01R2a-uuqpFpR5dsb8rSMqBNjFyDb2ezR_Q85enAzGyhbsXRTUnp_7SPmC0PVvKD90bbvoMAQAA);出现件数:附加#至#火焰傷害 11/20(≥117.5 的 5 件);增加#%物理傷害 9/20(≥155 的 3 件);增加#%攻擊元素傷害 8/20(≥100 的 6 件);附加#至#物理傷害 7/20(≥36.5 的 1 件);附加#至#閃電傷害 7/20(≥110 的 3 件)"
+  },
+  {
+   "id": "sceptre",
+   "label": "权杖",
+   "category": "weapon.sceptre",
+   "priority": [
+    {
+     "stat": "explicit.stat_4010677958",
+     "min": 23.1,
+     "note": "第 2 档 23.1–29(物等 68)"
+    },
+    {
+     "stat": "explicit.stat_3984865854",
+     "min": 56,
+     "note": "第 2 档 56–60(物等 75)。蓝权杖实测 ≥56 有 742 件,约 1 Chaos"
+    },
+    {
+     "stat": "explicit.stat_1798257884",
+     "min": 90,
+     "note": "第 2 档 90–104(物等 70)"
+    },
+    {
+     "stat": "explicit.stat_2162097452",
+     "min": 4,
+     "note": "第 1 档 +4(物等 78),第 2 档 +3(物等 55)。蓝权杖实测 +4 有 843 件,中位 1 Div"
+    },
+    {
+     "stat": "explicit.stat_1998951374",
+     "min": 11,
+     "note": "第 2 档 11–13(物等 35);第 1 档 14–16(物等 55)"
+    }
+   ],
+   "evidence": "2026-12-18 交易站搜索(≥10 Div 稀有装最便宜 20 件,https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQrDMAwE_6JzKO01nymqrRSBYwtZbgnBf69rCo0Pua20uyPtkA2tZJh3SGKcIsyQyRXFRyCoEywcjLQHbBO6H-aDdGj0TLoNnDehpHjJjsS0wxSVbQy1VbNqM03Rn_FF2dFXrNxKt-v0B3h-cfwhVs7u7MOkWsTID9cXDLl3a_0A2s3h_wsBAAA);出现件数:處於你存在範圍中的友方每秒回復#生命 13/20(≥23.1 的 2 件);增加#%精魂 12/20(≥56 的 0 件);增加#%處於你存在範圍中的友方所造成的傷害 11/20(≥90 的 1 件);#全部召喚物技能等級 11/20(≥4 的 4 件);處於你存在範圍中的友方增加#%攻擊速度 9/20(≥11 的 6 件)"
+  },
+  {
+   "id": "focus",
+   "label": "法器",
+   "category": "armour.focus",
+   "priority": [
+    {
+     "stat": "explicit.stat_4015621042",
+     "min": 80,
+     "note": "第 2 档 80–91(物等 60)。蓝法器实测第 1 档 ≥92 有 3038 件,地板价"
+    },
+    {
+     "stat": "explicit.stat_4052037485",
+     "min": 74,
+     "note": "第 2 档 74–80(物等 65)"
+    },
+    {
+     "stat": "explicit.stat_1050105434",
+     "min": 125,
+     "note": "第 2 档 125–149(物等 65)"
+    },
+    {
+     "stat": "explicit.stat_2891184298",
+     "min": 22,
+     "note": "法器第 2 档 22–24(物等 60);和它并列 9 件的还有智慧、火焰抗性"
+    },
+    {
+     "stat": "explicit.stat_124131830",
+     "min": 1,
+     "note": "法器只有 +1 一档(物等 33)。8 件,但是法器唯一的技能等级前缀;蓝法器实测 460 件,中位 0.43 Div"
+    }
+   ],
+   "evidence": "2026-12-18 交易站搜索(≥10 Div 稀有装最便宜 20 件,https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQrDMAwE_6JzKO01nymqLReBHRlZLoTgv9cNgcaH3FbS7qw2KIZWC8wbSDaWBWYo5KriKxK0CQJHI90NtmZ6nuaTdGj0Fl0HDmqSqrcgrhd0lKKyjZa-6i2tH03RX9GzsqOfSNxDj_v0B3j-8HIgEhd39Z-o1mzkh_aAsezZ1r407KKeCQEAAA);出现件数:增加#%能量護盾 18/20(≥80 的 8 件);#最大能量護盾 18/20(≥74 的 14 件);#最大魔力 10/20(≥125 的 3 件);增加#%施法速度 9/20(≥22 的 9 件);#全部法術技能等級 8/20(≥1 的 8 件)"
+  },
+  {
+   "id": "quiver",
+   "label": "箭袋",
+   "category": "armour.quiver",
+   "priority": [
+    {
+     "stat": "explicit.stat_3032590688",
+     "min": 14,
+     "note": "第 2 档 (10–15)~(18–26),平均 ≥14(物等 65)。蓝箭袋实测第 1 档(平均 ≥17)有 2701 件,地板价"
+    },
+    {
+     "stat": "explicit.stat_3261801346",
+     "min": 28,
+     "note": "第 2 档 28–30(物等 66)"
+    },
+    {
+     "stat": "explicit.stat_1202301673",
+     "min": 1,
+     "note": "箭袋只有 +1 一档(物等 5)"
+    },
+    {
+     "stat": "explicit.stat_3759663284",
+     "min": 31,
+     "note": "第 2 档 31–35(物等 55)"
+    },
+    {
+     "stat": "explicit.stat_1241625305",
+     "min": 36,
+     "note": "第 2 档 36–40(物等 60)。蓝箭袋实测第 1 档 ≥41 有 1011 件,地板价"
+    }
+   ],
+   "evidence": "2026-12-18 交易站搜索(≥10 Div 稀有装最便宜 20 件,https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOwQ6DMAxD_yVnNG1XfmbKSpgiUdq5KRJC_fcVNGn0wM1J7OdslIwtJ-o3CtE0zNRTEpfBr0modDTqZILDYGuU52k-Sccm74C14TB8yLh9si6CnQWGWuupq1pT6tHAwxU-Qp3swmsNPe7dHzDoovMP4TW5qwcDkKPJ0LSPPKUjW8oXzVvqKQoBAAA);出现件数:攻擊附加#至#物理傷害 15/20(≥14 的 12 件);#點敏捷 12/20(≥28 的 6 件);#全部投射物技能等級 10/20(≥1 的 10 件);增加#%投射物速度 9/20(≥31 的 8 件);增加#%弓技能的傷害 9/20(≥36 的 7 件)"
+  },
+  {
+   "id": "talisman",
+   "label": "护符",
+   "category": "weapon.talisman",
+   "priority": [
+    {
+     "stat": "explicit.stat_1940865751",
+     "min": 36.5,
+     "note": "双手第 2 档,平均 ≥36.5(物等 65)"
+    },
+    {
+     "stat": "explicit.stat_1509134228",
+     "min": 155,
+     "note": "第 2 档 Tyrannical 155–169(物等 75);第 1 档 170–179(物等 82)。蓝护符实测 ≥155 有 731 件,约 1–3 Chaos"
+    },
+    {
+     "stat": "explicit.stat_1037193709",
+     "min": 96,
+     "note": "双手第 2 档,平均 ≥96(物等 75)"
+    },
+    {
+     "stat": "explicit.stat_691932474",
+     "min": 347,
+     "note": "第 2 档 347–450(物等 67)"
+    },
+    {
+     "stat": "explicit.stat_9187492",
+     "min": 5,
+     "note": "双手第 1 档 +5(物等 81)。蓝护符实测 +5 有 450 件,中位 0.14 Div"
+    }
+   ],
+   "evidence": "2026-12-18 交易站搜索(≥10 Div 稀有装最便宜 20 件,https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOSwrDMAxE76J1KO02lymqrRSBf0hySwi-e50QaLLIbiTNvNECamhVYVwgF-OcYAQlVwVfgaANMHEwks1gc6HnYT5Ih0bvLPOJ8yUsOd0MA2vEtNIEhe3s6qte1PrRBP1VQRF2tIrIPfS4D3-A5w-nHRFZ3dWLWaQWI39qnzDolm3tBxLygwgMAQAA);出现件数:附加#至#物理傷害 12/20(≥36.5 的 4 件);增加#%物理傷害 12/20(≥155 的 7 件);附加#至#冰冷傷害 9/20(≥96 的 0 件);#命中值 9/20(≥347 的 1 件);全部近戰技能的等級# 7/20(≥5 的 2 件)"
+  },
+  {
+   "id": "trap",
+   "label": "陷阱",
+   "category": "weapon.trap",
+   "priority": [
+    {
+     "stat": "explicit.stat_1509134228",
+     "min": 155,
+     "note": "第 2 档 Tyrannical 155–169(物等 75);第 1 档 170–179(物等 82)。蓝陷阱实测 ≥155 有 766 件,中位 0.53 Div"
+    },
+    {
+     "stat": "explicit.stat_709508406",
+     "min": 117.5,
+     "note": "双手第 2 档,平均 ≥117.5(物等 75)"
+    },
+    {
+     "stat": "explicit.stat_239953100",
+     "min": 5,
+     "note": "第 1 档 +5(物等 81),第 2 档 +4(物等 55)。蓝陷阱实测 +5 有 559 件,中位 0.23 Div"
+    },
+    {
+     "stat": "explicit.stat_1940865751",
+     "min": 36.5,
+     "note": "双手第 2 档,平均 ≥36.5(物等 65)"
+    },
+    {
+     "stat": "explicit.stat_3336890334",
+     "min": 110,
+     "note": "双手第 2 档,平均 ≥110(物等 75)"
+    }
+   ],
+   "evidence": "2026-12-18 交易站搜索(≥10 Div 稀有装最便宜 20 件,https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQrDMAwE_6JzKO01nymqrRSBYwtZbgnBf68TAo0Pua2k3VmtkA2tZBhXSGKcIoyQyRXFVyCoA0wcjHQ32CL0PM0n6dDonXTpOF9CSfFmirKRFJWtd7RVK6nt2Ez-Ci7KjjYxcws97sMf4PnD8UDMnN3Ve0m1iJHv2icMec_W-gM-jYauCAEAAA);出现件数:增加#%物理傷害 13/20(≥155 的 3 件);附加#至#火焰傷害 11/20(≥117.5 的 2 件);全部陷阱技能寶石的等級# 10/20(≥5 的 1 件);附加#至#物理傷害 8/20(≥36.5 的 3 件);附加#至#閃電傷害 8/20(≥110 的 1 件)"
+  },
+  {
+   "id": "chest-ar",
+   "label": "衣服·纯护甲",
+   "category": "armour.chest",
+   "defence": "ar",
+   "priority": [
+    {
+     "stat": "explicit.stat_1062208444",
+     "min": 92,
+     "note": "护甲%(本地)第 2 档起 92–100(物等 65);第 1 档 101–110(物等 75,只出在衣服和盾);和“护甲%+生命”混合前缀叠加后可到 130+"
+    },
+    {
+     "stat": "explicit.stat_3484657501",
+     "min": 222,
+     "note": "+护甲(本地)第 3 档起 222–248(物等 65);第 1 档 278–310(物等 79)"
+    },
+    {
+     "stat": "pseudo.pseudo_total_elemental_resistance",
+     "note": "元素抗性合计"
+    },
+    {
+     "stat": "explicit.stat_3299347043",
+     "min": 100,
+     "note": "最大生命 第 7 档起(物等 46),主要为排除混合前缀带的 ≤49;衣服第 3 档 180–199(物等 70)、第 1 档 225–250(物等 80)"
+    },
+    {
+     "stat": "explicit.stat_3362812763",
+     "min": 32,
+     "note": "护甲也适用于元素伤害 第 3 档起 32–37(物等 48);第 2 档 38–43(物等 66),第 1 档 44–50(物等 81)"
+    }
+   ],
+   "evidence": "2026-12-18 12:43 交易站(深淵胸甲 Abyssal Cuirass):≥5 Div 稀有件 4225 件,最便宜 20 件(都挂 5 Div)里护甲% 20(≥92 的 7)、+护甲 19(≥222 的 8)、元素抗任一 18(闪电 12、火 10、冰 7;合计 ≥60 的 6)、生命 ≥100 的 9、护甲适用元素 8;蓝件单条护甲% ≥101 有 263 件,1–4 Chaos,中位约 0.14 Div;单条生命 ≥200 有 336 件,1–6 Exalted 或 1 Chaos,中位约 0.05 Div(挂单价)。"
+  },
+  {
+   "id": "chest-ev",
+   "label": "衣服·纯闪避",
+   "category": "armour.chest",
+   "defence": "ev",
+   "priority": [
+    {
+     "stat": "explicit.stat_53045048",
+     "min": 208,
+     "note": "+闪避(本地)第 3 档起 208–234(物等 65);第 1 档 262–300(物等 79)"
+    },
+    {
+     "stat": "explicit.stat_124859000",
+     "min": 92,
+     "note": "闪避%(本地)第 2 档起 92–100(物等 65);第 1 档 101–110(物等 75,只出在衣服和盾)"
+    },
+    {
+     "stat": "pseudo.pseudo_total_elemental_resistance",
+     "note": "元素抗性合计"
+    },
+    {
+     "stat": "explicit.stat_3033371881",
+     "min": 21,
+     "note": "偏斜(获得等同闪避 #% 的偏斜值)第 2 档起 21–23(物等 66);第 1 档 24–26(物等 81,只出在衣服),蓝件单条约 0.7 Div"
+    },
+    {
+     "stat": "explicit.stat_3299347043",
+     "min": 100,
+     "note": "最大生命 第 7 档起(物等 46);贵件里真生命词缀只有 3/20"
+    }
+   ],
+   "evidence": "2026-12-18 12:46 交易站(快速打擊背心 Slipstrike Vest):≥5 Div 稀有件 4945 件,最便宜 20 件(都挂 5 Div)里 +闪避 20(≥208 的 9)、闪避% 19(≥92 的 8)、元素抗任一 18(火 12、冰 11、闪电 9;合计 ≥60 的 8)、偏斜 9(≥21 的 3)、生命出现 11 但 ≥100 的只有 3;蓝件单条闪避% ≥101 有 668 件,2–4 Chaos,中位约 0.14 Div;单条偏斜 ≥24 有 172 件,1–20 Chaos,中位 15 Chaos ≈ 0.69 Div(挂单价)。"
+  },
+  {
+   "id": "chest-es",
+   "label": "衣服·纯能量护盾",
+   "category": "armour.chest",
+   "defence": "es",
+   "priority": [
+    {
+     "stat": "explicit.stat_4015621042",
+     "min": 92,
+     "note": "能量护盾%(本地)第 2 档起 92–100(物等 65);第 1 档 101–110(物等 75,只出在衣服和盾)"
+    },
+    {
+     "stat": "explicit.stat_4052037485",
+     "min": 74,
+     "note": "+最大能量护盾(本地)第 3 档起 74–80(物等 65);第 1 档 91–96(物等 79)"
+    },
+    {
+     "stat": "pseudo.pseudo_total_elemental_resistance",
+     "note": "元素抗性合计"
+    },
+    {
+     "stat": "explicit.stat_3299347043",
+     "min": 100,
+     "note": "最大生命 第 7 档起(物等 46);贵件里 ≥100 的 6/20"
+    },
+    {
+     "stat": "explicit.stat_3981240776",
+     "note": "精魂(贵件里 6/20,数值 31–52)"
+    }
+   ],
+   "evidence": "2026-12-18 12:49 交易站(惡毒長袍 Vile Robe):≥5 Div 稀有件 5872 件,最便宜 20 件(都挂 5 Div)里能量护盾% 20(≥92 的 14)、+能量护盾 15(≥74 的 12)、元素抗任一 18(火 12、冰 10、闪电 8;合计 ≥60 的 6)、生命 ≥100 的 6、精魂 6、智慧 6;蓝件单条能量护盾% ≥101 有 630 件,2–10 Chaos,中位 9 Chaos ≈ 0.39 Div(挂单价)。"
+  },
+  {
+   "id": "chest-ar-ev",
+   "label": "衣服·护甲+闪避",
+   "category": "armour.chest",
+   "defence": "ar_ev",
+   "priority": [
+    {
+     "stat": "explicit.stat_2451402625",
+     "min": 92,
+     "note": "护甲与闪避%(本地)第 2 档起 92–100(物等 65);第 1 档 101–110(物等 75,只出在衣服和盾)"
+    },
+    {
+     "stat": "explicit.stat_3484657501",
+     "min": 128,
+     "note": "+护甲(本地),在这种底子上只来自“+护甲 +闪避”混合前缀;第 2 档起 128–149(物等 65),第 1 档 150–170(物等 75)"
+    },
+    {
+     "stat": "pseudo.pseudo_total_elemental_resistance",
+     "note": "元素抗性合计"
+    },
+    {
+     "stat": "explicit.stat_3981240776",
+     "min": 51,
+     "note": "精魂 第 3 档起 51–53(物等 60);第 1 档 57–61(物等 78)"
+    },
+    {
+     "stat": "explicit.stat_3299347043",
+     "min": 100,
+     "note": "最大生命 第 7 档起(物等 46);贵件里 ≥100 的 8/20"
+    }
+   ],
+   "evidence": "2026-12-18 12:51 交易站(死亡鎖甲 Death Mail):≥5 Div 稀有件 1547 件,最便宜 20 件(都挂 5 Div)里护甲闪避% 19(≥92 的 9)、+护甲 +闪避 混合 16(护甲 ≥128 的 9)、元素抗任一 19(闪电 12、冰 10、火 8;合计 ≥60 的 4)、精魂 9(≥51 的 5)、生命 ≥100 的 8、力量 7、护甲适用元素 6;蓝件单条护甲闪避% ≥101 有 277 件,1–7 Exalted,中位 3 Exalted ≈ 0.01 Div(挂单价)。"
+  },
+  {
+   "id": "chest-ar-es",
+   "label": "衣服·护甲+能量护盾",
+   "category": "armour.chest",
+   "defence": "ar_es",
+   "priority": [
+    {
+     "stat": "explicit.stat_3321629045",
+     "min": 92,
+     "note": "护甲与能量护盾%(本地)第 2 档起 92–100(物等 65);第 1 档 101–110(物等 75,只出在衣服和盾)"
+    },
+    {
+     "stat": "explicit.stat_3484657501",
+     "min": 128,
+     "note": "+护甲(本地),在这种底子上只来自“+护甲 +能量护盾”混合前缀;第 2 档起 128–149(物等 65),第 1 档 150–170(物等 75)"
+    },
+    {
+     "stat": "pseudo.pseudo_total_elemental_resistance",
+     "note": "元素抗性合计"
+    },
+    {
+     "stat": "explicit.stat_3299347043",
+     "min": 100,
+     "note": "最大生命 第 7 档起(物等 46);贵件里 ≥100 的 5/10"
+    },
+    {
+     "stat": "explicit.stat_3981240776",
+     "note": "精魂(贵件里 4/10,数值 37–53)"
+    }
+   ],
+   "evidence": "2026-12-18 12:53 交易站(極盛法衣 Zenith Vestments):≥5 Div 稀有件 482 件;第 2 次取回断网,只拿到最便宜 10 件(都挂 5 Div):护甲能盾% 9(≥92 的 7)、+护甲 +能量护盾 混合 9(护甲 ≥128 的 5)、生命 ≥100 的 5、元素抗任一 8(火 6;合计 ≥60 的 4)、精魂 4。样本只有 10 件,顺序可信度低于其他组;蓝件单条没测(断网后按规则停止搜索)。"
+  }
+ ]
+}

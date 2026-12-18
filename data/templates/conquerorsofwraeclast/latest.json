@@ -1,16 +1,54 @@
 {
- "div_ex": 246.11331407685765,
+ "div_ex": 251.11318643593688,
  "last_round": {
-  "capped": true,
+  "capped": false,
   "errors": [],
-  "requests": 24,
-  "results": 8,
-  "stopped": null,
-  "ts": "2026-12-18T02:05:55Z"
+  "requests": 14,
+  "results": 4,
+  "stopped": "NetworkError: URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+  "ts": "2026-12-18T08:06:01Z"
  },
  "league": "Conquerors of Wraeclast",
  "min_list_div": 0.05,
  "templates": {
+  "amulet-blue-melee-level": {
+   "base_type": null,
+   "category": "accessory.amulet",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "BM-C1 蓝装单条:+3 是项链上近战等级的最高档。不钉底子,名字写到所有项链底子。法术 / 投射物等级的蓝装价没查,暂不写。",
+   "rarity": "magic",
+   "require": [
+    {
+     "min": 3,
+     "stat": "explicit.stat_9187492"
+    }
+   ],
+   "steps": {},
+   "tag": "近戰+3"
+  },
+  "amulet-blue-spell-level": {
+   "base_type": null,
+   "category": "accessory.amulet",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "BM-C1 蓝装单条:+3 = 第 1 档,也是最高档(物等 75+),没有阶梯。不钉底子。+3 全部投射物技能等级 没测(429 后停止)。",
+   "rarity": "magic",
+   "require": [
+    {
+     "min": 3,
+     "stat": "explicit.stat_124131830"
+    }
+   ],
+   "steps": {},
+   "tag": "法術+3"
+  },
   "amulet-plus2-projectiles-res": {
    "base_type": null,
    "category": "accessory.amulet",
@@ -21,6 +59,16 @@
    "kind": "rare",
    "note": "第一周试验；与法术项链分别采样。",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 2,
+     "stat": "explicit.stat_1202301673"
+    },
+    {
+     "min": 30,
+     "stat": "pseudo.pseudo_total_elemental_resistance"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.1,
@@ -111,6 +159,16 @@
    "kind": "rare",
    "note": "第一周试验；不把特定元素法术技能等级当作全法术技能等级。",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 2,
+     "stat": "explicit.stat_124131830"
+    },
+    {
+     "min": 30,
+     "stat": "pseudo.pseudo_total_elemental_resistance"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -201,6 +259,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.5,
@@ -247,26 +306,36 @@
    "base_type": "Amethyst Ring",
    "category": "accessory",
    "exclude_corrupted": false,
-   "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/B,含 C",
+   "gate": "active",
+   "gate_reason": "最近 2 轮置信度 B/A",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
-     "acct_top_share": 0.1,
-     "ask1": 0.37864,
-     "ask3": 0.47329999999999994,
-     "ask5": 0.47329999999999994,
-     "confidence": "B",
+     "acct_top_share": 0.05,
+     "ask1": 0.09126,
+     "ask3": 0.13688999999999998,
+     "ask5": 0.13688999999999998,
+     "confidence": "A",
      "cur_mix": {
-      "chaos": 6,
-      "divine": 4
+      "chaos": 10
      },
-     "disp": 1.25,
+     "disp": 1.5,
      "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNsQ6DMAxEf6XyzMRUsfUX-gOViVyw5CTINpUilH9vwgQ3-e6dzgeYo-8G0wF5c84JJjAKu-IsBHWAL4uTngUvG30u_nIGdFqyltsOhkBmPW07isp-5ylrROmQ5ScdRW75c6xNw_mutV6RfC3mjzenBeof0MIYx7IAAAA",
      "fees": [
+      909,
+      909,
+      909,
+      909,
+      909,
+      909,
+      909,
+      909,
+      909,
+      909,
       909,
       909,
       909,
@@ -280,37 +349,37 @@
      ],
      "filters": [],
      "floor_ids": [
-      "95d785e9f36b98377e4029fb5389b52723da0d6080ad40e046383751bd4631f1",
-      "d4299f30de601642b72a0f2b36a79aba8dffb6a250dc09e18c55d7b06ba18b21",
-      "08c69e0d783d7d383a0d062526c8c204b74ed0eccf49eb99557cd84553268c40",
-      "cd57c7347362c7508f1b4047861bb11c811953dba614b3a1b853026cbef2bdeb",
-      "684c123edbda155fc9c2b3ead03bd194048a7d5ac3579c35118cc14b39339fd6",
-      "fb1fc9066709e9371a208fef86fcd70f0eef58d4efaf496ec0b98474ab792eb7",
-      "80eaedea03658bf527666bb67b08eabcfe8cd2701c5c4791d05fe23b4a3faa2b",
-      "e272fc0dedb949bb7e15203783e910eb498fa40a8f3ebb337a7ac90e089469dd",
-      "7e61243b88add33c3dfb913713a8b3657456bb2d46164fc5ef73968f7135818e",
-      "fd3928f5583cdf21c3c30f1b7f590e686659e0df266535dffa512e7fc29aad84"
+      "f86f93f037298571d567ac9442d5932b36db0609b5e2ce9da9d0f5be18aa04a8",
+      "0cdf3c40cd58e6641f6d35207b1ededf147213985ed3a8a4cba48b38650b04fc",
+      "d621019258f57683d1d06494f2e138a9356bb587001634af7d55175f7198affb",
+      "8adc3a3415ea4b4863e7a4ff4f4b5ab5c8d5a6da6a2aa7fb7000dc741728846c",
+      "73c486a4558183ebf26bb76503e75c6c9b70757b73ba3bbc0f5186bf06754b1b",
+      "77e88faf425c786e6bea33efe09fdee6f54c0b077b558cbff07e631860cdbf21",
+      "90518391f88ddb5d7bc472291cd5319eeb72dfbcf6f7728785a681db792eb38a",
+      "bbe9aa914aae4eeda0504924f9b5e830145d50bc5070676094bee04c568cc2c3",
+      "c480cc0e71ef96d33b391d19b78379e77764709bc42e799ac25381fc2a82da62",
+      "02f855568a3114bda670265de5826fdd49ed262a1774c47738cf0a2c21a12e7a"
      ],
-     "n_dedup": 10,
+     "n_dedup": 20,
      "qf": [
-      7,
+      2,
       "chaos"
      ],
-     "qf_div": 0.3410242618443739,
-     "qp_div": 0.47329999999999994,
+     "qf_div": 0.09747416102671415,
+     "qp_div": 0.13688999999999998,
      "query_id": "H4sIAAAAAAAAA1WNsQ6DMAxEf6XyzMRUsfUX-gOViVyw5CTINpUilH9vwgQ3-e6dzgeYo-8G0wF5c84JJjAKu-IsBHWAL4uTngUvG30u_nIGdFqyltsOhkBmPW07isp-5ylrROmQ5ScdRW75c6xNw_mutV6RfC3mjzenBeof0MIYx7IAAAA",
      "saturated": false,
      "step": "base",
      "template": "base-amethyst-ring",
-     "total": 10,
-     "ts": "2026-12-14T02:06:03Z",
+     "total": 55,
+     "ts": "2026-12-18T08:06:01Z",
      "verdict": {
-      "price": "7C(同档 6/10 标 C)",
-      "price_div": 0.3410242618443739,
-      "reason": "可信度 B",
+      "price": "2C(同档 10/10 标 C)",
+      "price_div": 0.09747416102671415,
+      "reason": "可信度 A",
       "verdict": "值得"
      },
-     "wall": 0.47329999999999994
+     "wall": 0.13688999999999998
     }
    },
    "tag": null
@@ -325,6 +394,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -400,29 +470,30 @@
    "base_type": "Ancestral Tiara",
    "category": "armour",
    "exclude_corrupted": false,
-   "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/A,含 C",
+   "gate": "active",
+   "gate_reason": "最近 2 轮置信度 A/A",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
-     "acct_top_share": 0.1,
-     "ask1": 0.23664999999999997,
-     "ask3": 0.33131,
-     "ask5": 0.33131,
+     "acct_top_share": 0.25,
+     "ask1": 0.36504,
+     "ask3": 0.36504,
+     "ask5": 0.36504,
      "confidence": "A",
      "cur_mix": {
       "chaos": 10
      },
-     "disp": 1.4000000000000001,
+     "disp": 1.0,
      "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNsQrDMAxEf6VoztSpZOs_ZC-qUYtAtsNZLoTgf6-dKblJunfc7VScvRaad8qra040U5FQwW8TahN91FxwBHxb5XX6T2dgl2_GdulhxFwxSsBQv8KUEdkGVPvZQFG7_7i3runY6qlnClIcbLdFGUztDydfufqxAAAA",
      "fees": [
       2573,
       2573,
       2573,
-      2752,
+      2573,
       2573,
       2573,
       2573,
@@ -442,37 +513,37 @@
      ],
      "filters": [],
      "floor_ids": [
-      "19b2cc90bc6365d0843d632170561a80683ab6b8190d6610291fe615f0563ce9",
-      "e66117333bbffa656a4559c00492973cad08693c56e96cb7f90fc4ee51dacb83",
-      "a5b798c27956d2103b8a06278dd5c69a75329b660f83805eac6e8ff167f39a8f",
-      "3d148813c4fa5409a4d310050cb3975603a710a01cf3e649ec19d6519fe5f08a",
-      "3dd9b4eace36701495f279c2ae545fa7b3762751618c986bf1a649adb19b77b3",
-      "04e8b975ba58cf92f443fa61f04f0fc43ce0e328c0941ea7b127017c1f78e7de",
-      "f053c97b1cb0222092dcf6ad9878192ddc461c4e7f7fae73e67e7eb6bd706cc8",
-      "b9389b4965ab31ecdf8b59321f2388733f67bacd73f908ad650407806b6de014",
-      "1af287d6793db4ca5cdb1994078d1a0b27753db3461183258b8ba4c3553360db",
-      "66c53406f6ecfc2ae0a26b43724dd02ad36c31d81132961eca71885af73f4012"
+      "6b6ded2bcb8e7063d25e19ed6c381bb880f5834318b3209c5fe4416c64860e38",
+      "896516cddf98a3234984c2592c9d376faf9d519c55e22022da1e29dbd120dafa",
+      "53bc9a4215adbaef7d25f0d78fa6c6a4d831692b4838503b3e4c87e04ba13c74",
+      "eca96f0cbf93ed08ca0ab8b7ef649eaaa06bff21806dc3e76d11ea15ade373b0",
+      "3384f8ea281fa9e7f1a6cea82d8bfedd404998eccd882b98f6d7e60f8ac5b4ef",
+      "827ce5d779b7f59adfc6b1a4192d8179f21dc9ef8aa1abe2ec5efb51584a9ae8",
+      "248e28137fa62ddfee2b2af4ede8a86e61345273cc5e3a3717f9940910d94e15",
+      "8a3d3d41bab8d0d510082b44af4ca34391a6b458f8fb31b3529eaa2dd50f3930",
+      "9540bff13068feba19d31b38f47029488705af709fb4eb30e9edf8a65d06f24d",
+      "9d090b341ec6a65030ddf50b7a4f4dc83ba89f4cd72a2a1ae99a8caf5ea9e5fb"
      ],
-     "n_dedup": 19,
+     "n_dedup": 16,
      "qf": [
-      5,
+      7,
       "chaos"
      ],
-     "qf_div": 0.24358875846026706,
-     "qp_div": 0.33131,
+     "qf_div": 0.3411595635934995,
+     "qp_div": 0.36504,
      "query_id": "H4sIAAAAAAAAA1WNsQrDMAxEf6VoztSpZOs_ZC-qUYtAtsNZLoTgf6-dKblJunfc7VScvRaad8qra040U5FQwW8TahN91FxwBHxb5XX6T2dgl2_GdulhxFwxSsBQv8KUEdkGVPvZQFG7_7i3runY6qlnClIcbLdFGUztDydfufqxAAAA",
      "saturated": false,
      "step": "base",
      "template": "base-ancestral-tiara",
-     "total": 51,
-     "ts": "2026-12-14T02:06:03Z",
+     "total": 238,
+     "ts": "2026-12-18T08:06:01Z",
      "verdict": {
-      "price": "5C(同档 10/10 标 C)",
-      "price_div": 0.24358875846026706,
+      "price": "7C(同档 10/10 标 C)",
+      "price_div": 0.3411595635934995,
       "reason": "可信度 A",
       "verdict": "值得"
      },
-     "wall": 0.33131
+     "wall": 0.36504
     }
    },
    "tag": null
@@ -487,6 +558,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 1.0,
@@ -537,6 +609,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -619,6 +692,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -700,6 +774,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 1.0,
@@ -750,6 +825,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": null,
@@ -794,6 +870,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.1,
@@ -875,6 +952,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.15,
@@ -951,23 +1029,24 @@
    "base_type": "Daggerfoot Shoes",
    "category": "armour",
    "exclude_corrupted": false,
-   "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/A,含 C",
+   "gate": "active",
+   "gate_reason": "最近 2 轮置信度 A/A",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
-     "acct_top_share": 0.1,
-     "ask1": 0.47759999999999997,
-     "ask3": 0.5253599999999999,
-     "ask5": 0.57312,
+     "acct_top_share": 0.15,
+     "ask1": 0.13688999999999998,
+     "ask3": 0.13688999999999998,
+     "ask5": 0.18252,
      "confidence": "A",
      "cur_mix": {
       "chaos": 10
      },
-     "disp": 1.2,
+     "disp": 1.3333333333333335,
      "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNsQ6DMAxEfwV5ZupUMfMH_YDKRSa15GDkOEgI5d9JmOAm-97p7oDk6DnBcICuzrrAAImmbPgTgtLDzOJkV8D3lb63_3ZO6BTU9kcPWtRsrcTQ2J9wUYsoDbJs0lDk6r9fpaq_tmpqxBDIZlXvPn-lBOUEIUq05LIAAAA",
      "fees": [
       2179,
@@ -993,37 +1072,37 @@
      ],
      "filters": [],
      "floor_ids": [
-      "81d4e00cc344e03d2fe4558603c32341ec8f89d1ef500aedce58b43c3e0f561c",
-      "ac2a2585b5312753472a184c2b2d06188c83a5b36afa1acf02dfd495bb27227e",
-      "ff319ca62ca2affd89293c3d4bc6c9676618d039ddd879ad7ddc0d367176e955",
-      "ec8c141b69a1e9c39634eecdf7db5a01ab55c54d0ff0e7727df1cbc6b393138e",
-      "951cd4c77aeb1ded99e2398e7d3d558afea58232cd99fa914824434576fa5637",
-      "20391bda85413b52d77a5664117fb08e7214cb5f2b2813c5da66986ec81f55b7",
-      "9e777f1b884c3ee23ba099e831213d11f544db00ace45a270d56607a2c74c097",
-      "653d740a40e913937df42164938120b0ab2ed10d2a6ba7fffd8497af69b28655",
-      "17b7e8fae4b7b4616889faee5788c9f7e58766aef10faa7ce3cd29c151e09596",
-      "5d3383328aec494332d5d700d11b1006d496d07d8e8e7bb112d26f40de6b812d"
+      "e591cfa4d355a0a9fa4367785edadb19c589c2a62ee41ded3445094fec8dfdfc",
+      "4ee3d513fd19e8efb2cea263a6293740ef0e478de662d2f5ced36a3dffb2cb62",
+      "b33afe0a220a8bf7775962c714f2980d329efd93ba391aaa760382e83cada7fb",
+      "433fbf15be9a1db6577aa1dd6a77465420e84e1887a165a6511227251c810c20",
+      "abf834129e1d461fbd976b8e9a6d937f4632774b906905e3185de47b40a00674",
+      "c848e2e794c73c9aab3b630717fa50c1d671aa866dd0256340139e8069a83f92",
+      "8bb52415859ac66854b2446ff47dfce338ecdef7d955c416954a6686c81d10ae",
+      "05818b784b408c671ef6985ca68f2af485bdcfe2345d63ef6a54eb15cb0331fa",
+      "67afa2a58348a8a8c6a473ff7645733889fadb6f0bbbfd0758ca24631d9e56a6",
+      "4b3a26d7c56c82cebee9162d6a75406dffdd0f4252ce36f476d8d69a5720ab44"
      ],
      "n_dedup": 18,
      "qf": [
-      10,
+      2,
       "chaos"
      ],
-     "qf_div": 0.494434629217616,
-     "qp_div": 0.57312,
+     "qf_div": 0.09747416102671415,
+     "qp_div": 0.13688999999999998,
      "query_id": "H4sIAAAAAAAAA1WNsQ6DMAxEfwV5ZupUMfMH_YDKRSa15GDkOEgI5d9JmOAm-97p7oDk6DnBcICuzrrAAImmbPgTgtLDzOJkV8D3lb63_3ZO6BTU9kcPWtRsrcTQ2J9wUYsoDbJs0lDk6r9fpaq_tmpqxBDIZlXvPn-lBOUEIUq05LIAAAA",
      "saturated": false,
      "step": "base",
      "template": "base-daggerfoot-shoes",
-     "total": 29,
-     "ts": "2026-12-14T08:05:56Z",
+     "total": 178,
+     "ts": "2026-12-18T08:06:01Z",
      "verdict": {
-      "price": "10C(同档 10/10 标 C)",
-      "price_div": 0.494434629217616,
+      "price": "2C(同档 10/10 标 C)",
+      "price_div": 0.09747416102671415,
       "reason": "可信度 A",
       "verdict": "值得"
      },
-     "wall": 0.57312
+     "wall": 0.13688999999999998
     }
    },
    "tag": null
@@ -1038,6 +1117,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -1119,6 +1199,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -1200,6 +1281,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -1278,6 +1360,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -1360,6 +1443,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.1,
@@ -1437,22 +1521,24 @@
    "category": "weapon",
    "exclude_corrupted": false,
    "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/A,含 C",
+   "gate_reason": "地板价等于最小计价单位(模板太宽,需收窄)",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
-     "ask1": 0.04657,
-     "ask3": 0.04657,
-     "ask5": 0.04657,
-     "confidence": "A",
+     "ask1": 0.003982267973231731,
+     "ask3": 0.011946803919695192,
+     "ask5": 0.019911339866158652,
+     "confidence": "C",
      "cur_mix": {
-      "chaos": 10
+      "chaos": 2,
+      "exalted": 8
      },
-     "disp": 1.0,
+     "disp": 5.0,
      "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNsQ6DYAiEX6VhdnIyrh36GA0a2pCg_AGsMeZ_96KTMh33Xe528MBYHPodtATrDD04jYvhIAS1gQ9LkJ2B2Aq9L_9Fjhj0VdtuPSthSZElhsZxh7PahHJAlp8caOL0u7bmNedWpl6ULj-epu6DrlD_YLmZvLEAAAA",
      "fees": [
       6393,
@@ -1478,37 +1564,37 @@
      ],
      "filters": [],
      "floor_ids": [
-      "9787f07b8f54eab159aaeaa7da6cf152b9caf9651e0062c28cfc31bd22b14357",
-      "46d88f27bd23971b7e0f7ac0d0e23b69f9a8548f70d7a4fff3daffaeb3c02dea",
-      "1f90683be9a79c473072d926fdf078f18f1f217933cf08377e71a090e789011e",
-      "5a24c2e19a32c3e36948783c7bf5b973d0329da578d15513344ca090923641a6",
-      "cbbc24c31f12101610ec50cb0a49c9b21d50ed4c38bb00a0750bc7caaf90f8c5",
-      "ab3783b7b2012049e2d6d59f6ca3b888242eb055d59bf7b36fcdb8c51a4d15db",
-      "5e530ac76d7a91e2296d0e828d38139e2350665b8159aed72d156e6fadd6fa8f",
-      "37e62168ecc917d107a4395a98f2956d439e240c6a825600452eaccf63a30a6a",
-      "599bba580370361e3d6b0c4e3b0ec41d42f822960f6933fc3473df9c662552ae",
-      "8069de3325742f4596757f6f777a01dcb7971b338ef0cfa06df6c60d4b5cd943"
+      "4bda4b4db12342870e36a1cbdc832295fb4000147eb86603ebd8453dc545ed12",
+      "91715d695fdbe8436ad4241a62285c5a76271e1790f20b76f16dbb53112edcc8",
+      "214e6a52ea8dec9d2b11d17299b26c8f8e55faba80c04192a8f11f3baf602daf",
+      "6e15bd5b36b3ac864c42060c4ea5f35d7a8cc897defead5ef4702b9208a7baca",
+      "b6755b9927d2bbb0c4e7e0a9f01cef38dfaca057f3330db84537ea28cb628a76",
+      "31fea089e9798078e9b95ece32287b0ba16d9c6569221a6a493cf7b01597e35f",
+      "28a314f1efaaf1c4a7f5326ce649074291f5067651b74d09083e54b38b961aac",
+      "d15618f6e56c311e574d95ff1993a1c4df6d2cb413ef2c0b63ab8bbb83e7575d",
+      "1a4c8c033f8c73acbd83bf23a124e55031272526fe5a9d10b61846b4e9742dde",
+      "3d1e7bda33c0caa621e362067f32b2317d7270ab41c728c3057d88d5fa1bf8f8"
      ],
      "n_dedup": 20,
      "qf": [
-      5,
+      2,
       "exalted"
      ],
-     "qf_div": 0.040260491340504426,
-     "qp_div": 0.04657,
+     "qf_div": 0.007964535946463461,
+     "qp_div": 0.019911339866158652,
      "query_id": "H4sIAAAAAAAAA1WNsQ6DYAiEX6VhdnIyrh36GA0a2pCg_AGsMeZ_96KTMh33Xe528MBYHPodtATrDD04jYvhIAS1gQ9LkJ2B2Aq9L_9Fjhj0VdtuPSthSZElhsZxh7PahHJAlp8caOL0u7bmNedWpl6ULj-epu6DrlD_YLmZvLEAAAA",
-     "saturated": false,
+     "saturated": true,
      "step": "base",
      "template": "base-gemini-crossbow",
-     "total": 45,
-     "ts": "2026-12-14T14:05:56Z",
+     "total": 243,
+     "ts": "2026-12-18T08:06:01Z",
      "verdict": {
       "price": null,
-      "price_div": 0.040260491340504426,
-      "reason": "快速成交价低于最低挂单价 0.05 Div",
-      "verdict": "不值得"
+      "price_div": null,
+      "reason": "可信度 C,样本不足或价格太分散",
+      "verdict": "需人工"
      },
-     "wall": 0.04657
+     "wall": 0.019911339866158652
     }
    },
    "tag": null
@@ -1523,6 +1609,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.25,
@@ -1583,6 +1670,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.1111111111111111,
@@ -1653,6 +1741,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.1,
@@ -1724,6 +1813,20 @@
    },
    "tag": null
   },
+  "base-heavy-belt": {
+   "base_type": "Heavy Belt",
+   "category": "accessory",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 50,
+   "kind": "base",
+   "note": "机会石底子;ilvl_min 50 = 底子最低掉落等级(等于不限物品等级)。排除腐化:腐化白板点不了机会石。名字会写成“白50+价”",
+   "rarity": "normal",
+   "require": [],
+   "steps": {},
+   "tag": null
+  },
   "base-heavy-trap": {
    "base_type": "Heavy Trap",
    "category": "weapon",
@@ -1734,6 +1837,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.1,
@@ -1816,6 +1920,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -1897,6 +2002,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.1,
@@ -1979,6 +2085,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.3333333333333333,
@@ -2036,6 +2143,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -2117,6 +2225,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.1,
@@ -2199,6 +2308,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.25,
@@ -2258,6 +2368,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.25,
@@ -2331,6 +2442,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -2413,6 +2525,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {},
    "tag": null
   },
@@ -2426,6 +2539,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {},
    "tag": null
   },
@@ -2439,6 +2553,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {},
    "tag": null
   },
@@ -2452,6 +2567,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.1,
@@ -2534,6 +2650,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {},
    "tag": null
   },
@@ -2547,6 +2664,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.18181818181818182,
@@ -2620,6 +2738,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.25,
@@ -2687,6 +2806,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -2768,6 +2888,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {},
    "tag": null
   },
@@ -2781,6 +2902,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.2,
@@ -2844,6 +2966,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {},
    "tag": null
   },
@@ -2857,6 +2980,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.15384615384615385,
@@ -2931,6 +3055,21 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
+   "steps": {},
+   "tag": null
+  },
+  "base-silver-charm": {
+   "base_type": "Silver Charm",
+   "category": "flask",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 10,
+   "kind": "base",
+   "note": "机会石底子;ilvl_min 10 = 底子最低掉落等级(等于不限物品等级)。目标暗金只值几 Div,白板很可能低于 1E,不会进名字",
+   "rarity": "normal",
+   "require": [],
    "steps": {},
    "tag": null
   },
@@ -2944,6 +3083,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -3025,6 +3165,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.45,
@@ -3107,6 +3248,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {},
    "tag": null
   },
@@ -3120,6 +3262,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.07692307692307693,
@@ -3196,6 +3339,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {},
    "tag": null
   },
@@ -3209,6 +3353,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.07692307692307693,
@@ -3283,6 +3428,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {},
    "tag": null
   },
@@ -3296,6 +3442,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {},
    "tag": null
   },
@@ -3309,6 +3456,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {},
    "tag": null
   },
@@ -3322,6 +3470,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {},
    "tag": null
   },
@@ -3335,6 +3484,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.3333333333333333,
@@ -3388,6 +3538,20 @@
    },
    "tag": null
   },
+  "base-tribal-mask": {
+   "base_type": "Tribal Mask",
+   "category": "armour",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 33,
+   "kind": "base",
+   "note": "机会石底子;ilvl_min 33 = 底子最低掉落等级(等于不限物品等级)。普通白板不会被过滤器高亮,过闸后名字照样会写价",
+   "rarity": "normal",
+   "require": [],
+   "steps": {},
+   "tag": null
+  },
   "base-tyrant-blade": {
    "base_type": "Tyrant Blade",
    "category": "weapon",
@@ -3398,6 +3562,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {},
    "tag": null
   },
@@ -3411,6 +3576,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.15,
@@ -3492,6 +3658,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.1,
@@ -3563,6 +3730,20 @@
    },
    "tag": null
   },
+  "base-utility-belt-chance": {
+   "base_type": "Utility Belt",
+   "category": "accessory",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": 54,
+   "kind": "base",
+   "note": "机会石底子;ilvl_min 54 = 底子最低掉落等级(等于不限物品等级),和 base-utility-belt(82 级做装)并存。两个都过闸时,名字会并成“白54+价|白82+价”",
+   "rarity": "normal",
+   "require": [],
+   "steps": {},
+   "tag": null
+  },
   "base-vaal-greaves": {
    "base_type": "Vaal Greaves",
    "category": "armour",
@@ -3573,6 +3754,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {},
    "tag": null
   },
@@ -3586,6 +3768,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {},
    "tag": null
   },
@@ -3599,6 +3782,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.2,
@@ -3681,6 +3865,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {},
    "tag": null
   },
@@ -3694,6 +3879,7 @@
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
    "rarity": "normal",
+   "require": [],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -3775,6 +3961,16 @@
    "kind": "rare",
    "note": "与通用腰带样本可能重叠。",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 25,
+     "stat": "pseudo.pseudo_total_cold_resistance"
+    },
+    {
+     "min": 40,
+     "stat": "pseudo.pseudo_total_elemental_resistance"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -3862,6 +4058,16 @@
    "kind": "rare",
    "note": "与通用腰带样本可能重叠。",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 25,
+     "stat": "pseudo.pseudo_total_fire_resistance"
+    },
+    {
+     "min": 40,
+     "stat": "pseudo.pseudo_total_elemental_resistance"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -3949,6 +4155,16 @@
    "kind": "rare",
    "note": "通用腰带，阶梯只抬总元素抗。",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 50,
+     "stat": "pseudo.pseudo_total_elemental_resistance"
+    },
+    {
+     "min": 45,
+     "stat": "pseudo.pseudo_total_life"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -4115,6 +4331,16 @@
    "kind": "rare",
    "note": "剧情换装；与既有 25%/30% 进图鞋可能重叠，不合并计数。",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 20,
+     "stat": "pseudo.pseudo_increased_movement_speed"
+    },
+    {
+     "min": 32,
+     "stat": "pseudo.pseudo_total_elemental_resistance"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.1,
@@ -4192,6 +4418,25 @@
    },
    "tag": null
   },
+  "boots-daggerfoot-blue-ms35": {
+   "base_type": "Daggerfoot Shoes",
+   "category": "armour.boots",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "BM-C1/C3:鞋子按底子防御类型分开,闪避+能量护盾先查了终局底子捷足輕鞋(需求 80);名字只写这个底子。",
+   "rarity": "magic",
+   "require": [
+    {
+     "min": 35,
+     "stat": "explicit.stat_2250533757"
+    }
+   ],
+   "steps": {},
+   "tag": "移速35"
+  },
   "boots-ms-res": {
    "base_type": null,
    "category": "armour.boots",
@@ -4202,6 +4447,16 @@
    "kind": "rare",
    "note": "门槛装,开荒到第 1 周需求最强",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 25,
+     "stat": "pseudo.pseudo_increased_movement_speed"
+    },
+    {
+     "min": 60,
+     "stat": "pseudo.pseudo_total_elemental_resistance"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -4524,6 +4779,20 @@
    "kind": "rare",
    "note": "高档门槛鞋;Standard 上用来演示窄模板能拿到真实价格",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 35,
+     "stat": "pseudo.pseudo_increased_movement_speed"
+    },
+    {
+     "min": 100,
+     "stat": "pseudo.pseudo_total_life"
+    },
+    {
+     "min": 90,
+     "stat": "pseudo.pseudo_total_elemental_resistance"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -4608,6 +4877,63 @@
    },
    "tag": null
   },
+  "boots-sekhema-blue-ms35": {
+   "base_type": "Sekhema Sandals",
+   "category": "armour.boots",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "BM-C1 蓝装单条:35% = 第 1 档,也是最高档(物等 82+),没有阶梯。只钉絲克瑪便鞋;别的底子的 35% 移速见 boots-tasalian-blue-ms35 的 note。30% 没在这个底子上查。",
+   "rarity": "magic",
+   "require": [
+    {
+     "min": 35,
+     "stat": "explicit.stat_2250533757"
+    }
+   ],
+   "steps": {},
+   "tag": "移速35"
+  },
+  "boots-tasalian-blue-ms35": {
+   "base_type": "Tasalian Greaves",
+   "category": "armour.boots",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "BM-C1 蓝装单条:35% = 第 1 档,也是最高档(物等 82+),没有阶梯。同样的 35% 移速在别的底子上不值钱:龍膚長靴约 0.46 Div、烏鋼鎧靴约 0.25 Div、隱祕護腿约 0.46 Div(存档 016/020/022),所以钉底子。30% 没在这个底子上查。",
+   "rarity": "magic",
+   "require": [
+    {
+     "min": 35,
+     "stat": "explicit.stat_2250533757"
+    }
+   ],
+   "steps": {},
+   "tag": "移速35"
+  },
+  "bow-blue-phys-pct": {
+   "base_type": null,
+   "category": "weapon.bow",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "BM-C1 蓝装单条:require ≥155 = 第 2 档(物等 75+),约 3 Div;ladder 170 = 第 1 档(物等 82+),前 20 件便宜货里没出现,价应在 4 Div 以上。第 3 档 135–154 没查到价(那次搜索断网),门槛不往下放。不钉底子。",
+   "rarity": "magic",
+   "require": [
+    {
+     "min": 155,
+     "stat": "explicit.stat_1509134228"
+    }
+   ],
+   "steps": {},
+   "tag": "物%"
+  },
   "bow-campaign-local-phys": {
    "base_type": null,
    "category": "weapon.bow",
@@ -4618,6 +4944,16 @@
    "kind": "rare",
    "note": "P1b 不查询符文孔数、武器 DPS 或装备等级；不能据此认定是双孔或特定等级可用。",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 60,
+     "stat": "explicit.stat_1509134228"
+    },
+    {
+     "min": 8,
+     "stat": "explicit.stat_210067635"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -4699,12 +5035,30 @@
    "base_type": null,
    "category": "armour.chest",
    "exclude_corrupted": true,
-   "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/C,含 C",
+   "gate": "retired",
+   "gate_reason": "Duet 已淘汰",
    "ilvl_min": null,
    "kind": "rare",
-   "note": "ES 与 Spirit 下限为试验值；抗性数量按 trade2 pseudo 统计，不保证两条天然抗性后缀。",
+   "note": "ES 与 Spirit 下限为试验值；抗性数量按 trade2 pseudo 统计，不保证两条天然抗性后缀。2026-12-18 退役:12-12、12-14 两轮挂单都是 0 条;pseudo_total_energy_shield 看起来只加词缀上的固定能量护盾(胸甲最多约 126),180 凑不到(推断,未在交易站核实)。",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 180,
+     "stat": "pseudo.pseudo_total_energy_shield"
+    },
+    {
+     "min": 30,
+     "stat": "explicit.stat_3981240776"
+    },
+    {
+     "min": 2,
+     "stat": "pseudo.pseudo_count_elemental_resistances"
+    },
+    {
+     "min": 55,
+     "stat": "pseudo.pseudo_total_elemental_resistance"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": null,
@@ -4766,6 +5120,16 @@
    "kind": "rare",
    "note": "不筛符文孔、武器 DPS 或装备等级；数值只用于试采样。",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 60,
+     "stat": "explicit.stat_1509134228"
+    },
+    {
+     "min": 8,
+     "stat": "explicit.stat_210067635"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -4843,6 +5207,25 @@
    },
    "tag": null
   },
+  "dagger-blue-phys-pct": {
+   "base_type": null,
+   "category": "weapon.dagger",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "BM-C1 蓝装单条:第 2 档 155–169(物等 75)、第 1 档 170–179(物等 82)。不钉底子,名字写到所有匕首底子。",
+   "rarity": "magic",
+   "require": [
+    {
+     "min": 155,
+     "stat": "explicit.stat_1509134228"
+    }
+   ],
+   "steps": {},
+   "tag": "物%"
+  },
   "dagger-charged-dirk-phys": {
    "base_type": "Charged Dirk",
    "category": "weapon.dagger",
@@ -4853,6 +5236,16 @@
    "kind": "rare",
    "note": "买方参考价。1.0 新底子,说明书里没有,只在这里抽价。",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 75,
+     "stat": "explicit.stat_1509134228"
+    },
+    {
+     "min": 8.5,
+     "stat": "explicit.stat_1940865751"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -4944,6 +5337,16 @@
    "kind": "rare",
    "note": "买方参考价,28 级前后用。",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 50,
+     "stat": "explicit.stat_1509134228"
+    },
+    {
+     "min": 8.5,
+     "stat": "explicit.stat_1940865751"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -5035,6 +5438,16 @@
    "kind": "rare",
    "note": "买方参考价,33 级前后用。",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 50,
+     "stat": "explicit.stat_1509134228"
+    },
+    {
+     "min": 8.5,
+     "stat": "explicit.stat_1940865751"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -5126,6 +5539,16 @@
    "kind": "rare",
    "note": "买方参考价,进图前要两把。查询筛不了面板 DPS,只按词条抽。",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 75,
+     "stat": "explicit.stat_1509134228"
+    },
+    {
+     "min": 8.5,
+     "stat": "explicit.stat_1940865751"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -5217,6 +5640,16 @@
    "kind": "rare",
    "note": "买方参考价。这个底子是 1.0 新增的,说明书里没有,所以只在这里抽价,写不进装备门槛。阶梯 75% 是进图前的门槛。",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 50,
+     "stat": "explicit.stat_1509134228"
+    },
+    {
+     "min": 8.5,
+     "stat": "explicit.stat_1940865751"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -5385,6 +5818,16 @@
    "kind": "rare",
    "note": "历史试采分层，不作为新购买建议；物理是否为卖侧有效轴待同类对照，维持现有试采配置。",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 1,
+     "stat": "explicit.stat_4085211790"
+    },
+    {
+     "min": 50,
+     "stat": "explicit.stat_1509134228"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -5545,6 +5988,12 @@
    "kind": "rare",
    "note": "买方参考价:用户的刺客 16 级要两把。T7 是 16 级物品能出的最高档,档位是我定的,知识库没给数。",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 8.5,
+     "stat": "explicit.stat_1940865751"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -5631,6 +6080,20 @@
    "kind": "rare",
    "note": "卖方模板。攻速用的是全局攻速编号 681332047(说明书的手套词缀池对的是它);KN-0028 的备注写的是武器本地攻速 210067635,没核实哪个对:抽到 0 个样本就先查这个编号。",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 10,
+     "stat": "explicit.stat_3299347043"
+    },
+    {
+     "min": 1,
+     "stat": "explicit.stat_3032590688"
+    },
+    {
+     "min": 5,
+     "stat": "explicit.stat_681332047"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -5712,6 +6175,44 @@
    },
    "tag": null
   },
+  "onemace-blue-melee-level": {
+   "base_type": null,
+   "category": "weapon.onemace",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "BM-C1 蓝装单条:+4 = 第 1 档,也是最高档(物等 81+),没有阶梯。挂单只有 64 件,量偏少;+3 没查价。不钉底子。",
+   "rarity": "magic",
+   "require": [
+    {
+     "min": 4,
+     "stat": "explicit.stat_9187492"
+    }
+   ],
+   "steps": {},
+   "tag": "近戰+4"
+  },
+  "onemace-blue-phys-pct": {
+   "base_type": null,
+   "category": "weapon.onemace",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "BM-C1 蓝装单条:require ≥155 = 第 2 档(物等 75+),约 1 Div;ladder 170 = 第 1 档(物等 82+),价未知。挂单 195 件,量中等。同类的 +4 近战等级更贵(约 5 Div),两条都写。不钉底子。",
+   "rarity": "magic",
+   "require": [
+    {
+     "min": 155,
+     "stat": "explicit.stat_1509134228"
+    }
+   ],
+   "steps": {},
+   "tag": "物%"
+  },
   "ring-campaign-cold-res": {
    "base_type": null,
    "category": "accessory.ring",
@@ -5722,6 +6223,16 @@
    "kind": "rare",
    "note": "以冰抗缺口为主，不把单条抗性等同于角色满抗。",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 25,
+     "stat": "pseudo.pseudo_total_cold_resistance"
+    },
+    {
+     "min": 40,
+     "stat": "pseudo.pseudo_total_elemental_resistance"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -5809,6 +6320,16 @@
    "kind": "rare",
    "note": "以火抗缺口为主；与其他戒指模板重叠时不重复统计。",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 25,
+     "stat": "pseudo.pseudo_total_fire_resistance"
+    },
+    {
+     "min": 40,
+     "stat": "pseudo.pseudo_total_elemental_resistance"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -5896,6 +6417,12 @@
    "kind": "rare",
    "note": "补抗戒指,开荒期门槛装",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 60,
+     "stat": "pseudo.pseudo_total_elemental_resistance"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.1,
@@ -6191,6 +6718,44 @@
    },
    "tag": null
   },
+  "sceptre-blue-minion-level": {
+   "base_type": null,
+   "category": "weapon.sceptre",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "BM-C1 蓝装单条:+4 = 第 1 档,也是最高档(物等 78+),没有阶梯,约 1 Div。最便宜 20 件里没有 Rattling Sceptre;现有稀有模板 sceptre-rattling-minion-level 因固有技能钉了这个底子,蓝的 Rattling 是否更贵没查。不钉底子。",
+   "rarity": "magic",
+   "require": [
+    {
+     "min": 4,
+     "stat": "explicit.stat_2162097452"
+    }
+   ],
+   "steps": {},
+   "tag": "召喚+4"
+  },
+  "staff-blue-spell-level": {
+   "base_type": null,
+   "category": "weapon.staff",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "BM-C1 蓝装单条:+4 = 第 1 档,也是最高档(物等 78+),所以没有阶梯。+3(第 2 档,物等 55)没查价。不钉底子。",
+   "rarity": "magic",
+   "require": [
+    {
+     "min": 4,
+     "stat": "explicit.stat_124131830"
+    }
+   ],
+   "steps": {},
+   "tag": "法術+4"
+  },
   "trap-campaign-phys-trap-level": {
    "base_type": null,
    "category": "weapon.trap",
@@ -6201,6 +6766,20 @@
    "kind": "rare",
    "note": "卖方模板:照抄攻略读者会点的那条搜索,不限底子。开荒过渡装,需求随大家打完战役会掉,抽几轮没量就退役。",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 40,
+     "stat": "explicit.stat_1509134228"
+    },
+    {
+     "min": 1,
+     "stat": "explicit.stat_1940865751"
+    },
+    {
+     "min": 1,
+     "stat": "explicit.stat_239953100"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -6292,6 +6871,16 @@
    "kind": "rare",
    "note": "不筛符文孔、武器 DPS 或装备等级；数值只用于试采样。",
    "rarity": "rare",
+   "require": [
+    {
+     "min": 75,
+     "stat": "explicit.stat_1509134228"
+    },
+    {
+     "min": 8,
+     "stat": "explicit.stat_210067635"
+    }
+   ],
    "steps": {
     "base": {
      "acct_top_share": 0.05,
@@ -6371,12 +6960,69 @@
     }
    },
    "tag": null
+  },
+  "twomace-blue-melee-level": {
+   "base_type": null,
+   "category": "weapon.twomace",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "BM-C1 蓝装单条:+5 = 第 1 档,也是最高档(物等 81+),没有阶梯。+4(第 2 档)没在双手锤上查;同为双手的蓝战杖 +4 有 2751 件、地板价(存档 011),所以门槛不往下放。不钉底子。",
+   "rarity": "magic",
+   "require": [
+    {
+     "min": 5,
+     "stat": "explicit.stat_9187492"
+    }
+   ],
+   "steps": {},
+   "tag": "近戰+5"
+  },
+  "twosword-blue-melee-level": {
+   "base_type": null,
+   "category": "weapon.twosword",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "BM-C1 蓝装单条:+5 = 第 1 档,也是最高档(物等 81+),没有阶梯。+4 没在双手剑上查价。不钉底子。",
+   "rarity": "magic",
+   "require": [
+    {
+     "min": 5,
+     "stat": "explicit.stat_9187492"
+    }
+   ],
+   "steps": {},
+   "tag": "近戰+5"
+  },
+  "twosword-blue-phys-pct": {
+   "base_type": null,
+   "category": "weapon.twosword",
+   "exclude_corrupted": true,
+   "gate": "trial",
+   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "ilvl_min": null,
+   "kind": "rare",
+   "note": "BM-C1 蓝装单条:require ≥155 = 第 2 档(物等 75+),约 4 Div;ladder 170 = 第 1 档(物等 82+),价未知。不钉底子。",
+   "rarity": "magic",
+   "require": [
+    {
+     "min": 155,
+     "stat": "explicit.stat_1509134228"
+    }
+   ],
+   "steps": {},
+   "tag": "物%"
   }
  },
  "unit_div": {
-  "chaos": 0.04718862208928791,
+  "chaos": 0.048737080513357074,
   "divine": 1.0,
-  "exalted": 0.004063169047765187
+  "exalted": 0.003982267973231731
  },
- "updated": "2026-12-18T02:05:55Z"
+ "updated": "2026-12-18T08:06:01Z"
 }

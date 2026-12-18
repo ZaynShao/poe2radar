@@ -2058,3 +2058,16 @@ entries:
   status: 有效
   refs: [Plate Piercer, Phantom Kris, Spectral Kris]
   applies_to: [rules, gear_targets, qa]
+
+- id: KN-0148
+  claim: 高階暴風符文插入護甲時給該角色 +18% 閃電抗性，完美版 +22%；是一般抗性，不是最大抗性。可開孔的未腐化護甲，先確認沒有閒置插槽，再考慮用巧匠石加孔。
+  why: 1.0 本機 PoB2 引擎 0.26.0+dev.3d6df1a66009，PoE2/Data/ModRunes.lua 的 Greater／Perfect Storm Rune → armour 分別是 +18%／+22% 閃電抗性，需求等級 30／50；巧匠石用途見說明書。未實測特定符鍛底材的開孔條件，也不以 PoB 缺少孔位標記代替遊戲提示。若遊戲實際清圖組顯示 15%，在沒有其他變化時 +18 預期是 33%；受抗性上限或地圖詞綴影響時以面板為準。
+  confidence: 数据
+  evidence:
+    - {type: data, ref: docs/book/通货道具.md, n: 1, date: '2026-12-18'}
+    - {type: data, ref: docs/book/机制.md, n: 1, date: '2026-12-18'}
+  game_version: 1.0.0
+  checked: '2026-12-18'
+  status: 有效
+  refs: [Greater Storm Rune, Perfect Storm Rune, "Artificer's Orb"]
+  applies_to: [gear_targets, qa]

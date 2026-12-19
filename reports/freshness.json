@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-19T14:06Z",
+ "checked_at": "2026-12-19T22:35Z",
  "where": "GitHub Actions",
  "results": [
   {
@@ -100,7 +100,7 @@
     "poe2radar.filtergen",
     "poe2radar.sample"
    ],
-   "current": "2026-12-18T08:06Z(30 小时前)",
+   "current": "2026-12-18T08:06Z(38 小时前)",
    "upstream": "≤30 小时",
    "status": "落后",
    "action": "Mac 每轮(约 10:05/16:05/22:05)自动跑 python -m poe2radar.refdata;超时说明 Mac 没跑或刷新失败,看 Mac 上 state/logs/daily-*.log。"
@@ -113,7 +113,7 @@
     "过滤器价位档",
     "摘要 Divine 锚"
    ],
-   "current": "2026-12-19T14:05Z(0 小时前)",
+   "current": "2026-12-19T19:06Z(3 小时前)",
    "upstream": "≤9 小时",
    "status": "最新"
   },
@@ -148,8 +148,8 @@
     "poe2radar.simulate(Mac 本机)"
    ],
    "current": "3d6df1a6",
-   "upstream": "2e216b11fc94",
-   "note": "上游比我们多 21 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。",
+   "upstream": "a88756563536",
+   "note": "上游比我们多 34 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。",
    "status": "等上游"
   },
   {

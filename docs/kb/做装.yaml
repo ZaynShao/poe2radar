@@ -1,0 +1,824 @@
+# 知识库条目:做装(制作装备)的规则、技巧和配方。2026-12-20 由 Claude Code 整理,规则见 docs/kb/README.md;CI 跑 python -m poe2radar.kb check。
+# 来源:① 小匀游戏实战两个视频(笔记 docs/knowledge/2026-12-20-小匀游戏实战-无限解密做装两则.md);② 2026-12-19 的符文系统研究和鞋子做装研究(docs/research/);③ 说明书 docs/book/机制.md(0.5 归档的做装规则,本文件只引用不重抄)。
+# 怎么查:python -m poe2radar.kb find --applies qa --q <关键词>(例如 铸印 / 亵渎 / 破裂 / 削切 / 配方 / 项链 / 鞋);MCP 工具 kb_find 相同。全部标 qa,不进决策文件。
+# 分组:KN-0149..0158 词缀结构与基本规则;KN-0159..0165 1.0 重铸台与铸印;KN-0166..0168 亵渎重选;KN-0169..0172 品质与催化剂;KN-0173..0176 符文与孔;KN-0177..0180 配方;KN-0181..0183 原则、参考样本、国服名对照。
+# 可信度口径:道具和词缀的原文标“数据”(引用说明书资料库);视频演示和攻略站说法标“传说”;我自己的归纳和算术标“推算”。0.5 的做法没有 1.0 依据的,标“可能过期”并在 why 末尾写待核。
+# “参考角色”指用户对照学习的 B 站 24号火焰鼠 的刺客(导出文件在 state/research_inputs/,不进 git)。价格只在 why 里带日期引用,用前查最新快照。
+entries:
+- id: KN-0149
+  claim: 稀有装备最多 3 条前缀 + 3 条后缀。其中同时只能有 1 条工艺词缀(精髓或合金定向加的)和 1 条亵渎词缀,它们各自仍占一个前缀或后缀位。阿斯垂德的創造(Astrid's
+    Creativity)插上后多 1 个工艺位。
+  why: 工艺上限出自官方 0.5.0 公告(items can only have 1 crafted modifier at a time),说明书 机制.md「兆」一节照录;1.0
+    仍有“多 1 条工艺词缀”的符文,说明上限还在。阿斯垂德的創造的说明是 1.0 道具数据原文:插上取不回,但可被别的镶嵌物覆盖。后果:工艺词缀一旦又被破裂锁住,工艺位就永久占用,之后精髓和合金都点不上,除非插这颗符文。待核:覆盖掉这颗符文后,第二条工艺词缀是否保留。
+  confidence: 数据
+  evidence:
+  - &id001
+    type: data
+    ref: data/ref/book/items.json
+    n: 647
+  - type: doc
+    ref: docs/book/机制.md#兆
+  - type: url
+    ref: https://www.poe2wiki.net/wiki/Crafted_modifier
+    date: '2026-12-19'
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Astrid's Creativity
+  applies_to:
+  - qa
+- id: KN-0150
+  claim: 精髓分两类。低阶、普通、高阶精髓只能用在魔法(蓝)装备上:升成稀有并加一条保底词缀,一件装备只有这一次机会。完美精髓、特殊精髓(極恐、浮誇、譫妄、錯亂、深淵、裂痕)和合金用在稀有装备上:随机移除一条已有词缀,再加一条保底词缀。
+  why: 1.0 道具数据原文:前者“Upgrades a Magic item to a Rare item, adding a guaranteed modifier”,后者“Removes
+    a random modifier and augments a Rare item with a new guaranteed modifier”。两类加的都是工艺词缀,受“一件
+    1 条工艺词缀”限制(KN-0149)。待核:装备上已有工艺词缀时再点第二颗替换型精髓,是换掉旧的那条还是被拒绝;说明书只有 0.5 的视频说法。
+  confidence: 数据
+  evidence:
+  - *id001
+  - type: doc
+    ref: docs/book/机制.md#精髓
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Greater Essence of the Body
+  - Perfect Essence of the Body
+  - Adaptive Alloy
+  applies_to:
+  - qa
+- id: KN-0151
+  claim: 三颗常用特殊精髓给的词条:極恐精髓(Essence of Horror)在手套和靴子上给“镶嵌物效果提高 60%”(后缀);浮誇精髓(Essence
+    of Hysteria)在靴子上给 30% 移动速度(前缀);裂痕精髓(Essence of the Breach)在戒指和项链上给“最大品质 +20%”(前缀),而且这条自带破裂。
+  why: 对应关系来自本机引擎数据 Essence.lua(pob4agents 0.2.8 / PoB2 0.26.0);裂痕精髓的“Fractured Crafted
+    modifier”是 1.0 道具数据原文,视频 A 画面里的国服说明也写“饰品:品质上限 +20%”。極恐这条在 0.3 是 100%,1.0 是 60%(鞋子做装研究第
+    2 节)。極恐和浮誇都是工艺词缀,同一双鞋上不能并存(KN-0149)。这三条词缀只有精髓能给,不在普通词缀池里:被铸印或混沌石换掉就回不来。前后缀归属是按视频
+    A(裂痕精髓只吃前缀)和参考角色鞋子的词缀位反推的,没有逐条对数据。
+  confidence: 数据
+  evidence:
+  - *id001
+  - &id005
+    type: doc
+    ref: docs/research/2026-12-19-鞋子做装-研究.html
+  - &id002
+    type: url
+    ref: https://www.bilibili.com/video/BV1uXUBzwEc6
+    date: '2026-12-20'
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Essence of Horror
+  - Essence of Hysteria
+  - Essence of the Breach
+  applies_to:
+  - qa
+- id: KN-0152
+  claim: 崇高石只往有空位的一边加词缀:一边满了,新词缀必定落在另一边。左旋 / 右旋提升之兆把下一颗崇高石限定为只加前缀 / 后缀;大幅提升之兆让下一颗崇高石一次加两条。所以“先把一边填满”是不花兆就能定向的办法。
+  why: 兆的效果是 1.0 道具数据原文。两个视频都这样用:视频 A 后缀满后用高阶崇高石“填满前缀”,视频 B 后缀满后“高阶崇高石只会赋予前缀一条词条”。高阶
+    / 完美通货给新词缀设“最低词缀等级”下限(崇高石、富豪石、混沌石:高阶 35、完美 50),见 机制.md「Greater / Perfect 版通货」;视频
+    A 画面里完美富豪石写“最低词缀等级 50”,与之一致。
+  confidence: 数据
+  evidence:
+  - *id001
+  - *id002
+  - &id003
+    type: url
+    ref: https://www.bilibili.com/video/BV1v17v6gEov
+    date: '2026-12-20'
+  - type: doc
+    ref: docs/book/机制.md#greater--perfect-版通货
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Omen of Sinistral Exaltation
+  - Omen of Dextral Exaltation
+  - Omen of Greater Exaltation
+  - Greater Exalted Orb
+  - Perfect Exalted Orb
+  applies_to:
+  - qa
+- id: KN-0153
+  claim: 往“已经满了的一边”加词缀的道具,会先从那一边移除一条,再把新词缀放在同一边。骨头(配左旋 / 右旋死靈術之兆指定边)和替换型精髓(保底词缀属于哪边就看哪边)都是这样。所以要被吃掉的那一边可以全放垫子词缀。
+  why: 骨头:说明书实测(0.5.4,n=15;3 前缀 1 后缀的稀有装,用左旋死靈術之兆指向已满的前缀边,15 次全部先移除一条前缀);1.0 视频 A
+    两次在前缀已满时上锁骨,都是换掉一条前缀。精髓:视频 A 说裂痕精髓“只会定向移除前缀随机一条”(三条前缀里三分之一吃到想留的),视频 B 说完美戰鬥精髓“只会随机移除一条后缀”。精髓这半条只有视频口述和各一次画面,没有样本量,所以整条标传说。待核:那一边没满时,替换型精髓是在全部词缀里随机移除,还是仍只动同一边。
+  confidence: 传说
+  evidence:
+  - type: doc
+    ref: docs/book/机制.md#亵渎desecration与骨头
+    n: 15
+  - *id002
+  - *id003
+  - &id006
+    type: doc
+    ref: docs/knowledge/2026-12-20-小匀游戏实战-无限解密做装两则.md#视频A
+  - &id004
+    type: doc
+    ref: docs/knowledge/2026-12-20-小匀游戏实战-无限解密做装两则.md#视频B
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Omen of Sinistral Necromancy
+  - Omen of Dextral Necromancy
+  - Essence of the Breach
+  - Perfect Essence of Battle
+  applies_to:
+  - qa
+- id: KN-0154
+  claim: 左旋 / 右旋結晶之兆把下一颗合金、完美精髓或腐化精髓的移除限定在前缀 / 后缀。再配合“那一边其余词缀都被破裂锁住”或“那一边只有一条可移除的词缀”,被吃掉的就是确定的一条,精髓从赌博变成定向替换。
+  why: 兆的效果是 1.0 道具数据原文(next Alloy, Perfect or Corrupted Essence will remove only
+    Prefix modifiers)。视频 B 的用法:点伤已破裂,开着左旋結晶之兆点深淵精髓,被吃的只能是另一条前缀。鞋子做装研究里的“右旋結晶之兆 + 極恐精髓只吃废后缀”是同一招。每颗精髓消耗一个兆。特殊精髓(極恐、裂痕、深淵等)是否都算在“Perfect
+    or Corrupted Essence”里,道具说明没有逐个列名;视频 B(0.5)里深淵精髓配左旋結晶之兆是生效的。
+  confidence: 数据
+  evidence:
+  - *id001
+  - *id003
+  - *id004
+  - *id005
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Omen of Sinistral Crystallisation
+  - Omen of Dextral Crystallisation
+  applies_to:
+  - qa
+- id: KN-0155
+  claim: 破裂石(Fracturing Orb)把稀有装备上随机一条词缀永久锁住。1.0 的条件是装备至少有 4 条“可破裂的”词缀,而且已有破裂词缀的装备不能再用。锁哪条不能选。被锁的词缀不会被混沌石、无效石、精髓、削切之兆移除,神圣石也不重掷它的数值。精髓加的工艺词缀可以被锁中,亵渎词缀不能。
+  why: 条件是 1.0 道具数据原文(at least 4 Fracturable modifiers);“已有破裂词缀不能再用”是数据站记录的游戏说明(Cannot
+    be used on Fractured items)。其余见说明书 机制.md「Fracturing Orb(破裂石)」。破裂词缀有三个来源:破裂石、1.0
+    重铸台(KN-0161)、裂痕精髓(KN-0151);一件装备可以有多条破裂词缀,但破裂石自己只能给一条。工艺词缀被锁后永久占住工艺位(KN-0149)。
+  confidence: 数据
+  evidence:
+  - *id001
+  - type: doc
+    ref: docs/book/机制.md#fracturing-orb破裂石
+  - *id005
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Fracturing Orb
+  applies_to:
+  - qa
+- id: KN-0156
+  claim: 0.5 的破裂石概率控制:亵渎词缀不能被破裂,却计入“至少 4 条词缀”的门槛。在 3 条普通词缀的装备上先用便宜骨头加一条不揭示的亵渎词缀,再用破裂石,目标词缀被锁的概率是三分之一。1.0
+    这招待核。
+  why: 说明书 机制.md「Fracturing Orb(破裂石)」的“控制概率”条(多个视频来源);视频 B(0.5)正是这样做的:富豪石后先上颚骨,再用破裂石锁点伤,画面里当时的说明是“至少
+    4 个词缀”。1.0 道具原文改成“至少 4 条可破裂的词缀”,亵渎词缀如果不算可破裂,这招就凑不够数。待核:1.0 游戏里未揭示的亵渎词缀是否计入破裂石的门槛。
+  confidence: 传说
+  evidence:
+  - type: doc
+    ref: docs/book/机制.md#fracturing-orb破裂石
+  - *id003
+  - *id004
+  - *id001
+  game_version: 0.5.0
+  checked: '2026-12-20'
+  status: 可能过期
+  refs:
+  - Fracturing Orb
+  - Preserved Rib
+  - Preserved Jawbone
+  applies_to:
+  - qa
+- id: KN-0157
+  claim: 削切之兆(Omen of Whittling)让下一颗混沌石移除“词缀等级最低”的那条词缀(是词缀要求的物品等级,不是第几档),游戏里会用橙色标出将被移除的那条。再加左旋
+    / 右旋抺除之兆,就是在前缀 / 后缀里切等级最低的。破裂词缀不会被切。推论:想留、但词缀等级偏低的词缀(例如武器 T1 点伤只要 75 级,别的 T1 要
+    81–82 级)要先锁住。
+  why: 兆的效果是 1.0 道具数据原文(next Chaos Orb will remove the lowest level modifier;抺除之兆
+    remove only prefix / suffix modifiers)。词缀等级见说明书词缀数据:LocalAddedPhysicalDamage9
+    要求 75,LocalIncreasedPhysicalDamagePercent8 要求 82。用法和“橙色是切除目标”来自视频 B(0.5):先用破裂石锁点伤,最后用削切之兆
+    + 高阶混沌石逐条切,T1 技能等级在后缀里等级最高所以不会被切。说明书 机制.md「兆」另记:词缀等级为 1 的词缀(最大品质、深淵印记)和未揭示的亵渎词缀最先被切。两条词缀等级相同时切哪条没有查到。
+  confidence: 数据
+  evidence:
+  - *id001
+  - &id009
+    type: data
+    ref: data/ref/book/mods.json
+    n: 2043
+  - *id003
+  - *id004
+  - type: doc
+    ref: docs/book/机制.md#兆
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Omen of Whittling
+  - Omen of Sinistral Erasure
+  - Omen of Dextral Erasure
+  - LocalAddedPhysicalDamage9
+  - LocalIncreasedPhysicalDamagePercent8
+  applies_to:
+  - qa
+- id: KN-0158
+  claim: 圣化(聖化之兆 + 神圣石)把每条词缀的数值各自乘 0.78–1.22 之间的一个数,之后基本不能再改词缀,只有符文还能换。所以圣化放在所有步骤之后,而且是有涨有跌的再赌一次。数值超过该档上限,是装备被圣化过的痕迹。
+  why: 乘数范围和“终点状态”见说明书 机制.md「Sanctify(聖化)」(数据挖掘 + 0.5 官方公告);聖化之兆的效果是 1.0 道具数据原文。参考角色的鞋:固定能量护盾
+    63,最高档上限 60(鞋子做装研究第 4 节)。1.0 没有重测乘数范围。
+  confidence: 数据
+  evidence:
+  - *id001
+  - type: doc
+    ref: docs/book/机制.md#sanctify聖化
+  - *id005
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Omen of Sanctification
+  - Divine Orb
+  applies_to:
+  - qa
+- id: KN-0159
+  claim: 1.0 铸印材料对照。普通 / 高阶 / 完美铸印:项链和戒指用朱紅 / 燦燿 / 永恆金錠(Vermilion / Auric / Eternal
+    Gold),武器和箭袋用腥紅 / 緋紅 / 君王鐵錠(Crimson / Sanguine / Sovereign Iron),防具和腰带用鮮紅 / 無救
+    / 不死皮革(Scarlet / Incurable / Undying Hide),珠宝用血石(Raw Bloodstone 等)。升级铸印:腥紅銀錠(Sanguar
+    Oil,饰品)、腥紅銅錠(Sanguar Resin,武器)、腥紅皮革(Sanguar Thread,防具)。
+  why: 全部是 1.0 道具数据原文(Applies a Forgemark / Greater Forgemark / Perfect Forgemark
+    in place of a modifier of your choice on …)。视频 A 画面:燦燿金錠(国服叫“纯黄之金”)写“最低词缀等级 35”,与高阶通货的下限相同;据此推断完美铸印是
+    50,未见原文。价格不在本仓库的价格快照里。
+  confidence: 数据
+  evidence:
+  - *id001
+  - *id002
+  - *id006
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Vermilion Gold
+  - Auric Gold
+  - Eternal Gold
+  - Crimson Iron
+  - Sanguine Iron
+  - Sovereign Iron
+  - Scarlet Hide
+  - Incurable Hide
+  - Undying Hide
+  - Raw Bloodstone
+  - Sanguar Oil
+  - Sanguar Resin
+  - Sanguar Thread
+  applies_to:
+  - qa
+- id: KN-0160
+  claim: 血瓶(Bloodvial)把你选的一条后缀换成血印,重铸后从该血瓶的专属小池子里随机出一条破裂词缀。四种:艾爾德拉(Eldra)用于防具,科馬凱(Komaki)用于武器,瑞瑟瓦(Rithva)用于项链或戒指,瑟薇拉(Sevira)用于项链或腰带。用在靴子上的艾爾德拉的血瓶是三选一等概率:不会被冰冻
+    / 免疫冰缓 / 技能 Decompose。
+  why: “换掉一条后缀”和适用部位是 1.0 道具数据原文(Applies a Bloodmark in place of a suffix modifier
+    of your choice on …)。靴子的三选一来自数据站 poe2db 的血瓶页和攻略站(鞋子做装研究第 3 节),游戏内没有实测。攻略说一件装备只能有一个血印。要求物品等级
+    65 以上才出专属词缀(攻略站说法)。
+  confidence: 数据
+  evidence:
+  - *id001
+  - *id005
+  - &id007
+    type: url
+    ref: https://conquestcapped.com/guides/path-of-exile-2/fractured-reforging/
+    date: '2026-12-19'
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Bloodvial of Eldra
+  - Bloodvial of Komaki
+  - Bloodvial of Rithva
+  - Bloodvial of Sevira
+  applies_to:
+  - qa
+- id: KN-0161
+  claim: 1.0 重铸台规则:铸印 / 血印材料把选中的词缀换成占位标记,可以打多个;带到重铸台重铸一次,每个标记变成同一边的一条新的随机破裂词缀。每件装备只能重铸一次。已经有破裂词缀的装备不能再打铸印;重铸过的装备不能再用破裂石。
+  why: poe2wiki 的 Forgemark 页和两篇 1.0 攻略(conquestcapped 12-13、poe2crafting 12-15)说法一致,其中一篇说依据是游戏内铸印的帮助文字。视频
+    A(1.0)对得上两点:用过裂痕精髓(带来破裂词缀)后“不能用纯黄之金了”;重铸后占位变成随机词缀。用户自己试过打两个铸印再重铸。重铸台由第一幕任务 Forged
+    in Blood 解锁(攻略站)。你只能选丢哪条,不能选换成什么。
+  confidence: 传说
+  evidence:
+  - &id008
+    type: url
+    ref: https://www.poe2wiki.net/wiki/Forgemark
+    date: '2026-12-19'
+  - *id007
+  - *id002
+  - *id006
+  - *id005
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Auric Gold
+  - Incurable Hide
+  - Sanguine Iron
+  - Fracturing Orb
+  applies_to:
+  - qa
+- id: KN-0162
+  claim: 升级铸印(腥紅銀錠 / 銅錠 / 皮革)是唯一“保留原词缀”的铸印:重铸时把那条词缀升一档并变成破裂。但它只能用在物品等级 35 以下的装备上,终局装备用不了。
+  why: 效果是 1.0 道具数据原文(Apply an Upgrading Forgemark … allowing you to upgrade the tier
+    of the modifier at the Reforging Bench)。“物品等级 35 以下”来自 poe2wiki 和两篇 1.0 攻略(三处一致),只在第一、二幕掉。据此排除了“参考角色鞋上的
+    60% 是用升级铸印锁的”这个解释。
+  confidence: 传说
+  evidence:
+  - *id001
+  - *id008
+  - *id007
+  - *id005
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Sanguar Oil
+  - Sanguar Resin
+  - Sanguar Thread
+  applies_to:
+  - qa
+- id: KN-0163
+  claim: 普通 / 高阶 / 完美铸印是“替换”,不是“锁定”:被点的那条词缀会丢掉,重铸后换成一条随机的新词缀。所以想保住的词缀不能点。精髓才能给的词缀(極恐的镶嵌物效果、裂痕的最大品质)被点掉就回不来。
+  why: 道具原文是“in place of a modifier of your choice”。攻略把“以为铸印能锁住被点的词缀”列为常见错误,升级铸印是唯一例外(KN-0162)。要锁住已有词缀,用破裂石(KN-0155)。
+  confidence: 传说
+  evidence:
+  - *id001
+  - *id007
+  - *id005
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Auric Gold
+  - Incurable Hide
+  - Sanguine Iron
+  - Essence of Horror
+  applies_to:
+  - qa
+- id: KN-0164
+  claim: 1.0 的“无限重选亵渎词缀”:铸印可以点在已揭示的亵渎词缀上,把它换成占位标记;装备上没有亵渎词缀了,就可以再上一次骨头重选。只要还没去重铸台,这个循环可以一直做。占位标记本身算一条可被移除的词缀,骨头和精髓都可能把它吃掉。
+  why: 视频 A(1.0,项链,燦燿金錠)画面演示:把选歪的亵渎前缀点成 Greater Forgemark 占位,再开左旋死靈術之兆上锁骨,重选出精魂;之后裂痕精髓吃掉的正是那个占位。它替代的是“光明之兆
+    + 无效石”(光明之兆 12-19 快照 11.42 神圣石)。每轮消耗:铸印 1、骨头 1、指定边的死靈術之兆 1(再加可选的深淵迴響之兆)。限制:一旦装备有了破裂词缀(裂痕精髓、破裂石、已重铸)就不能再打铸印,循环到此为止。待核:武器(緋紅鐵錠)和防具(無救皮革)上是否同样成立,视频只演示了项链;燦燿金錠的市价(弹幕有人说这一步花了
+    100 神圣石)。
+  confidence: 传说
+  evidence:
+  - *id002
+  - *id006
+  - type: url
+    ref: https://www.poe2wiki.net/wiki/Desecrated_mod
+    date: '2026-12-20'
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Auric Gold
+  - Sanguine Iron
+  - Incurable Hide
+  - Omen of Light
+  - Preserved Collarbone
+  applies_to:
+  - qa
+- id: KN-0165
+  claim: 带着铸印占位、同时已有破裂词缀的装备,仍然可以去重铸台重铸。也就是“先打标记 → 之后装备才得到破裂词缀 → 最后重铸”这个顺序游戏是接受的。
+  why: 视频 A 末尾画面:一条项链已有裂痕精髓的“最大品质 +20%”(自带破裂),同时带两个 Greater Forgemark 占位,放进重铸台后两个占位都变成了随机词缀。规则(KN-0161)禁止的是“有破裂词缀后再打新的铸印”,不禁止重铸已有的占位。这给“参考角色鞋上破裂石锁的
+    60% 和血瓶的破裂词缀并存”提供了旁证:先打血印,再用破裂石,最后重铸。待核:破裂石在装备带占位标记时能不能用、占位算不算可破裂词缀、会不会被破裂石选中;视频里的破裂词缀来自裂痕精髓,不是破裂石。
+  confidence: 传说
+  evidence:
+  - *id002
+  - *id006
+  - *id005
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Auric Gold
+  - Essence of the Breach
+  - Fracturing Orb
+  - Bloodvial of Eldra
+  applies_to:
+  - qa
+- id: KN-0166
+  claim: 亵渎词缀选歪了想重来,有三种办法。一,光明之兆 + 无效石:只移除亵渎词缀,最贵。二,铸印替换(1.0):见 KN-0164,要在装备有破裂词缀之前做。三,精髓吃掉
+    + 深淵精髓种印记 + 骨头(0.5 的做法):见 KN-0167,1.0 待核。
+  why: 装备上已有亵渎词缀(不管是否揭示)时骨头会被拒绝,所以重来必须先付一次移除(说明书 机制.md「亵渎(Desecration)与骨头」)。光明之兆的效果是
+    1.0 道具数据原文。12-19 14:05 UTC 快照:光明之兆 11.42 神圣石,无效石约 77 崇高石;保存良好的鎖骨约 59 崇高石,左旋死靈術之兆约
+    79 崇高石。价格会变,用前查最新快照。
+  confidence: 数据
+  evidence:
+  - *id001
+  - type: doc
+    ref: docs/book/机制.md#亵渎desecration与骨头
+  - *id002
+  - *id003
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Omen of Light
+  - Orb of Annulment
+  - Auric Gold
+  - Essence of the Abyss
+  applies_to:
+  - qa
+- id: KN-0167
+  claim: 0.5 的重选循环(深淵印记法):开結晶之兆,用任意便宜的完美精髓吃掉选歪的亵渎词缀;再开結晶之兆用深淵精髓,把刚加的那条精髓词缀换成“深渊领主印记”;再上骨头,骨头只会替换印记。前提是那一边其余词缀已被破裂锁住或只有这一条可移除。1.0
+    是否还能用待核。
+  why: 视频 B(0.5,武器)完整演示;说明书实测:对带印记的装备用骨头,总是移除印记并在同槽放亵渎词缀(n=28/28,0.5.4);深淵精髓在已有已揭示亵渎词缀的装备上会被拒绝(n=18),所以要先用别的精髓吃掉。每轮消耗:完美精髓
+    1、深淵精髓 1、骨头 1、結晶之兆 2。深淵精髓、結晶之兆、骨头 1.0 道具数据里都在,但没有 1.0 的演示。1.0 有了铸印法(KN-0164),每轮少一颗精髓和两个兆。待核:1.0
+    深淵精髓是否仍给印记、骨头是否仍优先替换印记。
+  confidence: 实测
+  evidence:
+  - type: doc
+    ref: docs/book/机制.md#亵渎desecration与骨头
+    n: 28
+  - *id003
+  - *id004
+  - *id001
+  game_version: 0.5.0
+  checked: '2026-12-20'
+  status: 可能过期
+  refs:
+  - Essence of the Abyss
+  - Omen of Sinistral Crystallisation
+  - Preserved Jawbone
+  - Perfect Essence of Electricity
+  applies_to:
+  - qa
+- id: KN-0168
+  claim: 亵渎揭示给的 3 个选项里,除了亵渎专属词缀,还有那一边的普通词缀。所以“指定边的骨头 + 重选循环”可以用来选出难洗的普通高档词缀:项链前缀选精魂,武器前缀选高档物理百分比。深淵迴響之兆可以把这一屏选项重抽一次。
+  why: 揭示池的构成见说明书 机制.md「亵渎(Desecration)与骨头」(数据挖掘 + 3 次实验;物品等级 65 以上且该边有专属词缀时至少 1 个专属)。视频
+    A 从项链前缀里选出精魂 33 和 42(普通精魂前缀在项链上是 30–33 / 34–37 / 38–42 / 43–46 / 47–50 五档),视频
+    B 从武器前缀里选 T1 / T2 物理百分比。深淵迴響之兆的效果是 1.0 道具数据原文(reroll the options once)。出哪一档由物品等级和骨头种类决定;揭示权重不均匀(戒指上各选项相差约
+    10 倍,见说明书),别按均匀算。
+  confidence: 数据
+  evidence:
+  - *id001
+  - *id009
+  - type: doc
+    ref: docs/book/机制.md#亵渎desecration与骨头
+  - *id002
+  - *id003
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Omen of Abyssal Echoes
+  - Omen of Sinistral Necromancy
+  - IncreasedSpirit5
+  - LocalIncreasedPhysicalDamagePercent8
+  applies_to:
+  - qa
+- id: KN-0169
+  claim: 项链上“+3 某类技能等级”是这条词缀的最高档(要求物品等级 75)。成品上显示 +4,是被催化剂品质放大的:实际值 = 向下取整(3 × (1
+    + 品质)),品质到 34% 才够。品质上限默认 20%,要先用裂痕精髓加“最大品质 +20%”。催化剂类型要对上词缀:近战用掠奪(Reaver),法术用嘶鳴(Sibilant),召唤用死靈(Necrotic)。
+  why: 词缀档位见说明书词缀数据(GlobalMeleeSkillGemLevel3、GlobalSpellGemsLevel3,要求 75)。公式和 34%
+    的门槛见说明书 机制.md「兆」(两个独立视频来源 + GGG 论坛 3756962,0.5)。视频 A(1.0)画面:品质(施法词缀)+34% 的项链显示“所有法术技能等级
+    +4”,同一条项链的施法速度也从 19% 变成 25%。参考角色项链的“近战技能等级 +4”就是这样来的。说明书旧记录写“不含投射物 / 召唤物”;视频 A
+    说召唤用死靈催化劑,其它只能 +3,召唤能否到 +4 没有另证。
+  confidence: 数据
+  evidence:
+  - *id009
+  - *id001
+  - type: doc
+    ref: docs/book/机制.md#兆
+  - *id002
+  - *id006
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - GlobalMeleeSkillGemLevel3
+  - GlobalSpellGemsLevel3
+  - Essence of the Breach
+  - Reaver Catalyst
+  - Sibilant Catalyst
+  - Necrotic Catalyst
+  applies_to:
+  - qa
+- id: KN-0170
+  claim: 催化喜悅之兆(Omen of Catalysing Exaltation)让下一颗崇高石消耗装备的全部催化剂品质,换来“带该催化剂类型标签的词缀”更容易出。这是提高概率,不是保证。常和右旋
+    / 左旋提升之兆一起用来偏向某一边的某类词缀。
+  why: 效果是 1.0 道具数据原文。倍数:说明书实测 20% 品质时权重约乘 8.11(95% 区间 5.6–11.8,n=137,0.5.4)。视频 A(1.0)字幕说“定向赋予”,但他两条项链里一条出了目标(施法速度),一条没出。和大幅提升之兆叠用时两条是否都受影响有分歧:说明书记的是“都偏置”(转述的约
+    1000 次社区测试,未复验),视频 A 的弹幕说只作用于第一条。品质被消耗后要重新打催化剂。
+  confidence: 数据
+  evidence:
+  - *id001
+  - type: doc
+    ref: docs/book/机制.md#兆
+    n: 137
+  - *id002
+  - *id006
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Omen of Catalysing Exaltation
+  - Omen of Dextral Exaltation
+  - Omen of Greater Exaltation
+  - Skittering Catalyst
+  applies_to:
+  - qa
+- id: KN-0171
+  claim: 稀有饰品上每颗催化剂大约只加 1.25% 品质,不是白装的 5%。打到 20% 约要 16 颗,打到 34% 约要 27 颗。做 +4 技能项链时这是主要花费之一。
+  why: 每颗约 1.25% 是说明书实测(0.5.4,n=28 条完整阶梯,平均 15.8 颗到 20%)。27 颗是按同一速率外推到 34% 的,没有 1.0
+    实测,20% 以上每颗加多少也没测过。12-19 14:05 UTC 快照:掠奪催化劑约 66 崇高石一颗,27 颗约 6.4 神圣石;嘶鳴约 32,死靈约
+    7。待核:1.0 的每颗增量。
+  confidence: 推算
+  evidence:
+  - type: doc
+    ref: docs/book/机制.md#兆
+    n: 28
+  - *id002
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Reaver Catalyst
+  - Sibilant Catalyst
+  - Necrotic Catalyst
+  - Essence of the Breach
+  applies_to:
+  - qa
+- id: KN-0172
+  claim: 武器品质和灌注器放在做装最前面:磨刀石打到 20% 后,瓦爾鐵匠的灌注器可以把品质再推高最多 10%,但每次有几率腐化,腐化这把就不能再做。所以趁底子还便宜时做,失败只损失一个底子。
+  why: 灌注器效果是 1.0 道具数据原文(exceeding maximum quality by up to 10% with a chance of Corrupting
+    it)。失败阶梯见说明书 机制.md「品质超过 20 的 Vaal 增幅(Infuser)失败阶梯」(0.5 实测 n=754 件:20 到 30 约十一分之一成功,20
+    到 25 的成功率高得多)。视频 B 的顺序:蓝底先打品质和灌注器,再富豪石。饰品对应的是瓦爾催化灌注器。
+  confidence: 数据
+  evidence:
+  - *id001
+  - type: doc
+    ref: docs/book/机制.md#品质超过-20-的-vaal-增幅infuser失败阶梯
+    n: 754
+  - *id003
+  - *id004
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Vaal Blacksmith's Infuser
+  - Vaal Catalysing Infuser
+  - Blacksmith's Whetstone
+  applies_to:
+  - qa
+- id: KN-0173
+  claim: 连结效果(Bonded)不是两颗符文凑出来的:每颗符文、魔偶自带一条“Bonded:”附加词条,默认不生效。只有两种情况生效:德鲁伊萨满的升华点聖賢智慧(Wisdom
+    of the Maji);或装备里插了狐狸魔偶(Fox Idol),它只让同一件里的其他魔偶的连结词条生效。其他职业装备上的连结词条都是摆设,估价和选符文时不要算。
+  why: 本机引擎代码(pob4agents 0.2.8 / PoB2 0.26.0):Classes/Item.lua 按 canUseBonded 决定是否计入,Modules/CalcSetup.lua
+    从天赋读 CanUseBonded,ModParser.lua 有 SocketedIdolsUseBondedModifiers;天赋节点 42253 原文;poe2db
+    和 poe2wiki 两站说法一致(符文系统研究第 2 节)。没有游戏内实测。据此更正过一条旧结论:参考角色两把剑的“完全破甲效果提高 40%”是两颗高阶鍛鐵符文的连结词条相加,不生效。狐狸魔偶的道具原文写可插在胸甲或权杖。
+  confidence: 推算
+  evidence:
+  - &id010
+    type: doc
+    ref: docs/research/2026-12-19-符文系统-研究.html
+  - type: url
+    ref: https://poe2db.tw/us/Wisdom_of_the_Maji
+    date: '2026-12-19'
+  - *id001
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Fox Idol
+  - Greater Iron Rune
+  - Perfect Iron Rune
+  applies_to:
+  - qa
+- id: KN-0174
+  claim: 孔和符文的规则:巧匠石能打的孔数上限是胸甲和双手武器 2 个,其余防具和单手武器 1 个;卓越(Exceptional)底子多 1 个,腐化有机会再多
+    1 个;戒指、项链、腰带不能打孔。符文可以直接覆盖,旧的销毁;绑定插槽的镶嵌物(渡鴉碎片、傳承符文、瑟雷的凱旋、烏特雷的星空等)插上就不能换;想取回只能用萃取石,装备会销毁。
+  why: 孔数上限来自 poe2wiki 的 Augment socket 页(页面注明正式版内容还在更新),与本机引擎底子数据的硬上限(单手类和头手脚 3、胸甲和双手类
+    4)对得上;卡爾葛短劍固有“+1 插槽上限”。绑定与否是 1.0 道具数据原文(cannot be retrieved or replaced 对比 can
+    be replaced by other Augment items)。详见符文系统研究第 1 节。未腐化的鞋带 2 孔就是卓越底子。
+  confidence: 数据
+  evidence:
+  - *id001
+  - *id010
+  - type: url
+    ref: https://www.poe2wiki.net/wiki/Augment_socket
+    date: '2026-12-19'
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Artificer's Orb
+  - Orb of Extraction
+  - Raven-Touched Shard
+  - Serle's Triumph
+  - Uhtred's Sidereus
+  applies_to:
+  - qa
+- id: KN-0175
+  claim: 有一批符文不靠词条起作用,而是改装备本身,相当于做装通货:匠鍛符文(把已插着的一颗有等级的符文升一阶)、阿德爾的傳承(把卡尔葛或艾兹麦传奇变成傳承符文)、瑟雷的凱旋(多
+    1 条后缀)、阿斯垂德的創造(多 1 个工艺位)、六颗解锁额外词缀池的(手套的克洛爾的狩獵、靴子的烏特雷的星空等)、四颗把武器元素词缀整体转换的阿德爾系列、渡鴉碎片(头盔可涂油)。
+  why: 效果来自本机引擎 ModRunes.lua 和 1.0 道具数据原文(匠鍛符文:Place into an Augment Socket containing
+    any tiered Rune to upgrade that Rune)。多数会永久占掉一个孔;腐化或圣化过的装备不能插加词缀位和解锁词缀池的这几种(poe2wiki
+    版本说明)。解锁词缀池的要在洗词缀之前插。靴子的烏特雷的星空解锁“时空”词缀族(移速 30–32% 带减速抗性等)。清单和 12-19 价格见符文系统研究和当天日志。
+  confidence: 数据
+  evidence:
+  - *id001
+  - *id010
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Masterwork Rune
+  - Aldur's Legacy
+  - Serle's Triumph
+  - Astrid's Creativity
+  - Kolr's Hunt
+  - Uhtred's Sidereus
+  - Raven-Touched Shard
+  applies_to:
+  - qa
+- id: KN-0176
+  claim: 鍛鐵符文给武器的物理伤害百分比(14 / 16 / 18 / 20% 四阶)和武器自身的物理百分比词缀是相加的。武器自己已有高物理百分比时,一颗
+    18% 的符文只值约 5% 的面板。完美阶不直接掉,靠匠鍛符文把已插上的高阶升上去。
+  why: 四阶数值来自本机引擎 ModRunes.lua;“相加所以只值约 5%”是按“(1 + 词缀 + 符文) ÷ (1 + 词缀)”的算术估计,没有跑引擎模拟(符文系统研究第
+    5 节)。视频 B 画面:放入高阶鍛鐵符文后用匠鍛符文升级。靴子上的“镶嵌物效果 +60%”会放大符文数值(完美鍛鐵 20% 变 32%)。
+  confidence: 推算
+  evidence:
+  - *id010
+  - *id003
+  - *id004
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Iron Rune
+  - Greater Iron Rune
+  - Perfect Iron Rune
+  - Masterwork Rune
+  applies_to:
+  - qa
+- id: KN-0177
+  claim: 配方:+4 技能带精魂的项链(1.0)。① 蓝色日耀项链,后缀带“+3 某类技能”,物品等级 75 以上,前缀随便;② 完美富豪石;③ 催化剂打满,催化喜悅之兆
+    + 右旋提升之兆(差两条再加大幅提升之兆)+ 高阶或完美崇高石补后缀;④ 高阶崇高石填满前缀;⑤ 左旋死靈術之兆 + 锁骨,揭示选精魂,选歪了用燦燿金錠点掉重来(KN-0164);⑥
+    裂痕精髓加“最大品质 +20%”;⑦ 对应催化剂打到 34%,+3 变 +4;⑧ 可选:重铸占位、神圣石洗数值。
+  why: 视频 A(1.0)完整演示了两条项链。每步的依据:前缀全是垫子,因为骨头和裂痕精髓都只从已满的前缀边移除(KN-0153);裂痕精髓有三分之一吃到精魂,吃到了可再上骨头,但这时已有破裂词缀,不能再用铸印重来,再歪只能用光明之兆;要打的铸印必须在裂痕精髓之前打完(KN-0161)。成本项:带
+    +3 的底子、催化剂约 27 颗(KN-0171)、每轮重选的铸印 + 锁骨 + 兆、裂痕精髓(12-19 快照约 47 崇高石)。没有算过期望花费;弹幕有人说重选这一步花了
+    100 神圣石。
+  confidence: 传说
+  evidence:
+  - *id002
+  - *id006
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Solar Amulet
+  - Auric Gold
+  - Essence of the Breach
+  - Omen of Catalysing Exaltation
+  - GlobalMeleeSkillGemLevel3
+  - Preserved Collarbone
+  applies_to:
+  - qa
+  question: 想要一条 +4 技能、带精魂的项链,怎么做?
+  candidates:
+  - option: 铸印法重选亵渎词缀(视频 A)
+    verdict: 采用
+    reason: 每轮不用光明之兆;必须在裂痕精髓之前完成重选
+  - option: 光明之兆 + 无效石重选
+    verdict: 备用
+    reason: 光明之兆 11.42 神圣石一个(12-19 快照);装备已有破裂词缀后只剩这条路
+- id: KN-0178
+  claim: 配方:三条 T1 的物理武器(0.5 的做法)。① 物品等级 82 的蓝底,前缀带 T1 点伤;② 磨刀石 + 灌注器(KN-0172);③ 富豪石,颚骨加一条不揭示的亵渎词缀,破裂石锁点伤(KN-0156);④
+    混沌石洗出一条能留的词缀;⑤ 右旋提升之兆 + 大幅提升之兆填满后缀;⑥ 深淵印记循环选出 T1 / T2 物理百分比(KN-0167);⑦ 高阶崇高石补第三条前缀;⑧
+    完美戰鬥精髓加技能等级(吃一条后缀);⑨ 削切之兆 + 混沌石(配左旋抺除之兆切前缀)把等级低的词缀逐条切掉(KN-0157);⑩ 符文、神圣石。
+  why: 视频 B(2026-06-26,0.5 赛季)用弓演示,节杖和战矛同理。锁点伤的理由:它的词缀等级 75 比其他 T1 低,不锁会被削切之兆最先切掉,而带它的蓝底便宜。弹幕普遍认为标题的“一个神圣石”远低于实际成本,作者自己也说“七分运气三分流程”。1.0
+    没有演示。待核:第 ③ 步的凑数办法(1.0 破裂石文案变了)、第 ⑥ 步的印记循环;1.0 可以考虑用武器铸印緋紅鐵錠代替印记循环(KN-0164),但要在破裂石之前做完,和本配方“先锁点伤”的顺序冲突,需要重新排步骤。匕首是单手武器,技能等级最高档是
+    +4(GlobalMeleeSkillGemLevelWeapon5,要求 81)。
+  confidence: 传说
+  evidence:
+  - *id003
+  - *id004
+  - *id009
+  game_version: 0.5.0
+  checked: '2026-12-20'
+  status: 可能过期
+  refs:
+  - Fracturing Orb
+  - Essence of the Abyss
+  - Omen of Whittling
+  - Perfect Essence of Battle
+  - LocalAddedPhysicalDamage9
+  - LocalIncreasedPhysicalDamagePercent8
+  - GlobalMeleeSkillGemLevelWeapon5
+  applies_to:
+  - qa
+- id: KN-0179
+  claim: 配方:带“镶嵌物效果 +60%”的 2 孔鞋(1.0,买底子版)。底子:卓越 2 孔、稀有、未腐化、无破裂词缀、无工艺词缀、两条好前缀 + 两条废后缀。①
+    艾爾德拉的血瓶标一条废后缀,重铸(三选一,不满意就换底子);② 右旋結晶之兆 + 極恐精髓,吃掉另一条废后缀,得到 60%;③ 右旋死靈術之兆 + 肋骨,第三条后缀三选一;④
+    左旋提升之兆 + 高阶崇高石补第三条前缀;⑤ 品质、符文;圣化可选,放最后。全程不用破裂石和混沌石。
+  why: 血瓶放最前,是因为它是唯一不能重来的大赌点,先赌可以在亏掉精髓和兆之前止损。期望花费(B 是底子价,单位崇高石,12-19 价格):只要“不会被冰冻”约
+    3B + 443;两种冰免疫都行约 1.5B + 323;出什么都认约 B + 283。概率用的是社区估计权重,只能看量级(鞋子做装研究第 6 节)。这条
+    60% 只有在 2 孔鞋上才有价值(1 孔只相当于 3% 移速)。这个顺序用不了铸印法重选亵渎后缀(KN-0164):重铸后已有破裂词缀;想用铸印法就得把重铸放到最后,二选一。没有在游戏里做过。
+  confidence: 推算
+  evidence:
+  - *id005
+  - *id001
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Bloodvial of Eldra
+  - Essence of Horror
+  - Omen of Dextral Crystallisation
+  - Omen of Dextral Necromancy
+  - Preserved Rib
+  applies_to:
+  - qa
+  question: 想要一双镶嵌物效果 60% 的鞋,怎么做?
+  candidates:
+  - option: 买底子,血瓶先行,不用破裂石
+    verdict: 采用
+    reason: 每步都在公开规则内,约 1–1.7 神圣石加底子
+  - option: 再用破裂石锁住 60%
+    verdict: 否决
+    reason: 四分之一命中,期望约 1,952 崇高石,锁错不能重来
+  - option: 从蓝底自己刷移速起手
+    verdict: 备用
+    reason: 35% 移速要物品等级 82 的底子,这一条期望约 1.5 神圣石
+- id: KN-0180
+  claim: 国内“公式化做装”教程里的 50 移速鞋(0.3 版本:極恐精髓的镶嵌物效果 100% + 两颗移速符文)在 1.0 基本失效,不要照抄。
+  why: 四个原因:極恐精髓从 100% 降到 60%;移速符文(費爾羅的追擊符文)改成全身限 1 颗;一件装备只能有 1 条工艺词缀,配方里的極恐和浮誇不能同时上;均勻喜悅之兆
+    0.4.0 起不掉。现在照做,那条词缀对移速只值 3%。原配方出自踩蘑菇社区 2025-09-08 的帖子(鞋子做装研究第 1、2 节)。1.0 这条词缀的用法是放大防御类符文(完美鍛鐵
+    20% 变 32%)。
+  confidence: 推算
+  evidence:
+  - *id005
+  - type: url
+    ref: https://www.caimogu.cc/post/2173696.html
+    date: '2026-12-19'
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Essence of Horror
+  - Essence of Hysteria
+  applies_to:
+  - qa
+- id: KN-0181
+  claim: 排做装步骤的四条原则。一,不能重来的赌点放最前(血瓶重铸、灌注器、破裂石),输了只亏底子。二,靠运气洗随机词缀放在底子还便宜的时候;最后阶段只用“只加不删”的道具(崇高石、骨头),不用混沌石,除非想留的都已锁住或有削切之兆保护。三,会给装备带来破裂词缀的动作(破裂石、裂痕精髓、重铸)之后就不能再打铸印,要打的铸印先打完。四,先把一边填满,另一边的加词缀和吃词缀就都定向了。
+  why: 从两个视频的步骤顺序和鞋子做装研究的期望计算里归纳的(血瓶先行比精髓先行在“只要不会被冰冻”时省约 284 崇高石)。各条对应的规则:KN-0153、KN-0155、KN-0157、KN-0161、KN-0172。是整理出的工作原则,不是游戏规则本身。
+  confidence: 推算
+  evidence:
+  - *id005
+  - *id002
+  - *id003
+  - *id006
+  - *id004
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Fracturing Orb
+  - Bloodvial of Eldra
+  - Auric Gold
+  - Omen of Whittling
+  applies_to:
+  - qa
+- id: KN-0182
+  claim: 参考角色(B 站 24号火焰鼠 的刺客“姜大匕”,2026-12-18 导出)两件装备的做法解读。项链:日耀项链 + 破裂的“+3 近战技能”(品质放大后显示
+    +4)+ 裂痕精髓的最大品质 + 普通词缀精魂 50 + 亵渎前缀,骨架与 KN-0177 相同。鞋:極恐精髓的 60%(工艺 + 破裂)+ 血瓶的“不会被冰冻”+
+    亵渎前缀 + 圣化,是 KN-0179 的加锁版。
+  why: 按成品上的词缀来源标记反推,没有作者本人的说法。项链的 +3 是破裂的,多半是直接买的破裂底子;导出数据不带品质和催化剂类型。鞋上两条破裂并存按公开规则互斥,推断顺序是先打血印、再用破裂石锁
+    60%、最后重铸(旁证见 KN-0165,未验证)。他锁 60% 是为了能反复洗第三条后缀(充能速度,配吉卡尼的假說),我们的用户不用假說,不需要这么做。作者的
+    B 站空间 uid 3310673,候选原视频 BV1ewmRzjEkV、BV1RdUGzAEyy,原话未核对。
+  confidence: 推算
+  evidence:
+  - *id005
+  - *id010
+  - type: doc
+    ref: state/research_inputs/up-姜大匕-2026-12-18-装备.txt
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Solar Amulet
+  - Essence of the Breach
+  - Essence of Horror
+  - Bloodvial of Eldra
+  - Jiquani's Thesis
+  applies_to:
+  - qa
+- id: KN-0183
+  claim: 读国服做装视频要先换名字:读灵 / 解密 = 亵渎 / 揭示;剥离石 = 无效石(Orb of Annulment);破裂宝珠 = 破裂石;纯黄之金
+    = 燦燿金錠(Auric Gold);熔炉印记 = 铸印(Forgemark);崇高预兆 = 提升之兆;消减预兆 = 削切之兆(Whittling);消抹预兆
+    = 抺除之兆(Erasure);剥离预兆 = 廢止之兆(Annulment);结晶预兆 = 結晶之兆;裂隙 / 深渊 / 激战 / 电光精华 = 裂痕 /
+    深淵 / 戰鬥 / 電能精髓;嘶语 / 袭击 / 飞掠 / 腐化催化剂 = 嘶鳴 / 掠奪 / 飛掠 / 死靈催化劑;大师符文 = 匠鍛符文;羁绊 = 连结(Bonded);编年史
+    = poe2db。
+  why: 按两个国服视频的画面说明文字和 1.0 道具数据的英文原文逐条对上的,完整对照表在笔记第 0 节。“遗存锁骨 / 颚骨”对不准,多半是保存良好的(Preserved),也可能是古老的(Ancient)。国服和国际服是两个客户端,名字不同但道具效果文字一致。
+  confidence: 传说
+  evidence:
+  - type: doc
+    ref: docs/knowledge/2026-12-20-小匀游戏实战-无限解密做装两则.md#0
+  - *id002
+  - *id003
+  game_version: 1.0.0
+  checked: '2026-12-20'
+  status: 有效
+  refs:
+  - Auric Gold
+  - Orb of Annulment
+  - Omen of Whittling
+  applies_to:
+  - qa

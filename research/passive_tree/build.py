@@ -1,13 +1,19 @@
-"""在仓库根目录运行 python -m research.passive_tree.build <本机输出.html>。"""
+"""在仓库根目录运行 python -m research.passive_tree.build <本机输出.html>。
+
+--plan 用本工具保存的方案代替角色快照作为页面方案；--planned 再给一份目标方案，
+多出来的点作为“未来加点”图层显示。
+"""
 import argparse
 import base64
 import json
 import math
+import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
 from poe2radar.pobxml import decode
 from .luatable import parse
+from .s2t import to_traditional
 
 HERE = Path(__file__).resolve().parent
 ENGINE = Path.home() / ".local/share/pob4agents2/engine"
@@ -31,20 +37,110 @@ def initial_spec(snapshot):
     }
 
 
+MARK = re.compile(r"\[(?:[^\]|]*\|)?([^\]]*)\]")
+TOKEN = re.compile(r"([+-]?)\{(\d+)(?::([^}]*))?\}|(?<![\w.])[+-]?\d+(?:\.\d+)?")
+SLOT = re.compile(r"\{(\d+)(?::([^}]*))?\}")
+
+
+def stat_translator(entries):
+    """用繁体词条模板翻译英文词条行。数字位置和模板里写死的数字都对上才翻，否则返回 None。"""
+    index = {}
+    for key, value in entries.items():
+        if "{{" in key or "{}" in key:
+            continue
+        plain = MARK.sub(r"\1", key)
+        index.setdefault(TOKEN.sub("#", plain), []).append((list(TOKEN.finditer(plain)), MARK.sub(r"\1", value)))
+
+    def fill(found, slot):
+        number = found[slot.group(1)]
+        return "+" + number if "+" in (slot.group(2) or "") and number[0] not in "+-" else number
+
+    def translate(line):
+        numbers = [m.group() for m in TOKEN.finditer(line)]
+        for slots, value in index.get(TOKEN.sub("#", line), ()):
+            found = {}
+            for slot, number in zip(slots, numbers):
+                if slot.group(2) is None:
+                    if slot.group() != number:
+                        break
+                elif not number.startswith(slot.group(1)):
+                    break
+                else:
+                    found[slot.group(2)] = number[len(slot.group(1)):]
+            else:
+                try:
+                    return SLOT.sub(lambda slot: fill(found, slot), value)
+                except KeyError:
+                    continue
+        return None
+
+    return translate
+
+
+def plan_spec(saved):
+    """把本工具保存的方案整理成页面方案的格式。"""
+    plan = saved["plan"]
+    points = {int(i): mode for i, mode in plan["points"].items()}
+    attrs = plan.get("attrs", {})
+
+    def ids(keep):
+        return ",".join(str(i) for i in sorted(points) if keep(i))
+
+    return {
+        "level": str(plan["level"]),
+        "spec": {"classId": str(plan["classId"]), "classInternalId": str(plan["classId"]),
+                 "ascendClassId": str(plan["ascId"]), "ascendancyInternalId": plan.get("ascInternal", ""),
+                 "treeVersion": plan["version"], "nodes": ids(lambda i: True), "secondaryAscendClassId": None},
+        "sets": [ids(lambda i, k=k: points[i] == k) for k in (1, 2, 3)],
+        "attrs": {key + "Nodes": ",".join(sorted((i for i, a in attrs.items() if a == key), key=int))
+                  for key in ("dex", "int", "str")},
+        "variants": [{"nodeId": str(i), "effectId": str(v)} for i, v in plan.get("variants", {}).items()],
+        "sockets": [str(i) for i in plan.get("sockets", [])],
+    }
+
+
+def planned_points(page, target):
+    """目标方案比页面方案多出来的点。写了 order 的先排，其余按编号；属性点带上所选属性。"""
+    have = set(page["spec"]["nodes"].split(","))
+    plan = target["plan"]
+    extra = {int(i): mode for i, mode in plan["points"].items() if i not in have}
+    order = [i for i in target.get("order", []) if i in extra]
+    order += sorted(set(extra) - set(order))
+    attrs = plan.get("attrs", {})
+    return [[i, extra[i], *([attrs[str(i)]] if str(i) in attrs else [])] for i in order]
+
+
 def make_tree():
     source = parse((ENGINE / "PoE2/TreeData/1_0/tree.lua").read_text())
     constants = source["constants"]
-    simplified = json.loads((ENGINE / "Data/poe2/zh-rCN/passives.json").read_text())["entries"]
-    names = {**simplified, **json.loads((ENGINE / "Data/poe2/zh-rTW/passives.json").read_text())["entries"]}
+    packs = ENGINE / "Data/poe2"
+    simplified = json.loads((packs / "zh-rCN/passives.json").read_text())["entries"]
+    traditional = json.loads((packs / "zh-rTW/passives.json").read_text())["entries"]
+    template = stat_translator(json.loads((packs / "zh-rTW/stats.json").read_text())["entries"])
+
+    def shown(text, stat=False):
+        # 页面显示繁体：繁体词条包优先；英文词条行按繁体模板翻；再不行把简体按字转繁体；都没有才留英文。
+        if text in traditional:
+            return traditional[text]
+        lines = text.split("\n")
+        # 有的词条在模板里本身就带换行，先整条对，再逐行对。
+        parts = [template(text)] if stat and template(text) else [template(line) for line in lines] if stat else [None]
+        if all(parts):
+            return "\n".join(parts)
+        if text in simplified:
+            return to_traditional(simplified[text])
+        return "\n".join(part or line for part, line in zip(parts, lines)) if stat else text
     sprites = source["spriteCoords"]["skills.webp"]
     icons = {key: i for i, key in enumerate(sprites)}
 
     def desc(n):
-        result = {"name": names.get(n["name"], n["name"]), "en": n["name"],
-                  "stats": [names.get(s, s) for s in n.get("stats", {}).values()],
+        stats = list(n.get("stats", {}).values())
+        result = {"name": shown(n["name"]), "en": n["name"], "stats": [shown(s, True) for s in stats],
                   "icon": icons.get(n.get("icon"))}
-        aliases = [simplified[s] for s in [n["name"], *n.get("stats", {}).values()]
-                   if s in simplified and simplified[s] != names.get(s)]
+        # 搜索时仍可用简体写法和英文原文。
+        aliases = [simplified[s] for s in [n["name"], *stats] if s in simplified]
+        aliases += [s for s, text in zip(stats, result["stats"]) if s != text]
+        aliases = [s for s in aliases if s not in (result["name"], *result["stats"])]
         if aliases:
             result["search"] = " ".join(aliases)
         return result
@@ -109,9 +205,14 @@ def make_tree():
             "icons": [[v[k] for k in ("x", "y", "w", "h")] for v in sprites.values()]}
 
 
-def build(out):
-    snapshot = json.loads(Path("data/builds/latest.json").read_text())
-    payload = {"tree": make_tree(), "initial": initial_spec(snapshot)}
+def build(out, plan=None, planned=None):
+    if plan:
+        initial = plan_spec(json.loads(plan.read_text()))
+    else:
+        initial = initial_spec(json.loads(Path("data/builds/latest.json").read_text()))
+    payload = {"tree": make_tree(), "initial": initial}
+    if planned:
+        payload["planned"] = planned_points(initial, json.loads(planned.read_text()))
     html = (HERE / "index.html").read_text()
     for script in ("rules.js", "app.js"):
         html = html.replace(f"/* {script} */", (HERE / script).read_text())
@@ -124,4 +225,7 @@ def build(out):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("out", type=Path)
-    build(parser.parse_args().out)
+    parser.add_argument("--plan", type=Path, help="本工具保存的方案，代替角色快照")
+    parser.add_argument("--planned", type=Path, help="目标方案，多出来的点显示为未来加点")
+    args = parser.parse_args()
+    build(args.out, args.plan, args.planned)

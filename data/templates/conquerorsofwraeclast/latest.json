@@ -1,12 +1,12 @@
 {
- "div_ex": 280.0645197903339,
+ "div_ex": 274.668986138135,
  "last_round": {
-  "capped": true,
+  "capped": false,
   "errors": [],
-  "requests": 24,
-  "results": 8,
-  "stopped": null,
-  "ts": "2026-12-19T02:05:54Z"
+  "requests": 6,
+  "results": 1,
+  "stopped": "NetworkError: URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+  "ts": "2026-12-19T08:05:58Z"
  },
  "league": "Conquerors of Wraeclast",
  "min_list_div": 0.05,
@@ -604,8 +604,8 @@
    "base_type": "Balanced Longsword",
    "category": "weapon",
    "exclude_corrupted": false,
-   "gate": "trial",
-   "gate_reason": "样本不足 2 轮(现有 1 轮)",
+   "gate": "active",
+   "gate_reason": "最近 2 轮置信度 B/B",
    "ilvl_min": 81,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
@@ -614,15 +614,14 @@
    "steps": {
     "base": {
      "acct_top_share": 0.05,
-     "ask1": 0.00980377164721231,
-     "ask3": 0.03571,
-     "ask5": 0.03571,
+     "ask1": 0.007281491908206088,
+     "ask3": 0.01820372977051522,
+     "ask5": 0.01820372977051522,
      "confidence": "B",
      "cur_mix": {
-      "chaos": 9,
-      "exalted": 1
+      "exalted": 10
      },
-     "disp": 3.642475700681389,
+     "disp": 2.5,
      "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNsQ6DMAxEf6XyzNKtYuzcf6jc4CJLJo4cU4RQ_r2GCW668zudN6iOPlfoN9DirBl6qJRmw48QtA6-LE52FHwt9D7lk03oNKqtl52FsISJEUNjv8KsNqHskOUnO5o47o97C3XHr2g9UTAnGm4vzWNd1AZof0jnGbi0AAAA",
      "fees": [
       6218,
@@ -648,37 +647,37 @@
      ],
      "filters": [],
      "floor_ids": [
-      "8b81b9d14520fdd82e9b1942ac776ec3d56d1d3f4b02596b29eef77058a6bbf5",
-      "80217d4395becfd97fd57962a41b4474bd5813387127eb238cefdbd3bc1943ea",
-      "34fddf4d3a1f80cf6f0d2c03a7dd8c14ae684211cf20769d0e70703928604958",
-      "645575fbffab1d6c7d38e5183e849ce4e35a0d4670ef3bdc55513388ce98f02d",
-      "f76863a8a9c49c4840afbd97cd15a330334fa116218b829765b2f9d9c18f3a81",
-      "c0280a8ed204a07f10af0664eab18a2732f60b0704d69c7131f9a00c53f73baf",
-      "5f7348775bd0a6acad24e7ee749d5216308b0f3ee69035569ee7c85f8ce26566",
-      "139be1df27d993ede6922ab3801c0edcd0186c045b82ab3fd8e3bc9bbd5c0cf9",
-      "8cc6563adfd06d2d20c6a91a699f9c78203829f3320ec6679655830bea7bf99d",
-      "4c35d76bdc6626b69fe8fb8f320740feb494598325b57535c6bb078bda9c9985"
+      "cc0b2ec1581d9e43bd6bad102b4cad008818bb80697203cbcf808f298f1d48c8",
+      "35695f1355de6ac3ec6ac3640932f1b3a925cdd5b7da442ed27d322b0eea3701",
+      "405b0a34e33eae454ef1e96a9b21832d24cc91204e767088dd1398ac26a5ac4e",
+      "3ca2d6fd4c160d3b0aafef29029d8e454eeabdd3251424591158d42497065b9b",
+      "2b1bd0e61770b7920ae95048f0002a11c5e43f6f3db3e7c71f78d3551cdccfc4",
+      "9d20b208df58fc3b2ca60089d2ac9d8b39115eb7f8a3cfa33185657987c10e86",
+      "a40307e48f3c52905d4d304266202eb1f5485d98d41d41787df7ce68cc872525",
+      "de385292bd5b0339f4da6e2948a901ddc095a6fb96e2348d6cd601a3c41fc807",
+      "e6e2cb15a1c2630cf54e82d84361f1decd06302d84bd34b141779ace3c3aee97",
+      "497588b4ae5c60d350847723147761675f8913e0e7262e72f769a4189965ef27"
      ],
      "n_dedup": 20,
      "qf": [
-      7,
+      3,
       "exalted"
      ],
-     "qf_div": 0.034313200765243086,
-     "qp_div": 0.03571,
+     "qf_div": 0.010922237862309132,
+     "qp_div": 0.01820372977051522,
      "query_id": "H4sIAAAAAAAAA1WNsQ6DMAxEf6XyzNKtYuzcf6jc4CJLJo4cU4RQ_r2GCW668zudN6iOPlfoN9DirBl6qJRmw48QtA6-LE52FHwt9D7lk03oNKqtl52FsISJEUNjv8KsNqHskOUnO5o47o97C3XHr2g9UTAnGm4vzWNd1AZof0jnGbi0AAAA",
      "saturated": false,
      "step": "base",
      "template": "base-balanced-longsword",
-     "total": 987,
-     "ts": "2026-12-17T14:05:56Z",
+     "total": 2983,
+     "ts": "2026-12-19T08:05:58Z",
      "verdict": {
       "price": null,
-      "price_div": 0.034313200765243086,
+      "price_div": 0.010922237862309132,
       "reason": "快速成交价低于最低挂单价 0.05 Div",
       "verdict": "不值得"
      },
-     "wall": 0.03571
+     "wall": 0.01820372977051522
     }
    },
    "tag": null
@@ -7090,9 +7089,9 @@
   }
  },
  "unit_div": {
-  "chaos": 0.0546752935968798,
+  "chaos": 0.05511686077120616,
   "divine": 1.0,
-  "exalted": 0.0035706058045076004
+  "exalted": 0.003640745954103044
  },
- "updated": "2026-12-19T02:05:54Z"
+ "updated": "2026-12-19T08:05:58Z"
 }

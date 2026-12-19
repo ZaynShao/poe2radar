@@ -522,6 +522,96 @@
     "divine": 1.0,
     "exalted": 0.0035706058045076004
    }
+  },
+  {
+   "capped": false,
+   "div_ex": 274.668986138135,
+   "errors": [],
+   "rate": {
+    "fetch": {
+     "x-rate-limit-ip": "12:4:10,16:12:300,50:300:300,1000:21600:1800",
+     "x-rate-limit-ip-state": "1:4:0,1:12:0,3:300:0,3:21600:0",
+     "x-rate-limit-policy": "trade-fetch-request-limit",
+     "x-rate-limit-rules": "Ip"
+    },
+    "search": {
+     "x-rate-limit-ip": "5:10:60,15:60:300,30:300:1800,600:21600:3600",
+     "x-rate-limit-ip-state": "1:10:0,2:60:0,2:300:0,2:21600:0",
+     "x-rate-limit-policy": "trade-search-request-limit",
+     "x-rate-limit-rules": "Ip"
+    }
+   },
+   "requests": 6,
+   "results": [
+    {
+     "acct_top_share": 0.05,
+     "ask1": 0.007281491908206088,
+     "ask3": 0.01820372977051522,
+     "ask5": 0.01820372977051522,
+     "confidence": "B",
+     "cur_mix": {
+      "exalted": 10
+     },
+     "disp": 2.5,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNsQ6DMAxEf6XyzNKtYuzcf6jc4CJLJo4cU4RQ_r2GCW668zudN6iOPlfoN9DirBl6qJRmw48QtA6-LE52FHwt9D7lk03oNKqtl52FsISJEUNjv8KsNqHskOUnO5o47o97C3XHr2g9UTAnGm4vzWNd1AZof0jnGbi0AAAA",
+     "fees": [
+      6218,
+      6218,
+      6218,
+      6218,
+      6218,
+      6218,
+      6218,
+      6218,
+      6218,
+      6218,
+      6218,
+      6218,
+      6218,
+      6218,
+      6218,
+      6218,
+      6218,
+      6218,
+      6218,
+      6218
+     ],
+     "filters": [],
+     "floor_ids": [
+      "cc0b2ec1581d9e43bd6bad102b4cad008818bb80697203cbcf808f298f1d48c8",
+      "35695f1355de6ac3ec6ac3640932f1b3a925cdd5b7da442ed27d322b0eea3701",
+      "405b0a34e33eae454ef1e96a9b21832d24cc91204e767088dd1398ac26a5ac4e",
+      "3ca2d6fd4c160d3b0aafef29029d8e454eeabdd3251424591158d42497065b9b",
+      "2b1bd0e61770b7920ae95048f0002a11c5e43f6f3db3e7c71f78d3551cdccfc4",
+      "9d20b208df58fc3b2ca60089d2ac9d8b39115eb7f8a3cfa33185657987c10e86",
+      "a40307e48f3c52905d4d304266202eb1f5485d98d41d41787df7ce68cc872525",
+      "de385292bd5b0339f4da6e2948a901ddc095a6fb96e2348d6cd601a3c41fc807",
+      "e6e2cb15a1c2630cf54e82d84361f1decd06302d84bd34b141779ace3c3aee97",
+      "497588b4ae5c60d350847723147761675f8913e0e7262e72f769a4189965ef27"
+     ],
+     "n_dedup": 20,
+     "qf": [
+      3,
+      "exalted"
+     ],
+     "qf_div": 0.010922237862309132,
+     "qp_div": 0.01820372977051522,
+     "query_id": "H4sIAAAAAAAAA1WNsQ6DMAxEf6XyzNKtYuzcf6jc4CJLJo4cU4RQ_r2GCW668zudN6iOPlfoN9DirBl6qJRmw48QtA6-LE52FHwt9D7lk03oNKqtl52FsISJEUNjv8KsNqHskOUnO5o47o97C3XHr2g9UTAnGm4vzWNd1AZof0jnGbi0AAAA",
+     "saturated": false,
+     "step": "base",
+     "template": "base-balanced-longsword",
+     "total": 2983,
+     "ts": "2026-12-19T08:05:58Z",
+     "wall": 0.01820372977051522
+    }
+   ],
+   "stopped": "NetworkError: URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+   "ts": "2026-12-19T08:05:58Z",
+   "unit_div": {
+    "chaos": 0.05511686077120616,
+    "divine": 1.0,
+    "exalted": 0.003640745954103044
+   }
   }
  ]
 }

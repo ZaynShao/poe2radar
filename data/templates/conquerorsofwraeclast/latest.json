@@ -1,12 +1,12 @@
 {
- "div_ex": 258.28708339127616,
+ "div_ex": 280.0645197903339,
  "last_round": {
   "capped": true,
   "errors": [],
   "requests": 24,
   "results": 8,
   "stopped": null,
-  "ts": "2026-12-18T14:06:00Z"
+  "ts": "2026-12-19T02:05:54Z"
  },
  "league": "Conquerors of Wraeclast",
  "min_list_div": 0.05,
@@ -389,7 +389,7 @@
    "category": "weapon",
    "exclude_corrupted": false,
    "gate": "trial",
-   "gate_reason": "样本不足 2 轮(现有 1 轮)",
+   "gate_reason": "最近 2 轮置信度 A/C,含 C",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
@@ -398,14 +398,15 @@
    "steps": {
     "base": {
      "acct_top_share": 0.05,
-     "ask1": 0.03123,
-     "ask3": 0.03123,
-     "ask5": 0.06246,
-     "confidence": "A",
+     "ask1": 0.007141211609015201,
+     "ask3": 0.05055,
+     "ask5": 0.05055,
+     "confidence": "C",
      "cur_mix": {
-      "chaos": 10
+      "chaos": 8,
+      "exalted": 2
      },
-     "disp": 2.0,
+     "disp": 7.078630737700689,
      "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNMQ6DQAwEvxK5pkoV0eUNPAA5FyeyZM4nnwlC6P4eQwVb7XpW6w2qo88V-g20OGuGHiql2fAlBK2DD4uTHQVfC42nfLIJnb5q62VnISxhYsTQ2K8wq00oO2T5yY4mjvvj3kLd8Staz5youqHchkXtDe0PwVUGCLEAAAA",
      "fees": [
       6242,
@@ -415,7 +416,7 @@
       6242,
       6242,
       6242,
-      6242,
+      7553,
       6242,
       6242,
       6242,
@@ -431,37 +432,37 @@
      ],
      "filters": [],
      "floor_ids": [
-      "15c7abb515e3711603ae5f1a16b0433320b4073d631a3f1504bd045ed73db445",
-      "5394633b8ba12fafbec078aa2c2a4df466b8a460a2e4bd713defe657707ecf35",
-      "4e99efb1230098d53941be560a6d08cff526bf409b915bc3746b884e9f8625f1",
-      "4391874fb6bf83d6e05cdb2390b600dbd5597b0cf08c53cf65d21964d3920720",
-      "d9f509ca575445547a9500206170f93c6e51a11cf410ba71f69511a567ba47fb",
-      "75452a2ff51b55d38c0b2321c51ebbf15267da069852c55489099009fcda1607",
-      "bfbcd2878c125e1abb4495a3eccc08ff387650940fbe57c6d275f1528db867d8",
-      "13ef9686e3b69ddadbe9c647dad966f88b1c43b9e4b51e26b3065e10c134b408",
-      "42c37f15731797428dbfccac2decd345f4b0f1b6b390abeb0084b3d9b3e106b9",
-      "58bc160b093312347e5d50b395a38ead6dd2e81c283afe17446ed236732618de"
+      "35843f342a60f09fa0c8d26006cd04f43e9dbca01d27b78e845fcb67c7a52c71",
+      "cabb5f6998dccdc4cece4317e2e4a8f9c94b717ac16f6fe2014ed0e9a8d2675d",
+      "1075a7223309728f760878d874dab8c752e8928a40240f806b553dd7d4d1d28c",
+      "44056a2c594e789c9ae9ef2d7682615540ba5dc3431945d8493b29e7f8399e76",
+      "d2df515bd003140822b35148090ae0c7609fe4d7ecb1b9c94034a3d7243402e9",
+      "303e8fde9ffe0cda31b9591a58d139d8449fb7359b1a17076348f6283817e67d",
+      "70c50e27be6dc33611734426cc84fc2e49b7b98b669e58e07f68cefc02219e89",
+      "a6bb24a03613a42a538fa1e856cd7bd9fd5eb0c6823356e5c2904706c4b1190d",
+      "06288a57f1af8ff50c1081bbc2f6838076282640238ddcc4eccf30f11ca9a173",
+      "f03246a6305d45edfa3eb2fb003b46d7e2b0d2ef09549cc9b213785d80dfedb5"
      ],
      "n_dedup": 20,
      "qf": [
-      7,
+      10,
       "exalted"
      ],
-     "qf_div": 0.031002047199427327,
-     "qp_div": 0.03123,
+     "qf_div": 0.035706058045076004,
+     "qp_div": 0.05055,
      "query_id": "H4sIAAAAAAAAA1WNMQ6DQAwEvxK5pkoV0eUNPAA5FyeyZM4nnwlC6P4eQwVb7XpW6w2qo88V-g20OGuGHiql2fAlBK2DD4uTHQVfC42nfLIJnb5q62VnISxhYsTQ2K8wq00oO2T5yY4mjvvj3kLd8Staz5youqHchkXtDe0PwVUGCLEAAAA",
      "saturated": false,
      "step": "base",
      "template": "base-ancestral-sword",
-     "total": 188,
-     "ts": "2026-12-17T08:05:47Z",
+     "total": 507,
+     "ts": "2026-12-19T02:05:54Z",
      "verdict": {
       "price": null,
-      "price_div": 0.031002047199427327,
-      "reason": "快速成交价低于最低挂单价 0.05 Div",
-      "verdict": "不值得"
+      "price_div": null,
+      "reason": "可信度 C,样本不足或价格太分散",
+      "verdict": "需人工"
      },
-     "wall": 0.03123
+     "wall": 0.05055
     }
    },
    "tag": null
@@ -3292,8 +3293,8 @@
    "base_type": "Solar Amulet",
    "category": "accessory",
    "exclude_corrupted": false,
-   "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/B,含 C",
+   "gate": "active",
+   "gate_reason": "最近 2 轮置信度 B/A",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
@@ -3301,19 +3302,25 @@
    "require": [],
    "steps": {
     "base": {
-     "acct_top_share": 0.07692307692307693,
-     "ask1": 0.6634810818684193,
-     "ask3": 0.7616,
-     "ask5": 1.0,
-     "confidence": "B",
+     "acct_top_share": 0.1,
+     "ask1": 0.35706058045076006,
+     "ask3": 0.428472696540912,
+     "ask5": 0.45494999999999997,
+     "confidence": "A",
      "cur_mix": {
-      "chaos": 3,
-      "divine": 6,
-      "exalted": 1
+      "chaos": 7,
+      "exalted": 3
      },
-     "disp": 1.5072019795710148,
+     "disp": 1.274153532786124,
      "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNsQrDMAxEf6VoztQpZOs35AOKYtQikKMgyYUQ_O-1MyU36e4dpwM8MIrDdIBuwbrCBE6pGC5CUAf4sATZWYh9o_fFX86EQV-1_baDKZF7T9uOoXHc-aqWUTpk-UlHmVs-PmvTcL5rrVkF7fHKRSig_gE7kbTRsQAAAA",
      "fees": [
+      1365,
+      1365,
+      1365,
+      1365,
+      1365,
+      1365,
+      1365,
       1365,
       1365,
       1365,
@@ -3330,37 +3337,37 @@
      ],
      "filters": [],
      "floor_ids": [
-      "59664373adf1acb0102a1460d4d027e3b94d1f59910cd98effeaf77b660f5228",
-      "d9926b71852ae2cd5fd94037410817941e6d157f10047eda2668df56896ed56f",
-      "3a96c80a166bfbbaa09806762e13bf67d50d3f811a4a52f0fcb9831fc62f7104",
-      "c906ea225e5988856fdb689c8f7eb68422d5d15929a477ff545330eda74cb9f1",
-      "17aeb293213ed39f24d292ce90b73c66907e6d6992ad5961e0f75cb650c6e298",
-      "1830504544f35fb5fb6d8a6eb4de160e1759e05523bc3d51a53fb2743f07fdb5",
-      "fd432cea7ed21dfbd8c9df393a48b6782cab9e895e76b73b8482aeb86f0f2de2",
-      "e411a753cce8ac5414b2b185c11e1e3d31c9e0f1907ba657fc47274bea7c1092",
-      "9cff405d1e1937ec3a8d1d6b5d979f4537697a9b1a98fdc19c9ecf5b41596a0d",
-      "1763dec50caf689bbf1b3b45c48e7d69fb08f15efab80b6f13c5cb6039c84de3"
+      "79d3ca111d906e595194d2114eb0494449dcabaaa6282a6f3d94fb05b03a7e46",
+      "38647784bbd53ce897d906c67c72d241ad98a9019723e0d9ffeadbcacd4ba42c",
+      "8a35d3dceb8dcca38ab8b9d42274e483cf043969b965462d657f876455cc9b1b",
+      "968f808b8a64b6634f6a7b11e2c082e47d6bb3ac3e98c8e01644f12a5ad07b4e",
+      "1e910cbef1878d031e567fea54c19efa6bd38e2e02f63889b76ae843d80b516e",
+      "fba296327d424cd6e5c000f2c3419e359c0786bdff65f40352addfb905d9b295",
+      "fd82ebb75b78694d9dd74eb51f882b978f95aa294ecb265a0145d8cdcfd39307",
+      "b902c1633618cc5a78faa2b3e4e18217ad623ebaa37b805cb221ba7d12a4a478",
+      "e0450ce6f22f6909cc6021c831ff9c718d9bf19551d2a3f440c14b8fc9ecca8d",
+      "45cb07e42852d5dd722ba2e99b17719d6cba978a3c39568a0278e3983c0f2c7c"
      ],
-     "n_dedup": 13,
+     "n_dedup": 19,
      "qf": [
-      15,
+      7,
       "chaos"
      ],
-     "qf_div": 0.5880680295007737,
-     "qp_div": 0.7616,
+     "qf_div": 0.38272705517815864,
+     "qp_div": 0.5055,
      "query_id": "H4sIAAAAAAAAA1WNsQrDMAxEf6VoztQpZOs35AOKYtQikKMgyYUQ_O-1MyU36e4dpwM8MIrDdIBuwbrCBE6pGC5CUAf4sATZWYh9o_fFX86EQV-1_baDKZF7T9uOoXHc-aqWUTpk-UlHmVs-PmvTcL5rrVkF7fHKRSig_gE7kbTRsQAAAA",
      "saturated": false,
      "step": "base",
      "template": "base-solar-amulet",
-     "total": 13,
-     "ts": "2026-12-15T14:05:56Z",
+     "total": 42,
+     "ts": "2026-12-19T02:05:54Z",
      "verdict": {
-      "price": "15C(同档 3/10 标 C)",
-      "price_div": 0.5880680295007737,
-      "reason": "可信度 B",
+      "price": "7C(同档 7/10 标 C)",
+      "price_div": 0.38272705517815864,
+      "reason": "可信度 A",
       "verdict": "值得"
      },
-     "wall": 0.7616
+     "wall": 0.5055
     }
    },
    "tag": null
@@ -3384,7 +3391,7 @@
    "category": "accessory",
    "exclude_corrupted": false,
    "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/B,含 C",
+   "gate_reason": "最近 2 轮置信度 B/C,含 C",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
@@ -3392,17 +3399,25 @@
    "require": [],
    "steps": {
     "base": {
-     "acct_top_share": 0.07692307692307693,
-     "ask1": 0.07616,
-     "ask3": 0.11424000000000001,
-     "ask5": 0.15232,
-     "confidence": "B",
+     "acct_top_share": 0.05,
+     "ask1": 0.03213545224056841,
+     "ask3": 0.05055,
+     "ask5": 0.14282423218030402,
+     "confidence": "C",
      "cur_mix": {
-      "chaos": 10
+      "chaos": 7,
+      "exalted": 3
      },
-     "disp": 2.0,
+     "disp": 4.444444444444444,
      "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNQQqFMAxEr_LJ2pUrcffP4AEklvgJpFaSVBDp3X_rSmeVmTdMLjBHzwbjBWl3ThuMYBSy4iIEpYOVxUnvgp87zQ__OAM6_ZKerx0MgcxaWncUlf3Nt6QRpUGWQxqKXPOhL1Xd_a62JicR1M83ZiGH8gfJlNujswAAAA",
      "fees": [
+      1365,
+      1365,
+      1365,
+      1365,
+      1365,
+      1365,
+      1365,
       1365,
       1365,
       1365,
@@ -3419,37 +3434,37 @@
      ],
      "filters": [],
      "floor_ids": [
-      "903756b7d671bb96e0c73d9f218063f0c6bc3a7596e56228a68b7746d2edb971",
-      "d248fa35d5e7a0ac954eb18d70b0c3fd67d9ee8ccaa43d8ec18841f13e41600c",
-      "51aff03540e4013273b288e5c314d83da692c76e1fedf120d83584e1d2d5220f",
-      "26b0d340fe2f98e56809cec1c53295fdb393025f4ca5059aa8f8481e9d306422",
-      "405b4239c1b0741beb1e6c981df4f8280c9264e7c7dc8432229a9c3ecdb61047",
-      "d5ff5177a9f9d593642909dead498828da269154afb800a415b3bb4655570ff1",
-      "a5f94ed6566533b364e537666f5dffc9453664c040c8298976f3cedac1dd78b2",
-      "2dd4a6c18797d7ffa207dfd8b4781bc4187d4a17cbe127ab77987d1247582e39",
-      "765569ab5b7fb4849f0d25df2b73c79d2d18aa45df0d314231e8e26cf8e6c41b",
-      "e850b4e778d440042e3f5fbd4e41c375d4ee9ee571330b8dacf180cbb0ce0b7d"
+      "49eb0d4ffdd59eae26fbcd1b4d668f771f3cb418d82005948f6eaac6fb7754b1",
+      "be8813ca8c9f43f5f75984bbf25254baaa52a3aaca74f818ffa41965791e606a",
+      "1fe314e8506b64947e59b7f2cbdc8f0a9f54194e908599e6e638096fa52be11e",
+      "1a08e668dd317c50b1331146b2cb134c4869a36f7587b104621a6b24c990df18",
+      "948cf2ddd01ef5e530d7a619d4266a011be3efb45b9e67a1c93208cbed744562",
+      "e9ba55cddb086793939e874928ca9b5c2104a68cfec4c955d5a270f30667d1fb",
+      "c64f32e7b438ef2ea32521ef580a2e7fba5ff86081bcbae37704792640ee1703",
+      "111d0f01f6a2f479f48bc06d9bf87fa3c839017f44a8551650e6a8ea5dad54fd",
+      "8e106524901556f7bf9703a6cba84c3d9f8154b0440df8c8c56d4ce6ba19b3c5",
+      "5d6f436e21f783d6deeb98368ad30dce84bb5ae2016abff6434bcdfeddce6f1e"
      ],
-     "n_dedup": 13,
+     "n_dedup": 20,
      "qf": [
-      2,
-      "chaos"
+      10,
+      "exalted"
      ],
-     "qf_div": 0.07840907060010317,
-     "qp_div": 0.11424000000000001,
+     "qf_div": 0.035706058045076004,
+     "qp_div": 0.2022,
      "query_id": "H4sIAAAAAAAAA1WNQQqFMAxEr_LJ2pUrcffP4AEklvgJpFaSVBDp3X_rSmeVmTdMLjBHzwbjBWl3ThuMYBSy4iIEpYOVxUnvgp87zQ__OAM6_ZKerx0MgcxaWncUlf3Nt6QRpUGWQxqKXPOhL1Xd_a62JicR1M83ZiGH8gfJlNujswAAAA",
      "saturated": false,
      "step": "base",
      "template": "base-stellar-amulet",
-     "total": 13,
-     "ts": "2026-12-15T14:05:56Z",
+     "total": 26,
+     "ts": "2026-12-19T02:05:54Z",
      "verdict": {
-      "price": "2C(同档 10/10 标 C)",
-      "price_div": 0.07840907060010317,
-      "reason": "可信度 B",
-      "verdict": "值得"
+      "price": null,
+      "price_div": null,
+      "reason": "可信度 C,样本不足或价格太分散",
+      "verdict": "需人工"
      },
-     "wall": 0.11424000000000001
+     "wall": 0.2022
     }
    },
    "tag": null
@@ -3514,8 +3529,8 @@
    "base_type": "Topaz Ring",
    "category": "accessory",
    "exclude_corrupted": false,
-   "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/B,含 C",
+   "gate": "active",
+   "gate_reason": "最近 2 轮置信度 B/B",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
@@ -3523,18 +3538,32 @@
    "require": [],
    "steps": {
     "base": {
-     "acct_top_share": 0.3333333333333333,
-     "ask1": 0.1904,
-     "ask3": 0.22848000000000002,
-     "ask5": 0.3317405409342096,
+     "acct_top_share": 0.05,
+     "ask1": 0.107118174135228,
+     "ask3": 0.2022,
+     "ask5": 0.25275,
      "confidence": "B",
      "cur_mix": {
-      "chaos": 3,
+      "chaos": 8,
       "exalted": 2
      },
-     "disp": 1.7423347738141262,
+     "disp": 2.3595435792335633,
      "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNsQrDMAxEf6VoztSp5DNK9qIaNQgUy0hKIQ3-99qZkpt0947TDh4Yq8O4g5ZgzTCCU1oN30JQB_iwBNlRiK3Q6-RPZ8KgWW277GBK5N7TtmNoHFee1RaUDlm-0tHCLX_ca9NwvGutSQv-bk_OM9Q_tJRUNK8AAAA",
      "fees": [
+      909,
+      909,
+      909,
+      909,
+      909,
+      909,
+      909,
+      909,
+      909,
+      909,
+      909,
+      909,
+      909,
+      909,
       909,
       909,
       909,
@@ -3544,32 +3573,37 @@
      ],
      "filters": [],
      "floor_ids": [
-      "c00a7b144546c4a09589bf71cb359c1f2a3aa48e75944f8004dc297978096de0",
-      "a4a2abe2e052451ae148dd8f31506ca7161093cee13f659407db9044183e95ea",
-      "806326aab58d72c5fe9d3106c18469df8c1989345ecf1f971571dcbb31b90018",
-      "1f48f767b3349304626e8b9cfdba86761de650a408133581040aac2f2e554c27",
-      "82f8db939de04c94b16705d836a64c801b46f2469fb103b0df9a26efa503b812"
+      "f6bcec55fa8fa7b814e1ab73c13f3c92b044e6efbf7fc2cb1fd2580353dbb27c",
+      "4882a698488e593e829b9acbb25effdb1cb44aae7454eb1f6aa68fd5a8556853",
+      "73b1db5b0aaf2ae67366b7c9fde0535c2b858fe554cf9bf125a7ca951eccba2f",
+      "205be124346c09fbdbb94ea11e435eb79ad0638e9890c9d87776bee5c12984fc",
+      "f9149eb1e57b761c50066649ecd1ea54088ed42b3a053aeff62657b95ad2c9b6",
+      "24343abeaf629c8bef852a0de58802ca4a475adc3de933a546fa015d842e211a",
+      "27703f88a095a2efc7bf9a4b9444d968f30c761d44868184b6eb924992a20d20",
+      "bb420e0d215daaa7a979b0b12f2510fd8db9b49c83292ee837445b33a7a919ec",
+      "6ccfd3217dc98adc3e4fe3c7213f7490e7afae9d25ff126cbecd5cc361305392",
+      "7de3abf5bfb6d5f758d9c69850bb7d8117781f378b48e75c8898e127f64d176b"
      ],
-     "n_dedup": 5,
+     "n_dedup": 20,
      "qf": [
-      5,
+      3,
       "chaos"
      ],
-     "qf_div": 0.19602267650025793,
-     "qp_div": 0.3317405409342096,
+     "qf_div": 0.1640258807906394,
+     "qp_div": 0.3033,
      "query_id": "H4sIAAAAAAAAA1WNsQrDMAxEf6VoztSp5DNK9qIaNQgUy0hKIQ3-99qZkpt0947TDh4Yq8O4g5ZgzTCCU1oN30JQB_iwBNlRiK3Q6-RPZ8KgWW277GBK5N7TtmNoHFee1RaUDlm-0tHCLX_ca9NwvGutSQv-bk_OM9Q_tJRUNK8AAAA",
      "saturated": false,
      "step": "base",
      "template": "base-topaz-ring",
-     "total": 6,
-     "ts": "2026-12-15T14:05:56Z",
+     "total": 61,
+     "ts": "2026-12-19T02:05:54Z",
      "verdict": {
-      "price": "5C(同档 3/5 标 C)",
-      "price_div": 0.19602267650025793,
+      "price": "3C(同档 8/10 标 C)",
+      "price_div": 0.1640258807906394,
       "reason": "可信度 B",
       "verdict": "值得"
      },
-     "wall": null
+     "wall": 0.3033
     }
    },
    "tag": null
@@ -3606,8 +3640,8 @@
    "base_type": "Unset Ring",
    "category": "accessory",
    "exclude_corrupted": false,
-   "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/A,含 C",
+   "gate": "active",
+   "gate_reason": "最近 2 轮置信度 A/B",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
@@ -3615,15 +3649,16 @@
    "require": [],
    "steps": {
     "base": {
-     "acct_top_share": 0.15,
-     "ask1": 0.03808,
-     "ask3": 0.03808,
-     "ask5": 0.03808,
-     "confidence": "A",
+     "acct_top_share": 0.05,
+     "ask1": 0.021423634827045603,
+     "ask3": 0.028564846436060803,
+     "ask5": 0.05055,
+     "confidence": "B",
      "cur_mix": {
-      "chaos": 10
+      "chaos": 6,
+      "exalted": 4
      },
-     "disp": 1.0,
+     "disp": 2.3595435792335633,
      "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNMQqFQAxEr_JJbWUlHuODtcQlSiDuShIFkb27u1Y6VWbeMLnAHH036C9Im3OK0INR2BUnIcgNzCxO-hT83Gh8-dcZ0GlJen52MAQyq2nZUVT2L49JV5QKWQ6paOWSd20uap53pTVEI__9OS6Qbyb_Ls2vAAAA",
      "fees": [
       909,
@@ -3649,37 +3684,37 @@
      ],
      "filters": [],
      "floor_ids": [
-      "ec713b079c03b134ae331dbcc6c3498311a52f2254fb7216980f93f0c2d74f88",
-      "37abaf91c17d34387d7ab75b81a5cffc813d957498d54a97c45cf0472bfe0ffd",
-      "b70ba2757155fb86b38b1a886f85a2c9b1cf142ea1a560f1359cc7f31cada1d2",
-      "cae5914ed72ff4021083c9473c7af8bd764f4bcbc7d24f01412bc656830d7d6e",
-      "ed96f751d1180f51d9e64237d1b5c46dca5782e40181e2a1c4ed891398e0b110",
-      "aae034a52f8aa747254f2e10ae22b00acdb957dde02b75921e18b6f7ed82b3b2",
-      "ccbcb61e4b83f0e49444d6c6238323909bf78d8a3160968e114b834b11aada26",
-      "72e9867c5dcc96c612c93c7f89c4377a476eeb2c28978deb3deb237f9338d201",
-      "3165a0653dcc334a694af679210237ea5cb8eb8667037a8a3801901c2b5d7240",
-      "f39dca099a398308244b39a9a62356adc52aef887933cd54b5031bfa75b681be"
+      "57fa66786bee772ad99ef4f5395e7309e406cdf18c54a4706ed3db2b73cf7062",
+      "83792071ce5018cb9417d77d096e472e12d77795ab439be4b8cd4e3bd2175792",
+      "b2a26f98ee634d121dcfc87acc3ae971231e4efb7efe14cd12812c37f7bf6e16",
+      "45bd8b15aeeb379f4e26d944e61383c2b91b77aadfd5c2bf4bd2d99a31ec1a26",
+      "cdaa9de3cc35e8a60e3c2300104ff54e1c8a1b2dc6126a01f9957f12f38aee4c",
+      "b7f373a7ce4ad6e5e7356bb45e2a9ccb429b371da975e0fac8d309e4f7e13eb9",
+      "fa4701856d14438a6365736991748f8a453680d4702d80906eed5b0e18e92eb1",
+      "9a8ff5c21bef15e3b6da7bae7ce04c2b271637dc2996627e9aa41854e3ab4f71",
+      "9076b00cf11aee8c637c4fe99abfbdad4ce7f92e267919cac31f24c6d8a8a897",
+      "90fa2834e15c42c260895aaaba13e60a3d3280a88779990763602a06a8433982"
      ],
-     "n_dedup": 17,
+     "n_dedup": 20,
      "qf": [
-      5,
+      7,
       "exalted"
      ],
-     "qf_div": 0.03317405409342096,
-     "qp_div": 0.03808,
+     "qf_div": 0.024994240631553203,
+     "qp_div": 0.05055,
      "query_id": "H4sIAAAAAAAAA1WNMQqFQAxEr_JJbWUlHuODtcQlSiDuShIFkb27u1Y6VWbeMLnAHH036C9Im3OK0INR2BUnIcgNzCxO-hT83Gh8-dcZ0GlJen52MAQyq2nZUVT2L49JV5QKWQ6paOWSd20uap53pTVEI__9OS6Qbyb_Ls2vAAAA",
      "saturated": false,
      "step": "base",
      "template": "base-unset-ring",
-     "total": 26,
-     "ts": "2026-12-15T14:05:56Z",
+     "total": 28,
+     "ts": "2026-12-19T02:05:54Z",
      "verdict": {
       "price": null,
-      "price_div": 0.03317405409342096,
+      "price_div": 0.024994240631553203,
       "reason": "快速成交价低于最低挂单价 0.05 Div",
       "verdict": "不值得"
      },
-     "wall": 0.03808
+     "wall": 0.05055
     }
    },
    "tag": null
@@ -3688,8 +3723,8 @@
    "base_type": "Utility Belt",
    "category": "accessory",
    "exclude_corrupted": false,
-   "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/A,含 C",
+   "gate": "active",
+   "gate_reason": "最近 2 轮置信度 A/A",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
@@ -3697,15 +3732,15 @@
    "require": [],
    "steps": {
     "base": {
-     "acct_top_share": 0.1,
-     "ask1": 0.1904,
-     "ask3": 0.22848000000000002,
-     "ask5": 0.26656,
+     "acct_top_share": 0.15,
+     "ask1": 0.2022,
+     "ask3": 0.25275,
+     "ask5": 0.25275,
      "confidence": "A",
      "cur_mix": {
       "chaos": 10
      },
-     "disp": 1.4,
+     "disp": 1.25,
      "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNsQ6EQAhEf-VCbWVlLO8frA1u8EKCrgE0MWb__VgrpYJ5w8wF5ui7QX9B3pzzCj0YpV1xEoLSwMzipLfBz43Gx_1YEzr9sp6vHEyJzKoaOYrK_uZr1gWlQpZDKlo49K4tMc1dF67BWeLz8yVxKH8Z1ezDsQAAAA",
      "fees": [
       728,
@@ -3731,37 +3766,37 @@
      ],
      "filters": [],
      "floor_ids": [
-      "2cb09f38c65a8c8cdcc28847107f5f47e0f42ec01b889902dda7aa988c635f7e",
-      "749702834f4fb2b0e11053d2acc9aa243a8f0f8ecaf8a69477b1e7071bab746b",
-      "bc6059d60e355f21db5ae579dbde648bc14c76edd1fbe63a60d31c10153c87d9",
-      "fb0f71e84f6310a8cdb23f8c690d34d81797796c10c6085a07657f14e49c7ed9",
-      "9fbc99d900b5c83d20551908664b2ef38db4745acfb23232c111a5d46158f220",
-      "ef708af09e97d09cbc1ede4b8b124e624e8806f5f5148b6bf095452604ab7ab8",
-      "5ff7fc140478248188647e6996e8f00c64aa18d483b0896bacc029d1b3ad531e",
-      "744e303e2053aa2a07212c022799455ac761769be18a75d3c2e33540138fb022",
-      "249bbe6d4c82ac7055078010ba1b8a672d15ec80aff51adf6c2a9d81b43b8be7",
-      "b2fffab46ee7e069dd5e114ef96cf4fdd3dfc15e993abf5a509a77a05d196bdd"
+      "3276b4b55a9b41d4ba7f21885005b5378479ccf3d89dc9e9fa91016bf20b308d",
+      "0fbbca1194f72552021d45244ac6c2440dced02fef29770c317cbabe97174240",
+      "36ea33650a86c287d05ea1cbe3a02deaf18a1f5297647a4b1cac82af19681c96",
+      "e10c29864920e3da61b1ee20f4d6c205d48274803c8ef74ead95020060e59e7a",
+      "c6511d00a7d7145779ff27d8ae94dc20a20ac0a63e94e8d7a6cf64f9844d4367",
+      "07ad462dfdb335dddecff87f8106e333606420f622f102bd0d06694a6212f85c",
+      "05279c2b55a249f7e7bb696cbb95ac7c805f275bad72f8b67ae7a0c21235d22d",
+      "9d55f06a107d2ea8969821e008fe152fb6512261119cb347130d35a3d12d3d7d",
+      "7aa16d0e7323a16d7df5918a3964aefff36ce007a8f53206f89011d87c68cd3f",
+      "bbf78fb3f90514051ceaf94699a4a98a0a4800e9b07ea32d8c52cfa443f207dc"
      ],
-     "n_dedup": 19,
+     "n_dedup": 17,
      "qf": [
-      5,
+      3,
       "chaos"
      ],
-     "qf_div": 0.19602267650025793,
-     "qp_div": 0.26656,
+     "qf_div": 0.1640258807906394,
+     "qp_div": 0.25275,
      "query_id": "H4sIAAAAAAAAA1WNsQ6EQAhEf-VCbWVlLO8frA1u8EKCrgE0MWb__VgrpYJ5w8wF5ui7QX9B3pzzCj0YpV1xEoLSwMzipLfBz43Gx_1YEzr9sp6vHEyJzKoaOYrK_uZr1gWlQpZDKlo49K4tMc1dF67BWeLz8yVxKH8Z1ezDsQAAAA",
      "saturated": false,
      "step": "base",
      "template": "base-utility-belt",
-     "total": 21,
-     "ts": "2026-12-15T14:05:56Z",
+     "total": 65,
+     "ts": "2026-12-19T02:05:54Z",
      "verdict": {
-      "price": "5C(同档 10/10 标 C)",
-      "price_div": 0.19602267650025793,
+      "price": "3C(同档 10/10 标 C)",
+      "price_div": 0.1640258807906394,
       "reason": "可信度 A",
       "verdict": "值得"
      },
-     "wall": 0.26656
+     "wall": 0.25275
     }
    },
    "tag": null
@@ -3812,8 +3847,8 @@
    "base_type": "Vile Robe",
    "category": "armour",
    "exclude_corrupted": false,
-   "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/B,含 C",
+   "gate": "active",
+   "gate_reason": "最近 2 轮置信度 B/A",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
@@ -3821,16 +3856,15 @@
    "require": [],
    "steps": {
     "base": {
-     "acct_top_share": 0.2,
-     "ask1": 0.22848000000000002,
-     "ask3": 0.26656,
-     "ask5": 0.30464,
-     "confidence": "B",
+     "acct_top_share": 0.05,
+     "ask1": 0.2022,
+     "ask3": 0.25275,
+     "ask5": 0.25275,
+     "confidence": "A",
      "cur_mix": {
-      "chaos": 8,
-      "exalted": 2
+      "chaos": 10
      },
-     "disp": 1.3333333333333333,
+     "disp": 1.25,
      "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WOsQqAMAxEf0UyOzmJn-HgKlGiBFIjaSqI-O-2Tpopl3fc5YLo6ClCd4HuzrpBB5HmZDgJwV3DwuJkr8HPncaP_qwzOq1q5y8HLWiyEmJo7H-4qQWUAlkOKShwvrfNnad-u7JrYKGq1ym_8gCrn-JOqwAAAA",
      "fees": [
       3193,
@@ -3842,7 +3876,7 @@
       3193,
       3193,
       3193,
-      3447,
+      3193,
       3193,
       3193,
       3193,
@@ -3856,37 +3890,37 @@
      ],
      "filters": [],
      "floor_ids": [
-      "e964c2f86d599c2c4918d091819349da4e62f532f020325318c2296c0b7dc1ba",
-      "8e91626bade15dbbb23b40bd8cd134832d8292fd978561881afedfae563cf6b2",
-      "2b0f1d1649b326ec93f8d22edfee0146de2b8385246b3d30e828089dadd8a6ca",
-      "7ff04d3f2b1733d5475e3146fb35df048eb7df8f9470ad911bbf59d3c874a047",
-      "5cfb44ec48a8a2ebda70bb850dc3241e75d997a76629f3dd7582299c2060b06d",
-      "a452a148b681fadcb966fc997a0ce2f0f39b3c3ed7b88473628bf0cc214248a2",
-      "30e2a5790e49e2ae5b4406fd872d5aaa983d774eae979db18d03e6eab932c765",
-      "3fd038ed95c83923bd1bc1a84828e29bd4c308d34c683a612186d0a491cfa4c6",
-      "95f5174e10afa1451e730cdc23f2a6949dbdeb78a440a65d56f0951ad74ffaf4",
-      "288ff0b8be7ae2a7001fd1296b9623c70bbc9c136d237f9f2f4850863374583f"
+      "a11967682ac3c56aebfb864c14e33d2f1c8070c11468a5ef46b22f66b57bdb71",
+      "34b7659c8b8a17278cc50df68ad12efd1cb3973829bc68f36bd3a8233342c2e1",
+      "fa4dd800789f40f170198ceffcd310fab714ef8132834156b306c09caed7b54c",
+      "97ab75e199f39c43af7bac638d3eb2a1cd16321eb1a746dae1e48cfe663c0682",
+      "76b3db15e6d758f64ea085aad81b98f63f5c0e5a759141d1b871aaee1a09ea07",
+      "05f95a9832ed99a4c3fee2878761ef9a1664f2b3b96dedd0c1fd7bd76c967592",
+      "5634ac00ffe35e0176fa5512e9e7b244d6fc1c6e3e7aa529d4d83cca53d92227",
+      "4e323e7d3e3708211358573669fbf7f3a55e3e6d7b41aaad8cb7ecaf71a8a325",
+      "93391953082f04e6ee36b1353dc8492696255febf997c178a572e785a953b9e8",
+      "30549f6c8c053e032c326f255258cf4a8d3681974514829648fab058f6344581"
      ],
-     "n_dedup": 14,
+     "n_dedup": 20,
      "qf": [
-      5,
+      3,
       "chaos"
      ],
-     "qf_div": 0.19602267650025793,
-     "qp_div": 0.26656,
+     "qf_div": 0.1640258807906394,
+     "qp_div": 0.25275,
      "query_id": "H4sIAAAAAAAAA1WOsQqAMAxEf0UyOzmJn-HgKlGiBFIjaSqI-O-2Tpopl3fc5YLo6ClCd4HuzrpBB5HmZDgJwV3DwuJkr8HPncaP_qwzOq1q5y8HLWiyEmJo7H-4qQWUAlkOKShwvrfNnad-u7JrYKGq1ym_8gCrn-JOqwAAAA",
      "saturated": false,
      "step": "base",
      "template": "base-vile-robe",
-     "total": 66,
-     "ts": "2026-12-15T14:05:56Z",
+     "total": 252,
+     "ts": "2026-12-19T02:05:54Z",
      "verdict": {
-      "price": "5C(同档 8/10 标 C)",
-      "price_div": 0.19602267650025793,
-      "reason": "可信度 B",
+      "price": "3C(同档 10/10 标 C)",
+      "price_div": 0.1640258807906394,
+      "reason": "可信度 A",
       "verdict": "值得"
      },
-     "wall": 0.26656
+     "wall": 0.25275
     }
    },
    "tag": null
@@ -3909,8 +3943,8 @@
    "base_type": "Warmonger Bow",
    "category": "weapon",
    "exclude_corrupted": false,
-   "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 C/A,含 C",
+   "gate": "active",
+   "gate_reason": "最近 2 轮置信度 A/A",
    "ilvl_min": 81,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
@@ -3919,70 +3953,70 @@
    "steps": {
     "base": {
      "acct_top_share": 0.05,
-     "ask1": 0.92016,
-     "ask3": 0.9585,
-     "ask5": 1.03518,
+     "ask1": 0.05055,
+     "ask3": 0.1011,
+     "ask5": 0.1011,
      "confidence": "A",
      "cur_mix": {
       "chaos": 10
      },
-     "disp": 1.125,
-     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNsQ6DMAxEf6XyzNQJMfYnOlYucpElJ44cA0Io_17DBDfd-Z3OO1RHnysMO2hx1gwDVBpnw68QtA5-LE52Fnwr9Lnkix3RaVLbbjsrYQkTI4bGfodZLaEckGWRAyWOe_9soe78Fa03WtI8kT1eukL7A5M_m_yvAAAA",
+     "disp": 2.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNsQ6DMAxEf6XyzNINMfYnOlYucpElJ44cA0Io_17DBDfd-Z3OO1RHnysMO2hx1gwDVBpnw68QtA5-LE52Fnwr9Lnkix3RaVLbbjsrYQkTI4bGfodZLaEckGWRAyWOe_9soe78Fa03WtI8kT1eukL7A_9Uk1mvAAAA",
      "fees": [
-      4292,
-      4292,
-      4292,
-      4292,
-      4292,
-      4292,
-      4292,
-      4292,
-      4292,
-      4292,
-      4292,
-      4292,
-      4292,
-      4292,
-      4292,
-      4292,
-      4292,
-      4292,
-      4292,
-      4292
+      4173,
+      4173,
+      4173,
+      4173,
+      4173,
+      4173,
+      4173,
+      4173,
+      4173,
+      4173,
+      4173,
+      4173,
+      4173,
+      4173,
+      4173,
+      4173,
+      4173,
+      4173,
+      4173,
+      4173
      ],
      "filters": [],
      "floor_ids": [
-      "8462b7bd4297d5399db65bbc0bccaca85fd28f44ee3b75de53fcdf0bd04036aa",
-      "5e9904325554b494b117763895b48bd0ccb3592ad50c0eaf82d935d1f8a20fc7",
-      "63f79ffdbdb14d92eb4fb117e5056f82569f36bb127eb3274830d8d5c8297976",
-      "08a521566e9ee7de93f88f4ca168f5c6a14f379887e6549c3e6116c9c236ba41",
-      "5687e4a5dff1d688ba123618253ff2280ecc2feea8365e3c7538c89edf86eaf1",
-      "fb9147824ebc2ebaa67dbb3d5a46c9f76b633f8247291c22208906a7c38bf637",
-      "5f1260de93b49cf0669634730ec76d923f8f97dbd351fb6d8ff0a8713c10c2c4",
-      "db0dd8b8f721c5afb7eb22f91c9c97f185c3bbf71a5f891ab745b2d0b418b52f",
-      "2dd3bc5fd56fb150304dd4909e27994679fa2d47f6802ca40ef08bbf05b2e816",
-      "c0cebf84dbb4daa0616b721d8b42820405bd5e3d74efe9fb708064721f15c729"
+      "08ef875b3aa61e47e3cc3d9daff458066eeed4d8f6a67ea15f8c1031a6730a72",
+      "b086f0883e843a3f4377178051eb2a41f0adaca6b4c7679c4120dc94e4815129",
+      "552797d587441987f6fb01207734e6423950fa3b8b30a47060f7e66ee5814be4",
+      "fd1d15cee6baf3d8eb4658abd0f2b9c3cbff0f212bde3788355cb8581d056193",
+      "c5278808495721cb544a54dcc48e1ec827d88c0d3a51c357f0579d0550ccd5f5",
+      "c9952dcf415f1406127745bcac4fb4fabf2dadd09b75c61e6f0a00d6e3d5f871",
+      "f36bbde1ce1f0d6e3b681d0797bc9b69d434f734c9c527fe7cb4fb3bdfbe0923",
+      "59dcd2f48cbffabc87fc0828b3426a06769730e69625b6c50ee498d7de72cd83",
+      "1cc30db3c034932319f60314e922502fa5939a020d4fdb6a78b5e86b48361cd8",
+      "3a4b37fa066be8721f6a48e64f17bdd3f982531587048885d6c38175e75dbfb0"
      ],
      "n_dedup": 20,
      "qf": [
-      20,
+      1,
       "chaos"
      ],
-     "qf_div": 0.7921893458177504,
-     "qp_div": 1.03518,
-     "query_id": "H4sIAAAAAAAAA1WNsQ6DMAxEf6XyzNQJMfYnOlYucpElJ44cA0Io_17DBDfd-Z3OO1RHnysMO2hx1gwDVBpnw68QtA5-LE52Fnwr9Lnkix3RaVLbbjsrYQkTI4bGfodZLaEckGWRAyWOe_9soe78Fa03WtI8kT1eukL7A5M_m_yvAAAA",
+     "qf_div": 0.0546752935968798,
+     "qp_div": 0.1011,
+     "query_id": "H4sIAAAAAAAAA1WNsQ6DMAxEf6XyzNINMfYnOlYucpElJ44cA0Io_17DBDfd-Z3OO1RHnysMO2hx1gwDVBpnw68QtA5-LE52Fnwr9Lnkix3RaVLbbjsrYQkTI4bGfodZLaEckGWRAyWOe_9soe78Fa03WtI8kT1eukL7A_9Uk1mvAAAA",
      "saturated": false,
      "step": "base",
      "template": "base-warmonger-bow",
-     "total": 79,
-     "ts": "2026-12-16T02:06:02Z",
+     "total": 958,
+     "ts": "2026-12-19T02:05:54Z",
      "verdict": {
-      "price": "20C(同档 10/10 标 C)",
-      "price_div": 0.7921893458177504,
+      "price": "1C(同档 10/10 标 C)",
+      "price_div": 0.0546752935968798,
       "reason": "可信度 A",
       "verdict": "值得"
      },
-     "wall": 1.03518
+     "wall": 0.1011
     }
    },
    "tag": null
@@ -7056,9 +7090,9 @@
   }
  },
  "unit_div": {
-  "chaos": 0.053069834789649176,
+  "chaos": 0.0546752935968798,
   "divine": 1.0,
-  "exalted": 0.0038716608932592707
+  "exalted": 0.0035706058045076004
  },
- "updated": "2026-12-18T14:06:00Z"
+ "updated": "2026-12-19T02:05:54Z"
 }

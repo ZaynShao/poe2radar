@@ -1,0 +1,371 @@
+{
+ "build": {
+  "character_level": 43,
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "sha": "2b2deaddf866",
+  "source": "data/builds/latest.json"
+ },
+ "caveats": [
+  "引擎未计月之匕首固有词条 Lunaris Boosted",
+  "任务奖励(精魂/抗性/生命)未计,精魂在引擎里为负",
+  "面板未与游戏校准",
+  "候选件是按说明书档位中值构造的假想件,不是市场上的具体物品"
+ ],
+ "cli": "pob4agents 0.2.8",
+ "date": "2026-12-15",
+ "enemy_configs": {
+  "None": "enemyIsBoss=None(普通怪)",
+  "Pinnacle": "引擎默认(enemyIsBoss=Pinnacle)"
+ },
+ "gamePatch": "1.0.0",
+ "id": "2026-12-15-013",
+ "item_text": "Rarity: RARE\nSim R2-A\nSapphire Ring\nItem Level: 43\nImplicits: 1\n+25% to Cold Resistance\nAdds 5 to 10 Physical Damage to Attacks\nAdds 1 to 25 Lightning damage to Attacks\n+70 to maximum Life\n+23% to Cold Resistance\n",
+ "kind": "equip",
+ "label": "R2-A 蓝宝石戒指·物理 T6 + 闪电 T6 + 生命 + 冰抗",
+ "main_skills": [
+  "Shadow Assault",
+  "Blade of Night"
+ ],
+ "note": "换掉戒指 2(冰 3-7、闪抗 26、冰抗 9)",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "results": {
+  "Blade of Night|None": {
+   "baseline_dps": 501.71401334901,
+   "dps_key": "CombinedDPS",
+   "load_warnings": [
+    "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+   ],
+   "metrics": {
+    "AverageDamage": {
+     "after": 263,
+     "before": 231.23,
+     "delta": 31.77,
+     "deltaPct": 13.74
+    },
+    "ColdMaximumHitTaken": {
+     "after": 1032,
+     "before": 719,
+     "delta": 313,
+     "deltaPct": 43.53
+    },
+    "ColdResist": {
+     "after": -12,
+     "before": -51,
+     "delta": 39,
+     "deltaPct": 76.47
+    },
+    "CombinedDPS": {
+     "after": 570.6,
+     "before": 501.71,
+     "delta": 68.89,
+     "deltaPct": 13.73
+    },
+    "FireMaximumHitTaken": {
+     "after": 882,
+     "before": 829,
+     "delta": 53,
+     "deltaPct": 6.39
+    },
+    "Life": {
+     "after": 1016,
+     "before": 946,
+     "delta": 70,
+     "deltaPct": 7.4
+    },
+    "LightningMaximumHitTaken": {
+     "after": 1299,
+     "before": 1724,
+     "delta": -425,
+     "deltaPct": -24.65
+    },
+    "LightningResist": {
+     "after": 11,
+     "before": 37,
+     "delta": -26,
+     "deltaPct": -70.27
+    },
+    "Mana": {
+     "after": 466,
+     "before": 506,
+     "delta": -40,
+     "deltaPct": -7.91
+    },
+    "PhysicalMaximumHitTaken": {
+     "after": 1184,
+     "before": 1114,
+     "delta": 70,
+     "deltaPct": 6.28
+    },
+    "TotalDPS": {
+     "after": 570.25,
+     "before": 501.36,
+     "delta": 68.89,
+     "deltaPct": 13.74
+    },
+    "TotalEHP": {
+     "after": 1223.85,
+     "before": 1114.89,
+     "delta": 108.96,
+     "deltaPct": 9.77
+    }
+   },
+   "warnings": [
+    "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+   ]
+  },
+  "Blade of Night|Pinnacle": {
+   "baseline_dps": 188.82687093883,
+   "dps_key": "CombinedDPS",
+   "load_warnings": [
+    "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+   ],
+   "metrics": {
+    "AverageDamage": {
+     "after": 97.17,
+     "before": 87.09,
+     "delta": 10.08,
+     "deltaPct": 11.58
+    },
+    "ColdMaximumHitTaken": {
+     "after": 1032,
+     "before": 719,
+     "delta": 313,
+     "deltaPct": 43.53
+    },
+    "ColdResist": {
+     "after": -12,
+     "before": -51,
+     "delta": 39,
+     "deltaPct": 76.47
+    },
+    "CombinedDPS": {
+     "after": 210.69,
+     "before": 188.83,
+     "delta": 21.86,
+     "deltaPct": 11.58
+    },
+    "FireMaximumHitTaken": {
+     "after": 882,
+     "before": 829,
+     "delta": 53,
+     "deltaPct": 6.39
+    },
+    "Life": {
+     "after": 1016,
+     "before": 946,
+     "delta": 70,
+     "deltaPct": 7.4
+    },
+    "LightningMaximumHitTaken": {
+     "after": 1257,
+     "before": 1645,
+     "delta": -388,
+     "deltaPct": -23.59
+    },
+    "LightningResist": {
+     "after": 11,
+     "before": 37,
+     "delta": -26,
+     "deltaPct": -70.27
+    },
+    "Mana": {
+     "after": 466,
+     "before": 506,
+     "delta": -40,
+     "deltaPct": -7.91
+    },
+    "PhysicalMaximumHitTaken": {
+     "after": 1184,
+     "before": 1114,
+     "delta": 70,
+     "deltaPct": 6.28
+    },
+    "TotalDPS": {
+     "after": 210.68,
+     "before": 188.82,
+     "delta": 21.86,
+     "deltaPct": 11.58
+    },
+    "TotalEHP": {
+     "after": 1007.64,
+     "before": 917.42,
+     "delta": 90.22,
+     "deltaPct": 9.83
+    }
+   },
+   "warnings": [
+    "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+   ]
+  },
+  "Shadow Assault|None": {
+   "baseline_dps": 378.08369256753,
+   "dps_key": "CombinedDPS",
+   "load_warnings": [
+    "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+   ],
+   "metrics": {
+    "AverageDamage": {
+     "after": 198.92,
+     "before": 164.66,
+     "delta": 34.25,
+     "deltaPct": 20.8
+    },
+    "ColdMaximumHitTaken": {
+     "after": 1032,
+     "before": 719,
+     "delta": 313,
+     "deltaPct": 43.53
+    },
+    "ColdResist": {
+     "after": -12,
+     "before": -51,
+     "delta": 39,
+     "deltaPct": 76.47
+    },
+    "CombinedDPS": {
+     "after": 456.49,
+     "before": 378.08,
+     "delta": 78.4,
+     "deltaPct": 20.74
+    },
+    "FireMaximumHitTaken": {
+     "after": 882,
+     "before": 829,
+     "delta": 53,
+     "deltaPct": 6.39
+    },
+    "Life": {
+     "after": 1016,
+     "before": 946,
+     "delta": 70,
+     "deltaPct": 7.4
+    },
+    "LightningMaximumHitTaken": {
+     "after": 1299,
+     "before": 1724,
+     "delta": -425,
+     "deltaPct": -24.65
+    },
+    "LightningResist": {
+     "after": 11,
+     "before": 37,
+     "delta": -26,
+     "deltaPct": -70.27
+    },
+    "Mana": {
+     "after": 466,
+     "before": 506,
+     "delta": -40,
+     "deltaPct": -7.91
+    },
+    "PhysicalMaximumHitTaken": {
+     "after": 1184,
+     "before": 1114,
+     "delta": 70,
+     "deltaPct": 6.28
+    },
+    "TotalDPS": {
+     "after": 455.3,
+     "before": 376.89,
+     "delta": 78.4,
+     "deltaPct": 20.8
+    },
+    "TotalEHP": {
+     "after": 1223.85,
+     "before": 1114.89,
+     "delta": 108.96,
+     "deltaPct": 9.77
+    }
+   },
+   "warnings": [
+    "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+   ]
+  },
+  "Shadow Assault|Pinnacle": {
+   "baseline_dps": 142.3733828129,
+   "dps_key": "CombinedDPS",
+   "load_warnings": [
+    "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+   ],
+   "metrics": {
+    "AverageDamage": {
+     "after": 74.2,
+     "before": 62.2,
+     "delta": 12,
+     "deltaPct": 19.29
+    },
+    "ColdMaximumHitTaken": {
+     "after": 1032,
+     "before": 719,
+     "delta": 313,
+     "deltaPct": 43.53
+    },
+    "ColdResist": {
+     "after": -12,
+     "before": -51,
+     "delta": 39,
+     "deltaPct": 76.47
+    },
+    "CombinedDPS": {
+     "after": 169.84,
+     "before": 142.37,
+     "delta": 27.46,
+     "deltaPct": 19.29
+    },
+    "FireMaximumHitTaken": {
+     "after": 882,
+     "before": 829,
+     "delta": 53,
+     "deltaPct": 6.39
+    },
+    "Life": {
+     "after": 1016,
+     "before": 946,
+     "delta": 70,
+     "deltaPct": 7.4
+    },
+    "LightningMaximumHitTaken": {
+     "after": 1257,
+     "before": 1645,
+     "delta": -388,
+     "deltaPct": -23.59
+    },
+    "LightningResist": {
+     "after": 11,
+     "before": 37,
+     "delta": -26,
+     "deltaPct": -70.27
+    },
+    "Mana": {
+     "after": 466,
+     "before": 506,
+     "delta": -40,
+     "deltaPct": -7.91
+    },
+    "PhysicalMaximumHitTaken": {
+     "after": 1184,
+     "before": 1114,
+     "delta": 70,
+     "deltaPct": 6.28
+    },
+    "TotalDPS": {
+     "after": 169.82,
+     "before": 142.36,
+     "delta": 27.46,
+     "deltaPct": 19.29
+    },
+    "TotalEHP": {
+     "after": 1007.64,
+     "before": 917.42,
+     "delta": 90.22,
+     "deltaPct": 9.83
+    }
+   },
+   "warnings": [
+    "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+   ]
+  }
+ },
+ "slot": "Ring 2",
+ "tool": "pob4agents"
+}

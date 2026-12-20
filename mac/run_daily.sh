@@ -41,7 +41,8 @@ if git diff --cached --quiet; then
   echo "没有新数据"
 else
   git commit -q -m "data: 模板抽样与每日摘要 $(date -u +%Y-%m-%dT%H:%MZ)"
-  git pull --rebase --autostash -q && git push -q || echo "git push 失败,下次再推"
+  # 推送用 gh 的登录凭据(存在 ~/.config/gh/hosts.yml),不走钥匙串:12-18 起 login 钥匙串打不开,osxkeychain 一直报 -25293
+  git pull --rebase --autostash -q && git -c credential.helper= -c credential.helper="!$GH auth git-credential" push -q || echo "git push 失败,下次再推"
 fi
 # NAS 价签发布：可选；从同一 Git 提交取 CSV 与真实来源，不影响其他日常流程。
 bash mac/publish_price_labels.sh || echo "NAS 价签发布失败，保留旧版(见上方原因)"

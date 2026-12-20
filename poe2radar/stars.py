@@ -19,12 +19,15 @@ FILTER_CLASS = {"Dagger": "Daggers", "Claw": "Claws", "One Hand Sword": "One Han
                 "Wand": "Wands", "Staff": "Staves", "Sceptre": "Sceptres", "TrapTool": "Traps"}
 
 
-def _worn_weapon_values(latest: Dict) -> Dict[str, List[float]]:
-    """身上武器(稀有 / 魔法)上这两条核心词缀的数值;工艺台、亵渎、符文等带花括号标记的行不算。
+def _worn_weapon_values(latest: Dict, classes) -> Dict[str, List[float]]:
+    """身上和目标同类的武器(稀有 / 魔法)上这两条核心词缀的数值;工艺台、亵渎、符文等带花括号标记的行不算。
+    别的类别不算(12-20:副武器组的单手剑曾把匕首门槛拉到 T6);认不出类别的也不算。
     附加物理按第一个数分档(和说明书一致)。"""
     out: Dict[str, List[float]] = {}
     for slot, it in sorted((latest.get("current") or {}).items()):
         if not slot.startswith("Weapon") or str(it.get("rarity") or "").upper() not in ("RARE", "MAGIC"):
+            continue
+        if it.get("class") not in classes:
             continue
         for line in it.get("explicits") or []:
             if line.startswith("{"):
@@ -39,7 +42,7 @@ def _worn_weapon_values(latest: Dict) -> Dict[str, List[float]]:
 
 
 def weapon_floor(latest: Optional[Dict], now=None) -> Optional[Dict]:
-    """武器“我的装备”高亮的门槛(用户 12-18):身上武器这两条核心词缀里最差的那一档;单件有任一条达到这档或更高就算。
+    """武器“我的装备”高亮的门槛(用户 12-18):身上和目标同类的武器这两条核心词缀里最差的那一档;单件有任一条达到这档或更高就算。
     身上一条都比不了、或角色快照不够新,就按 T2。→ {"tier", "worn": {词条: 档}, "names": 够格档位的词缀英文名,
     "level": 出得了门槛档的最低物品等级(没鉴定的稀有装用), "bases": 武器目标底子};没有武器目标底子返回 None。"""
     targets = [t for t in (latest or {}).get("targets") or [] if str(t.get("slot", "")).startswith("Weapon") and t.get("bases")]
@@ -51,9 +54,10 @@ def weapon_floor(latest: Optional[Dict], now=None) -> Optional[Dict]:
             for m in b.get("mods") or []:
                 if m.get("stat") in WEAPON_CORE and m.get("tiers"):
                     tables.setdefault(m["stat"], m["tiers"])
+    all_bases = [b for t in targets for b in t["bases"]]
     worn: Dict[str, int] = {}
     if snapshot_fresh(latest, now):
-        for stat, values in _worn_weapon_values(latest).items():
+        for stat, values in _worn_weapon_values(latest, {b.get("class") for b in all_bases} - {None}).items():
             tiers = tables.get(stat) or []
             for v in values:
                 k = tier_index(tiers, v)
@@ -62,7 +66,6 @@ def weapon_floor(latest: Optional[Dict], now=None) -> Optional[Dict]:
     floor = max(worn.values()) if worn else FALLBACK_TIER
     names = [t["name"] for stat in WEAPON_CORE for t in tables.get(stat) or [] if t["tier"] <= floor and t.get("name")]
     level = min((t["level"] for stat in WEAPON_CORE for t in tables.get(stat) or [] if t["tier"] == floor), default=1)
-    all_bases = [b for t in targets for b in t["bases"]]
     classes = {FILTER_CLASS.get(b.get("class")) for b in all_bases}
     return {"tier": floor, "worn": worn, "names": names, "level": level,
             "bases": sorted({b["base"] for b in all_bases}),

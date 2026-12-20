@@ -132,6 +132,7 @@ def test_compute_thresholds():
     assert b["price"] is None
     assert out["filter"] == [{"base": "Rusted Cuirass", "ilvl_min": 6}]
     assert "Body Armour" in out["current"]
+    assert out["current"]["Body Armour"]["class"] is None      # 武器门槛只算和目标同类的(12-20);这件底子不在 tiny 说明书里
 
 
 def test_compute_price_from_active_base_template():
@@ -283,3 +284,11 @@ def test_output_carries_the_level_the_base_starts_dropping_at():
     db = _db()
     out = gear.compute(_doc(), db, {"pob_code": CODE}, STATS, None)
     assert out["targets"][0]["bases"][0]["drop_level"] == db["bases"]["Rusted Cuirass"]["drop_level"]
+
+
+def test_compute_marks_class_on_worn_items():
+    # 武器门槛只拿和目标同类的身上武器比(12-20),所以身上每件都要写上说明书里的类别
+    db = _db()
+    db["bases"]["Wyrmscale Coat"] = dict(db["bases"]["Rusted Cuirass"])
+    out = gear.compute(_doc(), db, {"pob_code": CODE}, STATS, None)
+    assert out["current"]["Body Armour"]["class"] == "Body Armour"

@@ -118,10 +118,10 @@ def _weapons(fetched_at="2026-12-18T01:00:00Z", current=None):
             "targets": [{"slot": "Weapon 2 Swap", "priority": 4,
                          "bases": [{"base": b, "class": "Dagger", "mods": mods} for b in ("Phantom Kris", "Spectral Kris")]}],
             "current": current if current is not None else {
-                "Weapon 1 Swap": {"base": "Cinquedea", "rarity": "RARE",
+                "Weapon 1 Swap": {"base": "Cinquedea", "class": "Dagger", "rarity": "RARE",
                                   "explicits": ["107% increased Physical Damage", "{crafted}Adds 24 to 42 Physical Damage"]},
-                "Weapon 2": {"base": "Glass Shank", "rarity": "UNIQUE", "explicits": ["No Physical Damage"]},
-                "Weapon 2 Swap": {"base": "Parrying Dagger", "rarity": "RARE",
+                "Weapon 2": {"base": "Glass Shank", "class": "Dagger", "rarity": "UNIQUE", "explicits": ["No Physical Damage"]},
+                "Weapon 2 Swap": {"base": "Parrying Dagger", "class": "Dagger", "rarity": "RARE",
                                   "explicits": ["Adds 15 to 24 Physical Damage", "+2 to Level of all Melee Skills"]}}}
 
 
@@ -140,6 +140,22 @@ def test_weapon_floor_is_the_worst_tier_of_the_two_core_mods_on_worn_weapons():
     assert f["names"] == ["Merciless", "Tyrannical", "Cruel", "Bloodthirsty", "Vicious",
                           "Flaring", "Tempered", "Razor-sharp", "Annealed", "Gleaming"]
     assert f["level"] == 33                     # T5 物伤% 物品等级 33 就能出(附加物理 T5 要 46),取低的
+
+
+def test_weapon_floor_only_counts_worn_weapons_of_the_highlighted_class():
+    # 12-20:副武器组换成一把魔法单手剑(物伤% 70 = T6),不该把匕首门槛拉到 T6;只算身上的匕首
+    from poe2radar.stars import weapon_floor
+    cur = {"Weapon 1": {"base": "Parrying Dagger", "class": "Dagger", "rarity": "RARE",
+                        "explicits": ["Adds 15 to 24 Physical Damage"]},
+           "Weapon 1 Swap": {"base": "Falchion", "class": "One Hand Sword", "rarity": "MAGIC",
+                             "explicits": ["70% increased Physical Damage"]},
+           "Weapon 2": {"base": "Glass Shank", "class": "Dagger", "rarity": "UNIQUE", "explicits": []}}
+    f = weapon_floor(_weapons(current=cur), now=_t())
+    assert f["worn"] == {"explicit.stat_1940865751": 4} and f["tier"] == 4
+    assert f["level"] == 46                     # T4 物伤% 46 / 附加物理 54,取低的
+    # 认不出类别的(旧快照没写 class)也不算
+    cur["Weapon 1"].pop("class")
+    assert weapon_floor(_weapons(current=cur), now=_t())["tier"] == 2
 
 
 def test_weapon_floor_falls_back_to_t2_when_nothing_to_compare():

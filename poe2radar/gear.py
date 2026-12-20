@@ -256,6 +256,8 @@ def _mod_out(db: Dict, pool_of, req: Dict, texts: Dict[str, str], cur: Dict) -> 
 def compute(doc: Dict, db: Dict, build: Dict, stats_json: Dict, templates_latest: Optional[Dict]) -> Dict:
     known = set(db["bases"]) | set(db.get("items", {}))
     current = parse_pob(build["pob_code"], known) if build.get("pob_code") else {}
+    for it in current.values():         # 武器门槛只拿和目标同类的身上武器比(stars.weapon_floor,12-20)
+        it["class"] = (db["bases"].get(it.get("base")) or {}).get("class")
     texts = stat_texts(stats_json)
     targets, flt = [], {}
     for t in sorted((doc or {}).get("slots") or [], key=lambda x: (x.get("priority", 99), x.get("slot", ""))):

@@ -1,6 +1,6 @@
 # 数据新鲜度
 
-- 检查时间:2026-12-20T07:07Z(在 GitHub Actions 上跑;登记表 data/ref/sources.yaml,程序 poe2radar/freshness.py)
+- 检查时间:2026-12-20T08:06Z(在 GitHub Actions 上跑;登记表 data/ref/sources.yaml,程序 poe2radar/freshness.py)
 - 结果:落后 8 个、等上游 1 个、最新 4 个
 
 ## 要处理
@@ -15,7 +15,7 @@
   - 怎么办:python -m poe2radar.zhdata --commit <上游新标签的提交号>(顺手改 zhdata.py 的 EE2_COMMIT),再跑 pytest 和 python -m poe2radar.shopregex。
 - **说明书里的交易网站编号**(落后):我们 667a34877d48,上游 a04bde043c8b。
   - 怎么办:交易网站元数据变了(Mac 每轮刷新 data/ref),按 docs/book/维护.md 刷新说明书。
-- **交易网站元数据(items/stats/filters/leagues/static)**(落后):我们 2026-12-18T08:06Z(47 小时前),上游 ≤30 小时。
+- **交易网站元数据(items/stats/filters/leagues/static)**(落后):我们 2026-12-18T08:06Z(48 小时前),上游 ≤30 小时。
   - 怎么办:Mac 每轮(约 10:05/16:05/22:05)自动跑 python -m poe2radar.refdata;超时说明 Mac 没跑或刷新失败,看 Mac 上 state/logs/daily-*.log。
 - **Mac 模拟引擎 pob4agents**(落后):我们 0.2.19,上游 0.2.22。
   - 怎么办:在 Mac 上按 mac/README.md「模拟引擎 pob4agents 升级」装新版(先验签名和 SHA256), 装在 ~/.local/share/pob4agents2;然后把这里的 current 和下面 pob2-engine 的 current 改成新版本。
@@ -24,7 +24,7 @@
 
 ## 等上游
 
-- **Mac 模拟引擎里的 PoB2 数据(dev 提交)**:我们 3d6df1a6,上游 5d68d1512ffb。上游比我们多 76 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。
+- **Mac 模拟引擎里的 PoB2 数据(dev 提交)**:我们 3d6df1a6,上游 fe64d19f4060。上游比我们多 80 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。
 
 ## 最新
 
@@ -32,6 +32,6 @@
 |---|---|---|
 | 说明书词缀权重(Craft of Exile) | 1797218034 | 1797218034 |
 | 说明书繁中名称(Exiled Exchange 2) | v1.0.104 | v1.0.104 |
-| poe.ninja 价格快照 | 2026-12-20T04:54Z(2 小时前) | ≤9 小时 |
+| poe.ninja 价格快照 | 2026-12-20T08:05Z(0 小时前) | ≤9 小时 |
 | NeverSink 基础过滤器 | 1.0.1a | 1.0.1a |
 

@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-20T02:06Z",
+ "checked_at": "2026-12-20T07:07Z",
  "where": "GitHub Actions",
  "results": [
   {
@@ -100,7 +100,7 @@
     "poe2radar.filtergen",
     "poe2radar.sample"
    ],
-   "current": "2026-12-18T08:06Z(42 小时前)",
+   "current": "2026-12-18T08:06Z(47 小时前)",
    "upstream": "≤30 小时",
    "status": "落后",
    "action": "Mac 每轮(约 10:05/16:05/22:05)自动跑 python -m poe2radar.refdata;超时说明 Mac 没跑或刷新失败,看 Mac 上 state/logs/daily-*.log。"
@@ -113,7 +113,7 @@
     "过滤器价位档",
     "摘要 Divine 锚"
    ],
-   "current": "2026-12-20T02:05Z(0 小时前)",
+   "current": "2026-12-20T04:54Z(2 小时前)",
    "upstream": "≤9 小时",
    "status": "最新"
   },
@@ -148,8 +148,8 @@
     "poe2radar.simulate(Mac 本机)"
    ],
    "current": "3d6df1a6",
-   "upstream": "ce38506610c8",
-   "note": "上游比我们多 38 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。",
+   "upstream": "5d68d1512ffb",
+   "note": "上游比我们多 76 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。",
    "status": "等上游"
   },
   {
@@ -160,7 +160,7 @@
     "research/assassin_dmg_model.py"
    ],
    "current": "95be1a7d4014",
-   "upstream": "62ee342dcd7d",
+   "upstream": "3fa51abb7bd0",
    "action": "从 PoB2 dev 新的 src/TreeData/1_0/tree.lua 重新生成 research/data/shadow_passive_tree_1_0.json(_meta 写新提交号), 重跑 research/assassin_dmg_model.py 看结论变没变,再把这里的 current 改成新文件的 sha256。",
    "status": "落后"
   }

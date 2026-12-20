@@ -1,4 +1,8 @@
 {
+ "amulet-blue-melee-level": {
+  "done": "base",
+  "fp": "8be12ebb4c669cdbeb88ff3fe94bd941d17de9eaa53e099867f1cbb694b0b526"
+ },
  "base-amethyst-ring": {
   "done": "base",
   "fp": "f2cb9fa66ed2e54bda0eb667674880d22c965cc27221f92b481ff2e49f08bd95"
@@ -111,6 +115,10 @@
   "done": "base",
   "fp": "2522181db89f48b7ef7901335a6ded2239c00ec67849e81f0986f52fdf91b2ab"
  },
+ "base-silver-charm": {
+  "done": "base",
+  "fp": "f0c30d01ac7467c2d76141312585fe365300c820ca49706536a9bd009e3be20c"
+ },
  "base-sirenscale-gloves": {
   "done": "base",
   "fp": "bd246ef0ce74d195afcff66dce71ccc8809d4d54cc496e421c92a08a7715d39e"
@@ -130,6 +138,10 @@
  "base-topaz-ring": {
   "done": "base",
   "fp": "15fa1d99b2cf25198fe8a06c6bb84dad9f0032110ba91a1474bfe47977f8d80c"
+ },
+ "base-tribal-mask": {
+  "done": "base",
+  "fp": "e9d2a75a1681ad2ce0c7ea5a2c1e8b02484ae06a7899f4237d4d330cfe8b9694"
  },
  "base-unset-ring": {
   "done": "base",
@@ -171,9 +183,17 @@
   "done": "base",
   "fp": "0a38a33ee5fc1849ea2393bcb0cb9ed153d86c152559bbfac0a89ad81808061d"
  },
+ "boots-daggerfoot-blue-ms35": {
+  "done": "base",
+  "fp": "047f1865b070d33c219ab581c390e892a0beabce9836962d7e1b65bb1f125a1b"
+ },
  "boots-ms35-life-res": {
   "done": "base",
   "fp": "1d0f3f42eff6dbdad181db5445c36fef19a56e9293dc9c9b6e639cc620a3fa38"
+ },
+ "bow-blue-phys-pct": {
+  "done": "base",
+  "fp": "5d33e114c3f88f56e5fa3d5a4534a2e9179eb329d6b879667724424971b62d01"
  },
  "bow-campaign-local-phys": {
   "done": "base",
@@ -182,6 +202,10 @@
  "crossbow-campaign-local-phys": {
   "done": "base",
   "fp": "8a6a0df4e8137bb62ebc8a17a22e835aa4dd5fb1249ce06a47dc74ea79b358bb"
+ },
+ "dagger-blue-phys-pct": {
+  "done": "base",
+  "fp": "1925df8612db227b33b955699434d630eec9319abed1799162531db2e988e8b8"
  },
  "dagger-charged-dirk-phys": {
   "done": "base",
@@ -227,8 +251,16 @@
   "done": "pseudo.pseudo_total_elemental_resistance>=100",
   "fp": "680fed75d036796a298d390b8e7062e688a4f6df18aff92ffaebc144779ad37c"
  },
+ "staff-blue-spell-level": {
+  "done": "base",
+  "fp": "234724fd04472370c57aceced42bd723a494ab82eb2ffd5c913ba4d6a74f48af"
+ },
  "trap-campaign-phys-trap-level": {
   "done": "base",
   "fp": "83c25125762600a7a4afde57e24aa72d9071b284483d75db6e6007d382bc6e72"
+ },
+ "twomace-blue-melee-level": {
+  "done": "base",
+  "fp": "0f5a86b92a4ac616cf30d9a15ff56cc8c815f163c93df0699748ef8e84aebd3a"
  }
 }

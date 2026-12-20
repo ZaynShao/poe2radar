@@ -1,13 +1,19 @@
 # 仓库搜索正则 · Conquerors of Wraeclast
 
-> 价格时间 2026-12-20T08:05:54Z(UTC)。只含已通过市场闸的模板;每档按建议标价(快卖价)分:S ≥5 Div、A ≥1 Div、B ≥0.1 Div、C ≥0.02 Div。
+> 价格时间 2026-12-20T14:05:55Z(UTC)。只含已通过市场闸的模板;每档按建议标价(快卖价)分:S ≥5 Div、A ≥1 Div、B ≥0.1 Div、C ≥0.02 Div。
 
 用法:整行复制(含引号)粘进仓库或商人窗口的搜索框,发亮的就是可能值钱的;再对它按 Ctrl+C、按查价键看具体价格。正则只是粗筛(每个档位只按一条关键词条),以热键查价为准。搜索框长度上限待实测,超过 250 字已拆成多行。
+
+## S 档
+
+```
+"([4-9]|\d{2,}).?全部法術|技能的等級.{0,2}([3-9]|\d{2,})"
+```
 
 ## A 档
 
 ```
-"([4-9]\d|3[5-9]|\d{3,})%.?移動速度"
+"([2-9]\d{2}|1[6-9]\d|15[5-9]|\d{4,})%.?物理傷害|([4-9]\d|3[5-9]|\d{3,})%.?移動速度|技能的等級.{0,2}([5-9]|\d{2,})"
 ```
 
 ## B 档
@@ -35,6 +41,7 @@
 
 | 档 | 模板 | 档位 | 建议标价 |
 |---|---|---|---|
+| S | amulet-blue-melee-level | 基础条件(正则按:explicit.stat_9187492 ≥3) | 7D(同档 9/10 标 D) |
 | B | amulet-plus2-projectiles-res | 基础条件(正则按:explicit.stat_1202301673 ≥2) | 3C(同档 10/10 标 C) |
 | B | amulet-plus2-spells-res | 基础条件(正则按:explicit.stat_124131830 ≥2) | 3C(同档 10/10 标 C) |
 | C | base-amethyst-ring | 底子 | 2C(同档 10/10 标 C) |
@@ -51,10 +58,15 @@
 | B | base-utility-belt | 底子 | 3C(同档 10/10 标 C) |
 | B | base-vile-robe | 底子 | 3C(同档 10/10 标 C) |
 | C | base-warmonger-bow | 底子 | 1C(同档 10/10 标 C) |
+| B | boots-daggerfoot-blue-ms35 | 基础条件(正则按:explicit.stat_2250533757 ≥35) | 10C(同档 4/10 标 C) |
 | B | boots-ms-res | 移速 ≥35(正则按:移速 ≥35) | 7C(同档 10/10 标 C) |
 | C | boots-ms-res | 总生命 ≥70(正则按:移速 ≥25) | 2C(同档 10/10 标 C) |
 | A | boots-ms35-life-res | 基础条件(正则按:移速 ≥35) | 3D(同档 10/10 标 D) |
+| A | bow-blue-phys-pct | 基础条件(正则按:explicit.stat_1509134228 ≥155) | 3D(同档 10/10 标 D) |
+| A | dagger-blue-phys-pct | 基础条件(正则按:explicit.stat_1509134228 ≥155) | 3D(同档 10/10 标 D) |
 | B | dagger-engraved-knife-phys | 基础条件(正则按:explicit.stat_1509134228 ≥50) | 3C(同档 9/10 标 C) |
+| S | staff-blue-spell-level | 基础条件(正则按:explicit.stat_124131830 ≥4) | 5D(同档 10/10 标 D) |
+| A | twomace-blue-melee-level | 基础条件(正则按:explicit.stat_9187492 ≥5) | 1.5D(同档 9/10 标 D) |
 
 ## 正则表达不了的(请用热键查价)
 

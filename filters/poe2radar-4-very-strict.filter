@@ -1,6 +1,6 @@
 #==============================================================================
 # poe2radar 规则层(自动生成,勿手改;改 strategy/ 下的 YAML)
-# strategy-version: 6ddad1592d3c  rules: 24
+# strategy-version: f61316965d23  rules: 25
 # prices: Conquerors of Wraeclast @ 2026-12-20T08:05:38Z(poe.ninja)
 # 样式 = 类别主色 × 价位档(S/A/B/C,T1/T2/T3 同 S/A/B);图例 reports/filter-legend.html;其余样式来自下方 NeverSink
 #==============================================================================
@@ -8,7 +8,7 @@ Show # poe2radar:gear-weapon-mods tier=S cat=gear conf=high
 	Identified True
 	Rarity Magic Rare
 	Class == "Daggers"
-	HasExplicitMod >=1 "Merciless" "Tyrannical" "Flaring" "Tempered"
+	HasExplicitMod >=1 "Merciless" "Tyrannical" "Cruel" "Bloodthirsty" "Vicious" "Wicked" "Flaring" "Tempered" "Razor-sharp" "Annealed" "Gleaming" "Honed"
 	SetFontSize 45
 	SetTextColor 20 16 10 255
 	SetBackgroundColor 94 240 138 255
@@ -21,7 +21,7 @@ Show # poe2radar:gear-weapon-unid tier=S cat=gear conf=high
 	Identified False
 	Rarity Rare
 	Class == "Daggers"
-	ItemLevel >= 65
+	ItemLevel >= 16
 	UnidentifiedItemTier >= 4
 	SetFontSize 45
 	SetTextColor 20 16 10 255
@@ -212,7 +212,7 @@ Show # poe2radar:price-unique-c tier=C cat=unique conf=price
 
 Show # poe2radar:price-base-b-i82 tier=B cat=rare conf=price
 	Rarity Normal
-	BaseType == "Ancestral Tiara"
+	BaseType == "Ancestral Tiara" "Gold Ring" "Prismatic Ring" "Sapphire Ring" "Sirenscale Gloves" "Solar Amulet" "Topaz Ring" "Utility Belt" "Vile Robe"
 	ItemLevel >= 82
 	SetFontSize 38
 	SetTextColor 240 228 110 255
@@ -222,8 +222,17 @@ Show # poe2radar:price-base-b-i82 tier=B cat=rare conf=price
 
 Show # poe2radar:price-base-c-i82 tier=C cat=rare conf=price
 	Rarity Normal
-	BaseType == "Amethyst Ring" "Daggerfoot Shoes"
+	BaseType == "Amethyst Ring" "Blacksteel Sabatons" "Crescent Dagger" "Daggerfoot Shoes" "Desolate Crossbow" "Falconer's Jacket" "Imperial Greathelm" "Kamasan Tiara" "Lunar Amulet" "Obliterator Bow" "Pearl Ring" "Sleek Jacket" "Unset Ring"
 	ItemLevel >= 82
+	SetFontSize 34
+	SetTextColor 192 182 88 230
+	SetBackgroundColor 24 20 17 200
+	SetBorderColor 24 20 17 200
+
+Show # poe2radar:price-base-c-i81 tier=C cat=rare conf=price
+	Rarity Normal
+	BaseType == "Holy Longsword" "Warmonger Bow"
+	ItemLevel >= 81
 	SetFontSize 34
 	SetTextColor 192 182 88 230
 	SetBackgroundColor 24 20 17 200

@@ -1,0 +1,1733 @@
+{
+ "id": "2026-12-21-expedition-tree",
+ "tool": "pob4agents (pob2 CLI 0.2.19, --offline)",
+ "gamePatch": "1.0.0",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "build": {
+  "sha": "0ff3708d53964e6f8e02f9409b199183d2b89fcaaa4df123a92f4e5887453195",
+  "level": 77,
+  "class": "Shadow",
+  "ascendancy": "Assassin",
+  "fetched_at": "2026-12-20T12:03:42Z",
+  "snapshot_commit": "6ee5a1e"
+ },
+ "setup": "data/builds/latest.json(77 级刺客,快照 2026-12-20T12:03:42Z)原样载入;引擎自选主技能为 Dagger Stab,已手动改为 Shadow Assault(技能组 9)或 Blade of Night(技能组 8);配置为引擎默认首领口径(元素抗 50%);任务奖励开关未勾(引擎不代填);每个变体是在基线上用 what-if 试点天赋大点(自动补路径),不保存。指标为 PoB 引擎 CombinedDPS / TotalEHP / 各类型单次最大承伤。",
+ "baseline": {
+  "Shadow Assault CombinedDPS": 1647.59,
+  "Blade of Night CombinedDPS": 2200.37,
+  "TotalEHP": 4095.89,
+  "Life": 1869,
+  "EnergyShield": 458,
+  "Evasion": 2335,
+  "EvadeChance": 21,
+  "DeflectChance": 3,
+  "PhysicalMaximumHitTaken": 2561,
+  "FireMaximumHitTaken": 6922,
+  "ColdMaximumHitTaken": 4493,
+  "LightningMaximumHitTaken": 2910,
+  "ChaosMaximumHitTaken": 2650,
+  "FireResist": 66,
+  "ColdResist": 46,
+  "LightningResist": 15,
+  "ChaosResist": 12
+ },
+ "enemy_resist_sweep": {
+  "Shadow Assault": {
+   "all_ele_0": 2802.56,
+   "cold_0": 2252.06,
+   "cold_75": 1345.35,
+   "lightning_0": 2078.89,
+   "lightning_75": 1431.93,
+   "fire_75": 1587.99,
+   "boss_none": 2327.27,
+   "composition_unresisted": {
+    "non_elemental": 492.6,
+    "cold": 1208.9,
+    "lightning": 862.6,
+    "fire": 238.4
+   }
+  },
+  "Blade of Night": {
+   "cold_0": 2535.02,
+   "cold_75": 2033.04,
+   "lightning_0": 2439.3,
+   "lightning_75": 2080.9,
+   "fire_0": 2266.53,
+   "fire_75": 2167.29,
+   "boss_none": 2454.28,
+   "composition_unresisted": {
+    "non_elemental": 1560.6,
+    "cold": 669.3,
+    "lightning": 477.9,
+    "fire": 132.3
+   }
+  },
+  "penetration_check": {
+   "all_ele_0 + Storm Swell": 2802.56,
+   "cold_75 + Storm Swell": 1668.24
+  }
+ },
+ "variants_shadow_assault": {
+  "D1 虚空的第一准则 First Principle of the Hollow": {
+   "nodes": [
+    49356
+   ],
+   "points": 3,
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4515.99,
+    "pct": 10.26
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2686,
+    "pct": 4.88
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 5165,
+    "pct": 14.96
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 3236,
+    "pct": 11.2
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 7259,
+    "pct": 4.87
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 2721,
+    "pct": 2.68
+   },
+   "EnergyShield": {
+    "before": 458,
+    "after": 583,
+    "pct": 27.29
+   },
+   "Evasion": {
+    "before": 2335,
+    "after": 2921,
+    "pct": 25.1
+   },
+   "ColdResist": {
+    "before": 46,
+    "after": 51,
+    "pct": 10.87
+   },
+   "LightningResist": {
+    "before": 15,
+    "after": 20,
+    "pct": 33.33
+   }
+  },
+  "D2 梦醒 Lucidity": {
+   "nodes": [
+    51891
+   ],
+   "points": 5,
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4762.98,
+    "pct": 16.29
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2941,
+    "pct": 14.84
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 5159,
+    "pct": 14.82
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 3342,
+    "pct": 14.85
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 7948,
+    "pct": 14.82
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 3082,
+    "pct": 16.3
+   }
+  },
+  "D3 光谱守护 Spectral Ward": {
+   "nodes": [
+    34324
+   ],
+   "points": 4,
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4456.73,
+    "pct": 8.81
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2777,
+    "pct": 8.43
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 4872,
+    "pct": 8.44
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 3156,
+    "pct": 8.45
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 7505,
+    "pct": 8.42
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 2773,
+    "pct": 4.64
+   },
+   "EnergyShield": {
+    "before": 458,
+    "after": 674,
+    "pct": 47.16
+   },
+   "Evasion": {
+    "before": 2335,
+    "after": 2815,
+    "pct": 20.56
+   }
+  },
+  "D4 闪闪发光 Shimmering": {
+   "nodes": [
+    53941
+   ],
+   "points": 2,
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4234.16,
+    "pct": 3.38
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2595,
+    "pct": 1.33
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 4553,
+    "pct": 1.34
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 2949,
+    "pct": 1.34
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 7014,
+    "pct": 1.33
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 2669,
+    "pct": 0.72
+   },
+   "EnergyShield": {
+    "before": 458,
+    "after": 492,
+    "pct": 7.42
+   },
+   "Evasion": {
+    "before": 2335,
+    "after": 2761,
+    "pct": 18.24
+   }
+  },
+  "D5 强化反应+野兽皮肤 Enhanced Reflexes+Beastial Skin": {
+   "nodes": [
+    51707,
+    59720
+   ],
+   "points": 7,
+   "CombinedDPS": {
+    "before": 1647.59,
+    "after": 1732.54,
+    "pct": 5.16
+   },
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4600.05,
+    "pct": 12.31
+   },
+   "Evasion": {
+    "before": 2335,
+    "after": 3699,
+    "pct": 58.42
+   }
+  },
+  "D6 思维脉轮 Chakra of Thought": {
+   "nodes": [
+    29306
+   ],
+   "points": 5,
+   "CombinedDPS": {
+    "before": 1647.59,
+    "after": 1883.1,
+    "pct": 14.29
+   },
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4400.43,
+    "pct": 7.44
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2734,
+    "pct": 6.76
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 4797,
+    "pct": 6.77
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 3107,
+    "pct": 6.77
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 7390,
+    "pct": 6.76
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 2847,
+    "pct": 7.43
+   }
+  },
+  "D7 拥抱冰霜 Embracing Frost": {
+   "nodes": [
+    9928
+   ],
+   "points": 5,
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4247.35,
+    "pct": 3.7
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2571,
+    "pct": 0.39
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 5470,
+    "pct": 21.74
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 2922,
+    "pct": 0.41
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 6949,
+    "pct": 0.39
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 2661,
+    "pct": 0.42
+   },
+   "ColdResist": {
+    "before": 46,
+    "after": 56,
+    "pct": 21.74
+   }
+  },
+  "D8 内在信仰 Inner Faith": {
+   "nodes": [
+    30562
+   ],
+   "points": 6,
+   "CombinedDPS": {
+    "before": 1647.59,
+    "after": 1699.69,
+    "pct": 3.16
+   },
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4428.41,
+    "pct": 8.12
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2716,
+    "pct": 6.05
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 4765,
+    "pct": 6.05
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 3086,
+    "pct": 6.05
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 7341,
+    "pct": 6.05
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 2755,
+    "pct": 3.96
+   },
+   "EnergyShield": {
+    "before": 458,
+    "after": 583,
+    "pct": 27.29
+   },
+   "Evasion": {
+    "before": 2335,
+    "after": 2921,
+    "pct": 25.1
+   }
+  },
+  "D9 生命脉轮 Chakra of Life": {
+   "nodes": [
+    35031
+   ],
+   "points": 3,
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4194.24,
+    "pct": 2.4
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2617,
+    "pct": 2.19
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 4591,
+    "pct": 2.18
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 2974,
+    "pct": 2.2
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 7073,
+    "pct": 2.18
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 2714,
+    "pct": 2.42
+   }
+  },
+  "D10 灵魂经脉 The Soul Meridian": {
+   "nodes": [
+    52971
+   ],
+   "points": 6,
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4199.01,
+    "pct": 2.52
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2581,
+    "pct": 0.78
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 4528,
+    "pct": 0.78
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 2933,
+    "pct": 0.79
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 6976,
+    "pct": 0.78
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 2673,
+    "pct": 0.87
+   }
+  },
+  "D11 闪闪发光+无形 Shimmering+Immaterial": {
+   "nodes": [
+    53941,
+    19156
+   ],
+   "points": 6,
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4522.73,
+    "pct": 10.42
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2698,
+    "pct": 5.35
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 4733,
+    "pct": 5.34
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 3066,
+    "pct": 5.36
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 7292,
+    "pct": 5.35
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 2728,
+    "pct": 2.94
+   },
+   "EnergyShield": {
+    "before": 458,
+    "after": 595,
+    "pct": 29.91
+   },
+   "Evasion": {
+    "before": 2335,
+    "after": 3242,
+    "pct": 38.84
+   }
+  },
+  "O1 砥砺之刃 Honed Blade": {
+   "nodes": [
+    53150
+   ],
+   "points": 3,
+   "CombinedDPS": {
+    "before": 1647.59,
+    "after": 2148.91,
+    "pct": 30.43
+   }
+  },
+  "O2 风暴浪潮 Storm Swell": {
+   "nodes": [
+    336
+   ],
+   "points": 2,
+   "CombinedDPS": {
+    "before": 1647.59,
+    "after": 1970.47,
+    "pct": 19.6
+   }
+  },
+  "O3 物质固化 Material Solidification": {
+   "nodes": [
+    27513
+   ],
+   "points": 4,
+   "CombinedDPS": {
+    "before": 1647.59,
+    "after": 1923.07,
+    "pct": 16.72
+   }
+  },
+  "O4 真相揭晓 Moment of Truth": {
+   "nodes": [
+    17548
+   ],
+   "points": 1,
+   "CombinedDPS": {
+    "before": 1647.59,
+    "after": 1892.41,
+    "pct": 14.86
+   }
+  },
+  "O5 暗杀 Assassinate(通用数据名 Crashing Wave)": {
+   "nodes": [
+    34168
+   ],
+   "points": 2,
+   "CombinedDPS": {
+    "before": 1647.59,
+    "after": 1769.49,
+    "pct": 7.4
+   }
+  },
+  "K1 拥抱黑夜 Embrace the Night(基石)": {
+   "nodes": [
+    14793
+   ],
+   "points": 1,
+   "Nightguard": {
+    "before": 0,
+    "after": 870,
+    "pct": null
+   },
+   "Spirit": {
+    "before": 66,
+    "after": 0,
+    "pct": -100
+   }
+  },
+  "R1 收割 Reaping(通用数据名 Life from Death)": {
+   "nodes": [
+    7344
+   ],
+   "points": 2
+  },
+  "R2 不朽恶名 Immortal Infamy": {
+   "nodes": [
+    24062
+   ],
+   "points": 3
+  },
+  "S1 稳定脉轮 Chakra of Stability": {
+   "nodes": [
+    42760
+   ],
+   "points": 4
+  },
+  "L1 电气之血 Electric Blood": {
+   "nodes": [
+    56988
+   ],
+   "points": 6,
+   "CombinedDPS": {
+    "before": 1647.59,
+    "after": 1720.01,
+    "pct": 4.4
+   },
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4161.48,
+    "pct": 1.6
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 3086,
+    "pct": 6.05
+   },
+   "LightningResist": {
+    "before": 15,
+    "after": 20,
+    "pct": 33.33
+   }
+  },
+  "L2 拥抱导电 Conductive Embrace": {
+   "nodes": [
+    52257
+   ],
+   "points": 8,
+   "CombinedDPS": {
+    "before": 1647.59,
+    "after": 1683.45,
+    "pct": 2.18
+   },
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4265.49,
+    "pct": 4.14
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2581,
+    "pct": 0.78
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 4528,
+    "pct": 0.78
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 3309,
+    "pct": 13.71
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 6976,
+    "pct": 0.78
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 2673,
+    "pct": 0.87
+   },
+   "LightningResist": {
+    "before": 15,
+    "after": 25,
+    "pct": 66.67
+   }
+  },
+  "F1 灌注血肉 Infused Flesh": {
+   "nodes": [
+    57110
+   ],
+   "points": 6,
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4183.71,
+    "pct": 2.14
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2611,
+    "pct": 1.95
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 4581,
+    "pct": 1.96
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 2967,
+    "pct": 1.96
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 7057,
+    "pct": 1.95
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 2707,
+    "pct": 2.15
+   }
+  },
+  "包A 防守13点: 虚空准则+梦醒+收割 Reaping+闪闪发光": {
+   "nodes": [
+    49356,
+    51891,
+    7344,
+    53941
+   ],
+   "points": 12,
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 5506.42,
+    "pct": 34.44
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 3101,
+    "pct": 21.09
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 5963,
+    "pct": 32.72
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 3736,
+    "pct": 28.38
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 8381,
+    "pct": 21.08
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 3173,
+    "pct": 19.74
+   },
+   "EnergyShield": {
+    "before": 458,
+    "after": 618,
+    "pct": 34.93
+   },
+   "Evasion": {
+    "before": 2335,
+    "after": 3348,
+    "pct": 43.38
+   },
+   "ColdResist": {
+    "before": 46,
+    "after": 51,
+    "pct": 10.87
+   },
+   "LightningResist": {
+    "before": 15,
+    "after": 20,
+    "pct": 33.33
+   }
+  },
+  "包B 均衡13点: 虚空准则+砥砺之刃+收割 Reaping+思维脉轮": {
+   "nodes": [
+    49356,
+    53150,
+    7344,
+    29306
+   ],
+   "points": 13,
+   "CombinedDPS": {
+    "before": 1647.59,
+    "after": 2456.13,
+    "pct": 49.07
+   },
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4843,
+    "pct": 18.24
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2859,
+    "pct": 11.64
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 5499,
+    "pct": 22.39
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 3445,
+    "pct": 18.38
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 7728,
+    "pct": 11.64
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 2918,
+    "pct": 10.11
+   },
+   "EnergyShield": {
+    "before": 458,
+    "after": 583,
+    "pct": 27.29
+   },
+   "Evasion": {
+    "before": 2335,
+    "after": 2921,
+    "pct": 25.1
+   },
+   "ColdResist": {
+    "before": 46,
+    "after": 51,
+    "pct": 10.87
+   },
+   "LightningResist": {
+    "before": 15,
+    "after": 20,
+    "pct": 33.33
+   }
+  },
+  "包C 进攻12点: 砥砺之刃+风暴浪潮+真相揭晓+物质固化+暗杀 Assassinate": {
+   "nodes": [
+    53150,
+    336,
+    17548,
+    27513,
+    34168
+   ],
+   "points": 12,
+   "CombinedDPS": {
+    "before": 1647.59,
+    "after": 3560.83,
+    "pct": 116.12
+   }
+  },
+  "G1 光谱守护": {
+   "nodes": [
+    34324
+   ],
+   "points": 4,
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4456.73,
+    "pct": 8.81
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2777,
+    "pct": 8.43
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 4872,
+    "pct": 8.44
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 3156,
+    "pct": 8.45
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 7505,
+    "pct": 8.42
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 2773,
+    "pct": 4.64
+   },
+   "EnergyShield": {
+    "before": 458,
+    "after": 674,
+    "pct": 47.16
+   },
+   "Evasion": {
+    "before": 2335,
+    "after": 2815,
+    "pct": 20.56
+   },
+   "EvadeChance": {
+    "before": 21,
+    "after": 24,
+    "pct": 14.29
+   }
+  },
+  "G2 野兽皮肤(含熟能生巧)": {
+   "nodes": [
+    59720
+   ],
+   "points": 5,
+   "CombinedDPS": {
+    "before": 1647.59,
+    "after": 1719.79,
+    "pct": 4.38
+   },
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4375.88,
+    "pct": 6.84
+   },
+   "Evasion": {
+    "before": 2335,
+    "after": 3232,
+    "pct": 38.42
+   },
+   "EvadeChance": {
+    "before": 21,
+    "after": 26,
+    "pct": 23.81
+   }
+  },
+  "G3 灵魂经脉": {
+   "nodes": [
+    52971
+   ],
+   "points": 6,
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4199.01,
+    "pct": 2.52
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2581,
+    "pct": 0.78
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 4528,
+    "pct": 0.78
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 2933,
+    "pct": 0.79
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 6976,
+    "pct": 0.78
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 2673,
+    "pct": 0.87
+   },
+   "DeflectChance": {
+    "before": 3,
+    "after": 7,
+    "pct": 133.33
+   }
+  },
+  "G5 攻略防御套+强化反应": {
+   "nodes": [
+    49356,
+    42078,
+    34324,
+    59720,
+    52971,
+    51707
+   ],
+   "points": 21,
+   "CombinedDPS": {
+    "before": 1647.59,
+    "after": 1732.54,
+    "pct": 5.16
+   },
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 6004.34,
+    "pct": 46.59
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2949,
+    "pct": 15.15
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 5671,
+    "pct": 26.22
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 3553,
+    "pct": 22.1
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 7970,
+    "pct": 15.14
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 2882,
+    "pct": 8.75
+   },
+   "EnergyShield": {
+    "before": 458,
+    "after": 826,
+    "pct": 80.35
+   },
+   "Evasion": {
+    "before": 2335,
+    "after": 4766,
+    "pct": 104.11
+   },
+   "EvadeChance": {
+    "before": 21,
+    "after": 34,
+    "pct": 61.9
+   },
+   "DeflectChance": {
+    "before": 3,
+    "after": 15,
+    "pct": 400
+   },
+   "ColdResist": {
+    "before": 46,
+    "after": 51,
+    "pct": 10.87
+   },
+   "LightningResist": {
+    "before": 15,
+    "after": 20,
+    "pct": 33.33
+   }
+  },
+  "C1 谨慎施法 Conservative Casting": {
+   "nodes": [
+    34300
+   ],
+   "points": 3
+  },
+  "C2 收割 Reaping(7344)": {
+   "nodes": [
+    7344
+   ],
+   "points": 2
+  },
+  "C3 狂乱挥击 Frantic Swings": {
+   "nodes": [
+    28441
+   ],
+   "points": 2
+  },
+  "H2 虚空准则+守虚者(守虚者一簇补齐)": {
+   "nodes": [
+    49356,
+    42078
+   ],
+   "points": 4,
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4515.99,
+    "pct": 10.26
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2686,
+    "pct": 4.88
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 5165,
+    "pct": 14.96
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 3236,
+    "pct": 11.2
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 7259,
+    "pct": 4.87
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 2721,
+    "pct": 2.68
+   },
+   "EnergyShield": {
+    "before": 458,
+    "after": 583,
+    "pct": 27.29
+   },
+   "Evasion": {
+    "before": 2335,
+    "after": 2921,
+    "pct": 25.1
+   },
+   "EvadeChance": {
+    "before": 21,
+    "after": 24,
+    "pct": 14.29
+   },
+   "ColdResist": {
+    "before": 46,
+    "after": 51,
+    "pct": 10.87
+   },
+   "LightningResist": {
+    "before": 15,
+    "after": 20,
+    "pct": 33.33
+   }
+  },
+  "G4 攻略防御套: 守虚者一簇+光谱守护+野兽皮肤+灵魂经脉": {
+   "nodes": [
+    49356,
+    42078,
+    34324,
+    59720,
+    52971
+   ],
+   "points": 19,
+   "CombinedDPS": {
+    "before": 1647.59,
+    "after": 1719.79,
+    "pct": 4.38
+   },
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 5743.35,
+    "pct": 40.22
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2949,
+    "pct": 15.15
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 5671,
+    "pct": 26.22
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 3553,
+    "pct": 22.1
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 7970,
+    "pct": 15.14
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 2882,
+    "pct": 8.75
+   },
+   "EnergyShield": {
+    "before": 458,
+    "after": 826,
+    "pct": 80.35
+   },
+   "Evasion": {
+    "before": 2335,
+    "after": 4299,
+    "pct": 84.11
+   },
+   "EvadeChance": {
+    "before": 21,
+    "after": 32,
+    "pct": 52.38
+   },
+   "DeflectChance": {
+    "before": 3,
+    "after": 12,
+    "pct": 300
+   },
+   "ColdResist": {
+    "before": 46,
+    "after": 51,
+    "pct": 10.87
+   },
+   "LightningResist": {
+    "before": 15,
+    "after": 20,
+    "pct": 33.33
+   }
+  },
+  "P1 探险13点均衡: 砥砺之刃+虚空准则+守虚者+光谱守护+真相揭晓": {
+   "nodes": [
+    53150,
+    49356,
+    42078,
+    34324,
+    17548
+   ],
+   "points": 12,
+   "CombinedDPS": {
+    "before": 1647.59,
+    "after": 2467.62,
+    "pct": 49.77
+   },
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 5110.54,
+    "pct": 24.77
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2929,
+    "pct": 14.37
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 5633,
+    "pct": 25.37
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 3529,
+    "pct": 21.27
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 7916,
+    "pct": 14.36
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 2859,
+    "pct": 7.89
+   },
+   "EnergyShield": {
+    "before": 458,
+    "after": 826,
+    "pct": 80.35
+   },
+   "Evasion": {
+    "before": 2335,
+    "after": 3402,
+    "pct": 45.7
+   },
+   "EvadeChance": {
+    "before": 21,
+    "after": 27,
+    "pct": 28.57
+   },
+   "DeflectChance": {
+    "before": 3,
+    "after": 4,
+    "pct": 33.33
+   },
+   "ColdResist": {
+    "before": 46,
+    "after": 51,
+    "pct": 10.87
+   },
+   "LightningResist": {
+    "before": 15,
+    "after": 20,
+    "pct": 33.33
+   }
+  },
+  "P2 探险13点偏防: 虚空准则+守虚者+光谱守护+野兽皮肤": {
+   "nodes": [
+    49356,
+    42078,
+    34324,
+    59720
+   ],
+   "points": 13,
+   "CombinedDPS": {
+    "before": 1647.59,
+    "after": 1719.79,
+    "pct": 4.38
+   },
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 5516.26,
+    "pct": 34.68
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2929,
+    "pct": 14.37
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 5633,
+    "pct": 25.37
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 3529,
+    "pct": 21.27
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 7916,
+    "pct": 14.36
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 2859,
+    "pct": 7.89
+   },
+   "EnergyShield": {
+    "before": 458,
+    "after": 826,
+    "pct": 80.35
+   },
+   "Evasion": {
+    "before": 2335,
+    "after": 4299,
+    "pct": 84.11
+   },
+   "EvadeChance": {
+    "before": 21,
+    "after": 32,
+    "pct": 52.38
+   },
+   "DeflectChance": {
+    "before": 3,
+    "after": 5,
+    "pct": 66.67
+   },
+   "ColdResist": {
+    "before": 46,
+    "after": 51,
+    "pct": 10.87
+   },
+   "LightningResist": {
+    "before": 15,
+    "after": 20,
+    "pct": 33.33
+   }
+  },
+  "P3 砥砺之刃+虚空准则+守虚者+野兽皮肤": {
+   "nodes": [
+    53150,
+    49356,
+    42078,
+    59720
+   ],
+   "points": 12,
+   "CombinedDPS": {
+    "before": 1647.59,
+    "after": 2181.25,
+    "pct": 32.39
+   },
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4927.39,
+    "pct": 20.3
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2686,
+    "pct": 4.88
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 5165,
+    "pct": 14.96
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 3236,
+    "pct": 11.2
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 7259,
+    "pct": 4.87
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 2721,
+    "pct": 2.68
+   },
+   "EnergyShield": {
+    "before": 458,
+    "after": 583,
+    "pct": 27.29
+   },
+   "Evasion": {
+    "before": 2335,
+    "after": 3819,
+    "pct": 63.55
+   },
+   "EvadeChance": {
+    "before": 21,
+    "after": 30,
+    "pct": 42.86
+   },
+   "DeflectChance": {
+    "before": 3,
+    "after": 4,
+    "pct": 33.33
+   },
+   "ColdResist": {
+    "before": 46,
+    "after": 51,
+    "pct": 10.87
+   },
+   "LightningResist": {
+    "before": 15,
+    "after": 20,
+    "pct": 33.33
+   }
+  }
+ },
+ "variants_blade_of_night": {
+  "O1 砥砺之刃 Honed Blade": {
+   "nodes": [
+    53150
+   ],
+   "points": 3,
+   "CombinedDPS": {
+    "before": 2200.37,
+    "after": 2893.29,
+    "pct": 31.49
+   }
+  },
+  "O2 风暴浪潮 Storm Swell": {
+   "nodes": [
+    336
+   ],
+   "points": 2,
+   "CombinedDPS": {
+    "before": 2200.37,
+    "after": 2379.15,
+    "pct": 8.13
+   }
+  },
+  "O3 物质固化 Material Solidification": {
+   "nodes": [
+    27513
+   ],
+   "points": 4,
+   "CombinedDPS": {
+    "before": 2200.37,
+    "after": 2657.6,
+    "pct": 20.78
+   }
+  },
+  "O4 真相揭晓 Moment of Truth": {
+   "nodes": [
+    17548
+   ],
+   "points": 1,
+   "CombinedDPS": {
+    "before": 2200.37,
+    "after": 2561.08,
+    "pct": 16.39
+   }
+  },
+  "O5 暗杀 Assassinate(通用数据名 Crashing Wave)": {
+   "nodes": [
+    34168
+   ],
+   "points": 2,
+   "CombinedDPS": {
+    "before": 2200.37,
+    "after": 2380.02,
+    "pct": 8.16
+   }
+  },
+  "D6 思维脉轮 Chakra of Thought": {
+   "nodes": [
+    29306
+   ],
+   "points": 5,
+   "CombinedDPS": {
+    "before": 2200.37,
+    "after": 2518.38,
+    "pct": 14.45
+   },
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4400.43,
+    "pct": 7.44
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2734,
+    "pct": 6.76
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 4797,
+    "pct": 6.77
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 3107,
+    "pct": 6.77
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 7390,
+    "pct": 6.76
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 2847,
+    "pct": 7.43
+   }
+  },
+  "D5 强化反应+野兽皮肤": {
+   "nodes": [
+    51707,
+    59720
+   ],
+   "points": 7,
+   "CombinedDPS": {
+    "before": 2200.37,
+    "after": 2316.86,
+    "pct": 5.29
+   },
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4600.05,
+    "pct": 12.31
+   },
+   "Evasion": {
+    "before": 2335,
+    "after": 3699,
+    "pct": 58.42
+   }
+  },
+  "包A 防守": {
+   "nodes": [
+    49356,
+    51891,
+    7344,
+    53941
+   ],
+   "points": 12,
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 5506.42,
+    "pct": 34.44
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 3101,
+    "pct": 21.09
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 5963,
+    "pct": 32.72
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 3736,
+    "pct": 28.38
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 8381,
+    "pct": 21.08
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 3173,
+    "pct": 19.74
+   },
+   "EnergyShield": {
+    "before": 458,
+    "after": 618,
+    "pct": 34.93
+   },
+   "Evasion": {
+    "before": 2335,
+    "after": 3348,
+    "pct": 43.38
+   },
+   "ColdResist": {
+    "before": 46,
+    "after": 51,
+    "pct": 10.87
+   },
+   "LightningResist": {
+    "before": 15,
+    "after": 20,
+    "pct": 33.33
+   }
+  },
+  "包B 均衡": {
+   "nodes": [
+    49356,
+    53150,
+    7344,
+    29306
+   ],
+   "points": 13,
+   "CombinedDPS": {
+    "before": 2200.37,
+    "after": 3311.47,
+    "pct": 50.5
+   },
+   "TotalEHP": {
+    "before": 4095.89,
+    "after": 4843,
+    "pct": 18.24
+   },
+   "PhysicalMaximumHitTaken": {
+    "before": 2561,
+    "after": 2859,
+    "pct": 11.64
+   },
+   "ColdMaximumHitTaken": {
+    "before": 4493,
+    "after": 5499,
+    "pct": 22.39
+   },
+   "LightningMaximumHitTaken": {
+    "before": 2910,
+    "after": 3445,
+    "pct": 18.38
+   },
+   "FireMaximumHitTaken": {
+    "before": 6922,
+    "after": 7728,
+    "pct": 11.64
+   },
+   "ChaosMaximumHitTaken": {
+    "before": 2650,
+    "after": 2918,
+    "pct": 10.11
+   },
+   "EnergyShield": {
+    "before": 458,
+    "after": 583,
+    "pct": 27.29
+   },
+   "Evasion": {
+    "before": 2335,
+    "after": 2921,
+    "pct": 25.1
+   },
+   "ColdResist": {
+    "before": 46,
+    "after": 51,
+    "pct": 10.87
+   },
+   "LightningResist": {
+    "before": 15,
+    "after": 20,
+    "pct": 33.33
+   }
+  },
+  "包C 进攻": {
+   "nodes": [
+    53150,
+    336,
+    17548,
+    27513,
+    34168
+   ],
+   "points": 12,
+   "CombinedDPS": {
+    "before": 2200.37,
+    "after": 4541.78,
+    "pct": 106.41
+   }
+  }
+ },
+ "warnings": [
+  "引擎不模拟:Reaper's Touch 叠层、月神强化、日蚀、Shade 多段、伏击/致盲/高度警戒等条件加成;武器组 II 的天赋在组 I 生效时不计",
+  "TotalEHP 含闪避/偏斜期望,单次承伤看 MaximumHitTaken",
+  "精魂显示为负是双武器组导入的已知假象",
+  "任务奖励(含抗性、生命、精魂)未计入,实际抗性可能高于面板",
+  "暗影出生区 7 个节点与武僧同位置不同名,节点名以引擎 overrides 为准(如 63064 = From the Shadows,34168 = Assassinate,7344 = Reaping)",
+  "Moment of Truth 的条件(近期未暴击)引擎按恒成立计算,实战只对起手一击成立"
+ ],
+ "recommended": {
+  "order": [
+   {
+    "step": 1,
+    "node": "First Principle of the Hollow / 虛空的第一準則",
+    "id": 49356,
+    "points": 3
+   },
+   {
+    "step": 2,
+    "node": "The Hollowkeeper / 守虛者",
+    "id": 42078,
+    "points": 1,
+    "note": "需先点 49356"
+   },
+   {
+    "step": 3,
+    "node": "Honed Blade / 砥礪之刃",
+    "id": 53150,
+    "points": 3
+   },
+   {
+    "step": 4,
+    "node": "Spectral Ward / 光譜守護",
+    "id": 34324,
+    "points": 4
+   }
+  ],
+  "result_11pt": "防御数值同 P1(P1 多 1 点 Moment of Truth,只影响伤害):TotalEHP 5110.54(+24.8%),物理/冰/电单次承伤 2929/5633/3529,ES 826,闪避 3402(27%);伤害按 Honed Blade 单点 +30.4%(Shadow Assault)/ +31.5%(Blade of Night)"
+ }
+}

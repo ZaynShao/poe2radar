@@ -1,6 +1,6 @@
 # 数据新鲜度
 
-- 检查时间:2026-12-20T22:53Z(在 GitHub Actions 上跑;登记表 data/ref/sources.yaml,程序 poe2radar/freshness.py)
+- 检查时间:2026-12-21T02:06Z(在 GitHub Actions 上跑;登记表 data/ref/sources.yaml,程序 poe2radar/freshness.py)
 - 结果:落后 7 个、等上游 1 个、最新 5 个
 
 ## 要处理
@@ -22,7 +22,7 @@
 
 ## 等上游
 
-- **Mac 模拟引擎里的 PoB2 数据(dev 提交)**:我们 3d6df1a6,上游 fe64d19f4060。上游比我们多 80 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。
+- **Mac 模拟引擎里的 PoB2 数据(dev 提交)**:我们 3d6df1a6,上游 4ca8cb203a52。上游比我们多 81 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。
 
 ## 最新
 
@@ -30,7 +30,7 @@
 |---|---|---|
 | 说明书词缀权重(Craft of Exile) | 1797218034 | 1797218034 |
 | 说明书繁中名称(Exiled Exchange 2) | v1.0.104 | v1.0.104 |
-| 交易网站元数据(items/stats/filters/leagues/static) | 2026-12-20T14:05Z(9 小时前) | ≤30 小时 |
-| poe.ninja 价格快照 | 2026-12-20T21:33Z(1 小时前) | ≤9 小时 |
+| 交易网站元数据(items/stats/filters/leagues/static) | 2026-12-20T14:05Z(12 小时前) | ≤30 小时 |
+| poe.ninja 价格快照 | 2026-12-21T02:05Z(0 小时前) | ≤9 小时 |
 | NeverSink 基础过滤器 | 1.0.1a | 1.0.1a |
 

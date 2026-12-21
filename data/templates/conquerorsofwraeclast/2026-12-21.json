@@ -554,6 +554,21 @@
     "divine": 1.0,
     "exalted": 0.002991924679293796
    }
+  },
+  {
+   "capped": false,
+   "div_ex": 321.08009108287416,
+   "errors": [],
+   "rate": {},
+   "requests": 1,
+   "results": [],
+   "stopped": "NetworkError: URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+   "ts": "2026-12-21T08:05:37Z",
+   "unit_div": {
+    "chaos": 0.04397046667132309,
+    "divine": 1.0,
+    "exalted": 0.003114487717464517
+   }
   }
  ]
 }

@@ -9,27 +9,28 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-20T12:03:42Z",
+  "fetched_at": "2026-12-21T02:10:55Z",
   "league": "Conquerors of Wraeclast",
-  "level": 77
+  "level": 82
  },
  "current": {
   "Amulet": {
-   "base": "Jade Amulet",
+   "base": "Azure Amulet",
    "class": "Amulet",
    "explicits": [
-    "+121 to Accuracy Rating",
-    "+134 to maximum Life",
-    "+33 to Spirit",
-    "12% increased Rarity of Items found",
-    "+24 to Strength",
-    "+20 to Dexterity"
+    "+171 to Accuracy Rating",
+    "+31 to Spirit",
+    "15% increased Rarity of Items found",
+    "+1 to Level of all Melee Skills",
+    "28% increased Critical Damage Bonus",
+    "+35% to Lightning Resistance"
    ],
-   "ilvl": 71,
+   "ilvl": 80,
    "implicits": [
-    "+10 to Dexterity"
+    "{enchant}Allocates Tempered Defences",
+    "28% increased Mana Regeneration Rate"
    ],
-   "name": "Spirit Idol",
+   "name": "Corruption Collar",
    "rarity": "RARE"
   },
   "Belt": {
@@ -53,67 +54,77 @@
    "rarity": "UNIQUE"
   },
   "Body Armour": {
-   "base": "Falconer's Jacket",
+   "base": "Umbral Garb",
    "class": "Body Armour",
    "explicits": [
-    "{desecrated}+129 to Evasion Rating",
-    "{desecrated}+39 to maximum Energy Shield",
-    "{desecrated}+240 to maximum Life",
-    "{desecrated}+33 to Spirit",
-    "{desecrated}+31% to Fire Resistance",
-    "{desecrated}+14% to Cold Resistance",
-    "{desecrated}51% reduced Poison Duration on you",
-    "Corrupted"
+    "+148 to Evasion Rating",
+    "+45 to maximum Energy Shield",
+    "+27% to Fire Resistance",
+    "+21% to Cold Resistance",
+    "Gain Deflection Rating equal to 23% of Evasion Rating",
+    "41% increased Evasion and Energy Shield",
+    "+43 to maximum Life",
+    "77% increased Evasion and Energy Shield",
+    "36% increased Armour, Evasion and Energy Shield",
+    "Bonded: +40 to maximum Life",
+    "Bonded: +40 to maximum Mana"
    ],
-   "ilvl": 80,
+   "ilvl": 78,
    "implicits": [
-    "{enchant}{rune}54% increased Armour, Evasion and Energy Shield",
-    "{enchant}{rune}Bonded: +60 to maximum Life",
-    "{enchant}{rune}Bonded: +60 to maximum Mana",
-    "5% increased Movement Speed"
+    "Gain Accuracy Rating equal to your Intelligence"
    ],
-   "name": "Sorrow Coat",
+   "name": "Rune Keep",
    "rarity": "RARE"
   },
   "Boots": {
-   "base": "Runeforged Embroidered Boots",
+   "base": "Quickslip Shoes",
    "class": "Boots",
    "explicits": [
-    "25% increased Movement Speed",
-    "+127 to maximum Life",
-    "+70 to maximum Mana",
-    "+19% to Fire Resistance",
-    "+40% to Cold Resistance",
-    "+71 to Stun Threshold"
+    "30% increased Movement Speed",
+    "+78 to Evasion Rating",
+    "+23 to maximum Energy Shield",
+    "21% increased Evasion and Energy Shield",
+    "+22% to Fire Resistance",
+    "+38% to Cold Resistance",
+    "+36 to Stun Threshold",
+    "50% reduced Chill Duration on you"
    ],
-   "ilvl": 71,
-   "implicits": [],
-   "name": "Woe Hoof",
+   "ilvl": 81,
+   "implicits": [
+    "{enchant}{rune}18% increased Armour, Evasion and Energy Shield",
+    "{enchant}{rune}Bonded: +20 to maximum Life",
+    "{enchant}{rune}Bonded: +20 to maximum Mana"
+   ],
+   "name": "Dread Urge",
    "rarity": "RARE"
   },
   "Charm 1": {
-   "base": "Amethyst Charm",
+   "base": "Dousing Charm",
    "class": "UtilityFlask",
    "explicits": [
-    "23% increased Duration"
+    "21% Chance to gain a charge when you kill an enemy",
+    "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to 500% of your maximum Life"
+   ],
+   "ilvl": 68,
+   "implicits": [
+    "Used when you become Ignited"
+   ],
+   "name": "Beira's Anguish",
+   "rarity": "UNIQUE"
+  },
+  "Charm 2": {
+   "base": "Antidote Charm",
+   "class": "UtilityFlask",
+   "explicits": [
+    "Recover Life equal to 51% of Mana Flask's Recovery Amount when used",
+    "Recover Mana equal to 19% of Life Flask's Recovery Amount when used"
    ],
    "ilvl": 71,
    "implicits": [
-    "Used when you take Chaos damage from a Hit"
+    "Used when you become Poisoned"
    ],
-   "name": "Analyst's Amethyst Charm",
-   "rarity": "MAGIC"
-  },
-  "Charm 2": {
-   "base": "Thawing Charm",
-   "class": "UtilityFlask",
-   "explicits": [],
-   "ilvl": 27,
-   "implicits": [
-    "Used when you become Frozen"
-   ],
-   "name": "Thawing Charm",
-   "rarity": "NORMAL"
+   "name": "Arakaali's Gift",
+   "rarity": "UNIQUE"
   },
   "Charm 3": {
    "base": "Staunching Charm",
@@ -185,9 +196,9 @@
    ],
    "ilvl": 69,
    "implicits": [
+    "{enchant}{rune}18% increased Armour, Evasion and Energy Shield",
     "{enchant}{rune}Bonded: +20 to maximum Life",
-    "{enchant}{rune}Bonded: +20 to maximum Mana",
-    "{enchant}{rune}+18% to Fire Resistance"
+    "{enchant}{rune}Bonded: +20 to maximum Mana"
    ],
    "name": "Viper Crest",
    "rarity": "RARE"
@@ -196,24 +207,24 @@
    "base": "Prospero's Coin",
    "class": "AssassinCoin",
    "explicits": [
-    "+4 to Maximum Darkness",
-    "Physical Damage with Hits is Lucky"
+    "Gain 59% of Evasion Rating as extra Ailment Threshold",
+    "Empowered Attacks deal 30% increased Damage"
    ],
-   "ilvl": 51,
+   "ilvl": 70,
    "implicits": [],
-   "name": "Prospero's Coin - Weapon Mastery: Conviction",
+   "name": "Prospero's Coin - Polish That Gear",
    "rarity": "MAGIC"
   },
   "Prospero's Coin 2": {
    "base": "Prospero's Coin",
    "class": "AssassinCoin",
    "explicits": [
-    "+11% to Fire Resistance",
-    "Hits with Empowered Attacks Impale"
+    "Strikes deal Splash Damage",
+    "22% increased Global Physical Damage"
    ],
-   "ilvl": 81,
+   "ilvl": 74,
    "implicits": [],
-   "name": "Prospero's Coin - Weapon Mastery: Malice",
+   "name": "Prospero's Coin - Weapon Mastery: Ruin",
    "rarity": "MAGIC"
   },
   "Ring 1": {
@@ -235,69 +246,97 @@
    "rarity": "RARE"
   },
   "Ring 2": {
-   "base": "Lazuli Ring",
+   "base": "Ruby Ring",
    "class": "Ring",
    "explicits": [
-    "Adds 9 to 17 Cold damage to Attacks",
-    "+84 to maximum Life",
-    "+89 to maximum Mana",
-    "+7 to Dexterity",
-    "+18 to Intelligence",
-    "+28% to Fire Resistance"
+    "Adds 5 to 8 Physical Damage to Attacks",
+    "Adds 15 to 23 Cold damage to Attacks",
+    "+116 to maximum Life",
+    "+36% to Fire Resistance",
+    "5.9 Life Regeneration per second",
+    "10% increased Mana Regeneration Rate",
+    "5% increased Light Radius"
    ],
-   "ilvl": 70,
+   "ilvl": 72,
    "implicits": [
-    "+22 to maximum Mana"
+    "+23% to Fire Resistance"
    ],
-   "name": "Entropy Finger",
+   "name": "Oblivion Finger",
    "rarity": "RARE"
   },
   "Weapon 1": {
-   "base": "Parrying Dagger",
+   "base": "Honed Dagger",
    "class": "Dagger",
    "explicits": [
-    "Adds 15 to 24 Physical Damage",
-    "Adds 48 to 69 Cold Damage",
-    "+2 to Level of all Melee Skills",
-    "Gain 28 Mana per enemy killed",
-    "33% increased Critical Hit Chance",
-    "{desecrated}Adds 3 to 114 Lightning Damage"
+    "Adds 4 to 142 Lightning Damage",
+    "Adds 35 to 46 Physical Damage",
+    "Leeches 7.76% of Physical Damage as Mana",
+    "39% increased Critical Hit Chance",
+    "20% increased Physical Damage",
+    "+33 to Accuracy Rating",
+    "25% increased Attack Speed",
+    "18% increased Physical Damage",
+    "Bonded: 20% increased effect of Fully Broken Armour"
    ],
-   "ilvl": 68,
-   "implicits": [
-    "{enchant}{rune}18% increased Physical Damage",
-    "{enchant}{rune}Bonded: 20% increased effect of Fully Broken Armour"
-   ],
-   "name": "Soul Scalpel",
+   "ilvl": 80,
+   "implicits": [],
+   "name": "Blood Impaler",
    "rarity": "RARE"
   },
   "Weapon 1 Swap": {
-   "base": "Falchion",
+   "base": "Sickle Sword",
    "class": "One Hand Sword",
    "explicits": [
-    "70% increased Physical Damage",
-    "Gain 10 Life per enemy killed"
+    "Adds 26 to 42 Physical Damage",
+    "+248 to Accuracy Rating",
+    "11% increased Attack Speed",
+    "28% increased Area of Effect",
+    "Gain Sand-Ingrained after using a Skill from Ready Stance",
+    "Breaks 125 Armour on Hit"
    ],
-   "ilvl": 65,
-   "implicits": [],
-   "name": "Wicked Falchion of Triumph",
-   "rarity": "MAGIC"
+   "ilvl": 81,
+   "implicits": [
+    "25% increased Melee Strike Range with this weapon",
+    "Grants Skill: Level 18 Siege of Sands"
+   ],
+   "name": "Elysium",
+   "rarity": "UNIQUE"
   },
   "Weapon 2": {
-   "base": "Glass Shank",
+   "base": "Cinquedea",
    "class": "Dagger",
    "explicits": [
-    "No Physical Damage",
-    "Adds 8 to 17 Cold Damage",
-    "Hits with this Weapon Impale Frozen Enemies 5 times",
-    "Treat Cold Damage as though it was Physical for determining Impale Magnitude",
-    "Freezes targets with Opening Blows",
-    "50% less Freeze Duration on Enemies"
+    "107% increased Physical Damage",
+    "Leeches 6.7% of Physical Damage as Mana",
+    "Causes 56% increased Stun Buildup",
+    "42% increased Critical Hit Chance",
+    "{desecrated}Adds 51 to 89 Fire Damage",
+    "{crafted}Adds 24 to 42 Physical Damage"
+   ],
+   "ilvl": 65,
+   "implicits": [
+    "{enchant}{rune}18% increased Physical Damage",
+    "{enchant}{rune}Bonded: 20% increased effect of Fully Broken Armour",
+    "Extracts an additional Impale on Hit"
+   ],
+   "name": "Ghoul Etcher",
+   "rarity": "RARE"
+  },
+  "Weapon 2 Swap": {
+   "base": "Vampiric Sword",
+   "class": "One Hand Sword",
+   "explicits": [
+    "Adds 1 to 131 Lightning Damage",
+    "+121 to Accuracy Rating",
+    "+2 to Level of all Melee Skills",
+    "Break 78% increased Armour"
    ],
    "ilvl": 79,
-   "implicits": [],
-   "name": "Winter's Bite",
-   "rarity": "UNIQUE"
+   "implicits": [
+    "Your Strikes are Vampirically Boosted once every 6 seconds"
+   ],
+   "name": "Maelström Razor",
+   "rarity": "RARE"
   }
  },
  "filter": [
@@ -347,7 +386,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": null,
+         "current": 1.0,
          "need": "≥1",
          "need_level": 5,
          "stat": "explicit.stat_9187492",
@@ -379,7 +418,7 @@
         },
         {
          "affix": "prefix",
-         "current": 134.0,
+         "current": null,
          "need": "≥60",
          "need_level": 33,
          "stat": "explicit.stat_3299347043",
@@ -452,7 +491,7 @@
          "zh": "#最大生命"
         }
        ],
-       "current": 134.0,
+       "current": 1.0,
        "need": "任一",
        "need_level": 5,
        "stat": null,
@@ -492,7 +531,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 240.0,
+       "current": 43.0,
        "need": "≥60",
        "need_level": 33,
        "stat": "explicit.stat_3299347043",
@@ -596,7 +635,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": 31.0,
+         "current": 27.0,
          "need": "≥20",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -663,7 +702,7 @@
         },
         {
          "affix": "suffix",
-         "current": 14.0,
+         "current": 21.0,
          "need": "≥20",
          "need_level": 26,
          "stat": "explicit.stat_4220027924",
@@ -796,7 +835,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 31.0,
+       "current": 27.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,
@@ -831,7 +870,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 25.0,
+       "current": 30.0,
        "need": "≥20",
        "need_level": 33,
        "stat": "explicit.stat_2250533757",
@@ -2110,7 +2149,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": null,
+       "current": 5.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_3032590688",
@@ -2184,7 +2223,7 @@
       },
       {
        "affix": "prefix",
-       "current": 84.0,
+       "current": 116.0,
        "need": "≥50",
        "need_level": 24,
        "stat": "explicit.stat_3299347043",
@@ -2253,7 +2292,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": 28.0,
+         "current": 36.0,
          "need": "≥20",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -2453,7 +2492,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 28.0,
+       "current": 36.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,

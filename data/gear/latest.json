@@ -9,7 +9,7 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-21T12:02:19Z",
+  "fetched_at": "2026-12-21T12:09:21Z",
   "league": "Conquerors of Wraeclast",
   "level": 83
  },
@@ -163,6 +163,22 @@
    "implicits": [],
    "name": "Undiluted Ultimate Mana Flask of the Sylvan",
    "rarity": "MAGIC"
+  },
+  "Gloves": {
+   "base": "Sirenscale Gloves",
+   "class": "Gloves",
+   "explicits": [
+    "Adds 10 to 23 Physical Damage to Attacks",
+    "+80 to maximum Mana",
+    "22% increased Critical Hit Chance",
+    "7% increased Attack Speed",
+    "+16% to Lightning Resistance",
+    "{desecrated}96% increased Energy Shield"
+   ],
+   "ilvl": 80,
+   "implicits": [],
+   "name": "Ghoul Palm",
+   "rarity": "RARE"
   },
   "Helmet": {
    "base": "Runeforged Death Mask",
@@ -1195,7 +1211,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": null,
+       "current": 10.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_3032590688",
@@ -1271,7 +1287,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": null,
+         "current": 7.0,
          "need": "≥5",
          "need_level": 1,
          "stat": "explicit.stat_681332047",
@@ -1383,7 +1399,7 @@
          "zh": "#最大生命"
         }
        ],
-       "current": null,
+       "current": 7.0,
        "need": "任一",
        "need_level": 1,
        "stat": null,

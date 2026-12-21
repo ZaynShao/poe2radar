@@ -1,12 +1,12 @@
 {
- "div_ex": 303.82790618433756,
+ "div_ex": 334.2330129233189,
  "last_round": {
   "capped": true,
   "errors": [],
   "requests": 24,
   "results": 8,
   "stopped": null,
-  "ts": "2026-12-20T14:05:55Z"
+  "ts": "2026-12-21T02:05:49Z"
  },
  "league": "Conquerors of Wraeclast",
  "min_list_div": 0.05,
@@ -109,7 +109,7 @@
    "category": "accessory.amulet",
    "exclude_corrupted": true,
    "gate": "trial",
-   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "gate_reason": "样本不足 2 轮(现有 1 轮)",
    "ilvl_min": null,
    "kind": "rare",
    "note": "BM-C1 蓝装单条:+3 = 第 1 档,也是最高档(物等 75+),没有阶梯。不钉底子。+3 全部投射物技能等级 没测(429 后停止)。",
@@ -120,7 +120,81 @@
      "stat": "explicit.stat_124131830"
     }
    ],
-   "steps": {},
+   "steps": {
+    "base": {
+     "acct_top_share": 0.1,
+     "ask1": 3.0,
+     "ask3": 3.0,
+     "ask5": 3.88178,
+     "confidence": "A",
+     "cur_mix": {
+      "chaos": 3,
+      "divine": 7
+     },
+     "disp": 1.2939266666666667,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPzwrCMAzG3yVnGc55kL2KyIhdNgLtWtpUHKPvbqqX7SC55M_3-5JskAQlJ-g38EHYL9BDIpMjPi1BOcHEVih-BbIGGnb1LjUoNPu4HnzQGEpJuw26bEmqXcTIcpQ5nNlAKTp1nMy_DT7GHITGAzuhTVRZhesnKr3_Dq37lxF2D-iAlQZ6B8uGpanA0F6ubdfeurNKX2gzVX_Hat6V8tD4AMgsE-UjAQAA",
+     "fees": [
+      8936,
+      6488,
+      9063,
+      8760,
+      7448,
+      6930,
+      6153,
+      7153,
+      8633,
+      7687,
+      9063,
+      6970,
+      6438,
+      10640,
+      6533,
+      5922,
+      7131,
+      9289,
+      8001,
+      5922
+     ],
+     "filters": [
+      {
+       "min": 3,
+       "stat": "explicit.stat_124131830"
+      }
+     ],
+     "floor_ids": [
+      "7a5aa7030af715f670e5c39a5e3045c50849943e8976e653cc7fa8236d693854",
+      "3a34e49e4da08d59e8821f7ec4731f4d30e85ee8740c37f4ea2512a8261fc3c5",
+      "a32284636ee627179745b5e61666b7106ee4b1836c2b1fa3d867942816948793",
+      "393b0afafd58378cd3d7cd3fd86ba57f8188acdff28625485bc9c1083d2c7de2",
+      "0ea637d21b6e688c34f42f256900cc56b392299bf91edc1674392b586cd88049",
+      "e86447d3bc267fb9f4b9b78e62fb2fc1712218cef16f6f59b6cfc8cff44b08f7",
+      "dc957db8821f288d1f02f141a9ce01dddc285e8e6e4d8f8b6cf406b690fb8eb0",
+      "282f6de5fc68bcba087085fde964e51a1e16a710ecdf64b4a1692322a5c17f17",
+      "4ccbf258ec3b57b68348a2d0c19ee894f5b633a9fa2280751add28d50d56d488",
+      "ceb7df2f018035dbf80d416cb0daac9016521a54c106f1a28918b9a4780c4882"
+     ],
+     "n_dedup": 19,
+     "qf": [
+      2,
+      "divine"
+     ],
+     "qf_div": 2.0,
+     "qp_div": 3.0,
+     "query_id": "H4sIAAAAAAAAA3WPzwrCMAzG3yVnGc55kL2KyIhdNgLtWtpUHKPvbqqX7SC55M_3-5JskAQlJ-g38EHYL9BDIpMjPi1BOcHEVih-BbIGGnb1LjUoNPu4HnzQGEpJuw26bEmqXcTIcpQ5nNlAKTp1nMy_DT7GHITGAzuhTVRZhesnKr3_Dq37lxF2D-iAlQZ6B8uGpanA0F6ubdfeurNKX2gzVX_Hat6V8tD4AMgsE-UjAQAA",
+     "saturated": false,
+     "step": "base",
+     "template": "amulet-blue-spell-level",
+     "total": 1105,
+     "ts": "2026-12-21T02:05:49Z",
+     "verdict": {
+      "price": "2D(同档 7/10 标 D)",
+      "price_div": 2.0,
+      "reason": "可信度 A",
+      "verdict": "值得"
+     },
+     "wall": 3.0
+    }
+   },
    "tag": "法術+3"
   },
   "amulet-plus2-projectiles-res": {
@@ -1903,8 +1977,8 @@
    "base_type": "Heavy Belt",
    "category": "accessory",
    "exclude_corrupted": true,
-   "gate": "trial",
-   "gate_reason": "样本不足 2 轮(现有 1 轮)",
+   "gate": "active",
+   "gate_reason": "最近 2 轮置信度 A/A",
    "ilvl_min": 50,
    "kind": "base",
    "note": "机会石底子;ilvl_min 50 = 底子最低掉落等级(等于不限物品等级)。排除腐化:腐化白板点不了机会石。名字会写成“白50+价”",
@@ -1912,71 +1986,71 @@
    "require": [],
    "steps": {
     "base": {
-     "acct_top_share": 0.05,
-     "ask1": 0.10346,
-     "ask3": 0.10346,
-     "ask5": 0.10346,
+     "acct_top_share": 0.1,
+     "ask1": 0.03961,
+     "ask3": 0.07575,
+     "ask5": 0.07575,
      "confidence": "A",
      "cur_mix": {
-      "chaos": 10
+      "chaos": 1
      },
-     "disp": 1.0,
+     "disp": 1.9123958596314061,
      "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOsQ7CMAxEfwV5ZmBh6cjEXyATXGTJaSLbqVRV-XeSTs3AZr-z724Hc_RiMO2QsnNaYAKjUBTfQlCvMLM46XHgW6bXaT-NAZ2-SbfBB0Mgs06bj6Kyj_qSNKJ0kWWVLkVu_H6rtbHIFv6lJdWSnT6D3YxirfLx3Ks29CRct8uDxKH-ALxUv9rrAAAA",
      "fees": [
+      676,
+      676,
+      704,
+      588,
+      512,
+      508,
       672,
-      672,
+      552,
+      512,
+      676,
       684,
       684,
-      704,
-      680,
-      548,
-      704,
-      544,
-      635,
+      512,
       592,
-      592,
       684,
-      635,
-      632,
+      516,
       672,
-      704,
-      704,
-      704,
-      512
+      588,
+      684,
+      584
      ],
      "filters": [],
      "floor_ids": [
-      "c62486744dbf52417e1b11257eeccc1199ef4a1925659bf43f07f87d1118c491",
-      "d6ae66d3dd3121aef6f8cf026af7c3f8b83d645d63c8d9f8965220bca813bc9a",
-      "ad79c0748f9bc3849e4927b1d7d853e3fc2a2d4bfe4c88e130da6738ac08ed17",
-      "210bc439fcd6ee4fb14ec496551510ca6c79dac0b4b4d7b64fec850579275c3c",
-      "bcae9f46f57b3add39e4a237ddb91b4401a2117cac63a65d96d4ae3bef764a1c",
-      "42abae04ed5b3c3f296d2e8af7fe65744b3d98bd9be1f484710c464100e7318a",
-      "82100231237808710aa5363b9dfbe1499daa1ba25fd02febd9c39374a10773c2",
-      "190c86d99ec8639685c1ba2967b7e2df4ad2af4e986adde480d67053e424a4c5",
-      "ceafd1346560e6279fac6f6ed3dfc05c6ff615d32846651f505ec15a3744ace9",
-      "56f5cd793ff9cb95af2c69555a6ea53fdea6abb5a51b9f886428f8a6a958a668"
+      "9c816aa368a7a8672cf883fa7ab60af447d5470388fd6c56f11b099e059c0d16",
+      "820f61a08978a18c43c722678c5e6cac0da7f9498d28ff7badbc86007aef2290",
+      "720beff21772c8732acd2748ccb481b2e88fa64c22d4f52b3f697dbeca8b0703",
+      "09824b80731ae9add505bd31865a5d3191ff56caefa63e4d592c2822eeb77fe4",
+      "6d3291878632be68fb2506f66547f6a5ae004cfb189eaeca3267bd1ffe6e6d77",
+      "443b3e3b54054774a9b1c17397c8bfdf08cb6efe6fdb14435e6d7c81727c78fd",
+      "acee33bde8a73db6ce4c08fc0edd135db931cdb62b9ed6fbd8c3985165ad8953",
+      "72daeb510ceb47a9782fe76ed9cec34686d785ac1bb9256efae7c56a67fd745c",
+      "6577535e14dbc35624387446c4938c6086731b957ee72b01c9370d468483b835",
+      "e62dab2e24c795c400b7421efe6cc1091403dd5dc99fc5b0566f3bb7426e026a"
      ],
-     "n_dedup": 20,
+     "n_dedup": 19,
      "qf": [
       1,
       "chaos"
      ],
-     "qf_div": 0.054606013871289424,
-     "qp_div": 0.10346,
+     "qf_div": 0.04293544732960113,
+     "qp_div": 0.07575,
      "query_id": "H4sIAAAAAAAAA3WOsQ7CMAxEfwV5ZmBh6cjEXyATXGTJaSLbqVRV-XeSTs3AZr-z724Hc_RiMO2QsnNaYAKjUBTfQlCvMLM46XHgW6bXaT-NAZ2-SbfBB0Mgs06bj6Kyj_qSNKJ0kWWVLkVu_H6rtbHIFv6lJdWSnT6D3YxirfLx3Ks29CRct8uDxKH-ALxUv9rrAAAA",
      "saturated": false,
      "step": "base",
      "template": "base-heavy-belt",
      "total": 10000,
-     "ts": "2026-12-20T02:06:19Z",
+     "ts": "2026-12-21T02:05:49Z",
      "verdict": {
-      "price": "1C(同档 10/10 标 C)",
-      "price_div": 0.054606013871289424,
-      "reason": "可信度 A",
-      "verdict": "值得"
+      "price": null,
+      "price_div": 0.04293544732960113,
+      "reason": "快速成交价低于最低挂单价 0.05 Div",
+      "verdict": "不值得"
      },
-     "wall": 0.10346
+     "wall": 0.07575
     }
    },
    "tag": null
@@ -5364,7 +5438,7 @@
    "category": "armour.boots",
    "exclude_corrupted": true,
    "gate": "trial",
-   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "gate_reason": "样本不足 2 轮(现有 1 轮)",
    "ilvl_min": null,
    "kind": "rare",
    "note": "BM-C1 蓝装单条:35% = 第 1 档,也是最高档(物等 82+),没有阶梯。只钉絲克瑪便鞋;别的底子的 35% 移速见 boots-tasalian-blue-ms35 的 note。30% 没在这个底子上查。",
@@ -5375,7 +5449,81 @@
      "stat": "explicit.stat_2250533757"
     }
    ],
-   "steps": {},
+   "steps": {
+    "base": {
+     "acct_top_share": 0.15,
+     "ask1": 1.5844,
+     "ask3": 2.0,
+     "ask5": 2.0,
+     "confidence": "A",
+     "cur_mix": {
+      "chaos": 2,
+      "divine": 8
+     },
+     "disp": 1.2623074981065388,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QrCMAxFf0XyLEMcQ_A3fBSRrGYabO1IU1Gk_26qCNuDby2559zkBUlRc4LtC-KoHG-whUQuC_aeoCxhYK8kn4A-RzpO_pOnQ6VzlOfMgxJilqaPUVNVCQrrPBLwzA5KsWng5P7Zo0gelU4zdkCfqLIG1yssuv8uWbtvJ5gsbwM2GugxenasTQWO63W36tp2020se0efqRYENnvblXIoh-XPt6PrhQIudia2XihvQu74pDoBAAA",
+     "fees": [
+      9809,
+      8790,
+      10286,
+      9015,
+      10824,
+      10824,
+      10806,
+      9787,
+      9914,
+      9015,
+      8137,
+      8146,
+      9015,
+      11038,
+      8700,
+      12204,
+      9914,
+      9575,
+      9015,
+      11038
+     ],
+     "filters": [
+      {
+       "min": 35,
+       "stat": "explicit.stat_2250533757"
+      }
+     ],
+     "floor_ids": [
+      "5919c1c351728ea8680805cd854b9679f3cab4f50a77be205af2ed6864a1bc18",
+      "f509b01b429093f6d96cc442c0259290b9183c1a4bd499d74e53ee8b742ac176",
+      "78e82daca56dafed152632c91a097b118a566659562b6a16560906812c1808a8",
+      "129d3d7fc01c0bc42c7dee57324cbd05beeaf89ac778b3a29e9506e2b21815f7",
+      "d09ba9a145bd572fa1d13672bd278f11915012e3276d7ae298f9676228834e37",
+      "089cdb6d98f4afdb45d541331bbb0b5c533c5d67e7fbc1961ceee4b7b7656bd0",
+      "46e74450483e80f0230ba0b1aec9265a44ab36e72a7e4892703f2bd6bdc9ce1d",
+      "3f6252718851be711a65f743aa65b890b85b9fe3a319036432b118708fcd8939",
+      "c268de31012136b0f03b702c243e1e9208962dc783f4bb9d656e5ded09b1e46f",
+      "f96b8f207d6261802c5e561ee16cb144d1c6ab512ed2863691f5c0ad70436a4a"
+     ],
+     "n_dedup": 16,
+     "qf": [
+      1.5,
+      "divine"
+     ],
+     "qf_div": 1.5,
+     "qp_div": 2.0,
+     "query_id": "H4sIAAAAAAAAA3WP0QrCMAxFf0XyLEMcQ_A3fBSRrGYabO1IU1Gk_26qCNuDby2559zkBUlRc4LtC-KoHG-whUQuC_aeoCxhYK8kn4A-RzpO_pOnQ6VzlOfMgxJilqaPUVNVCQrrPBLwzA5KsWng5P7Zo0gelU4zdkCfqLIG1yssuv8uWbtvJ5gsbwM2GugxenasTQWO63W36tp2020se0efqRYENnvblXIoh-XPt6PrhQIudia2XihvQu74pDoBAAA",
+     "saturated": false,
+     "step": "base",
+     "template": "boots-sekhema-blue-ms35",
+     "total": 178,
+     "ts": "2026-12-21T02:05:49Z",
+     "verdict": {
+      "price": "1.5D(同档 8/10 标 D)",
+      "price_div": 1.5,
+      "reason": "可信度 A",
+      "verdict": "值得"
+     },
+     "wall": 2.0
+    }
+   },
    "tag": "移速35"
   },
   "boots-tasalian-blue-ms35": {
@@ -5383,7 +5531,7 @@
    "category": "armour.boots",
    "exclude_corrupted": true,
    "gate": "trial",
-   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "gate_reason": "样本不足 2 轮(现有 1 轮)",
    "ilvl_min": null,
    "kind": "rare",
    "note": "BM-C1 蓝装单条:35% = 第 1 档,也是最高档(物等 82+),没有阶梯。同样的 35% 移速在别的底子上不值钱:龍膚長靴约 0.46 Div、烏鋼鎧靴约 0.25 Div、隱祕護腿约 0.46 Div(存档 016/020/022),所以钉底子。30% 没在这个底子上查。",
@@ -5394,7 +5542,80 @@
      "stat": "explicit.stat_2250533757"
     }
    ],
-   "steps": {},
+   "steps": {
+    "base": {
+     "acct_top_share": 0.15,
+     "ask1": 2.0,
+     "ask3": 2.0,
+     "ask5": 2.0,
+     "confidence": "A",
+     "cur_mix": {
+      "divine": 10
+     },
+     "disp": 1.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPwQrCMAyGX0VyFhFHEfYCvoA3EYldJoF2HWk6lNF3t1WE7eAtIf_3JZkhKmqK0M4QRuUwQAuRbBK8O4K8hZ6dknwC-hrptugXpUWlR5DXyoPiQ5LdPQSNVSUorOuIxwdbyLlMPUf7zx5E0qjUrdgeXaTKFrh-UaKX75F199DB4vgy4EIDPUfHlnVXgdvhYPamaY7mWLITukR1gedib0zO13zd_nxnjOgYh81JCCcq_7wBam74kTsBAAA",
+     "fees": [
+      12204,
+      11038,
+      12204,
+      12204,
+      10286,
+      12204,
+      12204,
+      12204,
+      9015,
+      12204,
+      11038,
+      10824,
+      12204,
+      8641,
+      12204,
+      11038,
+      9787,
+      10824,
+      12204,
+      9015
+     ],
+     "filters": [
+      {
+       "min": 35,
+       "stat": "explicit.stat_2250533757"
+      }
+     ],
+     "floor_ids": [
+      "82c279b2bb4e4c73a3c18cf2c2ffeb97995dc2cd25089b1bff2a36580bdd8b32",
+      "c9db003e35fd092d83fd206f5acf921afc446728143a0eede3dd75df6c9fdf0e",
+      "f2fef7a68fbefce4b81bf33579b542bae1bfb3665e2ce4ee6d1cb95b4b65c452",
+      "f7e7ddb99bb76931abe5afa2a570cb9f67283f67da69c571de7f30b1ffb3cf24",
+      "79019993c1f6f2002b3cdcf6231c2ff8ec06c5cfe8728f69ae2d36e642821f28",
+      "dedcb74eb62f2cf3c06debe692a325b170c15017210f3678a36fdcd5837d6daf",
+      "45cc6530471a0943e47de51cb4b97fd1b00ddcdf5d36ae7fc6124153f738b632",
+      "74fbfbf3136ae1ad6075d1d37a8231a871da2f92fb0e33ac62f32c1c549ea901",
+      "897dfe8d4f946af805c8060a4463a887d4f480a2590e1a7cf9e2541e793454d6",
+      "03852414da30365c0ba8ffa51c2d664fc014b8d3e4a6840443bbf57a407e9079"
+     ],
+     "n_dedup": 17,
+     "qf": [
+      1.5,
+      "divine"
+     ],
+     "qf_div": 1.5,
+     "qp_div": 2.0,
+     "query_id": "H4sIAAAAAAAAA3WPwQrCMAyGX0VyFhFHEfYCvoA3EYldJoF2HWk6lNF3t1WE7eAtIf_3JZkhKmqK0M4QRuUwQAuRbBK8O4K8hZ6dknwC-hrptugXpUWlR5DXyoPiQ5LdPQSNVSUorOuIxwdbyLlMPUf7zx5E0qjUrdgeXaTKFrh-UaKX75F199DB4vgy4EIDPUfHlnVXgdvhYPamaY7mWLITukR1gedib0zO13zd_nxnjOgYh81JCCcq_7wBam74kTsBAAA",
+     "saturated": false,
+     "step": "base",
+     "template": "boots-tasalian-blue-ms35",
+     "total": 153,
+     "ts": "2026-12-21T02:05:49Z",
+     "verdict": {
+      "price": "1.5D(同档 10/10 标 D)",
+      "price_div": 1.5,
+      "reason": "可信度 A",
+      "verdict": "值得"
+     },
+     "wall": 2.0
+    }
+   },
    "tag": "移速35"
   },
   "bow-blue-phys-pct": {
@@ -6807,8 +7028,8 @@
    "base_type": null,
    "category": "weapon.onemace",
    "exclude_corrupted": true,
-   "gate": "trial",
-   "gate_reason": "样本不足 2 轮(现有 1 轮)",
+   "gate": "active",
+   "gate_reason": "最近 2 轮置信度 A/A",
    "ilvl_min": null,
    "kind": "rare",
    "note": "BM-C1 蓝装单条:+4 = 第 1 档,也是最高档(物等 81+),没有阶梯。挂单只有 64 件,量偏少;+3 没查价。不钉底子。",
@@ -6821,36 +7042,36 @@
    ],
    "steps": {
     "base": {
-     "acct_top_share": 0.05,
-     "ask1": 10.0,
-     "ask3": 10.0,
-     "ask5": 11.0,
+     "acct_top_share": 0.1,
+     "ask1": 7.0,
+     "ask3": 11.0,
+     "ask5": 12.0,
      "confidence": "A",
      "cur_mix": {
       "divine": 10
      },
-     "disp": 1.1,
+     "disp": 1.7142857142857142,
      "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QqDMAxF_yXPQ9gQNv2VMSSrUQK1LW26TaT_vuhe9GHkpeHec0gXSIKSE7QL-CDsHbSQyOSIT0tQTjCwFYpbQeZA3W7fPQ0KjT7OB8-bMHhXeUcTmk0WMbIcSxOObKAUTSdO5p_fx5iDUH9gB7SJVlbh9R9avf_O1BBdD7vzNWClgT7BsmGpVqBrzrdr3Vy0-EKbabVPrOq6lIfOF73Npi0fAQAA",
      "fees": [
+      17126,
+      17969,
       13995,
-      13874,
-      13610,
-      17858,
-      13874,
-      12782,
       13493,
-      16074,
-      15843,
-      20039,
+      13493,
+      17229,
+      16556,
       13610,
-      16379,
-      12431,
-      10715,
-      13898,
-      13728,
-      13995,
+      13610,
+      15092,
       16529,
-      11438,
+      13995,
+      15843,
+      14699,
+      17399,
+      12782,
+      16673,
+      15941,
+      12782,
       11438
      ],
      "filters": [
@@ -6860,37 +7081,37 @@
       }
      ],
      "floor_ids": [
-      "99a9fb743abe568b194813c8cda31ce9ea2190dd94430252135168f2f8161eef",
-      "cf46c3b1c8d4dac2d0f9cce51f744134761e650c5999db2becce0bd57250f579",
-      "6f07242b4c2db9b99b8ee24eeafe582d83124bf45dee0adc1bf53e6f2d9fce7b",
-      "29baca250879aa3465776fc7429355ceed942b79830411abf2b20ea2addfe8c7",
-      "2b5767366bae52bff7dc4714be2aa611aba64f8570edbd98a4c7a5448bc18970",
-      "47bc995bbaa3e89d0a8c6e190787a72889d7ad4d786bbd183840cfd7233cc48f",
-      "ae179982ef3d9a20e762a8682877f3d7c28f90705fe241fe962fa74a02fb8c0d",
-      "b5497d7d8a2c301c82fe69385ee03190272974bd6d1c450523097eb1f6ff873d",
-      "705d70773b63d44a7b904ac786bfc82c036a59dabde903dc9a849999ab62b346",
-      "f25505a1f3cd0653e12af989b0ab6e87171666df77ff608f6cf45ea053574d71"
+      "029a842f02075664cd2a6bef454599ad4653b9ad7c6931fbb59c371cafb784ad",
+      "3c6b9ac95c36c38f543143d6d7436845268df353a01ba6d215ae565d8ef11a63",
+      "e92cf6844d6f7c7f61a760091cf4f7a482488b24a019a2861035eeca47dcbac5",
+      "fc5fcdd5c317205362468a12726256f19d4d27012c0b74619b1c768127616317",
+      "07d3585a99a47a722371b1bb9eb696a84becc8bf08e444e73660a27575485404",
+      "b13134d069ce9d09235f4f5d491be47c24e749ecd7d87c3c99e8a61656ab761e",
+      "2cf27a7212b923438e55ac93d429f2b6c8c11e19f1ba988eaf41da7efb4bdb36",
+      "7800e9d6c827e623b6845b96ad57d05a5847914aee0010718246e43023ab600e",
+      "049965b76949979f342c7b04c87d6f3e3d81f557cd14b8aeecd89b652491eb86",
+      "ecc67ae3d0d6614df8edecb7fc6d8d5b6a9238c6b7f0e0c9bf75e70287ab3687"
      ],
-     "n_dedup": 20,
+     "n_dedup": 19,
      "qf": [
-      7,
+      10,
       "divine"
      ],
-     "qf_div": 7.0,
-     "qp_div": 10.0,
+     "qf_div": 10.0,
+     "qp_div": 14.0,
      "query_id": "H4sIAAAAAAAAA3WP0QqDMAxF_yXPQ9gQNv2VMSSrUQK1LW26TaT_vuhe9GHkpeHec0gXSIKSE7QL-CDsHbSQyOSIT0tQTjCwFYpbQeZA3W7fPQ0KjT7OB8-bMHhXeUcTmk0WMbIcSxOObKAUTSdO5p_fx5iDUH9gB7SJVlbh9R9avf_O1BBdD7vzNWClgT7BsmGpVqBrzrdr3Vy0-EKbabVPrOq6lIfOF73Npi0fAQAA",
      "saturated": false,
      "step": "base",
      "template": "onemace-blue-melee-level",
-     "total": 85,
-     "ts": "2026-12-20T14:05:55Z",
+     "total": 86,
+     "ts": "2026-12-21T02:05:49Z",
      "verdict": {
-      "price": "7D(同档 10/10 标 D)",
-      "price_div": 7.0,
+      "price": "10D(同档 10/10 标 D)",
+      "price_div": 10.0,
       "reason": "可信度 A",
       "verdict": "值得"
      },
-     "wall": 10.0
+     "wall": 14.0
     }
    },
    "tag": "近戰+4"
@@ -7499,7 +7720,7 @@
    "category": "weapon.sceptre",
    "exclude_corrupted": true,
    "gate": "trial",
-   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "gate_reason": "样本不足 2 轮(现有 1 轮)",
    "ilvl_min": null,
    "kind": "rare",
    "note": "BM-C1 蓝装单条:+4 = 第 1 档,也是最高档(物等 78+),没有阶梯,约 1 Div。最便宜 20 件里没有 Rattling Sceptre;现有稀有模板 sceptre-rattling-minion-level 因固有技能钉了这个底子,蓝的 Rattling 是否更贵没查。不钉底子。",
@@ -7510,7 +7731,80 @@
      "stat": "explicit.stat_2162097452"
     }
    ],
-   "steps": {},
+   "steps": {
+    "base": {
+     "acct_top_share": 0.05,
+     "ask1": 0.31688,
+     "ask3": 0.31688,
+     "ask5": 0.35649,
+     "confidence": "A",
+     "cur_mix": {
+      "chaos": 10
+     },
+     "disp": 1.125,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0Q6CMAxF_6XPhihBjfyKMaSOQpoMtmxFJWT_bocv8GD60ubec9suEAVlilAv4LywG6GGSGYK-LQE6QAdW6GwGmT21GzmTWtQqHdh3uW8Cb0bi2jIS1jDAgaWvWnAng2kpOrA0fzLdyFMXqjdsR3aSJlVOP-h1vvvTBVxbGFzvgqsNNDHWzYsRQaa8nQpj7drdS7V-0I7UV4wsKZXKT20vhnNsuwiAQAA",
+     "fees": [
+      10017,
+      7890,
+      8768,
+      7984,
+      10128,
+      8716,
+      9263,
+      7320,
+      10577,
+      9263,
+      8398,
+      9263,
+      8200,
+      9332,
+      7529,
+      9332,
+      7890,
+      10886,
+      9275,
+      8247
+     ],
+     "filters": [
+      {
+       "min": 4,
+       "stat": "explicit.stat_2162097452"
+      }
+     ],
+     "floor_ids": [
+      "99e8a5a213614f8fc8d2d08113fa61981ff2e1dc46f7c9ae570a9372b6681d46",
+      "4aa13c6cd56b98e781e362b0adad7b8909f2c805379f492e6663bf31bc7a2587",
+      "b8deed63c9127fc7a73a607c5180d4faf397d6ab32f160ece694c7ebb85fe4a6",
+      "9d370dc1efeb8d4e4cb040c3452d52581d2f742293b82874aeeaa567c6d562cd",
+      "b1a2719d89adec5c0508b034def63e79a26c85bc8e2f056fc41165131727bc83",
+      "23bbf9c8e0b0233d02828703eeb178436ad5f88407c63db3bafc79dd8c7f6d20",
+      "9f9f61545df4e6e0e48c3c65404be1e5ec4c72217bae85f7dd3de3a9398ad867",
+      "b356d9a02cdb9ce3714d50a6459a71c5eda390849970b19de767592269d0335e",
+      "234f54d56bc8e2ec93a720275ed0ad66303143d9f537606e24acf8d937d93b5f",
+      "b659654dccddf60c13aa750e1d410169a18629c57af76dcd31299f5778b03334"
+     ],
+     "n_dedup": 20,
+     "qf": [
+      7,
+      "chaos"
+     ],
+     "qf_div": 0.3005481313072079,
+     "qp_div": 0.31688,
+     "query_id": "H4sIAAAAAAAAA3WP0Q6CMAxF_6XPhihBjfyKMaSOQpoMtmxFJWT_bocv8GD60ubec9suEAVlilAv4LywG6GGSGYK-LQE6QAdW6GwGmT21GzmTWtQqHdh3uW8Cb0bi2jIS1jDAgaWvWnAng2kpOrA0fzLdyFMXqjdsR3aSJlVOP-h1vvvTBVxbGFzvgqsNNDHWzYsRQaa8nQpj7drdS7V-0I7UV4wsKZXKT20vhnNsuwiAQAA",
+     "saturated": false,
+     "step": "base",
+     "template": "sceptre-blue-minion-level",
+     "total": 1757,
+     "ts": "2026-12-21T02:05:49Z",
+     "verdict": {
+      "price": "7C(同档 10/10 标 C)",
+      "price_div": 0.3005481313072079,
+      "reason": "可信度 A",
+      "verdict": "值得"
+     },
+     "wall": 0.31688
+    }
+   },
    "tag": "召喚+4"
   },
   "staff-blue-spell-level": {
@@ -7908,7 +8202,7 @@
    "category": "weapon.twosword",
    "exclude_corrupted": true,
    "gate": "trial",
-   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "gate_reason": "样本不足 2 轮(现有 1 轮)",
    "ilvl_min": null,
    "kind": "rare",
    "note": "BM-C1 蓝装单条:+5 = 第 1 档,也是最高档(物等 81+),没有阶梯。+4 没在双手剑上查价。不钉底子。",
@@ -7919,7 +8213,80 @@
      "stat": "explicit.stat_9187492"
     }
    ],
-   "steps": {},
+   "steps": {
+    "base": {
+     "acct_top_share": 0.05,
+     "ask1": 3.0,
+     "ask3": 3.0,
+     "ask5": 3.0,
+     "confidence": "A",
+     "cur_mix": {
+      "divine": 10
+     },
+     "disp": 1.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QrCMAxF_yXPMlAU3X5FZMQuG4FuLW3qHKP_bqov24PkJeHec5OsEAUlRWhWcF7YTdBAJJMCPi1BPkDPVih8DbJ4ajfzpjUoNLiw7HJmQu-mSmYXZxe6khYwsOxdIw5sIGdVR47m3wIXQvJC3Y7t0UYqrMLlEbXef3eqiFMHm_tVYKWB3t6yYakK0NbH2_Vcn9T4QpuopI-s0ZecH1ofjWY5hiABAAA",
+     "fees": [
+      19676,
+      21827,
+      18702,
+      17562,
+      19671,
+      16017,
+      14279,
+      23300,
+      19472,
+      20750,
+      18635,
+      21572,
+      21827,
+      20021,
+      16979,
+      12989,
+      21827,
+      18024,
+      16535,
+      15513
+     ],
+     "filters": [
+      {
+       "min": 5,
+       "stat": "explicit.stat_9187492"
+      }
+     ],
+     "floor_ids": [
+      "448e350999ee451cc580a8ed1f806c869dc4bee0ca4b32296b307638e26704c3",
+      "62adbbf5bf154add4579e685d3a0165eea8469fe14f88a3f230dc0a610b1a94b",
+      "9cd790261e7b50deff9d89f63b6cf1a80d10e0380234f36a04bc9559a0a62021",
+      "1b63b9195f38feffe084383601c6105ce450b061aa246f2af698b1f2b7b919d8",
+      "515993d97660478e0fb4e657fd7981c8082fe663bda2ff5c993055953d741f2f",
+      "91cab9a35b240a40d032ab2bd0aae20abde89ea728c287d11edc7186434e6887",
+      "d4b40913868251b56471ff9853386b2ca4d88d6a203fea5fbc360c14075527b9",
+      "b5b1fe49770edd9e9ecb18200ecec0b11831a460af9df8c9c1597572255d8543",
+      "5c5e9619004a97ad8f8e21b594f3dedfe9f9a71df005dc0db4bd043fdac34aa6",
+      "fe1d5363e5720a993391431e14a801fbc22ea7b2a6bda4a0191c2a95bc3ba0ec"
+     ],
+     "n_dedup": 20,
+     "qf": [
+      2,
+      "divine"
+     ],
+     "qf_div": 2.0,
+     "qp_div": 3.0,
+     "query_id": "H4sIAAAAAAAAA3WP0QrCMAxF_yXPMlAU3X5FZMQuG4FuLW3qHKP_bqov24PkJeHec5OsEAUlRWhWcF7YTdBAJJMCPi1BPkDPVih8DbJ4ajfzpjUoNLiw7HJmQu-mSmYXZxe6khYwsOxdIw5sIGdVR47m3wIXQvJC3Y7t0UYqrMLlEbXef3eqiFMHm_tVYKWB3t6yYakK0NbH2_Vcn9T4QpuopI-s0ZecH1ofjWY5hiABAAA",
+     "saturated": false,
+     "step": "base",
+     "template": "twosword-blue-melee-level",
+     "total": 820,
+     "ts": "2026-12-21T02:05:49Z",
+     "verdict": {
+      "price": "2D(同档 10/10 标 D)",
+      "price_div": 2.0,
+      "reason": "可信度 A",
+      "verdict": "值得"
+     },
+     "wall": 3.0
+    }
+   },
    "tag": "近戰+5"
   },
   "twosword-blue-phys-pct": {
@@ -7927,7 +8294,7 @@
    "category": "weapon.twosword",
    "exclude_corrupted": true,
    "gate": "trial",
-   "gate_reason": "样本不足 2 轮(现有 0 轮)",
+   "gate_reason": "样本不足 2 轮(现有 1 轮)",
    "ilvl_min": null,
    "kind": "rare",
    "note": "BM-C1 蓝装单条:require ≥155 = 第 2 档(物等 75+),约 4 Div;ladder 170 = 第 1 档(物等 82+),价未知。不钉底子。",
@@ -7938,14 +8305,87 @@
      "stat": "explicit.stat_1509134228"
     }
    ],
-   "steps": {},
+   "steps": {
+    "base": {
+     "acct_top_share": 0.05,
+     "ask1": 1.0,
+     "ask3": 3.0,
+     "ask5": 3.0,
+     "confidence": "B",
+     "cur_mix": {
+      "divine": 10
+     },
+     "disp": 3.0,
+     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0Q6CMAxF_6XPhghKovyKMaaOQpoMtmxFJGT_bqcv8GD60ubec9uuEAVlitCs4LywG6GBSGYK-LQE6QAdW6HwNcji6bGZN61Bod6FZZczE3o3FjK7OLvQ5rSAgWXvGrBnAympOnA0_xa4ECYv1O7YDm2kzCqcH1Hr7Xeniji2sLlfBVYa6O0tG5YiA4-yPl7L07mqLup9oZ0oLxhY08u6Tumu9QFsmMD3JQEAAA",
+     "fees": [
+      15954,
+      19058,
+      19707,
+      13665,
+      21753,
+      20484,
+      22989,
+      19871,
+      11727,
+      22424,
+      17655,
+      20648,
+      18804,
+      20810,
+      21630,
+      27221,
+      22424,
+      16133,
+      19707,
+      21753
+     ],
+     "filters": [
+      {
+       "min": 155,
+       "stat": "explicit.stat_1509134228"
+      }
+     ],
+     "floor_ids": [
+      "cab28de58ed91740e4dd787f060f309bdfed03c2a1dbf0a7680394e35937b500",
+      "80a17198993892c6f330c7fbd7159269074635140e596d8bea91a553be5e2366",
+      "4a528308c36edb7f5e698c6d3010c92c8f970b92f4dfb6a572715890ec789bb1",
+      "b3169b404e5a121416039fc2bf304e7e5384a7f4cf9cc75a3dd6a268cb922447",
+      "8fead25a8c516a0703cde321fe7f9a3aea50f514f09598005f2135e857977cd4",
+      "b849aa0ce8d8c20777044752e586e17b42968b924d88326125818f4b850d50cf",
+      "5bfc936db52a94468363d7b74851c9e521dc48458b049747380bd0eb01c39a44",
+      "14baeb0e6455a7e156cea931ed7ee2505e7e009ebb8e7f01066febe882228d20",
+      "96d37af1e55723c28ccfbc40cb132c9005c03833c73b60e44f2d26d2cd133b50",
+      "e6ab1e392c0dad526fdd70bd8732be3632191a626f7ba7aa0a8f87cccd767222"
+     ],
+     "n_dedup": 20,
+     "qf": [
+      2,
+      "divine"
+     ],
+     "qf_div": 2.0,
+     "qp_div": 3.0,
+     "query_id": "H4sIAAAAAAAAA3WP0Q6CMAxF_6XPhghKovyKMaaOQpoMtmxFJGT_bqcv8GD60ubec9uuEAVlitCs4LywG6GBSGYK-LQE6QAdW6HwNcji6bGZN61Bod6FZZczE3o3FjK7OLvQ5rSAgWXvGrBnAympOnA0_xa4ECYv1O7YDm2kzCqcH1Hr7Xeniji2sLlfBVYa6O0tG5YiA4-yPl7L07mqLup9oZ0oLxhY08u6Tumu9QFsmMD3JQEAAA",
+     "saturated": false,
+     "step": "base",
+     "template": "twosword-blue-phys-pct",
+     "total": 1672,
+     "ts": "2026-12-21T02:05:49Z",
+     "verdict": {
+      "price": "2D(同档 10/10 标 D)",
+      "price_div": 2.0,
+      "reason": "可信度 B",
+      "verdict": "值得"
+     },
+     "wall": 3.0
+    }
+   },
    "tag": "物%"
   }
  },
  "unit_div": {
-  "chaos": 0.046099995905954184,
+  "chaos": 0.04293544732960113,
   "divine": 1.0,
-  "exalted": 0.0032913369037052276
+  "exalted": 0.002991924679293796
  },
- "updated": "2026-12-20T14:05:55Z"
+ "updated": "2026-12-21T02:05:49Z"
 }

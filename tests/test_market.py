@@ -301,3 +301,28 @@ def test_build_query_price_floor_to_look_at_the_expensive_end():
     assert q["query"]["filters"]["trade_filters"]["filters"] == {"price": {"min": 5, "max": 50, "option": "divine"}}
     with pytest.raises(ValueError):
         market.build_query("weapon.dagger", price_min=5)
+
+
+def test_build_query_max_and_exact_pin():
+    q = market.build_query("accessory.ring", mins={"explicit.stat_1": 15, "es": 100, "explicit.stat_2": 5},
+                           maxs={"explicit.stat_1": 15, "es": 120, "explicit.stat_3": 9})["query"]
+    stats = {f["id"]: f["value"] for f in q["stats"][0]["filters"]}
+    assert stats["explicit.stat_1"] == {"min": 15, "max": 15}      # 上下限相同 = 锁死这条数值
+    assert stats["explicit.stat_2"] == {"min": 5}
+    assert stats["explicit.stat_3"] == {"max": 9}                  # 只给上限也行
+    assert q["filters"]["equipment_filters"]["filters"]["es"] == {"min": 100, "max": 120}
+
+
+def test_build_query_rejects_unknown_max():
+    with pytest.raises(ValueError):
+        market.build_query("weapon.dagger", maxs={"damage_per_second": 1})
+
+
+def test_cli_parses_max(monkeypatch, tmp_path):
+    seen = {}
+    monkeypatch.setattr(market, "from_repo", lambda repo, league="auto": ("Lg", RATES, object()))
+    monkeypatch.setattr(market, "run", lambda client, league, query, rates, *a, **kw: seen.update(q=query) or {"rows": [], "total": 0})
+    monkeypatch.setattr(market, "render", lambda rec: "")
+    market.main(["--category", "jewel", "--min", "explicit.stat_1=12", "--max", "explicit.stat_1=12", "--out", str(tmp_path)])
+    f = seen["q"]["query"]["stats"][0]["filters"]
+    assert f == [{"id": "explicit.stat_1", "value": {"min": 12.0, "max": 12.0}}]

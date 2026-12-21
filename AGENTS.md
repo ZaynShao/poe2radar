@@ -80,7 +80,7 @@
   6. **分开下结论。** 区分能同装、纸面闭合（注明第几轮和假设）、对应场景实测跑通。实测前不报覆盖率或承诺续航；把待核项按是否改变选择排序。
 
 ## 分析师工作台（market）
-- CLI：`python -m poe2radar.market --repo <主检出目录> --category weapon.dagger --req-level-max 31 --price-max 5 --currency chaos --fetch 10 --slot "Weapon 1" --main-skill "Shadow Assault" --objective dps_pct --note "这次要验证什么"`。这里只示范参数，不代表长期门槛。只有验证宽筛必要性后才加 `--min dps=<下限>`。
+- CLI：`python -m poe2radar.market --repo <主检出目录> --category weapon.dagger --req-level-max 31 --price-max 5 --currency chaos --fetch 10 --slot "Weapon 1" --main-skill "Shadow Assault" --objective dps_pct --note "这次要验证什么"`。这里只示范参数，不代表长期门槛。只有验证宽筛必要性后才加 `--min dps=<下限>`。`--max 键=值` 是上限，键同 `--min`；同一个键上下限填同一个数就是把这条数值锁死，用来给出只命中某一件的搜索链接（给之前回读命中数）。
 - `ask` 与重启后的 MCP 有同名工具。MCP 没重启或没验证时不宣称可用；独立工作树运行 CLI 时仍用 `--repo` 指向主检出共享限速，公开可复现的输出默认在执行目录 `data/research/market/`。
 - 搜索可不模拟；**做换装模拟必须明确提供槽位、英语主技能与目标**。缺技能先刷新或修导入；读 `load_warnings`、行级警告、DPS 键和基线，发生技能回退、指标缺失或当前有效配置不明时不用该数给建议。001 存档原数为默认攻击，不能拿来证明暗影突袭或夜刃。
 - 卖侧 RR3 离线复核：`python -m poe2radar.sellaxis --archive <单份市场存档> --axis pdps --base "Engraved Knife"`。需要时用需求等级或物品等级参数控制同类样本；离线重放以源采样时间为准，不是新样本。覆盖不全或未知时只列样本，不画价格分布；完整分箱也只描述该查询筛出的挂单，不代表整个市场或成交。材料不足不报新卖价，不据此定模板，也不改每日卖侧模板采样范围。所有外部程序访问只走仓库内批准的工具；手动取已点名参考 build 按 RB 白名单。无交易动作，没有扩大直改 `poe2radar/` 的权限。

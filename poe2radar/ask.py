@@ -175,6 +175,7 @@ class Book:
 
     # g 买家视角搜市场 + 在用户 build 上模拟(与 python -m poe2radar.market 相同;会访问交易站)
     def market(self, category: str, mins: Optional[str] = None, req_level_max: Optional[float] = None,
+               maxs: Optional[str] = None,
                price_max: Optional[float] = None, currency: Optional[str] = None, base: Optional[str] = None,
                slot: Optional[str] = None, fetch: float = 10, note: str = "",
                main_skill: Optional[str] = None, objective: str = "dps_pct") -> Dict:
@@ -183,12 +184,13 @@ class Book:
         from poe2radar import market as mk
         if objective not in mk.OBJECTIVES:
             raise ValueError(f"objective 只能是 {'、'.join(mk.OBJECTIVES)}")
-        lows = {}
-        for kv in (mins or "").split(","):
-            if kv.strip():
-                k, _, v = kv.partition("=")
-                lows[k.strip()] = float(v)
-        query = mk.build_query(category, base_type=base, mins=lows, price_max=price_max, currency=currency,
+        lows, highs = {}, {}
+        for text, into in ((mins, lows), (maxs, highs)):
+            for kv in (text or "").split(","):
+                if kv.strip():
+                    k, _, v = kv.partition("=")
+                    into[k.strip()] = float(v)
+        query = mk.build_query(category, base_type=base, mins=lows, maxs=highs, price_max=price_max, currency=currency,
                                req_level_max=int(req_level_max) if req_level_max is not None else None)
         league, rates, client = mk.from_repo(self.repo)
         code_file, meta = None, None
@@ -240,6 +242,7 @@ TOOLS: List[Dict] = [
                     "模拟的增益是对主技能算的:build 里有技能宝石时必须给 main_skill,没给会直接报错并列出可选技能(不花额度)",
      "params": [("category", "string", True, "交易站类别,如 weapon.dagger、armour.boots、accessory.ring"),
                 ("mins", "string", False, "下限,逗号分隔:装备过滤项(dps、pdps、edps、ar、ev、es…)或词条编号,如 dps=110,explicit.stat_123=65"),
+                ("maxs", "string", False, "上限,逗号分隔,键同 mins;同一个键 mins 和 maxs 填同一个数 = 锁死这条数值,用来做只命中某一件的链接"),
                 ("req_level_max", "number", False, "需求等级上限(一般填角色等级)"),
                 ("price_max", "number", False, "预算上限(要同时给 currency)"),
                 ("currency", "string", False, "预算的货币:chaos / exalted / divine"),

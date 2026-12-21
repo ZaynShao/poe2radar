@@ -41,22 +41,27 @@ OUT = Path("data/research/market")
 def build_query(category: str, rarity: Optional[str] = "rare", base_type: Optional[str] = None,
                 req_level_max: Optional[int] = None, price_max: Optional[float] = None,
                 currency: Optional[str] = None, mins: Optional[Dict[str, float]] = None,
-                exclude_corrupted: bool = True, price_min: Optional[float] = None) -> Dict:
-    """mins 的键:交易站装备过滤项(dps、pdps、edps、ar、ev、es…,见 EQUIP)或词条编号(explicit.stat_X、pseudo.…)。"""
+                exclude_corrupted: bool = True, price_min: Optional[float] = None,
+                maxs: Optional[Dict[str, float]] = None) -> Dict:
+    """mins / maxs 的键:交易站装备过滤项(dps、pdps、edps、ar、ev、es…,见 EQUIP)或词条编号(explicit.stat_X、pseudo.…)。
+    同一个键上下限都给且相等 = 把这条数值锁死(和交易站页面上 min、max 填同一个数一样),用来做只命中某一件的链接。"""
     type_filters = {"category": {"option": category}}
     if rarity:
         type_filters["rarity"] = {"option": rarity}
     filters: Dict[str, Dict] = {"type_filters": {"filters": type_filters}}
     if req_level_max is not None:
         filters["req_filters"] = {"filters": {"lvl": {"max": req_level_max}}}
-    equip, stats = {}, []
-    for k, v in (mins or {}).items():
-        if k in EQUIP:
-            equip[k] = {"min": v}
-        elif "." in k:
-            stats.append({"id": k, "value": {"min": v}})
-        else:
-            raise ValueError(f"不认识的下限 {k}:要么是装备过滤项 {EQUIP},要么是词条编号(如 explicit.stat_123)")
+    equip, stat_vals = {}, {}
+    for bound, vals in (("min", mins), ("max", maxs)):
+        for k, v in (vals or {}).items():
+            if k in EQUIP:
+                equip.setdefault(k, {})[bound] = v
+            elif "." in k:
+                stat_vals.setdefault(k, {})[bound] = v
+            else:
+                raise ValueError(f"不认识的{'下限' if bound == 'min' else '上限'} {k}:"
+                                 f"要么是装备过滤项 {EQUIP},要么是词条编号(如 explicit.stat_123)")
+    stats = [{"id": k, "value": v} for k, v in stat_vals.items()]
     if equip:
         filters["equipment_filters"] = {"filters": equip}
     if price_max is not None or price_min is not None:
@@ -311,6 +316,8 @@ def main(argv=None) -> int:
     ap.add_argument("--price-min", type=float, default=None, help="最低价(要同时给 currency):看贵的那一头")
     ap.add_argument("--currency", default=None)
     ap.add_argument("--min", action="append", default=[], metavar="键=值", help="下限,可多次:dps=110、explicit.stat_X=65")
+    ap.add_argument("--max", action="append", default=[], metavar="键=值",
+                    help="上限,可多次,键同 --min;同一个键 --min 和 --max 填同一个数 = 锁死这条数值(做只命中某一件的链接)")
     ap.add_argument("--fetch", type=int, default=10, help="取回最便宜的多少件(最多 20)")
     ap.add_argument("--slot", default=None, help="给了就在 build 上逐件模拟,如 \"Weapon 1\"")
     ap.add_argument("--build", default=None, help="build 文件(默认 <repo>/data/builds/latest.json)")
@@ -320,12 +327,13 @@ def main(argv=None) -> int:
     ap.add_argument("--note", default="")
     ap.add_argument("--out", default=str(OUT))
     a = ap.parse_args(argv)
-    mins = {}
-    for kv in a.min:
-        k, _, v = kv.partition("=")
-        mins[k] = float(v)
+    mins, maxs = {}, {}
+    for pairs, into in ((a.min, mins), (a.max, maxs)):
+        for kv in pairs:
+            k, _, v = kv.partition("=")
+            into[k] = float(v)
     query = build_query(a.category, a.rarity or None, a.base, a.req_level_max, a.price_max, a.currency, mins,
-                        price_min=a.price_min)
+                        price_min=a.price_min, maxs=maxs)
     league, rates, client = from_repo(Path(a.repo), a.league)
     code_file, meta = None, None
     if a.slot:

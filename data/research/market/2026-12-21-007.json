@@ -1,0 +1,573 @@
+{
+ "baseline": {
+  "dot": 101.2,
+  "dps": 7471.9901867428,
+  "hit": 7370.79
+ },
+ "build": {
+  "fetched_at": "2026-12-21T02:10:55Z",
+  "level": 82,
+  "sha": "c3febab9cfb6",
+  "source": "data/builds/latest.json"
+ },
+ "calls": {
+  "fetch": 2,
+  "search": 1
+ },
+ "id": "2026-12-21-007",
+ "kind": "market",
+ "league": "Conquerors of Wraeclast",
+ "load_warnings": [
+  "[#2401] Disabled 6 inactive weapon-set aura/persistent group(s) (SpiritUnreserved -99 -> -99)."
+ ],
+ "main_skill": "Shadow Assault",
+ "note": "82级刺客:戒指 1(全抗 14、智慧 20、混沌抗 7、物理7-15+冰18-26)的替换件,要求火冰电总抗各>=14、总智慧>=20(智慧需求 75、现有 81),附加物理 T3+ 且附加闪电 T3+,要多少钱、提升多少",
+ "objective": "dps_pct",
+ "query": {
+  "query": {
+   "filters": {
+    "misc_filters": {
+     "filters": {
+      "corrupted": {
+       "option": "false"
+      }
+     }
+    },
+    "req_filters": {
+     "filters": {
+      "lvl": {
+       "max": 82
+      }
+     }
+    },
+    "type_filters": {
+     "filters": {
+      "category": {
+       "option": "accessory.ring"
+      },
+      "rarity": {
+       "option": "nonunique"
+      }
+     }
+    }
+   },
+   "stats": [
+    {
+     "filters": [
+      {
+       "id": "explicit.stat_3032590688",
+       "value": {
+        "min": 12.0
+       }
+      },
+      {
+       "id": "explicit.stat_1754445556",
+       "value": {
+        "min": 22.0
+       }
+      },
+      {
+       "id": "pseudo.pseudo_total_fire_resistance",
+       "value": {
+        "min": 14.0
+       }
+      },
+      {
+       "id": "pseudo.pseudo_total_cold_resistance",
+       "value": {
+        "min": 14.0
+       }
+      },
+      {
+       "id": "pseudo.pseudo_total_lightning_resistance",
+       "value": {
+        "min": 14.0
+       }
+      },
+      {
+       "id": "pseudo.pseudo_total_intelligence",
+       "value": {
+        "min": 20.0
+       }
+      }
+     ],
+     "type": "and"
+    }
+   ],
+   "status": {
+    "option": "securable"
+   }
+  },
+  "sort": {
+   "price": "asc"
+  }
+ },
+ "query_id": "H4sIAAAAAAAAA6WRzW7CMBCE38VnFIUQ0zSvUlWR6yzpSosd7DUCobx71-GSCOgF-bD5mW9mVr6pyIZTVO1N-ZHRO9WqCDYF80Ogpo06IDGEWcDXEbrF--LRGobBh-vKx1gLMcrXIqAbslkwAXktct4lh6ckYVNWwOlFBJ0pj6O5qLapZvERo31VyIeQRoZ-FXYwFOcggfPiIv2675Xrul4t9pUfKLSCy0hokYsMdLtyV-nPct80oj0bkt65FIr7VkptnkLbD13XtdZ6_wBVC2iMkHpf3EfHng3JdgG6ABHFyFl4DK3_562n_h2ecPhlJ9f3jgk6BhIneAZX5TR9y_kDeaIIK4sCAAA",
+ "rows": [
+  {
+   "base": "Prismatic Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "1397d9c354321195bb6ea148ce2650cb913ebbe68269d9b9fb0a5b94bf680762",
+   "ilvl": 81,
+   "name": "Soul Whorl",
+   "pdps": null,
+   "price": "3 chaos",
+   "price_div": 0.12336,
+   "req_level": 59,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.99,
+    "ehp_pct": 5.95,
+    "hit_pct": 4.05,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nSoul Whorl\nPrismatic Ring\nItem Level: 81\nImplicits: 1\n+10% to all Elemental Resistances\nAdds 11 to 19 Physical Damage to Attacks\nAdds 3 to 52 Lightning damage to Attacks\n+32 to Dexterity\n+33 to Intelligence\n+12% to all Elemental Resistances\n+375 to Accuracy Rating\n"
+  },
+  {
+   "base": "Sapphire Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "6a113ce8a01ecfc0c04e13f2d3e4e47d39b40c3b3093d4b7a39bf5ea9d6ca901",
+   "ilvl": 81,
+   "name": "Empyrean Knuckle",
+   "pdps": null,
+   "price": "5 chaos",
+   "price_div": 0.20559999999999998,
+   "req_level": 54,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.26,
+    "ehp_pct": 5.52,
+    "hit_pct": 3.3,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEmpyrean Knuckle\nSapphire Ring\nItem Level: 81\nImplicits: 1\n+20% to Cold Resistance\nAdds 9 to 17 Physical Damage to Attacks\nAdds 3 to 54 Lightning damage to Attacks\n+22 to Intelligence\n+16% to all Elemental Resistances\nLeech 6.46% of Physical Attack Damage as Life\n+142 to Accuracy Rating\n"
+  },
+  {
+   "base": "Lazuli Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "cafa78c75f4926d978aae4007219615165260dd490b0c4e722cd240d5bfaa6fd",
+   "ilvl": 81,
+   "name": "Soul Loop",
+   "pdps": null,
+   "price": "5 chaos",
+   "price_div": 0.20559999999999998,
+   "req_level": 54,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.42,
+    "ehp_pct": -1.33,
+    "hit_pct": 2.45,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nSoul Loop\nLazuli Ring\nItem Level: 81\nImplicits: 1\n+26 to maximum Mana\nAdds 8 to 17 Physical Damage to Attacks\nAdds 2 to 50 Lightning damage to Attacks\n+113 to maximum Mana\n17% increased Cast Speed\n+26 to Intelligence\n+16% to all Elemental Resistances\n"
+  },
+  {
+   "base": "Unset Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "fdceec141d61677f78c44b3db12ff10d238672ea677afdc5b18faa9063742b1d",
+   "ilvl": 74,
+   "name": "Vengeance Knuckle",
+   "pdps": null,
+   "price": "10 chaos",
+   "price_div": 0.41119999999999995,
+   "req_level": 52,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.62,
+    "ehp_pct": -3.54,
+    "hit_pct": 3.67,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nVengeance Knuckle\nUnset Ring\nItem Level: 74\nImplicits: 1\nGrants 1 additional Skill Slot\nAdds 8 to 18 Physical Damage to Attacks\nAdds 1 to 59 Lightning damage to Attacks\n+204 to Accuracy Rating\n+28 to Intelligence\n+14% to all Elemental Resistances\n8 Life Regeneration per second\n"
+  },
+  {
+   "base": "Topaz Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "d69d3ec5f224131fa81253865ec900ef88045c0f4e527d725322c79dcac4fcde",
+   "ilvl": 81,
+   "name": "Grim Coil",
+   "pdps": null,
+   "price": "10 chaos",
+   "price_div": 0.41119999999999995,
+   "req_level": 63,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.21,
+    "ehp_pct": 5.95,
+    "hit_pct": 1.23,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGrim Coil\nTopaz Ring\nItem Level: 81\nImplicits: 1\n+27% to Lightning Resistance\nAdds 9 to 15 Physical Damage to Attacks\nAdds 2 to 42 Lightning damage to Attacks\n37% increased Chaos Damage\n+24 to Intelligence\n+16% to all Elemental Resistances\n66% increased Mana Regeneration Rate\n"
+  },
+  {
+   "base": "Unset Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "cc2bb3739060b0967046a09f7bc5d521fbbd6a8184f7297d0cbbad773ebd36be",
+   "ilvl": 82,
+   "name": "Sorrow Band",
+   "pdps": null,
+   "price": "10 chaos",
+   "price_div": 0.41119999999999995,
+   "req_level": 60,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 5.1,
+    "ehp_pct": 3.41,
+    "hit_pct": 5.17,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nSorrow Band\nUnset Ring\nItem Level: 82\nImplicits: 1\nGrants 1 additional Skill Slot\nAdds 14 to 24 Physical Damage to Attacks\nAdds 1 to 47 Lightning damage to Attacks\n+172 to maximum Mana\n+26 to Intelligence\n+14% to all Elemental Resistances\n+18% to Lightning Resistance\n"
+  },
+  {
+   "base": "Unset Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "1a7dec8447bbc7ba317ac367e1dae61a94ce845db701dd64bb3972ab674c912c",
+   "ilvl": 81,
+   "name": "Kraken Finger",
+   "pdps": null,
+   "price": "11 chaos",
+   "price_div": 0.45231999999999994,
+   "req_level": 60,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 4.46,
+    "ehp_pct": -0.5,
+    "hit_pct": 4.52,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nKraken Finger\nUnset Ring\nItem Level: 81\nImplicits: 1\nGrants 1 additional Skill Slot\nAdds 11 to 14 Physical Damage to Attacks\nAdds 1 to 68 Lightning damage to Attacks\n+119 to Evasion Rating\n+25 to Intelligence\n+15% to all Elemental Resistances\n13.4 Life Regeneration per second\n"
+  },
+  {
+   "base": "Pearl Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "02e37f97751d8ef6d65aff98097f687f9597a044af86209844205cf7e9406b13",
+   "ilvl": 83,
+   "name": "Vortex Grip",
+   "pdps": null,
+   "price": "11 chaos",
+   "price_div": 0.45231999999999994,
+   "req_level": 54,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 4.59,
+    "ehp_pct": -2.45,
+    "hit_pct": 4.65,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nVortex Grip\nPearl Ring\nItem Level: 83\nImplicits: 1\n8% increased Cast Speed\nAdds 10 to 20 Physical Damage to Attacks\nAdds 3 to 57 Lightning damage to Attacks\n15% increased Cast Speed\n+28 to Intelligence\n+15% to all Elemental Resistances\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "f7746ea9941b93acf7b05c1ee2d3c775070a32be73eb3a85e32ae19bc02bab08",
+   "ilvl": 81,
+   "name": "Mind Nail",
+   "pdps": null,
+   "price": "100 exalted",
+   "price_div": 0.30829543691916106,
+   "req_level": 56,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.26,
+    "ehp_pct": 0.59,
+    "hit_pct": 3.31,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nMind Nail\nRuby Ring\nItem Level: 81\nImplicits: 1\n+22% to Fire Resistance\nAdds 9 to 18 Physical Damage to Attacks\nAdds 3 to 52 Lightning damage to Attacks\n+161 to maximum Mana\n+25 to Intelligence\n+15% to all Elemental Resistances\n20% increased Mana Regeneration Rate\n15% increased Light Radius\n"
+  },
+  {
+   "base": "Prismatic Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "ccb02b541fe3b4f3397d9e828c9b07028db45c5dac80307a3491c45ac44a244a",
+   "ilvl": 80,
+   "name": "Damnation Gyre",
+   "pdps": null,
+   "price": "20 chaos",
+   "price_div": 0.8223999999999999,
+   "req_level": 52,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.13,
+    "ehp_pct": 3.37,
+    "hit_pct": 3.17,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDamnation Gyre\nPrismatic Ring\nItem Level: 80\nImplicits: 1\n+7% to all Elemental Resistances\nAdds 9 to 19 Physical Damage to Attacks\nAdds 1 to 51 Lightning damage to Attacks\n+173 to Evasion Rating\n6% increased Rarity of Items found\n+28 to Intelligence\n+10% to all Elemental Resistances\n"
+  },
+  {
+   "base": "Unset Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "0172f983645b284e6d2d4279de63744e692686bd35554f0489134ec4f06cc4e9",
+   "ilvl": 81,
+   "name": "Behemoth Whorl",
+   "pdps": null,
+   "price": "24 chaos",
+   "price_div": 0.98688,
+   "req_level": 54,
+   "sim": {
+    "dot_pct": 11.42,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 4.1,
+    "ehp_pct": -2.45,
+    "hit_pct": 4,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBehemoth Whorl\nUnset Ring\nItem Level: 81\nImplicits: 1\nGrants 1 additional Skill Slot\nAdds 11 to 19 Physical Damage to Attacks\nAdds 1 to 48 Lightning damage to Attacks\n25% increased Fire Damage\n+26 to Intelligence\n+15% to all Elemental Resistances\nGain 49 Life per enemy killed\n"
+  },
+  {
+   "base": "Prismatic Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "a1ea4931e7a59d5c12ab64100258d58d95529dfc527b436abadefa4a97a77b24",
+   "ilvl": 81,
+   "name": "Torment Circle",
+   "pdps": null,
+   "price": "25 chaos",
+   "price_div": 1.028,
+   "req_level": 59,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.01,
+    "ehp_pct": -1.33,
+    "hit_pct": 3.05,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nTorment Circle\nPrismatic Ring\nItem Level: 81\nImplicits: 1\n+7% to all Elemental Resistances\nAdds 10 to 14 Physical Damage to Attacks\nAdds 1 to 58 Lightning damage to Attacks\n+59 to maximum Mana\n+33 to Intelligence\n+9% to all Elemental Resistances\n22% increased Mana Regeneration Rate\n15% increased Light Radius\n"
+  },
+  {
+   "base": "Prismatic Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "23c9128805173fd04fdbd59a6e57a5e09d3692d38cdfe8d804724e1b378abc95",
+   "ilvl": 82,
+   "name": "Victory Eye",
+   "pdps": null,
+   "price": "180 exalted",
+   "price_div": 0.5549317864544899,
+   "req_level": 59,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.19,
+    "ehp_pct": 7.27,
+    "hit_pct": 2.22,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nVictory Eye\nPrismatic Ring\nItem Level: 82\nImplicits: 1\n+8% to all Elemental Resistances\nAdds 11 to 16 Physical Damage to Attacks\nAdds 2 to 44 Lightning damage to Attacks\n+48 to maximum Mana\n+33 to Intelligence\n+15% to all Elemental Resistances\n+22% to Fire Resistance\n"
+  },
+  {
+   "base": "Prismatic Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "853c51d55453612e3f0f12099425bcd4ea2d8ebde89ea7282fd1fa9a441e93d7",
+   "ilvl": 81,
+   "name": "Dire Band",
+   "pdps": null,
+   "price": "30 chaos",
+   "price_div": 1.2335999999999998,
+   "req_level": 60,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.62,
+    "ehp_pct": 8.17,
+    "hit_pct": 3.67,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDire Band\nPrismatic Ring\nItem Level: 81\nImplicits: 1\n+8% to all Elemental Resistances\nAdds 9 to 16 Physical Damage to Attacks\nAdds 1 to 61 Lightning damage to Attacks\n+27 to Intelligence\n+16% to all Elemental Resistances\n20% increased Freeze Buildup if you've consumed an Power Charge Recently\n17% increased Rarity of Items found\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "057e67782b6541eae0692c9dc07001921fa5618d06c02ffd19e85b7e8c7dfee1",
+   "ilvl": 78,
+   "name": "Kraken Knot",
+   "pdps": null,
+   "price": "30 chaos",
+   "price_div": 1.2335999999999998,
+   "req_level": 52,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.26,
+    "ehp_pct": -0.19,
+    "hit_pct": 3.3,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nKraken Knot\nRuby Ring\nItem Level: 78\nImplicits: 1\n+29% to Fire Resistance\nAdds 9 to 17 Physical Damage to Attacks\nAdds 1 to 56 Lightning damage to Attacks\n+163 to Accuracy Rating\n+25 to Intelligence\n+14% to all Elemental Resistances\n+24% to Fire Resistance\n"
+  },
+  {
+   "base": "Topaz Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "b9d6f6b8ede5ede310fa71286118e6a736a434045a8e2875db4c83031d6be16a",
+   "ilvl": 80,
+   "name": "Hate Twirl",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": 54,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 4.11,
+    "ehp_pct": 5.95,
+    "hit_pct": 4.17,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nHate Twirl\nTopaz Ring\nItem Level: 80\nImplicits: 1\n+30% to Lightning Resistance\nAdds 11 to 20 Physical Damage to Attacks\nAdds 2 to 52 Lightning damage to Attacks\n+144 to maximum Mana\n+24 to Dexterity\n+24 to Intelligence\n+16% to all Elemental Resistances\n"
+  },
+  {
+   "base": "Topaz Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "594204acc8ba670a50fae1435e0e649fba61f64ea83c6b9511c8b2492dc81239",
+   "ilvl": 81,
+   "name": "Carrion Knot",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": 60,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.38,
+    "ehp_pct": 6.83,
+    "hit_pct": 3.43,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCarrion Knot\nTopaz Ring\nItem Level: 81\nImplicits: 1\n+20% to Lightning Resistance\nAdds 10 to 20 Physical Damage to Attacks\nAdds 2 to 48 Lightning damage to Attacks\n+169 to maximum Mana\n+29 to Intelligence\n+36% to Fire Resistance\n+25% to Cold Resistance\n"
+  },
+  {
+   "base": "Pearl Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "c28e579cef5f22d9414c1b725f8b30eb9936e29f6a8277d876784a40546d90ca",
+   "ilvl": 81,
+   "name": "Sol Twirl",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": 54,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.92,
+    "ehp_pct": 5.95,
+    "hit_pct": 1.95,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nSol Twirl\nPearl Ring\nItem Level: 81\nImplicits: 1\n7% increased Cast Speed\nAdds 10 to 14 Physical Damage to Attacks\nAdds 1 to 49 Lightning damage to Attacks\n+23 to Intelligence\n+16% to all Elemental Resistances\n+27% to Lightning Resistance\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "c39b6f153521d35221f08aa646a617df751fccd294e46745d48650cc84b0c76d",
+   "ilvl": 81,
+   "name": "Onslaught Nail",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": 56,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.02,
+    "ehp_pct": 12.97,
+    "hit_pct": 3.06,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nOnslaught Nail\nRuby Ring\nItem Level: 81\nImplicits: 1\n+25% to Fire Resistance\nAdds 11 to 19 Physical Damage to Attacks\nAdds 2 to 45 Lightning damage to Attacks\n+182 to Evasion Rating\n+23 to Intelligence\n+16% to Cold Resistance\n+38% to Lightning Resistance\n"
+  },
+  {
+   "base": "Gold Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "48d71d7060ffb819b5468dc290df08a29ffb40ef8936eac0a5ec538e4739c884",
+   "ilvl": 80,
+   "name": "Hypnotic Circle",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": 59,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.07,
+    "ehp_pct": -2.45,
+    "hit_pct": 2.09,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nHypnotic Circle\nGold Ring\nItem Level: 80\nImplicits: 1\n11% increased Rarity of Items found\nAdds 11 to 15 Physical Damage to Attacks\nAdds 1 to 46 Lightning damage to Attacks\n15% increased Rarity of Items found\n+31 to Intelligence\n+15% to all Elemental Resistances\nRemnants you create have 8% increased effect\n"
+  }
+ ],
+ "slot": "Ring 1",
+ "total": 352,
+ "ts": "2026-12-21T03:20:17Z",
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA6WRzW7CMBCE38VnFIUQ0zSvUlWR6yzpSosd7DUCobx71-GSCOgF-bD5mW9mVr6pyIZTVO1N-ZHRO9WqCDYF80Ogpo06IDGEWcDXEbrF--LRGobBh-vKx1gLMcrXIqAbslkwAXktct4lh6ckYVNWwOlFBJ0pj6O5qLapZvERo31VyIeQRoZ-FXYwFOcggfPiIv2675Xrul4t9pUfKLSCy0hokYsMdLtyV-nPct80oj0bkt65FIr7VkptnkLbD13XtdZ6_wBVC2iMkHpf3EfHng3JdgG6ABHFyFl4DK3_562n_h2ecPhlJ9f3jgk6BhIneAZX5TR9y_kDeaIIK4sCAAA"
+}

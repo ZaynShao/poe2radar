@@ -1,0 +1,257 @@
+{
+ "baseline": {
+  "dot": 101.2,
+  "dps": 7471.9901867428,
+  "hit": 7370.79
+ },
+ "build": {
+  "fetched_at": "2026-12-21T02:10:55Z",
+  "level": 82,
+  "sha": "c3febab9cfb6",
+  "source": "data/builds/latest.json"
+ },
+ "calls": {
+  "fetch": 1,
+  "search": 1
+ },
+ "id": "2026-12-21-012",
+ "kind": "market",
+ "league": "Conquerors of Wraeclast",
+ "load_warnings": [
+  "[#2401] Disabled 6 inactive weapon-set aura/persistent group(s) (SpiritUnreserved -99 -> -99)."
+ ],
+ "main_skill": "Shadow Assault",
+ "note": "手套:附加物理+闪电 T3+、攻速>=10%、暴击率>=15%(用户要求必须有暴击)、任意抗性合计>=25(含混沌)、闪避底子",
+ "objective": "dps_pct",
+ "query": {
+  "query": {
+   "filters": {
+    "equipment_filters": {
+     "filters": {
+      "ev": {
+       "min": 100.0
+      }
+     }
+    },
+    "misc_filters": {
+     "filters": {
+      "corrupted": {
+       "option": "false"
+      }
+     }
+    },
+    "req_filters": {
+     "filters": {
+      "lvl": {
+       "max": 82
+      }
+     }
+    },
+    "type_filters": {
+     "filters": {
+      "category": {
+       "option": "armour.gloves"
+      },
+      "rarity": {
+       "option": "nonunique"
+      }
+     }
+    }
+   },
+   "stats": [
+    {
+     "filters": [
+      {
+       "id": "explicit.stat_3032590688",
+       "value": {
+        "min": 12.0
+       }
+      },
+      {
+       "id": "explicit.stat_1754445556",
+       "value": {
+        "min": 22.0
+       }
+      },
+      {
+       "id": "explicit.stat_681332047",
+       "value": {
+        "min": 10.0
+       }
+      },
+      {
+       "id": "explicit.stat_587431675",
+       "value": {
+        "min": 15.0
+       }
+      },
+      {
+       "id": "pseudo.pseudo_total_resistance",
+       "value": {
+        "min": 25.0
+       }
+      }
+     ],
+     "type": "and"
+    }
+   ],
+   "status": {
+    "option": "securable"
+   }
+  },
+  "sort": {
+   "price": "asc"
+  }
+ },
+ "query_id": "H4sIAAAAAAAAA3WQ3W6EIBCF34XrjcEf1PoqTWOozm5IEBAGs5vNvnsHN2k11nAxEM43Z848WUCJMbDuyaxDZQ3rWIAhevmtgb0u7Ko0gl8F-HDQb96b6yARbtY_dn2kn2z02U3bBULq5aVXuNcYa6JRcySvV1LAfOKgF53KJO-sa4tVDHNUbgKDJwgsK6HIJ-d8RSYVhrMI1vvoEMbdfFepwzobwWlVJP18byIFNCPbbIg-FNEM7k6rQWGWgL7kZSE-eN22pF2kpqi_U1GOy79Q3oiqqoQQ9QEqTqG6zcuy4FVzNOJnjGibqszrRhwZ8ce4AHG02bv0aFHq3kNQ1MIMcByR0C86P4yGPndeAgAA",
+ "rows": [
+  {
+   "base": "Cultist Gauntlets",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "a2f5345a7dc8900f7c09ab2209fd5aa472fdc7a74adeac942f2c96575825e1a5",
+   "ilvl": 81,
+   "name": "Blight Fist",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": 75,
+   "sim": {
+    "dot_pct": -13.45,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 15.77,
+    "ehp_pct": -6.96,
+    "hit_pct": 16.17,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBlight Fist\nCultist Gauntlets\nItem Level: 81\nImplicits: 0\n45% increased Armour and Evasion\nAdds 10 to 15 Physical Damage to Attacks\nAdds 1 to 44 Lightning damage to Attacks\n23% increased Critical Hit Chance\n13% increased Attack Speed\n+25% to Cold Resistance\n"
+  },
+  {
+   "base": "Polished Bracers",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "b088bf0ab3a65d559528ee22e04890d7cd45a719b6a0eef53c6f073b49fdac97",
+   "ilvl": 81,
+   "name": "Spirit Clutches",
+   "pdps": null,
+   "price": "55 chaos",
+   "price_div": 2.2615999999999996,
+   "req_level": 80,
+   "sim": {
+    "dot_pct": -17.21,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 12.52,
+    "ehp_pct": 2.0,
+    "hit_pct": 12.93,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nSpirit Clutches\nPolished Bracers\nItem Level: 81\nImplicits: 0\nAdds 10 to 14 Physical Damage to Attacks\nAdds 2 to 43 Lightning damage to Attacks\n+124 to maximum Life\n13% increased Attack Speed\n+30% to Fire Resistance\n16% increased Critical Hit Chance\n+18% to Lightning Resistance\nBonded: +20 to maximum Life\nBonded: +20 to maximum Mana\n"
+  },
+  {
+   "base": "Polished Bracers",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "25b444cab13c7f7bea718a7b3c27812042134a905b598c8d708a494ad1cb8deb",
+   "ilvl": 81,
+   "name": "Phoenix Vise",
+   "pdps": null,
+   "price": "22 divine",
+   "price_div": 22.0,
+   "req_level": 80,
+   "sim": {
+    "dot_pct": -11,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 24.9,
+    "ehp_pct": -5.79,
+    "hit_pct": 25.39,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nPhoenix Vise\nPolished Bracers\nItem Level: 81\nImplicits: 0\n+66 to maximum Mana\n26% increased Critical Hit Chance\nAdds 13 to 21 Physical Damage to Attacks\nAdds 3 to 69 Lightning damage to Attacks\n15% increased Attack Speed\n+33% to Cold Resistance\n"
+  },
+  {
+   "base": "Grand Bracers",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "20d9cad35a3982012924aac658710b5a1ff83eb005c303d80e2a8d26a8e18632",
+   "ilvl": 82,
+   "name": "Apocalypse Vise",
+   "pdps": null,
+   "price": "35 divine",
+   "price_div": 35.0,
+   "req_level": 70,
+   "sim": {
+    "dot_pct": -9.1,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 27.12,
+    "ehp_pct": 7.41,
+    "hit_pct": 27.62,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nApocalypse Vise\nGrand Bracers\nQuality: +20%\nItem Level: 82\nImplicits: 0\nAdds 17 to 24 Physical Damage to Attacks\n29% increased Critical Hit Chance\n16% increased Attack Speed\n+41% to Lightning Resistance\nAdds 3 to 55 Lightning damage to Attacks\n+119 to maximum Life\n"
+  },
+  {
+   "base": "Blacksteel Gauntlets",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "4b19f6ebe5a894add0901b43e2ea3a697f9ef72c06b209bd005d2fac33b761d0",
+   "ilvl": 82,
+   "name": "Vortex Claw",
+   "pdps": null,
+   "price": "40 divine",
+   "price_div": 40.0,
+   "req_level": 80,
+   "sim": {
+    "dot_pct": 69.41,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 35.27,
+    "ehp_pct": -4.82,
+    "hit_pct": 34.8,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nVortex Claw\nBlacksteel Gauntlets\nQuality: +20%\nItem Level: 82\nImplicits: 0\nAdds 12 to 19 Physical Damage to Attacks\nAdds 28 to 44 Fire damage to Attacks\n29% increased Critical Hit Chance\n15% increased Attack Speed\nAdds 2 to 71 Lightning damage to Attacks\n+18% to Chaos Resistance\n+13% to Chaos Resistance\n"
+  },
+  {
+   "base": "Stalking Bracers",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "a59ae39418abbc7560f3e75e278af97ab9eb14e297f10e90f6c951c44c6be39e",
+   "ilvl": 80,
+   "name": "Gloom Hand",
+   "pdps": null,
+   "price": "70 divine",
+   "price_div": 70.0,
+   "req_level": 65,
+   "sim": {
+    "dot_pct": 25.61,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 34.48,
+    "ehp_pct": -2.61,
+    "hit_pct": 34.6,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGloom Hand\nStalking Bracers\nQuality: +20%\nItem Level: 80\nImplicits: 0\nAdds 18 to 27 Physical Damage to Attacks\nAdds 12 to 21 Fire damage to Attacks\n31% increased Critical Hit Chance\n15% increased Attack Speed\n+28% to Lightning Resistance\nAdds 2 to 68 Lightning damage to Attacks\nDestroys all Augment Sockets on the item to create a Jewel Socket\n"
+  }
+ ],
+ "slot": "Gloves",
+ "total": 6,
+ "ts": "2026-12-21T03:54:55Z",
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WQ3W6EIBCF34XrjcEf1PoqTWOozm5IEBAGs5vNvnsHN2k11nAxEM43Z848WUCJMbDuyaxDZQ3rWIAhevmtgb0u7Ko0gl8F-HDQb96b6yARbtY_dn2kn2z02U3bBULq5aVXuNcYa6JRcySvV1LAfOKgF53KJO-sa4tVDHNUbgKDJwgsK6HIJ-d8RSYVhrMI1vvoEMbdfFepwzobwWlVJP18byIFNCPbbIg-FNEM7k6rQWGWgL7kZSE-eN22pF2kpqi_U1GOy79Q3oiqqoQQ9QEqTqG6zcuy4FVzNOJnjGibqszrRhwZ8ce4AHG02bv0aFHq3kNQ1MIMcByR0C86P4yGPndeAgAA"
+}

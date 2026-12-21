@@ -1,0 +1,567 @@
+{
+ "baseline": {
+  "dot": 101.2,
+  "dps": 7471.9901867428,
+  "hit": 7370.79
+ },
+ "build": {
+  "fetched_at": "2026-12-21T02:10:55Z",
+  "level": 82,
+  "sha": "c3febab9cfb6",
+  "source": "data/builds/latest.json"
+ },
+ "calls": {
+  "fetch": 2,
+  "search": 1
+ },
+ "id": "2026-12-21-019",
+ "kind": "market",
+ "league": "Conquerors of Wraeclast",
+ "load_warnings": [
+  "[#2401] Disabled 6 inactive weapon-set aura/persistent group(s) (SpiritUnreserved -99 -> -99)."
+ ],
+ "main_skill": "Shadow Assault",
+ "note": "珠宝:护盾+暴击伤害+异常门槛(取自护盾)",
+ "objective": "dps_pct",
+ "query": {
+  "query": {
+   "filters": {
+    "misc_filters": {
+     "filters": {
+      "corrupted": {
+       "option": "false"
+      }
+     }
+    },
+    "type_filters": {
+     "filters": {
+      "category": {
+       "option": "jewel"
+      },
+      "rarity": {
+       "option": "nonunique"
+      }
+     }
+    }
+   },
+   "stats": [
+    {
+     "filters": [
+      {
+       "id": "explicit.stat_2482852589",
+       "value": {
+        "min": 12.0
+       }
+      },
+      {
+       "id": "explicit.stat_3556824919",
+       "value": {
+        "min": 12.0
+       }
+      },
+      {
+       "id": "explicit.stat_3248607513",
+       "value": {
+        "min": 8.0
+       }
+      }
+     ],
+     "type": "and"
+    }
+   ],
+   "status": {
+    "option": "securable"
+   }
+  },
+  "sort": {
+   "price": "asc"
+  }
+ },
+ "query_id": "H4sIAAAAAAAAA5WPzQ7CIBCE32XPxlgsir6KMQbb1axBqLD4k6bv7lYvbdSD4QKZ-WaGFhJbzgnWLYSGKXhYQ8IqR7t3CN0EDuQY48vAjwZ3g_fgWlnGY4iPUc4Jb-j6jGgj8VjzwWdPlywdnTjOlKpf0SHG3DDWI_5gXXqxAvdfEOvmvVBE62sYLBeBhAa8N44q4mkP7FRplNFKm5V4r9bJFCk4k6QXSmK_QnOtF0aVq-IvSKoWs6Uu5h-Q6bqtnCfSECvZhwEAAA",
+ "rows": [
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "3dd71fc16f4953c291b8eb2be1ba8cb29f79ded585089cd8ba70791c9884bf66",
+   "ilvl": 68,
+   "name": "Damnation Breath",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04062,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.34,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.57,
+    "ehp_pct": 3.15,
+    "hit_pct": 2.54,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDamnation Breath\nSapphire\nItem Level: 68\nImplicits: 0\n14% increased maximum Energy Shield\n13% increased Critical Damage Bonus\nAdd 12% of maximum Energy Shield to your Ailment Threshold\nFragment Skills deal 14% increased Damage\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "4145ab02fefac9b56ce17140741f0601ca4d99f03e1fffb58ea9d7b678cc9347",
+   "ilvl": 79,
+   "name": "Soul Prism",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04062,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.87,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.17,
+    "ehp_pct": 2.95,
+    "hit_pct": 3.14,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nSoul Prism\nSapphire\nItem Level: 79\nImplicits: 0\n9% increased Cold Damage\n13% increased maximum Energy Shield\n15% increased Critical Damage Bonus\nAdd 11% of maximum Energy Shield to your Ailment Threshold\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "3e12a498b1d1bbde859c3598e52f7c3d60c7dfd35473f6d91740a434fa96791b",
+   "ilvl": 54,
+   "name": "Maelström Creed",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04062,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.87,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.96,
+    "ehp_pct": 2.71,
+    "hit_pct": 2.93,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nMaelström Creed\nSapphire\nItem Level: 54\nImplicits: 0\n15% increased Critical Damage Bonus\nAdd 11% of maximum Energy Shield to your Ailment Threshold\nFragment Skills deal 13% increased Damage\n12% increased maximum Energy Shield\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "f87f3f11eb595a0e2278ebb17e9f59b4b9181dffc164ef7f6571728cf271afc8",
+   "ilvl": 81,
+   "name": "Behemoth Splinter",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04062,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.13,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.16,
+    "ehp_pct": 2.95,
+    "hit_pct": 3.13,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBehemoth Splinter\nSapphire\nItem Level: 81\nImplicits: 0\n10% increased Trap Damage\n13% increased maximum Energy Shield\n16% increased Critical Damage Bonus\nAdd 9% of maximum Energy Shield to your Ailment Threshold\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "bd4708662c991d7e8123be6758722a85e2d261dcf9355258b7b546e0ba0ae4c4",
+   "ilvl": 81,
+   "name": "Spirit Prism",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04062,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.61,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.76,
+    "ehp_pct": 3.4,
+    "hit_pct": 2.74,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nSpirit Prism\nSapphire\nItem Level: 81\nImplicits: 0\n15% increased maximum Energy Shield\n14% increased Critical Damage Bonus\nAdd 8% of maximum Energy Shield to your Ailment Threshold\n6% increased Damage while Shapeshifted\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "6b76c2085c51c71ac4cedb46d55cbd188978ca8ae814aae5635c4a6630806132",
+   "ilvl": 78,
+   "name": "Kraken Ruin",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04062,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.61,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.76,
+    "ehp_pct": 2.95,
+    "hit_pct": 2.74,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nKraken Ruin\nSapphire\nItem Level: 78\nImplicits: 0\n14% increased Critical Damage Bonus\nAdd 8% of maximum Energy Shield to your Ailment Threshold\n8% increased Damage while Shapeshifted\n13% increased maximum Energy Shield\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "22b7b6581001781880e20b297ed2f5eab68d4de523fbe05b698140c6b2f856cb",
+   "ilvl": 58,
+   "name": "Rapture Heart",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04062,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.34,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.57,
+    "ehp_pct": 2.71,
+    "hit_pct": 2.54,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nRapture Heart\nSapphire\nItem Level: 58\nImplicits: 0\n13% increased Critical Damage Bonus\nAdd 9% of maximum Energy Shield to your Ailment Threshold\nFragment Skills deal 15% increased Damage\n12% increased maximum Energy Shield\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "6a47b16b4d4524e1e735cb89924a65c0718472ea50ebc1c7964834022e474273",
+   "ilvl": 81,
+   "name": "Maelström Wisdom",
+   "pdps": null,
+   "price": "17 exalted",
+   "price_div": 0.055134227746413966,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.61,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.76,
+    "ehp_pct": 3.84,
+    "hit_pct": 2.74,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nMaelström Wisdom\nSapphire\nItem Level: 81\nImplicits: 0\n9% increased Trap Damage\n17% increased maximum Energy Shield\n14% increased Critical Damage Bonus\nAdd 11% of maximum Energy Shield to your Ailment Threshold\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "40dc716fb203271b3f1d2cd39d11ad70e7acb3c28a0540f02ed2295382890918",
+   "ilvl": 80,
+   "name": "Plague Dew",
+   "pdps": null,
+   "price": "18 exalted",
+   "price_div": 0.05837741761385008,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 20.54,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.78,
+    "ehp_pct": 2.71,
+    "hit_pct": 2.54,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nPlague Dew\nSapphire\nItem Level: 80\nImplicits: 0\n13% increased Critical Damage Bonus\nAdd 10% of maximum Energy Shield to your Ailment Threshold\n18% increased Magnitude of Damaging Ailments you inflict with Critical Hits\n12% increased maximum Energy Shield\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "3e80ebc11eb67bef90c512d03c489e042c64770cc0ba4caa8b353ac028a7030c",
+   "ilvl": 79,
+   "name": "Viper Drop",
+   "pdps": null,
+   "price": "20 exalted",
+   "price_div": 0.06486379734872232,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.61,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.76,
+    "ehp_pct": 3.15,
+    "hit_pct": 2.74,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nViper Drop\nSapphire\nItem Level: 79\nImplicits: 0\n14% increased Critical Damage Bonus\nAdd 12% of maximum Energy Shield to your Ailment Threshold\nFragment Skills deal 10% increased Damage\n14% increased maximum Energy Shield\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "1fee4081bf85d7a7745489468b17cb7da2c1ae5ca9e3685da8d56c46cf67ad69",
+   "ilvl": 58,
+   "name": "Brood Vessel",
+   "pdps": null,
+   "price": "25 exalted",
+   "price_div": 0.08107974668590288,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.34,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.57,
+    "ehp_pct": 2.71,
+    "hit_pct": 2.54,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBrood Vessel\nSapphire\nItem Level: 58\nImplicits: 0\n12% increased maximum Energy Shield\n13% increased Critical Damage Bonus\nAdd 9% of maximum Energy Shield to your Ailment Threshold\n12% increased Area of Effect of Curses\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "864b007d35dd298c509963ecb11ae3cb6d4e08118953ee5aedb04a4d04c74925",
+   "ilvl": 75,
+   "name": "Vivid Shine",
+   "pdps": null,
+   "price": "25 exalted",
+   "price_div": 0.08107974668590288,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.87,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.96,
+    "ehp_pct": 3.15,
+    "hit_pct": 2.93,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nVivid Shine\nSapphire\nItem Level: 75\nImplicits: 0\n12% increased Trap Damage\n14% increased maximum Energy Shield\n15% increased Critical Damage Bonus\nAdd 11% of maximum Energy Shield to your Ailment Threshold\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "5300c15a80d4217c53c2c2edd63f3a1043fa15b97cfca18e5d4782b75d3955dc",
+   "ilvl": 82,
+   "name": "Vivid Essence",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08124,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.87,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.96,
+    "ehp_pct": 2.71,
+    "hit_pct": 2.93,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nVivid Essence\nSapphire\nItem Level: 82\nImplicits: 0\n12% increased maximum Energy Shield\n15% increased Critical Damage Bonus\nAdd 10% of maximum Energy Shield to your Ailment Threshold\n13% increased Damage if you have Consumed a Corpse Recently\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "3adaf08588b62c22219b03f9376b6c1bee07a55a5078c5eb22b13e7b928bf9f8",
+   "ilvl": 78,
+   "name": "Spirit Desire",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08124,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 16.94,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.74,
+    "ehp_pct": 2.95,
+    "hit_pct": 2.54,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nSpirit Desire\nSapphire\nItem Level: 78\nImplicits: 0\n13% increased maximum Energy Shield\n13% increased Critical Damage Bonus\nAdd 12% of maximum Energy Shield to your Ailment Threshold\n14% increased Magnitude of Damaging Ailments you inflict with Critical Hits\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "07b0c84ede4284cf37d46be1f1a6a5e083313dd978d60cd06cd8544f79dac55d",
+   "ilvl": 81,
+   "name": "Luminous Star",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08124,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.06,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.58,
+    "ehp_pct": 3.84,
+    "hit_pct": 2.56,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nLuminous Star\nSapphire\nItem Level: 81\nImplicits: 0\n9% increased Cold Damage\n17% increased maximum Energy Shield\n12% increased Critical Damage Bonus\nAdd 10% of maximum Energy Shield to your Ailment Threshold\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "bfa40d09274b762a7850b1aeba0b0afc366fca06ff995408cdf86fc11eb83b88",
+   "ilvl": 80,
+   "name": "Hypnotic Wisdom",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08124,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.34,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.96,
+    "ehp_pct": 3.84,
+    "hit_pct": 3.96,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nHypnotic Wisdom\nSapphire\nItem Level: 80\nImplicits: 0\n17% increased maximum Energy Shield\n13% increased Critical Damage Bonus\nAdd 9% of maximum Energy Shield to your Ailment Threshold\nDamage Penetrates 8% Cold Resistance\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "f7ed756d0fa98f666dd9e21b4525b3798af0fffdbe4c3583827b12c70fc2691a",
+   "ilvl": 75,
+   "name": "Oblivion Hope",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08124,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.87,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.96,
+    "ehp_pct": 2.71,
+    "hit_pct": 2.93,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nOblivion Hope\nSapphire\nItem Level: 75\nImplicits: 0\n12% increased maximum Energy Shield\n15% increased Critical Damage Bonus\nAdd 10% of maximum Energy Shield to your Ailment Threshold\n45% increased Energy Shield from Equipped Focus\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "b18cb50269140e24de70e8e316ec61967e04faf921513fa05c3ec829e3de5bf9",
+   "ilvl": 81,
+   "name": "Vivid Shard",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08124,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.87,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.96,
+    "ehp_pct": 2.95,
+    "hit_pct": 2.93,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nVivid Shard\nSapphire\nItem Level: 81\nImplicits: 0\n15% increased Critical Damage Bonus\nAdd 11% of maximum Energy Shield to your Ailment Threshold\n14% increased Magnitude of Shock you inflict\n13% increased maximum Energy Shield\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "14d913db04737308289d10daf9a98e1d727c871cc5c7bc5a4031e5db8c95f88b",
+   "ilvl": 80,
+   "name": "Glyph Stone",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08124,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.34,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.57,
+    "ehp_pct": 3.84,
+    "hit_pct": 2.54,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGlyph Stone\nSapphire\nItem Level: 80\nImplicits: 0\n13% increased Critical Damage Bonus\nAdd 9% of maximum Energy Shield to your Ailment Threshold\nTriggered Spells deal 15% increased Spell Damage\n17% increased maximum Energy Shield\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "1400d33500b5c823f609b3233c2eb358cce2cc513f37600a3b9fd2aeade0f012",
+   "ilvl": 81,
+   "name": "Foe Heart",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08124,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.4,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.35,
+    "ehp_pct": 3.15,
+    "hit_pct": 3.32,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nFoe Heart\nSapphire\nItem Level: 81\nImplicits: 0\n14% increased maximum Energy Shield\n17% increased Critical Damage Bonus\nAdd 9% of maximum Energy Shield to your Ailment Threshold\n18% increased Presence Area of Effect\n"
+  }
+ ],
+ "slot": "Jewel 25809",
+ "total": 469,
+ "ts": "2026-12-21T09:36:22Z",
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA5WPzQ7CIBCE32XPxlgsir6KMQbb1axBqLD4k6bv7lYvbdSD4QKZ-WaGFhJbzgnWLYSGKXhYQ8IqR7t3CN0EDuQY48vAjwZ3g_fgWlnGY4iPUc4Jb-j6jGgj8VjzwWdPlywdnTjOlKpf0SHG3DDWI_5gXXqxAvdfEOvmvVBE62sYLBeBhAa8N44q4mkP7FRplNFKm5V4r9bJFCk4k6QXSmK_QnOtF0aVq-IvSKoWs6Uu5h-Q6bqtnCfSECvZhwEAAA"
+}

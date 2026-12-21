@@ -1,0 +1,561 @@
+{
+ "baseline": {
+  "dot": 101.2,
+  "dps": 7471.9901867428,
+  "hit": 7370.79
+ },
+ "build": {
+  "fetched_at": "2026-12-21T02:10:55Z",
+  "level": 82,
+  "sha": "c3febab9cfb6",
+  "source": "data/builds/latest.json"
+ },
+ "calls": {
+  "fetch": 2,
+  "search": 1
+ },
+ "id": "2026-12-21-020",
+ "kind": "market",
+ "league": "Conquerors of Wraeclast",
+ "load_warnings": [
+  "[#2401] Disabled 6 inactive weapon-set aura/persistent group(s) (SpiritUnreserved -99 -> -99)."
+ ],
+ "main_skill": "Shadow Assault",
+ "note": "珠宝:护盾+攻击伤害(只能是钻石底)",
+ "objective": "dps_pct",
+ "query": {
+  "query": {
+   "filters": {
+    "misc_filters": {
+     "filters": {
+      "corrupted": {
+       "option": "false"
+      }
+     }
+    },
+    "type_filters": {
+     "filters": {
+      "category": {
+       "option": "jewel"
+      },
+      "rarity": {
+       "option": "nonunique"
+      }
+     }
+    }
+   },
+   "stats": [
+    {
+     "filters": [
+      {
+       "id": "explicit.stat_2482852589",
+       "value": {
+        "min": 12.0
+       }
+      },
+      {
+       "id": "explicit.stat_2843214518",
+       "value": {
+        "min": 8.0
+       }
+      }
+     ],
+     "type": "and"
+    }
+   ],
+   "status": {
+    "option": "securable"
+   }
+  },
+  "sort": {
+   "price": "asc"
+  }
+ },
+ "query_id": "H4sIAAAAAAAAA3WP0Q6CMAxF_6XPxoQJyeRXjCETiqkZG26dSgj_bsEXiJq-rLn33N6NENlwilCO4Hsm76CEiHUK5mIRph20ZBnDYuChx2q1r561Ybz6MGxybvhEO2cEE4i3mvMuObonuTGJo6NY_4v2IaSesdnwrbFxYQWevyDW06ehiMY1sGouAgkN-Oot1cT7GahUrpUuVKGP4n0YK1XkQEeSnimJ_Q3p_KCyvMj0F6Sn6SzzBrqucE9SAQAA",
+ "rows": [
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "a2dfc25b5d765f4ddf144e9a5ffed29e61f8b319c2ad659f047a7ae5eb0f68c3",
+   "ilvl": 62,
+   "name": "Plague Lens",
+   "pdps": null,
+   "price": "4 divine",
+   "price_div": 4.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.2,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.13,
+    "ehp_pct": 3.6,
+    "hit_pct": 2.1,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nPlague Lens\nDiamond\nItem Level: 62\nImplicits: 0\n16% increased maximum Energy Shield\n8% increased Attack Damage\n4% of Skill Mana Costs Converted to Life Costs\nProjectiles have 3% chance to Chain an additional time from terrain\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "115a0a24460c88f489f909b5296bf23c56ac990f824abcc5e6b636bde9c638b3",
+   "ilvl": 79,
+   "name": "Bramble Wound",
+   "pdps": null,
+   "price": "4 divine",
+   "price_div": 4.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.2,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.13,
+    "ehp_pct": 3.89,
+    "hit_pct": 2.1,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBramble Wound\nSapphire\nItem Level: 79\nImplicits: 0\n21% increased Chill Duration on Enemies\nHazards have 4% Surpassing Chance to Rearm\n5% increased Evasion Rating\n8% increased Attack Damage\n15% increased maximum Energy Shield\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "5606fe733d73d054857cc62b255aaa2cbdb4db0c907d1c53a9480cfe1561a4b3",
+   "ilvl": 22,
+   "name": "Plague Creed",
+   "pdps": null,
+   "price": "5 divine",
+   "price_div": 5.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.01,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.68,
+    "ehp_pct": 3.6,
+    "hit_pct": 2.65,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nPlague Creed\nDiamond\nItem Level: 22\nImplicits: 0\n16% increased maximum Energy Shield\n10% increased Attack Damage\n11% increased amount of Life Leeched\n21% increased Glory generation for Banner Skills\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "670af4313bf2a4d5c395509d70d40bfd9aedc3f6b8f86e473cd2664969d4ebeb",
+   "ilvl": 80,
+   "name": "Maelström Hope",
+   "pdps": null,
+   "price": "5 divine",
+   "price_div": 5.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.53,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.41,
+    "ehp_pct": 3.6,
+    "hit_pct": 2.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nMaelström Hope\nDiamond\nItem Level: 80\nImplicits: 0\n16% increased maximum Energy Shield\n15% increased Elemental Ailment Threshold\n9% increased Attack Damage\nRecover 2% of maximum Life on Kill\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "63b73b800c119a0c5ccf85abfe67782f6c0eba3fea77ba870414847ca3269a91",
+   "ilvl": 78,
+   "name": "Rapture Drop",
+   "pdps": null,
+   "price": "5 divine",
+   "price_div": 5.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.2,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.13,
+    "ehp_pct": 3.44,
+    "hit_pct": 2.1,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nRapture Drop\nSapphire\nItem Level: 78\nImplicits: 0\n+1 Prefix Modifier allowed\n11% increased Spell Damage\n13% increased maximum Energy Shield\nDebuffs on you expire 6% faster\n5% increased Evasion Rating\n8% increased Attack Damage\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "95f23a7e4bcfde3469b2a7cc6e1f7471272dbcea94d6c259ace68acd1873b5e8",
+   "ilvl": 56,
+   "name": "Blight Dew",
+   "pdps": null,
+   "price": "8 divine",
+   "price_div": 8.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 9.95,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.2,
+    "ehp_pct": 4.54,
+    "hit_pct": 2.1,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBlight Dew\nSapphire\nItem Level: 56\nImplicits: 0\n18% increased maximum Energy Shield\nAdd 10% of maximum Energy Shield to your Ailment Threshold\n11% increased chance to inflict Ailments\n6% increased Evasion Rating\n8% increased Attack Damage\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "0cc27f743d8ecb1c2923184e92018c633de33089c34b17411efd09830d93b01e",
+   "ilvl": 79,
+   "name": "Blight Curio",
+   "pdps": null,
+   "price": "9 divine",
+   "price_div": 9.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.2,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.13,
+    "ehp_pct": 2.71,
+    "hit_pct": 2.1,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBlight Curio\nDiamond\nItem Level: 79\nImplicits: 0\n12% increased maximum Energy Shield\n8% increased Attack Damage\n7% increased Cooldown Recovery Rate for throwing Traps\n14% increased Life Flask Charges gained\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "c658713459e956aff85cd546ae7609fb738538966467ee3baf89289757921c89",
+   "ilvl": 22,
+   "name": "Spirit Desire",
+   "pdps": null,
+   "price": "9 divine",
+   "price_div": 9.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.53,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.41,
+    "ehp_pct": 4.04,
+    "hit_pct": 2.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nSpirit Desire\nDiamond\nItem Level: 22\nImplicits: 0\n18% increased maximum Energy Shield\n9% increased Attack Damage\nHazards have 5% Surpassing Chance to Rearm\n4% increased Sand Disk Travel Distance\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "4b8f789edbfe6ea270c2008b48076bb6f7dbcd687ac860d9643eea00583c9137",
+   "ilvl": 79,
+   "name": "Oblivion Solace",
+   "pdps": null,
+   "price": "10 divine",
+   "price_div": 10.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.2,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.13,
+    "ehp_pct": 5.93,
+    "hit_pct": 2.1,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nOblivion Solace\nSapphire\nItem Level: 79\nImplicits: 0\n+1 Prefix Modifier allowed\n17% increased maximum Energy Shield\n12% faster start of Energy Shield Recharge\nMinions have 3% increased Attack and Cast Speed\n10% increased Evasion Rating\n8% increased Attack Damage\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "a7e54c4fe4609e61297bbcab71fba6b4abb27036a2facaea93e8c1bf4a24e08b",
+   "ilvl": 76,
+   "name": "Entropy Cut",
+   "pdps": null,
+   "price": "10 divine",
+   "price_div": 10.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.83,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.19,
+    "ehp_pct": 2.95,
+    "hit_pct": 3.15,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEntropy Cut\nSapphire\nItem Level: 76\nImplicits: 0\nShades have 13% increased maximum Life\n17% increased Trap Damage\n13% increased maximum Energy Shield\n12% increased Attack Damage\n55% increased Effect of Prefixes\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "86d192f138c2b50831293e3abff94ae2a9cf9e2b9fcd622a965df721031a702a",
+   "ilvl": 54,
+   "name": "Blight Bliss",
+   "pdps": null,
+   "price": "15 divine",
+   "price_div": 15.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.2,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.13,
+    "ehp_pct": 5.17,
+    "hit_pct": 2.1,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBlight Bliss\nSapphire\nItem Level: 54\nImplicits: 0\n16% increased maximum Energy Shield\nMinions have 21% increased Critical Damage Bonus\n7% increased maximum Energy Shield\n8% increased Attack Damage\nRecover 1% of maximum Mana on Kill\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "0540a6a141c23ea6152fe59ed44facf525b4d8f2a45fd3191026d24cd9172088",
+   "ilvl": 79,
+   "name": "Hypnotic Wound",
+   "pdps": null,
+   "price": "15 divine",
+   "price_div": 15.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.53,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.41,
+    "ehp_pct": 3.84,
+    "hit_pct": 2.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nHypnotic Wound\nDiamond\nItem Level: 79\nImplicits: 0\n17% increased maximum Energy Shield\n9% increased Attack Damage\nBanner Skills have 19% increased Duration\n16% increased Stun Buildup with Maces\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "cdbcd311dbeff9fcca43d5b9d2335a1da4cf5f499ef777817683fb51cef84178",
+   "ilvl": 81,
+   "name": "Vivid Creed",
+   "pdps": null,
+   "price": "15 divine",
+   "price_div": 15.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.2,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.13,
+    "ehp_pct": 5.17,
+    "hit_pct": 2.1,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nVivid Creed\nSapphire\nItem Level: 81\nImplicits: 0\nMinions have +9% to all Elemental Resistances\nMinions have 3% increased Attack and Cast Speed\n5% increased maximum Energy Shield\n8% increased Attack Damage\n18% increased maximum Energy Shield\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "2c517c6ca8aefef320b1bf8063b48a08f2a3b0ea336533a2609d4fc31c414ea5",
+   "ilvl": 73,
+   "name": "Damnation Wisdom",
+   "pdps": null,
+   "price": "25 divine",
+   "price_div": 25.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 8.25,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 5.13,
+    "ehp_pct": 5.62,
+    "hit_pct": 5.08,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDamnation Wisdom\nSapphire\nItem Level: 73\nImplicits: 0\n15% increased maximum Energy Shield\n15% increased Critical Damage Bonus\n8% increased Mana Regeneration Rate\n10% increased maximum Energy Shield\n8% increased Attack Damage\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "d864adfe62ea6d0a5eaeceadeb6493caa3a09e1e4999069b7d33d6efc4972356",
+   "ilvl": 77,
+   "name": "Maelström Ruin",
+   "pdps": null,
+   "price": "30 divine",
+   "price_div": 30.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 8.25,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 5.13,
+    "ehp_pct": 4.49,
+    "hit_pct": 5.08,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nMaelström Ruin\nSapphire\nItem Level: 77\nImplicits: 0\n15% increased Critical Damage Bonus\n4% increased Cast Speed\n8% increased maximum Energy Shield\n8% increased Attack Damage\n12% increased maximum Energy Shield\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "15a14001c35724bdb88f330e168a8a256aeaeec34ecceae5ac1bb4f7c3f87c15",
+   "ilvl": 81,
+   "name": "Eagle Cut",
+   "pdps": null,
+   "price": "30 divine",
+   "price_div": 30.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 9.07,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 5.73,
+    "ehp_pct": 5.42,
+    "hit_pct": 5.68,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEagle Cut\nSapphire\nItem Level: 81\nImplicits: 0\n18% increased Critical Damage Bonus\nRecover 2% of maximum Mana on Kill\n7% increased maximum Energy Shield\n8% increased Attack Damage\n17% increased maximum Energy Shield\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "2193aed07dab33b364edeb9ae65c1f38d989d3b625cad11f6e24c62aabff11aa",
+   "ilvl": 81,
+   "name": "Behemoth Scar",
+   "pdps": null,
+   "price": "35 divine",
+   "price_div": 35.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.2,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.13,
+    "ehp_pct": 5.62,
+    "hit_pct": 2.1,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBehemoth Scar\nSapphire\nItem Level: 81\nImplicits: 0\n18% increased maximum Energy Shield\n21% increased Freeze Threshold\nHazards have 5% Surpassing Chance to Rearm\n7% increased maximum Energy Shield\n8% increased Attack Damage\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "d834d230ccda655a1ae3eb996088d64efcfb0084e7f2649b8e6bbf58ca86331a",
+   "ilvl": 78,
+   "name": "Brood Star",
+   "pdps": null,
+   "price": "40 divine",
+   "price_div": 40.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 7.97,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 4.93,
+    "ehp_pct": 5.62,
+    "hit_pct": 4.88,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBrood Star\nSapphire\nItem Level: 78\nImplicits: 0\n14% increased Critical Damage Bonus\nRecover 2% of maximum Life on Kill\n10% increased maximum Energy Shield\n8% increased Attack Damage\n15% increased maximum Energy Shield\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "e07bca81bd15427dec89895adcf1f5885bbb21ca4b8f5a26af5811365ffaa59b",
+   "ilvl": 50,
+   "name": "Bramble Splinter",
+   "pdps": null,
+   "price": "40 divine",
+   "price_div": 40.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.2,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.13,
+    "ehp_pct": 4.04,
+    "hit_pct": 2.1,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBramble Splinter\nSapphire\nItem Level: 50\nImplicits: 0\n18% increased maximum Energy Shield\nRecover 2% of maximum Mana on Kill\n8% increased Armour\n8% increased Attack Damage\nInflict Elemental Exposure on Hit while you have a Ruby and an Emerald socketed in your tree\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "bddbfee7eb43def33bc604a98b146c27e6f90bf76ca67d9ac44bca4e38158eb6",
+   "ilvl": 81,
+   "name": "Empyrean Dew",
+   "pdps": null,
+   "price": "44 divine",
+   "price_div": 44.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 8.86,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 5.62,
+    "ehp_pct": 6.75,
+    "hit_pct": 5.57,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEmpyrean Dew\nSapphire\nQuality: +18%\nItem Level: 81\nImplicits: 0\n19% increased Chill Duration on Enemies\n16% increased Critical Damage Bonus\n10% increased maximum Energy Shield\n9% increased Attack Damage\n20% increased maximum Energy Shield\n"
+  }
+ ],
+ "slot": "Jewel 25809",
+ "total": 29,
+ "ts": "2026-12-21T09:50:20Z",
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0Q6CMAxF_6XPxoQJyeRXjCETiqkZG26dSgj_bsEXiJq-rLn33N6NENlwilCO4Hsm76CEiHUK5mIRph20ZBnDYuChx2q1r561Ybz6MGxybvhEO2cEE4i3mvMuObonuTGJo6NY_4v2IaSesdnwrbFxYQWevyDW06ehiMY1sGouAgkN-Oot1cT7GahUrpUuVKGP4n0YK1XkQEeSnimJ_Q3p_KCyvMj0F6Sn6SzzBrqucE9SAQAA"
+}

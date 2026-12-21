@@ -1,0 +1,556 @@
+{
+ "baseline": {
+  "dot": 101.2,
+  "dps": 7471.9901867428,
+  "hit": 7370.79
+ },
+ "build": {
+  "fetched_at": "2026-12-21T02:10:55Z",
+  "level": 82,
+  "sha": "c3febab9cfb6",
+  "source": "data/builds/latest.json"
+ },
+ "calls": {
+  "fetch": 2,
+  "search": 1
+ },
+ "id": "2026-12-21-001",
+ "kind": "market",
+ "league": "Conquerors of Wraeclast",
+ "load_warnings": [
+  "[#2401] Disabled 6 inactive weapon-set aura/persistent group(s) (SpiritUnreserved -99 -> -99)."
+ ],
+ "main_skill": "Shadow Assault",
+ "note": "82级刺客:副手 Ghoul Etcher(约 298 物理秒伤)换 500+ 物理秒伤匕首,要多少钱、提升多少",
+ "objective": "dps_pct",
+ "query": {
+  "query": {
+   "filters": {
+    "equipment_filters": {
+     "filters": {
+      "pdps": {
+       "min": 500.0
+      }
+     }
+    },
+    "misc_filters": {
+     "filters": {
+      "corrupted": {
+       "option": "false"
+      }
+     }
+    },
+    "req_filters": {
+     "filters": {
+      "lvl": {
+       "max": 82
+      }
+     }
+    },
+    "type_filters": {
+     "filters": {
+      "category": {
+       "option": "weapon.dagger"
+      },
+      "rarity": {
+       "option": "nonunique"
+      }
+     }
+    }
+   },
+   "status": {
+    "option": "securable"
+   }
+  },
+  "sort": {
+   "price": "asc"
+  }
+ },
+ "query_id": "H4sIAAAAAAAAA3WPSwqDQAyG75J1KVIoFC9TUo0SmEfMZNqKzN3VWenCVRL4_kcWSIaWE7QLRDGOAVpI1GXFjyMoNxjYGWkFbBZ6H-7D2qHRGHU--fwIJYZ7j-NIunspKtuZCTHkwFPesspO0HSR4L5uHx7_0L4eFaYps3gKdiGRXur0vCU9m6aKPKfu6omomsWoPzUc0KXarpQVU2F0Hi4BAAA",
+ "rows": [
+  {
+   "base": "Plate Piercer",
+   "dps": 514.93,
+   "edps": 0,
+   "frontier": true,
+   "id": "442935e75a47deef45e81865b2ebbc0d2932bf53f8df303e5ea0f2dc54424eae",
+   "ilvl": 83,
+   "name": "Empyrean Song",
+   "pdps": 514.93,
+   "price": "19 divine",
+   "price_div": 19.0,
+   "req_level": 75,
+   "sim": {
+    "dot_pct": -94.79,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 7.15,
+    "ehp_pct": 0.0,
+    "hit_pct": 8.55,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEmpyrean Song\nPlate Piercer\nItem Level: 83\nImplicits: 1\nAmbushing Hits with this weapon Break 1664 Armour\n79% increased Elemental Damage with Attacks\n125% increased Physical Damage\nAdds 32 to 54 Physical Damage\nGain 38 Mana per enemy killed\n+30 to Intelligence\n23% increased Attack Speed\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Honed Dagger",
+   "dps": 502.85,
+   "edps": 0,
+   "frontier": false,
+   "id": "a3b8a3b754c789799ba30fa6642fe640f10c5d300347be56d9c22fc350cfddd9",
+   "ilvl": 82,
+   "name": "Ghoul Bite",
+   "pdps": 502.85,
+   "price": "19 divine",
+   "price_div": 19.0,
+   "req_level": 72,
+   "sim": {
+    "dot_pct": -94.95,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 5.47,
+    "ehp_pct": 0.0,
+    "hit_pct": 6.85,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGhoul Bite\nHoned Dagger\nItem Level: 82\nImplicits: 0\n70% increased Elemental Damage with Attacks\n25% reduced Attribute Requirements\nGain 27 Mana per enemy killed\n163% increased Physical Damage\n19% increased Attack Speed\nAdds 18 to 41 Physical Damage\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Honed Dagger",
+   "dps": 512.4,
+   "edps": 0,
+   "frontier": false,
+   "id": "9bd4b5f44a639e01b8b266e68a4f4f4927df66f531566c5a90d4d7073a5ab2dc",
+   "ilvl": 81,
+   "name": "Pandemonium Needle",
+   "pdps": 512.4,
+   "price": "19 divine",
+   "price_div": 19.0,
+   "req_level": 72,
+   "sim": {
+    "dot_pct": -96.16,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 5.04,
+    "ehp_pct": 0.0,
+    "hit_pct": 6.43,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nPandemonium Needle\nHoned Dagger\nItem Level: 81\nImplicits: 0\n71% increased Physical Damage\n+160 to Accuracy Rating\n+17% to Critical Damage Bonus\n28% increased Attack Speed\nCauses 71% increased Stun Buildup\n66% increased Physical Damage\nAdds 23 to 41 Physical Damage\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Plate Piercer",
+   "dps": 506.09,
+   "edps": 0,
+   "frontier": false,
+   "id": "75a5a8e08039b9c82d277345477b6fc396ac0a720a8108e059655bbb54cfa713",
+   "ilvl": 82,
+   "name": "Fate Barb",
+   "pdps": 506.09,
+   "price": "20 divine",
+   "price_div": 20.0,
+   "req_level": 75,
+   "sim": {
+    "dot_pct": -94.63,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.69,
+    "ehp_pct": 0.0,
+    "hit_pct": 8.08,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nFate Barb\nPlate Piercer\nItem Level: 82\nImplicits: 1\nAmbushing Hits with this weapon Break 1512 Armour\n86% increased Elemental Damage with Attacks\nLeeches 8.88% of Physical Damage as Life\nTrigger Engulf In Darkness on Hit with Chaos Skills\nAdds 38 to 63 Physical Damage\n100% increased Physical Damage\n23% increased Attack Speed\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Honed Dagger",
+   "dps": 531,
+   "edps": 0,
+   "frontier": false,
+   "id": "5d5037a746a4f2be8eb83c8ed570e5b3e4e05de9b73bb083f1f58661e6ea315b",
+   "ilvl": 80,
+   "name": "Kraken Sever",
+   "pdps": 531,
+   "price": "20 divine",
+   "price_div": 20.0,
+   "req_level": 72,
+   "sim": {
+    "dot_pct": -96.27,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.92,
+    "ehp_pct": 0.0,
+    "hit_pct": 4.28,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nKraken Sever\nHoned Dagger\nItem Level: 80\nImplicits: 0\n119% increased Physical Damage\nAdds 17 to 41 Physical Damage\n+47 to Accuracy Rating\nLeeches 9.18% of Physical Damage as Life\n15% increased Light Radius\n49% increased Physical Damage\n+109 to Accuracy Rating\n24% increased Attack Speed\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Honed Dagger",
+   "dps": 506.7,
+   "edps": 0,
+   "frontier": true,
+   "id": "b2dc4be873cb9d9d964ec653e8bf4682d04513d9680429f3f7ceca8447be12d0",
+   "ilvl": 76,
+   "name": "Blood Gutter",
+   "pdps": 506.7,
+   "price": "21 divine",
+   "price_div": 21.0,
+   "req_level": 72,
+   "sim": {
+    "dot_pct": -96.58,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.75,
+    "ehp_pct": 0.0,
+    "hit_pct": 11.21,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBlood Gutter\nHoned Dagger\nQuality: +20%\nItem Level: 76\nImplicits: 0\nLeeches 9.43% of Physical Damage as Life\nTrigger Engulf In Darkness on Hit with Chaos Skills\n201% increased Physical Damage\n+103 to Accuracy Rating\n14% increased Attack Speed\nAdds 18 to 31 Physical Damage\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Hexed Blade",
+   "dps": 534.09,
+   "edps": 22.3,
+   "frontier": true,
+   "id": "2b30cc0a4e183031e97ab81f129356fd1b9eb501ba92a3c86cc44d055de32c7c",
+   "ilvl": 82,
+   "name": "Fate Thirst",
+   "pdps": 511.78,
+   "price": "22 divine",
+   "price_div": 22.0,
+   "req_level": 67,
+   "sim": {
+    "dot_pct": -96.48,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 15.78,
+    "ehp_pct": 0.0,
+    "hit_pct": 17.33,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nFate Thirst\nHexed Blade\nQuality: +20%\nItem Level: 82\nImplicits: 0\n+28 to Dexterity\nAmbushing Hits inflict Corrupted Blood equal to 49% of Damage\n165% increased Physical Damage\n24% increased Attack Speed\n38% increased Physical Damage\n+84 to Accuracy Rating\nAdds 23 to 34 Physical Damage\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Crescent Dagger",
+   "dps": 589.84,
+   "edps": 81.4,
+   "frontier": false,
+   "id": "fc3cf0e2181fca46de1ceaaf0efb10b4715dde7563a728288a245f02c82d3d6f",
+   "ilvl": 81,
+   "name": "Brood Stinger",
+   "pdps": 508.44,
+   "price": "24 divine",
+   "price_div": 24.0,
+   "req_level": 79,
+   "sim": {
+    "dot_pct": -64.74,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 14.17,
+    "ehp_pct": 0.0,
+    "hit_pct": 15.25,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBrood Stinger\nCrescent Dagger\nQuality: +20%\nItem Level: 81\nImplicits: 1\nAmbushing Strikes are Lunaris Boosted\nAdds 28 to 45 Fire Damage\n35% reduced Attribute Requirements\nCauses 68% increased Stun Buildup\nAdds 39 to 65 Physical Damage\n98% increased Physical Damage\n24% increased Attack Speed\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Spectral Kris",
+   "dps": 508.44,
+   "edps": 0,
+   "frontier": false,
+   "id": "e10e5c864bd80f651e58de8354fda6b0685eb3644a761fb01636dabc5db0b4f6",
+   "ilvl": 79,
+   "name": "Pain Sever",
+   "pdps": 508.44,
+   "price": "25 divine",
+   "price_div": 25.0,
+   "req_level": 76,
+   "sim": {
+    "dot_pct": -96.5,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.69,
+    "ehp_pct": 0.0,
+    "hit_pct": 11.15,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nPain Sever\nSpectral Kris\nQuality: +20%\nItem Level: 79\nImplicits: 1\n+5 to Maximum Darkness\n+23 to Intelligence\nAmbushing Hits inflict Corrupted Blood equal to 44% of Damage\n172% increased Physical Damage\n+78 to Accuracy Rating\n27% increased Attack Speed\nAdds 16 to 42 Physical Damage\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Spectral Kris",
+   "dps": 508.68,
+   "edps": 0,
+   "frontier": false,
+   "id": "729045ebba9ab292b6a10732583a94f50e93f7061919b05468abbe28e7a0ac98",
+   "ilvl": 81,
+   "name": "Cataclysm Sever",
+   "pdps": 508.68,
+   "price": "25 divine",
+   "price_div": 25.0,
+   "req_level": 76,
+   "sim": {
+    "dot_pct": -96.61,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 0.15,
+    "ehp_pct": 0.0,
+    "hit_pct": 1.48,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCataclysm Sever\nSpectral Kris\nItem Level: 81\nImplicits: 1\n+7 to Maximum Darkness\n+50 to Accuracy Rating\nGain 45 Life per enemy killed\n15% increased Light Radius\n111% increased Physical Damage\nAdds 31 to 51 Physical Damage\n24% increased Physical Damage\n+27 to Accuracy Rating\n23% increased Attack Speed\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Honed Dagger",
+   "dps": 510.12,
+   "edps": 0,
+   "frontier": false,
+   "id": "ed9bf67ef3296d6239f737e8ab2c1ab72c2f1d5a1d1ff64f7e862674bf1ea7ec",
+   "ilvl": 81,
+   "name": "Fate Razor",
+   "pdps": 510.12,
+   "price": "27 divine",
+   "price_div": 27.0,
+   "req_level": 72,
+   "sim": {
+    "dot_pct": -96.3,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 10.15,
+    "ehp_pct": 0.0,
+    "hit_pct": 11.61,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nFate Razor\nHoned Dagger\nQuality: +20%\nItem Level: 81\nImplicits: 0\nLeeches 7.46% of Physical Damage as Mana\nAmbushing Hits inflict Corrupted Blood equal to 38% of Damage\n131% increased Physical Damage\n23% increased Attack Speed\n30% increased Physical Damage\n+48 to Accuracy Rating\nAdds 23 to 34 Physical Damage\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Honed Dagger",
+   "dps": 526.3,
+   "edps": 0,
+   "frontier": false,
+   "id": "49ee8e25771875c052e1042bfe599ee8b4f298538597c14bf1f7916698d50184",
+   "ilvl": 82,
+   "name": "Honour Impaler",
+   "pdps": 526.3,
+   "price": "27 divine",
+   "price_div": 27.0,
+   "req_level": 72,
+   "sim": {
+    "dot_pct": -97.03,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.47,
+    "ehp_pct": 0.0,
+    "hit_pct": 2.82,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nHonour Impaler\nHoned Dagger\nItem Level: 82\nImplicits: 0\nLeeches 8.54% of Physical Damage as Life\nGain 41 Life per enemy killed\nGain 35 Mana per enemy killed\n174% increased Physical Damage\nAdds 27 to 58 Physical Damage\n+84 to Accuracy Rating\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Honed Dagger",
+   "dps": 537.7,
+   "edps": 0,
+   "frontier": false,
+   "id": "0dea0c368ba8971264286c9a8bde43554ad168e72383362f1218aed3b8428afb",
+   "ilvl": 81,
+   "name": "Glyph Slicer",
+   "pdps": 537.7,
+   "price": "29 divine",
+   "price_div": 29.0,
+   "req_level": 72,
+   "sim": {
+    "dot_pct": -97.03,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 13.5,
+    "ehp_pct": 0.0,
+    "hit_pct": 15.02,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGlyph Slicer\nHoned Dagger\nQuality: +20%\nItem Level: 81\nImplicits: 0\nTrigger Impaling Blade when you Heavy Stun an enemy\n169% increased Physical Damage\n+31 to Intelligence\nLeeches 9.75% of Physical Damage as Life\n76% increased Physical Damage\n+175 to Accuracy Rating\nAdds 21 to 36 Physical Damage\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Crescent Dagger",
+   "dps": 516.6,
+   "edps": 0,
+   "frontier": false,
+   "id": "7311df8000baf56ab5c6dca90e06213a86cf24f99672c5c6ae9554aca79ceea6",
+   "ilvl": 82,
+   "name": "Rift Thirst",
+   "pdps": 516.6,
+   "price": "29 divine",
+   "price_div": 29.0,
+   "req_level": 79,
+   "sim": {
+    "dot_pct": -97.2,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 10.99,
+    "ehp_pct": 0.0,
+    "hit_pct": 12.48,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nRift Thirst\nCrescent Dagger\nQuality: +20%\nItem Level: 82\nImplicits: 1\nAmbushing Strikes are Lunaris Boosted\n35% reduced Attribute Requirements\n+32 to Intelligence\nGain 34 Mana per enemy killed\n179% increased Physical Damage\n53% increased Physical Damage\n+105 to Accuracy Rating\nAdds 19 to 39 Physical Damage\n36% increased Physical Damage\nBonded: 40% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Spectral Kris",
+   "dps": 514.65,
+   "edps": 0,
+   "frontier": false,
+   "id": "bddc361cd9081c20096f90e8191759e234b812cd62edc18b3ab959aabdba3a09",
+   "ilvl": 81,
+   "name": "Corruption Fang",
+   "pdps": 514.65,
+   "price": "30 divine",
+   "price_div": 30.0,
+   "req_level": 76,
+   "sim": {
+    "dot_pct": -96.54,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.0,
+    "ehp_pct": 0.0,
+    "hit_pct": 2.34,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCorruption Fang\nSpectral Kris\nItem Level: 81\nImplicits: 1\n+6 to Maximum Darkness\n58% increased Physical Damage\n+124 to Accuracy Rating\nCauses 66% increased Stun Buildup\nTrigger Impaling Blade when you Heavy Stun an enemy\n159% increased Physical Damage\nAdds 15 to 23 Physical Damage\n25% increased Attack Speed\n36% increased Physical Damage\nBonded: 40% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Ornate Knife",
+   "dps": 526.85,
+   "edps": 0,
+   "frontier": false,
+   "id": "f90eb355295ba46000845bc28453f0d573cd75ffd9ac95239885d6bbf94e4253",
+   "ilvl": 79,
+   "name": "Empyrean Scratch",
+   "pdps": 526.85,
+   "price": "30 divine",
+   "price_div": 30.0,
+   "req_level": 77,
+   "sim": {
+    "dot_pct": -96.78,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 17.46,
+    "ehp_pct": 0.0,
+    "hit_pct": 19.03,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEmpyrean Scratch\nOrnate Knife\nQuality: +20%\nItem Level: 79\nImplicits: 1\nDamage of Ambushing Hits with this weapon is Lucky\n38% increased Physical Damage\n+76 to Accuracy Rating\n+19% to Critical Damage Bonus\nGain 38 Life per enemy killed\n154% increased Physical Damage\n28% increased Attack Speed\nAdds 16 to 37 Physical Damage\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Honed Dagger",
+   "dps": 645.46,
+   "edps": 121.54,
+   "frontier": true,
+   "id": "3cb2353a568ef6ee1283fa765b52c49fbc1a147dae07c939f6d6d8893fca755e",
+   "ilvl": 81,
+   "name": "Dragon Edge",
+   "pdps": 523.92,
+   "price": "30 divine",
+   "price_div": 30.0,
+   "req_level": 72,
+   "sim": {
+    "dot_pct": -96.27,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 18.0,
+    "ehp_pct": 0.0,
+    "hit_pct": 19.57,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDragon Edge\nHoned Dagger\nQuality: +20%\nItem Level: 81\nImplicits: 0\nAdds 29 to 53 Physical Damage\nAdds 1 to 102 Lightning Damage\nGain 65 Life per enemy killed\nGain 41 Mana per enemy killed\n121% increased Physical Damage\n24% increased Attack Speed\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Ornate Knife",
+   "dps": 540,
+   "edps": 0,
+   "frontier": false,
+   "id": "f4b30557f9f1b6a404a282beca58bb1bbbd3e5ebfc4cdd2da151ce2c6dd980b4",
+   "ilvl": 80,
+   "name": "Eagle Sever",
+   "pdps": 540,
+   "price": "30 divine",
+   "price_div": 30.0,
+   "req_level": 77,
+   "sim": {
+    "dot_pct": -96.86,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 13.66,
+    "ehp_pct": 0.0,
+    "hit_pct": 15.17,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEagle Sever\nOrnate Knife\nQuality: +20%\nItem Level: 80\nImplicits: 1\nDamage of Ambushing Hits with this weapon is Lucky\n35% reduced Attribute Requirements\n167% increased Physical Damage\nAdds 31 to 42 Physical Damage\n+119 to Accuracy Rating\n25% increased Attack Speed\nLeeches 8.72% of Physical Damage as Life\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Crescent Dagger",
+   "dps": 597.38,
+   "edps": 94.5,
+   "frontier": false,
+   "id": "1915abd6ccfa242820379e7ccc78dfea67d6bc393ae8fa6a153994082f71b4c9",
+   "ilvl": 80,
+   "name": "Gloom Fang",
+   "pdps": 502.88,
+   "price": "30 divine",
+   "price_div": 30.0,
+   "req_level": 79,
+   "sim": {
+    "dot_pct": -96.45,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 14.41,
+    "ehp_pct": 0.0,
+    "hit_pct": 15.93,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGloom Fang\nCrescent Dagger\nQuality: +20%\nItem Level: 80\nImplicits: 1\nAmbushing Strikes are Lunaris Boosted\n25% reduced Attribute Requirements\nLeeches 9.55% of Physical Damage as Life\n162% increased Physical Damage\nAdds 2 to 82 Lightning Damage\n25% increased Attack Speed\nAdds 22 to 39 Physical Damage\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Ornate Knife",
+   "dps": 523.57,
+   "edps": 0,
+   "frontier": false,
+   "id": "b163277961444098b17c2c4a2077d84489607d5ec8489ab6cde332cc6b576c80",
+   "ilvl": 82,
+   "name": "Havoc Gutter",
+   "pdps": 523.57,
+   "price": "30 divine",
+   "price_div": 30.0,
+   "req_level": 77,
+   "sim": {
+    "dot_pct": -96.94,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.55,
+    "ehp_pct": 0.0,
+    "hit_pct": 2.9,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nHavoc Gutter\nOrnate Knife\nItem Level: 82\nImplicits: 1\nDamage of Ambushing Hits with this weapon is Lucky\n25% reduced Attribute Requirements\nTrigger Impaling Blade when you Heavy Stun an enemy\n214% increased Physical Damage\n+181 to Accuracy Rating\n22% increased Attack Speed\nAdds 19 to 31 Physical Damage\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  }
+ ],
+ "slot": "Weapon 2",
+ "total": 755,
+ "ts": "2026-12-21T02:24:18Z",
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPSwqDQAyG75J1KVIoFC9TUo0SmEfMZNqKzN3VWenCVRL4_kcWSIaWE7QLRDGOAVpI1GXFjyMoNxjYGWkFbBZ6H-7D2qHRGHU--fwIJYZ7j-NIunspKtuZCTHkwFPesspO0HSR4L5uHx7_0L4eFaYps3gKdiGRXur0vCU9m6aKPKfu6omomsWoPzUc0KXarpQVU2F0Hi4BAAA"
+}

@@ -1,0 +1,567 @@
+{
+ "baseline": {
+  "dot": 101.2,
+  "dps": 7471.9901867428,
+  "hit": 7370.79
+ },
+ "build": {
+  "fetched_at": "2026-12-21T02:10:55Z",
+  "level": 82,
+  "sha": "c3febab9cfb6",
+  "source": "data/builds/latest.json"
+ },
+ "calls": {
+  "fetch": 2,
+  "search": 1
+ },
+ "id": "2026-12-21-015",
+ "kind": "market",
+ "league": "Conquerors of Wraeclast",
+ "load_warnings": [
+  "[#2401] Disabled 6 inactive weapon-set aura/persistent group(s) (SpiritUnreserved -99 -> -99)."
+ ],
+ "main_skill": "Shadow Assault",
+ "note": "珠宝(纯伤害):对稀有传奇伤害+暴击伤害+攻速,换掉无伤害的 Ghoul Vessel",
+ "objective": "dps_pct",
+ "query": {
+  "query": {
+   "filters": {
+    "misc_filters": {
+     "filters": {
+      "corrupted": {
+       "option": "false"
+      }
+     }
+    },
+    "type_filters": {
+     "filters": {
+      "category": {
+       "option": "jewel"
+      },
+      "rarity": {
+       "option": "nonunique"
+      }
+     }
+    }
+   },
+   "stats": [
+    {
+     "filters": [
+      {
+       "id": "explicit.stat_1852872083",
+       "value": {
+        "min": 12.0
+       }
+      },
+      {
+       "id": "explicit.stat_3556824919",
+       "value": {
+        "min": 12.0
+       }
+      },
+      {
+       "id": "explicit.stat_681332047",
+       "value": {
+        "min": 2.0
+       }
+      }
+     ],
+     "type": "and"
+    }
+   ],
+   "status": {
+    "option": "securable"
+   }
+  },
+  "sort": {
+   "price": "asc"
+  }
+ },
+ "query_id": "H4sIAAAAAAAAA5WPSw7CMAxE7-I1QjRtIeUqCKHQGmSUJiVx-Aj17riwaQUskDexZt548oDIhlOE9QN8x-QdrCFinYLZW4R-BgeyjOFl4HuHu9E-etaG8ejDfZJzwivaISOYQDzVnHfJ0TnJjV4cLcX6V7QPIXWMzYQ_GBtfrMDDF8S6eTcU0bgGRs1FIKEBb52lmng-ALtMl0qv1ELn4r0YK1XkQEuSnimJ_QrlZbnUqqiy6g9oqbM8V4ti9cEIspV5AnXrEmaGAQAA",
+ "rows": [
+  {
+   "base": "Emerald",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "0a695c6c8de70f827c204a33bab39249370a6a87b43207ef6a679d11e52b51c6",
+   "ilvl": 54,
+   "name": "Honour Ichor",
+   "pdps": null,
+   "price": "22 chaos",
+   "price_div": 0.89254,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 14.4,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.47,
+    "ehp_pct": 0.0,
+    "hit_pct": 9.41,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nHonour Ichor\nEmerald\nItem Level: 54\nImplicits: 0\n15% increased Critical Damage Bonus\n18% increased Damage with Hits against Rare and Unique Enemies\nCompanions deal 14% increased Damage\n2% increased Attack Speed\n"
+  },
+  {
+   "base": "Emerald",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "974ff5ff24d7259c222ee019cb1779a36746fef71d2945358fc30397318dcfb5",
+   "ilvl": 54,
+   "name": "Oblivion Prism",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 11.87,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.15,
+    "ehp_pct": 0.0,
+    "hit_pct": 8.1,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nOblivion Prism\nEmerald\nItem Level: 54\nImplicits: 0\n13% increased Critical Damage Bonus\n3% increased Attack Speed\n10% increased Damage with Quarterstaves\n12% increased Damage with Hits against Rare and Unique Enemies\n"
+  },
+  {
+   "base": "Emerald",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "f1f098515888cd2f4c1066fea98eba70e9f214e0daef4897fe4a4b1724ad4191",
+   "ilvl": 80,
+   "name": "Sol Glimmer",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 13.46,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.33,
+    "ehp_pct": 0.0,
+    "hit_pct": 9.27,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nSol Glimmer\nEmerald\nItem Level: 80\nImplicits: 0\n12% increased Critical Damage Bonus\n4% increased Attack Speed\n10% increased Damage with Spears\n14% increased Damage with Hits against Rare and Unique Enemies\n"
+  },
+  {
+   "base": "Emerald",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "6609a25d5921696ac3e9c6a3b68279bac2e79bf5ec2fce0c23800b4c5cb1e492",
+   "ilvl": 80,
+   "name": "Sol Spark",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 12.11,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.22,
+    "ehp_pct": 0.0,
+    "hit_pct": 8.17,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nSol Spark\nEmerald\nItem Level: 80\nImplicits: 0\n12% increased Critical Damage Bonus\n3% increased Attack Speed\n12% increased Damage with Quarterstaves\n13% increased Damage with Hits against Rare and Unique Enemies\n"
+  },
+  {
+   "base": "Emerald",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "58cd3bca4a2d9e2f66a63b3bcc5bf597b270917e413594742b5137f85d300c5b",
+   "ilvl": 82,
+   "name": "Carrion Creed",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 12.95,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.52,
+    "ehp_pct": 0.0,
+    "hit_pct": 8.46,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCarrion Creed\nEmerald\nItem Level: 82\nImplicits: 0\n13% increased Critical Damage Bonus\n9% increased Accuracy Rating\n16% increased Damage with Hits against Rare and Unique Enemies\n2% increased Attack Speed\n"
+  },
+  {
+   "base": "Emerald",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "8d314dbe4bb7219ed0d33047d7d4dc759607fe6fa03489ea82e8ce50b366aaf4",
+   "ilvl": 70,
+   "name": "Soul Dream",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 15.58,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 10.79,
+    "ehp_pct": 0.0,
+    "hit_pct": 10.72,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nSoul Dream\nEmerald\nItem Level: 70\nImplicits: 0\n15% increased Critical Damage Bonus\n4% increased Attack Speed\n8% increased Accuracy Rating\n17% increased Damage with Hits against Rare and Unique Enemies\n"
+  },
+  {
+   "base": "Emerald",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "445c0814a1ca341b4dc37783065f6a2fff594e60a292474e3e48b56b12a557c2",
+   "ilvl": 82,
+   "name": "Empyrean Splinter",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 14.69,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 10.16,
+    "ehp_pct": 0.0,
+    "hit_pct": 10.1,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEmpyrean Splinter\nEmerald\nItem Level: 82\nImplicits: 0\n12% increased Critical Damage Bonus\n4% increased Attack Speed\n17% increased Damage with Hits against Rare and Unique Enemies\nCompanions deal 17% increased Damage\n"
+  },
+  {
+   "base": "Emerald",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "57122e7d879f8d57d72a5e81f008e0167f9111c47da6c14bf6d238de8a2e7d0e",
+   "ilvl": 81,
+   "name": "Glyph Scar",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 12.69,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.63,
+    "ehp_pct": 0.0,
+    "hit_pct": 8.58,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGlyph Scar\nEmerald\nItem Level: 81\nImplicits: 0\n14% increased Critical Damage Bonus\n3% increased Attack Speed\n11% increased Damage with Spears\n13% increased Damage with Hits against Rare and Unique Enemies\n"
+  },
+  {
+   "base": "Emerald",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "ac9d901ebd8eba20434c1868ff945e1008eb3258f462bd9cdfbda2556ffd8d11",
+   "ilvl": 79,
+   "name": "Sol Vessel",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 12.4,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.43,
+    "ehp_pct": 0.0,
+    "hit_pct": 8.37,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nSol Vessel\nEmerald\nItem Level: 79\nImplicits: 0\n13% increased Critical Damage Bonus\n3% increased Attack Speed\n9% increased Damage with Quarterstaves\n13% increased Damage with Hits against Rare and Unique Enemies\n"
+  },
+  {
+   "base": "Emerald",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "ec07dda77e9b7931080d18ab35789a104ff71a09aac46841cc954d44b50ddb53",
+   "ilvl": 82,
+   "name": "Viper Bliss",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 12.08,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 7.97,
+    "ehp_pct": 0.0,
+    "hit_pct": 7.91,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nViper Bliss\nEmerald\nItem Level: 82\nImplicits: 0\n13% increased Critical Damage Bonus\n2% increased Attack Speed\n14% increased Damage with Hits against Rare and Unique Enemies\n11% increased Damage with Crossbows\n"
+  },
+  {
+   "base": "Emerald",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "1b2dd1883f064e6fa0fcd4948bd550f5c426446c1986e7d2260be2f3258ce97e",
+   "ilvl": 80,
+   "name": "Cataclysm Heart",
+   "pdps": null,
+   "price": "38 chaos",
+   "price_div": 1.54166,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 14.09,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.51,
+    "ehp_pct": 0.0,
+    "hit_pct": 9.45,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCataclysm Heart\nEmerald\nItem Level: 80\nImplicits: 0\n14% increased Critical Damage Bonus\n3% increased Attack Speed\n16% increased Damage with Hits against Rare and Unique Enemies\nCompanions deal 15% increased Damage\n"
+  },
+  {
+   "base": "Emerald",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "a5a9af93c458a719dfe3432a4bb41ad1de35df0aa380cbec956c38c512fbbb93",
+   "ilvl": 81,
+   "name": "Maelström Ichor",
+   "pdps": null,
+   "price": "39 chaos",
+   "price_div": 1.58223,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 12.08,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 7.97,
+    "ehp_pct": 0.0,
+    "hit_pct": 7.91,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nMaelström Ichor\nEmerald\nItem Level: 81\nImplicits: 0\n13% increased Critical Damage Bonus\n14% increased Damage with Hits against Rare and Unique Enemies\n11% increased Damage with Crossbows\n2% increased Attack Speed\n"
+  },
+  {
+   "base": "Emerald",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "1d00a58a14db016c2acc78bf0fc8360deff8d64310cedce24ea3c80b00a0b712",
+   "ilvl": 51,
+   "name": "Soul Desire",
+   "pdps": null,
+   "price": "40 chaos",
+   "price_div": 1.6228,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 12.14,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.06,
+    "ehp_pct": 0.0,
+    "hit_pct": 8,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nSoul Desire\nEmerald\nItem Level: 51\nImplicits: 0\n15% increased Critical Damage Bonus\n10% increased Damage with Bows\n13% increased Damage with Hits against Rare and Unique Enemies\n2% increased Attack Speed\n"
+  },
+  {
+   "base": "Emerald",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "2cd96b75e032d898fa7f05c2421f6de4c941fa6c0f794661a32e481d04db2550",
+   "ilvl": 82,
+   "name": "Apocalypse Prism",
+   "pdps": null,
+   "price": "44 chaos",
+   "price_div": 1.78508,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 12.16,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.36,
+    "ehp_pct": 0.0,
+    "hit_pct": 8.3,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nApocalypse Prism\nEmerald\nItem Level: 82\nImplicits: 0\n14% increased Critical Damage Bonus\n3% increased Attack Speed\n7% increased Accuracy Rating\n12% increased Damage with Hits against Rare and Unique Enemies\n"
+  },
+  {
+   "base": "Emerald",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "afed04b5a8ec2fd1dfbd6667ad34a9131324cea3df3fade48bf01f6ee4815234",
+   "ilvl": 67,
+   "name": "Cataclysm Ruin",
+   "pdps": null,
+   "price": "45 chaos",
+   "price_div": 1.82565,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 11.61,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 7.78,
+    "ehp_pct": 0.0,
+    "hit_pct": 7.73,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCataclysm Ruin\nEmerald\nItem Level: 67\nImplicits: 0\n15% increased Critical Damage Bonus\n2% increased Attack Speed\n12% increased Damage with Hits against Rare and Unique Enemies\n17% increased Parry Damage\n"
+  },
+  {
+   "base": "Emerald",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "ea255e8602e2e1ab071814b679f59013a776745c5727c3716085bb48cc58a5e4",
+   "ilvl": 67,
+   "name": "Entropy Dream",
+   "pdps": null,
+   "price": "2 divine",
+   "price_div": 2.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 13.5,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.45,
+    "ehp_pct": 0.0,
+    "hit_pct": 9.4,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEntropy Dream\nEmerald\nItem Level: 67\nImplicits: 0\n9% increased Lightning Damage\n12% increased Critical Damage Bonus\n16% increased Damage with Hits against Rare and Unique Enemies\n3% increased Attack Speed\n"
+  },
+  {
+   "base": "Emerald",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "e869e6d224e4bc21a6a46177a73e56f1ab252684e2578e4face558f40d19d10f",
+   "ilvl": 79,
+   "name": "Hypnotic Prism",
+   "pdps": null,
+   "price": "2 divine",
+   "price_div": 2.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 15.62,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 10.63,
+    "ehp_pct": 0.0,
+    "hit_pct": 10.56,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nHypnotic Prism\nEmerald\nItem Level: 79\nImplicits: 0\n18% increased Critical Damage Bonus\n3% increased Attack Speed\n8% increased Accuracy Rating\n17% increased Damage with Hits against Rare and Unique Enemies\n"
+  },
+  {
+   "base": "Emerald",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "12e127842aa983940c15d053806d4819a5b03cafc1d954469ccb9cf74048b824",
+   "ilvl": 73,
+   "name": "Kraken Ichor",
+   "pdps": null,
+   "price": "2 divine",
+   "price_div": 2.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 11.28,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 7.44,
+    "ehp_pct": 0.0,
+    "hit_pct": 7.39,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nKraken Ichor\nEmerald\nItem Level: 73\nImplicits: 0\n12% increased Critical Damage Bonus\n9% increased Damage with Quarterstaves\n13% increased Damage with Hits against Rare and Unique Enemies\n2% increased Attack Speed\n"
+  },
+  {
+   "base": "Emerald",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "612ec3ad17c34818e474b5d7ce6bc666a16dffbc71a09208547c690df02e3105",
+   "ilvl": 80,
+   "name": "Dragon Dream",
+   "pdps": null,
+   "price": "2 divine",
+   "price_div": 2.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 13.79,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.3,
+    "ehp_pct": 0.0,
+    "hit_pct": 9.24,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDragon Dream\nEmerald\nItem Level: 80\nImplicits: 0\n13% increased Critical Damage Bonus\n3% increased Attack Speed\n16% increased Damage with Hits against Rare and Unique Enemies\n13% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds\n"
+  },
+  {
+   "base": "Emerald",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "4d0bbca15e32461a7787188faf7cbdb3695990020f31f3ca64e90ff4078dcf84",
+   "ilvl": 81,
+   "name": "Luminous Prism",
+   "pdps": null,
+   "price": "2 divine",
+   "price_div": 2.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 12.08,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.4,
+    "ehp_pct": 0.0,
+    "hit_pct": 8.35,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nLuminous Prism\nEmerald\nItem Level: 81\nImplicits: 0\n11% increased Lightning Damage\n13% increased Critical Damage Bonus\n14% increased Damage with Hits against Rare and Unique Enemies\n2% increased Attack Speed\n"
+  }
+ ],
+ "slot": "Jewel 25809",
+ "total": 235,
+ "ts": "2026-12-21T06:07:08Z",
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA5WPSw7CMAxE7-I1QjRtIeUqCKHQGmSUJiVx-Aj17riwaQUskDexZt548oDIhlOE9QN8x-QdrCFinYLZW4R-BgeyjOFl4HuHu9E-etaG8ejDfZJzwivaISOYQDzVnHfJ0TnJjV4cLcX6V7QPIXWMzYQ_GBtfrMDDF8S6eTcU0bgGRs1FIKEBb52lmng-ALtMl0qv1ELn4r0YK1XkQEuSnimJ_QrlZbnUqqiy6g9oqbM8V4ti9cEIspV5AnXrEmaGAQAA"
+}

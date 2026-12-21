@@ -1,0 +1,555 @@
+{
+ "baseline": {
+  "dot": 101.2,
+  "dps": 7471.9901867428,
+  "hit": 7370.79
+ },
+ "build": {
+  "fetched_at": "2026-12-21T02:10:55Z",
+  "level": 82,
+  "sha": "c3febab9cfb6",
+  "source": "data/builds/latest.json"
+ },
+ "calls": {
+  "fetch": 2,
+  "search": 1
+ },
+ "id": "2026-12-21-006",
+ "kind": "market",
+ "league": "Conquerors of Wraeclast",
+ "load_warnings": [
+  "[#2401] Disabled 6 inactive weapon-set aura/persistent group(s) (SpiritUnreserved -99 -> -99)."
+ ],
+ "main_skill": "Shadow Assault",
+ "note": "82级刺客:戒指 2(火抗 59、生命 116、物理5-8+冰15-23)的替换件,要求总火抗>=55 不掉抗,附加物理 T3+ 且附加闪电 T3+,要多少钱、提升多少",
+ "objective": "dps_pct",
+ "query": {
+  "query": {
+   "filters": {
+    "misc_filters": {
+     "filters": {
+      "corrupted": {
+       "option": "false"
+      }
+     }
+    },
+    "req_filters": {
+     "filters": {
+      "lvl": {
+       "max": 82
+      }
+     }
+    },
+    "type_filters": {
+     "filters": {
+      "category": {
+       "option": "accessory.ring"
+      },
+      "rarity": {
+       "option": "nonunique"
+      }
+     }
+    }
+   },
+   "stats": [
+    {
+     "filters": [
+      {
+       "id": "explicit.stat_3032590688",
+       "value": {
+        "min": 12.0
+       }
+      },
+      {
+       "id": "explicit.stat_1754445556",
+       "value": {
+        "min": 22.0
+       }
+      },
+      {
+       "id": "pseudo.pseudo_total_fire_resistance",
+       "value": {
+        "min": 55.0
+       }
+      }
+     ],
+     "type": "and"
+    }
+   ],
+   "status": {
+    "option": "securable"
+   }
+  },
+  "sort": {
+   "price": "asc"
+  }
+ },
+ "query_id": "H4sIAAAAAAAAA3VPzW7CMAx-F59RBaVhXV9lQlWWGmQpJMVxEAj13eeUSyuGcnCcfL9PSGIlJ-ieEEehGKCDhC6z_fUI0wZO5AV5BshjxH6xL67OCp4jP1Y61jlMSV8rpnAuYmyZZA0KMeRA16xmU0Hg9YOFv_kyLvYOXVvP4Asl9ylQZM6j4LAyO1mfZiMll-IK_Xn1KnHDAIu--kHKBryPnhxJVQj9fruvzff20LaKvVmvuUsoUvWdhtr8S9p9maZpjDGHN1K9II0J8xCr1-glivXajrFnTKRCweEb35hpOur5A_GOEk3JAQAA",
+ "rows": [
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "8e1336915fa56242a57eedbdeca9fbbd5476db87f56d1e5daf7d93ff2f8b1d9f",
+   "ilvl": 81,
+   "name": "Foe Band",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04112,
+   "req_level": 56,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 5.71,
+    "ehp_pct": -3.6,
+    "hit_pct": 5.79,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nFoe Band\nRuby Ring\nItem Level: 81\nImplicits: 1\n+24% to Fire Resistance\nAdds 7 to 18 Physical Damage to Attacks\nAdds 3 to 53 Lightning damage to Attacks\n+38% to Fire Resistance\nGain 45 Life per enemy killed\nGain 18 Mana per enemy killed\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "d94ff32f4fbf067647942db20125a96176b349c838d66cd9375241565297bc54",
+   "ilvl": 81,
+   "name": "Dusk Nail",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04112,
+   "req_level": 60,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 7.54,
+    "ehp_pct": -5.76,
+    "hit_pct": 7.64,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDusk Nail\nRuby Ring\nItem Level: 81\nImplicits: 1\n+24% to Fire Resistance\nAdds 8 to 18 Physical Damage to Attacks\nAdds 4 to 65 Lightning damage to Attacks\n+161 to maximum Mana\n+32% to Fire Resistance\n64% increased Mana Regeneration Rate\n10% increased Light Radius\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "574447b7473a517418334cb3516675830ad316d4fb393f2a02449e813c7a823d",
+   "ilvl": 72,
+   "name": "Storm Grasp",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04112,
+   "req_level": 52,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 5.25,
+    "ehp_pct": -5.05,
+    "hit_pct": 5.32,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nStorm Grasp\nRuby Ring\nItem Level: 72\nImplicits: 1\n+24% to Fire Resistance\nAdds 10 to 18 Physical Damage to Attacks\nAdds 2 to 44 Lightning damage to Attacks\n+69 to Accuracy Rating\n19% increased Cast Speed\n+34% to Fire Resistance\nGain 41 Life per enemy killed\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "7f826539ad025c3c552a75b176ab673e08ce45cdda84d858165a9bec65e12d91",
+   "ilvl": 81,
+   "name": "Onslaught Eye",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08224,
+   "req_level": 48,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 4.18,
+    "ehp_pct": -6.11,
+    "hit_pct": 4.24,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nOnslaught Eye\nRuby Ring\nItem Level: 81\nImplicits: 1\n+23% to Fire Resistance\nAdds 10 to 14 Physical Damage to Attacks\nAdds 2 to 43 Lightning damage to Attacks\n+68 to maximum Mana\n19% increased Cast Speed\n+32% to Fire Resistance\nLeech 7.79% of Physical Attack Damage as Life\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "c941b72f7b890d59d84b2e38b73a8fc2782e46ffc0cc562259303994fe2e0bd4",
+   "ilvl": 81,
+   "name": "Sol Eye",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08224,
+   "req_level": 52,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 5.12,
+    "ehp_pct": -5.4,
+    "hit_pct": 5.19,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nSol Eye\nRuby Ring\nItem Level: 81\nImplicits: 1\n+26% to Fire Resistance\nAdds 8 to 20 Physical Damage to Attacks\nAdds 1 to 44 Lightning damage to Attacks\n+334 to Accuracy Rating\n+29 to Dexterity\n+24 to Intelligence\n+31% to Fire Resistance\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "324fad713f349efda6cf1602fc28475a40dc9d65911be1ea190119175a244b35",
+   "ilvl": 81,
+   "name": "Brood Whorl",
+   "pdps": null,
+   "price": "3 chaos",
+   "price_div": 0.12336,
+   "req_level": 60,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 7.78,
+    "ehp_pct": -5.4,
+    "hit_pct": 7.89,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBrood Whorl\nRuby Ring\nItem Level: 81\nImplicits: 1\n+27% to Fire Resistance\nAdds 8 to 17 Physical Damage to Attacks\nAdds 3 to 70 Lightning damage to Attacks\n10% increased Rarity of Items found\n+30% to Fire Resistance\nGain 28 Life per enemy killed\n31% increased Mana Regeneration Rate\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "3a5c67a5335c1d92d2523b9529e98fe021c80c7f475e51581c74f6b8c70e835c",
+   "ilvl": 80,
+   "name": "Fate Band",
+   "pdps": null,
+   "price": "30 exalted",
+   "price_div": 0.09248863107574831,
+   "req_level": 56,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 4.53,
+    "ehp_pct": -2.1,
+    "hit_pct": 4.6,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nFate Band\nRuby Ring\nItem Level: 80\nImplicits: 1\n+27% to Fire Resistance\nAdds 10 to 15 Physical Damage to Attacks\nAdds 2 to 44 Lightning damage to Attacks\n13% increased Rarity of Items found\n+39% to Fire Resistance\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "c5cc7e95c857474962127129097f8f2192a2844b1ee71782fde3dabe3448aa3a",
+   "ilvl": 82,
+   "name": "Glyph Gyre",
+   "pdps": null,
+   "price": "5 chaos",
+   "price_div": 0.20559999999999998,
+   "req_level": 65,
+   "sim": {
+    "dot_pct": 13.6,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.45,
+    "ehp_pct": 6.57,
+    "hit_pct": 8.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGlyph Gyre\nRuby Ring\nItem Level: 82\nImplicits: 1\n+23% to Fire Resistance\nAdds 11 to 15 Physical Damage to Attacks\nAdds 2 to 66 Lightning damage to Attacks\n30% increased Fire Damage\n+45% to Fire Resistance\n+25% to Cold Resistance\n52% increased Mana Regeneration Rate\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "65f5a96a256b143ff99c3e3288152cd49a4794f47ca79e8cc7c8d70f08f27c0d",
+   "ilvl": 82,
+   "name": "Damnation Nail",
+   "pdps": null,
+   "price": "5 chaos",
+   "price_div": 0.20559999999999998,
+   "req_level": 56,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 5.94,
+    "ehp_pct": -2.1,
+    "hit_pct": 6.03,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDamnation Nail\nRuby Ring\nItem Level: 82\nImplicits: 1\n+30% to Fire Resistance\nAdds 11 to 14 Physical Damage to Attacks\nAdds 1 to 47 Lightning damage to Attacks\n22% increased Lightning Damage\n20% increased Cast Speed\n+36% to Fire Resistance\n40% increased Mana Regeneration Rate\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "432504916a88820be6e671bd88f413b4c7c7976307c4c609989db75b31277b26",
+   "ilvl": 81,
+   "name": "Golem Eye",
+   "pdps": null,
+   "price": "5 chaos",
+   "price_div": 0.20559999999999998,
+   "req_level": 63,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 5.85,
+    "ehp_pct": -1.65,
+    "hit_pct": 5.93,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGolem Eye\nRuby Ring\nItem Level: 81\nImplicits: 1\n+23% to Fire Resistance\nAdds 8 to 16 Physical Damage to Attacks\nAdds 1 to 58 Lightning damage to Attacks\n+145 to Evasion Rating\n+31 to Intelligence\n+39% to Fire Resistance\n68% increased Mana Regeneration Rate\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "b33f55a30aceb164ec3617ac9d59f232829fec51f8b1a0204a1702d5558ccdbe",
+   "ilvl": 71,
+   "name": "Oblivion Nail",
+   "pdps": null,
+   "price": "5 chaos",
+   "price_div": 0.20559999999999998,
+   "req_level": 52,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 4.63,
+    "ehp_pct": 3.09,
+    "hit_pct": 4.7,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nOblivion Nail\nRuby Ring\nItem Level: 71\nImplicits: 1\n+28% to Fire Resistance\nAdds 9 to 15 Physical Damage to Attacks\nAdds 1 to 48 Lightning damage to Attacks\n+90 to Accuracy Rating\n+24 to Intelligence\n+31% to Fire Resistance\n+33% to Lightning Resistance\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "5dcd322a334aa002ecfb8fb3f29e42ff0aaef41053cc99fb5c0ec170925ab317",
+   "ilvl": 80,
+   "name": "Beast Nail",
+   "pdps": null,
+   "price": "6 chaos",
+   "price_div": 0.24672,
+   "req_level": 48,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 4.17,
+    "ehp_pct": 2.67,
+    "hit_pct": 4.22,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBeast Nail\nRuby Ring\nItem Level: 80\nImplicits: 1\n+30% to Fire Resistance\nAdds 10 to 14 Physical Damage to Attacks\nAdds 1 to 44 Lightning damage to Attacks\n+250 to Accuracy Rating\n+17 to Dexterity\n+28% to Fire Resistance\n+26% to Lightning Resistance\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "3677b6aa4c795ccebd4268f980d0bc8f9bf8306fe4a8cd39842fd20dad93e14b",
+   "ilvl": 82,
+   "name": "Rift Eye",
+   "pdps": null,
+   "price": "7 chaos",
+   "price_div": 0.28784,
+   "req_level": 60,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.7,
+    "ehp_pct": 6.12,
+    "hit_pct": 6.79,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nRift Eye\nRuby Ring\nItem Level: 82\nImplicits: 1\n+27% to Fire Resistance\nAdds 9 to 15 Physical Damage to Attacks\nAdds 4 to 62 Lightning damage to Attacks\n19% increased Cast Speed\n+40% to Fire Resistance\n+22% to Cold Resistance\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "1d30a2351ae9c7939957805c3803524bd6355dd5098ff985539436d8ca355986",
+   "ilvl": 82,
+   "name": "Cataclysm Gyre",
+   "pdps": null,
+   "price": "7 chaos",
+   "price_div": 0.28784,
+   "req_level": 52,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 4.88,
+    "ehp_pct": 5.94,
+    "hit_pct": 4.95,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCataclysm Gyre\nRuby Ring\nItem Level: 82\nImplicits: 1\n+28% to Fire Resistance\nAdds 10 to 17 Physical Damage to Attacks\nAdds 1 to 44 Lightning damage to Attacks\n+186 to Evasion Rating\n+17 to Intelligence\n+34% to Fire Resistance\n+15% to Lightning Resistance\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "8694f8730b3f228054c64b2fe0169c9fdd38de5ff6ed472936d2689413b19542",
+   "ilvl": 82,
+   "name": "Grim Knot",
+   "pdps": null,
+   "price": "55 exalted",
+   "price_div": 0.16956249030553858,
+   "req_level": 52,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 5.12,
+    "ehp_pct": -5.76,
+    "hit_pct": 5.19,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGrim Knot\nRuby Ring\nItem Level: 82\nImplicits: 1\n+27% to Fire Resistance\nAdds 9 to 15 Physical Damage to Attacks\nAdds 1 to 52 Lightning damage to Attacks\n12% increased Rarity of Items found\n+29% to Fire Resistance\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "14935ece33325d2e2d861999ea2a91f0fb4b5585a76417cf648d010731dd64f5",
+   "ilvl": 79,
+   "name": "Oblivion Turn",
+   "pdps": null,
+   "price": "8 chaos",
+   "price_div": 0.32896,
+   "req_level": 48,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 4.87,
+    "ehp_pct": -5.4,
+    "hit_pct": 4.94,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nOblivion Turn\nRuby Ring\nItem Level: 79\nImplicits: 1\n+26% to Fire Resistance\nAdds 9 to 17 Physical Damage to Attacks\nAdds 1 to 46 Lightning damage to Attacks\n+10 to maximum Mana\n17% increased Cast Speed\n+31% to Fire Resistance\nLeech 5.32% of Physical Attack Damage as Mana\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "6ab10da55962d29da04f4b2f8512e00bb397461233c1d553e17a7b73af4a1085",
+   "ilvl": 82,
+   "name": "Storm Eye",
+   "pdps": null,
+   "price": "10 chaos",
+   "price_div": 0.41119999999999995,
+   "req_level": 65,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.46,
+    "ehp_pct": -0.9,
+    "hit_pct": 6.54,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nStorm Eye\nRuby Ring\nItem Level: 82\nImplicits: 1\n+22% to Fire Resistance\nAdds 10 to 17 Physical Damage to Attacks\nAdds 1 to 57 Lightning damage to Attacks\n+102 to Evasion Rating\n+42% to Fire Resistance\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "8a21ee251f1df8bc483a3ad747d67df696acdffdc5bc8f9cf6301426145e4dac",
+   "ilvl": 79,
+   "name": "Corpse Grasp",
+   "pdps": null,
+   "price": "10 chaos",
+   "price_div": 0.41119999999999995,
+   "req_level": 52,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.57,
+    "ehp_pct": -2.99,
+    "hit_pct": 6.66,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCorpse Grasp\nRuby Ring\nItem Level: 79\nImplicits: 1\n+29% to Fire Resistance\nAdds 8 to 18 Physical Damage to Attacks\nAdds 2 to 59 Lightning damage to Attacks\n+15 to maximum Life\n+9 to Strength\n+31% to Fire Resistance\nGain 15 Mana per enemy killed\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "e50e06e980573d56ce2f3dcafe337136a6e8e33dae9f453717e4885b072c6242",
+   "ilvl": 80,
+   "name": "Armageddon Finger",
+   "pdps": null,
+   "price": "10 chaos",
+   "price_div": 0.41119999999999995,
+   "req_level": 59,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 5.96,
+    "ehp_pct": -4.23,
+    "hit_pct": 6.04,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nArmageddon Finger\nRuby Ring\nItem Level: 80\nImplicits: 1\n+24% to Fire Resistance\nAdds 13 to 18 Physical Damage to Attacks\nAdds 1 to 45 Lightning damage to Attacks\n+53 to Evasion Rating\n11% increased Cast Speed\n+32 to Dexterity\n+35% to Fire Resistance\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "adbf1e96141b43c86b0bd60ad09e4289e4c350f32c17933e266e2ccedfe88651",
+   "ilvl": 82,
+   "name": "Blight Whorl",
+   "pdps": null,
+   "price": "10 chaos",
+   "price_div": 0.41119999999999995,
+   "req_level": 56,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.7,
+    "ehp_pct": 2.26,
+    "hit_pct": 6.79,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBlight Whorl\nRuby Ring\nItem Level: 82\nImplicits: 1\n+21% to Fire Resistance\nAdds 10 to 17 Physical Damage to Attacks\nAdds 1 to 59 Lightning damage to Attacks\n+102 to Accuracy Rating\n+36% to Fire Resistance\n+35% to Lightning Resistance\nGain 15 Mana per enemy killed\n"
+  }
+ ],
+ "slot": "Ring 2",
+ "total": 666,
+ "ts": "2026-12-21T03:19:18Z",
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3VPzW7CMAx-F59RBaVhXV9lQlWWGmQpJMVxEAj13eeUSyuGcnCcfL9PSGIlJ-ieEEehGKCDhC6z_fUI0wZO5AV5BshjxH6xL67OCp4jP1Y61jlMSV8rpnAuYmyZZA0KMeRA16xmU0Hg9YOFv_kyLvYOXVvP4Asl9ylQZM6j4LAyO1mfZiMll-IK_Xn1KnHDAIu--kHKBryPnhxJVQj9fruvzff20LaKvVmvuUsoUvWdhtr8S9p9maZpjDGHN1K9II0J8xCr1-glivXajrFnTKRCweEb35hpOur5A_GOEk3JAQAA"
+}

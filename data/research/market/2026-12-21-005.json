@@ -1,0 +1,569 @@
+{
+ "baseline": {
+  "dot": 101.2,
+  "dps": 7471.9901867428,
+  "hit": 7370.79
+ },
+ "build": {
+  "fetched_at": "2026-12-21T02:10:55Z",
+  "level": 82,
+  "sha": "c3febab9cfb6",
+  "source": "data/builds/latest.json"
+ },
+ "calls": {
+  "fetch": 2,
+  "search": 1
+ },
+ "id": "2026-12-21-005",
+ "kind": "market",
+ "league": "Conquerors of Wraeclast",
+ "load_warnings": [
+  "[#2401] Disabled 6 inactive weapon-set aura/persistent group(s) (SpiritUnreserved -99 -> -99)."
+ ],
+ "main_skill": "Shadow Assault",
+ "note": "82级刺客:反例检查——380+ 物理秒伤且 +3 近战等级的匕首是否比 500+ 物理秒伤便宜且提升不低(第 5 次查询,检验‘换武器很贵’这个结论)",
+ "objective": "dps_pct",
+ "query": {
+  "query": {
+   "filters": {
+    "equipment_filters": {
+     "filters": {
+      "pdps": {
+       "min": 380.0
+      }
+     }
+    },
+    "misc_filters": {
+     "filters": {
+      "corrupted": {
+       "option": "false"
+      }
+     }
+    },
+    "req_filters": {
+     "filters": {
+      "lvl": {
+       "max": 82
+      }
+     }
+    },
+    "type_filters": {
+     "filters": {
+      "category": {
+       "option": "weapon.dagger"
+      },
+      "rarity": {
+       "option": "nonunique"
+      }
+     }
+    }
+   },
+   "stats": [
+    {
+     "filters": [
+      {
+       "id": "explicit.stat_9187492",
+       "value": {
+        "min": 3.0
+       }
+      }
+     ],
+     "type": "and"
+    }
+   ],
+   "status": {
+    "option": "securable"
+   }
+  },
+  "sort": {
+   "price": "asc"
+  }
+ },
+ "query_id": "H4sIAAAAAAAAA3VQ2wrCMAz9lzyLeAPnfkVE4hZHoGu7NvWC7N9NK8j2MPqQhpyTc3I-EAUlRag_4Lyws1BDpCYFvBmCcQV3NkKhAOTt6TrpJ98GhToX3rM9T0Lv7LrFrqOQdwUMLHOMdTZZHpJqjRlBw4KCeZhcenxBXe0KmIbEvicrCxTf-lJ7VqV9tSmknmOzdIQLIXmhdubwjiYWd0rOYSn0_MtCh2hbmGSkA1Y20MsbbljWmXA9bavj4bRT4AONXvq3NI4XfV9eVMGjhAEAAA",
+ "rows": [
+  {
+   "base": "Ritual Dagger",
+   "dps": 452.63,
+   "edps": 57.51,
+   "frontier": false,
+   "id": "629f165da7a5055304f3f640e0e85bb418b7a9ab69bdc1ac950a1cbf9dc95256",
+   "ilvl": 80,
+   "name": "Grim Gutter",
+   "pdps": 395.11,
+   "price": "15 divine",
+   "price_div": 15.0,
+   "req_level": 78,
+   "sim": {
+    "dot_pct": -68.88,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 11.96,
+    "ehp_pct": 0.0,
+    "hit_pct": 13.07,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGrim Gutter\nRitual Dagger\nItem Level: 80\nImplicits: 1\nAmbushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to 28% of Damage dealt\n63% increased Physical Damage\n+137 to Accuracy Rating\nAdds 35 to 63 Physical Damage\nAdds 22 to 32 Fire Damage\n+3 to Level of all Melee Skills\nCauses 65% increased Stun Buildup\n25% increased Attack Speed\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Honed Dagger",
+   "dps": 403.75,
+   "edps": 0,
+   "frontier": true,
+   "id": "262a0872dc1cd4f9102a0b69a9f003fd48cd8c8437aa236efb7212b5a1bbd7a1",
+   "ilvl": 72,
+   "name": "Gloom Spiker",
+   "pdps": 403.75,
+   "price": "15 divine",
+   "price_div": 15.0,
+   "req_level": 72,
+   "sim": {
+    "dot_pct": -95.97,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 15.58,
+    "ehp_pct": 0.0,
+    "hit_pct": 17.11,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGloom Spiker\nHoned Dagger\nQuality: +20%\nItem Level: 72\nImplicits: 0\nGain 28 Mana per enemy killed\n170% increased Physical Damage\nAdds 19 to 31 Physical Damage\n+87 to Accuracy Rating\n15% reduced Attribute Requirements\n+3 to Level of all Melee Skills\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Midnight Dirk",
+   "dps": 413.1,
+   "edps": 0,
+   "frontier": true,
+   "id": "5f1ba2a53a08fb6008f62ac74ce43915c499ae2307f8e4c86d70535078fee81c",
+   "ilvl": 80,
+   "name": "Chimeric Hunger",
+   "pdps": 413.1,
+   "price": "18 divine",
+   "price_div": 18.0,
+   "req_level": 74,
+   "sim": {
+    "dot_pct": -96.21,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 20.13,
+    "ehp_pct": 0.0,
+    "hit_pct": 21.73,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nChimeric Hunger\nMidnight Dirk\nQuality: +20%\nItem Level: 80\nImplicits: 1\nAmbushing Hits with this weapon inflict Bleeding\n+3 to Level of all Melee Skills\nAmbushing Hits inflict Corrupted Blood equal to 34% of Damage\n167% increased Physical Damage\n+30 to Intelligence\n47% increased Physical Damage\n+110 to Accuracy Rating\nAdds 21 to 36 Physical Damage\nPoisons you inflict deal Damage 10% slower\nTargets can be affected by +1 of your Poisons at the same time\nBonded: Gain 13% of Physical Damage as extra Chaos Damage\n"
+  },
+  {
+   "base": "Honed Dagger",
+   "dps": 394.25,
+   "edps": 0,
+   "frontier": false,
+   "id": "ff4a2607c47e612cb37c2f005ced37964bb9e7b392a06ea0018b4ee0a36f2689",
+   "ilvl": 79,
+   "name": "Havoc Thirst",
+   "pdps": 394.25,
+   "price": "19 divine",
+   "price_div": 19.0,
+   "req_level": 72,
+   "sim": {
+    "dot_pct": -95.97,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 14.27,
+    "ehp_pct": 0.0,
+    "hit_pct": 15.78,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nHavoc Thirst\nHoned Dagger\nQuality: +20%\nItem Level: 79\nImplicits: 0\nGain 21 Mana per enemy killed\n120% increased Physical Damage\n+3 to Level of all Melee Skills\n+23 to Dexterity\n43% increased Physical Damage\n+75 to Accuracy Rating\nAdds 16 to 34 Physical Damage\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Honed Dagger",
+   "dps": 396.15,
+   "edps": 0,
+   "frontier": false,
+   "id": "f4d9d96765646987c706629435ec8c08a27da7df1b24c0ab182c5999f83ae5ab",
+   "ilvl": 81,
+   "name": "Cataclysm Song",
+   "pdps": 396.15,
+   "price": "19 divine",
+   "price_div": 19.0,
+   "req_level": 72,
+   "sim": {
+    "dot_pct": -95.97,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 14.54,
+    "ehp_pct": 0.0,
+    "hit_pct": 16.06,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCataclysm Song\nHoned Dagger\nQuality: +20%\nItem Level: 81\nImplicits: 0\n+4 to Maximum Darkness\n174% increased Physical Damage\n+81 to Accuracy Rating\n+3 to Level of all Melee Skills\nLeeches 5.33% of Physical Damage as Mana\nAdds 16 to 30 Physical Damage\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Honed Dagger",
+   "dps": 395.2,
+   "edps": 0,
+   "frontier": false,
+   "id": "525f41f95fc0aa5e1a37b1f33b887eddb1c178ab21933397c5b0be565d2dec22",
+   "ilvl": 76,
+   "name": "Vengeance Scalpel",
+   "pdps": 395.2,
+   "price": "20 divine",
+   "price_div": 20.0,
+   "req_level": 72,
+   "sim": {
+    "dot_pct": -95.97,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 10.7,
+    "ehp_pct": 0.0,
+    "hit_pct": 12.17,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nVengeance Scalpel\nHoned Dagger\nQuality: +20%\nItem Level: 76\nImplicits: 0\nTrigger Impaling Blade when you Heavy Stun an enemy\n137% increased Physical Damage\n+3 to Level of all Melee Skills\n+1 to Shade Limit\n18% increased Physical Damage\n+19 to Accuracy Rating\nAdds 16 to 38 Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Honed Dagger",
+   "dps": 417.69,
+   "edps": 0,
+   "frontier": false,
+   "id": "93b8927cf57ce567deae5f61bfdfb68f58189e0114c36f1697871305f6487b52",
+   "ilvl": 75,
+   "name": "Onslaught Skewer",
+   "pdps": 417.69,
+   "price": "20 divine",
+   "price_div": 20.0,
+   "req_level": 72,
+   "sim": {
+    "dot_pct": -95.29,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.45,
+    "ehp_pct": 0.0,
+    "hit_pct": 10.89,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nOnslaught Skewer\nHoned Dagger\nItem Level: 75\nImplicits: 0\n+285 to Accuracy Rating\n134% increased Physical Damage\n16% increased Attack Speed\n+3 to Level of all Melee Skills\nGrants 5 Life per Enemy Hit\nAdds 22 to 30 Physical Damage\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Spectral Kris",
+   "dps": 389.38,
+   "edps": 0,
+   "frontier": false,
+   "id": "67665f332674096163735fffbf2bb106c87f96873de58bda3862699974027813",
+   "ilvl": 79,
+   "name": "Dread Etcher",
+   "pdps": 389.38,
+   "price": "20 divine",
+   "price_div": 20.0,
+   "req_level": 76,
+   "sim": {
+    "dot_pct": -95.57,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 12.86,
+    "ehp_pct": 0.0,
+    "hit_pct": 14.35,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDread Etcher\nSpectral Kris\nQuality: +20%\nItem Level: 79\nImplicits: 1\n+6 to Maximum Darkness\n24% increased Magnitude of Damaging Ailments you inflict\n51% increased Physical Damage\n+123 to Accuracy Rating\n+3 to Level of all Melee Skills\nLeeches 8.81% of Physical Damage as Life\n118% increased Physical Damage\nAdds 23 to 42 Physical Damage\n"
+  },
+  {
+   "base": "Honed Dagger",
+   "dps": 447.45,
+   "edps": 57,
+   "frontier": false,
+   "id": "05404ad54617248ff0bcc0a7b644d2e0af09aa8281a4b393b64cb7c0e9f752c0",
+   "ilvl": 80,
+   "name": "Glyph Gutter",
+   "pdps": 390.45,
+   "price": "22 divine",
+   "price_div": 22.0,
+   "req_level": 72,
+   "sim": {
+    "dot_pct": -95.97,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 17.05,
+    "ehp_pct": 0.0,
+    "hit_pct": 18.6,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGlyph Gutter\nHoned Dagger\nQuality: +20%\nItem Level: 80\nImplicits: 0\n166% increased Physical Damage\nAdds 26 to 34 Cold Damage\n+3 to Level of all Melee Skills\nLeeches 7.06% of Physical Damage as Life\n14% chance to create an additional Remnant\nAdds 16 to 31 Physical Damage\n20% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Spectral Kris",
+   "dps": 421.75,
+   "edps": 0,
+   "frontier": false,
+   "id": "7b1ff54ed596181d19ed6512152e725cefea7c81497242e304c1383f9e6966f6",
+   "ilvl": 80,
+   "name": "Pain Needle",
+   "pdps": 421.75,
+   "price": "23 divine",
+   "price_div": 23.0,
+   "req_level": 76,
+   "sim": {
+    "dot_pct": -96.33,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 17.57,
+    "ehp_pct": 0.0,
+    "hit_pct": 19.14,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nPain Needle\nSpectral Kris\nQuality: +20%\nItem Level: 80\nImplicits: 1\n+5 to Maximum Darkness\nGain 15 Mana per enemy killed\n160% increased Physical Damage\n+3 to Level of all Melee Skills\nLeeches 8.79% of Physical Damage as Life\n46% increased Physical Damage\n+110 to Accuracy Rating\nAdds 21 to 29 Physical Damage\n20% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Cinquedea",
+   "dps": 384.13,
+   "edps": 0,
+   "frontier": false,
+   "id": "8defb17b97c619c344b8f3319d90186d5a16ca9245fdf878c9ee141e327866c2",
+   "ilvl": 82,
+   "name": "Agony Bite",
+   "pdps": 384.13,
+   "price": "23 divine",
+   "price_div": 23.0,
+   "req_level": 61,
+   "sim": {
+    "dot_pct": -96.33,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 12.1,
+    "ehp_pct": 0.0,
+    "hit_pct": 13.59,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nAgony Bite\nCinquedea\nQuality: +20%\nItem Level: 82\nImplicits: 1\nExtracts an additional Impale on Hit\n+3 to Level of all Melee Skills\nGain 23 Mana per enemy killed\nCauses 69% increased Stun Buildup\n158% increased Physical Damage\n59% increased Physical Damage\n+129 to Accuracy Rating\nAdds 18 to 31 Physical Damage\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Storm Dagger",
+   "dps": 490.58,
+   "edps": 98.12,
+   "frontier": false,
+   "id": "07454a5cd6fdc0edaec745e6837cbfc20f33e1900713e38998bcd09b7dd94c9a",
+   "ilvl": 79,
+   "name": "Doom Bite",
+   "pdps": 392.46,
+   "price": "23 divine",
+   "price_div": 23.0,
+   "req_level": 77,
+   "sim": {
+    "dot_pct": -95.49,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 12.1,
+    "ehp_pct": 0.0,
+    "hit_pct": 13.58,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDoom Bite\nStorm Dagger\nItem Level: 79\nImplicits: 1\nImpales inflicted with this Weapon are Electrified\nAdds 22 to 42 Cold Damage\n164% increased Physical Damage\nAdds 16 to 24 Physical Damage\n+3 to Level of all Melee Skills\nLeeches 7.53% of Physical Damage as Mana\n24% increased Attack Speed\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Honed Dagger",
+   "dps": 451.25,
+   "edps": 56.05,
+   "frontier": false,
+   "id": "7d057ae428756faca45be986a7d1e10ee0ee2e845d0cef5053f304658dbdaf58",
+   "ilvl": 79,
+   "name": "Ghoul Bane",
+   "pdps": 395.2,
+   "price": "24 divine",
+   "price_div": 24.0,
+   "req_level": 72,
+   "sim": {
+    "dot_pct": -70.36,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.79,
+    "ehp_pct": 0.0,
+    "hit_pct": 9.87,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGhoul Bane\nHoned Dagger\nItem Level: 79\nImplicits: 0\nAdds 24 to 35 Fire Damage\nCauses 52% increased Stun Buildup\nTrigger Impaling Blade when you Heavy Stun an enemy\n153% increased Physical Damage\n+3 to Level of all Melee Skills\nAdds 18 to 37 Physical Damage\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Honed Dagger",
+   "dps": 488.3,
+   "edps": 69.35,
+   "frontier": false,
+   "id": "aef7664803f4e61948ac1b9ca30576769cff03877ef83c12914e8ddab33d8f6f",
+   "ilvl": 79,
+   "name": "Cataclysm Scalpel",
+   "pdps": 418.95,
+   "price": "25 divine",
+   "price_div": 25.0,
+   "req_level": 72,
+   "sim": {
+    "dot_pct": -60.15,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 22.2,
+    "ehp_pct": 0.0,
+    "hit_pct": 23.33,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCataclysm Scalpel\nHoned Dagger\nQuality: +20%\nItem Level: 79\nImplicits: 0\nAdds 27 to 46 Fire Damage\nCauses 57% increased Stun Buildup\n169% increased Physical Damage\n+1 to Shade Limit\n+3 to Level of all Melee Skills\nAdds 19 to 36 Physical Damage\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Parrying Dagger",
+   "dps": 391.5,
+   "edps": 0,
+   "frontier": false,
+   "id": "075cfef4c1c8ba79aa09539514e2b286252a03083c7721e84bc3efdc8871cdb1",
+   "ilvl": 80,
+   "name": "Rapture Slicer",
+   "pdps": 391.5,
+   "price": "25 divine",
+   "price_div": 25.0,
+   "req_level": 54,
+   "sim": {
+    "dot_pct": -96.21,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 13.41,
+    "ehp_pct": 0.0,
+    "hit_pct": 14.92,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nRapture Slicer\nParrying Dagger\nQuality: +20%\nItem Level: 80\nImplicits: 0\n+46 to Accuracy Rating\nGain 83 Life per enemy killed\n15% increased Light Radius\n147% increased Physical Damage\n+3 to Level of all Melee Skills\n50% increased Physical Damage\n+111 to Accuracy Rating\nAdds 17 to 35 Physical Damage\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Honed Dagger",
+   "dps": 505.4,
+   "edps": 121.6,
+   "frontier": false,
+   "id": "37762d25a57eb90a6e8670f2addc0ae2bf84df2ea54fb99411d6157e7b92267a",
+   "ilvl": 81,
+   "name": "Golem Skewer",
+   "pdps": 383.8,
+   "price": "25 divine",
+   "price_div": 25.0,
+   "req_level": 72,
+   "sim": {
+    "dot_pct": -95.97,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 12.06,
+    "ehp_pct": 0.0,
+    "hit_pct": 13.54,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGolem Skewer\nHoned Dagger\nItem Level: 81\nImplicits: 0\nAdds 1 to 127 Lightning Damage\n35% reduced Attribute Requirements\n+32 to Dexterity\n153% increased Physical Damage\n+3 to Level of all Melee Skills\nAdds 20 to 31 Physical Damage\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Crescent Dagger",
+   "dps": 406.8,
+   "edps": 0,
+   "frontier": true,
+   "id": "c9da0223246333cf35180ff47b5111e3d9074ea2a7a19865331ae5b3e26317ab",
+   "ilvl": 82,
+   "name": "Havoc Impaler",
+   "pdps": 406.8,
+   "price": "25 divine",
+   "price_div": 25.0,
+   "req_level": 79,
+   "sim": {
+    "dot_pct": -94.23,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 26.5,
+    "ehp_pct": 0.0,
+    "hit_pct": 28.15,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nHavoc Impaler\nCrescent Dagger\nQuality: +20%\nItem Level: 82\nImplicits: 1\nAmbushing Strikes are Lunaris Boosted\n+43 to Accuracy Rating\n86% increased Elemental Damage with Attacks\n+3 to Level of all Melee Skills\n15% increased Light Radius\n159% increased Physical Damage\n+15% to Critical Damage Bonus\nAdds 24 to 40 Physical Damage\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Plate Piercer",
+   "dps": 381.6,
+   "edps": 0,
+   "frontier": false,
+   "id": "c5ed23f38a9b6d0576cc77aaa7d9881461fd94e64fa4f54d8da7e404702c3cac",
+   "ilvl": 80,
+   "name": "Honour Barb",
+   "pdps": 381.6,
+   "price": "25 divine",
+   "price_div": 25.0,
+   "req_level": 75,
+   "sim": {
+    "dot_pct": -96.21,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.92,
+    "ehp_pct": 0.0,
+    "hit_pct": 4.28,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nHonour Barb\nPlate Piercer\nItem Level: 80\nImplicits: 1\nAmbushing Hits with this weapon Break 1876 Armour\n+24 to Intelligence\nLeeches 6.09% of Physical Damage as Mana\n71% increased Physical Damage\n+151 to Accuracy Rating\n+3 to Level of all Melee Skills\n81% increased Physical Damage\nAdds 18 to 39 Physical Damage\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Storm Dagger",
+   "dps": 450.5,
+   "edps": 67.15,
+   "frontier": false,
+   "id": "ebf8a277eba0ffb0cc654fee8f2578343adad28f9d3b5ef83e2be91a0800c4bf",
+   "ilvl": 81,
+   "name": "Rapture Etcher",
+   "pdps": 383.35,
+   "price": "25 divine",
+   "price_div": 25.0,
+   "req_level": 77,
+   "sim": {
+    "dot_pct": -96.42,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 22.31,
+    "ehp_pct": 0.0,
+    "hit_pct": 23.94,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nRapture Etcher\nStorm Dagger\nQuality: +11%\nItem Level: 81\nImplicits: 1\nImpales inflicted with this Weapon are Electrified\nAdds 18 to 32 Cold Damage\nLeeches 6.73% of Physical Damage as Mana\n120% increased Physical Damage\nAdds 38 to 50 Physical Damage\n+3 to Level of all Melee Skills\n40% increased Critical Hit Chance\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Crescent Dagger",
+   "dps": 387.9,
+   "edps": 0,
+   "frontier": false,
+   "id": "3aa8abaa8b7844925944667dcdb43a97966346c0d929f1010af3012f57cd4b94",
+   "ilvl": 80,
+   "name": "Cataclysm Edge",
+   "pdps": 387.9,
+   "price": "25 divine",
+   "price_div": 25.0,
+   "req_level": 79,
+   "sim": {
+    "dot_pct": -96.21,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 12.89,
+    "ehp_pct": 0.0,
+    "hit_pct": 14.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCataclysm Edge\nCrescent Dagger\nQuality: +20%\nItem Level: 80\nImplicits: 1\nAmbushing Strikes are Lunaris Boosted\n38% increased Physical Damage\n+76 to Accuracy Rating\n+3 to Level of all Melee Skills\n134% increased Physical Damage\n+24 to Dexterity\nGrants 5 Life per Enemy Hit\nAdds 16 to 36 Physical Damage\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  }
+ ],
+ "slot": "Weapon 2",
+ "total": 318,
+ "ts": "2026-12-21T02:31:04Z",
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3VQ2wrCMAz9lzyLeAPnfkVE4hZHoGu7NvWC7N9NK8j2MPqQhpyTc3I-EAUlRag_4Lyws1BDpCYFvBmCcQV3NkKhAOTt6TrpJ98GhToX3rM9T0Lv7LrFrqOQdwUMLHOMdTZZHpJqjRlBw4KCeZhcenxBXe0KmIbEvicrCxTf-lJ7VqV9tSmknmOzdIQLIXmhdubwjiYWd0rOYSn0_MtCh2hbmGSkA1Y20MsbbljWmXA9bavj4bRT4AONXvq3NI4XfV9eVMGjhAEAAA"
+}

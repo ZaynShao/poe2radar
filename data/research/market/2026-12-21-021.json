@@ -1,0 +1,544 @@
+{
+ "baseline": {
+  "dot": 101.2,
+  "dps": 7471.9901867428,
+  "hit": 7370.79
+ },
+ "build": {
+  "fetched_at": "2026-12-21T02:10:55Z",
+  "level": 82,
+  "sha": "c3febab9cfb6",
+  "source": "data/builds/latest.json"
+ },
+ "calls": {
+  "fetch": 2,
+  "search": 1
+ },
+ "id": "2026-12-21-021",
+ "kind": "market",
+ "league": "Conquerors of Wraeclast",
+ "load_warnings": [
+  "[#2401] Disabled 6 inactive weapon-set aura/persistent group(s) (SpiritUnreserved -99 -> -99)."
+ ],
+ "main_skill": "Shadow Assault",
+ "note": "珠宝:护盾+全域物理(只能是钻石底)",
+ "objective": "dps_pct",
+ "query": {
+  "query": {
+   "filters": {
+    "misc_filters": {
+     "filters": {
+      "corrupted": {
+       "option": "false"
+      }
+     }
+    },
+    "type_filters": {
+     "filters": {
+      "category": {
+       "option": "jewel"
+      },
+      "rarity": {
+       "option": "nonunique"
+      }
+     }
+    }
+   },
+   "stats": [
+    {
+     "filters": [
+      {
+       "id": "explicit.stat_2482852589",
+       "value": {
+        "min": 12.0
+       }
+      },
+      {
+       "id": "explicit.stat_1310194496",
+       "value": {
+        "min": 8.0
+       }
+      }
+     ],
+     "type": "and"
+    }
+   ],
+   "status": {
+    "option": "securable"
+   }
+  },
+  "sort": {
+   "price": "asc"
+  }
+ },
+ "query_id": "H4sIAAAAAAAAA3WP0Q6CMAxF_6XPxgiCAX_FGDJHMTVjw61TCeHfLfgCUdOXNfee27sBAiuOAY4DuI7JWThCQB29uhiEcQMNGUY_G7jvsFrsi6dWjFfn-1XODZ9opgyvPPFas85GS_coN0ZxtBT0v2jnfewY6xXfKBNmVuDpC2I9fRqKqGwNi-YikNCAr86QJt5OQJVmRVrkaV6U4n0oI1XkQEuSnqQS-xNK9skuKbOsPHxBxTieZd6JYnQQUgEAAA",
+ "rows": [
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "054d819de2f33fca9665589e22fe3855d192e2355ed419f08ed078a247df5829",
+   "ilvl": 54,
+   "name": "Gale Shine",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04062,
+   "req_level": null,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.55,
+    "ehp_pct": 3.84,
+    "hit_pct": 1.57,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGale Shine\nDiamond\nItem Level: 54\nImplicits: 0\n17% increased maximum Energy Shield\n9% increased Global Physical Damage\nMark Skills have 8% increased Use Speed\n17% increased Warcry Speed\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "3055e3c7ac9a42d0593568653ca5d16c78d753e727f40e1ca2ca25a59257bc89",
+   "ilvl": 50,
+   "name": "Dusk Cut",
+   "pdps": null,
+   "price": "15 exalted",
+   "price_div": 0.04864784801154173,
+   "req_level": null,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.36,
+    "ehp_pct": 2.95,
+    "hit_pct": 1.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDusk Cut\nDiamond\nItem Level: 50\nImplicits: 0\n13% increased maximum Energy Shield\n8% increased Global Physical Damage\nMinions have 11% additional Physical Damage Reduction\nShades have 15% increased maximum Life\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "9a858d731076faba7017eb36bd764dafcfd37b3c6e50ec7e6f8936d37486c72a",
+   "ilvl": 70,
+   "name": "Pandemonium Blood",
+   "pdps": null,
+   "price": "5 chaos",
+   "price_div": 0.2031,
+   "req_level": null,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.55,
+    "ehp_pct": 3.84,
+    "hit_pct": 1.57,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nPandemonium Blood\nDiamond\nItem Level: 70\nImplicits: 0\n17% increased maximum Energy Shield\n12% increased Stun Buildup\n9% increased Global Physical Damage\n20% increased Curse Duration\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "ef36e36abaa93434fe6d094768c416d4b031a1fdc8a7595dcd568d544351b0b8",
+   "ilvl": 80,
+   "name": "Bramble Essence",
+   "pdps": null,
+   "price": "80 exalted",
+   "price_div": 0.25945518939488926,
+   "req_level": null,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.91,
+    "ehp_pct": 2.71,
+    "hit_pct": 1.94,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBramble Essence\nDiamond\nItem Level: 80\nImplicits: 0\n12% increased maximum Energy Shield\n14% increased Stun Buildup\n11% increased Global Physical Damage\n7% Surpassing Chance to create an additional Fissure\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "dfdc69e87e6af5b8b301cec936bf90d8fba16deb2d589a751449f081e72b25f9",
+   "ilvl": 73,
+   "name": "Honour Splinter",
+   "pdps": null,
+   "price": "10 chaos",
+   "price_div": 0.4062,
+   "req_level": null,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.72,
+    "ehp_pct": 3.15,
+    "hit_pct": 1.75,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nHonour Splinter\nDiamond\nItem Level: 73\nImplicits: 0\n14% increased maximum Energy Shield\n10% increased Global Physical Damage\n12% increased amount of Mana Leeched\n7% increased Poison Duration\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "8c1d22a566516c1608b49949558a6a4a76db1c5bc7a196e34f4aa7d1126b993e",
+   "ilvl": 65,
+   "name": "Empyrean Wound",
+   "pdps": null,
+   "price": "13 chaos",
+   "price_div": 0.5280600000000001,
+   "req_level": null,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.36,
+    "ehp_pct": 3.6,
+    "hit_pct": 1.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEmpyrean Wound\nDiamond\nItem Level: 65\nImplicits: 0\n16% increased maximum Energy Shield\n17% increased Stun Buildup\n8% increased Global Physical Damage\n8% increased amount of Mana Leeched\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "a68532b2bc2f800a3b00c5bb1466df6577eb67f6cbae3256efbee538ebb857ea",
+   "ilvl": 79,
+   "name": "Phoenix Vessel",
+   "pdps": null,
+   "price": "200 exalted",
+   "price_div": 0.6486379734872231,
+   "req_level": null,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.91,
+    "ehp_pct": 3.84,
+    "hit_pct": 1.94,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nPhoenix Vessel\nDiamond\nItem Level: 79\nImplicits: 0\n17% increased maximum Energy Shield\n20% increased Stun Threshold if you haven't been Stunned Recently\n11% increased Global Physical Damage\nBanner Skills have 23% increased Duration\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "9e06ae88c2baa69d0cdcc22ec3d725de2361d7c7f5a9f3c28faa6030dbeabf5c",
+   "ilvl": 79,
+   "name": "Glyph Shine",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": null,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.06,
+    "ehp_pct": 3.84,
+    "hit_pct": 2.09,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGlyph Shine\nDiamond\nItem Level: 79\nImplicits: 0\n17% increased maximum Energy Shield\n12% increased Global Physical Damage\n6% Surpassing Chance to create an additional Fissure\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "5f7060ab771b8ec5c74d93c6b466289a0e435ac57575bec5a5d71c585ec57ffe",
+   "ilvl": 79,
+   "name": "Entropy Blood",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": null,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.06,
+    "ehp_pct": 3.6,
+    "hit_pct": 2.09,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEntropy Blood\nDiamond\nItem Level: 79\nImplicits: 0\n16% increased maximum Energy Shield\n12% increased Global Physical Damage\n9% increased Life Recovery from Flasks\n11% increased Charm Charges gained\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "401069a3f7645cd31ad078615266cb34e2af7a1b5246d33349921a91276f0f68",
+   "ilvl": 66,
+   "name": "Pandemonium Ember",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.06,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 4.13,
+    "ehp_pct": 3.4,
+    "hit_pct": 4.13,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nPandemonium Ember\nDiamond\nItem Level: 66\nImplicits: 0\n15% increased maximum Energy Shield\n12% increased Critical Damage Bonus\n10% increased Global Physical Damage\nGain 3 Rage when Hit by an Enemy\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "0a2482f57ad4d4aa2331f85b7540a7fd81ff68584029148da9eccbdc5233ec29",
+   "ilvl": 80,
+   "name": "Honour Ichor",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": null,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.91,
+    "ehp_pct": 3.84,
+    "hit_pct": 1.94,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nHonour Ichor\nDiamond\nItem Level: 80\nImplicits: 0\n17% increased maximum Energy Shield\n20% increased Stun Threshold if you haven't been Stunned Recently\nAdd 9% of maximum Energy Shield to your Ailment Threshold\n11% increased Global Physical Damage\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "d5d5c3719864b30d5717330d0e062e728b64c1682c3120bd08b35b434ce6e25a",
+   "ilvl": 67,
+   "name": "Gale Bloom",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": null,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.72,
+    "ehp_pct": 2.71,
+    "hit_pct": 1.75,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGale Bloom\nDiamond\nItem Level: 67\nImplicits: 0\n12% increased maximum Energy Shield\n10% increased Global Physical Damage\n6% increased Flask Charges gained\nMinions have 3% increased Attack and Cast Speed\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "d10cfe1861c5b780c52d062545e5b491ab88cd0e594f47c66a6b98c0d4fc915c",
+   "ilvl": 80,
+   "name": "Luminous Sliver",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": null,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.06,
+    "ehp_pct": 3.84,
+    "hit_pct": 2.09,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nLuminous Sliver\nDiamond\nItem Level: 80\nImplicits: 0\n17% increased maximum Energy Shield\n12% increased Global Physical Damage\nRecover 1% of maximum Mana on Kill\nMark Skills have 9% increased Use Speed\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "166adb0b2b1b9853885918e156c67450797b06cf04002f8473cf8cd59b24738b",
+   "ilvl": 74,
+   "name": "Armageddon Eye",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": null,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.36,
+    "ehp_pct": 3.6,
+    "hit_pct": 1.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nArmageddon Eye\nDiamond\nItem Level: 74\nImplicits: 0\n16% increased maximum Energy Shield\n8% increased Global Physical Damage\n12% increased Life Recovery from Flasks\n11% increased amount of Life Leeched\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "f5908f41115cabfc09e6640cfeb94faa3811b88a7237ad69bfe057d564ac59e1",
+   "ilvl": 80,
+   "name": "Armageddon Creed",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 3.76,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.77,
+    "ehp_pct": 2.71,
+    "hit_pct": 1.75,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nArmageddon Creed\nDiamond\nItem Level: 80\nImplicits: 0\n12% increased maximum Energy Shield\n10% increased Global Physical Damage\nHazards have 6% Surpassing Chance to Rearm\n6% increased Duration of Ignite, Shock and Chill on Enemies\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "1d61570a169e3ccd6690a759439f662578a703499ea6965f1701cc5d3a17284c",
+   "ilvl": 79,
+   "name": "Gale Shard",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": null,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.36,
+    "ehp_pct": 4.04,
+    "hit_pct": 1.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGale Shard\nDiamond\nItem Level: 79\nImplicits: 0\n18% increased maximum Energy Shield\n13% increased Elemental Ailment Threshold\n8% increased Global Physical Damage\n7% Surpassing Chance to create an additional Fissure\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "4b9d91f8bd2ea12c9ec9733c5d1c514b7ff2572644616806700b881c572c3c2b",
+   "ilvl": 54,
+   "name": "Damnation Ember",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": null,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.55,
+    "ehp_pct": 2.71,
+    "hit_pct": 1.57,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDamnation Ember\nDiamond\nItem Level: 54\nImplicits: 0\n12% increased maximum Energy Shield\n9% increased Global Physical Damage\n10% increased Life Recovery from Flasks\nMinions have 11% additional Physical Damage Reduction\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "67a8afb9b4af4d04042375d9f3a58e0fc7bc7c44a94e45fc1fcdd94bebf6463d",
+   "ilvl": 22,
+   "name": "Foe Essence",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": null,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.72,
+    "ehp_pct": 2.95,
+    "hit_pct": 1.75,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nFoe Essence\nDiamond\nItem Level: 22\nImplicits: 0\n13% increased maximum Energy Shield\n10% increased Global Physical Damage\nMark Skills have 12% increased Use Speed\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "0a2305363d2267f83730f97bc2618464e6f4c93c4680d14e1d9d174351473363",
+   "ilvl": 75,
+   "name": "Hypnotic Glimmer",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 7.03,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.82,
+    "ehp_pct": 2.71,
+    "hit_pct": 1.75,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nHypnotic Glimmer\nDiamond\nItem Level: 75\nImplicits: 0\n12% increased maximum Energy Shield\n12% increased Flammability Magnitude\n10% increased Global Physical Damage\n18% increased Chill Duration on Enemies\n"
+  },
+  {
+   "base": "Diamond",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "fdaced60640d305b78eb1c8b0a2c21c5a684aab6f63a7bad408517b3dc6618fa",
+   "ilvl": 60,
+   "name": "Sol Joy",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": null,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.36,
+    "ehp_pct": 3.84,
+    "hit_pct": 1.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nSol Joy\nDiamond\nItem Level: 60\nImplicits: 0\n17% increased maximum Energy Shield\n12% increased Elemental Ailment Threshold\n8% increased Global Physical Damage\n11% increased Knockback Distance\n"
+  }
+ ],
+ "slot": "Jewel 25809",
+ "total": 67,
+ "ts": "2026-12-21T09:51:03Z",
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0Q6CMAxF_6XPxgiCAX_FGDJHMTVjw61TCeHfLfgCUdOXNfee27sBAiuOAY4DuI7JWThCQB29uhiEcQMNGUY_G7jvsFrsi6dWjFfn-1XODZ9opgyvPPFas85GS_coN0ZxtBT0v2jnfewY6xXfKBNmVuDpC2I9fRqKqGwNi-YikNCAr86QJt5OQJVmRVrkaV6U4n0oI1XkQEuSnqQS-xNK9skuKbOsPHxBxTieZd6JYnQQUgEAAA"
+}

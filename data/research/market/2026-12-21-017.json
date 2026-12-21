@@ -1,0 +1,567 @@
+{
+ "baseline": {
+  "dot": 101.2,
+  "dps": 7471.9901867428,
+  "hit": 7370.79
+ },
+ "build": {
+  "fetched_at": "2026-12-21T02:10:55Z",
+  "level": 82,
+  "sha": "c3febab9cfb6",
+  "source": "data/builds/latest.json"
+ },
+ "calls": {
+  "fetch": 2,
+  "search": 1
+ },
+ "id": "2026-12-21-017",
+ "kind": "market",
+ "league": "Conquerors of Wraeclast",
+ "load_warnings": [
+  "[#2401] Disabled 6 inactive weapon-set aura/persistent group(s) (SpiritUnreserved -99 -> -99)."
+ ],
+ "main_skill": "Shadow Assault",
+ "note": "珠宝:护盾+匕首伤害+异常门槛(取自护盾)",
+ "objective": "dps_pct",
+ "query": {
+  "query": {
+   "filters": {
+    "misc_filters": {
+     "filters": {
+      "corrupted": {
+       "option": "false"
+      }
+     }
+    },
+    "type_filters": {
+     "filters": {
+      "category": {
+       "option": "jewel"
+      },
+      "rarity": {
+       "option": "nonunique"
+      }
+     }
+    }
+   },
+   "stats": [
+    {
+     "filters": [
+      {
+       "id": "explicit.stat_2482852589",
+       "value": {
+        "min": 12.0
+       }
+      },
+      {
+       "id": "explicit.stat_3586984690",
+       "value": {
+        "min": 9.0
+       }
+      },
+      {
+       "id": "explicit.stat_3248607513",
+       "value": {
+        "min": 8.0
+       }
+      }
+     ],
+     "type": "and"
+    }
+   ],
+   "status": {
+    "option": "securable"
+   }
+  },
+  "sort": {
+   "price": "asc"
+  }
+ },
+ "query_id": "H4sIAAAAAAAAA3WPwQ6CMBBE_2XPxgACFn_FGFJxMWtqi-1WJYR_d9ELRE0vbWbezHSAwJpjgN0ArmNyFnYQsIleHw3CuIKWDKN_G7jvsJ69Z9dGM56d7xc5F3ygmTK89sRLzTobLd2idIziuFJo_kU772PHeFrwrTbhzQo8fUGs-89CEbU9wWy5CCQ04LMz1BCvJ6DOcpWpIitUJd67NjJFCq4k6WkmsT-hTaHKSuVllXxB1V9GmspkW6SbL0aN40HOC-snW6qGAQAA",
+ "rows": [
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "7bfdad1df6e293990b55a0524760ae2845baf170bce31b4dd69d6bd2a06ebcb0",
+   "ilvl": 80,
+   "name": "Entropy Scar",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04062,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.53,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.41,
+    "ehp_pct": 3.15,
+    "hit_pct": 2.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEntropy Scar\nSapphire\nItem Level: 80\nImplicits: 0\n14% increased maximum Energy Shield\nAdd 8% of maximum Energy Shield to your Ailment Threshold\n9% increased Damage with Daggers\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "7618351756bf07047b4fc96b91c4dac609cf4ad3fe9d4dc668692d6b25a257d8",
+   "ilvl": 83,
+   "name": "Empyrean Wound",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04062,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.53,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.41,
+    "ehp_pct": 3.84,
+    "hit_pct": 2.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEmpyrean Wound\nSapphire\nItem Level: 83\nImplicits: 0\n17% increased maximum Energy Shield\nAdd 11% of maximum Energy Shield to your Ailment Threshold\n9% increased Damage with Daggers\nShades have 13% increased maximum Life\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "310066f3436df0337f35e31b6dff3a48151b3b034d639c046beb29a06d215c2c",
+   "ilvl": 72,
+   "name": "Empyrean Joy",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04062,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.83,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.19,
+    "ehp_pct": 2.95,
+    "hit_pct": 3.15,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEmpyrean Joy\nSapphire\nItem Level: 72\nImplicits: 0\n13% increased maximum Energy Shield\nAdd 12% of maximum Energy Shield to your Ailment Threshold\n12% increased Damage with Daggers\nDebuffs on you expire 7% faster\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "a35100eb00c9e34cd7efca137210ceb11ef0e38fc464082dbca9999f41cdf80f",
+   "ilvl": 79,
+   "name": "Soul Wisdom",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04062,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.5,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.96,
+    "ehp_pct": 2.95,
+    "hit_pct": 2.93,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nSoul Wisdom\nSapphire\nItem Level: 79\nImplicits: 0\n13% increased maximum Energy Shield\nAdd 11% of maximum Energy Shield to your Ailment Threshold\n11% increased Damage with Daggers\n20% increased Curse Duration\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "dc02c167c77615013bb643546adbc4ec2d304fe8683e63b41aa34d0c1747fa96",
+   "ilvl": 66,
+   "name": "Empyrean Glimmer",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04062,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.83,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.19,
+    "ehp_pct": 3.15,
+    "hit_pct": 3.15,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEmpyrean Glimmer\nSapphire\nItem Level: 66\nImplicits: 0\nAdd 10% of maximum Energy Shield to your Ailment Threshold\n12% increased Damage with Daggers\nMinions have +7% to all Elemental Resistances\n14% increased maximum Energy Shield\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "e7e068935e2266d905a86a74f6062bd0962f69ee5f7bb0fe9899fc3cabdfabc0",
+   "ilvl": 83,
+   "name": "Phoenix Wound",
+   "pdps": null,
+   "price": "15 exalted",
+   "price_div": 0.04864784801154173,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.53,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.41,
+    "ehp_pct": 3.4,
+    "hit_pct": 2.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nPhoenix Wound\nSapphire\nItem Level: 83\nImplicits: 0\n15% increased maximum Energy Shield\nAdd 9% of maximum Energy Shield to your Ailment Threshold\n9% increased Damage with Daggers\n14% increased Shade duration\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "dc6217d20ebee4df8c0336d14992ffaf580a6db0f3bfa2b9999d9855f3ed52e7",
+   "ilvl": 29,
+   "name": "Soul Solace",
+   "pdps": null,
+   "price": "20 exalted",
+   "price_div": 0.06486379734872232,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.53,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.41,
+    "ehp_pct": 2.71,
+    "hit_pct": 2.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nSoul Solace\nSapphire\nItem Level: 29\nImplicits: 0\n12% increased maximum Energy Shield\nAdd 12% of maximum Energy Shield to your Ailment Threshold\n9% increased Damage with Daggers\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "78bd47d75f8ddad7f8db995a733dba2bb6ecdc3806961bc77a0c26370777da54",
+   "ilvl": 78,
+   "name": "Damnation Solace",
+   "pdps": null,
+   "price": "20 exalted",
+   "price_div": 0.06486379734872232,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.83,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.19,
+    "ehp_pct": 3.4,
+    "hit_pct": 3.15,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDamnation Solace\nSapphire\nItem Level: 78\nImplicits: 0\n15% increased maximum Energy Shield\nAdd 12% of maximum Energy Shield to your Ailment Threshold\n12% increased Damage with Daggers\n17% increased Chill Duration on Enemies\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "712bff45ab97a0c6a30ed8765a58769db234beb0dfa8e3dde5668f53188f62b3",
+   "ilvl": 80,
+   "name": "Brood Bliss",
+   "pdps": null,
+   "price": "25 exalted",
+   "price_div": 0.08107974668590288,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.5,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.96,
+    "ehp_pct": 3.84,
+    "hit_pct": 2.93,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBrood Bliss\nSapphire\nItem Level: 80\nImplicits: 0\n17% increased maximum Energy Shield\nAdd 8% of maximum Energy Shield to your Ailment Threshold\n11% increased Damage with Daggers\n7% increased Cooldown Recovery Rate for throwing Traps\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "d15d8218e2f8c47d18e7798e58f5f068766abd80bcb39f8fc23ec1c294e4489e",
+   "ilvl": 21,
+   "name": "Kraken Breath",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08124,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.01,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.68,
+    "ehp_pct": 2.95,
+    "hit_pct": 2.65,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nKraken Breath\nSapphire\nItem Level: 21\nImplicits: 0\n13% increased maximum Energy Shield\n2% increased Cast Speed\nAdd 9% of maximum Energy Shield to your Ailment Threshold\n10% increased Damage with Daggers\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "802e5d4f8e12be985259faf86cf7ca02ba063578e029a21fbcb463300e0df688",
+   "ilvl": 76,
+   "name": "Viper Cut",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08124,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.5,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.96,
+    "ehp_pct": 2.71,
+    "hit_pct": 2.93,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nViper Cut\nSapphire\nItem Level: 76\nImplicits: 0\n12% increased maximum Energy Shield\n2% of Damage taken Recouped as Life\nAdd 10% of maximum Energy Shield to your Ailment Threshold\n11% increased Damage with Daggers\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "3a012c1d89e08c4a0520f6a4c2f35669f589d49d832a516e76184babbe3bbdf5",
+   "ilvl": 80,
+   "name": "Rapture Lens",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08124,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.83,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.19,
+    "ehp_pct": 2.95,
+    "hit_pct": 3.15,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nRapture Lens\nSapphire\nItem Level: 80\nImplicits: 0\n13% increased maximum Energy Shield\nAdd 9% of maximum Energy Shield to your Ailment Threshold\n12% increased Damage with Daggers\n24% increased Curse Duration\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "ed56917b778a397d4b9a811d82f22b5183d5473c0ba1b4d1976251f018bab18d",
+   "ilvl": 79,
+   "name": "Bramble Desire",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08124,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.5,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.96,
+    "ehp_pct": 2.71,
+    "hit_pct": 2.93,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBramble Desire\nSapphire\nItem Level: 79\nImplicits: 0\n12% increased maximum Energy Shield\nAdd 8% of maximum Energy Shield to your Ailment Threshold\n11% increased Damage with Daggers\n14% increased Shade duration\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "e318274d925da54d8c976065d9227fc4aeeadf90fb20843f0943a5a0d24eb68d",
+   "ilvl": 81,
+   "name": "Entropy Curio",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08124,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.5,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.96,
+    "ehp_pct": 2.71,
+    "hit_pct": 2.93,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEntropy Curio\nSapphire\nItem Level: 81\nImplicits: 0\n12% increased maximum Energy Shield\nAdd 8% of maximum Energy Shield to your Ailment Threshold\n11% increased Damage with Daggers\n22% increased Curse Duration\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "2b1030e066192f072acf07c83d33d0c0002c6d3a8fe9e240b43255d52df608fb",
+   "ilvl": 73,
+   "name": "Rapture Ornament",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08124,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.53,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.41,
+    "ehp_pct": 3.15,
+    "hit_pct": 2.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nRapture Ornament\nSapphire\nItem Level: 73\nImplicits: 0\n14% increased maximum Energy Shield\n3% of Damage taken Recouped as Life\nAdd 10% of maximum Energy Shield to your Ailment Threshold\n9% increased Damage with Daggers\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "8d8ee9962aa98ea65b1d3f0bb0e38a988b22bc7ad6dcdbf2369ec64068db023a",
+   "ilvl": 68,
+   "name": "Loath Splinter",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08124,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.53,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.41,
+    "ehp_pct": 2.71,
+    "hit_pct": 2.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nLoath Splinter\nSapphire\nItem Level: 68\nImplicits: 0\n12% increased maximum Energy Shield\nAdd 10% of maximum Energy Shield to your Ailment Threshold\n9% increased Damage with Daggers\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "45ec1d9c043a20b37268be929ae1df1cd07695fd23c5fdd9ceb59d220baf1191",
+   "ilvl": 80,
+   "name": "Entropy Glisten",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08124,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.01,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.68,
+    "ehp_pct": 3.15,
+    "hit_pct": 2.65,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEntropy Glisten\nSapphire\nItem Level: 80\nImplicits: 0\n14% increased maximum Energy Shield\nAdd 9% of maximum Energy Shield to your Ailment Threshold\n10% increased Damage with Daggers\n20% increased Shock Duration\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "b3a898ae7580f9d1d9a10c11411531e32aa51641ffc18d10e3dde8f44376b78b",
+   "ilvl": 81,
+   "name": "Fulgent Hope",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08124,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.01,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.68,
+    "ehp_pct": 2.71,
+    "hit_pct": 2.65,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nFulgent Hope\nSapphire\nItem Level: 81\nImplicits: 0\n12% increased maximum Energy Shield\nAdd 11% of maximum Energy Shield to your Ailment Threshold\n10% increased Damage with Daggers\nDebuffs on you expire 8% faster\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "a5fec6fa86a54cc2e34cd489191a7ba92dc518400559423ae4087ff7b6674710",
+   "ilvl": 80,
+   "name": "Chimeric Scar",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08124,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 8.75,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.23,
+    "ehp_pct": 3.6,
+    "hit_pct": 3.15,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nChimeric Scar\nSapphire\nItem Level: 80\nImplicits: 0\n16% increased maximum Energy Shield\nAdd 8% of maximum Energy Shield to your Ailment Threshold\n12% increased Damage with Daggers\n6% increased Duration of Damaging Ailments on Enemies\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "977e27cf70d4aa7c4cf31bbff597517e85dbc1aaefec6fd3b212d330f3f029ec",
+   "ilvl": 81,
+   "name": "Cataclysm Hope",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08124,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.01,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.68,
+    "ehp_pct": 2.95,
+    "hit_pct": 2.65,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCataclysm Hope\nSapphire\nItem Level: 81\nImplicits: 0\n13% increased maximum Energy Shield\nAdd 10% of maximum Energy Shield to your Ailment Threshold\n10% increased Damage with Daggers\n21% increased Chill Duration on Enemies\n"
+  }
+ ],
+ "slot": "Jewel 25809",
+ "total": 314,
+ "ts": "2026-12-21T09:34:45Z",
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPwQ6CMBBE_2XPxgACFn_FGFJxMWtqi-1WJYR_d9ELRE0vbWbezHSAwJpjgN0ArmNyFnYQsIleHw3CuIKWDKN_G7jvsJ69Z9dGM56d7xc5F3ygmTK89sRLzTobLd2idIziuFJo_kU772PHeFrwrTbhzQo8fUGs-89CEbU9wWy5CCQ04LMz1BCvJ6DOcpWpIitUJd67NjJFCq4k6WkmsT-hTaHKSuVllXxB1V9GmspkW6SbL0aN40HOC-snW6qGAQAA"
+}

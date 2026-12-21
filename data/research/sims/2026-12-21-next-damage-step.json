@@ -1,0 +1,4094 @@
+{
+ "id": "2026-12-21-next-damage-step",
+ "tool": "pob4agents (pob2 CLI 0.2.19, --offline)",
+ "gamePatch": "1.0.0",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "build": {
+  "sha": "c3febab9cfb63773fc91d6d1b584f26679c2518329997097c1db12dd4f630036",
+  "level": 82,
+  "class": "Shadow",
+  "ascendancy": "Assassin",
+  "fetched_at": "2026-12-21T02:10:55Z",
+  "snapshot_commit": "未提交(主检出工作区,12-21 10:10 刷新)"
+ },
+ "setup": "data/builds/latest.json(82 级刺客,快照 2026-12-21T02:10:55Z)原样载入;引擎自选主技能为 Dagger Stab,已手动改为 Shadow Assault(技能组 9)或 Blade of Night(技能组 8);配置为引擎默认首领口径(Pinnacle,元素抗 50%);任务奖励开关未勾。每个变体是在基线上 what-if 单项替换,不保存。导入丢了宝石品质(官方数据:夜刃、裂碎刺刃、幽冥血契、日蚀、黄沙爆破均 20 品质),夜刃基线另给补品质后的数;各变体百分比是相对未补品质的基线算的(夜刃品质是全伤害的额外混沌,对百分比基本无影响)。引擎不算:伏击、黑暗、日蚀、幽影多段、任务奖励。",
+ "baseline": {
+  "Shadow Assault CombinedDPS": 7471.99,
+  "Shadow Assault AverageHit": 2442.8,
+  "Shadow Assault Speed": 3.017,
+  "Blade of Night CombinedDPS (导入原样,品质 0)": 11048.42,
+  "Blade of Night CombinedDPS (补品质 20)": 13262.98,
+  "CritChance": 29.7,
+  "CritMultiplier": 3.78,
+  "HitChance": 100,
+  "TotalEHP": 6374.8,
+  "Life": 1495,
+  "EnergyShield": 1134,
+  "FireResist": 67,
+  "ColdResist": 56,
+  "LightningResist": 55,
+  "ChaosResist": 15
+ },
+ "variants_gear": {
+  "Shadow Assault": {
+   "Ring 1 | 摘掉": {
+    "dps_after": 6729.5,
+    "dps_pct": -9.94,
+    "hit_pct": -10.07,
+    "ehp_after": 5315
+   },
+   "Ring 2 | 摘掉": {
+    "dps_after": 6937.8,
+    "dps_pct": -7.15,
+    "hit_pct": -7.25,
+    "ehp_after": 4969
+   },
+   "Weapon 1 | 摘掉": {
+    "dps_after": 0,
+    "dps_pct": -100,
+    "hit_pct": null,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 摘掉": {
+    "dps_after": 7873.8,
+    "dps_pct": 5.38,
+    "hit_pct": -9.52,
+    "ehp_after": 6375
+   },
+   "Amulet | 摘掉": {
+    "dps_after": 6691.6,
+    "dps_pct": -10.44,
+    "hit_pct": -10.35,
+    "ehp_after": 5631
+   },
+   "Gloves | 摘掉": {
+    "dps_after": 6408.2,
+    "dps_pct": -14.24,
+    "hit_pct": -13.91,
+    "ehp_after": 5428
+   },
+   "Ring 1 | 空戒指": {
+    "dps_after": 6729.5,
+    "dps_pct": -9.94,
+    "hit_pct": -10.07,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 物理T1 15-27": {
+    "dps_after": 7491.9,
+    "dps_pct": 0.27,
+    "hit_pct": 0.27,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 物理T2 12-22": {
+    "dps_after": 7347.7,
+    "dps_pct": -1.66,
+    "hit_pct": -1.69,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 冰T1 22-35": {
+    "dps_after": 7173.0,
+    "dps_pct": -4,
+    "hit_pct": -4.06,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 电T1 3-66": {
+    "dps_after": 7353.4,
+    "dps_pct": -1.59,
+    "hit_pct": -1.61,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 火T1 27-41": {
+    "dps_after": 7329.4,
+    "dps_pct": -1.91,
+    "hit_pct": -2.88,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 命中T1 400": {
+    "dps_after": 6729.5,
+    "dps_pct": -9.94,
+    "hit_pct": -10.07,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 敏捷32": {
+    "dps_after": 6729.5,
+    "dps_pct": -9.94,
+    "hit_pct": -10.07,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 物T2+冰T2": {
+    "dps_after": 7707.3,
+    "dps_pct": 3.15,
+    "hit_pct": 3.19,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 物T2+电T2": {
+    "dps_after": 7854.3,
+    "dps_pct": 5.12,
+    "hit_pct": 5.19,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 物T1+电T1": {
+    "dps_after": 8115.9,
+    "dps_pct": 8.62,
+    "hit_pct": 8.74,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 三T2 物冰电": {
+    "dps_after": 8213.8,
+    "dps_pct": 9.93,
+    "hit_pct": 10.06,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 三T1 物冰电": {
+    "dps_after": 8559.4,
+    "dps_pct": 14.55,
+    "hit_pct": 14.75,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 三T1 物火电": {
+    "dps_after": 8715.8,
+    "dps_pct": 16.65,
+    "hit_pct": 15.93,
+    "ehp_after": 5421
+   },
+   "Ring 2 | 空戒指": {
+    "dps_after": 6937.8,
+    "dps_pct": -7.15,
+    "hit_pct": -7.25,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 物理T1 15-27": {
+    "dps_after": 7705.0,
+    "dps_pct": 3.12,
+    "hit_pct": 3.16,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 物理T2 12-22": {
+    "dps_after": 7557.9,
+    "dps_pct": 1.15,
+    "hit_pct": 1.17,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 冰T1 22-35": {
+    "dps_after": 7381.3,
+    "dps_pct": -1.21,
+    "hit_pct": -1.23,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 电T1 3-66": {
+    "dps_after": 7561.7,
+    "dps_pct": 1.2,
+    "hit_pct": 1.22,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 火T1 27-41": {
+    "dps_after": 7537.7,
+    "dps_pct": 0.88,
+    "hit_pct": -0.05,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 命中T1 400": {
+    "dps_after": 6937.8,
+    "dps_pct": -7.15,
+    "hit_pct": -7.25,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 敏捷32": {
+    "dps_after": 6937.8,
+    "dps_pct": -7.15,
+    "hit_pct": -7.25,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 物T2+冰T2": {
+    "dps_after": 7917.4,
+    "dps_pct": 5.96,
+    "hit_pct": 6.04,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 物T2+电T2": {
+    "dps_after": 8064.4,
+    "dps_pct": 7.93,
+    "hit_pct": 8.04,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 物T1+电T1": {
+    "dps_after": 8329.0,
+    "dps_pct": 11.47,
+    "hit_pct": 11.63,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 三T2 物冰电": {
+    "dps_after": 8424.0,
+    "dps_pct": 12.74,
+    "hit_pct": 12.92,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 三T1 物冰电": {
+    "dps_after": 8772.5,
+    "dps_pct": 17.41,
+    "hit_pct": 17.64,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 三T1 物火电": {
+    "dps_after": 8928.9,
+    "dps_pct": 19.5,
+    "hit_pct": 18.82,
+    "ehp_after": 5068
+   },
+   "Weapon 1 | 纯物理 物理%110+附加17-29": {
+    "dps_after": 6274.7,
+    "dps_pct": -16.02,
+    "hit_pct": -7,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 纯物理 物理%145+附加24-44": {
+    "dps_after": 7133.1,
+    "dps_pct": -4.53,
+    "hit_pct": 5.89,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 纯物理 物理%170+附加32-55": {
+    "dps_after": 7929.6,
+    "dps_pct": 6.12,
+    "hit_pct": 17.85,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 纯物理 物理%170+混合70%+附加32-55": {
+    "dps_after": 8929.7,
+    "dps_pct": 19.51,
+    "hit_pct": 32.88,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 物理%145+附加24-44 +暴击40%": {
+    "dps_after": 7735.9,
+    "dps_pct": 3.53,
+    "hit_pct": 14.95,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 物理%145+附加24-44 +攻速20%": {
+    "dps_after": 7760.3,
+    "dps_pct": 3.86,
+    "hit_pct": 5.89,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 物理%145+附加24-44 +暴伤21%": {
+    "dps_after": 7454.6,
+    "dps_pct": -0.23,
+    "hit_pct": 10.72,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 物理%145+附加24-44 +2近战": {
+    "dps_after": 8023.6,
+    "dps_pct": 7.38,
+    "hit_pct": 18.99,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 物理%145+附加24-44 +3近战": {
+    "dps_after": 8469.1,
+    "dps_pct": 13.35,
+    "hit_pct": 25.53,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 物理%145+附加24-44 +4近战": {
+    "dps_after": 8994.4,
+    "dps_pct": 20.37,
+    "hit_pct": 33.24,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 物理%145+附加24-44 +电T2 5-176": {
+    "dps_after": 7775.8,
+    "dps_pct": 4.07,
+    "hit_pct": 15.54,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 物理%145+附加24-44 +火T2 74-115": {
+    "dps_after": 7732.8,
+    "dps_pct": 3.49,
+    "hit_pct": 14.59,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 物理%145+附加24-44 +冰T2 62-95": {
+    "dps_after": 7614.1,
+    "dps_pct": 1.9,
+    "hit_pct": 13.12,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 高档 物理%170+混合70+附加32-55 +暴击52+攻速23+3近战": {
+    "dps_after": 13094.9,
+    "dps_pct": 75.25,
+    "hit_pct": 77.21,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 纯元素 冰T1+电T1+火T1": {
+    "dps_after": 6965.8,
+    "dps_pct": -6.77,
+    "hit_pct": 2.4,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 纯物理 物理%110+附加17-29": {
+    "dps_after": 6449.7,
+    "dps_pct": -13.68,
+    "hit_pct": -16.52,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 纯物理 物理%145+附加24-44": {
+    "dps_after": 7445.4,
+    "dps_pct": -0.36,
+    "hit_pct": -3.62,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 纯物理 物理%170+附加32-55": {
+    "dps_after": 8369.1,
+    "dps_pct": 12.01,
+    "hit_pct": 8.34,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 纯物理 物理%170+混合70%+附加32-55": {
+    "dps_after": 9529.0,
+    "dps_pct": 27.53,
+    "hit_pct": 23.36,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 物理%145+附加24-44 +暴击40%": {
+    "dps_after": 8144.5,
+    "dps_pct": 9,
+    "hit_pct": 5.43,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 物理%145+附加24-44 +攻速20%": {
+    "dps_after": 8206.2,
+    "dps_pct": 9.83,
+    "hit_pct": -3.62,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 物理%145+附加24-44 +暴伤21%": {
+    "dps_after": 7818.2,
+    "dps_pct": 4.63,
+    "hit_pct": 1.21,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 物理%145+附加24-44 +2近战": {
+    "dps_after": 8372.0,
+    "dps_pct": 12.05,
+    "hit_pct": 8.37,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 物理%145+附加24-44 +3近战": {
+    "dps_after": 8834.4,
+    "dps_pct": 18.23,
+    "hit_pct": 14.35,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 物理%145+附加24-44 +4近战": {
+    "dps_after": 9379.4,
+    "dps_pct": 25.53,
+    "hit_pct": 21.4,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 物理%145+附加24-44 +电T2 5-176": {
+    "dps_after": 8190.7,
+    "dps_pct": 9.62,
+    "hit_pct": 6.03,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 物理%145+附加24-44 +火T2 74-115": {
+    "dps_after": 8239.2,
+    "dps_pct": 10.27,
+    "hit_pct": 5.07,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 物理%145+附加24-44 +冰T2 62-95": {
+    "dps_after": 8003.2,
+    "dps_pct": 7.11,
+    "hit_pct": 3.6,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 高档 物理%170+混合70+附加32-55 +暴击52+攻速23+3近战": {
+    "dps_after": 14323.7,
+    "dps_pct": 91.7,
+    "hit_pct": 66.03,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 纯元素 冰T1+电T1+火T1": {
+    "dps_after": 7341.7,
+    "dps_pct": -1.74,
+    "hit_pct": -7.11,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 主手原样复制": {
+    "dps_after": 7873.8,
+    "dps_pct": 5.38,
+    "hit_pct": -9.52,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 副手原样复制": {
+    "dps_after": 7080.2,
+    "dps_pct": -5.24,
+    "hit_pct": 9.52,
+    "ehp_after": 6375
+   }
+  },
+  "Blade of Night": {
+   "Ring 1 | 摘掉": {
+    "dps_after": 9970.1,
+    "dps_pct": -9.76,
+    "hit_pct": -9.79,
+    "ehp_after": 5315
+   },
+   "Ring 2 | 摘掉": {
+    "dps_after": 10281.2,
+    "dps_pct": -6.94,
+    "hit_pct": -6.96,
+    "ehp_after": 4969
+   },
+   "Weapon 1 | 摘掉": {
+    "dps_after": 0,
+    "dps_pct": -100,
+    "hit_pct": null,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 摘掉": {
+    "dps_after": 8951.9,
+    "dps_pct": -18.98,
+    "hit_pct": -10.39,
+    "ehp_after": 6375
+   },
+   "Amulet | 摘掉": {
+    "dps_after": 9855.3,
+    "dps_pct": -10.8,
+    "hit_pct": -10.78,
+    "ehp_after": 5631
+   },
+   "Gloves | 摘掉": {
+    "dps_after": 9624.5,
+    "dps_pct": -12.89,
+    "hit_pct": -12.82,
+    "ehp_after": 5428
+   },
+   "Ring 1 | 空戒指": {
+    "dps_after": 9970.1,
+    "dps_pct": -9.76,
+    "hit_pct": -9.79,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 物理T1 15-27": {
+    "dps_after": 11129.2,
+    "dps_pct": 0.73,
+    "hit_pct": 0.73,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 物理T2 12-22": {
+    "dps_after": 10908.4,
+    "dps_pct": -1.27,
+    "hit_pct": -1.27,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 冰T1 22-35": {
+    "dps_after": 10580.8,
+    "dps_pct": -4.23,
+    "hit_pct": -4.24,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 电T1 3-66": {
+    "dps_after": 10757.1,
+    "dps_pct": -2.64,
+    "hit_pct": -2.64,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 火T1 27-41": {
+    "dps_after": 10727.7,
+    "dps_pct": -2.9,
+    "hit_pct": -3.19,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 命中T1 400": {
+    "dps_after": 9970.1,
+    "dps_pct": -9.76,
+    "hit_pct": -9.79,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 敏捷32": {
+    "dps_after": 9970.1,
+    "dps_pct": -9.76,
+    "hit_pct": -9.79,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 物T2+冰T2": {
+    "dps_after": 11401.9,
+    "dps_pct": 3.2,
+    "hit_pct": 3.21,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 物T2+电T2": {
+    "dps_after": 11549.6,
+    "dps_pct": 4.54,
+    "hit_pct": 4.55,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 物T1+电T1": {
+    "dps_after": 11920.0,
+    "dps_pct": 7.89,
+    "hit_pct": 7.91,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 三T2 物冰电": {
+    "dps_after": 12042.3,
+    "dps_pct": 9,
+    "hit_pct": 9.02,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 三T1 物冰电": {
+    "dps_after": 12533.5,
+    "dps_pct": 13.44,
+    "hit_pct": 13.48,
+    "ehp_after": 5421
+   },
+   "Ring 1 | 三T1 物火电": {
+    "dps_after": 12682.1,
+    "dps_pct": 14.79,
+    "hit_pct": 14.55,
+    "ehp_after": 5421
+   },
+   "Ring 2 | 空戒指": {
+    "dps_after": 10281.2,
+    "dps_pct": -6.94,
+    "hit_pct": -6.96,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 物理T1 15-27": {
+    "dps_after": 11443.2,
+    "dps_pct": 3.57,
+    "hit_pct": 3.58,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 物理T2 12-22": {
+    "dps_after": 11220.9,
+    "dps_pct": 1.56,
+    "hit_pct": 1.57,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 冰T1 22-35": {
+    "dps_after": 10893.8,
+    "dps_pct": -1.4,
+    "hit_pct": -1.4,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 电T1 3-66": {
+    "dps_after": 11070.2,
+    "dps_pct": 0.2,
+    "hit_pct": 0.2,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 火T1 27-41": {
+    "dps_after": 11041.9,
+    "dps_pct": -0.06,
+    "hit_pct": -0.34,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 命中T1 400": {
+    "dps_after": 10281.2,
+    "dps_pct": -6.94,
+    "hit_pct": -6.96,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 敏捷32": {
+    "dps_after": 10281.2,
+    "dps_pct": -6.94,
+    "hit_pct": -6.96,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 物T2+冰T2": {
+    "dps_after": 11714.8,
+    "dps_pct": 6.03,
+    "hit_pct": 6.05,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 物T2+电T2": {
+    "dps_after": 11862.6,
+    "dps_pct": 7.37,
+    "hit_pct": 7.39,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 物T1+电T1": {
+    "dps_after": 12233.3,
+    "dps_pct": 10.72,
+    "hit_pct": 10.75,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 三T2 物冰电": {
+    "dps_after": 12356.8,
+    "dps_pct": 11.84,
+    "hit_pct": 11.88,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 三T1 物冰电": {
+    "dps_after": 12848.4,
+    "dps_pct": 16.29,
+    "hit_pct": 16.34,
+    "ehp_after": 5068
+   },
+   "Ring 2 | 三T1 物火电": {
+    "dps_after": 12997.1,
+    "dps_pct": 17.64,
+    "hit_pct": 17.41,
+    "ehp_after": 5068
+   },
+   "Weapon 1 | 纯物理 物理%110+附加17-29": {
+    "dps_after": 9450.0,
+    "dps_pct": -14.47,
+    "hit_pct": -5.3,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 纯物理 物理%145+附加24-44": {
+    "dps_after": 10744.5,
+    "dps_pct": -2.75,
+    "hit_pct": 7.71,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 纯物理 物理%170+附加32-55": {
+    "dps_after": 11931.1,
+    "dps_pct": 7.99,
+    "hit_pct": 19.63,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 纯物理 物理%170+混合70%+附加32-55": {
+    "dps_after": 13413.3,
+    "dps_pct": 21.4,
+    "hit_pct": 34.53,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 物理%145+附加24-44 +暴击40%": {
+    "dps_after": 11628.7,
+    "dps_pct": 5.25,
+    "hit_pct": 16.59,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 物理%145+附加24-44 +攻速20%": {
+    "dps_after": 11671.2,
+    "dps_pct": 5.64,
+    "hit_pct": 7.63,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 物理%145+附加24-44 +暴伤21%": {
+    "dps_after": 11210.7,
+    "dps_pct": 1.47,
+    "hit_pct": 12.39,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 物理%145+附加24-44 +2近战": {
+    "dps_after": 11995.3,
+    "dps_pct": 8.57,
+    "hit_pct": 20.22,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 物理%145+附加24-44 +3近战": {
+    "dps_after": 12616.0,
+    "dps_pct": 14.19,
+    "hit_pct": 26.43,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 物理%145+附加24-44 +4近战": {
+    "dps_after": 13322.6,
+    "dps_pct": 20.58,
+    "hit_pct": 33.49,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 物理%145+附加24-44 +电T2 5-176": {
+    "dps_after": 11562.1,
+    "dps_pct": 4.65,
+    "hit_pct": 15.92,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 物理%145+附加24-44 +火T2 74-115": {
+    "dps_after": 11552.8,
+    "dps_pct": 4.57,
+    "hit_pct": 15.76,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 物理%145+附加24-44 +冰T2 62-95": {
+    "dps_after": 11410.1,
+    "dps_pct": 3.27,
+    "hit_pct": 14.4,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 高档 物理%170+混合70+附加32-55 +暴击52+攻速23+3近战": {
+    "dps_after": 19386.4,
+    "dps_pct": 75.47,
+    "hit_pct": 76.87,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 纯元素 冰T1+电T1+火T1": {
+    "dps_after": 9882.4,
+    "dps_pct": -10.55,
+    "hit_pct": -1.18,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 纯物理 物理%110+附加17-29": {
+    "dps_after": 9711.3,
+    "dps_pct": -12.1,
+    "hit_pct": -15.87,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 纯物理 物理%145+附加24-44": {
+    "dps_after": 11210.2,
+    "dps_pct": 1.46,
+    "hit_pct": -2.88,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 纯物理 物理%170+附加32-55": {
+    "dps_after": 12585.2,
+    "dps_pct": 13.91,
+    "hit_pct": 9.03,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 纯物理 物理%170+混合70%+附加32-55": {
+    "dps_after": 14301.9,
+    "dps_pct": 29.45,
+    "hit_pct": 23.9,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 物理%145+附加24-44 +暴击40%": {
+    "dps_after": 12234.5,
+    "dps_pct": 10.74,
+    "hit_pct": 5.99,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 物理%145+附加24-44 +攻速20%": {
+    "dps_after": 12345.6,
+    "dps_pct": 11.74,
+    "hit_pct": -2.96,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 物理%145+附加24-44 +暴伤21%": {
+    "dps_after": 11750.3,
+    "dps_pct": 6.35,
+    "hit_pct": 1.8,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 物理%145+附加24-44 +2近战": {
+    "dps_after": 12518.2,
+    "dps_pct": 13.3,
+    "hit_pct": 8.45,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 物理%145+附加24-44 +3近战": {
+    "dps_after": 13173.6,
+    "dps_pct": 19.24,
+    "hit_pct": 14.13,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 物理%145+附加24-44 +4近战": {
+    "dps_after": 13913.1,
+    "dps_pct": 25.93,
+    "hit_pct": 20.53,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 物理%145+附加24-44 +电T2 5-176": {
+    "dps_after": 12157.7,
+    "dps_pct": 10.04,
+    "hit_pct": 5.33,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 物理%145+附加24-44 +火T2 74-115": {
+    "dps_after": 12182.0,
+    "dps_pct": 10.26,
+    "hit_pct": 5.17,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 物理%145+附加24-44 +冰T2 62-95": {
+    "dps_after": 11982.1,
+    "dps_pct": 8.45,
+    "hit_pct": 3.81,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 高档 物理%170+混合70+附加32-55 +暴击52+攻速23+3近战": {
+    "dps_after": 21203.7,
+    "dps_pct": 91.92,
+    "hit_pct": 64.49,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 纯元素 冰T1+电T1+火T1": {
+    "dps_after": 10248.5,
+    "dps_pct": -7.24,
+    "hit_pct": -11.77,
+    "ehp_after": 6375
+   },
+   "Weapon 2 | 主手原样复制": {
+    "dps_after": 11625.2,
+    "dps_pct": 5.22,
+    "hit_pct": -10.58,
+    "ehp_after": 6375
+   },
+   "Weapon 1 | 副手原样复制": {
+    "dps_after": 10597.7,
+    "dps_pct": -4.08,
+    "hit_pct": 10.62,
+    "ehp_after": 6375
+   }
+  }
+ },
+ "variants_gem_level_gloves_amulet_rings": {
+  "Shadow Assault": {
+   "主技能宝石 18 级": {
+    "dps_after": 7932.1,
+    "dps_pct": 6.16,
+    "hit_pct": 6.12,
+    "ehp_after": 6375
+   },
+   "主技能宝石 19 级": {
+    "dps_after": 8394.9,
+    "dps_pct": 12.35,
+    "hit_pct": 12.28,
+    "ehp_after": 6375
+   },
+   "主技能宝石 20 级": {
+    "dps_after": 8857.3,
+    "dps_pct": 18.54,
+    "hit_pct": 18.44,
+    "ehp_after": 6375
+   },
+   "主技能宝石 21 级": {
+    "dps_after": 9399.5,
+    "dps_pct": 25.8,
+    "hit_pct": 25.65,
+    "ehp_after": 6375
+   },
+   "主技能宝石品质 20": {
+    "ehp": [
+     6375,
+     6375
+    ],
+    "life": [
+     1495,
+     1495
+    ],
+    "warn": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "全部近战技能等级 +1(自定义词条)": {
+    "dps_after": 7932.1,
+    "dps_pct": 6.16,
+    "hit_pct": 6.12,
+    "ehp_after": 6375
+   },
+   "全部近战技能等级 +2(自定义词条)": {
+    "dps_after": 8394.9,
+    "dps_pct": 12.35,
+    "hit_pct": 12.28,
+    "ehp_after": 6375
+   },
+   "全部近战技能等级 +3(自定义词条)": {
+    "dps_after": 8857.3,
+    "dps_pct": 18.54,
+    "hit_pct": 18.44,
+    "ehp_after": 6375
+   },
+   "全部近战技能等级 +4(自定义词条)": {
+    "dps_after": 9399.5,
+    "dps_pct": 25.8,
+    "hit_pct": 25.65,
+    "ehp_after": 6375
+   },
+   "手套 现款+2近战": {
+    "dps_after": 8394.9,
+    "dps_pct": 12.35,
+    "hit_pct": 12.28,
+    "ehp_after": 6375
+   },
+   "手套 现款+攻速15%": {
+    "dps_after": 8297.4,
+    "dps_pct": 11.05,
+    "hit_pct": null,
+    "ehp_after": 6375
+   },
+   "手套 物T1+电T1+暴击32+攻速15+2近战": {
+    "dps_after": 10856.9,
+    "dps_pct": 45.3,
+    "hit_pct": 31.35,
+    "ehp_after": 5727
+   },
+   "手套 物T2+电T2+暴击25+2近战": {
+    "dps_after": 9234,
+    "dps_pct": 23.58,
+    "hit_pct": 24.05,
+    "ehp_after": 5727
+   },
+   "手套 物T2+电T2+攻速12": {
+    "dps_after": 8134.7,
+    "dps_pct": 8.87,
+    "hit_pct": 0.49,
+    "ehp_after": 5727
+   },
+   "项链 现款改 +2 近战": {
+    "dps_after": 7932.1,
+    "dps_pct": 6.16,
+    "hit_pct": 6.12,
+    "ehp_after": 6375
+   },
+   "项链 现款改 +3 近战": {
+    "dps_after": 8394.9,
+    "dps_pct": 12.35,
+    "hit_pct": 12.28,
+    "ehp_after": 6375
+   },
+   "项链 +3近战+暴伤37+暴击37": {
+    "dps_after": 9738.7,
+    "dps_pct": 30.34,
+    "hit_pct": 30.16,
+    "ehp_after": 5631
+   },
+   "项链 只有+3近战": {
+    "dps_after": 7939.6,
+    "dps_pct": 6.26,
+    "hit_pct": 6.22,
+    "ehp_after": 5631
+   },
+   "戒指 | 两只都三T2 物冰电": {
+    "dps_after": 9164.97,
+    "avg_after": 3003.88,
+    "ehp_after": 4452.0646930914,
+    "undo": true
+   },
+   "戒指 | 两只都三T1 物冰电": {
+    "dps_after": 9866.97,
+    "avg_after": 3236.53,
+    "ehp_after": 4452.0646930914,
+    "undo": true
+   },
+   "戒指 | 两只都三T1 物火电": {
+    "dps_after": 10186.89,
+    "avg_after": 3293.37,
+    "ehp_after": 4452.0646930914,
+    "undo": true
+   },
+   "戒指 | 两只都 物T1+电T1": {
+    "dps_after": 8978.5,
+    "avg_after": 2942.08,
+    "ehp_after": 4452.0646930914,
+    "undo": true
+   },
+   "戒指 | 两只都 物T2+电T2": {
+    "dps_after": 8447.3,
+    "avg_after": 2766.03,
+    "ehp_after": 4452.0646930914,
+    "undo": true
+   }
+  },
+  "Blade of Night": {
+   "主技能宝石 18 级": {
+    "dps_after": 11607.9,
+    "dps_pct": 5.06,
+    "hit_pct": 5.05,
+    "ehp_after": 6375
+   },
+   "主技能宝石 19 级": {
+    "dps_after": 12336.6,
+    "dps_pct": 11.66,
+    "hit_pct": 11.63,
+    "ehp_after": 6375
+   },
+   "主技能宝石 20 级": {
+    "dps_after": 12978.8,
+    "dps_pct": 17.47,
+    "hit_pct": 17.43,
+    "ehp_after": 6375
+   },
+   "主技能宝石 21 级": {
+    "dps_after": 13707.9,
+    "dps_pct": 24.07,
+    "hit_pct": 24.01,
+    "ehp_after": 6375
+   },
+   "主技能宝石品质 20": {
+    "dps_after": 13263.0,
+    "dps_pct": 20.04,
+    "hit_pct": 20.1,
+    "ehp_after": 6375
+   },
+   "全部近战技能等级 +1(自定义词条)": {
+    "dps_after": 11607.9,
+    "dps_pct": 5.06,
+    "hit_pct": 5.05,
+    "ehp_after": 6375
+   },
+   "全部近战技能等级 +2(自定义词条)": {
+    "dps_after": 12336.6,
+    "dps_pct": 11.66,
+    "hit_pct": 11.63,
+    "ehp_after": 6375
+   },
+   "全部近战技能等级 +3(自定义词条)": {
+    "dps_after": 12978.8,
+    "dps_pct": 17.47,
+    "hit_pct": 17.43,
+    "ehp_after": 6375
+   },
+   "全部近战技能等级 +4(自定义词条)": {
+    "dps_after": 13707.9,
+    "dps_pct": 24.07,
+    "hit_pct": 24.01,
+    "ehp_after": 6375
+   },
+   "手套 现款+2近战": {
+    "dps_after": 12336.6,
+    "dps_pct": 11.66,
+    "hit_pct": 11.63,
+    "ehp_after": 6375
+   },
+   "手套 现款+攻速15%": {
+    "dps_after": 12228.3,
+    "dps_pct": 10.68,
+    "hit_pct": -0.08,
+    "ehp_after": 6375
+   },
+   "手套 物T1+电T1+暴击32+攻速15+2近战": {
+    "dps_after": 15905.2,
+    "dps_pct": 43.96,
+    "hit_pct": 30.08,
+    "ehp_after": 5727
+   },
+   "手套 物T2+电T2+暴击25+2近战": {
+    "dps_after": 13608.3,
+    "dps_pct": 23.17,
+    "hit_pct": 23.27,
+    "ehp_after": 5727
+   },
+   "手套 物T2+电T2+攻速12": {
+    "dps_after": 12053.2,
+    "dps_pct": 9.09,
+    "hit_pct": 0.67,
+    "ehp_after": 5727
+   },
+   "项链 现款改 +2 近战": {
+    "dps_after": 11607.9,
+    "dps_pct": 5.06,
+    "hit_pct": 5.05,
+    "ehp_after": 6375
+   },
+   "项链 现款改 +3 近战": {
+    "dps_after": 12336.6,
+    "dps_pct": 11.66,
+    "hit_pct": 11.63,
+    "ehp_after": 6375
+   },
+   "项链 +3近战+暴伤37+暴击37": {
+    "dps_after": 14256.2,
+    "dps_pct": 29.03,
+    "hit_pct": 28.95,
+    "ehp_after": 5631
+   },
+   "项链 只有+3近战": {
+    "dps_after": 11692.7,
+    "dps_pct": 5.83,
+    "hit_pct": 5.82,
+    "ehp_after": 5631
+   },
+   "戒指 | 两只都三T2 物冰电": {
+    "dps_after": 13355.59,
+    "avg_after": 4665.27,
+    "ehp_after": 4452.0646930914,
+    "undo": true
+   },
+   "戒指 | 两只都三T1 物冰电": {
+    "dps_after": 14338.98,
+    "avg_after": 5009.59,
+    "ehp_after": 4452.0646930914,
+    "undo": true
+   },
+   "戒指 | 两只都三T1 物火电": {
+    "dps_after": 14648.08,
+    "avg_after": 5092.61,
+    "ehp_after": 4452.0646930914,
+    "undo": true
+   },
+   "戒指 | 两只都 物T1+电T1": {
+    "dps_after": 13106.47,
+    "avg_after": 4578.04,
+    "ehp_after": 4452.0646930914,
+    "undo": true
+   },
+   "戒指 | 两只都 物T2+电T2": {
+    "dps_after": 12364.52,
+    "avg_after": 4318.25,
+    "ehp_after": 4452.0646930914,
+    "undo": true
+   }
+  }
+ },
+ "variants_tree": {
+  "remove 52695": {
+   "Shadow Assault": [
+    -6.07,
+    "103 / 123 22 / 24 21 / 24   6 / 8",
+    6323
+   ],
+   "Blade of Night": [
+    -6.22,
+    "103 / 123 22 / 24 21 / 24   6 / 8",
+    6323
+   ]
+  },
+  "remove 57230": {
+   "Shadow Assault": [
+    -7.77,
+    "102 / 123 22 / 24 21 / 24   6 / 8",
+    6323
+   ],
+   "Blade of Night": [
+    -7.97,
+    "102 / 123 22 / 24 21 / 24   6 / 8",
+    6323
+   ]
+  },
+  "remove 7576": {
+   "Shadow Assault": [
+    -86.2,
+    "2 / 123  0 / 24  0 / 24   6 / 8",
+    3544
+   ],
+   "Blade of Night": [
+    -84.57,
+    "2 / 123  0 / 24  0 / 24   6 / 8",
+    3544
+   ]
+  },
+  "remove 33866": {
+   "Shadow Assault": [
+    -85.27,
+    "3 / 123  0 / 24  0 / 24   6 / 8",
+    3544
+   ],
+   "Blade of Night": [
+    -83.61,
+    "3 / 123  0 / 24  0 / 24   6 / 8",
+    3544
+   ]
+  },
+  "加 物質固化 4 点": {
+   "Shadow Assault": [
+    16.75,
+    "109 / 123 21 / 24 21 / 24   6 / 8",
+    6401
+   ],
+   "Blade of Night": [
+    12.37,
+    "109 / 123 21 / 24 21 / 24   6 / 8",
+    6401
+   ]
+  },
+  "加 刺殺 2 点": {
+   "Shadow Assault": [
+    6.89,
+    "107 / 123 22 / 24 21 / 24   6 / 8",
+    6375
+   ],
+   "Blade of Night": [
+    6.45,
+    "107 / 123 22 / 24 21 / 24   6 / 8",
+    6375
+   ]
+  },
+  "加 粉碎之掌": {
+   "Shadow Assault": [
+    8.08,
+    "109 / 123 22 / 24 21 / 24   6 / 8",
+    6375
+   ],
+   "Blade of Night": [
+    7.78,
+    "109 / 123 22 / 24 21 / 24   6 / 8",
+    6375
+   ]
+  },
+  "加 物質固化+刺殺": {
+   "Shadow Assault": [
+    24.68,
+    "111 / 123 21 / 24 21 / 24   6 / 8",
+    6401
+   ],
+   "Blade of Night": [
+    19.55,
+    "111 / 123 21 / 24 21 / 24   6 / 8",
+    6401
+   ]
+  },
+  "加 物質固化+刺殺+粉碎之掌": {
+   "Shadow Assault": [
+    34.21,
+    "115 / 123 21 / 24 21 / 24   6 / 8",
+    6401
+   ],
+   "Blade of Night": [
+    28.33,
+    "115 / 123 21 / 24 21 / 24   6 / 8",
+    6401
+   ]
+  }
+ },
+ "tree_rank_wheels": {
+  "Shadow Assault": [
+   {
+    "notableNames": [
+     "Moment of Truth"
+    ],
+    "notableNamesZh": [
+     "真相揭曉"
+    ],
+    "pointsNeeded": 1,
+    "dpsPct": 7.877,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     17548
+    ]
+   },
+   {
+    "notableNames": [
+     "Material Solidification"
+    ],
+    "notableNamesZh": [
+     "物質固化"
+    ],
+    "pointsNeeded": 4,
+    "dpsPct": 16.749,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     7294,
+     27513,
+     37026,
+     39307
+    ]
+   },
+   {
+    "notableNames": [
+     "Crashing Wave"
+    ],
+    "notableNamesZh": [
+     "震波"
+    ],
+    "pointsNeeded": 2,
+    "dpsPct": 6.893,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     4157,
+     34168
+    ]
+   },
+   {
+    "notableNames": [
+     "Pure Chaos"
+    ],
+    "notableNamesZh": [
+     "全然混沌"
+    ],
+    "pointsNeeded": 5,
+    "dpsPct": 16.597,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     5186,
+     6800,
+     32438,
+     55149,
+     58022
+    ]
+   },
+   {
+    "notableNames": [
+     "Storm Surge"
+    ],
+    "notableNamesZh": [
+     "風暴洶湧"
+    ],
+    "pointsNeeded": 2,
+    "dpsPct": 6.347,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     38215,
+     61921
+    ]
+   },
+   {
+    "notableNames": [
+     "Shatter Palm"
+    ],
+    "notableNamesZh": [
+     "粉碎之掌"
+    ],
+    "pointsNeeded": 4,
+    "dpsPct": 12.5,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     1599,
+     31286,
+     35173,
+     41811
+    ]
+   },
+   {
+    "notableNames": [
+     "Chakra of Thought"
+    ],
+    "notableNamesZh": [
+     "思維脈輪"
+    ],
+    "pointsNeeded": 5,
+    "dpsPct": 13.989,
+    "ehpPct": 5.259,
+    "pathNodeIds": [
+     4552,
+     17215,
+     17668,
+     29306,
+     42379
+    ]
+   },
+   {
+    "notableNames": [
+     "Storm Swell"
+    ],
+    "notableNamesZh": [
+     "風暴浪潮"
+    ],
+    "pointsNeeded": 2,
+    "dpsPct": 5.489,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     336,
+     4806
+    ]
+   },
+   {
+    "notableNames": [
+     "Cooked"
+    ],
+    "notableNamesZh": [
+     "熟透"
+    ],
+    "pointsNeeded": 7,
+    "dpsPct": 18.737,
+    "ehpPct": -10.139,
+    "pathNodeIds": [
+     3458,
+     14262,
+     15671,
+     39569,
+     45609,
+     48773,
+     56776
+    ]
+   },
+   {
+    "notableNames": [
+     "Staggering Palm"
+    ],
+    "notableNamesZh": [
+     "撼敵之掌"
+    ],
+    "pointsNeeded": 4,
+    "dpsPct": 10.642,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     1599,
+     31286,
+     35173,
+     39881
+    ]
+   },
+   {
+    "notableNames": [
+     "Distant Dreamer"
+    ],
+    "notableNamesZh": [
+     "遙遠幻夢者"
+    ],
+    "pointsNeeded": 3,
+    "dpsPct": 6.731,
+    "ehpPct": 5.569,
+    "pathNodeIds": [
+     9663,
+     19359,
+     52245
+    ]
+   },
+   {
+    "notableNames": [
+     "Blinding Strike"
+    ],
+    "notableNamesZh": [
+     "致盲打擊"
+    ],
+    "pointsNeeded": 5,
+    "dpsPct": 10.727,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     20916,
+     21746,
+     43691,
+     46782,
+     53698
+    ]
+   },
+   {
+    "notableNames": [
+     "Falcon Technique"
+    ],
+    "notableNamesZh": [
+     "獵鷹技法"
+    ],
+    "pointsNeeded": 5,
+    "dpsPct": 8.839,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     11504,
+     30839,
+     31172,
+     35671,
+     35696
+    ]
+   },
+   {
+    "notableNames": [
+     "Tempered Mind"
+    ],
+    "notableNamesZh": [
+     "冶鍊之意"
+    ],
+    "pointsNeeded": 5,
+    "dpsPct": 8.714,
+    "ehpPct": 0.809,
+    "pathNodeIds": [
+     6490,
+     8831,
+     10382,
+     14082,
+     41645
+    ]
+   },
+   {
+    "notableNames": [
+     "Chakra of Impact"
+    ],
+    "notableNamesZh": [
+     "衝擊脈輪"
+    ],
+    "pointsNeeded": 7,
+    "dpsPct": 12.091,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     3640,
+     14267,
+     15775,
+     17101,
+     17724,
+     25362,
+     30808
+    ]
+   },
+   {
+    "notableNames": [
+     "Deep Trance"
+    ],
+    "notableNamesZh": [
+     "深度恍惚"
+    ],
+    "pointsNeeded": 6,
+    "dpsPct": 10.311,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     3463,
+     4328,
+     20820,
+     40166,
+     42379,
+     44628
+    ]
+   },
+   {
+    "notableNames": [
+     "Exposed to the Storm"
+    ],
+    "notableNamesZh": [
+     "暴露於風暴"
+    ],
+    "pointsNeeded": 5,
+    "dpsPct": 8.471,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     15356,
+     17420,
+     18815,
+     25565,
+     40990
+    ]
+   },
+   {
+    "notableNames": [
+     "Electric Amplification"
+    ],
+    "notableNamesZh": [
+     "閃電增幅"
+    ],
+    "pointsNeeded": 8,
+    "dpsPct": 12.703,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     11736,
+     18651,
+     27785,
+     36293,
+     46554,
+     55708,
+     62677,
+     63863
+    ]
+   },
+   {
+    "notableNames": [
+     "Wild Storm"
+    ],
+    "notableNamesZh": [
+     "狂野風暴"
+    ],
+    "pointsNeeded": 5,
+    "dpsPct": 7.843,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     7809,
+     17420,
+     18717,
+     25565,
+     60483
+    ]
+   },
+   {
+    "notableNames": [
+     "Madness in the Bones"
+    ],
+    "notableNamesZh": [
+     "滲骨瘋狂"
+    ],
+    "pointsNeeded": 8,
+    "dpsPct": 11.229,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     4059,
+     10382,
+     23738,
+     25557,
+     34520,
+     45086,
+     55668,
+     58002
+    ]
+   }
+  ],
+  "Blade of Night": [
+   {
+    "notableNames": [
+     "Moment of Truth"
+    ],
+    "notableNamesZh": [
+     "真相揭曉"
+    ],
+    "pointsNeeded": 1,
+    "dpsPct": 7.375,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     17548
+    ]
+   },
+   {
+    "notableNames": [
+     "Crashing Wave"
+    ],
+    "notableNamesZh": [
+     "震波"
+    ],
+    "pointsNeeded": 2,
+    "dpsPct": 6.453,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     4157,
+     34168
+    ]
+   },
+   {
+    "notableNames": [
+     "Material Solidification"
+    ],
+    "notableNamesZh": [
+     "物質固化"
+    ],
+    "pointsNeeded": 4,
+    "dpsPct": 12.369,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     7294,
+     27513,
+     37026,
+     39307
+    ]
+   },
+   {
+    "notableNames": [
+     "Shatter Palm"
+    ],
+    "notableNamesZh": [
+     "粉碎之掌"
+    ],
+    "pointsNeeded": 4,
+    "dpsPct": 12.271,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     1599,
+     31286,
+     35173,
+     41811
+    ]
+   },
+   {
+    "notableNames": [
+     "Chakra of Thought"
+    ],
+    "notableNamesZh": [
+     "思維脈輪"
+    ],
+    "pointsNeeded": 5,
+    "dpsPct": 14.039,
+    "ehpPct": 5.259,
+    "pathNodeIds": [
+     4552,
+     17215,
+     17668,
+     29306,
+     42379
+    ]
+   },
+   {
+    "notableNames": [
+     "Staggering Palm"
+    ],
+    "notableNamesZh": [
+     "撼敵之掌"
+    ],
+    "pointsNeeded": 4,
+    "dpsPct": 10.87,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     1599,
+     31286,
+     35173,
+     39881
+    ]
+   },
+   {
+    "notableNames": [
+     "Pure Chaos"
+    ],
+    "notableNamesZh": [
+     "全然混沌"
+    ],
+    "pointsNeeded": 5,
+    "dpsPct": 12.734,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     5186,
+     6800,
+     32438,
+     55149,
+     58022
+    ]
+   },
+   {
+    "notableNames": [
+     "Cooked"
+    ],
+    "notableNamesZh": [
+     "熟透"
+    ],
+    "pointsNeeded": 7,
+    "dpsPct": 17.53,
+    "ehpPct": -10.139,
+    "pathNodeIds": [
+     3458,
+     14262,
+     15671,
+     39569,
+     45609,
+     48773,
+     56776
+    ]
+   },
+   {
+    "notableNames": [
+     "Blinding Strike"
+    ],
+    "notableNamesZh": [
+     "致盲打擊"
+    ],
+    "pointsNeeded": 5,
+    "dpsPct": 10.032,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     20916,
+     21746,
+     43691,
+     46782,
+     53698
+    ]
+   },
+   {
+    "notableNames": [
+     "Tempered Mind"
+    ],
+    "notableNamesZh": [
+     "冶鍊之意"
+    ],
+    "pointsNeeded": 5,
+    "dpsPct": 8.899,
+    "ehpPct": 0.809,
+    "pathNodeIds": [
+     6490,
+     8831,
+     10382,
+     14082,
+     41645
+    ]
+   },
+   {
+    "notableNames": [
+     "Deep Trance"
+    ],
+    "notableNamesZh": [
+     "深度恍惚"
+    ],
+    "pointsNeeded": 6,
+    "dpsPct": 10.111,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     3463,
+     4328,
+     20820,
+     40166,
+     42379,
+     44628
+    ]
+   },
+   {
+    "notableNames": [
+     "Falcon Technique"
+    ],
+    "notableNamesZh": [
+     "獵鷹技法"
+    ],
+    "pointsNeeded": 5,
+    "dpsPct": 8.413,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     11504,
+     30839,
+     31172,
+     35671,
+     35696
+    ]
+   },
+   {
+    "notableNames": [
+     "Chakra of Impact"
+    ],
+    "notableNamesZh": [
+     "衝擊脈輪"
+    ],
+    "pointsNeeded": 7,
+    "dpsPct": 11.31,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     3640,
+     14267,
+     15775,
+     17101,
+     17724,
+     25362,
+     30808
+    ]
+   },
+   {
+    "notableNames": [
+     "Distant Dreamer"
+    ],
+    "notableNamesZh": [
+     "遙遠幻夢者"
+    ],
+    "pointsNeeded": 3,
+    "dpsPct": 4.435,
+    "ehpPct": 5.569,
+    "pathNodeIds": [
+     9663,
+     19359,
+     52245
+    ]
+   },
+   {
+    "notableNames": [
+     "Agile Succession"
+    ],
+    "notableNamesZh": [
+     "敏捷演替"
+    ],
+    "pointsNeeded": 6,
+    "dpsPct": 6.735,
+    "ehpPct": 7.952,
+    "pathNodeIds": [
+     14658,
+     26598,
+     32701,
+     43877,
+     47895,
+     56493
+    ]
+   },
+   {
+    "notableNames": [
+     "Autumn Forest"
+    ],
+    "notableNamesZh": [
+     "深秋密林"
+    ],
+    "pointsNeeded": 7,
+    "dpsPct": 7.848,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     1990,
+     2408,
+     10733,
+     28272,
+     35696,
+     38025,
+     42118
+    ]
+   },
+   {
+    "notableNames": [
+     "Madness in the Bones"
+    ],
+    "notableNamesZh": [
+     "滲骨瘋狂"
+    ],
+    "pointsNeeded": 8,
+    "dpsPct": 8.431,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     4059,
+     10382,
+     23738,
+     25557,
+     34520,
+     45086,
+     55668,
+     58002
+    ]
+   },
+   {
+    "notableNames": [
+     "Storm Surge"
+    ],
+    "notableNamesZh": [
+     "風暴洶湧"
+    ],
+    "pointsNeeded": 2,
+    "dpsPct": 1.999,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     38215,
+     61921
+    ]
+   },
+   {
+    "notableNames": [
+     "Endured Suffering"
+    ],
+    "notableNamesZh": [
+     "忍受痛苦"
+    ],
+    "pointsNeeded": 7,
+    "dpsPct": 6.234,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     8569,
+     15443,
+     19426,
+     31950,
+     46034,
+     50574,
+     58329
+    ]
+   },
+   {
+    "notableNames": [
+     "Storm Swell"
+    ],
+    "notableNamesZh": [
+     "風暴浪潮"
+    ],
+    "pointsNeeded": 2,
+    "dpsPct": 1.729,
+    "ehpPct": 0,
+    "pathNodeIds": [
+     336,
+     4806
+    ]
+   }
+  ],
+  "note": "Moment of Truth(17548)是“最近没暴击过才生效”的条件词条,引擎按常开算,实战基本吃不到,不采用"
+ },
+ "real_rings_from_market_002": {
+  "9|Ring 2|Viper Spiral": {
+   "price": "2 chaos",
+   "dps_pct": 9.38,
+   "CombinedDPS": [
+    7472.0,
+    8172.8
+   ],
+   "Life": [
+    1495,
+    1379
+   ],
+   "FireResist": [
+    67,
+    35
+   ],
+   "TotalEHP": [
+    6374.8,
+    5421.2
+   ]
+  },
+  "9|Ring 2|Fate Knuckle": {
+   "price": "3 chaos",
+   "dps_pct": 8.65,
+   "CombinedDPS": [
+    7472.0,
+    8118.6
+   ],
+   "Life": [
+    1495,
+    1433
+   ],
+   "FireResist": [
+    67,
+    40
+   ],
+   "TotalEHP": [
+    6374.8,
+    5754.1
+   ]
+  },
+  "9|Ring 2|Vortex Nail": {
+   "price": "2 chaos",
+   "dps_pct": 7.82,
+   "CombinedDPS": [
+    7472.0,
+    8056.1
+   ],
+   "Life": [
+    1495,
+    1379
+   ],
+   "FireResist": [
+    67,
+    42
+   ],
+   "TotalEHP": [
+    6374.8,
+    5552.1
+   ]
+  },
+  "9|Ring 2|Doom Finger": {
+   "price": "3 chaos",
+   "dps_pct": 9.62,
+   "CombinedDPS": [
+    7472.0,
+    8191.1
+   ],
+   "Life": [
+    1495,
+    1379
+   ],
+   "FireResist": [
+    67,
+    8
+   ],
+   "LightningResist": [
+    55,
+    75
+   ],
+   "TotalEHP": [
+    6374.8,
+    5513.6
+   ]
+  },
+  "9|Ring 2|Tempest Eye": {
+   "price": "2 chaos",
+   "dps_pct": 9.62,
+   "CombinedDPS": [
+    7472.0,
+    8190.9
+   ],
+   "Life": [
+    1495,
+    1379
+   ],
+   "FireResist": [
+    67,
+    8
+   ],
+   "LightningResist": [
+    55,
+    75
+   ],
+   "TotalEHP": [
+    6374.8,
+    5296.4
+   ]
+  },
+  "9|Ring 2|Horror Spiral": {
+   "price": "1 chaos",
+   "dps_pct": 8.17,
+   "CombinedDPS": [
+    7472.0,
+    8082.3
+   ],
+   "Life": [
+    1495,
+    1379
+   ],
+   "FireResist": [
+    67,
+    16
+   ],
+   "ColdResist": [
+    56,
+    75
+   ],
+   "LightningResist": [
+    55,
+    63
+   ],
+   "TotalEHP": [
+    6374.8,
+    5571.3
+   ]
+  },
+  "9|Ring 2|Corpse Knot": {
+   "price": "1 chaos",
+   "dps_pct": 10.13,
+   "CombinedDPS": [
+    7472.0,
+    8229.1
+   ],
+   "Life": [
+    1495,
+    1435
+   ],
+   "FireResist": [
+    67,
+    8
+   ],
+   "TotalEHP": [
+    6374.8,
+    5087.5
+   ]
+  },
+  "9|Ring 1|Viper Spiral": {
+   "price": "2 chaos",
+   "dps_pct": 6.55,
+   "CombinedDPS": [
+    7472.0,
+    7961.1
+   ],
+   "FireResist": [
+    67,
+    76
+   ],
+   "ColdResist": [
+    56,
+    42
+   ],
+   "LightningResist": [
+    55,
+    41
+   ],
+   "ChaosResist": [
+    15,
+    8
+   ],
+   "TotalEHP": [
+    6374.8,
+    5741.7
+   ]
+  },
+  "9|Ring 1|Fate Knuckle": {
+   "price": "3 chaos",
+   "dps_pct": 5.82,
+   "CombinedDPS": [
+    7472.0,
+    7907.0
+   ],
+   "Life": [
+    1495,
+    1549
+   ],
+   "FireResist": [
+    67,
+    76
+   ],
+   "ColdResist": [
+    56,
+    42
+   ],
+   "LightningResist": [
+    55,
+    41
+   ],
+   "ChaosResist": [
+    15,
+    8
+   ],
+   "TotalEHP": [
+    6374.8,
+    6077.2
+   ]
+  },
+  "9|Ring 1|Vortex Nail": {
+   "price": "2 chaos",
+   "dps_pct": 5.01,
+   "CombinedDPS": [
+    7472.0,
+    7846.0
+   ],
+   "FireResist": [
+    67,
+    76
+   ],
+   "ColdResist": [
+    56,
+    42
+   ],
+   "LightningResist": [
+    55,
+    41
+   ],
+   "ChaosResist": [
+    15,
+    8
+   ],
+   "TotalEHP": [
+    6374.8,
+    5741.7
+   ]
+  },
+  "9|Ring 1|Doom Finger": {
+   "price": "3 chaos",
+   "dps_pct": 6.79,
+   "CombinedDPS": [
+    7472.0,
+    7979.5
+   ],
+   "FireResist": [
+    67,
+    53
+   ],
+   "ColdResist": [
+    56,
+    42
+   ],
+   "LightningResist": [
+    55,
+    66
+   ],
+   "ChaosResist": [
+    15,
+    8
+   ],
+   "TotalEHP": [
+    6374.8,
+    5987.9
+   ]
+  },
+  "9|Ring 1|Tempest Eye": {
+   "price": "2 chaos",
+   "dps_pct": 6.77,
+   "CombinedDPS": [
+    7472.0,
+    7978.2
+   ],
+   "FireResist": [
+    67,
+    53
+   ],
+   "ColdResist": [
+    56,
+    42
+   ],
+   "LightningResist": [
+    55,
+    74
+   ],
+   "ChaosResist": [
+    15,
+    8
+   ],
+   "TotalEHP": [
+    6374.8,
+    5949.1
+   ]
+  },
+  "9|Ring 1|Horror Spiral": {
+   "price": "1 chaos",
+   "dps_pct": 5.34,
+   "CombinedDPS": [
+    7472.0,
+    7870.8
+   ],
+   "FireResist": [
+    67,
+    61
+   ],
+   "ColdResist": [
+    56,
+    69
+   ],
+   "LightningResist": [
+    55,
+    49
+   ],
+   "ChaosResist": [
+    15,
+    8
+   ],
+   "TotalEHP": [
+    6374.8,
+    6172.1
+   ]
+  },
+  "9|Ring 1|Corpse Knot": {
+   "price": "1 chaos",
+   "dps_pct": 7.3,
+   "CombinedDPS": [
+    7472.0,
+    8017.3
+   ],
+   "Life": [
+    1495,
+    1551
+   ],
+   "FireResist": [
+    67,
+    53
+   ],
+   "ColdResist": [
+    56,
+    42
+   ],
+   "LightningResist": [
+    55,
+    41
+   ],
+   "ChaosResist": [
+    15,
+    8
+   ],
+   "TotalEHP": [
+    6374.8,
+    5437.0
+   ]
+  },
+  "8|Ring 2|Viper Spiral": {
+   "price": "2 chaos",
+   "dps_pct": 8.58,
+   "CombinedDPS": [
+    13263.0,
+    14401.1
+   ],
+   "Life": [
+    1495,
+    1379
+   ],
+   "FireResist": [
+    67,
+    35
+   ],
+   "TotalEHP": [
+    6374.8,
+    5421.2
+   ]
+  },
+  "8|Ring 2|Fate Knuckle": {
+   "price": "3 chaos",
+   "dps_pct": 7.87,
+   "CombinedDPS": [
+    13263.0,
+    14306.5
+   ],
+   "Life": [
+    1495,
+    1433
+   ],
+   "FireResist": [
+    67,
+    40
+   ],
+   "TotalEHP": [
+    6374.8,
+    5754.1
+   ]
+  },
+  "8|Ring 2|Vortex Nail": {
+   "price": "2 chaos",
+   "dps_pct": 7.05,
+   "CombinedDPS": [
+    13263.0,
+    14198.3
+   ],
+   "Life": [
+    1495,
+    1379
+   ],
+   "FireResist": [
+    67,
+    42
+   ],
+   "TotalEHP": [
+    6374.8,
+    5552.1
+   ]
+  },
+  "8|Ring 2|Doom Finger": {
+   "price": "3 chaos",
+   "dps_pct": 8.8,
+   "CombinedDPS": [
+    13263.0,
+    14430.1
+   ],
+   "Life": [
+    1495,
+    1379
+   ],
+   "FireResist": [
+    67,
+    8
+   ],
+   "LightningResist": [
+    55,
+    75
+   ],
+   "TotalEHP": [
+    6374.8,
+    5513.6
+   ]
+  },
+  "8|Ring 2|Tempest Eye": {
+   "price": "2 chaos",
+   "dps_pct": 8.76,
+   "CombinedDPS": [
+    13263.0,
+    14425.1
+   ],
+   "Life": [
+    1495,
+    1379
+   ],
+   "FireResist": [
+    67,
+    8
+   ],
+   "LightningResist": [
+    55,
+    75
+   ],
+   "TotalEHP": [
+    6374.8,
+    5296.4
+   ]
+  },
+  "8|Ring 2|Horror Spiral": {
+   "price": "1 chaos",
+   "dps_pct": 7.41,
+   "CombinedDPS": [
+    13263.0,
+    14245.8
+   ],
+   "Life": [
+    1495,
+    1379
+   ],
+   "FireResist": [
+    67,
+    16
+   ],
+   "ColdResist": [
+    56,
+    75
+   ],
+   "LightningResist": [
+    55,
+    63
+   ],
+   "TotalEHP": [
+    6374.8,
+    5571.3
+   ]
+  },
+  "8|Ring 2|Corpse Knot": {
+   "price": "1 chaos",
+   "dps_pct": 10.15,
+   "CombinedDPS": [
+    13263.0,
+    14608.6
+   ],
+   "Life": [
+    1495,
+    1435
+   ],
+   "FireResist": [
+    67,
+    8
+   ],
+   "TotalEHP": [
+    6374.8,
+    5087.5
+   ]
+  },
+  "8|Ring 1|Viper Spiral": {
+   "price": "2 chaos",
+   "dps_pct": 5.81,
+   "CombinedDPS": [
+    13263.0,
+    14033.3
+   ],
+   "FireResist": [
+    67,
+    76
+   ],
+   "ColdResist": [
+    56,
+    42
+   ],
+   "LightningResist": [
+    55,
+    41
+   ],
+   "ChaosResist": [
+    15,
+    8
+   ],
+   "TotalEHP": [
+    6374.8,
+    5741.7
+   ]
+  },
+  "8|Ring 1|Fate Knuckle": {
+   "price": "3 chaos",
+   "dps_pct": 5.1,
+   "CombinedDPS": [
+    13263.0,
+    13938.8
+   ],
+   "Life": [
+    1495,
+    1549
+   ],
+   "FireResist": [
+    67,
+    76
+   ],
+   "ColdResist": [
+    56,
+    42
+   ],
+   "LightningResist": [
+    55,
+    41
+   ],
+   "ChaosResist": [
+    15,
+    8
+   ],
+   "TotalEHP": [
+    6374.8,
+    6077.2
+   ]
+  },
+  "8|Ring 1|Vortex Nail": {
+   "price": "2 chaos",
+   "dps_pct": 4.28,
+   "CombinedDPS": [
+    13263.0,
+    13830.7
+   ],
+   "FireResist": [
+    67,
+    76
+   ],
+   "ColdResist": [
+    56,
+    42
+   ],
+   "LightningResist": [
+    55,
+    41
+   ],
+   "ChaosResist": [
+    15,
+    8
+   ],
+   "TotalEHP": [
+    6374.8,
+    5741.7
+   ]
+  },
+  "8|Ring 1|Doom Finger": {
+   "price": "3 chaos",
+   "dps_pct": 6.03,
+   "CombinedDPS": [
+    13263.0,
+    14062.3
+   ],
+   "FireResist": [
+    67,
+    53
+   ],
+   "ColdResist": [
+    56,
+    42
+   ],
+   "LightningResist": [
+    55,
+    66
+   ],
+   "ChaosResist": [
+    15,
+    8
+   ],
+   "TotalEHP": [
+    6374.8,
+    5987.9
+   ]
+  },
+  "8|Ring 1|Tempest Eye": {
+   "price": "2 chaos",
+   "dps_pct": 5.99,
+   "CombinedDPS": [
+    13263.0,
+    14057.3
+   ],
+   "FireResist": [
+    67,
+    53
+   ],
+   "ColdResist": [
+    56,
+    42
+   ],
+   "LightningResist": [
+    55,
+    74
+   ],
+   "ChaosResist": [
+    15,
+    8
+   ],
+   "TotalEHP": [
+    6374.8,
+    5949.1
+   ]
+  },
+  "8|Ring 1|Horror Spiral": {
+   "price": "1 chaos",
+   "dps_pct": 4.64,
+   "CombinedDPS": [
+    13263.0,
+    13878.1
+   ],
+   "FireResist": [
+    67,
+    61
+   ],
+   "ColdResist": [
+    56,
+    69
+   ],
+   "LightningResist": [
+    55,
+    49
+   ],
+   "ChaosResist": [
+    15,
+    8
+   ],
+   "TotalEHP": [
+    6374.8,
+    6172.1
+   ]
+  },
+  "8|Ring 1|Corpse Knot": {
+   "price": "1 chaos",
+   "dps_pct": 7.35,
+   "CombinedDPS": [
+    13263.0,
+    14238.0
+   ],
+   "Life": [
+    1495,
+    1551
+   ],
+   "FireResist": [
+    67,
+    53
+   ],
+   "ColdResist": [
+    56,
+    42
+   ],
+   "LightningResist": [
+    55,
+    41
+   ],
+   "ChaosResist": [
+    15,
+    8
+   ],
+   "TotalEHP": [
+    6374.8,
+    5437.0
+   ]
+  }
+ },
+ "combined": {
+  "0 基线(补上夜刃品质 20)": {
+   "9": 7472.0,
+   "8": 13263.0,
+   "def": {
+    "TotalEHP": 6375,
+    "Life": 1495,
+    "FireResist": 67,
+    "ColdResist": 56,
+    "LightningResist": 55,
+    "ChaosResist": 15
+   }
+  },
+  "1 两颗主技能宝石升 18 级": {
+   "9": 7932.1,
+   "8": 13918.9,
+   "def": {
+    "TotalEHP": 6375,
+    "Life": 1495,
+    "FireResist": 67,
+    "ColdResist": 56,
+    "LightningResist": 55,
+    "ChaosResist": 15
+   }
+  },
+  "2 再换两只戒指(Fate Knuckle 3C + Doom Finger 3C)": {
+   "9": 9158.8,
+   "8": 15855.7,
+   "def": {
+    "TotalEHP": 5526,
+    "Life": 1433,
+    "FireResist": 26,
+    "ColdResist": 42,
+    "LightningResist": 66,
+    "ChaosResist": 8
+   }
+  },
+  "3 再点 物質固化 + 刺殺(6 点)": {
+   "9": 11365.4,
+   "8": 18909.4,
+   "def": {
+    "TotalEHP": 5549,
+    "Life": 1443,
+    "FireResist": 26,
+    "ColdResist": 42,
+    "LightningResist": 66,
+    "ChaosResist": 8
+   }
+  }
+ },
+ "market_archives": [
+  "data/research/market/2026-12-21-001.json(匕首 pdps>=500)",
+  "002(戒指 附加物理>=16 且 附加闪电>=28)",
+  "003(项链 +3 近战)",
+  "004(手套 +2 近战且附加物理>=14)",
+  "005(匕首 pdps>=380 且 +3 近战)"
+ ],
+ "prices": {
+  "source": "data/prices/conquerorsofwraeclast/latest.json(poe.ninja,2026-12-21T02:05:37Z)",
+  "div_in_exalted": 323.1,
+  "div_in_chaos": 24.32,
+  "Uncut Skill Gem (Level 18) ex": 0.3,
+  "Uncut Skill Gem (Level 19) ex": 27.6,
+  "Uncut Skill Gem (Level 20) div": 3.29,
+  "respec_gold_per_point_lvl82": 3281
+ },
+ "followup_1113": {
+  "note": "用户追问:① 裂碎刺刃 / 幽冥血契升级为什么不加伤害;② 戒指要抗性基本不变、属性够穿。属性需求取自 pob2 fix-gaps;裂碎刺刃碎片用等量 \"Adds X to Y Physical Damage to Attacks\" 自定义词条模拟(引擎不认碎片)。",
+  "attributes": {
+   "now": {
+    "Str": 83,
+    "reqStr": 64,
+    "Dex": 106,
+    "reqDex": 88,
+    "Int": 81,
+    "reqInt": 75
+   },
+   "reqInt_main_gems_lv18": 75,
+   "reqInt_main_gems_lv19": 80,
+   "reqInt_main_gems_lv20": 86,
+   "ring1_gives_int": 20
+  },
+  "rings_constrained_single": {
+   "Ring 2|Dusk Nail": {
+    "price": "1 chaos",
+    "mods": "Ruby Ring ; +24% to Fire Resistance ; Adds 8 to 18 Physical Damage to Attacks ; Adds 4 to 65 Lightning damage to Attacks ; +161 to maximum Mana ; +32% to Fire Resistance ; 64% increased Mana Regeneration Rate ; 10% increased Light Radius ; ",
+    "SA": 7.54,
+    "BoN": 6.76,
+    "stats": {
+     "Life": [
+      1495,
+      1379
+     ],
+     "FireResist": [
+      67,
+      64
+     ],
+     "TotalEHP": [
+      6375,
+      6008
+     ]
+    }
+   },
+   "Ring 2|Brood Whorl": {
+    "price": "3 chaos",
+    "mods": "Ruby Ring ; +27% to Fire Resistance ; Adds 8 to 17 Physical Damage to Attacks ; Adds 3 to 70 Lightning damage to Attacks ; 10% increased Rarity of Items found ; +30% to Fire Resistance ; Gain 28 Life per enemy killed ; 31% increased Mana Regeneration Rate ; ",
+    "SA": 7.78,
+    "BoN": 6.97,
+    "stats": {
+     "Life": [
+      1495,
+      1379
+     ],
+     "FireResist": [
+      67,
+      65
+     ],
+     "TotalEHP": [
+      6375,
+      6030
+     ]
+    }
+   },
+   "Ring 2|Glyph Gyre": {
+    "price": "5 chaos",
+    "mods": "Ruby Ring ; +23% to Fire Resistance ; Adds 11 to 15 Physical Damage to Attacks ; Adds 2 to 66 Lightning damage to Attacks ; 30% increased Fire Damage ; +45% to Fire Resistance ; +25% to Cold Resistance ; 52% increased Mana Regeneration Rate ; ",
+    "SA": 8.45,
+    "BoN": 6.94,
+    "stats": {
+     "Life": [
+      1495,
+      1379
+     ],
+     "FireResist": [
+      67,
+      76
+     ],
+     "ColdResist": [
+      56,
+      75
+     ],
+     "TotalEHP": [
+      6375,
+      6794
+     ]
+    }
+   },
+   "Ring 2|Rift Eye": {
+    "price": "7 chaos",
+    "mods": "Ruby Ring ; +27% to Fire Resistance ; Adds 9 to 15 Physical Damage to Attacks ; Adds 4 to 62 Lightning damage to Attacks ; 19% increased Cast Speed ; +40% to Fire Resistance ; +22% to Cold Resistance ; ",
+    "SA": 6.7,
+    "BoN": 5.93,
+    "stats": {
+     "Life": [
+      1495,
+      1379
+     ],
+     "FireResist": [
+      67,
+      75
+     ],
+     "ColdResist": [
+      56,
+      75
+     ],
+     "TotalEHP": [
+      6375,
+      6765
+     ]
+    }
+   },
+   "Ring 2|Blight Whorl": {
+    "price": "10 chaos",
+    "mods": "Ruby Ring ; +21% to Fire Resistance ; Adds 10 to 17 Physical Damage to Attacks ; Adds 1 to 59 Lightning damage to Attacks ; +102 to Accuracy Rating ; +36% to Fire Resistance ; +35% to Lightning Resistance ; Gain 15 Mana per enemy killed ; ",
+    "SA": 6.7,
+    "BoN": 5.98,
+    "stats": {
+     "Life": [
+      1495,
+      1379
+     ],
+     "FireResist": [
+      67,
+      65
+     ],
+     "LightningResist": [
+      55,
+      75
+     ],
+     "TotalEHP": [
+      6375,
+      6519
+     ]
+    }
+   },
+   "Ring 2|Foe Band": {
+    "price": "1 chaos",
+    "mods": "Ruby Ring ; +24% to Fire Resistance ; Adds 7 to 18 Physical Damage to Attacks ; Adds 3 to 53 Lightning damage to Attacks ; +38% to Fire Resistance ; Gain 45 Life per enemy killed ; Gain 18 Mana per enemy killed ; ",
+    "SA": 5.71,
+    "BoN": 5.05,
+    "stats": {
+     "Life": [
+      1495,
+      1379
+     ],
+     "FireResist": [
+      67,
+      70
+     ],
+     "TotalEHP": [
+      6375,
+      6145
+     ]
+    }
+   },
+   "Ring 2|Golem Eye": {
+    "price": "5 chaos",
+    "mods": "Ruby Ring ; +23% to Fire Resistance ; Adds 8 to 16 Physical Damage to Attacks ; Adds 1 to 58 Lightning damage to Attacks ; +145 to Evasion Rating ; +31 to Intelligence ; +39% to Fire Resistance ; 68% increased Mana Regeneration Rate ; ",
+    "SA": 5.85,
+    "BoN": 5.14,
+    "stats": {
+     "Life": [
+      1495,
+      1379
+     ],
+     "FireResist": [
+      67,
+      70
+     ],
+     "Int": [
+      81,
+      112
+     ],
+     "TotalEHP": [
+      6375,
+      6269
+     ]
+    }
+   },
+   "Ring 2|Corpse Grasp": {
+    "price": "10 chaos",
+    "mods": "Ruby Ring ; +29% to Fire Resistance ; Adds 8 to 18 Physical Damage to Attacks ; Adds 2 to 59 Lightning damage to Attacks ; +15 to maximum Life ; +9 to Strength ; +31% to Fire Resistance ; Gain 15 Mana per enemy killed ; ",
+    "SA": 6.57,
+    "BoN": 5.84,
+    "stats": {
+     "Life": [
+      1495,
+      1412
+     ],
+     "FireResist": [
+      67,
+      68
+     ],
+     "Str": [
+      83,
+      92
+     ],
+     "TotalEHP": [
+      6375,
+      6184
+     ]
+    }
+   },
+   "Ring 2|Storm Eye": {
+    "price": "10 chaos",
+    "mods": "Ruby Ring ; +22% to Fire Resistance ; Adds 10 to 17 Physical Damage to Attacks ; Adds 1 to 57 Lightning damage to Attacks ; +102 to Evasion Rating ; +42% to Fire Resistance ; ",
+    "SA": 6.46,
+    "BoN": 5.75,
+    "stats": {
+     "Life": [
+      1495,
+      1379
+     ],
+     "FireResist": [
+      67,
+      72
+     ],
+     "TotalEHP": [
+      6375,
+      6318
+     ]
+    }
+   },
+   "Ring 1|Soul Whorl": {
+    "price": "3 chaos",
+    "mods": "Prismatic Ring ; +10% to all Elemental Resistances ; Adds 11 to 19 Physical Damage to Attacks ; Adds 3 to 52 Lightning damage to Attacks ; +32 to Dexterity ; +33 to Intelligence ; +12% to all Elemental Resistances ; +375 to Accuracy Rating ; ",
+    "SA": 3.99,
+    "BoN": 3.36,
+    "stats": {
+     "FireResist": [
+      67,
+      75
+     ],
+     "ColdResist": [
+      56,
+      64
+     ],
+     "LightningResist": [
+      55,
+      63
+     ],
+     "ChaosResist": [
+      15,
+      8
+     ],
+     "Int": [
+      81,
+      94
+     ],
+     "Dex": [
+      106,
+      138
+     ],
+     "TotalEHP": [
+      6375,
+      6754
+     ]
+    }
+   },
+   "Ring 1|Sorrow Band": {
+    "price": "10 chaos",
+    "mods": "Unset Ring ; Grants 1 additional Skill Slot ; Adds 14 to 24 Physical Damage to Attacks ; Adds 1 to 47 Lightning damage to Attacks ; +172 to maximum Mana ; +26 to Intelligence ; +14% to all Elemental Resistances ; +18% to Lightning Resistance ; ",
+    "SA": 5.1,
+    "BoN": 4.45,
+    "stats": {
+     "LightningResist": [
+      55,
+      73
+     ],
+     "ChaosResist": [
+      15,
+      8
+     ],
+     "Int": [
+      81,
+      87
+     ],
+     "TotalEHP": [
+      6375,
+      6592
+     ]
+    }
+   },
+   "Ring 1|Kraken Finger": {
+    "price": "11 chaos",
+    "mods": "Unset Ring ; Grants 1 additional Skill Slot ; Adds 11 to 14 Physical Damage to Attacks ; Adds 1 to 68 Lightning damage to Attacks ; +119 to Evasion Rating ; +25 to Intelligence ; +15% to all Elemental Resistances ; 13.4 Life Regeneration per second ; ",
+    "SA": 4.46,
+    "BoN": 3.75,
+    "stats": {
+     "FireResist": [
+      67,
+      68
+     ],
+     "ColdResist": [
+      56,
+      57
+     ],
+     "LightningResist": [
+      55,
+      56
+     ],
+     "ChaosResist": [
+      15,
+      8
+     ],
+     "Int": [
+      81,
+      86
+     ],
+     "TotalEHP": [
+      6375,
+      6343
+     ]
+    }
+   },
+   "Ring 1|Vortex Grip": {
+    "price": "11 chaos",
+    "mods": "Pearl Ring ; 8% increased Cast Speed ; Adds 10 to 20 Physical Damage to Attacks ; Adds 3 to 57 Lightning damage to Attacks ; 15% increased Cast Speed ; +28 to Intelligence ; +15% to all Elemental Resistances ; ",
+    "SA": 4.59,
+    "BoN": 3.91,
+    "stats": {
+     "FireResist": [
+      67,
+      68
+     ],
+     "ColdResist": [
+      56,
+      57
+     ],
+     "LightningResist": [
+      55,
+      56
+     ],
+     "ChaosResist": [
+      15,
+      8
+     ],
+     "Int": [
+      81,
+      89
+     ],
+     "TotalEHP": [
+      6375,
+      6219
+     ]
+    }
+   },
+   "Ring 1|Empyrean Knuckle": {
+    "price": "5 chaos",
+    "mods": "Sapphire Ring ; +20% to Cold Resistance ; Adds 9 to 17 Physical Damage to Attacks ; Adds 3 to 54 Lightning damage to Attacks ; +22 to Intelligence ; +16% to all Elemental Resistances ; Leech 6.46% of Physical Attack Damage as Life ; +142 to Accuracy Rating ; ",
+    "SA": 3.26,
+    "BoN": 2.63,
+    "stats": {
+     "FireResist": [
+      67,
+      69
+     ],
+     "ColdResist": [
+      56,
+      75
+     ],
+     "LightningResist": [
+      55,
+      57
+     ],
+     "ChaosResist": [
+      15,
+      8
+     ],
+     "Int": [
+      81,
+      83
+     ],
+     "TotalEHP": [
+      6375,
+      6727
+     ]
+    }
+   },
+   "Ring 1|Vengeance Knuckle": {
+    "price": "10 chaos",
+    "mods": "Unset Ring ; Grants 1 additional Skill Slot ; Adds 8 to 18 Physical Damage to Attacks ; Adds 1 to 59 Lightning damage to Attacks ; +204 to Accuracy Rating ; +28 to Intelligence ; +14% to all Elemental Resistances ; 8 Life Regeneration per second ; ",
+    "SA": 3.62,
+    "BoN": 2.97,
+    "stats": {
+     "ChaosResist": [
+      15,
+      8
+     ],
+     "Int": [
+      81,
+      89
+     ],
+     "TotalEHP": [
+      6375,
+      6149
+     ]
+    }
+   },
+   "Ring 1|Dire Band": {
+    "price": "30 chaos",
+    "mods": "Prismatic Ring ; +8% to all Elemental Resistances ; Adds 9 to 16 Physical Damage to Attacks ; Adds 1 to 61 Lightning damage to Attacks ; +27 to Intelligence ; +16% to all Elemental Resistances ; 20% increased Freeze Buildup if you've consumed an Power Charge Recently ; 17% increased Rarity of Items found ; ",
+    "SA": 3.62,
+    "BoN": 2.96,
+    "stats": {
+     "FireResist": [
+      67,
+      76
+     ],
+     "ColdResist": [
+      56,
+      66
+     ],
+     "LightningResist": [
+      55,
+      65
+     ],
+     "ChaosResist": [
+      15,
+      8
+     ],
+     "Int": [
+      81,
+      88
+     ],
+     "TotalEHP": [
+      6375,
+      6896
+     ]
+    }
+   },
+   "Ring 1|Hate Twirl": {
+    "price": "1 divine",
+    "mods": "Topaz Ring ; +30% to Lightning Resistance ; Adds 11 to 20 Physical Damage to Attacks ; Adds 2 to 52 Lightning damage to Attacks ; +144 to maximum Mana ; +24 to Dexterity ; +24 to Intelligence ; +16% to all Elemental Resistances ; ",
+    "SA": 4.11,
+    "BoN": 3.48,
+    "stats": {
+     "FireResist": [
+      67,
+      69
+     ],
+     "ColdResist": [
+      56,
+      58
+     ],
+     "LightningResist": [
+      55,
+      75
+     ],
+     "ChaosResist": [
+      15,
+      8
+     ],
+     "Int": [
+      81,
+      85
+     ],
+     "Dex": [
+      106,
+      130
+     ],
+     "TotalEHP": [
+      6375,
+      6754
+     ]
+    }
+   }
+  },
+  "rings_constrained_pairs": {
+   "基线": {
+    "9": 7472.0,
+    "8": 13263.0,
+    "def": {
+     "TotalEHP": 6375,
+     "Life": 1495,
+     "EnergyShield": 1134,
+     "FireResist": 67,
+     "ColdResist": 56,
+     "LightningResist": 55,
+     "ChaosResist": 15
+    },
+    "attr": {
+     "Str": 83,
+     "Dex": 106,
+     "Int": 81
+    }
+   },
+   "A 最便宜:Dusk Nail(1C)+ Soul Whorl(3C)": {
+    "9": 8335.8,
+    "8": 14605.5,
+    "def": {
+     "TotalEHP": 6356,
+     "Life": 1379,
+     "EnergyShield": 1134,
+     "FireResist": 72,
+     "ColdResist": 64,
+     "LightningResist": 63,
+     "ChaosResist": 8
+    },
+    "attr": {
+     "Str": 83,
+     "Dex": 138,
+     "Int": 94
+    },
+    "pct": {
+     "9": 11.56,
+     "8": 10.12
+    },
+    "with_gem18": {
+     "9": [
+      8845.5,
+      18.38
+     ],
+     "8": [
+      15324.8,
+      15.55
+     ]
+    }
+   },
+   "B:Brood Whorl(3C)+ Soul Whorl(3C)": {
+    "9": 8354.7,
+    "8": 14633.0,
+    "def": {
+     "TotalEHP": 6382,
+     "Life": 1379,
+     "EnergyShield": 1134,
+     "FireResist": 73,
+     "ColdResist": 64,
+     "LightningResist": 63,
+     "ChaosResist": 8
+    },
+    "attr": {
+     "Str": 83,
+     "Dex": 138,
+     "Int": 94
+    },
+    "pct": {
+     "9": 11.81,
+     "8": 10.33
+    },
+    "with_gem18": {
+     "9": [
+      8864.3,
+      18.63
+     ],
+     "8": [
+      15355.7,
+      15.78
+     ]
+    }
+   },
+   "C:Glyph Gyre(5C)+ Sorrow Band(10C)": {
+    "9": 8485.7,
+    "8": 14774.3,
+    "def": {
+     "TotalEHP": 7072,
+     "Life": 1379,
+     "EnergyShield": 1134,
+     "FireResist": 76,
+     "ColdResist": 75,
+     "LightningResist": 73,
+     "ChaosResist": 8
+    },
+    "attr": {
+     "Str": 83,
+     "Dex": 106,
+     "Int": 87
+    },
+    "pct": {
+     "9": 13.57,
+     "8": 11.39
+    },
+    "with_gem18": {
+     "9": [
+      9002.5,
+      20.48
+     ],
+     "8": [
+      15506.3,
+      16.91
+     ]
+    }
+   },
+   "D:Glyph Gyre(5C)+ Soul Whorl(3C)": {
+    "9": 8401.7,
+    "8": 14628.0,
+    "def": {
+     "TotalEHP": 6767,
+     "Life": 1379,
+     "EnergyShield": 1134,
+     "FireResist": 76,
+     "ColdResist": 75,
+     "LightningResist": 63,
+     "ChaosResist": 8
+    },
+    "attr": {
+     "Str": 83,
+     "Dex": 138,
+     "Int": 94
+    },
+    "pct": {
+     "9": 12.44,
+     "8": 10.29
+    },
+    "with_gem18": {
+     "9": [
+      8917.1,
+      19.34
+     ],
+     "8": [
+      15354.3,
+      15.77
+     ]
+    }
+   },
+   "裂碎刺刃(自定义词条模拟)": {
+    "无碎片": {
+     "9": 7472.0,
+     "8": 13263.0
+    },
+    "18级满层 21×(2-4)": {
+     "9": 9800.5,
+     "8": 17216.3
+    },
+    "18级半层 10×(2-4)": {
+     "9": 8570.8,
+     "8": 15140.2
+    },
+    "19级满层 22×(2-4)": {
+     "9": 9913.0,
+     "8": 17405.6
+    },
+    "20级满层 23×(3-4)": {
+     "9": 10456.2,
+     "8": 18319.8
+    },
+    "21级满层 24×(3-4)": {
+     "9": 10589.0,
+     "8": 18540.2
+    }
+   }
+  },
+  "rings_pairs_with_jagged_edge_full": {
+   "base_je": {
+    "9": 9800.5,
+    "8": 17216.3
+   },
+   "A": {
+    "9": [
+     10675.2,
+     8.93
+    ],
+    "8": [
+     18568.3,
+     7.85
+    ]
+   },
+   "C": {
+    "9": [
+     10831.6,
+     10.52
+    ],
+    "8": [
+     18738.9,
+     8.84
+    ]
+   },
+   "r2 only": {
+    "9": 6.51,
+    "8": 5.38
+   },
+   "r1 only": {
+    "9": 3.1,
+    "8": 2.6
+   }
+  },
+  "combined_constrained": {
+   "0": {
+    "9": 7472.0,
+    "8": 13263.0,
+    "def": {
+     "TotalEHP": 6375,
+     "Life": 1495,
+     "FireResist": 67,
+     "ColdResist": 56,
+     "LightningResist": 55,
+     "ChaosResist": 15
+    },
+    "attr": {
+     "Str": 83,
+     "Dex": 106,
+     "Int": 81
+    }
+   },
+   "1 gem18": {
+    "9": 7932.1,
+    "8": 13918.9,
+    "def": {
+     "TotalEHP": 6375,
+     "Life": 1495,
+     "FireResist": 67,
+     "ColdResist": 56,
+     "LightningResist": 55,
+     "ChaosResist": 15
+    },
+    "attr": {
+     "Str": 83,
+     "Dex": 106,
+     "Int": 81
+    }
+   },
+   "2 +rings A": {
+    "9": 8845.5,
+    "8": 15324.8,
+    "def": {
+     "TotalEHP": 6356,
+     "Life": 1379,
+     "FireResist": 72,
+     "ColdResist": 64,
+     "LightningResist": 63,
+     "ChaosResist": 8
+    },
+    "attr": {
+     "Str": 83,
+     "Dex": 138,
+     "Int": 94
+    }
+   },
+   "3 +tree6": {
+    "9": 10987.8,
+    "8": 18296.0,
+    "def": {
+     "TotalEHP": 6383,
+     "Life": 1389,
+     "FireResist": 72,
+     "ColdResist": 64,
+     "LightningResist": 63,
+     "ChaosResist": 8
+    },
+    "attr": {
+     "Str": 88,
+     "Dex": 138,
+     "Int": 89
+    }
+   }
+  },
+  "grim_bargain": {
+   "max_darkness": 40,
+   "more_per_darkness_pct": 2,
+   "count_as_consuming_more_pct": {
+    "grim_bargain_lv18": 20,
+    "quality20": 5,
+    "ascendancy": 8
+   },
+   "per_level_gain_pct": 0.39,
+   "assumption": "三处“多消耗”相加"
+  },
+  "market_archives": [
+   "data/research/market/2026-12-21-006.json(戒指 2 替换件:附加物理>=12、附加闪电>=22、总火抗>=55)",
+   "007(戒指 1 替换件:同上附加,火冰电总抗各>=14,总智慧>=20)"
+  ]
+ },
+ "followup_1200": {
+  "note": "手套必须有暴击 + 混沌抗一起补 + 智慧可用属性点;三件组合与整套方案",
+  "trio_combos": [
+   {
+    "9": 9782.9,
+    "8": 17094.7,
+    "res": [
+     72,
+     64,
+     33,
+     8
+    ],
+    "ehp": 5570,
+    "life": 1379,
+    "attr": [
+     83,
+     117,
+     94
+    ],
+    "combo": [
+     "Bramble Hold",
+     "Dusk Nail",
+     "Soul Whorl"
+    ],
+    "cost_c": 5.0,
+    "pct": [
+     30.9,
+     28.9
+    ]
+   },
+   {
+    "9": 9873.6,
+    "8": 17254.3,
+    "res": [
+     64,
+     56,
+     43,
+     8
+    ],
+    "ehp": 5452,
+    "life": 1379,
+    "attr": [
+     83,
+     85,
+     87
+    ],
+    "combo": [
+     "Bramble Hold",
+     "Dusk Nail",
+     "Sorrow Band"
+    ],
+    "cost_c": 12.0,
+    "pct": [
+     32.1,
+     30.1
+    ]
+   },
+   {
+    "9": 9832.3,
+    "8": 17109.3,
+    "res": [
+     76,
+     75,
+     33,
+     8
+    ],
+    "ehp": 5891,
+    "life": 1379,
+    "attr": [
+     83,
+     117,
+     94
+    ],
+    "combo": [
+     "Bramble Hold",
+     "Glyph Gyre",
+     "Soul Whorl"
+    ],
+    "cost_c": 9.0,
+    "pct": [
+     31.6,
+     29.0
+    ]
+   },
+   {
+    "9": 9924.7,
+    "8": 17265.3,
+    "res": [
+     76,
+     75,
+     43,
+     8
+    ],
+    "ehp": 6125,
+    "life": 1379,
+    "attr": [
+     83,
+     85,
+     87
+    ],
+    "combo": [
+     "Bramble Hold",
+     "Glyph Gyre",
+     "Sorrow Band"
+    ],
+    "cost_c": 16.0,
+    "pct": [
+     32.8,
+     30.2
+    ]
+   },
+   {
+    "9": 9713.6,
+    "8": 16981.9,
+    "res": [
+     73,
+     64,
+     68,
+     8
+    ],
+    "ehp": 6406,
+    "life": 1379,
+    "attr": [
+     83,
+     117,
+     94
+    ],
+    "combo": [
+     "Bramble Hold",
+     "Blight Whorl",
+     "Soul Whorl"
+    ],
+    "cost_c": 14.0,
+    "pct": [
+     30.0,
+     28.0
+    ]
+   },
+   {
+    "9": 9808.0,
+    "8": 17140.1,
+    "res": [
+     65,
+     56,
+     75,
+     8
+    ],
+    "ehp": 6175,
+    "life": 1379,
+    "attr": [
+     83,
+     85,
+     87
+    ],
+    "combo": [
+     "Bramble Hold",
+     "Blight Whorl",
+     "Sorrow Band"
+    ],
+    "cost_c": 21.0,
+    "pct": [
+     31.3,
+     29.2
+    ]
+   },
+   {
+    "9": 9322.4,
+    "8": 16305.5,
+    "res": [
+     72,
+     64,
+     33,
+     8
+    ],
+    "ehp": 5637,
+    "life": 1379,
+    "attr": [
+     83,
+     117,
+     94
+    ],
+    "combo": [
+     "Sol Claw",
+     "Dusk Nail",
+     "Soul Whorl"
+    ],
+    "cost_c": 19.0,
+    "pct": [
+     24.8,
+     22.9
+    ]
+   },
+   {
+    "9": 9415.4,
+    "8": 16464.9,
+    "res": [
+     64,
+     56,
+     43,
+     8
+    ],
+    "ehp": 5517,
+    "life": 1379,
+    "attr": [
+     83,
+     85,
+     87
+    ],
+    "combo": [
+     "Sol Claw",
+     "Dusk Nail",
+     "Sorrow Band"
+    ],
+    "cost_c": 26.0,
+    "pct": [
+     26.0,
+     24.1
+    ]
+   },
+   {
+    "9": 9373.3,
+    "8": 16322.1,
+    "res": [
+     76,
+     75,
+     33,
+     8
+    ],
+    "ehp": 5960,
+    "life": 1379,
+    "attr": [
+     83,
+     117,
+     94
+    ],
+    "combo": [
+     "Sol Claw",
+     "Glyph Gyre",
+     "Soul Whorl"
+    ],
+    "cost_c": 23.0,
+    "pct": [
+     25.4,
+     23.1
+    ]
+   },
+   {
+    "9": 9463.6,
+    "8": 16477.9,
+    "res": [
+     76,
+     75,
+     43,
+     8
+    ],
+    "ehp": 6196,
+    "life": 1379,
+    "attr": [
+     83,
+     85,
+     87
+    ],
+    "combo": [
+     "Sol Claw",
+     "Glyph Gyre",
+     "Sorrow Band"
+    ],
+    "cost_c": 30.0,
+    "pct": [
+     26.7,
+     24.2
+    ]
+   },
+   {
+    "9": 9255.4,
+    "8": 16194.4,
+    "res": [
+     73,
+     64,
+     68,
+     8
+    ],
+    "ehp": 6480,
+    "life": 1379,
+    "attr": [
+     83,
+     117,
+     94
+    ],
+    "combo": [
+     "Sol Claw",
+     "Blight Whorl",
+     "Soul Whorl"
+    ],
+    "cost_c": 28.0,
+    "pct": [
+     23.9,
+     22.1
+    ]
+   },
+   {
+    "9": 9347.9,
+    "8": 16352.4,
+    "res": [
+     65,
+     56,
+     75,
+     8
+    ],
+    "ehp": 6246,
+    "life": 1379,
+    "attr": [
+     83,
+     85,
+     87
+    ],
+    "combo": [
+     "Sol Claw",
+     "Blight Whorl",
+     "Sorrow Band"
+    ],
+    "cost_c": 35.0,
+    "pct": [
+     25.1,
+     23.3
+    ]
+   },
+   {
+    "9": 9356.2,
+    "8": 16378.3,
+    "res": [
+     76,
+     64,
+     51,
+     8
+    ],
+    "ehp": 6331,
+    "life": 1503,
+    "attr": [
+     83,
+     117,
+     94
+    ],
+    "combo": [
+     "Spirit Clutches",
+     "Dusk Nail",
+     "Soul Whorl"
+    ],
+    "cost_c": 59.0,
+    "pct": [
+     25.2,
+     23.5
+    ]
+   },
+   {
+    "9": 9447.5,
+    "8": 16538.5,
+    "res": [
+     76,
+     56,
+     61,
+     8
+    ],
+    "ehp": 6381,
+    "life": 1503,
+    "attr": [
+     83,
+     85,
+     87
+    ],
+    "combo": [
+     "Spirit Clutches",
+     "Dusk Nail",
+     "Sorrow Band"
+    ],
+    "cost_c": 66.0,
+    "pct": [
+     26.4,
+     24.7
+    ]
+   },
+   {
+    "9": 9405.6,
+    "8": 16394.5,
+    "res": [
+     76,
+     75,
+     51,
+     8
+    ],
+    "ehp": 6616,
+    "life": 1503,
+    "attr": [
+     83,
+     117,
+     94
+    ],
+    "combo": [
+     "Spirit Clutches",
+     "Glyph Gyre",
+     "Soul Whorl"
+    ],
+    "cost_c": 63.0,
+    "pct": [
+     25.9,
+     23.6
+    ]
+   },
+   {
+    "9": 9496.9,
+    "8": 16552.5,
+    "res": [
+     76,
+     75,
+     61,
+     8
+    ],
+    "ehp": 6899,
+    "life": 1503,
+    "attr": [
+     83,
+     85,
+     87
+    ],
+    "combo": [
+     "Spirit Clutches",
+     "Glyph Gyre",
+     "Sorrow Band"
+    ],
+    "cost_c": 70.0,
+    "pct": [
+     27.1,
+     24.8
+    ]
+   },
+   {
+    "9": 9286.8,
+    "8": 16265.6,
+    "res": [
+     76,
+     64,
+     75,
+     8
+    ],
+    "ehp": 6989,
+    "life": 1503,
+    "attr": [
+     83,
+     117,
+     94
+    ],
+    "combo": [
+     "Spirit Clutches",
+     "Blight Whorl",
+     "Soul Whorl"
+    ],
+    "cost_c": 68.0,
+    "pct": [
+     24.3,
+     22.6
+    ]
+   },
+   {
+    "9": 9379.6,
+    "8": 16424.3,
+    "res": [
+     76,
+     56,
+     75,
+     8
+    ],
+    "ehp": 6755,
+    "life": 1503,
+    "attr": [
+     83,
+     85,
+     87
+    ],
+    "combo": [
+     "Spirit Clutches",
+     "Blight Whorl",
+     "Sorrow Band"
+    ],
+    "cost_c": 75.0,
+    "pct": [
+     25.5,
+     23.8
+    ]
+   }
+  ],
+  "final_plan": {
+   "1 三件(14C)": {
+    "9": 9713.6,
+    "8": 16981.9,
+    "res": [
+     73,
+     64,
+     68,
+     8
+    ],
+    "ehp": 6406,
+    "life": 1379,
+    "attr": [
+     83,
+     117,
+     94
+    ],
+    "pct": [
+     30.0,
+     28.0
+    ]
+   },
+   "2 +宝石18": {
+    "9": 10303.8,
+    "8": 17818.8,
+    "res": [
+     73,
+     64,
+     68,
+     8
+    ],
+    "ehp": 6406,
+    "life": 1379,
+    "attr": [
+     83,
+     117,
+     94
+    ],
+    "pct": [
+     37.9,
+     34.3
+    ]
+   },
+   "3 +遙遠幻夢者3点": {
+    "9": 10965.9,
+    "8": 18588.2,
+    "res": [
+     73,
+     64,
+     68,
+     26
+    ],
+    "ehp": 6795,
+    "life": 1379,
+    "attr": [
+     83,
+     117,
+     94
+    ],
+    "pct": [
+     46.8,
+     40.2
+    ]
+   },
+   "4 +物質固化4点": {
+    "9": 12649.8,
+    "8": 20755.0,
+    "res": [
+     73,
+     64,
+     68,
+     26
+    ],
+    "ehp": 6824,
+    "life": 1389,
+    "attr": [
+     88,
+     117,
+     89
+    ],
+    "pct": [
+     69.3,
+     56.5
+    ]
+   },
+   "5 宝石19(84级)": {
+    "9": 13366.3,
+    "8": 22001.7,
+    "res": [
+     73,
+     64,
+     68,
+     26
+    ],
+    "ehp": 6824,
+    "life": 1389,
+    "attr": [
+     88,
+     117,
+     89
+    ],
+    "pct": [
+     78.9,
+     65.9
+    ]
+   }
+  },
+  "distant_dreamer": {
+   "points": 3,
+   "chaos_res": 18,
+   "SA_pct": 6.7,
+   "BoN_pct": 4.4
+  },
+  "attr_switch_test": "戒指1无智慧时 智慧61;3力量点+1敏捷点转智慧 → 力68 敏101 智81",
+  "market_archives": "2026-12-21-008..013"
+ }
+}

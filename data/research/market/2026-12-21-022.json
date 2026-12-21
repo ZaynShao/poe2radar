@@ -1,0 +1,77 @@
+{
+ "baseline": {},
+ "build": {
+  "fetched_at": "2026-12-21T02:10:55Z",
+  "level": 82,
+  "sha": "c3febab9cfb6",
+  "source": "data/builds/latest.json"
+ },
+ "calls": {
+  "fetch": 0,
+  "search": 1
+ },
+ "id": "2026-12-21-022",
+ "kind": "market",
+ "league": "Conquerors of Wraeclast",
+ "load_warnings": [
+  "[#2401] Disabled 6 inactive weapon-set aura/persistent group(s) (SpiritUnreserved -99 -> -99)."
+ ],
+ "main_skill": "Shadow Assault",
+ "note": "珠宝:护盾+近战伤害(只能是钻石底)",
+ "objective": "dps_pct",
+ "query": {
+  "query": {
+   "filters": {
+    "misc_filters": {
+     "filters": {
+      "corrupted": {
+       "option": "false"
+      }
+     }
+    },
+    "type_filters": {
+     "filters": {
+      "category": {
+       "option": "jewel"
+      },
+      "rarity": {
+       "option": "nonunique"
+      }
+     }
+    }
+   },
+   "stats": [
+    {
+     "filters": [
+      {
+       "id": "explicit.stat_2482852589",
+       "value": {
+        "min": 12.0
+       }
+      },
+      {
+       "id": "explicit.stat_1002362373",
+       "value": {
+        "min": 8.0
+       }
+      }
+     ],
+     "type": "and"
+    }
+   ],
+   "status": {
+    "option": "securable"
+   }
+  },
+  "sort": {
+   "price": "asc"
+  }
+ },
+ "query_id": "H4sIAAAAAAAAA3WP3Q6CMAyF36XXxsAQRV7FGDJnMTVjw63zJ4Z3t-gNRE1v1pzznZ49IbLmFKF-gu-ZvIMaIpoU9MEiDAtoyTKGt4EfPTaTffI0mvHkw2OWc8Yb2jEj6EA815x3ydElyY1BHB1F8y_ah5B6xuOMb7WNb1bg8Qti3X0aiqjdESbNRSChAe-9JUO8HIFGrSpVlaqstuK9aitV5EBHkp4rif0J5VmmirUqNsUXVA3DXuYFq2-lYFIBAAA",
+ "rows": [],
+ "slot": "Jewel 25809",
+ "stopped": "NetworkError: URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+ "total": 44,
+ "ts": "2026-12-21T09:51:41Z",
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP3Q6CMAyF36XXxsAQRV7FGDJnMTVjw63zJ4Z3t-gNRE1v1pzznZ49IbLmFKF-gu-ZvIMaIpoU9MEiDAtoyTKGt4EfPTaTffI0mvHkw2OWc8Yb2jEj6EA815x3ydElyY1BHB1F8y_ah5B6xuOMb7WNb1bg8Qti3X0aiqjdESbNRSChAe-9JUO8HIFGrSpVlaqstuK9aitV5EBHkp4rif0J5VmmirUqNsUXVA3DXuYFq2-lYFIBAAA"
+}

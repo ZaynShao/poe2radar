@@ -1,0 +1,562 @@
+{
+ "baseline": {
+  "dot": 101.2,
+  "dps": 7471.9901867428,
+  "hit": 7370.79
+ },
+ "build": {
+  "fetched_at": "2026-12-21T02:10:55Z",
+  "level": 82,
+  "sha": "c3febab9cfb6",
+  "source": "data/builds/latest.json"
+ },
+ "calls": {
+  "fetch": 2,
+  "search": 1
+ },
+ "id": "2026-12-21-003",
+ "kind": "market",
+ "league": "Conquerors of Wraeclast",
+ "load_warnings": [
+  "[#2401] Disabled 6 inactive weapon-set aura/persistent group(s) (SpiritUnreserved -99 -> -99)."
+ ],
+ "main_skill": "Shadow Assault",
+ "note": "82级刺客:项链(+1 近战等级、暴伤28%)换成 +3 近战等级项链,要多少钱、提升多少(用户追问技能等级)",
+ "objective": "dps_pct",
+ "query": {
+  "query": {
+   "filters": {
+    "misc_filters": {
+     "filters": {
+      "corrupted": {
+       "option": "false"
+      }
+     }
+    },
+    "req_filters": {
+     "filters": {
+      "lvl": {
+       "max": 82
+      }
+     }
+    },
+    "type_filters": {
+     "filters": {
+      "category": {
+       "option": "accessory.amulet"
+      },
+      "rarity": {
+       "option": "nonunique"
+      }
+     }
+    }
+   },
+   "stats": [
+    {
+     "filters": [
+      {
+       "id": "explicit.stat_9187492",
+       "value": {
+        "min": 3.0
+       }
+      }
+     ],
+     "type": "and"
+    }
+   ],
+   "status": {
+    "option": "securable"
+   }
+  },
+  "sort": {
+   "price": "asc"
+  }
+ },
+ "query_id": "H4sIAAAAAAAAA3WP2wrCMAyG3yXXIngA515FRGIXJZC1s03HRPrupvNmu5Be9PT9h3wgKWpO0H4gDMrBQwuJXI54F4KygQeLUpwBfQ90W9wXR4dKzxDfKx90jlKy1y32WUirXcTIusZ88NnzK1tcqQS9_oTIKHXrcYK22c9wz8n9qxRizINStwp7oKQ5yMR1dEMvv8lqYd_BYmL7YFMDTYOwY91Wwe28a07H897AEcVK10Zs1odSrra-03Q3G1IBAAA",
+ "rows": [
+  {
+   "base": "Azure Amulet",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "3bd7a7d4cfdfb9eae9de14afd17d095c526fb9f026bd97ffa75723d9f509c7bd",
+   "ilvl": 83,
+   "name": "Glyph Braid",
+   "pdps": null,
+   "price": "64 chaos",
+   "price_div": 2.63168,
+   "req_level": 64,
+   "sim": {
+    "dot_pct": 9.09,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.26,
+    "ehp_pct": -5.31,
+    "hit_pct": 6.22,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGlyph Braid\nAzure Amulet\nItem Level: 83\nImplicits: 1\n25% increased Mana Regeneration Rate\n46% increased Armour\n+87 to maximum Energy Shield\n+149 to maximum Mana\n+3 to Level of all Melee Skills\n+29 to Intelligence\n19% of Damage taken Recouped as Mana\n"
+  },
+  {
+   "base": "Portent Amulet",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "78beeb0541c10643a9bdbec8d06e6f49fe966671ac58cb5dedcc895b9f07c6fa",
+   "ilvl": 81,
+   "name": "Fate Noose",
+   "pdps": null,
+   "price": "2 divine",
+   "price_div": 2.0,
+   "req_level": 60,
+   "sim": {
+    "dot_pct": 9.09,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.26,
+    "ehp_pct": -8.93,
+    "hit_pct": 6.22,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nFate Noose\nPortent Amulet\nItem Level: 81\nImplicits: 1\n-1 Suffix Modifier allowed\n+23% to Fire Resistance\n+149 to Accuracy Rating\n35% increased Armour\n+3 to Level of all Melee Skills\n"
+  },
+  {
+   "base": "Distorted Amulet",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "2dc995682d2ff0fbd601ef91e4ae40ab0e5ac4e44ba2326cd791130e25023a84",
+   "ilvl": 79,
+   "name": "Dusk Choker",
+   "pdps": null,
+   "price": "65 chaos",
+   "price_div": 2.6727999999999996,
+   "req_level": 60,
+   "sim": {
+    "dot_pct": 9.09,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.26,
+    "ehp_pct": -4.0,
+    "hit_pct": 6.22,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDusk Choker\nDistorted Amulet\nItem Level: 79\nImplicits: 1\n-1 Suffix Modifier allowed\n+10% to Cold Resistance\n+11 to maximum Energy Shield\n18% increased maximum Energy Shield\n+149 to maximum Mana\n+3 to Level of all Melee Skills\nAllocates Touch the Arcane\nAllocates Rattled\n"
+  },
+  {
+   "base": "Lunar Amulet",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "0cc3d39fb017418790ed2eda4b3275c19c6fd8abc5eb6286278c2990903bd5ff",
+   "ilvl": 82,
+   "name": "Storm Clasp",
+   "pdps": null,
+   "price": "80 chaos",
+   "price_div": 3.2895999999999996,
+   "req_level": 60,
+   "sim": {
+    "dot_pct": 9.09,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.26,
+    "ehp_pct": -5.05,
+    "hit_pct": 6.22,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nStorm Clasp\nLunar Amulet\nItem Level: 82\nImplicits: 1\n+20 to maximum Energy Shield\n+27 to Intelligence\n33% increased Spell Damage\n+300 to Accuracy Rating\n33% increased Evasion Rating\n+3 to Level of all Melee Skills\n"
+  },
+  {
+   "base": "Azure Amulet",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "d792f05d079c36a7705a005db6111f25a7406f38c19c35c0d5627be96331acae",
+   "ilvl": 80,
+   "name": "Gale Torc",
+   "pdps": null,
+   "price": "94 chaos",
+   "price_div": 3.86528,
+   "req_level": 64,
+   "sim": {
+    "dot_pct": 15.03,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 10.61,
+    "ehp_pct": -5.52,
+    "hit_pct": 10.55,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGale Torc\nAzure Amulet\nItem Level: 80\nImplicits: 1\n23% increased Mana Regeneration Rate\n36% increased Spell Damage\n+84 to maximum Energy Shield\n+3 to Level of all Melee Skills\n20% increased Critical Damage Bonus\n+23 to Intelligence\n17% increased Attack Damage while on Low Life\n"
+  },
+  {
+   "base": "Lunar Amulet",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "3742c5b0e038ed66182c4a6b54cace8b4ff0a84c77e0a53d14e331a310337866",
+   "ilvl": 82,
+   "name": "Vortex Choker",
+   "pdps": null,
+   "price": "95 chaos",
+   "price_div": 3.9063999999999997,
+   "req_level": 60,
+   "sim": {
+    "dot_pct": 9.09,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.26,
+    "ehp_pct": -4.29,
+    "hit_pct": 6.22,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nVortex Choker\nLunar Amulet\nItem Level: 82\nImplicits: 1\n+30 to maximum Energy Shield\n+151 to maximum Mana\n+232 to Accuracy Rating\n39% increased Evasion Rating\n+3 to Level of all Melee Skills\n+27 to Intelligence\n23% increased Cast Speed\n"
+  },
+  {
+   "base": "Amber Amulet",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "6c81c3c0bfad0446e488e7873848b821573ff4cf839981cd79b935cf2d4a935a",
+   "ilvl": 82,
+   "name": "Corruption Beads",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 60,
+   "sim": {
+    "dot_pct": 9.09,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.26,
+    "ehp_pct": -3.06,
+    "hit_pct": 6.22,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCorruption Beads\nAmber Amulet\nItem Level: 82\nImplicits: 1\n+12 to Strength\n13% of Damage taken Recouped as Mana\n39% increased maximum Energy Shield\n8% increased maximum Mana\n+3 to Level of all Melee Skills\n+33 to Dexterity\n12% increased Rarity of Items found\n"
+  },
+  {
+   "base": "Amber Amulet",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "128daa1bd8ba043759cd871a00ac4ea30740261afdb9c2988e42117cb857193b",
+   "ilvl": 79,
+   "name": "Hypnotic Scarab",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 60,
+   "sim": {
+    "dot_pct": 9.09,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.26,
+    "ehp_pct": 5.23,
+    "hit_pct": 6.22,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nHypnotic Scarab\nAmber Amulet\nItem Level: 79\nImplicits: 1\n+13 to Strength\n24% increased Evasion Rating\n+169 to Accuracy Rating\n+3 to Level of all Melee Skills\n+20% to Cold Resistance\n3 Life Regeneration per second\n41% increased Energy Shield from Equipped Body Armour\n"
+  },
+  {
+   "base": "Lapis Amulet",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "3b43469f086bf22e4c90e4b4f258bb0b61d118f7d906b21ad48b4d2a95850bfc",
+   "ilvl": 77,
+   "name": "Carrion Heart",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 60,
+   "sim": {
+    "dot_pct": 9.09,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.26,
+    "ehp_pct": -0.83,
+    "hit_pct": 6.22,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCarrion Heart\nLapis Amulet\nItem Level: 77\nImplicits: 1\n+15 to Intelligence\n13% increased Evasion Rating\n+64 to maximum Energy Shield\n+27 to maximum Life\n+3 to Level of all Melee Skills\n+10% to Lightning Resistance\n12% increased Exposure Effect\n"
+  },
+  {
+   "base": "Azure Amulet",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "3ed10c078051f6967acb333703a785e6a7cad7149d2533a9d7d43f58a15fb468",
+   "ilvl": 80,
+   "name": "Torment Medallion",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 60,
+   "sim": {
+    "dot_pct": 9.09,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.26,
+    "ehp_pct": -8.88,
+    "hit_pct": 6.22,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nTorment Medallion\nAzure Amulet\nItem Level: 80\nImplicits: 1\n25% increased Mana Regeneration Rate\n10% increased Cast Speed\n35% increased Spell Damage\n+176 to maximum Mana\n+3 to Level of all Melee Skills\n2.4 Life Regeneration per second\n14% increased maximum Energy Shield\n"
+  },
+  {
+   "base": "Amber Amulet",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "a6ab3c0440c20b8f604d63e996d3f75910b47ee6387529b5e6626a7cf52f465f",
+   "ilvl": 82,
+   "name": "Dragon Gorget",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 60,
+   "sim": {
+    "dot_pct": 9.09,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.26,
+    "ehp_pct": -7.31,
+    "hit_pct": 6.22,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDragon Gorget\nAmber Amulet\nItem Level: 82\nImplicits: 1\n+10 to Strength\n13% increased Spell Damage\n22% increased Evasion Rating\n+3 to Level of all Melee Skills\n+19 to Dexterity\n18% of Damage taken Recouped as Mana\n"
+  },
+  {
+   "base": "Lunar Amulet",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "2f61cc9abab9d33ea6789eb7668431b16b704b82627c5bae12b52330e1867590",
+   "ilvl": 79,
+   "name": "Dragon Scarab",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 60,
+   "sim": {
+    "dot_pct": 9.09,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.26,
+    "ehp_pct": -1.59,
+    "hit_pct": 6.22,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDragon Scarab\nLunar Amulet\nItem Level: 79\nImplicits: 1\n+20 to maximum Energy Shield\n+131 to maximum Mana\n+3 to Level of all Melee Skills\n16% increased Cast Speed\n12% of Damage taken Recouped as Mana\n22% chance for Skills to retain 40% of Glory on use\n23% increased Global Armour, Evasion and Energy Shield\n"
+  },
+  {
+   "base": "Lunar Amulet",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "8840c25001962225be76634bf69149717eb4a4a88b22ff067af0c5a42193bab0",
+   "ilvl": 79,
+   "name": "Pandemonium Heart",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 63,
+   "sim": {
+    "dot_pct": 9.09,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.26,
+    "ehp_pct": -4.81,
+    "hit_pct": 6.22,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nPandemonium Heart\nLunar Amulet\nItem Level: 79\nImplicits: 1\n+25 to maximum Energy Shield\n39% increased Spell Damage\n+69 to maximum Energy Shield\nGrants Skill: Spellslinger\n+90 to maximum Mana\n+3 to Level of all Melee Skills\n23% of Damage taken Recouped as Life\n"
+  },
+  {
+   "base": "Jade Amulet",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "2802ee9ebfa4e2efd72903037831f64eaba7c1d13e79c5dd7114e90e5a887a7f",
+   "ilvl": 82,
+   "name": "Vortex Braid",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 60,
+   "sim": {
+    "dot_pct": 9.09,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.26,
+    "ehp_pct": -11.67,
+    "hit_pct": 6.22,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nVortex Braid\nJade Amulet\nItem Level: 82\nImplicits: 1\n+14 to Dexterity\n+42 to maximum Mana\n40% increased Spell Damage\n+3 to Level of all Melee Skills\n23.8 Life Regeneration per second\n26% chance for Skills to retain 40% of Glory on use\n"
+  },
+  {
+   "base": "Solar Amulet",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "f7846736bd074ebe2acba26776fdac92b9b193f81a0dd2f704ffb7e18a87e346",
+   "ilvl": 78,
+   "name": "Eagle Choker",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 60,
+   "sim": {
+    "dot_pct": 9.09,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.26,
+    "ehp_pct": -1.4,
+    "hit_pct": 6.22,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEagle Choker\nSolar Amulet\nItem Level: 78\nImplicits: 1\n+13 to Spirit\n+7% to Lightning Resistance\n+145 to maximum Mana\n+3 to Level of all Melee Skills\n17% of Damage taken Recouped as Life\nRemnants you create have 9% increased effect\n21% increased Global Armour, Evasion and Energy Shield\n"
+  },
+  {
+   "base": "Jade Amulet",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "6e7d5cf3b3dbc533f8b78a642bd56ea89486bf0652d531de1fc3d70b672ed6b0",
+   "ilvl": 80,
+   "name": "Golem Idol",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 60,
+   "sim": {
+    "dot_pct": 9.09,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.26,
+    "ehp_pct": -7.06,
+    "hit_pct": 6.22,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGolem Idol\nJade Amulet\nItem Level: 80\nImplicits: 1\n+10 to Dexterity\n46% increased Mana Regeneration Rate\n+63 to maximum Energy Shield\n+30 to maximum Mana\n+3 to Level of all Melee Skills\n34% increased Spell Damage\n10% increased Intelligence\n"
+  },
+  {
+   "base": "Jade Amulet",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "dd25af6b50aa80503cda7bea6851b3f6805862f3e28b9ae9787e989016aa59d4",
+   "ilvl": 83,
+   "name": "Pandemonium Heart",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 60,
+   "sim": {
+    "dot_pct": 9.09,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.26,
+    "ehp_pct": -5.67,
+    "hit_pct": 6.22,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nPandemonium Heart\nJade Amulet\nItem Level: 83\nImplicits: 1\n+11 to Dexterity\n+97 to maximum Mana\n25% increased Evasion Rating\n+64 to maximum Life\n+3 to Level of all Melee Skills\n18% increased Cast Speed\n22 Life Regeneration per second\n"
+  },
+  {
+   "base": "Lapis Amulet",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "d4b7dd36eb42ebdbe24ab118ac8914b9677d8a6b0accfbabac3b9f366f7edb7e",
+   "ilvl": 83,
+   "name": "Grim Clasp",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 63,
+   "sim": {
+    "dot_pct": 9.09,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.26,
+    "ehp_pct": -11.67,
+    "hit_pct": 6.22,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGrim Clasp\nLapis Amulet\nItem Level: 83\nImplicits: 1\n+11 to Intelligence\n+30 to Intelligence\n37% increased Spell Damage\n+3 to Level of all Melee Skills\n69% increased Mana Regeneration Rate\n"
+  },
+  {
+   "base": "Crimson Amulet",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "8ffdda1e30deb2f44f70c5a37e112c849d567f5d29a6cb026f2b9daa6d87431e",
+   "ilvl": 82,
+   "name": "Dire Torc",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 60,
+   "sim": {
+    "dot_pct": 9.09,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.26,
+    "ehp_pct": -9.31,
+    "hit_pct": 6.22,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDire Torc\nCrimson Amulet\nItem Level: 82\nImplicits: 1\n3.6 Life Regeneration per second\n28% increased Spell Damage\nGrants Skill: Unleash\n+66 to maximum Life\n+171 to maximum Mana\n+3 to Level of all Melee Skills\n5.9 Life Regeneration per second\n"
+  },
+  {
+   "base": "Azure Amulet",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "dee1dca307ebd79f60834148576bd64c84c1d57ba321ca16c89e6d990e3a0913",
+   "ilvl": 81,
+   "name": "Hate Beads",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 60,
+   "sim": {
+    "dot_pct": 9.09,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.26,
+    "ehp_pct": -0.71,
+    "hit_pct": 6.22,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nHate Beads\nAzure Amulet\nItem Level: 81\nImplicits: 1\n20% increased Mana Regeneration Rate\n33% increased Evasion Rating\n28% increased maximum Energy Shield\n+3 to Level of all Melee Skills\n+8 to Intelligence\n"
+  }
+ ],
+ "slot": "Amulet",
+ "total": 10000,
+ "ts": "2026-12-21T02:26:46Z",
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP2wrCMAyG3yXXIngA515FRGIXJZC1s03HRPrupvNmu5Be9PT9h3wgKWpO0H4gDMrBQwuJXI54F4KygQeLUpwBfQ90W9wXR4dKzxDfKx90jlKy1y32WUirXcTIusZ88NnzK1tcqQS9_oTIKHXrcYK22c9wz8n9qxRizINStwp7oKQ5yMR1dEMvv8lqYd_BYmL7YFMDTYOwY91Wwe28a07H897AEcVK10Zs1odSrra-03Q3G1IBAAA"
+}

@@ -1,0 +1,567 @@
+{
+ "baseline": {
+  "dot": 101.2,
+  "dps": 7471.9901867428,
+  "hit": 7370.79
+ },
+ "build": {
+  "fetched_at": "2026-12-21T02:10:55Z",
+  "level": 82,
+  "sha": "c3febab9cfb6",
+  "source": "data/builds/latest.json"
+ },
+ "calls": {
+  "fetch": 2,
+  "search": 1
+ },
+ "id": "2026-12-21-018",
+ "kind": "market",
+ "league": "Conquerors of Wraeclast",
+ "load_warnings": [
+  "[#2401] Disabled 6 inactive weapon-set aura/persistent group(s) (SpiritUnreserved -99 -> -99)."
+ ],
+ "main_skill": "Shadow Assault",
+ "note": "珠宝:护盾+匕首伤害+眩晕门槛(取自护盾)",
+ "objective": "dps_pct",
+ "query": {
+  "query": {
+   "filters": {
+    "misc_filters": {
+     "filters": {
+      "corrupted": {
+       "option": "false"
+      }
+     }
+    },
+    "type_filters": {
+     "filters": {
+      "category": {
+       "option": "jewel"
+      },
+      "rarity": {
+       "option": "nonunique"
+      }
+     }
+    }
+   },
+   "stats": [
+    {
+     "filters": [
+      {
+       "id": "explicit.stat_2482852589",
+       "value": {
+        "min": 12.0
+       }
+      },
+      {
+       "id": "explicit.stat_3586984690",
+       "value": {
+        "min": 9.0
+       }
+      },
+      {
+       "id": "explicit.stat_3102607795",
+       "value": {
+        "min": 8.0
+       }
+      }
+     ],
+     "type": "and"
+    }
+   ],
+   "status": {
+    "option": "securable"
+   }
+  },
+  "sort": {
+   "price": "asc"
+  }
+ },
+ "query_id": "H4sIAAAAAAAAA3WPSw7CMAxE7-I1QiXQknAVhFBoDTIKSUkcPqp6d1zYtALkTayZN550kNhyTrDpILRMwcMGEtY52oND6GdwJMcY3wZ-trgf7aNnbRlPIT4nOWe8oxsyoo3EU80Hnz1ds9zoxXGhVP-LDjHmlrGZ8Efr0psVePiCWLefhiJa38CouQgkNOCjdVQTzwdgr1Za6VKV2oj3Zp1UkQMXkvSFktif0LLUldGryhRfkPnLLApVFeu1Kb8Y3fc7mRdmbNwJhgEAAA",
+ "rows": [
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "a7eb58f6aac61ff3219cbc23c3d1aefbad24e9cb51d834f6b48e8ede0a572f10",
+   "ilvl": 76,
+   "name": "Dragon Eye",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04062,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.53,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.41,
+    "ehp_pct": 2.95,
+    "hit_pct": 2.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDragon Eye\nSapphire\nItem Level: 76\nImplicits: 0\nAdd 11% of maximum Energy Shield to your Stun Threshold\n9% increased Damage with Daggers\n19% increased Chill Duration on Enemies\n13% increased maximum Energy Shield\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "491f90b5734b39e535efccc9ffee71d34de746065be63c174eba6e367b83b318",
+   "ilvl": 80,
+   "name": "Empyrean Glisten",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04062,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.83,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.19,
+    "ehp_pct": 2.95,
+    "hit_pct": 3.15,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEmpyrean Glisten\nSapphire\nItem Level: 80\nImplicits: 0\nAdd 12% of maximum Energy Shield to your Stun Threshold\n12% increased Damage with Daggers\nMinions have +9% to all Elemental Resistances\n13% increased maximum Energy Shield\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "b6ff94cff034550c6bc9ff4f3b707beaf7a29d3a7b8d2f8c4c979cfa7f32af86",
+   "ilvl": 84,
+   "name": "Damnation Stone",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04062,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.01,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.68,
+    "ehp_pct": 2.95,
+    "hit_pct": 2.65,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDamnation Stone\nSapphire\nItem Level: 84\nImplicits: 0\n13% increased maximum Energy Shield\nAdd 12% of maximum Energy Shield to your Stun Threshold\n10% increased Damage with Daggers\nMinions have +8% to all Elemental Resistances\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "979013a57020c2cf6275c04e8ebd8bbbb4849fe83585d22c575866cb940d3034",
+   "ilvl": 81,
+   "name": "Luminous Drop",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04062,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.83,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.19,
+    "ehp_pct": 2.95,
+    "hit_pct": 3.15,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nLuminous Drop\nSapphire\nItem Level: 81\nImplicits: 0\n13% increased maximum Energy Shield\nAdd 10% of maximum Energy Shield to your Stun Threshold\n12% increased Damage with Daggers\nMinions have +8% to Chaos Resistance\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "ce58ea7bbfc9214daea04c2a2d8e7fa3ffe60c38c4cd7a9175be5f7e85bf31ef",
+   "ilvl": 71,
+   "name": "Carrion Curio",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04062,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.5,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.96,
+    "ehp_pct": 3.6,
+    "hit_pct": 2.93,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCarrion Curio\nSapphire\nItem Level: 71\nImplicits: 0\n16% increased maximum Energy Shield\n3% of Damage taken Recouped as Life\nAdd 10% of maximum Energy Shield to your Stun Threshold\n11% increased Damage with Daggers\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "f3ebdae0b8831e3f40ce9fc3150dd82d64b14be91e768810e1a303398bb07dfc",
+   "ilvl": 80,
+   "name": "Luminous Splinter",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04062,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.53,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.41,
+    "ehp_pct": 3.4,
+    "hit_pct": 2.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nLuminous Splinter\nSapphire\nItem Level: 80\nImplicits: 0\n15% increased maximum Energy Shield\n3% of Damage taken Recouped as Life\nAdd 10% of maximum Energy Shield to your Stun Threshold\n9% increased Damage with Daggers\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "1f8813b47f397ee68c1cf7843be1b82f4a46a0a668b8905cc894a44a4d499310",
+   "ilvl": 76,
+   "name": "Loath Stone",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04062,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.53,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.41,
+    "ehp_pct": 2.95,
+    "hit_pct": 2.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nLoath Stone\nSapphire\nItem Level: 76\nImplicits: 0\n13% increased maximum Energy Shield\nAdd 9% of maximum Energy Shield to your Stun Threshold\n9% increased Damage with Daggers\nHazards have 5% Surpassing Chance to Rearm\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "4569c01e4182221770e6087efb1167fc565d554169bc909e22bbae706be61b39",
+   "ilvl": 71,
+   "name": "Carrion Lens",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04062,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.5,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.96,
+    "ehp_pct": 3.6,
+    "hit_pct": 2.93,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCarrion Lens\nSapphire\nItem Level: 71\nImplicits: 0\n16% increased maximum Energy Shield\n3% of Damage taken Recouped as Life\nAdd 12% of maximum Energy Shield to your Stun Threshold\n11% increased Damage with Daggers\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "6c2735085ff8bf3c5b49f211bbac26172bde03ee9c1e0474091887fa4713b1b2",
+   "ilvl": 28,
+   "name": "Phoenix Wound",
+   "pdps": null,
+   "price": "14 exalted",
+   "price_div": 0.04540465814410562,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.83,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.19,
+    "ehp_pct": 2.95,
+    "hit_pct": 3.15,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nPhoenix Wound\nSapphire\nItem Level: 28\nImplicits: 0\n13% increased maximum Energy Shield\nAdd 8% of maximum Energy Shield to your Stun Threshold\n20% increased Freeze Threshold\n12% increased Damage with Daggers\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "42a469060e74b53a2ee6e94a16d6ef643478f1e93ab5bc95c10fe2cfcb4b5c38",
+   "ilvl": 74,
+   "name": "Gale Prism",
+   "pdps": null,
+   "price": "15 exalted",
+   "price_div": 0.04864784801154173,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.83,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.19,
+    "ehp_pct": 2.95,
+    "hit_pct": 3.15,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGale Prism\nSapphire\nItem Level: 74\nImplicits: 0\n13% increased maximum Energy Shield\nAdd 9% of maximum Energy Shield to your Stun Threshold\n12% increased Damage with Daggers\nMinions have +8% to all Elemental Resistances\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "acc7e95582ac47e49af4fe370dc7b9a6310afd9e39df63b41c5fe5100c470c52",
+   "ilvl": 69,
+   "name": "Pandemonium Stone",
+   "pdps": null,
+   "price": "15 exalted",
+   "price_div": 0.04864784801154173,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.01,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.68,
+    "ehp_pct": 3.6,
+    "hit_pct": 2.65,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nPandemonium Stone\nSapphire\nItem Level: 69\nImplicits: 0\n16% increased maximum Energy Shield\nAdd 8% of maximum Energy Shield to your Stun Threshold\n10% increased Damage with Daggers\n18% increased Shock Duration\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "1975fe116580704c5e8a6195a315c81f6be0505d5e176264d0308e4bce4e3288",
+   "ilvl": 80,
+   "name": "Ghoul Ruin",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08124,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.83,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.19,
+    "ehp_pct": 2.95,
+    "hit_pct": 3.15,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGhoul Ruin\nSapphire\nItem Level: 80\nImplicits: 0\n13% increased maximum Energy Shield\n2% of Damage taken Recouped as Life\nAdd 9% of maximum Energy Shield to your Stun Threshold\n12% increased Damage with Daggers\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "35bbb8208c4d987ba56004ae09c170fbceaf057b94078b4d436931634ee78dd9",
+   "ilvl": 78,
+   "name": "Pandemonium Star",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08124,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.83,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.19,
+    "ehp_pct": 3.15,
+    "hit_pct": 3.15,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nPandemonium Star\nSapphire\nItem Level: 78\nImplicits: 0\n14% increased maximum Energy Shield\n2% of Damage taken Recouped as Life\nAdd 9% of maximum Energy Shield to your Stun Threshold\n12% increased Damage with Daggers\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "c50c8eb7c60c7e35a10ef4155f0ca5fb26e3d615eecc75ebd10dbd6a8790c53a",
+   "ilvl": 54,
+   "name": "Empyrean Curio",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08124,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.01,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.68,
+    "ehp_pct": 3.15,
+    "hit_pct": 2.65,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEmpyrean Curio\nSapphire\nItem Level: 54\nImplicits: 0\nAdd 12% of maximum Energy Shield to your Stun Threshold\n10% increased Damage with Daggers\n8% increased Cooldown Recovery Rate for throwing Traps\n14% increased maximum Energy Shield\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "cc420015a59cc736131fa4aa07b6d2af560bdf3fb37e688456dfa5491657247b",
+   "ilvl": 56,
+   "name": "Behemoth Sliver",
+   "pdps": null,
+   "price": "30 exalted",
+   "price_div": 0.09729569602308347,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.5,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.96,
+    "ehp_pct": 3.6,
+    "hit_pct": 2.93,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBehemoth Sliver\nSapphire\nItem Level: 56\nImplicits: 0\n16% increased maximum Energy Shield\nAdd 9% of maximum Energy Shield to your Stun Threshold\n11% increased Damage with Daggers\nMinions have +9% to all Elemental Resistances\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "85f1f588b7e08fb88baa9eba97bdafae1fbf4ba5ffebf5fe8d8668593754669b",
+   "ilvl": 80,
+   "name": "Loath Shine",
+   "pdps": null,
+   "price": "3 chaos",
+   "price_div": 0.12186000000000001,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.53,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.41,
+    "ehp_pct": 2.95,
+    "hit_pct": 2.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nLoath Shine\nSapphire\nItem Level: 80\nImplicits: 0\n13% increased maximum Energy Shield\nAdd 10% of maximum Energy Shield to your Stun Threshold\n9% increased Damage with Daggers\nHazards have 6% Surpassing Chance to Rearm\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "42db6f6c6f06477ef0291a87562c27c2aa66b94399bc864d37230c9992bd4ade",
+   "ilvl": 75,
+   "name": "Spirit Drop",
+   "pdps": null,
+   "price": "3 chaos",
+   "price_div": 0.12186000000000001,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 14.77,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.31,
+    "ehp_pct": 2.95,
+    "hit_pct": 3.15,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nSpirit Drop\nSapphire\nItem Level: 75\nImplicits: 0\n13% increased maximum Energy Shield\n17% increased Flammability Magnitude\nAdd 11% of maximum Energy Shield to your Stun Threshold\n12% increased Damage with Daggers\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "957b77ff8dd7f3eb8aafe7f55b29eae937dc9919bc5a02eb5a0213a2f8d337ba",
+   "ilvl": 80,
+   "name": "Armageddon Drop",
+   "pdps": null,
+   "price": "3 chaos",
+   "price_div": 0.12186000000000001,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 5.5,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.96,
+    "ehp_pct": 3.15,
+    "hit_pct": 2.93,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nArmageddon Drop\nSapphire\nItem Level: 80\nImplicits: 0\n14% increased maximum Energy Shield\nAdd 11% of maximum Energy Shield to your Stun Threshold\n11% increased Damage with Daggers\nMinions have 19% increased Critical Damage Bonus\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "67f5672f1e5165e796f498d0b7902a9071d212322e8723aed7462edc7e9a31da",
+   "ilvl": 79,
+   "name": "Cataclysm Glisten",
+   "pdps": null,
+   "price": "3 chaos",
+   "price_div": 0.12186000000000001,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.53,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.41,
+    "ehp_pct": 4.04,
+    "hit_pct": 2.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCataclysm Glisten\nSapphire\nItem Level: 79\nImplicits: 0\n18% increased maximum Energy Shield\nAdd 9% of maximum Energy Shield to your Stun Threshold\n9% increased Damage with Daggers\nMinions have +6% to all Elemental Resistances\n"
+  },
+  {
+   "base": "Sapphire",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "d7e3e111770ba5a1571e62b055f153bcef28f0676d23598e252f012fbfc012fd",
+   "ilvl": 80,
+   "name": "Sol Lens",
+   "pdps": null,
+   "price": "3 chaos",
+   "price_div": 0.12186000000000001,
+   "req_level": null,
+   "sim": {
+    "dot_pct": 4.53,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 2.41,
+    "ehp_pct": 2.71,
+    "hit_pct": 2.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nSol Lens\nSapphire\nItem Level: 80\nImplicits: 0\n12% increased maximum Energy Shield\nAdd 10% of maximum Energy Shield to your Stun Threshold\n22% increased Freeze Threshold\n9% increased Damage with Daggers\n"
+  }
+ ],
+ "slot": "Jewel 25809",
+ "total": 274,
+ "ts": "2026-12-21T09:35:36Z",
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPSw7CMAxE7-I1QiXQknAVhFBoDTIKSUkcPqp6d1zYtALkTayZN550kNhyTrDpILRMwcMGEtY52oND6GdwJMcY3wZ-trgf7aNnbRlPIT4nOWe8oxsyoo3EU80Hnz1ds9zoxXGhVP-LDjHmlrGZ8Efr0psVePiCWLefhiJa38CouQgkNOCjdVQTzwdgr1Za6VKV2oj3Zp1UkQMXkvSFktif0LLUldGryhRfkPnLLApVFeu1Kb8Y3fc7mRdmbNwJhgEAAA"
+}

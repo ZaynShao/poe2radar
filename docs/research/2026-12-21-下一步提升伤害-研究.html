@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>下一步提升伤害:换戒指、换武器、改天赋还是升宝石(82 级刺客,2026-12-21)</title>
+<style>
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; max-width: 960px; margin: 32px auto; padding: 0 20px; line-height: 1.7; color: #222; }
+  h1 { font-size: 22px; margin-bottom: 4px; }
+  h2 { font-size: 18px; margin-top: 32px; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
+  h3 { font-size: 15px; margin-top: 22px; }
+  .meta { color: #666; font-size: 13px; }
+  .tldr { background: #f5f7fa; border-left: 4px solid #3b6fb6; padding: 12px 16px; }
+  .tldr li { margin: 6px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; margin: 10px 0; }
+  th, td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: #f0f0f0; }
+  td.num, th.num { text-align: right; white-space: nowrap; }
+  tr.best td { background: #f1f8f1; }
+  tr.worst td { background: #fbf3f3; }
+  .note { color: #666; font-size: 13px; }
+  .bad { color: #a33; }
+  code { background: #f3f3f3; padding: 0 4px; border-radius: 3px; font-size: 13px; }
+  .scroll { overflow-x: auto; }
+</style>
+</head>
+<body>
+<h1>下一步提升伤害:换戒指、换武器、改天赋,还是升宝石</h1>
+<p class="meta">2026-12-21 · Claude · 用户提问的调研,没改仓库其他文件。<br>
+角色:Zayn_Shao,刺客 82 级,快照 2026-12-21 10:10(北京时间,PoB2 重新授权后刷新)。主手 Blood Impaler(Honed Dagger)、副手 Ghoul Etcher(Cinquedea)。<br>
+伤害:本机模拟引擎 pob2 0.2.19 / PoB2 0.26.0,离线;主技能手动指定为潛影突襲(Shadow Assault)和夜刃(Blade of Night);敌人按引擎默认首领口径(元素抗 50%)。<br>
+价格:交易站一口价挂单,12-21 10:24–10:31 查了 5 次、11:19 按抗性和属性条件又查了 2 次,每次取最便宜的 20 件;未切割宝石用仓库价格快照(poe.ninja,12-21 10:05)。1 神圣石 ≈ 323 崇高石 ≈ 24 混沌石。挂单价不是成交价。</p>
+
+<h2>结论先行</h2>
+<div class="tldr">
+<ol>
+<li><b>先升宝石、再换戒指、天赋跟着升级点,武器放最后。</b>按“每提升 1% 要花多少”排,四条路差了四个数量级。</li>
+<li><b>宝石:潛影突襲和夜刃现在是 17 级,你 82 级已经能用 18 级(需求 78)。</b>18 级未切割技能宝石 0.3 崇高石一颗,两招分别 +6.2% / +5.1%。19 级要角色 84 级(27.6 崇高石),20 级要 90 级(3.29 神圣石)。</li>
+<li><b>戒指:按“抗性不掉、属性够穿”来挑,两只一起换 4–15 混沌石,+10% 到 +14%</b>(裂碎刺刃碎片满层时是 +8% 到 +11%)。戒指 2 找总火抗 55 以上的(1–5 混沌石,+7% ~ +8.5%);戒指 1 找三抗各 14 以上、智慧 20 以上的(3–10 混沌石,+4% ~ +5%)。换完火、冰、电抗都不低于现在,智慧够用。躲不掉的代价是生命 −116、混沌抗 −7。</li>
+<li><b>天赋:不用洗,接下来升级的点按这个顺序点</b>——物質固化(4 点,+16.7% / +12.4%)→ 粉碎之掌(4 点,+12.5% / +12.3%)→ 暗殺(2 点,+6.9% / +6.5%)。想现在就要,洗点约 3,281 金币一点,但你已点的点里我找不出明显该洗的。</li>
+<li><b>武器最贵:比现在明显好的匕首 15 神圣石起</b>(500 以上物理秒伤 19 神圣石起),换到副手只有 +10% 到 +27%。你这两把(都约 300 物理秒伤)已经过了便宜升级的阶段。</li>
+<li><b>便宜的三项叠起来</b>(两颗宝石升 18 级 + 两只满足条件的戒指共 4 混沌石 + 天赋 6 点):潛影突襲 7,472 → 10,988(+47%),夜刃 13,263 → 18,296(+38%)。火 / 冰 / 电抗 72 / 64 / 63,都不低于现在。</li>
+</ol>
+</div>
+
+<h2>1. 基线和口径</h2>
+<table>
+<tr><th>项目</th><th class="num">潛影突襲</th><th class="num">夜刃</th><th>说明</th></tr>
+<tr><td>引擎主 DPS</td><td class="num">7,472</td><td class="num">13,263</td><td>夜刃是补上 20 品质后的数;导入原样是 11,048(见第 7 节)</td></tr>
+<tr><td>平均一击 × 每秒次数</td><td class="num">2,443 × 3.02</td><td class="num">4,633 × 2.86</td><td>暴击率 29.7%,暴击倍率 3.78,命中 100%</td></tr>
+</table>
+<p class="note">有效生命 6,375(生命 1,495、能量护盾 1,134、闪避 4,426);抗性 火 67 / 冰 56 / 电 55 / 混沌 15。引擎不计任务奖励的抗性,游戏里的数会比这高,但下面说的“掉多少点”是准的。<br>
+引擎不算伏击、黑暗、日蚀、幽影冲刺的多段。下面的百分比是“同一招、同一个敌人,换一样东西前后的比值”,用来互相比较;不是游戏里的面板数。</p>
+
+<h2>2. 四条路放在一起比</h2>
+<div class="scroll">
+<table>
+<tr><th>做法</th><th class="num">潛影突襲</th><th class="num">夜刃</th><th>造价</th><th class="num">每 1% 约花</th><th>代价 / 前提</th></tr>
+<tr class="best"><td>两颗主技能宝石 17 → 18 级</td><td class="num">+6.2%</td><td class="num">+5.1%</td><td>0.3 崇高石 / 颗</td><td class="num">0.05 崇高石</td><td>现在就能做</td></tr>
+<tr class="best"><td>戒指 2 换成总火抗 55 以上、带附加物理 + 闪电的</td><td class="num">+4.2% ~ +8.4%</td><td class="num">+5.1% ~ +7.0%</td><td>1–10 混沌石</td><td class="num">2–8 崇高石</td><td>火抗基本不变;生命 −116</td></tr>
+<tr class="best"><td>戒指 1 换成三抗各 14 以上、智慧 20 以上、带附加物理 + 闪电的</td><td class="num">+1.2% ~ +5.1%</td><td class="num">+2.6% ~ +4.5%</td><td>3 混沌石 ~ 1 神圣石</td><td class="num">10–30 崇高石</td><td>三抗不掉,智慧够;混沌抗 −7</td></tr>
+<tr class="best"><td>天赋:物質固化(4 点)</td><td class="num">+16.7%</td><td class="num">+12.4%</td><td>升级点;或洗点 3,281 金币 / 点</td><td class="num">0</td><td>要 4 个点</td></tr>
+<tr><td>天赋:粉碎之掌(4 点)</td><td class="num">+12.5%</td><td class="num">+12.3%</td><td>同上</td><td class="num">0</td><td>要 4 个点</td></tr>
+<tr><td>天赋:暗殺(2 点)</td><td class="num">+6.9%</td><td class="num">+6.5%</td><td>同上</td><td class="num">0</td><td>要 2 个点</td></tr>
+<tr><td>主技能宝石 19 级(角色 84 级)</td><td class="num">+12.4%</td><td class="num">+11.7%</td><td>27.6 崇高石 / 颗</td><td class="num">约 5 崇高石</td><td>百分比是相对现在的 17 级</td></tr>
+<tr><td>手套换成 +2 近战技能等级且带附加物理</td><td class="num">+3.7% ~ +6.7%</td><td class="num">—</td><td>5–18 混沌石</td><td class="num">15–50 崇高石</td><td>丢现手套的电抗 30、暴击 17%</td></tr>
+<tr><td>项链换成 +3 近战技能等级</td><td class="num">+6.3% ~ +10.6%</td><td class="num">—</td><td>2–3.9 神圣石</td><td class="num">100–200 崇高石</td><td>丢现项链的暴伤 28%;精魂、电抗看具体那件</td></tr>
+<tr><td>主技能宝石 20 级(角色 90 级)</td><td class="num">+18.5%</td><td class="num">+17.5%</td><td>3.29 神圣石 / 颗</td><td class="num">约 190 崇高石</td><td>百分比是相对现在的 17 级</td></tr>
+<tr class="worst"><td>副手换 380+ 物理秒伤且 +3 近战等级的匕首</td><td class="num">+2.9% ~ +26.5%</td><td class="num">—</td><td>15–25 神圣石</td><td class="num">300 崇高石以上</td><td>丢 Cinquedea 的“多拔一层穿刺”</td></tr>
+<tr class="worst"><td>副手换 500+ 物理秒伤的匕首</td><td class="num">+0.1% ~ +18.0%</td><td class="num">—</td><td>19–30 神圣石</td><td class="num">450 崇高石以上</td><td>同上</td></tr>
+</table>
+</div>
+<p class="note">“—”= 市场样本只按潛影突襲模拟过。戒指两行的夜刃一栏只算了挑出来的那几件。不管抗性和属性的话,戒指 2 能到 +10%(1–3 混沌石),但火抗会掉 25–59 点,见第 4 节末尾。“每 1% 约花”按潛影突襲算,只是量级。天赋那几行互相叠加后是 +39.7% / +33.6%(10 点全点)。</p>
+
+<h2>3. 宝石等级</h2>
+<table>
+<tr><th>主技能宝石等级</th><th class="num">角色需求</th><th class="num">潛影突襲</th><th class="num">夜刃</th><th>未切割技能宝石现价</th></tr>
+<tr><td>17(现在)</td><td class="num">72</td><td class="num">基线</td><td class="num">基线</td><td></td></tr>
+<tr class="best"><td>18</td><td class="num">78</td><td class="num">+6.2%</td><td class="num">+5.1%</td><td>0.3 崇高石</td></tr>
+<tr><td>19</td><td class="num">84</td><td class="num">+12.4%</td><td class="num">+11.7%</td><td>27.6 崇高石</td></tr>
+<tr><td>20</td><td class="num">90</td><td class="num">+18.5%</td><td class="num">+17.5%</td><td>3.29 神圣石</td></tr>
+<tr><td>21</td><td class="num">90</td><td class="num">+25.8%</td><td class="num">+24.1%</td><td>没有价格数据</td></tr>
+</table>
+<ul>
+<li>装备上的“+N 全部近战技能等级”效果相同:每 +1 级,潛影突襲约 +6%、夜刃约 +5–6%。</li>
+<li>这条词缀的上限:项链 +3(你现在 +1),手套 +2(现在没有),每把匕首 +4(两把都没有)。所以“等级”这条路便宜的部分只有宝石本身;装备上的等级都贵(见第 6 节)。</li>
+<li><b>裂碎刺刃、幽冥血契为什么升级几乎不加伤害:</b>它们是增益,不是攻击技能,等级只改一个数字。
+  <ul>
+  <li>裂碎刺刃:每升 1 级只多 1 层碎片上限(18 级 19 层,你的 20 品质再 +2,共 21 层),每层给近战附加 2–4 物理,这个“每层 2–4”到 20 级才变成 3–4。所以 18 → 19 级是 21 层 → 22 层,满层时 +1.1%;<b>到 20 级(角色 90 级)是 23 层 × 3–4,满层时 +6.7% / +6.4%</b>,而且两招都吃。也就是说 90 级买第一颗 20 级宝石时,给裂碎刺刃比给单独一招主技能(各约 +5.5%)更划算。</li>
+  <li>幽冥血契:等级只改“视为多消耗的黑暗”,18 级 20% → 19 级 21% → 20 级 22%;暴击后每秒回 3 点黑暗那条不随等级变。按你现在黑暗上限 40 点(基础 30 + 天赋 10)、每点 2% 总增、已有 33% 多消耗(血契 20% + 品质 5% + 升华 8%,三者按相加算是我的推断)算,每升 1 级只多约 0.4% 伤害。</li>
+  <li>日蝕 15 → 18 级只是黑暗流失 468 → 450 点 / 分钟(日蚀约长 4%)。</li>
+  <li>这三颗都已经是 18 级(日蝕 15 级),再往上同样要角色 84 级。</li>
+  </ul>
+  裂碎刺刃的数是用等量的附加物理手工模拟的(引擎不认碎片):满层 21 层相当于附加 42–84 物理,比没有碎片时高 31% / 30%。</li>
+</ul>
+
+<h2>4. 戒指</h2>
+<p>现在两只戒指的贡献(摘掉后掉多少):戒指 1 Loath Spiral(物理 7–15、冰 18–26、全抗 14)−9.9%;戒指 2 Oblivion Finger(物理 5–8、冰 15–23、生命 116、火抗 23 + 36)−7.2%。</p>
+<h3>哪条词缀值钱(模拟,换到戒指 2,对比现在这只)</h3>
+<table>
+<tr><th>换成只有这些词缀的戒指</th><th class="num">潛影突襲</th><th class="num">夜刃</th></tr>
+<tr><td>附加物理 T2(12–22)+ 附加闪电 T2(2–54)</td><td class="num">+7.9%</td><td class="num">+7.4%</td></tr>
+<tr><td>附加物理 T1(15–27)+ 附加闪电 T1(3–66)</td><td class="num">+11.5%</td><td class="num">+10.7%</td></tr>
+<tr><td>三条 T2(物理 + 冰 + 闪电)</td><td class="num">+12.7%</td><td class="num">+11.8%</td></tr>
+<tr><td>三条 T1(物理 + 火 + 闪电)</td><td class="num">+19.5%</td><td class="num">+17.6%</td></tr>
+<tr><td>两只都换成 物理 T2 + 闪电 T2</td><td class="num">+13.1%</td><td class="num">+11.9%</td></tr>
+<tr><td>两只都换成 三条 T1(物理 + 火 + 闪电)</td><td class="num">+36.3%</td><td class="num">+32.6%</td></tr>
+</table>
+<p class="note">单条比(同是 T1,对比空戒指):附加物理 +10.3 个点 &gt; 附加闪电 +8.4 ≈ 附加火焰 +8.0 &gt; 附加冰霜 +5.9。命中和敏捷在你身上是 0(命中已经 100%)。戒指没有别的加伤害词缀,所以看戒指就看这三个前缀位填了几条、几档。三条 T1 的价格这次没查。</p>
+<h3>不管抗性和属性时,市场上最便宜的(12-21 10:25,仅作对照)</h3>
+<div class="scroll">
+<table>
+<tr><th>戒指</th><th>价</th><th>词条</th><th>换到戒指 2</th><th>换到戒指 1</th></tr>
+<tr><td>Viper Spiral(Iron Ring)</td><td>2 混沌石</td><td>物理 14–20 + 1–4、闪电 1–57、命中 169、火抗 27</td><td>+9.4% / +8.6%;火抗 67 → 35,生命 −116</td><td>+6.6% / +5.8%;冰 56 → 42,电 55 → 41</td></tr>
+<tr><td>Fate Knuckle(Pearl Ring)</td><td>3 混沌石</td><td>物理 11–25、闪电 3–55、闪避 135、力量 27、火抗 32</td><td>+8.7% / +7.9%;火抗 67 → 40,生命 −62</td><td>+5.8% / +5.1%;冰 56 → 42,电 55 → 41</td></tr>
+<tr><td>Doom Finger(Iron Ring)</td><td>3 混沌石</td><td>物理 14–20 + 1–4、闪电 3–57、闪避 193、电抗 25、回血 13.5</td><td>+9.6% / +8.8%;<span class="bad">火抗 67 → 8</span></td><td>+6.8% / +6.0%;冰 56 → 42,电 55 → 66,火 67 → 53</td></tr>
+<tr><td>Horror Spiral(Prismatic Ring)</td><td>1 混沌石</td><td>物理 10–25、闪电 2–54、全抗 8 + 底子、冰抗 19</td><td>+8.2% / +7.4%;<span class="bad">火抗 67 → 16</span>,冰 → 75</td><td>+5.3% / +4.6%;火 67 → 61,冰 56 → 69,电 55 → 49</td></tr>
+</table>
+</div>
+<p class="note">这几件是样本,可能已经卖掉。搜索链接(附加物理 ≥16 且 附加闪电 ≥28,按价格升序):<a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPSw6CMBCG7zJrYxQpIlcxhtQ6mklqi-3USAh3d4obiJou-vr-xwwQWXOK0AzgOybvoIGIJgV9tgjjCq5kGcMEcN9hO7vPjkYz3nzoFz7aGIxRXteB3C2bBR2Il5DzLjl6JAkbM4GPPxH2afN21y9o6mKC7xTNv0I-hNQxXhZhV23jFCTiPLigx89cua67wGxe-SBRA746S4Z4nQXtbrMr1GFT1bWwT22ldy5F4r6txPanaLtXZVkqpaovUVGP40nWG-N9zyuJAQAA">交易站</a>。挑的时候在这个结果里再加一条火抗下限。</p>
+<h3>按你的条件挑:抗性基本不变,属性够穿</h3>
+<p><b>约束是什么:</b>力量 83 / 需求 64,敏捷 106 / 需求 88,智慧 81 / 需求 75。智慧只富余 6 点,而戒指 1 给了 20 点,所以戒指 1 的替换件至少要带 14 点智慧,否则 18 级宝石用不了;主技能升 19 级后智慧需求是 80,20 级是 86,所以最好带 20 点以上。戒指 2 身上没有属性,只有 59 点火抗和 116 生命。戒指 1 给火、冰、电各 14 点抗性和 7 点混沌抗。</p>
+<p><b>戒指 2 的替换件</b>(总火抗 ≥55,附加物理和闪电都在 T3 以上;666 件在售,最便宜 20 件 1–10 混沌石):</p>
+<div class="scroll">
+<table>
+<tr><th>戒指(都是 Ruby Ring)</th><th>价</th><th>词条</th><th class="num">潛影突襲 / 夜刃</th><th>换后</th></tr>
+<tr class="best"><td>Dusk Nail</td><td>1 混沌石</td><td>物理 8–18、闪电 4–65、火抗 24 + 32、魔力 161</td><td class="num">+7.5% / +6.8%</td><td>火抗 67 → 64;生命 −116</td></tr>
+<tr><td>Brood Whorl</td><td>3 混沌石</td><td>物理 8–17、闪电 3–70、火抗 27 + 30</td><td class="num">+7.8% / +7.0%</td><td>火抗 67 → 65;生命 −116</td></tr>
+<tr class="best"><td>Glyph Gyre</td><td>5 混沌石</td><td>物理 11–15、闪电 2–66、火抗 23 + 45、冰抗 25、火伤 30%</td><td class="num">+8.5% / +6.9%</td><td>火抗 67 → 76,冰抗 56 → 75;生命 −116</td></tr>
+<tr><td>Rift Eye</td><td>7 混沌石</td><td>物理 9–15、闪电 4–62、火抗 27 + 40、冰抗 22</td><td class="num">+6.7% / +5.9%</td><td>火抗 → 75,冰抗 → 75;生命 −116</td></tr>
+<tr><td>Blight Whorl</td><td>10 混沌石</td><td>物理 10–17、闪电 1–59、火抗 21 + 36、电抗 35</td><td class="num">+6.7% / +6.0%</td><td>火抗 67 → 65,电抗 55 → 75;生命 −116</td></tr>
+</table>
+</div>
+<p><b>戒指 1 的替换件</b>(火、冰、电总抗各 ≥14,总智慧 ≥20,附加物理和闪电都在 T3 以上;352 件在售,最便宜 20 件 3 混沌石到 1 神圣石):</p>
+<div class="scroll">
+<table>
+<tr><th>戒指</th><th>价</th><th>词条</th><th class="num">潛影突襲 / 夜刃</th><th>换后</th></tr>
+<tr class="best"><td>Soul Whorl(Prismatic Ring)</td><td>3 混沌石</td><td>物理 11–19、闪电 3–52、全抗 10 + 12、智慧 33、敏捷 32、命中 375</td><td class="num">+4.0% / +3.4%</td><td>火、冰、电各 +8;智慧 81 → 94,敏捷 106 → 138;混沌抗 15 → 8</td></tr>
+<tr class="best"><td>Sorrow Band(Unset Ring)</td><td>10 混沌石</td><td>物理 14–24、闪电 1–47、全抗 14、电抗 18、智慧 26、魔力 172、多一个技能栏</td><td class="num">+5.1% / +4.5%</td><td>火、冰不变,电抗 55 → 73;智慧 → 87;混沌抗 → 8</td></tr>
+<tr><td>Kraken Finger(Unset Ring)</td><td>11 混沌石</td><td>物理 11–14、闪电 1–68、全抗 15、智慧 25、闪避 119、回血 13.4</td><td class="num">+4.5% / +3.8%</td><td>三抗各 +1;智慧 → 86;混沌抗 → 8</td></tr>
+<tr><td>Vortex Grip(Pearl Ring)</td><td>11 混沌石</td><td>物理 10–20、闪电 3–57、全抗 15、智慧 28</td><td class="num">+4.6% / +3.9%</td><td>三抗各 +1;智慧 → 89;混沌抗 → 8</td></tr>
+</table>
+</div>
+<p><b>两只一起换</b>(模拟):</p>
+<table>
+<tr><th>组合</th><th>共花</th><th class="num">潛影突襲</th><th class="num">夜刃</th><th>换后抗性(火 / 冰 / 电 / 混沌)</th><th>生命、智慧</th></tr>
+<tr><td>现在</td><td></td><td class="num">7,472</td><td class="num">13,263</td><td>67 / 56 / 55 / 15</td><td>1,495;81</td></tr>
+<tr class="best"><td>Dusk Nail + Soul Whorl</td><td>4 混沌石</td><td class="num">+11.6%</td><td class="num">+10.1%</td><td>72 / 64 / 63 / 8</td><td>1,379;94</td></tr>
+<tr><td>Brood Whorl + Soul Whorl</td><td>6 混沌石</td><td class="num">+11.8%</td><td class="num">+10.3%</td><td>73 / 64 / 63 / 8</td><td>1,379;94</td></tr>
+<tr><td>Glyph Gyre + Soul Whorl</td><td>8 混沌石</td><td class="num">+12.4%</td><td class="num">+10.3%</td><td>76 / 75 / 63 / 8</td><td>1,379;94</td></tr>
+<tr class="best"><td>Glyph Gyre + Sorrow Band</td><td>15 混沌石</td><td class="num">+13.6%</td><td class="num">+11.4%</td><td>76 / 75 / 73 / 8</td><td>1,379;87</td></tr>
+</table>
+<ul>
+<li>四种组合换完,火、冰、电抗都不低于现在,力量、敏捷、智慧都够穿现在的装备和 18 级宝石;带 Soul Whorl 的三种智慧 94,够 20 级宝石(需求 86);Sorrow Band 那种是 87,刚好够。</li>
+<li><b>躲不掉的两处:</b>生命 −116(戒指 2 那条生命;要保住它得再加一条筛选,价格会上去,这次没查),混沌抗 15 → 8(现戒指 1 是紫晶底子自带 7 点;想保住就只在紫晶戒指里找)。有效生命基本不变(6,375 → 6,356 ~ 7,072),因为抗性补得比原来多。</li>
+<li><b>碎片满层时提升会小一截:</b>裂碎刺刃满 21 层时,Dusk Nail + Soul Whorl 是 +8.9% / +7.9%,Glyph Gyre + Sorrow Band 是 +10.5% / +8.8%。原因是碎片本身已经给了很多附加物理,戒指上的附加伤害占比变小。宝石等级和天赋的百分比不受这个影响。</li>
+<li>这些是 11:19 取回的样本,可能已经卖掉。搜索链接:<a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3VPzW7CMAx-F59RBaVhXV9lQlWWGmQpJMVxEAj13eeUSyuGcnCcfL9PSGIlJ-ieEEehGKCDhC6z_fUI0wZO5AV5BshjxH6xL67OCp4jP1Y61jlMSV8rpnAuYmyZZA0KMeRA16xmU0Hg9YOFv_kyLvYOXVvP4Asl9ylQZM6j4LAyO1mfZiMll-IK_Xn1KnHDAIu--kHKBryPnhxJVQj9fruvzff20LaKvVmvuUsoUvWdhtr8S9p9maZpjDGHN1K9II0J8xCr1-glivXajrFnTKRCweEb35hpOur5A_GOEk3JAQAA">戒指 2 的替换件</a>、<a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA6WRzW7CMBCE38VnFIUQ0zSvUlWR6yzpSosd7DUCobx71-GSCOgF-bD5mW9mVr6pyIZTVO1N-ZHRO9WqCDYF80Ogpo06IDGEWcDXEbrF--LRGobBh-vKx1gLMcrXIqAbslkwAXktct4lh6ckYVNWwOlFBJ0pj6O5qLapZvERo31VyIeQRoZ-FXYwFOcggfPiIv2675Xrul4t9pUfKLSCy0hokYsMdLtyV-nPct80oj0bkt65FIr7VkptnkLbD13XtdZ6_wBVC2iMkHpf3EfHng3JdgG6ABHFyFl4DK3_562n_h2ecPhlJ9f3jgk6BhIneAZX5TR9y_kDeaIIK4sCAAA">戒指 1 的替换件</a>(都按价格升序)。</li>
+</ul>
+
+<h2>5. 天赋</h2>
+<p>你现在 105 点全用完了,武器组 I 22 点、组 II 21 点。伤害点都已经在武器组 I(匕首)上,砥礪之刃也点了,没有“点错组”的问题。</p>
+<table>
+<tr><th>还没点的</th><th class="num">点数</th><th class="num">潛影突襲</th><th class="num">夜刃</th><th>词条</th></tr>
+<tr class="best"><td>物質固化 Material Solidification</td><td class="num">4</td><td class="num">+16.7%</td><td class="num">+12.4%</td><td>获得 8% 伤害的额外物理伤害、完全破甲效果 +15%;路上两个“破甲 +10%、物理 +6%”</td></tr>
+<tr><td>粉碎之掌 Shatter Palm</td><td class="num">4</td><td class="num">+12.5%</td><td class="num">+12.3%</td><td>暴击伤害 +30%;路上两个物理 +12%</td></tr>
+<tr><td>暗殺 Assassinate</td><td class="num">2</td><td class="num">+6.9%</td><td class="num">+6.5%</td><td>暴击伤害 +20%、对低血目标暴击率 +10%;路上暴击伤害 +15%</td></tr>
+<tr><td>三个都点</td><td class="num">10</td><td class="num">+39.7%</td><td class="num">+33.6%</td><td></td></tr>
+</table>
+<ul>
+<li><b>不要点的:</b>真相揭曉(Moment of Truth,1 点,引擎排第一,+7.9%)。词条是“最近没有暴击过时暴击伤害 +40%”,你每秒 3 下、暴击率 30%,几乎一直处在“最近暴击过”,实战吃不到;引擎把这个条件当成常开了。</li>
+<li>穿透类(風暴洶湧、風暴浪潮)2 点只有 +2% 到 +6%,而且敌人没有元素抗时是 0。你现在的伤害以物理为主,不划算。</li>
+<li><b>造价:</b>82 → 90 级还有 8 个点,够点物質固化 + 粉碎之掌。想现在就要,洗点在 82 级约 3,281 金币一点(引擎数据表里的数,没在游戏里核对),4 点约 1.3 万金币。</li>
+<li><b>洗哪里:</b>我给不出明确该洗的点。引擎把伏击、幽影、黑暗、满血条件这些点一律算成 0,不能据此说它们没用;能单独洗掉、不牵连别的点的只有几个大点(殺手本能 Killer Instinct、Dissimulation、Deceptive Coin、A Debt to Darkness、來自暗影、First Teachings of the Keeper),每个都有实际用途。所以天赋这条路建议等升级点。</li>
+<li>顺带看一眼:天赋面板里武器组 I 如果还有 2 点没用(现用 22,上限 24;我不知道你一共拿到多少),暗殺正好 2 点。</li>
+</ul>
+
+<h2>6. 武器,以及手套、项链上的近战等级</h2>
+<p>两把匕首现在的水平:主手约 303 物理秒伤 + 闪电 4–142,暴击 39%、攻速 25%;副手约 298 物理秒伤 + 火 51–89,暴击 42%。</p>
+<h3>要多好的匕首才算升级(模拟,换到副手)</h3>
+<table>
+<tr><th>假想的匕首(Honed Dagger 底,20 品质 + 物理符文)</th><th class="num">约物理秒伤</th><th class="num">潛影突襲</th><th class="num">夜刃</th></tr>
+<tr><td>物理 145% + 附加 24–44,没有别的词缀</td><td class="num">423</td><td class="num">−0.4%</td><td class="num">+1.5%</td></tr>
+<tr><td>同上 + 暴击率 40%</td><td class="num">423</td><td class="num">+9.0%</td><td class="num">+10.7%</td></tr>
+<tr><td>同上 + 攻速 20%</td><td class="num">423</td><td class="num">+9.8%</td><td class="num">+11.7%</td></tr>
+<tr><td>同上 + 3 近战技能等级</td><td class="num">423</td><td class="num">+18.2%</td><td class="num">+19.2%</td></tr>
+<tr><td>物理 170% + 附加 32–55</td><td class="num">525</td><td class="num">+12.0%</td><td class="num">+13.9%</td></tr>
+<tr><td>物理 170% + 混合 70% + 附加 32–55</td><td class="num">653</td><td class="num">+27.5%</td><td class="num">+29.5%</td></tr>
+<tr><td>上一行 + 暴击 52% + 攻速 23% + 3 近战等级</td><td class="num">653</td><td class="num">+91.7%</td><td class="num">+91.9%</td></tr>
+</table>
+<p class="note">换主手的提升比换副手低约 5–8 个点(主手那把带 25% 攻速)。纯元素匕首(冰 + 电 + 火三条 T1)换上去是负的。</p>
+<h3>市场价(12-21 10:24 和 10:30)</h3>
+<ul>
+<li>500 以上物理秒伤:755 件在售,最便宜 19 神圣石。最便宜的 20 件(19–30 神圣石)换到副手 +0.1% 到 +18.0%,多数在 +5% 到 +15%。</li>
+<li>380 以上物理秒伤且 +3 近战等级:318 件,最便宜 15 神圣石。最便宜的 20 件(15–25 神圣石)+2.9% 到 +26.5%;样本里最好的是 Havoc Impaler(Crescent Dagger,25 神圣石,+26.5%)和 Chimeric Hunger(Midnight Dirk,18 神圣石,+20.1%)。</li>
+<li>副手 Ghoul Etcher 的底子 Cinquedea 自带“击中时多拔一层穿刺”,换成别的底子会丢;引擎不算这条。</li>
+</ul>
+<h3>手套和项链</h3>
+<ul>
+<li>手套 +2 近战等级且附加物理 ≥14:4,360 件,最便宜的 20 件 5–18 混沌石,+3.7% 到 +6.7%。便宜的这批只有等级和一条物理,换上去要丢现手套的火、电附加和 17% 暴击,所以净提升不大。带等级 + 两条附加 + 暴击的手套模拟是 +23.6%,带上攻速是 +45%,价格没查。现手套上的名望符文(荣耀获取 +50%)换手套时要一起搬。</li>
+<li>项链 +3 近战等级:最便宜 2 神圣石,样本在 2–3.9 神圣石,多数只有 +6.3%(多 2 级的收益被丢掉的 28% 暴伤抵掉一半);样本里带暴伤的一件 94 混沌石,+10.6%。</li>
+</ul>
+
+<h2>7. 便宜的几项叠起来</h2>
+<table>
+<tr><th>步骤</th><th class="num">潛影突襲</th><th class="num">夜刃</th><th>有效生命;火 / 冰 / 电 / 混沌抗</th></tr>
+<tr><td>现在</td><td class="num">7,472</td><td class="num">13,263</td><td>6,375;67 / 56 / 55 / 15</td></tr>
+<tr><td>两颗主技能宝石升 18 级(0.6 崇高石)</td><td class="num">7,932</td><td class="num">13,919</td><td>不变</td></tr>
+<tr><td>再换两只戒指(Dusk Nail + Soul Whorl,共 4 混沌石)</td><td class="num">8,846</td><td class="num">15,325</td><td>6,356;72 / 64 / 63 / 8;生命 1,379</td></tr>
+<tr><td>再点物質固化 + 暗殺(6 点)</td><td class="num">10,988(+47%)</td><td class="num">18,296(+38%)</td><td>6,383</td></tr>
+</table>
+<p class="note">不管抗性的那版(Fate Knuckle + Doom Finger)是 11,365 / 18,909,高约 5 个点,但火抗会掉到 26。</p>
+
+<h2>8. 没验证的,和什么时候要重算</h2>
+<ul>
+<li>引擎基线里没有裂碎刺刃的碎片(引擎不认)。碎片满层时,戒指、手套这类“附加伤害”的提升要打约七五折;宝石等级、天赋、武器的百分比基本不变。</li>
+<li>全部是引擎数字,没有游戏内实测;引擎基线没和游戏面板核对过。日蚀、伏击、黑暗的倍率引擎不算,它们对上面每一项基本是等比放大,排序不变,但绝对数不是游戏里的数。</li>
+<li>敌人按首领口径(元素抗 50%)。打没有元素抗的怪,戒指上的闪电 / 火附加会比表里更值钱,物理的相对优势变小。</li>
+<li>市场只看了每次最便宜的 20 件,不是整个市场;“提升范围”是这 20 件的范围。价格是挂单价,几个小时就会变。</li>
+<li>三条 T1 戒指、带四条好词缀的手套没查价。</li>
+<li>洗点单价、宝石各级需求等级来自引擎数据表,没在游戏里核对。升级已有宝石时品质和辅助是否保留,按 PoE2 的常规做法是保留的,这次没实测。</li>
+<li><b>导入的一个缺口:</b>官方角色数据里夜刃、裂碎刺刃、幽冥血契、日蝕、黃沙爆破都是 20 品质,但快照导入时品质丢成了 0。夜刃的品质是“获得 20% 伤害的额外混沌伤害”,所以仓库快照里夜刃的基线低了约 20%(11,048 对 13,263)。本报告的夜刃基线已补;其他百分比不受影响。<code>poe2radar/builds.py</code> 需要修,这次没动。</li>
+<li>换装备、换技能、升级或补丁后要重算。角色快照在主检出里是未提交状态,16:05 的每日任务会一并提交。</li>
+</ul>
+
+<h2>9. 存档</h2>
+<ul>
+<li>试算:<code>data/research/sims/2026-12-21-next-damage-step.json</code>(基线、戒指 / 武器 / 手套 / 项链 / 宝石等级 / 天赋各变体、叠加)。</li>
+<li>市场:<code>data/research/market/2026-12-21-001.json</code> 到 <code>007.json</code>(匕首 500+ 物理秒伤;戒指;项链 +3 近战;手套 +2 近战;匕首 380+ 且 +3 近战;006 戒指 2 替换件,总火抗 ≥55;007 戒指 1 替换件,三抗各 ≥14 且智慧 ≥20)。每份含搜索链接和取回的 20 件原文。第 4、5 次超出了默认的三次软上限:第 4 次是你追问技能等级后补的手套,第 5 次是检查“换武器很贵”有没有反例。</li>
+</ul>
+<h2>10. 追加(11:40–12:00):手套、混沌抗、智慧放哪,三件一起算</h2>
+<p class="note">用户追加的条件:手套必须有暴击;混沌抗这轮一起补;智慧可以不放戒指上(用天赋属性点),但要够 19 级宝石。</p>
+<h3>手套</h3>
+<ul>
+<li>手套上攻速比近战等级划算:带“附加物理 + 闪电 + 攻速”的 1–10 混沌石,+5% ~ +18%;带 +2 近战等级的 9 混沌石到 4 神圣石,只有 +8% ~ +13%。</li>
+<li>加上“必须有暴击”(附加物理 + 闪电 + 攻速 ≥10% + 暴击率 ≥15%)后只剩 76 件。便宜且穿得上的:Bramble Hold(Ancient Cuffs,底子需求力量 48 / 智慧 48)1 混沌石,物理 11–20、闪电 3–71、暴击 16%、攻速 13%,+18.2%;Sol Claw(Stalking Bracers)15 混沌石,+12.3%。再要求手套自带抗性就只有 6 件,55 混沌石起。</li>
+<li>换手套的代价:现手套的 30 电抗和 21 敏捷没了(敏捷会掉到 85,低于需求 88),要靠戒指补。Bramble Hold 没有孔,名望符文(荣耀获取 +50%)要先给它打孔才能搬过去,这步没在游戏里核对。</li>
+</ul>
+<h3>混沌抗</h3>
+<ul>
+<li>不要在伤害戒指上补:同时带附加物理 + 闪电和混沌抗的戒指 2–15 神圣石(戒指 1 位 183 件、戒指 2 位 64 件)。</li>
+<li>天赋 遙遠幻夢者(Distant Dreamer,3 点):混沌抗 +18,同时潛影突襲 +6.7%、夜刃 +4.4%(获得 5% 伤害的额外混沌伤害)。</li>
+<li>Soul Core of Tacati(塔卡蒂灵核):镶防具 +13 混沌抗,74 崇高石。胸甲快照里没有孔,头盔和鞋的孔现在是铁符文。</li>
+</ul>
+<h3>智慧</h3>
+<p>19 级主技能宝石要智慧 80,20 级要 86。戒指 1 换成不带智慧的话智慧掉到 61;把 3 个力量点 + 1 个敏捷点改成智慧后是力量 68 / 64、敏捷 101 / 88、智慧 81 / 80,能过但余量很薄。下面的方案里戒指 1 自带 33 智慧,不用动属性点。</p>
+<h3>整套方案</h3>
+<p>手套 Bramble Hold(1 混沌石)+ 戒指 2 Blight Whorl(10 混沌石,火抗 57、电抗 35)+ 戒指 1 Soul Whorl(3 混沌石,全抗 22、智慧 33、敏捷 32),共 14 混沌石。</p>
+<table>
+<tr><th>步骤</th><th class="num">潛影突襲</th><th class="num">夜刃</th><th>火 / 冰 / 电 / 混沌抗</th><th>力 / 敏 / 智</th><th class="num">有效生命</th></tr>
+<tr><td>现在</td><td class="num">7,472</td><td class="num">13,263</td><td>67 / 56 / 55 / 15</td><td>83 / 106 / 81</td><td class="num">6,375</td></tr>
+<tr><td>换三件(14 混沌石)</td><td class="num">9,714(+30%)</td><td class="num">16,982(+28%)</td><td>73 / 64 / 68 / 8</td><td>83 / 117 / 94</td><td class="num">6,406</td></tr>
+<tr><td>+ 两颗主技能宝石 18 级</td><td class="num">10,304(+38%)</td><td class="num">17,819(+34%)</td><td>同上</td><td>同上</td><td class="num">6,406</td></tr>
+<tr><td>+ 遙遠幻夢者 3 点</td><td class="num">10,966(+47%)</td><td class="num">18,588(+40%)</td><td>73 / 64 / 68 / 26</td><td>同上</td><td class="num">6,795</td></tr>
+<tr><td>+ 物質固化 4 点</td><td class="num">12,650(+69%)</td><td class="num">20,755(+57%)</td><td>同上</td><td>88 / 117 / 89</td><td class="num">6,824</td></tr>
+<tr class="best"><td>+ 主技能宝石 19 级(角色 84 级)</td><td class="num">13,366(+79%)</td><td class="num">22,002(+66%)</td><td>同上</td><td>智慧 89 ≥ 80</td><td class="num">6,824</td></tr>
+</table>
+<ul>
+<li>三抗都不低于现在,混沌抗 15 → 26(再镶一颗灵核是 39);力量、敏捷、智慧都够穿,智慧 89 也够 20 级宝石(86)。</li>
+<li>代价:生命 1,495 → 1,389(戒指 2 那 116 生命);天赋要 7 个点(升级点,或洗点约 3,281 金币 / 点)。</li>
+<li>其他组合(手套 3 种 × 戒指 2 三种 × 戒指 1 两种,共 18 组)在试算存档里;戒指 1 用 Sorrow Band 的组合敏捷只有 85,穿不上,排除。</li>
+<li>裂碎刺刃碎片满层时,这三件的提升会比表里小(附加伤害约打七五折,攻速和暴击不受影响),这次没单独重算。</li>
+<li>存档:<code>data/research/market/2026-12-21-008.json</code> 到 <code>013.json</code>(008、009 带混沌抗的戒指;010、011 手套攻速 / 近战等级;012、013 手套带暴击)。样本是 11:38–11:55 的挂单,可能已卖掉。</li>
+</ul>
+<h2>11. 追加(13:26–17:50):混沌抗放戒指 1,以及珠宝</h2>
+<h3>不用灵核时的混沌抗</h3>
+<ul>
+<li>天赋树上能补混沌抗的只有遙遠幻夢者(3 点,+18),其余带混沌抗的点都要绕 12 点以上。</li>
+<li>把戒指 1 的条件放宽成“一条附加物理 + 三抗各 ≥14 + 混沌抗 ≥20 + 智慧 ≥20”后,10–15 混沌石就有(69 件):Grim Hold(物理 15–19、全抗 15、电抗 29、混沌抗 20、智慧 21,10 混沌石)、Doom Grasp(物理 10–17、全抗 16、混沌抗 23、智慧 25,15 混沌石)。</li>
+<li>代入第 10 节的方案(手套 Bramble Hold + 戒指 2 Blight Whorl + 遙遠幻夢者,不算宝石升级):戒指 1 用 Soul Whorl 是 +47% / +40%、混沌抗 26;用 Grim Hold 是 +32% / +27%、混沌抗 46;用 Doom Grasp 是 +32% / +26%、混沌抗 49。后两种不带敏捷,敏捷只有 85(需求 88),要把 1 个力量属性点改成敏捷(按每点 ±5 推算为力量 78、敏捷 90,没单独再模拟)。</li>
+</ul>
+<h3>珠宝</h3>
+<ul>
+<li>珠宝上没有普通抗性词缀,只有“最大火 / 冰 / 电抗 +1%”,也没有混沌抗。现有三颗里 Ghoul Vessel 对伤害是 0,先换它。</li>
+<li>单条词缀(满数值,潛影突襲 / 夜刃):对稀有和传奇敌人伤害 18% +4.8% / +4.5%;暴击伤害 18% +3.6% / +3.3%;攻击伤害或匕首伤害 12% +3.2% / +3.0%;攻速 4% +3.0% / +2.8%;全域物理 12% +2.1%;能量护盾 18% 有效生命 +4%。伏击、强化攻击、近战伤害这三条引擎算不出来。</li>
+<li>纯伤害(绿宝石:对稀有传奇伤害 + 暴击伤害 + 攻速):235 件,22 混沌石到 2 神圣石,+7.4% ~ +10.8%。</li>
+<li>护盾 + 伤害(蓝宝石:护盾 + 匕首伤害,后缀带异常门槛 / 眩晕门槛 / 暴击伤害 / 伤害回收):1–3 混沌石,+2.4% ~ +4.0%,有效生命 +2.7% ~ +4.0%,每类 270–470 件。门槛两条是“取最大护盾的 8–12%”,护盾 1,134 时一颗只加约 90–135 点。</li>
+<li>红宝石出不了护盾;护盾 + 攻击伤害只能是钻石底,4 神圣石起,不值。护盾 + 全域物理 1 混沌石到 1 神圣石,+1.4% ~ +4.1%。</li>
+<li>存档 014(戒指 1 带混沌抗)、015–022(珠宝)。</li>
+</ul>
+</body>
+</html>

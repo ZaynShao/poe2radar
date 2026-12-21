@@ -1,0 +1,574 @@
+{
+ "baseline": {
+  "dot": 101.2,
+  "dps": 7471.9901867428,
+  "hit": 7370.79
+ },
+ "build": {
+  "fetched_at": "2026-12-21T02:10:55Z",
+  "level": 82,
+  "sha": "c3febab9cfb6",
+  "source": "data/builds/latest.json"
+ },
+ "calls": {
+  "fetch": 2,
+  "search": 1
+ },
+ "id": "2026-12-21-011",
+ "kind": "market",
+ "league": "Conquerors of Wraeclast",
+ "load_warnings": [
+  "[#2401] Disabled 6 inactive weapon-set aura/persistent group(s) (SpiritUnreserved -99 -> -99)."
+ ],
+ "main_skill": "Shadow Assault",
+ "note": "手套:附加物理+闪电 T3+ 且 +2 近战等级",
+ "objective": "dps_pct",
+ "query": {
+  "query": {
+   "filters": {
+    "misc_filters": {
+     "filters": {
+      "corrupted": {
+       "option": "false"
+      }
+     }
+    },
+    "req_filters": {
+     "filters": {
+      "lvl": {
+       "max": 82
+      }
+     }
+    },
+    "type_filters": {
+     "filters": {
+      "category": {
+       "option": "armour.gloves"
+      },
+      "rarity": {
+       "option": "nonunique"
+      }
+     }
+    }
+   },
+   "stats": [
+    {
+     "filters": [
+      {
+       "id": "explicit.stat_3032590688",
+       "value": {
+        "min": 12.0
+       }
+      },
+      {
+       "id": "explicit.stat_1754445556",
+       "value": {
+        "min": 22.0
+       }
+      },
+      {
+       "id": "explicit.stat_9187492",
+       "value": {
+        "min": 2.0
+       }
+      }
+     ],
+     "type": "and"
+    }
+   ],
+   "status": {
+    "option": "securable"
+   }
+  },
+  "sort": {
+   "price": "asc"
+  }
+ },
+ "query_id": "H4sIAAAAAAAAA3WPwY6DMAxE_8XnqiqUtMCvrFZVlrqVpZBQx0GtKv59HfYC6qIcEivzZsZviGIlRWjfEAah4KGFiF1i--MQph3cyAnyLJDXgJfFvHh2VvAe-LXysdyHxPu7CyPG7MWWSdYaH3zy9EiaNWUFPjYS3Ojy1dsntHU5i3uK3VafwJwGwesq7GZdnIMUznur9OtvrdzWX2Gxrn6Q0oDPwVFHss_A5Xg4lqY5nOpataN12juXInUvtNTuX6g4m6qqjDGnD6jchJqiPldN-UlM07eeX3F25165AQAA",
+ "rows": [
+  {
+   "base": "Adherent Cuffs",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "42e8db312eef8073891c444133e509b635dc86306454a9347f85ec81074a18f6",
+   "ilvl": 82,
+   "name": "Rift Talons",
+   "pdps": null,
+   "price": "9 chaos",
+   "price_div": 0.37007999999999996,
+   "req_level": 80,
+   "sim": {
+    "dot_pct": -24.15,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.8,
+    "ehp_pct": -6.83,
+    "hit_pct": 10.27,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nRift Talons\nAdherent Cuffs\nItem Level: 82\nImplicits: 0\n41% increased Armour and Energy Shield\nAdds 10 to 17 Physical Damage to Attacks\nAdds 2 to 48 Lightning damage to Attacks\n+42 to maximum Life\n+2 to Level of all Melee Skills\n+10% to Lightning Resistance\nGain 80 Life per enemy killed\n"
+  },
+  {
+   "base": "Elegant Wraps",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "2e5eafc057fe39f2aa6887b60e1dfde543b946929d5843c2d6f065f69a678ad8",
+   "ilvl": 81,
+   "name": "Rune Grasp",
+   "pdps": null,
+   "price": "15 chaos",
+   "price_div": 0.6167999999999999,
+   "req_level": 70,
+   "sim": {
+    "dot_pct": -24.15,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.28,
+    "ehp_pct": -8.64,
+    "hit_pct": 9.74,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nRune Grasp\nElegant Wraps\nItem Level: 81\nImplicits: 0\n+77 to Evasion Rating\n+23 to maximum Energy Shield\nAdds 8 to 16 Physical Damage to Attacks\nAdds 2 to 50 Lightning damage to Attacks\n35% reduced Attribute Requirements\n+2 to Level of all Melee Skills\nGain 72 Life per enemy killed\n"
+  },
+  {
+   "base": "Ancient Cuffs",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "71723c889ddfae1f617a4e584320d491bde3e2bfb997c930481808963411b9af",
+   "ilvl": 79,
+   "name": "Demon Nails",
+   "pdps": null,
+   "price": "15 chaos",
+   "price_div": 0.6167999999999999,
+   "req_level": 70,
+   "sim": {
+    "dot_pct": -24.15,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.39,
+    "ehp_pct": -12.75,
+    "hit_pct": 8.84,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDemon Nails\nAncient Cuffs\nItem Level: 79\nImplicits: 0\nAdds 10 to 14 Physical Damage to Attacks\nAdds 1 to 44 Lightning damage to Attacks\n+180 to Accuracy Rating\n20% reduced Attribute Requirements\n+2 to Level of all Melee Skills\nLeech 9.68% of Physical Attack Damage as Life\n"
+  },
+  {
+   "base": "Utility Wraps",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "79926e1df2645cecc2f7d4e5a1e1099ecb5b99e3724376449ee6b2bcff1b1fd3",
+   "ilvl": 81,
+   "name": "Phoenix Palm",
+   "pdps": null,
+   "price": "35 chaos",
+   "price_div": 1.4391999999999998,
+   "req_level": 61,
+   "sim": {
+    "dot_pct": -24.15,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.54,
+    "ehp_pct": -11.83,
+    "hit_pct": 10,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nPhoenix Palm\nUtility Wraps\nItem Level: 81\nImplicits: 0\nAdds 8 to 19 Physical Damage to Attacks\nAdds 1 to 47 Lightning damage to Attacks\n+33 to Accuracy Rating\n15% reduced Attribute Requirements\n+2 to Level of all Melee Skills\nLeech 8.56% of Physical Attack Damage as Life\n"
+  },
+  {
+   "base": "War Wraps",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "0c9eade817991fc8800074781bb2d6e9cb3a4a2f3b2cd5f0bc7abd82d1fc43b1",
+   "ilvl": 75,
+   "name": "Phoenix Palm",
+   "pdps": null,
+   "price": "2 divine",
+   "price_div": 2.0,
+   "req_level": 65,
+   "sim": {
+    "dot_pct": -24.15,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.77,
+    "ehp_pct": -2.24,
+    "hit_pct": 9.23,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nPhoenix Palm\nWar Wraps\nQuality: +14%\nItem Level: 75\nImplicits: 0\n+23% to Lightning Resistance\nAdds 8 to 17 Physical Damage to Attacks\nAdds 2 to 44 Lightning damage to Attacks\n+2 to Level of all Melee Skills\nLeech 8.57% of Physical Attack Damage as Life\n23% increased Evasion and Energy Shield\n+20 to maximum Life\n"
+  },
+  {
+   "base": "Opulent Gloves",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "63f78d31e6ba70bc65b47b67f174ec491e5abb0bc284c2b608d32757daed272e",
+   "ilvl": 79,
+   "name": "Cataclysm Claw",
+   "pdps": null,
+   "price": "2 divine",
+   "price_div": 2.0,
+   "req_level": 70,
+   "sim": {
+    "dot_pct": -24.15,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.02,
+    "ehp_pct": -7.23,
+    "hit_pct": 9.48,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCataclysm Claw\nOpulent Gloves\nQuality: +20%\nItem Level: 79\nImplicits: 0\n36% increased Energy Shield\nAdds 8 to 18 Physical Damage to Attacks\nAdds 1 to 45 Lightning damage to Attacks\n+34 to maximum Life\n+7 to Dexterity\n+26 to Intelligence\n+2 to Level of all Melee Skills\n18% increased Armour, Evasion and Energy Shield\nBonded: +20 to maximum Life\nBonded: +20 to maximum Mana\n"
+  },
+  {
+   "base": "Sirenscale Gloves",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "d9d80f19d32f5d88609bbec8862c8f1043d00da06ec768a1c39fe533a689a40e",
+   "ilvl": 80,
+   "name": "Woe Claw",
+   "pdps": null,
+   "price": "2 divine",
+   "price_div": 2.0,
+   "req_level": 80,
+   "sim": {
+    "dot_pct": -24.15,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 10.17,
+    "ehp_pct": -1.37,
+    "hit_pct": 10.64,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nWoe Claw\nSirenscale Gloves\nItem Level: 80\nImplicits: 0\n83% increased Energy Shield\nGain 42 Life per enemy killed\nAdds 8 to 18 Physical Damage to Attacks\nAdds 3 to 52 Lightning damage to Attacks\n+2 to Level of all Melee Skills\n+38% to Cold Resistance\n"
+  },
+  {
+   "base": "Adherent Cuffs",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "f1846897682d57a63784c1396b4f95cf6cac2ffbe56ffbe37d131311b2c5361d",
+   "ilvl": 80,
+   "name": "Bramble Hand",
+   "pdps": null,
+   "price": "2 divine",
+   "price_div": 2.0,
+   "req_level": 80,
+   "sim": {
+    "dot_pct": -24.15,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.28,
+    "ehp_pct": -6.16,
+    "hit_pct": 9.74,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBramble Hand\nAdherent Cuffs\nQuality: +20%\nItem Level: 80\nImplicits: 0\nAdds 1 to 51 Lightning damage to Attacks\n+13 to Accuracy Rating\n+2 to Level of all Melee Skills\n+14 to Dexterity\n+23% to Cold Resistance\nAdds 9 to 15 Physical Damage to Attacks\n50% increased Glory generation\nBonded: Banner Skills have 20% increased Aura Magnitudes\n"
+  },
+  {
+   "base": "Vaal Gloves",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "bf9078a6e9ac97f56ffcf8426e1505b21cf6de50a06c42799e869fc571e5e0e3",
+   "ilvl": 82,
+   "name": "Beast Hold",
+   "pdps": null,
+   "price": "2 divine",
+   "price_div": 2.0,
+   "req_level": 75,
+   "sim": {
+    "dot_pct": -24.15,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.65,
+    "ehp_pct": -7.06,
+    "hit_pct": 9.1,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBeast Hold\nVaal Gloves\nQuality: +20%\nItem Level: 82\nImplicits: 0\n76% increased Energy Shield\nAdds 8 to 17 Physical Damage to Attacks\n+2 to Level of all Melee Skills\nGain 32 Life per enemy killed\nGain 31 Mana per enemy killed\nAdds 2 to 43 Lightning damage to Attacks\n+12 to Intelligence\nBonded: +20 to maximum Life\nBonded: +20 to maximum Mana\n"
+  },
+  {
+   "base": "Kalguuran Cuffs",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "fa4151f2befab21e85aa23b9c2304dbf4a6d062ae086548991d13ddddc8efd2a",
+   "ilvl": 79,
+   "name": "Empyrean Mitts",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 48,
+   "sim": {
+    "dot_pct": -24.15,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.02,
+    "ehp_pct": -7.51,
+    "hit_pct": 9.47,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEmpyrean Mitts\nKalguuran Cuffs\nItem Level: 79\nImplicits: 0\n48% increased Armour and Energy Shield\nAdds 8 to 17 Physical Damage to Attacks\nAdds 1 to 47 Lightning damage to Attacks\n+2 to Level of all Melee Skills\n+16% to Lightning Resistance\nLeech 7.46% of Physical Attack Damage as Mana\n"
+  },
+  {
+   "base": "Vaal Gloves",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "34ea04592178321f6bf4209576ad78af005e4e6303adfc96a5e383451238d328",
+   "ilvl": 83,
+   "name": "Carrion Clutches",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 75,
+   "sim": {
+    "dot_pct": -24.15,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 10.58,
+    "ehp_pct": -11.18,
+    "hit_pct": 11.06,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCarrion Clutches\nVaal Gloves\nItem Level: 83\nImplicits: 0\nAdds 11 to 18 Physical Damage to Attacks\nAdds 3 to 49 Lightning damage to Attacks\n+104 to maximum Mana\n+2 to Level of all Melee Skills\n+29 to Dexterity\nGain 30 Mana per enemy killed\n"
+  },
+  {
+   "base": "Sirenscale Gloves",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "9a50ffe1cd2f367e123489f4a34ed5d50b3b485c18b0fde400624bafd411c309",
+   "ilvl": 82,
+   "name": "Golem Grasp",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 80,
+   "sim": {
+    "dot_pct": -24.15,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.28,
+    "ehp_pct": -7.3,
+    "hit_pct": 9.74,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGolem Grasp\nSirenscale Gloves\nItem Level: 82\nImplicits: 0\nGain 35 Life per enemy killed\n95% increased Energy Shield\nAdds 11 to 16 Physical Damage to Attacks\nAdds 1 to 45 Lightning damage to Attacks\n+2 to Level of all Melee Skills\n+25 to Intelligence\n"
+  },
+  {
+   "base": "Sirenscale Gloves",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "7be3ac2cbb6bf03b33a8eae1594ba0e5b8dfe89a4eb14290af4a9f8db0393fd4",
+   "ilvl": 81,
+   "name": "Gale Knuckle",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 80,
+   "sim": {
+    "dot_pct": -24.15,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.04,
+    "ehp_pct": -10.97,
+    "hit_pct": 9.49,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGale Knuckle\nSirenscale Gloves\nItem Level: 81\nImplicits: 0\nAdds 7 to 18 Physical Damage to Attacks\nAdds 2 to 46 Lightning damage to Attacks\n+104 to maximum Mana\n+2 to Level of all Melee Skills\n+12 to Dexterity\nLeech 9.68% of Physical Attack Damage as Life\n"
+  },
+  {
+   "base": "Elegant Wraps",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "b0d23ebd856a36b94adf7ab641e9c4eb170184f4e53e8b11dbe9d2225d2d6fba",
+   "ilvl": 82,
+   "name": "Armageddon Clutches",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 70,
+   "sim": {
+    "dot_pct": -24.15,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.92,
+    "ehp_pct": -8.06,
+    "hit_pct": 9.38,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nArmageddon Clutches\nElegant Wraps\nItem Level: 82\nImplicits: 0\n95% increased Evasion and Energy Shield\nAdds 10 to 15 Physical Damage to Attacks\nAdds 2 to 45 Lightning damage to Attacks\n+2 to Level of all Melee Skills\n"
+  },
+  {
+   "base": "Bound Cuffs",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "8340e42a9bce3790e8c45605380386a18cb714eb57af86d1aa0e673d7244839e",
+   "ilvl": 66,
+   "name": "Havoc Vise",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 65,
+   "sim": {
+    "dot_pct": -24.15,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.95,
+    "ehp_pct": -12.75,
+    "hit_pct": 10.41,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nHavoc Vise\nBound Cuffs\nItem Level: 66\nImplicits: 0\nAdds 10 to 19 Physical Damage to Attacks\nAdds 2 to 45 Lightning damage to Attacks\n+115 to maximum Mana\n+2 to Level of all Melee Skills\n"
+  },
+  {
+   "base": "Vaal Wraps",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "837d8147423886ea8424d2e7371581807fabcd5fda0b0fab2aa623027ee2cef8",
+   "ilvl": 82,
+   "name": "Golem Fingers",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 75,
+   "sim": {
+    "dot_pct": -24.15,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.31,
+    "ehp_pct": -5.1,
+    "hit_pct": 9.77,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGolem Fingers\nVaal Wraps\nQuality: +20%\nItem Level: 82\nImplicits: 0\n62% increased Evasion and Energy Shield\nAdds 10 to 18 Physical Damage to Attacks\nAdds 2 to 42 Lightning damage to Attacks\n+2 to Level of all Melee Skills\n+21% to Fire Resistance\nGain 26 Mana per enemy killed\n50% increased Glory generation\nBonded: Banner Skills have 20% increased Aura Magnitudes\n"
+  },
+  {
+   "base": "War Wraps",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "604a612d40746906a780a98992d42c4ec20f69c1042b47346d7aa7597df00262",
+   "ilvl": 82,
+   "name": "Bramble Paw",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 65,
+   "sim": {
+    "dot_pct": -24.15,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.16,
+    "ehp_pct": -3.18,
+    "hit_pct": 9.61,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBramble Paw\nWar Wraps\nItem Level: 82\nImplicits: 0\nAdds 7 to 19 Physical Damage to Attacks\nAdds 1 to 46 Lightning damage to Attacks\n+89 to maximum Mana\n+2 to Level of all Melee Skills\n+33 to Dexterity\n+14% to Cold and Chaos Resistances\n"
+  },
+  {
+   "base": "Ancient Cuffs",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "7e45cc0475cec788e65017fe3d7ce14c84d309ebf4ad14d02b427c6f7501b3fc",
+   "ilvl": 80,
+   "name": "Pain Grip",
+   "pdps": null,
+   "price": "4 divine",
+   "price_div": 4.0,
+   "req_level": 70,
+   "sim": {
+    "dot_pct": -24.15,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.02,
+    "ehp_pct": -7.06,
+    "hit_pct": 9.47,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nPain Grip\nAncient Cuffs\nItem Level: 80\nImplicits: 0\nAdds 1 to 47 Lightning damage to Attacks\n+99 to maximum Mana\n+2 to Level of all Melee Skills\n+30 to Dexterity\nGain 5 Life per Enemy Hit with Attacks\nAdds 8 to 17 Physical Damage to Attacks\n+18% to Lightning Resistance\nBonded: +20 to maximum Life\nBonded: +20 to maximum Mana\n"
+  },
+  {
+   "base": "Vaal Gloves",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "4d8ba9e563a2ee1b62ebd3c249593559e0b2131dbc159f6d1125515481450dd6",
+   "ilvl": 80,
+   "name": "Wrath Palm",
+   "pdps": null,
+   "price": "4 divine",
+   "price_div": 4.0,
+   "req_level": 75,
+   "sim": {
+    "dot_pct": -24.15,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 10.68,
+    "ehp_pct": -8.39,
+    "hit_pct": 11.16,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nWrath Palm\nVaal Gloves\nItem Level: 80\nImplicits: 0\n+104 to maximum Mana\n+31 to Intelligence\nAdds 10 to 16 Physical Damage to Attacks\nAdds 3 to 56 Lightning damage to Attacks\n+2 to Level of all Melee Skills\n+33% to Fire Resistance\n"
+  },
+  {
+   "base": "Adorned Gloves",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "e09682665dfa0c1322ced214d0468b96ac9f535f6de43de8c39cf456279b98b8",
+   "ilvl": 79,
+   "name": "Phoenix Hold",
+   "pdps": null,
+   "price": "4 divine",
+   "price_div": 4.0,
+   "req_level": 61,
+   "sim": {
+    "dot_pct": -24.15,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 13.19,
+    "ehp_pct": -9.91,
+    "hit_pct": 13.7,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nPhoenix Hold\nAdorned Gloves\nItem Level: 79\nImplicits: 0\nAdds 15 to 26 Physical Damage to Attacks\nAdds 2 to 46 Lightning damage to Attacks\n+113 to Accuracy Rating\n+2 to Level of all Melee Skills\n+6% to Lightning Resistance\n"
+  }
+ ],
+ "slot": "Gloves",
+ "total": 656,
+ "ts": "2026-12-21T03:45:03Z",
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPwY6DMAxE_8XnqiqUtMCvrFZVlrqVpZBQx0GtKv59HfYC6qIcEivzZsZviGIlRWjfEAah4KGFiF1i--MQph3cyAnyLJDXgJfFvHh2VvAe-LXysdyHxPu7CyPG7MWWSdYaH3zy9EiaNWUFPjYS3Ojy1dsntHU5i3uK3VafwJwGwesq7GZdnIMUznur9OtvrdzWX2Gxrn6Q0oDPwVFHss_A5Xg4lqY5nOpataN12juXInUvtNTuX6g4m6qqjDGnD6jchJqiPldN-UlM07eeX3F25165AQAA"
+}

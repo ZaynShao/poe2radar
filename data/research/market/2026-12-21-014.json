@@ -1,0 +1,579 @@
+{
+ "baseline": {
+  "dot": 101.2,
+  "dps": 7471.9901867428,
+  "hit": 7370.79
+ },
+ "build": {
+  "fetched_at": "2026-12-21T02:10:55Z",
+  "level": 82,
+  "sha": "c3febab9cfb6",
+  "source": "data/builds/latest.json"
+ },
+ "calls": {
+  "fetch": 2,
+  "search": 1
+ },
+ "id": "2026-12-21-014",
+ "kind": "market",
+ "league": "Conquerors of Wraeclast",
+ "load_warnings": [
+  "[#2401] Disabled 6 inactive weapon-set aura/persistent group(s) (SpiritUnreserved -99 -> -99)."
+ ],
+ "main_skill": "Shadow Assault",
+ "note": "戒指1替换件(放宽):只要求一条附加物理 T3+,三抗各>=14、混沌抗>=20、智慧>=20——看不用灵核时混沌抗能不能便宜地放在戒指1上",
+ "objective": "dps_pct",
+ "query": {
+  "query": {
+   "filters": {
+    "misc_filters": {
+     "filters": {
+      "corrupted": {
+       "option": "false"
+      }
+     }
+    },
+    "req_filters": {
+     "filters": {
+      "lvl": {
+       "max": 82
+      }
+     }
+    },
+    "type_filters": {
+     "filters": {
+      "category": {
+       "option": "accessory.ring"
+      },
+      "rarity": {
+       "option": "nonunique"
+      }
+     }
+    }
+   },
+   "stats": [
+    {
+     "filters": [
+      {
+       "id": "explicit.stat_3032590688",
+       "value": {
+        "min": 12.0
+       }
+      },
+      {
+       "id": "pseudo.pseudo_total_fire_resistance",
+       "value": {
+        "min": 14.0
+       }
+      },
+      {
+       "id": "pseudo.pseudo_total_cold_resistance",
+       "value": {
+        "min": 14.0
+       }
+      },
+      {
+       "id": "pseudo.pseudo_total_lightning_resistance",
+       "value": {
+        "min": 14.0
+       }
+      },
+      {
+       "id": "pseudo.pseudo_total_chaos_resistance",
+       "value": {
+        "min": 20.0
+       }
+      },
+      {
+       "id": "pseudo.pseudo_total_intelligence",
+       "value": {
+        "min": 20.0
+       }
+      }
+     ],
+     "type": "and"
+    }
+   ],
+   "status": {
+    "option": "securable"
+   }
+  },
+  "sort": {
+   "price": "asc"
+  }
+ },
+ "query_id": "H4sIAAAAAAAAA6WR3W7CMAyF3yXXqOoKQ11fZZqqLDXFkkmK4yAQ4t1xyi5aTe0NyoXzc77jY-VuolhJ0TR3EwbB4E1jIrjE9pfAPDbmgCTAo0BuA7ST82TrrEAf-Dbzsc5BjHpbMPo-m7FllLnIB588npM2e2QFnBda0IVyOdmraepqFJ8wuqVAgTkNAt2s2cFSHBspnAdX6fdrrhzXd2Yyrz6g0gauA6FDKTLQbstt9flV7utatRdLmjuHQnX_0FCbP2iIkLpQvEorQSxpUIaWIaIaeQf_-d067wJ17_CE_VG8_sRbIY42xDWDqlw3QC9AGgWW4B9dT_bSb_2XAgAA",
+ "rows": [
+  {
+   "base": "Topaz Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "a4f47c33faebeaf80b15b07dd42954520ef91c3ac6b044c3a9184b7f3232faa2",
+   "ilvl": 80,
+   "name": "Grim Hold",
+   "pdps": null,
+   "price": "10 chaos",
+   "price_div": 0.41119999999999995,
+   "req_level": 54,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": -1.7,
+    "ehp_pct": 14.14,
+    "hit_pct": -1.72,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGrim Hold\nTopaz Ring\nItem Level: 80\nImplicits: 1\n+29% to Lightning Resistance\nAdds 15 to 19 Physical Damage to Attacks\n+145 to Accuracy Rating\n+117 to Evasion Rating\n+21 to Intelligence\n+15% to all Elemental Resistances\n+20% to Chaos Resistance\n"
+  },
+  {
+   "base": "Gold Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "17924e5fac5bf5537e67aa78a7c19bede8d9936bb93649879707a921756be682",
+   "ilvl": 81,
+   "name": "Doom Grasp",
+   "pdps": null,
+   "price": "15 chaos",
+   "price_div": 0.6167999999999999,
+   "req_level": 56,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": -2.49,
+    "ehp_pct": 5.83,
+    "hit_pct": -2.52,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDoom Grasp\nGold Ring\nItem Level: 81\nImplicits: 1\n11% increased Rarity of Items found\n24% increased Lightning Damage\nAdds 10 to 17 Physical Damage to Attacks\n+163 to maximum Mana\n+16% to all Elemental Resistances\n+23% to Chaos Resistance\n+25 to Intelligence\n"
+  },
+  {
+   "base": "Gold Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "d1b506641480b2f9ec6eb5dafff6c43377b236eea0e5edbddb123c2a866bf368",
+   "ilvl": 77,
+   "name": "Sol Band",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": 59,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": -3.88,
+    "ehp_pct": 7.04,
+    "hit_pct": -3.93,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nSol Band\nGold Ring\nItem Level: 77\nImplicits: 1\n13% increased Rarity of Items found\nAdds 9 to 16 Physical Damage to Attacks\n+133 to Evasion Rating\n+134 to maximum Mana\n+31 to Intelligence\n+14% to all Elemental Resistances\n+23% to Chaos Resistance\n"
+  },
+  {
+   "base": "Amethyst Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "b1306249d2e4c67ceef050b5c797e550aad7ea87ea7e5112f54882403ee80e17",
+   "ilvl": 82,
+   "name": "Dire Knuckle",
+   "pdps": null,
+   "price": "1 divine",
+   "price_div": 1.0,
+   "req_level": 59,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": -4.13,
+    "ehp_pct": 8.66,
+    "hit_pct": -4.19,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDire Knuckle\nAmethyst Ring\nItem Level: 82\nImplicits: 1\n+13% to Chaos Resistance\nAdds 10 to 14 Physical Damage to Attacks\n+166 to Evasion Rating\n+37 to maximum Mana\n+32 to Intelligence\n+14% to all Elemental Resistances\n+15% to Chaos Resistance\n"
+  },
+  {
+   "base": "Amethyst Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "79fa9eea957ac4037428439256591becfdd96b3050ff0882f32d21612c6ebc66",
+   "ilvl": 81,
+   "name": "Victory Loop",
+   "pdps": null,
+   "price": "2 divine",
+   "price_div": 2.0,
+   "req_level": 56,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": -0.18,
+    "ehp_pct": 7.79,
+    "hit_pct": -0.19,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nVictory Loop\nAmethyst Ring\nItem Level: 81\nImplicits: 1\n+12% to Chaos Resistance\nAdds 12 to 24 Physical Damage to Attacks\n27% increased Lightning Damage\n+162 to maximum Mana\n+16% to all Elemental Resistances\n+22 to Intelligence\n+17% to Chaos Resistance\n"
+  },
+  {
+   "base": "Unset Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "49fcb04834b240286ff9e5779c0a198abdd56f021c590df927dfba04d5eebdf6",
+   "ilvl": 81,
+   "name": "Blight Coil",
+   "pdps": null,
+   "price": "2 divine",
+   "price_div": 2.0,
+   "req_level": 59,
+   "sim": {
+    "dot_pct": 11.12,
+    "dps_key": "CombinedDPS",
+    "dps_pct": -2.84,
+    "ehp_pct": 3.06,
+    "hit_pct": -3.03,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBlight Coil\nUnset Ring\nItem Level: 81\nImplicits: 1\nGrants 1 additional Skill Slot\nAdds 10 to 14 Physical Damage to Attacks\nAdds 3 to 8 Fire damage to Attacks\n+163 to maximum Mana\n+33 to Intelligence\n+14% to all Elemental Resistances\n+22% to Chaos Resistance\n"
+  },
+  {
+   "base": "Amethyst Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "61b770f8920d608c599250a1aa292c191a96b4997cb5afea3a3e182255d66015",
+   "ilvl": 81,
+   "name": "Corpse Coil",
+   "pdps": null,
+   "price": "2 divine",
+   "price_div": 2.0,
+   "req_level": 56,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": -0.95,
+    "ehp_pct": 8.95,
+    "hit_pct": -0.96,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCorpse Coil\nAmethyst Ring\nItem Level: 81\nImplicits: 1\n+7% to Chaos Resistance\nAdds 13 to 24 Physical Damage to Attacks\n+212 to Evasion Rating\n+28 to Intelligence\n+15% to all Elemental Resistances\n23% increased Magnitude of Shock if you've consumed a Frenzy Charge Recently\n+18% to Chaos Resistance\n"
+  },
+  {
+   "base": "Amethyst Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "7af8cb18e754ab776cbc6fbc3931b7a3fcf313cd6fd1287d3727704e855c67ce",
+   "ilvl": 81,
+   "name": "Skull Band",
+   "pdps": null,
+   "price": "2 divine",
+   "price_div": 2.0,
+   "req_level": 54,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": -3.64,
+    "ehp_pct": 6.19,
+    "hit_pct": -3.69,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nSkull Band\nAmethyst Ring\nItem Level: 81\nImplicits: 1\n+10% to Chaos Resistance\nAdds 8 to 18 Physical Damage to Attacks\n+94 to maximum Mana\n+27 to Intelligence\n+15% to all Elemental Resistances\n+18% to Chaos Resistance\n"
+  },
+  {
+   "base": "Amethyst Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "d401f28ad640c724550471a90c20e92bb406a814939d761c4ecf1dc097f54c04",
+   "ilvl": 82,
+   "name": "Fate Turn",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 60,
+   "sim": {
+    "dot_pct": 31.46,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 0.84,
+    "ehp_pct": 6.45,
+    "hit_pct": 0.42,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nFate Turn\nAmethyst Ring\nItem Level: 82\nImplicits: 1\n+8% to Chaos Resistance\nAdds 9 to 20 Physical Damage to Attacks\nAdds 12 to 20 Fire damage to Attacks\n+165 to maximum Mana\n+33 to Intelligence\n+14% to all Elemental Resistances\n+13% to Fire and Chaos Resistances\n"
+  },
+  {
+   "base": "Amethyst Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "adc93558534bc585fd65c64d40ab6a5636d990cff6c8558aaecca43b5d52dd39",
+   "ilvl": 82,
+   "name": "Vengeance Circle",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 60,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 5.83,
+    "ehp_pct": 8.43,
+    "hit_pct": 5.91,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nVengeance Circle\nAmethyst Ring\nItem Level: 82\nImplicits: 1\n+12% to Chaos Resistance\nAdds 17 to 26 Physical Damage to Attacks\nAdds 1 to 43 Lightning damage to Attacks\n+168 to maximum Mana\n+20 to Intelligence\n+14% to all Elemental Resistances\n+15% to Fire and Chaos Resistances\n"
+  },
+  {
+   "base": "Topaz Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "8befd7f8f05eaefba58d1154715ad56e63db80be9e8d338bfb4f00eba7b69de2",
+   "ilvl": 81,
+   "name": "Rapture Band",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 64,
+   "sim": {
+    "dot_pct": 5.5,
+    "dps_key": "CombinedDPS",
+    "dps_pct": -3.02,
+    "ehp_pct": 17.32,
+    "hit_pct": -3.14,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nRapture Band\nTopaz Ring\nItem Level: 81\nImplicits: 1\n+20% to Lightning Resistance\nAdds 11 to 15 Physical Damage to Attacks\nAdds 2 to 3 Fire damage to Attacks\n+112 to Evasion Rating\n+23 to Intelligence\n+16% to all Elemental Resistances\n+26% to Chaos Resistance\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "c4f94242895142b69727c67b0528b6cd2a118898586a429fa8803f97697ee87b",
+   "ilvl": 81,
+   "name": "Entropy Hold",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 64,
+   "sim": {
+    "dot_pct": 30.37,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.98,
+    "ehp_pct": 12.26,
+    "hit_pct": 1.59,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEntropy Hold\nRuby Ring\nItem Level: 81\nImplicits: 1\n+22% to Fire Resistance\nAdds 12 to 22 Physical Damage to Attacks\nAdds 12 to 19 Fire damage to Attacks\n+129 to Evasion Rating\n+25 to Intelligence\n+14% to all Elemental Resistances\n+27% to Chaos Resistance\n"
+  },
+  {
+   "base": "Amethyst Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "1e44248f1a84193e3276e57474fc55de67f9eb8cad9fb1111f85d474126a3a97",
+   "ilvl": 81,
+   "name": "Entropy Twirl",
+   "pdps": null,
+   "price": "3 divine",
+   "price_div": 3.0,
+   "req_level": 54,
+   "sim": {
+    "dot_pct": 36.29,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 1.45,
+    "ehp_pct": 9.91,
+    "hit_pct": 0.97,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEntropy Twirl\nAmethyst Ring\nItem Level: 81\nImplicits: 1\n+11% to Chaos Resistance\n+139 to Evasion Rating\nAdds 11 to 18 Physical Damage to Attacks\nAdds 15 to 22 Fire damage to Attacks\n+28 to Intelligence\n+16% to all Elemental Resistances\n+13% to Chaos Resistance\n"
+  },
+  {
+   "base": "Lazuli Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "2e83712c27dd210ecefd2342a82bc305c278a4d2230a80f50c10400394c72215",
+   "ilvl": 81,
+   "name": "Vortex Turn",
+   "pdps": null,
+   "price": "4 divine",
+   "price_div": 4.0,
+   "req_level": 64,
+   "sim": {
+    "dot_pct": 13.94,
+    "dps_key": "CombinedDPS",
+    "dps_pct": -1.75,
+    "ehp_pct": 5.86,
+    "hit_pct": -1.96,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nVortex Turn\nLazuli Ring\nItem Level: 81\nImplicits: 1\n+21 to maximum Mana\nAdds 9 to 18 Physical Damage to Attacks\nAdds 5 to 9 Fire damage to Attacks\n+120 to maximum Mana\n+26 to Intelligence\n+15% to all Elemental Resistances\n+27% to Chaos Resistance\n"
+  },
+  {
+   "base": "Amethyst Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "55ae5dfd3156b42ecc126d49adb2bddd1034f01a7956101eb451c020c2d32165",
+   "ilvl": 79,
+   "name": "Dusk Loop",
+   "pdps": null,
+   "price": "4 divine",
+   "price_div": 4.0,
+   "req_level": 59,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": -4.13,
+    "ehp_pct": 14.9,
+    "hit_pct": -4.19,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDusk Loop\nAmethyst Ring\nItem Level: 79\nImplicits: 1\n+9% to Chaos Resistance\n+231 to Evasion Rating\nAdds 10 to 14 Physical Damage to Attacks\n+148 to maximum Mana\n+33 to Intelligence\n+16% to all Elemental Resistances\n+23% to Chaos Resistance\n"
+  },
+  {
+   "base": "Unset Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "76e12360df680fe3f17674f68b129bd36ad06361c4e323a1bef19610bd93845e",
+   "ilvl": 82,
+   "name": "Rapture Grip",
+   "pdps": null,
+   "price": "5 divine",
+   "price_div": 5.0,
+   "req_level": 54,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": -1.19,
+    "ehp_pct": 2.45,
+    "hit_pct": -1.2,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nRapture Grip\nUnset Ring\nItem Level: 82\nImplicits: 1\nGrants 1 additional Skill Slot\nAdds 15 to 21 Physical Damage to Attacks\n+25 to Intelligence\n+14% to all Elemental Resistances\n+20% to Chaos Resistance\n"
+  },
+  {
+   "base": "Iron Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "5349a249f5d32531c7a474777b89402f3e97c8d80743d81b9691d486915361ae",
+   "ilvl": 80,
+   "name": "Agony Hold",
+   "pdps": null,
+   "price": "5 divine",
+   "price_div": 5.0,
+   "req_level": 54,
+   "sim": {
+    "dot_pct": 59.01,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 4.52,
+    "ehp_pct": 3.38,
+    "hit_pct": 3.77,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nAgony Hold\nIron Ring\nItem Level: 80\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 10 to 16 Physical Damage to Attacks\nAdds 23 to 36 Fire damage to Attacks\n34% increased Chaos Damage\n+23 to Intelligence\n+14% to all Elemental Resistances\n+23% to Chaos Resistance\n"
+  },
+  {
+   "base": "Amethyst Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "77e46bcd24c2de9308aa3f905cfb3f374ad3a9b3c7e96e49e42431c36e888400",
+   "ilvl": 74,
+   "name": "Chimeric Circle",
+   "pdps": null,
+   "price": "5 divine",
+   "price_div": 5.0,
+   "req_level": 56,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 3.13,
+    "ehp_pct": 15.4,
+    "hit_pct": 3.17,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nChimeric Circle\nAmethyst Ring\nItem Level: 74\nImplicits: 1\n+9% to Chaos Resistance\nAdds 11 to 14 Physical Damage to Attacks\nAdds 2 to 56 Lightning damage to Attacks\n+207 to Evasion Rating\n+15% to all Elemental Resistances\n+15% to Lightning and Chaos Resistances\n+27 to Intelligence\n"
+  },
+  {
+   "base": "Amethyst Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "b7616ac7cc509b7dcf798d65b840f57ef893a1e5e209671b10029d11bd26037b",
+   "ilvl": 80,
+   "name": "Eagle Turn",
+   "pdps": null,
+   "price": "8 divine",
+   "price_div": 8.0,
+   "req_level": 59,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": -3.51,
+    "ehp_pct": 10.2,
+    "hit_pct": -3.56,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEagle Turn\nAmethyst Ring\nItem Level: 80\nImplicits: 1\n+8% to Chaos Resistance\n34% increased Cold Damage\n+120 to maximum Life\n+31 to Intelligence\n+15% to all Elemental Resistances\nAdds 9 to 16 Physical Damage to Attacks\n+17% to Chaos Resistance\n"
+  },
+  {
+   "base": "Gold Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "545c6a79d540f1ff467e56335a98eaf44c98feb6377d71c7d6b2bcd711ecded4",
+   "ilvl": 84,
+   "name": "Torment Nail",
+   "pdps": null,
+   "price": "8 divine",
+   "price_div": 8.0,
+   "req_level": 64,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": -2.91,
+    "ehp_pct": 8.95,
+    "hit_pct": -2.95,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nTorment Nail\nGold Ring\nItem Level: 84\nImplicits: 1\n13% increased Rarity of Items found\nAdds 11 to 18 Physical Damage to Attacks\n+218 to Evasion Rating\n+133 to maximum Mana\n+25 to Intelligence\n+15% to all Elemental Resistances\n+25% to Chaos Resistance\n"
+  }
+ ],
+ "slot": "Ring 1",
+ "total": 69,
+ "ts": "2026-12-21T05:26:45Z",
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA6WR3W7CMAyF3yXXqOoKQ11fZZqqLDXFkkmK4yAQ4t1xyi5aTe0NyoXzc77jY-VuolhJ0TR3EwbB4E1jIrjE9pfAPDbmgCTAo0BuA7ST82TrrEAf-Dbzsc5BjHpbMPo-m7FllLnIB588npM2e2QFnBda0IVyOdmraepqFJ8wuqVAgTkNAt2s2cFSHBspnAdX6fdrrhzXd2Yyrz6g0gauA6FDKTLQbstt9flV7utatRdLmjuHQnX_0FCbP2iIkLpQvEorQSxpUIaWIaIaeQf_-d067wJ17_CE_VG8_sRbIY42xDWDqlw3QC9AGgWW4B9dT_bSb_2XAgAA"
+}

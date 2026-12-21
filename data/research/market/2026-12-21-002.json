@@ -1,0 +1,547 @@
+{
+ "baseline": {
+  "dps": 7471.9901867428,
+  "hit": 7370.79
+ },
+ "build": {
+  "fetched_at": "2026-12-21T02:10:55Z",
+  "level": 82,
+  "sha": "c3febab9cfb6",
+  "source": "data/builds/latest.json"
+ },
+ "calls": {
+  "fetch": 2,
+  "search": 1
+ },
+ "id": "2026-12-21-002",
+ "kind": "market",
+ "league": "Conquerors of Wraeclast",
+ "load_warnings": [
+  "[#2401] Disabled 6 inactive weapon-set aura/persistent group(s) (SpiritUnreserved -99 -> -99)."
+ ],
+ "main_skill": "Shadow Assault",
+ "note": "82级刺客:戒指 2(物理5-8+冰15-23)换成 附加物理T2+ 且 附加闪电T2+ 的戒指,要多少钱、提升多少",
+ "objective": "dps_pct",
+ "query": {
+  "query": {
+   "filters": {
+    "misc_filters": {
+     "filters": {
+      "corrupted": {
+       "option": "false"
+      }
+     }
+    },
+    "req_filters": {
+     "filters": {
+      "lvl": {
+       "max": 82
+      }
+     }
+    },
+    "type_filters": {
+     "filters": {
+      "category": {
+       "option": "accessory.ring"
+      },
+      "rarity": {
+       "option": "nonunique"
+      }
+     }
+    }
+   },
+   "stats": [
+    {
+     "filters": [
+      {
+       "id": "explicit.stat_3032590688",
+       "value": {
+        "min": 16.0
+       }
+      },
+      {
+       "id": "explicit.stat_1754445556",
+       "value": {
+        "min": 28.0
+       }
+      }
+     ],
+     "type": "and"
+    }
+   ],
+   "status": {
+    "option": "securable"
+   }
+  },
+  "sort": {
+   "price": "asc"
+  }
+ },
+ "query_id": "H4sIAAAAAAAAA3WPSw6CMBCG7zJrYxQpIlcxhtQ6mklqi-3USAh3d4obiJou-vr-xwwQWXOK0AzgOybvoIGIJgV9tgjjCq5kGcMEcN9hO7vPjkYz3nzoFz7aGIxRXteB3C2bBR2Il5DzLjl6JAkbM4GPPxH2afN21y9o6mKC7xTNv0I-hNQxXhZhV23jFCTiPLigx89cua67wGxe-SBRA746S4Z4nQXtbrMr1GFT1bWwT22ldy5F4r6txPanaLtXZVkqpaovUVGP40nWG-N9zyuJAQAA",
+ "rows": [
+  {
+   "base": "Emerald Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "1b183edbafd36e7c5f4c14c197b39525c8bf153a575b0c475725ca9883186680",
+   "ilvl": 83,
+   "name": "Corpse Gyre",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04112,
+   "req_level": 59,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 7.93,
+    "ehp_pct": -22.05,
+    "hit_pct": 8.04,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCorpse Gyre\nEmerald Ring\nItem Level: 83\nImplicits: 1\n+160 to Accuracy Rating\nAdds 11 to 23 Physical Damage to Attacks\nAdds 1 to 55 Lightning damage to Attacks\n+33 to Intelligence\nGain 20 Mana per enemy killed\n"
+  },
+  {
+   "base": "Prismatic Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "562b3d7bec228458198ed88fed45b6c009eb2f65371b2136966fb8714d534a7b",
+   "ilvl": 80,
+   "name": "Horror Spiral",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04112,
+   "req_level": 52,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.17,
+    "ehp_pct": -12.6,
+    "hit_pct": 8.28,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nHorror Spiral\nPrismatic Ring\nItem Level: 80\nImplicits: 1\n+8% to all Elemental Resistances\nAdds 10 to 25 Physical Damage to Attacks\nAdds 2 to 54 Lightning damage to Attacks\n+14 to maximum Mana\n+6 to Intelligence\n+19% to Cold Resistance\n3.2 Life Regeneration per second\n"
+  },
+  {
+   "base": "Iron Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "72104bf93d5c45119387898006a793b9e5edb64ac286be7f88f8fe4a21daa7e5",
+   "ilvl": 70,
+   "name": "Corpse Knot",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04112,
+   "req_level": 52,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 10.13,
+    "ehp_pct": -20.19,
+    "hit_pct": 10.27,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCorpse Knot\nIron Ring\nItem Level: 70\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 13 to 24 Physical Damage to Attacks\nAdds 1 to 57 Lightning damage to Attacks\n18% increased Chaos Damage\n+28 to Strength\n"
+  },
+  {
+   "base": "Pearl Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "cfe72b00400bab1225a4b27920bbb2804f36f2132b12f2ee635226dbbafd53bd",
+   "ilvl": 82,
+   "name": "Hypnotic Spiral",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.04112,
+   "req_level": 60,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.11,
+    "ehp_pct": -21.52,
+    "hit_pct": 9.23,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nHypnotic Spiral\nPearl Ring\nItem Level: 82\nImplicits: 1\n8% increased Cast Speed\nAdds 13 to 19 Physical Damage to Attacks\nAdds 4 to 66 Lightning damage to Attacks\n+63 to maximum Mana\n+8 to Strength\n16% increased Mana Regeneration Rate\n"
+  },
+  {
+   "base": "Iron Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "b73c8bd831d75da7bc330d8e8056670b613298833c8c8d514a751eaa6045a95a",
+   "ilvl": 81,
+   "name": "Viper Spiral",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08224,
+   "req_level": 52,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.38,
+    "ehp_pct": -14.96,
+    "hit_pct": 9.51,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nViper Spiral\nIron Ring\nItem Level: 81\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 14 to 20 Physical Damage to Attacks\nAdds 1 to 57 Lightning damage to Attacks\n+169 to Accuracy Rating\n+27% to Fire Resistance\n"
+  },
+  {
+   "base": "Unset Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "d622c9bf730bc5397077ce23b0825821f08d0e58855ba9421b150755c5f1b5f7",
+   "ilvl": 71,
+   "name": "Wrath Grip",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08224,
+   "req_level": 52,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.89,
+    "ehp_pct": -22.05,
+    "hit_pct": 9.01,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nWrath Grip\nUnset Ring\nItem Level: 71\nImplicits: 1\nGrants 1 additional Skill Slot\nAdds 11 to 25 Physical Damage to Attacks\nAdds 1 to 59 Lightning damage to Attacks\n+156 to Accuracy Rating\n22% increased Mana Regeneration Rate\n15% increased Light Radius\n"
+  },
+  {
+   "base": "Emerald Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "b4e760091b78559300f47f483128d77e24b2cddf9ff19461341f059c4b8e04c5",
+   "ilvl": 82,
+   "name": "Tempest Eye",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08224,
+   "req_level": 60,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.62,
+    "ehp_pct": -16.92,
+    "hit_pct": 9.75,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nTempest Eye\nEmerald Ring\nItem Level: 82\nImplicits: 1\n+139 to Accuracy Rating\nAdds 15 to 20 Physical Damage to Attacks\nAdds 3 to 65 Lightning damage to Attacks\n+30 to Intelligence\n+33% to Lightning Resistance\n22% increased Mana Regeneration Rate\n15% increased Light Radius\n"
+  },
+  {
+   "base": "Ruby Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "ec83dbe186725aab17d8eb8782900ee4998c85b60b4afcbbe70cb981ba88a1d4",
+   "ilvl": 81,
+   "name": "Demon Whorl",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08224,
+   "req_level": 52,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.3,
+    "ehp_pct": -16.09,
+    "hit_pct": 8.42,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDemon Whorl\nRuby Ring\nItem Level: 81\nImplicits: 1\n+23% to Fire Resistance\nAdds 14 to 21 Physical Damage to Attacks\nAdds 1 to 56 Lightning damage to Attacks\n19% increased Chaos Damage\n22% increased Mana Regeneration Rate\n15% increased Light Radius\n"
+  },
+  {
+   "base": "Unset Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "50fbb94cc54c3e4b29bb340ea13c12a586fef0bee620526ae976505869a9e28a",
+   "ilvl": 69,
+   "name": "Vortex Nail",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08224,
+   "req_level": 52,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 7.82,
+    "ehp_pct": -12.91,
+    "hit_pct": 7.93,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nVortex Nail\nUnset Ring\nItem Level: 69\nImplicits: 1\nGrants 1 additional Skill Slot\nAdds 12 to 21 Physical Damage to Attacks\nAdds 2 to 55 Lightning damage to Attacks\n+26 to Intelligence\n+34% to Fire Resistance\n"
+  },
+  {
+   "base": "Gold Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "a614d427e90af1b15e081719a22f54e7270071b781567098ef6fb93a5e702d75",
+   "ilvl": 81,
+   "name": "Horror Knot",
+   "pdps": null,
+   "price": "2 chaos",
+   "price_div": 0.08224,
+   "req_level": 52,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.78,
+    "ehp_pct": -15.1,
+    "hit_pct": 8.9,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nHorror Knot\nGold Ring\nItem Level: 81\nImplicits: 1\n6% increased Rarity of Items found\nAdds 15 to 20 Physical Damage to Attacks\nAdds 3 to 58 Lightning damage to Attacks\n+12 to maximum Life\n+25% to Fire Resistance\n21% increased Mana Regeneration Rate\n15% increased Light Radius\n+25 to Dexterity\n"
+  },
+  {
+   "base": "Amethyst Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "d1681653c9ef294ff3aeea0a464a6e6a132a25532d52c5560437aa34428802f1",
+   "ilvl": 74,
+   "name": "Victory Finger",
+   "pdps": null,
+   "price": "15 exalted",
+   "price_div": 0.046244315537874156,
+   "req_level": 56,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.41,
+    "ehp_pct": -19.38,
+    "hit_pct": 8.52,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nVictory Finger\nAmethyst Ring\nItem Level: 74\nImplicits: 1\n+12% to Chaos Resistance\nAdds 12 to 24 Physical Damage to Attacks\nAdds 3 to 53 Lightning damage to Attacks\n+157 to maximum Mana\n+17 to Dexterity\nGain 29 Life per enemy killed\n"
+  },
+  {
+   "base": "Sapphire Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "ff84c01bccfbb84e109035ecab2279ac7eab3d3d553c5ec2f65e0ac3aa0f6490",
+   "ilvl": 82,
+   "name": "Entropy Knot",
+   "pdps": null,
+   "price": "3 chaos",
+   "price_div": 0.12336,
+   "req_level": 60,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.62,
+    "ehp_pct": -17.19,
+    "hit_pct": 9.76,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nEntropy Knot\nSapphire Ring\nItem Level: 82\nImplicits: 1\n+25% to Cold Resistance\nAdds 12 to 21 Physical Damage to Attacks\nAdds 2 to 70 Lightning damage to Attacks\n+21 to Dexterity\n7.4 Life Regeneration per second\nGain 9 Mana per enemy killed\n"
+  },
+  {
+   "base": "Pearl Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "ea68180cac5aabb926be111e5651cf810739e6849d8255a48d0656ca634f5043",
+   "ilvl": 82,
+   "name": "Maelström Eye",
+   "pdps": null,
+   "price": "3 chaos",
+   "price_div": 0.12336,
+   "req_level": 52,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.66,
+    "ehp_pct": -19.31,
+    "hit_pct": 8.78,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nMaelström Eye\nPearl Ring\nItem Level: 82\nImplicits: 1\n10% increased Cast Speed\nAdds 11 to 26 Physical Damage to Attacks\nAdds 2 to 54 Lightning damage to Attacks\n+244 to Accuracy Rating\n+11 to Dexterity\n+11% to Lightning Resistance\nGain 25 Mana per enemy killed\n"
+  },
+  {
+   "base": "Pearl Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "b85ef89ef48fbd35cdb1daf4b20690d88e844f4fab6f24207783625dcac70f5a",
+   "ilvl": 82,
+   "name": "Fate Knuckle",
+   "pdps": null,
+   "price": "3 chaos",
+   "price_div": 0.12336,
+   "req_level": 63,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.65,
+    "ehp_pct": -9.74,
+    "hit_pct": 8.77,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nFate Knuckle\nPearl Ring\nItem Level: 82\nImplicits: 1\n7% increased Cast Speed\nAdds 11 to 25 Physical Damage to Attacks\nAdds 3 to 55 Lightning damage to Attacks\n+135 to Evasion Rating\n+27 to Strength\n62% increased Mana Regeneration Rate\n+32% to Fire Resistance\n"
+  },
+  {
+   "base": "Topaz Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "515e1131bd1815e8af9635ee6bf4fb61ea406e4de641905a27db27794f3669e4",
+   "ilvl": 79,
+   "name": "Doom Twirl",
+   "pdps": null,
+   "price": "3 chaos",
+   "price_div": 0.12336,
+   "req_level": 60,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.61,
+    "ehp_pct": -14.38,
+    "hit_pct": 9.74,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDoom Twirl\nTopaz Ring\nItem Level: 79\nImplicits: 1\n+25% to Lightning Resistance\nAdds 11 to 24 Physical Damage to Attacks\nAdds 1 to 67 Lightning damage to Attacks\n17% increased Cast Speed\n+26 to Intelligence\n+9% to Cold Resistance\n25% increased Chaos Damage\n"
+  },
+  {
+   "base": "Topaz Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "6d17858d1ccf9f50c5bc3bf2aca78022cafe6567a81cf11f1ab59ea8d7b080f0",
+   "ilvl": 78,
+   "name": "Dusk Whorl",
+   "pdps": null,
+   "price": "3 chaos",
+   "price_div": 0.12336,
+   "req_level": 56,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.02,
+    "ehp_pct": -14.8,
+    "hit_pct": 9.14,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDusk Whorl\nTopaz Ring\nItem Level: 78\nImplicits: 1\n+27% to Lightning Resistance\nAdds 12 to 24 Physical Damage to Attacks\nAdds 2 to 59 Lightning damage to Attacks\n+163 to maximum Mana\n+30 to Strength\n+26 to Intelligence\n8.6 Life Regeneration per second\n"
+  },
+  {
+   "base": "Iron Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "5c0ee32e032e2de823c7f049369ed2714092909f2d5c9556d3cf036b6bd1b0b3",
+   "ilvl": 82,
+   "name": "Doom Finger",
+   "pdps": null,
+   "price": "3 chaos",
+   "price_div": 0.12336,
+   "req_level": 52,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 9.62,
+    "ehp_pct": -13.51,
+    "hit_pct": 9.76,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDoom Finger\nIron Ring\nItem Level: 82\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\nAdds 14 to 20 Physical Damage to Attacks\nAdds 3 to 57 Lightning damage to Attacks\n+193 to Evasion Rating\n+25% to Lightning Resistance\n13.5 Life Regeneration per second\n42% increased Mana Regeneration Rate\n"
+  },
+  {
+   "base": "Gold Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "c369f43d915ee6c8f31c2f5d8339bf29fbb54451c993848220f4ebc523d581de",
+   "ilvl": 79,
+   "name": "Wrath Band",
+   "pdps": null,
+   "price": "3 chaos",
+   "price_div": 0.12336,
+   "req_level": 52,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.9,
+    "ehp_pct": -20.47,
+    "hit_pct": 9.03,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nWrath Band\nGold Ring\nItem Level: 79\nImplicits: 1\n7% increased Rarity of Items found\nAdds 12 to 26 Physical Damage to Attacks\nAdds 2 to 54 Lightning damage to Attacks\n+166 to Evasion Rating\n+30 to Dexterity\n57% increased Mana Regeneration Rate\n10% increased Light Radius\n"
+  },
+  {
+   "base": "Amethyst Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "c4cb9a41471836bb65bf626b90bab6a551aa2172ac75b3b185a0596fcf927b77",
+   "ilvl": 82,
+   "name": "Phoenix Gyre",
+   "pdps": null,
+   "price": "3 chaos",
+   "price_div": 0.12336,
+   "req_level": 52,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 7.93,
+    "ehp_pct": -11.79,
+    "hit_pct": 8.04,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nPhoenix Gyre\nAmethyst Ring\nItem Level: 82\nImplicits: 1\n+8% to Chaos Resistance\nAdds 13 to 21 Physical Damage to Attacks\nAdds 3 to 53 Lightning damage to Attacks\n14% increased Cast Speed\n+19% to Lightning Resistance\n3.7 Life Regeneration per second\n+196 to Evasion Rating\n"
+  },
+  {
+   "base": "Pearl Ring",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "8c99e10c4f69d04c2663615714e31e8c1f5a36909238e625659f1ea572afe21e",
+   "ilvl": 82,
+   "name": "Fate Hold",
+   "pdps": null,
+   "price": "25 exalted",
+   "price_div": 0.07707385922979026,
+   "req_level": 52,
+   "sim": {
+    "dps_key": "CombinedDPS",
+    "dps_pct": 8.17,
+    "ehp_pct": -17.71,
+    "hit_pct": 8.28,
+    "warnings": [
+     "[RED-TEXT-GATE] 2 core red-text lines unconfirmed (gateKey=84292f426266; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nFate Hold\nPearl Ring\nItem Level: 82\nImplicits: 1\n8% increased Cast Speed\nAdds 10 to 23 Physical Damage to Attacks\nAdds 3 to 57 Lightning damage to Attacks\n+8 to all Attributes\n+15% to Fire Resistance\nGain 27 Life per enemy killed\n"
+  }
+ ],
+ "slot": "Ring 2",
+ "total": 6012,
+ "ts": "2026-12-21T02:25:30Z",
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPSw6CMBCG7zJrYxQpIlcxhtQ6mklqi-3USAh3d4obiJou-vr-xwwQWXOK0AzgOybvoIGIJgV9tgjjCq5kGcMEcN9hO7vPjkYz3nzoFz7aGIxRXteB3C2bBR2Il5DzLjl6JAkbM4GPPxH2afN21y9o6mKC7xTNv0I-hNQxXhZhV23jFCTiPLigx89cua67wGxe-SBRA746S4Z4nQXtbrMr1GFT1bWwT22ldy5F4r6txPanaLtXZVkqpaovUVGP40nWG-N9zyuJAQAA"
+}

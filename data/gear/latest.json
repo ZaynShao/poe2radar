@@ -9,9 +9,9 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-21T02:10:55Z",
+  "fetched_at": "2026-12-21T12:02:19Z",
   "league": "Conquerors of Wraeclast",
-  "level": 82
+  "level": 83
  },
  "current": {
   "Amulet": {
@@ -164,25 +164,6 @@
    "name": "Undiluted Ultimate Mana Flask of the Sylvan",
    "rarity": "MAGIC"
   },
-  "Gloves": {
-   "base": "Runeforged Engraved Bracers",
-   "class": "Gloves",
-   "explicits": [
-    "Adds 11 to 17 Fire damage to Attacks",
-    "Adds 1 to 40 Lightning damage to Attacks",
-    "+39 to Accuracy Rating",
-    "17% increased Critical Hit Chance",
-    "+21 to Dexterity",
-    "+30% to Lightning Resistance"
-   ],
-   "ilvl": 61,
-   "implicits": [
-    "{enchant}{rune}Bonded: Banner Skills have 20% increased Aura Magnitudes",
-    "{enchant}{rune}50% increased Glory generation"
-   ],
-   "name": "Chimeric Paw",
-   "rarity": "RARE"
-  },
   "Helmet": {
    "base": "Runeforged Death Mask",
    "class": "Helmet",
@@ -228,40 +209,39 @@
    "rarity": "MAGIC"
   },
   "Ring 1": {
-   "base": "Amethyst Ring",
+   "base": "Prismatic Ring",
    "class": "Ring",
    "explicits": [
-    "Adds 7 to 15 Physical Damage to Attacks",
-    "Adds 18 to 26 Cold damage to Attacks",
-    "+37 to Evasion Rating",
-    "+20 to Intelligence",
-    "+14% to all Elemental Resistances",
-    "9.4 Life Regeneration per second"
+    "Adds 11 to 20 Physical Damage to Attacks",
+    "Adds 5 to 10 Cold damage to Attacks",
+    "Adds 1 to 53 Lightning damage to Attacks",
+    "19% increased Cast Speed",
+    "+33 to Intelligence",
+    "+8% to all Elemental Resistances"
    ],
-   "ilvl": 70,
+   "ilvl": 81,
    "implicits": [
-    "+7% to Chaos Resistance"
+    "+10% to all Elemental Resistances"
    ],
-   "name": "Loath Spiral",
+   "name": "Corpse Twirl",
    "rarity": "RARE"
   },
   "Ring 2": {
    "base": "Ruby Ring",
    "class": "Ring",
    "explicits": [
-    "Adds 5 to 8 Physical Damage to Attacks",
-    "Adds 15 to 23 Cold damage to Attacks",
-    "+116 to maximum Life",
-    "+36% to Fire Resistance",
-    "5.9 Life Regeneration per second",
-    "10% increased Mana Regeneration Rate",
-    "5% increased Light Radius"
+    "Adds 15 to 21 Physical Damage to Attacks",
+    "Adds 2 to 47 Lightning damage to Attacks",
+    "+87 to maximum Mana",
+    "+15 to Dexterity",
+    "+43% to Fire Resistance",
+    "+26% to Lightning Resistance"
    ],
-   "ilvl": 72,
+   "ilvl": 82,
    "implicits": [
-    "+23% to Fire Resistance"
+    "+27% to Fire Resistance"
    ],
-   "name": "Oblivion Finger",
+   "name": "Pandemonium Coil",
    "rarity": "RARE"
   },
   "Weapon 1": {
@@ -1766,7 +1746,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 7.0,
+       "current": 11.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_3032590688",
@@ -2149,7 +2129,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 5.0,
+       "current": 15.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_3032590688",
@@ -2223,7 +2203,7 @@
       },
       {
        "affix": "prefix",
-       "current": 116.0,
+       "current": null,
        "need": "≥50",
        "need_level": 24,
        "stat": "explicit.stat_3299347043",
@@ -2292,7 +2272,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": 36.0,
+         "current": 43.0,
          "need": "≥20",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -2426,7 +2406,7 @@
         },
         {
          "affix": "suffix",
-         "current": null,
+         "current": 26.0,
          "need": "≥20",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -2492,7 +2472,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 36.0,
+       "current": 43.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,

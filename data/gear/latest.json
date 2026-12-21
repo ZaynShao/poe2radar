@@ -9,9 +9,9 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-21T12:09:21Z",
+  "fetched_at": "2026-12-21T14:11:13Z",
   "league": "Conquerors of Wraeclast",
-  "level": 83
+  "level": 84
  },
  "current": {
   "Amulet": {
@@ -99,18 +99,18 @@
    "rarity": "RARE"
   },
   "Charm 1": {
-   "base": "Dousing Charm",
+   "base": "Thawing Charm",
    "class": "UtilityFlask",
    "explicits": [
-    "21% Chance to gain a charge when you kill an enemy",
-    "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to 500% of your maximum Life"
+    "Recover 22 Mana when Used",
+    "37% increased maximum Charges"
    ],
-   "ilvl": 68,
+   "ilvl": 27,
    "implicits": [
-    "Used when you become Ignited"
+    "Used when you become Frozen"
    ],
-   "name": "Beira's Anguish",
-   "rarity": "UNIQUE"
+   "name": "Drizzling Thawing Charm of the Copious",
+   "rarity": "MAGIC"
   },
   "Charm 2": {
    "base": "Antidote Charm",
@@ -176,7 +176,10 @@
     "{desecrated}96% increased Energy Shield"
    ],
    "ilvl": 80,
-   "implicits": [],
+   "implicits": [
+    "{enchant}{rune}Bonded: Banner Skills have 20% increased Aura Magnitudes",
+    "{enchant}{rune}50% increased Glory generation"
+   ],
    "name": "Ghoul Palm",
    "rarity": "RARE"
   },

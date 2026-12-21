@@ -9,7 +9,7 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-21T17:57:50Z",
+  "fetched_at": "2026-12-21T20:04:58Z",
   "league": "Conquerors of Wraeclast",
   "level": 86
  },
@@ -267,6 +267,43 @@
    "base": "Honed Dagger",
    "class": "Dagger",
    "explicits": [
+    "38% increased Physical Damage",
+    "Adds 27 to 55 Physical Damage",
+    "Adds 65 to 93 Cold Damage",
+    "+89 to Accuracy Rating",
+    "+3 to Level of all Melee Skills",
+    "Gain 43 Mana per enemy killed",
+    "25% increased Attack Speed",
+    "18% increased Physical Damage",
+    "Bonded: 20% increased effect of Fully Broken Armour"
+   ],
+   "ilvl": 82,
+   "implicits": [],
+   "name": "Apocalypse Thirst",
+   "rarity": "RARE"
+  },
+  "Weapon 1 Swap": {
+   "base": "Vampiric Sword",
+   "class": "One Hand Sword",
+   "explicits": [
+    "Adds 14 to 25 Physical Damage",
+    "Adds 1 to 131 Lightning Damage",
+    "+121 to Accuracy Rating",
+    "+2 to Level of all Melee Skills",
+    "Grants 5 Life per Enemy Hit",
+    "Break 78% increased Armour"
+   ],
+   "ilvl": 79,
+   "implicits": [
+    "Your Strikes are Vampirically Boosted once every 6 seconds"
+   ],
+   "name": "Maelström Razor",
+   "rarity": "RARE"
+  },
+  "Weapon 2": {
+   "base": "Honed Dagger",
+   "class": "Dagger",
+   "explicits": [
     "Adds 4 to 142 Lightning Damage",
     "Adds 35 to 46 Physical Damage",
     "Leeches 7.76% of Physical Damage as Mana",
@@ -282,7 +319,7 @@
    "name": "Blood Impaler",
    "rarity": "RARE"
   },
-  "Weapon 1 Swap": {
+  "Weapon 2 Swap": {
    "base": "Sickle Sword",
    "class": "One Hand Sword",
    "explicits": [
@@ -300,42 +337,6 @@
    ],
    "name": "Elysium",
    "rarity": "UNIQUE"
-  },
-  "Weapon 2": {
-   "base": "Cinquedea",
-   "class": "Dagger",
-   "explicits": [
-    "107% increased Physical Damage",
-    "Leeches 6.7% of Physical Damage as Mana",
-    "Causes 56% increased Stun Buildup",
-    "42% increased Critical Hit Chance",
-    "{desecrated}Adds 51 to 89 Fire Damage",
-    "{crafted}Adds 24 to 42 Physical Damage"
-   ],
-   "ilvl": 65,
-   "implicits": [
-    "{enchant}{rune}18% increased Physical Damage",
-    "{enchant}{rune}Bonded: 20% increased effect of Fully Broken Armour",
-    "Extracts an additional Impale on Hit"
-   ],
-   "name": "Ghoul Etcher",
-   "rarity": "RARE"
-  },
-  "Weapon 2 Swap": {
-   "base": "Vampiric Sword",
-   "class": "One Hand Sword",
-   "explicits": [
-    "Adds 1 to 131 Lightning Damage",
-    "+121 to Accuracy Rating",
-    "+2 to Level of all Melee Skills",
-    "Break 78% increased Armour"
-   ],
-   "ilvl": 79,
-   "implicits": [
-    "Your Strikes are Vampirically Boosted once every 6 seconds"
-   ],
-   "name": "Maelström Razor",
-   "rarity": "RARE"
   }
  },
  "filter": [
@@ -2594,7 +2595,7 @@
       },
       {
        "affix": "prefix",
-       "current": null,
+       "current": 26.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -2745,7 +2746,7 @@
       },
       {
        "affix": "prefix",
-       "current": null,
+       "current": 26.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -2896,7 +2897,7 @@
       },
       {
        "affix": "prefix",
-       "current": null,
+       "current": 26.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",

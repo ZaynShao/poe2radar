@@ -1,6 +1,6 @@
 #==============================================================================
 # poe2radar 规则层(自动生成,勿手改;改 strategy/ 下的 YAML)
-# strategy-version: b076c7e73d9f  rules: 26
+# strategy-version: 49d2a766102c  rules: 26
 # prices: Conquerors of Wraeclast @ 2026-12-22T14:05:43Z(poe.ninja)
 # 样式 = 类别主色 × 价位档(S/A/B/C,T1/T2/T3 同 S/A/B);图例 reports/filter-legend.html;其余样式来自下方 NeverSink
 #==============================================================================
@@ -231,7 +231,7 @@ Show # poe2radar:price-base-c-i82 tier=C cat=rare conf=price
 
 Show # poe2radar:price-base-c-i81 tier=C cat=rare conf=price
 	Rarity Normal
-	BaseType == "Holy Longsword" "Warmonger Bow"
+	BaseType == "Holy Longsword" "Massive Mitts" "Warmonger Bow"
 	ItemLevel >= 81
 	SetFontSize 34
 	SetTextColor 192 182 88 230

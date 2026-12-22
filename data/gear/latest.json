@@ -9,7 +9,7 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-22T09:58:50Z",
+  "fetched_at": "2026-12-22T11:56:42Z",
   "league": "Conquerors of Wraeclast",
   "level": 86
  },
@@ -283,21 +283,18 @@
    "rarity": "RARE"
   },
   "Weapon 1 Swap": {
-   "base": "Vampiric Sword",
+   "base": "Falchion",
    "class": "One Hand Sword",
    "explicits": [
-    "Adds 14 to 25 Physical Damage",
-    "Adds 1 to 131 Lightning Damage",
-    "+121 to Accuracy Rating",
-    "+2 to Level of all Melee Skills",
-    "Grants 5 Life per Enemy Hit",
-    "Break 78% increased Armour"
+    "Adds 29 to 49 Fire Damage",
+    "57% increased Elemental Damage with Attacks",
+    "24% increased Attack Speed",
+    "+31 to Dexterity",
+    "Break 90% increased Armour"
    ],
-   "ilvl": 79,
-   "implicits": [
-    "Your Strikes are Vampirically Boosted once every 6 seconds"
-   ],
-   "name": "Maelström Razor",
+   "ilvl": 74,
+   "implicits": [],
+   "name": "Kraken Stinger",
    "rarity": "RARE"
   },
   "Weapon 2": {
@@ -320,23 +317,20 @@
    "rarity": "RARE"
   },
   "Weapon 2 Swap": {
-   "base": "Sickle Sword",
+   "base": "Machete",
    "class": "One Hand Sword",
    "explicits": [
-    "Adds 26 to 42 Physical Damage",
-    "+248 to Accuracy Rating",
-    "11% increased Attack Speed",
-    "28% increased Area of Effect",
-    "Gain Sand-Ingrained after using a Skill from Ready Stance",
-    "Breaks 125 Armour on Hit"
+    "Adds 2 to 5 Physical Damage",
+    "Adds 76 to 106 Fire Damage",
+    "+230 to Accuracy Rating",
+    "25% increased Attack Speed",
+    "+3 to Level of all Melee Skills",
+    "Break 73% increased Armour"
    ],
-   "ilvl": 81,
-   "implicits": [
-    "25% increased Melee Strike Range with this weapon",
-    "Grants Skill: Level 18 Siege of Sands"
-   ],
-   "name": "Elysium",
-   "rarity": "UNIQUE"
+   "ilvl": 80,
+   "implicits": [],
+   "name": "Brimstone Barb",
+   "rarity": "RARE"
   }
  },
  "filter": [
@@ -2595,7 +2589,7 @@
       },
       {
        "affix": "prefix",
-       "current": 26.0,
+       "current": 2.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -2746,7 +2740,7 @@
       },
       {
        "affix": "prefix",
-       "current": 26.0,
+       "current": 2.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -2897,7 +2891,7 @@
       },
       {
        "affix": "prefix",
-       "current": 26.0,
+       "current": 2.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",

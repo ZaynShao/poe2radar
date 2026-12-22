@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-22T07:59Z",
+ "checked_at": "2026-12-22T14:06Z",
  "where": "GitHub Actions",
  "results": [
   {
@@ -100,7 +100,7 @@
     "poe2radar.filtergen",
     "poe2radar.sample"
    ],
-   "current": "2026-12-22T02:05Z(6 小时前)",
+   "current": "2026-12-22T02:05Z(12 小时前)",
    "upstream": "≤30 小时",
    "status": "最新"
   },
@@ -112,7 +112,7 @@
     "过滤器价位档",
     "摘要 Divine 锚"
    ],
-   "current": "2026-12-22T06:40Z(1 小时前)",
+   "current": "2026-12-22T14:05Z(0 小时前)",
    "upstream": "≤9 小时",
    "status": "最新"
   },
@@ -136,7 +136,7 @@
     "mac/"
    ],
    "current": "0.2.19",
-   "upstream": "0.2.22",
+   "upstream": "0.2.23",
    "action": "在 Mac 上按 mac/README.md「模拟引擎 pob4agents 升级」装新版(先验签名和 SHA256), 装在 ~/.local/share/pob4agents2;然后把这里的 current 和下面 pob2-engine 的 current 改成新版本。",
    "status": "落后"
   },

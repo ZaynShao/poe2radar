@@ -9,9 +9,9 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-22T11:56:42Z",
+  "fetched_at": "2026-12-22T16:05:59Z",
   "league": "Conquerors of Wraeclast",
-  "level": 86
+  "level": 88
  },
  "current": {
   "Amulet": {
@@ -34,23 +34,22 @@
    "rarity": "RARE"
   },
   "Belt": {
-   "base": "Rawhide Belt",
+   "base": "Mail Belt",
    "class": "Belt",
    "explicits": [
-    "+41 to Strength",
-    "+38% to Cold Resistance",
-    "50% increased Flask Charges used",
-    "100% increased Flask Charges gained",
-    "Gain 12 Rage when any Life Flask effect ends if you have at least 200 Strength",
-    "Skills which require Glory generate 10 Glory every",
-    "second if you have used a Life Flask Recently"
+    "5% increased Movement Speed",
+    "-11 to Strength",
+    "+27 to Dexterity",
+    "33% increased Life and Mana Recovery from Flasks",
+    "You are Cursed with Despair",
+    "You count as on Low Life"
    ],
-   "ilvl": 44,
+   "ilvl": 80,
    "implicits": [
-    "Has 2 Charm Slots",
-    "37% increased Life Recovery from Flasks"
+    "10% reduced Flask Charges used",
+    "Has 2 Charm Slots"
    ],
-   "name": "Meginord's Girdle",
+   "name": "Coward's Legacy",
    "rarity": "UNIQUE"
   },
   "Body Armour": {
@@ -65,9 +64,11 @@
     "41% increased Evasion and Energy Shield",
     "+43 to maximum Life",
     "77% increased Evasion and Energy Shield",
-    "36% increased Armour, Evasion and Energy Shield",
-    "Bonded: +40 to maximum Life",
-    "Bonded: +40 to maximum Mana"
+    "18% increased Armour, Evasion and Energy Shield",
+    "50% reduced effect of Curses on you",
+    "Bonded: +20 to maximum Life",
+    "Bonded: +20 to maximum Mana",
+    "Bonded: 8% increased Curse Magnitudes"
    ],
    "ilvl": 78,
    "implicits": [
@@ -184,23 +185,24 @@
    "rarity": "RARE"
   },
   "Helmet": {
-   "base": "Runeforged Death Mask",
+   "base": "Brigand Mask",
    "class": "Helmet",
    "explicits": [
-    "44% increased Evasion and Energy Shield",
-    "+170 to maximum Life",
-    "+68 to maximum Mana",
-    "24% increased Critical Hit Chance",
-    "+29 to Dexterity",
-    "+31% to Lightning Resistance"
+    "+67 to Evasion Rating",
+    "+24 to maximum Energy Shield",
+    "75% increased Evasion and Energy Shield",
+    "12% increased Rarity of Items found",
+    "28% increased Critical Hit Chance",
+    "+34% to Cold Resistance",
+    "+22% to Chaos Resistance"
    ],
-   "ilvl": 69,
+   "ilvl": 80,
    "implicits": [
     "{enchant}{rune}18% increased Armour, Evasion and Energy Shield",
     "{enchant}{rune}Bonded: +20 to maximum Life",
     "{enchant}{rune}Bonded: +20 to maximum Mana"
    ],
-   "name": "Viper Crest",
+   "name": "Viper Crown",
    "rarity": "RARE"
   },
   "Prospero's Coin 1": {
@@ -293,7 +295,11 @@
     "Break 90% increased Armour"
    ],
    "ilvl": 74,
-   "implicits": [],
+   "implicits": [
+    "{enchant}{rune}Bonded: Adds 6 to 10 Physical Damage to Attacks",
+    "{enchant}{rune}Bonded: Adds 6 to 10 Fire damage to Attacks",
+    "{enchant}{rune}+12 to Strength"
+   ],
    "name": "Kraken Stinger",
    "rarity": "RARE"
   },
@@ -317,19 +323,22 @@
    "rarity": "RARE"
   },
   "Weapon 2 Swap": {
-   "base": "Machete",
+   "base": "Sabre",
    "class": "One Hand Sword",
    "explicits": [
-    "Adds 2 to 5 Physical Damage",
-    "Adds 76 to 106 Fire Damage",
-    "+230 to Accuracy Rating",
-    "25% increased Attack Speed",
-    "+3 to Level of all Melee Skills",
-    "Break 73% increased Armour"
+    "61% increased Physical Damage",
+    "Adds 3 to 81 Lightning Damage",
+    "+24 to Accuracy Rating",
+    "20% increased Attack Speed",
+    "+2 to Level of all Melee Skills",
+    "Break 88% increased Armour",
+    "+12 to Strength",
+    "Bonded: Adds 6 to 10 Physical Damage to Attacks",
+    "Bonded: Adds 6 to 10 Fire damage to Attacks"
    ],
-   "ilvl": 80,
+   "ilvl": 76,
    "implicits": [],
-   "name": "Brimstone Barb",
+   "name": "Woe Scalpel",
    "rarity": "RARE"
   }
  },
@@ -1437,7 +1446,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 170.0,
+       "current": null,
        "need": "≥60",
        "need_level": 33,
        "stat": "explicit.stat_3299347043",
@@ -1587,7 +1596,7 @@
         },
         {
          "affix": "suffix",
-         "current": null,
+         "current": 34.0,
          "need": "≥20",
          "need_level": 26,
          "stat": "explicit.stat_4220027924",
@@ -1654,7 +1663,7 @@
         },
         {
          "affix": "suffix",
-         "current": 31.0,
+         "current": null,
          "need": "≥20",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -1720,7 +1729,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 31.0,
+       "current": 34.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,
@@ -2522,7 +2531,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": null,
+       "current": 61.0,
        "need": "T5",
        "need_level": 33,
        "stat": "explicit.stat_1509134228",
@@ -2589,7 +2598,7 @@
       },
       {
        "affix": "prefix",
-       "current": 2.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -2673,7 +2682,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": null,
+       "current": 61.0,
        "need": "T5",
        "need_level": 33,
        "stat": "explicit.stat_1509134228",
@@ -2740,7 +2749,7 @@
       },
       {
        "affix": "prefix",
-       "current": 2.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",
@@ -2824,7 +2833,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": null,
+       "current": 61.0,
        "need": "T5",
        "need_level": 33,
        "stat": "explicit.stat_1509134228",
@@ -2891,7 +2900,7 @@
       },
       {
        "affix": "prefix",
-       "current": 2.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_1940865751",

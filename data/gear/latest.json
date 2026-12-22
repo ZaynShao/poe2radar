@@ -9,7 +9,7 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-22T16:05:59Z",
+  "fetched_at": "2026-12-22T18:05:35Z",
   "league": "Conquerors of Wraeclast",
   "level": 88
  },
@@ -18,19 +18,18 @@
    "base": "Azure Amulet",
    "class": "Amulet",
    "explicits": [
-    "+171 to Accuracy Rating",
-    "+31 to Spirit",
-    "15% increased Rarity of Items found",
-    "+1 to Level of all Melee Skills",
-    "28% increased Critical Damage Bonus",
-    "+35% to Lightning Resistance"
+    "+70 to maximum Energy Shield",
+    "+117 to maximum Mana",
+    "+39 to Spirit",
+    "+2 to Level of all Melee Skills",
+    "+23% to Cold Resistance",
+    "+29% to Lightning Resistance"
    ],
-   "ilvl": 80,
+   "ilvl": 81,
    "implicits": [
-    "{enchant}Allocates Tempered Defences",
     "28% increased Mana Regeneration Rate"
    ],
-   "name": "Corruption Collar",
+   "name": "Damnation Charm",
    "rarity": "RARE"
   },
   "Belt": {
@@ -78,25 +77,19 @@
    "rarity": "RARE"
   },
   "Boots": {
-   "base": "Quickslip Shoes",
+   "base": "Charmed Shoes",
    "class": "Boots",
    "explicits": [
-    "30% increased Movement Speed",
-    "+78 to Evasion Rating",
-    "+23 to maximum Energy Shield",
-    "21% increased Evasion and Energy Shield",
-    "+22% to Fire Resistance",
-    "+38% to Cold Resistance",
-    "+36 to Stun Threshold",
-    "50% reduced Chill Duration on you"
+    "{fractured}Cannot be Frozen",
+    "35% increased Movement Speed",
+    "70% increased Evasion and Energy Shield",
+    "+154 to maximum Life",
+    "{desecrated}+31 to Intelligence",
+    "{crafted}60% increased effect of Socketed Augment Items"
    ],
-   "ilvl": 81,
-   "implicits": [
-    "{enchant}{rune}18% increased Armour, Evasion and Energy Shield",
-    "{enchant}{rune}Bonded: +20 to maximum Life",
-    "{enchant}{rune}Bonded: +20 to maximum Mana"
-   ],
-   "name": "Dread Urge",
+   "ilvl": 82,
+   "implicits": [],
+   "name": "Foe Stride",
    "rarity": "RARE"
   },
   "Charm 1": {
@@ -221,12 +214,12 @@
    "base": "Prospero's Coin",
    "class": "AssassinCoin",
    "explicits": [
-    "Strikes deal Splash Damage",
-    "22% increased Global Physical Damage"
+    "+4 to Maximum Darkness",
+    "Physical Damage with Hits is Lucky"
    ],
-   "ilvl": 74,
+   "ilvl": 51,
    "implicits": [],
-   "name": "Prospero's Coin - Weapon Mastery: Ruin",
+   "name": "Prospero's Coin - Weapon Mastery: Conviction",
    "rarity": "MAGIC"
   },
   "Ring 1": {
@@ -389,7 +382,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": 1.0,
+         "current": 2.0,
          "need": "≥1",
          "need_level": 5,
          "stat": "explicit.stat_9187492",
@@ -494,7 +487,7 @@
          "zh": "#最大生命"
         }
        ],
-       "current": 1.0,
+       "current": 2.0,
        "need": "任一",
        "need_level": 5,
        "stat": null,
@@ -873,7 +866,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 30.0,
+       "current": 35.0,
        "need": "≥20",
        "need_level": 33,
        "stat": "explicit.stat_2250533757",

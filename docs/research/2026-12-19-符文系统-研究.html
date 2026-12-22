@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoE2 1.0 符文系统:规则、UP 装备逐件解读、你该先做什么(2026-12-19)</title>
+<style>
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; max-width: 980px; margin: 32px auto; padding: 0 20px; line-height: 1.7; color: #222; }
+  h1 { font-size: 22px; margin-bottom: 4px; }
+  h2 { font-size: 18px; margin-top: 34px; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
+  h3 { font-size: 15px; margin-top: 22px; }
+  .meta { color: #666; font-size: 13px; }
+  .tldr { background: #f5f7fa; border-left: 4px solid #3b6fb6; padding: 12px 16px; }
+  .tldr li { margin: 6px 0; }
+  .warn { background: #fdf3f2; border-left: 4px solid #b5473c; padding: 10px 16px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; margin: 10px 0; }
+  th, td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: #f0f0f0; }
+  .note { color: #666; font-size: 13px; }
+  .bad { color: #a33; }
+  .ok { color: #2a7a3a; }
+  .src { display: inline-block; font-size: 12px; padding: 0 6px; border-radius: 3px; background: #eef; color: #335; white-space: nowrap; }
+  .src.site { background: #efe; color: #353; }
+  .src.infer { background: #fee; color: #733; }
+  .num { text-align: right; white-space: nowrap; }
+  code { background: #f3f3f3; padding: 0 4px; border-radius: 3px; font-size: 13px; }
+</style>
+</head>
+<body>
+<h1>PoE2 1.0 符文系统:规则、UP 装备逐件解读、你该先做什么</h1>
+<p class="meta">2026-12-19 · Claude Code · 只读调研。对照对象:B 站「24号火焰鼠」的 96 级刺客「姜大匕」(poe.ninja 2026-12-18 18:31 快照)。价格:poe.ninja 快照 2026-12-19 09:07 UTC,1 神圣石(Divine)= 268.1 崇高石(Exalted)。<br>
+依据标记:<span class="src">引擎</span> = 本机模拟引擎的 1.0 游戏数据和计算代码;<span class="src site">数据站</span> = poe2db.tw / poe2wiki.net 当天页面;<span class="src infer">推断</span> = 我根据前两者推出来的,没有直接出处。</p>
+
+<h2>结论先行</h2>
+<div class="tldr">
+<ol>
+<li><b>「Bonded 连结效果」不是两颗符文凑出来的组合效果。</b>每颗符文、魔偶自己都带一条「Bonded:」附加词条,但<b>只有德鲁伊的萨满升华点「聖賢智慧 Wisdom of the Maji」才能让它生效</b>(另有狐狸魔偶能让同一件胸甲里其他魔偶的连结效果生效)。UP 是刺客,没点这个,所以<b>他装备上的 16 条连结效果全部不生效</b>,只是显示出来。你身上的也一样。</li>
+<li><b>所以 UP 两把剑上的「完全破甲效果提高 40%」是无效词条。</b>那两把剑真正起作用的是:两颗高阶鍛鐵符文各给的 18% 物理伤害(合计 36%),和剑本身词缀「Break 92% / 63% increased Armour」。昨天日志里把这 40% 记成了破甲来源,需要更正。</li>
+<li><b>卡爾葛短劍(Kalguuran Shortsword)的「+1 插槽上限」只有一个作用:单手武器本来用巧匠石最多打 1 个孔,它能打 2 个。</b>不带任何破甲或连结加成。</li>
+<li><b>孔数规则</b>:巧匠石打孔的上限是胸甲 / 双手武器 2 个,其余防具和单手武器 1 个;「卓越(Exceptional)」底子掉落时多 1 个;腐化有机会再多 1 个。戒指、项链、腰带不能打孔。</li>
+<li><b>符文可以直接覆盖替换,旧的那颗销毁</b>,不用别的通货。例外是「绑定插槽」的几种(渡鴉碎片、傳承符文等),插上去就不能换。想把符文取回来只能用萃取石,代价是整件装备销毁。</li>
+<li><b>UP 身上 14 种镶嵌物里,11 种加起来约 514 崇高石(不到 2 神圣石);另外 3 种(渡鴉碎片 92.6、吉卡尼的假說 47.6、傳承．灰製约 48.6)合计约 189 神圣石</b>,是毕业级配置,现阶段不用看。</li>
+<li><b>你该先做的</b>:① 手套上的崇敬聲望符文(荣耀生成 +50%)你已经有了,和 UP 一样,这颗限 1,不用再动;② 匕首孔里,带高额物理词缀的匕首用具名符文(菲恩絲的苦痛 12 崇高、費爾羅的狩獵 12 崇高)比鍛鐵符文划算,没有物理百分比词缀的匕首用高阶鍛鐵(5 崇高)也行;③ 沙盘那把剑不要为了「完全破甲效果」去买卡爾葛短劍,那条拿不到;④ 没孔的部位(靴子、副手剑)先用巧匠石(1.2 崇高)打孔再说。</li>
+</ol>
+</div>
+
+<h2>1. 符文系统全貌</h2>
+
+<h3>1.1 哪些部位能打孔、能有几个孔</h3>
+<table>
+<tr><th>部位</th><th>巧匠石上限</th><th>卓越底子</th><th>腐化</th><th>实际能到</th><th>依据</th></tr>
+<tr><td>胸甲、双手武器、弓、弩、长杖</td><td class="num">2</td><td class="num">+1</td><td class="num">+1</td><td class="num">最多 4</td><td rowspan="2"><span class="src site">数据站</span> poe2wiki「Augment socket」;<span class="src">引擎</span>底子数据的硬上限正好是 4 和 3</td></tr>
+<tr><td>头盔、手套、靴子、盾、法器、单手武器、法杖</td><td class="num">1</td><td class="num">+1</td><td class="num">+1</td><td class="num">最多 3</td></tr>
+<tr><td>戒指、项链、腰带、箭袋</td><td class="num">0</td><td>—</td><td>—</td><td>个别底子自带 1 个隐藏孔</td><td><span class="src site">数据站</span></td></tr>
+</table>
+<ul>
+<li><b>加孔方式</b>:巧匠石 Artificer's Orb(快照 1.2 崇高石;10 个工匠碎片合 1 个),每用一次加 1 个孔,到上限为止。装备掉落时默认 0 孔。<span class="src site">数据站</span></li>
+<li><b>卓越(Exceptional)底子</b>:高等级地区掉落时有机会自带多 1 个孔(品质也能超过 20%)。这种只能掉或者买,做不出来。<span class="src site">数据站</span></li>
+<li><b>腐化</b>:瓦爾寶珠 Vaal Orb(3.9 崇高石)的结果之一是加 1 个孔,可以超过上限。本仓库说明书里的实测是约 27% 落在加孔这一桶,腐化后不能再改装备。<span class="src">说明书 机制.md,0.x 版本实测,1.0 未重测</span></li>
+<li><b>「+1 插槽上限」底子</b>:1.0 数据里只有卡爾葛短劍(单手)和同系列的另一把剑带这条固有词条。作用是把巧匠石上限 +1。<span class="src">引擎</span> <span class="src site">数据站</span></li>
+<li><b>部分传奇自带孔</b>:比如不敗亡者(Morior Invictus)固定 4 孔,灰製(Greymake)头盔 4 孔。<span class="src site">数据站</span></li>
+</ul>
+
+<h3>1.2 镶嵌物分几类</h3>
+<p>游戏里统称「增幅物 Augment」。引擎 1.0 数据共 318 种(其中 73 种是傳承符文)。</p>
+<table>
+<tr><th>类别</th><th>例子</th><th>特点</th><th>来源</th></tr>
+<tr><td><b>普通符文</b><br>四个等阶:低阶 Lesser → 普通 → 高阶 Greater → 完美 Perfect</td><td>鍛鐵符文 Iron Rune(物理 / 防御)、沙漠 / 冰川 / 暴風(元素伤害 / 抗性)、肉體(生命)、心靈(魔力)等</td><td>不限数量,可以同一件上插好几颗,数值相加。鍛鐵符文四阶是 14 / 16 / 18 / 20%。</td><td>全图掉落。低阶 3 合 1 升普通,普通 3 合 1 升高阶(在工匠台)。<b>完美阶不能合</b>:把匠鍛符文 Masterwork Rune(109 崇高石)用在<b>已经插在装备里</b>的高阶符文上才能升。<span class="src site">数据站</span></td></tr>
+<tr><td><b>具名符文</b><br>(兽灵名:費爾羅 Farrul、斯卡沃 Saqawal、菲恩絲 Fenumus、奎爾珊 Craiceann;还有领主名的一批)</td><td>費爾羅的狩獵符文、斯卡沃的天空符文、菲恩絲的苦痛符文、奎爾珊的恢復 / 守護符文</td><td><b>每种全身限 1 颗</b>。戴了两颗同名的,带这颗符文的装备会失效。只有一个等阶,效果比普通符文强或者特殊。</td><td>掉落等级 65 起。poe2db 把它们列在维里西姆遗迹(Verisium Remnant)70 级以上的符文形状组合奖励里。<span class="src site">数据站</span></td></tr>
+<tr><td><b>「崇敬」系符文</b><br>Rune of XXX</td><td>崇敬基準符文 Rune of Foundations、崇敬聲望符文 Rune of Renown</td><td>限 1。效果偏功能性(荣耀生成、固定防御值等)。</td><td>完成维里西姆遗迹的特定符文形状组合。<span class="src site">数据站</span></td></tr>
+<tr><td><b>保護符文 / 遠古符文</b><br>Warding Rune / Ancient Rune</td><td>崩解保護符文(按符文结界上限破甲)、遠古榨取符文(匕首专用)</td><td>保護符文都和「符文结界 Runic Ward」这个资源挂钩;遠古符文多数只能插在指定武器类型上,限 1。</td><td>只从维里西姆遗迹出。<span class="src site">数据站</span></td></tr>
+<tr><td><b>灵魂核心 Soul Core</b></td><td>堤卡巴靈魂核心(武器 +5% 暴击伤害加成)、吉卡尼的假說 Jiquani's Thesis</td><td>多数限 1,<b>没有连结效果</b>。「假說 Thesis」这一档属于「远古增幅物」,<b>全身只能带 1 个远古增幅物</b>。</td><td>瓦尔遗迹 / 神殿玩法。假說可以全图掉,也能用核心擾亂器 Core Destabiliser(77 崇高石)改造普通灵魂核心随机得到。<span class="src site">数据站</span></td></tr>
+<tr><td><b>魔偶 Idol</b></td><td>翔鷹魔偶 Hawk Idol、瑪薩里歐斯魔偶 Idol of Maxarius、狐狸魔偶 Fox Idol</td><td>只能插胸甲或权杖(个别能插手套等)。终局魔偶限 1。</td><td>被阿兹莫里灵体(Azmeri Wisp)附身的怪物掉落,终局魔偶要 65 级以上地区。<span class="src site">数据站</span></td></tr>
+<tr><td><b>傳承符文 Legacy of XXX</b></td><td>傳承．灰製 Legacy of Greymake</td><td><b>绑定插槽</b>(插上不能换、不能取)。全身只能带 1 颗傳承符文。</td><td>把阿德爾的傳承 Aldur's Legacy(48.4 神圣石)插进一件<b>未腐化的卡尔葛或艾兹麦传奇</b>,那件传奇销毁,变成对应的傳承符文。<span class="src site">数据站</span></td></tr>
+<tr><td><b>凝雾 Congealed Mist</b></td><td>渡鴉碎片 Raven-Touched Shard(全游戏只有这一种)</td><td>只能插头盔,绑定插槽,限 1。效果是让这顶头盔可以像项链一样<b>涂油点一个天赋大点</b>。</td><td>首领「渡鸦诈术师 The Raven Trickster」掉落。<span class="src site">数据站</span></td></tr>
+<tr><td><b>改造类</b><br>(占孔,但作用是改装备的词缀规则)</td><td>瑟雷的凱旋(+1 后缀位)、阿斯垂德的創造(+1 工艺词条位)、克洛爾的狩獵等 6 种(解锁额外词缀池)</td><td>做装备过程中用。1.0 起腐化或圣化过的装备不能再插这些。</td><td>维里西姆遗迹高等级组合。<span class="src site">数据站</span></td></tr>
+<tr><td><b>深渊之眼 Abyssal Eye</b></td><td>12 种</td><td>限 1,UP 没用,本报告不展开。</td><td>深渊玩法。</td></tr>
+</table>
+
+<h3>1.3 同一颗在不同部位效果不同</h3>
+<p>每颗镶嵌物的说明里按部位分行写,插在哪类装备上就只生效那一行。<span class="src">引擎</span> <span class="src site">数据站</span></p>
+<table>
+<tr><th>镶嵌物</th><th>近战 / 远程武器</th><th>法杖 / 长杖</th><th>防具</th></tr>
+<tr><td>高阶鍛鐵符文</td><td>这把武器物理伤害 +18%(只算这把武器,和武器自身的物理百分比词缀相加)</td><td>法术伤害 +50%</td><td>这件防具的护甲 / 闪避 / 能量护盾 +18%</td></tr>
+<tr><td>高阶沙漠符文</td><td>附加 13–16 火焰伤害</td><td>获得 16% 伤害的额外火焰伤害</td><td>火焰抗性 +18%</td></tr>
+<tr><td>崇敬聲望符文</td><td colspan="2">施法武器:执政官恢复期加快 30%</td><td>只能插手套:荣耀生成 +50%</td></tr>
+<tr><td>吉卡尼的假說</td><td colspan="2">—</td><td>头盔 / 手套 / 靴子各一条不同的效果(靴子:移动速度的加减也作用于能量护盾充能速度)</td></tr>
+</table>
+<p class="note">「只算这把武器」的词条(引擎里叫 local)会先算进武器面板,再被你的其他加成放大;不带这个标记的(比如「获得 13% 伤害的额外混沌伤害」)是全局的,只要这把武器拿在手上就对所有攻击生效。</p>
+
+<h3>1.4 能不能替换、代价是什么</h3>
+<table>
+<tr><th>操作</th><th>结果</th><th>依据</th></tr>
+<tr><td>往已有符文的孔里再插一颗</td><td>直接覆盖,<b>旧的销毁</b>,新的生效。不需要别的通货。</td><td rowspan="3"><span class="src site">数据站</span> 各镶嵌物说明原文:「插入后无法取回,但可以被其他增幅物替换」</td></tr>
+<tr><td>把符文拿回来</td><td>正常拿不回。萃取石 Orb of Extraction(311 崇高石)可以把里面的镶嵌物全取出,但<b>装备本身销毁</b>,绑定插槽的不返还。</td></tr>
+<tr><td>绑定插槽(Socket-bound)的镶嵌物</td><td>渡鴉碎片、傳承符文、瑟雷的凱旋等:插上后<b>不能取也不能换</b>,那个孔永久占用。</td></tr>
+<tr><td>腐化 / 圣化后的装备</td><td>普通符文<b>仍然可以插和替换</b>;只有改造类和渡鴉碎片不行。</td><td><span class="src site">数据站</span> 0.5.4 版本说明</td></tr>
+<tr><td>限 1 的符文戴了两颗</td><td>带这颗符文的装备失效,直到换掉其中一颗。</td><td><span class="src site">数据站</span></td></tr>
+</table>
+
+<h2>2. 「Bonded 连结效果」到底是什么</h2>
+<div class="warn">
+<b>明确结论:连结效果和「同一件上插哪两颗」无关,和底子、部位也无关。它是每颗符文 / 魔偶自带的第二条词条,默认不生效。</b>
+</div>
+<table>
+<tr><th>问题</th><th>答案</th><th>依据</th></tr>
+<tr><td>连结词条从哪来</td><td>每颗符文、魔偶的数据里除了正常词条,还有一组 bonded 词条(引擎 1.0 数据里 538 条定义带这一组;灵魂核心没有)。装备显示时会以「Bonded:」开头列出来。</td><td><span class="src">引擎</span> <code>ModRunes.lua</code></td></tr>
+<tr><td>什么条件下生效</td><td>① 点了德鲁伊萨满升华的大点<b>聖賢智慧 Wisdom of the Maji</b>:「获得符文和魔偶上连结词条的效果」,全身所有符文和魔偶的连结词条生效;② 胸甲里插了<b>狐狸魔偶 Fox Idol</b>:「这件装备里的其他魔偶获得其连结词条的效果」,只管同一件胸甲里的魔偶,不管符文。除此之外没有别的来源。</td><td><span class="src">引擎</span> 天赋树节点 42253、计算代码里只有这两个开关;<span class="src site">数据站</span> poe2db、poe2wiki 写法一致</td></tr>
+<tr><td>为什么会有「40%」「+60 生命」这种数</td><td>同一件上几颗符文的连结词条如果是同一条,显示时会相加。两颗高阶鍛鐵各带「完全破甲效果 +20%」,所以显示 40%;你胸甲三颗各带「+20 生命」,显示 +60。靴子上还会被「镶嵌物效果提高 60%」放大(20 → 32)。</td><td><span class="src">引擎</span> 显示代码按词条合并</td></tr>
+<tr><td>UP 的连结效果生效吗</td><td><b>不生效。</b>他是暗影 / 刺客,天赋里没有节点 42253,胸甲里也没有狐狸魔偶。</td><td><span class="src">引擎</span> 解开他的导出码核对</td></tr>
+<tr><td>你的生效吗</td><td>不生效,原因相同。你胸甲上的「Bonded: +60 生命 / +60 魔力」、头盔上的「+20 生命 / +20 魔力」、匕首上的「完全破甲效果 +20%」、手套上的旗帜光环那条,都没有效果。</td><td><span class="src infer">推断</span>(同一规则套到你的快照上)</td></tr>
+</table>
+
+<h3>UP 的 16 条连结效果逐条对应</h3>
+<p>每条都只来自一颗(或两颗相同的)镶嵌物自己,不是组合触发。<span class="src">引擎</span></p>
+<table>
+<tr><th>#</th><th>装备</th><th>连结词条(显示值)</th><th>来自哪颗</th><th>单颗原值</th><th>对 UP</th></tr>
+<tr><td>1</td><td rowspan="2">主手匕首</td><td>所有攻击技能等级 +1</td><td>費爾羅的狩獵符文</td><td>+1</td><td class="bad">不生效</td></tr>
+<tr><td>2</td><td>获得充能球时 8% 几率额外获得一个随机充能球</td><td>斯卡沃的天空符文</td><td>8%</td><td class="bad">不生效</td></tr>
+<tr><td>3</td><td>副手匕首</td><td>获得 8% 伤害的额外物理伤害</td><td>菲恩絲的苦痛符文</td><td>8%</td><td class="bad">不生效</td></tr>
+<tr><td>4</td><td>剑一 Pain Song</td><td>完全破甲的效果提高 40%</td><td>高阶鍛鐵符文 × 2</td><td>每颗 20%</td><td class="bad">不生效</td></tr>
+<tr><td>5</td><td>剑二 Demon Stinger</td><td>完全破甲的效果提高 40%</td><td>高阶鍛鐵符文 × 2</td><td>每颗 20%</td><td class="bad">不生效</td></tr>
+<tr><td>6</td><td>头盔</td><td>每级 +1 最大生命</td><td>傳承．灰製</td><td>+1 / 级</td><td class="bad">不生效</td></tr>
+<tr><td>7</td><td rowspan="7">胸甲</td><td>+20 最大生命</td><td rowspan="2">崇敬基準符文</td><td>+20</td><td class="bad">不生效</td></tr>
+<tr><td>8</td><td>+20 最大魔力</td><td>+20</td><td class="bad">不生效</td></tr>
+<tr><td>9</td><td>冰霜抗性 +12%</td><td>翔鷹魔偶</td><td>+12%</td><td class="bad">不生效</td></tr>
+<tr><td>10</td><td>最大能量护盾的 50% 加到晕眩门槛</td><td rowspan="2">奎爾珊的恢復符文</td><td>50%</td><td class="bad">不生效</td></tr>
+<tr><td>11</td><td>最大能量护盾的 50% 加到异常状态门槛</td><td>50%</td><td class="bad">不生效</td></tr>
+<tr><td>12</td><td>诅咒强度提高 8%</td><td>奎爾珊的守護符文</td><td>8%</td><td class="bad">不生效</td></tr>
+<tr><td>13</td><td>风暴技能上限 +1</td><td>瑪薩里歐斯魔偶</td><td>+1</td><td class="bad">不生效</td></tr>
+<tr><td>14</td><td>手套</td><td>旗帜技能的光环强度提高 20%</td><td>崇敬聲望符文</td><td>20%</td><td class="bad">不生效</td></tr>
+<tr><td>15</td><td rowspan="2">靴子</td><td>+32 最大生命</td><td rowspan="2">完美鍛鐵符文(被靴子「镶嵌物效果 +60%」放大)</td><td>+20</td><td class="bad">不生效</td></tr>
+<tr><td>16</td><td>+32 最大魔力</td><td>+20</td><td class="bad">不生效</td></tr>
+</table>
+<p class="note">吉卡尼的假說、渡鴉碎片没有连结词条。胸甲里如果把某一颗换成狐狸魔偶,第 9、13 两条(两颗魔偶的)会生效,其余仍不生效。</p>
+
+<h2>3. UP 装备逐件解读(19 个槽位)</h2>
+<p><b>词条来源标记的意思</b>(下表「其他词条」一栏用到):</p>
+<table>
+<tr><th>标记</th><th>意思</th><th>怎么来的</th></tr>
+<tr><td>符文词条(原文 <code>{enchant}{rune}</code>)</td><td>镶嵌物给的,不占前后缀位</td><td>插符文</td></tr>
+<tr><td>破裂 fractured</td><td>这条词缀被锁死,之后怎么洗都不会变</td><td>破裂石 Fracturing Orb;或 1.0 赛季的重铸台(铸印、血瓶,重铸后的新词缀自带破裂);裂痕精髓加的那条也自带破裂</td></tr>
+<tr><td>亵渎 desecrated</td><td>深渊玩法给的词缀,有一部分是普通词缀池里没有的</td><td>用深渊骨头类通货给装备加一条未揭示的亵渎词缀,再去灵魂之井从三条里选一条</td></tr>
+<tr><td>工艺 crafted</td><td>用指定词条的通货定向加上去的词缀,一件装备一般只能有 1 条</td><td>精髓 Essence 或合金 Alloy;阿斯垂德的創造能多给 1 个工艺位 <span class="src site">数据站</span></td></tr>
+<tr><td>腐化 Corrupted</td><td>用过瓦爾寶珠,之后不能再改词缀;可能多一个孔</td><td>瓦爾寶珠</td></tr>
+<tr><td>圣化 Sanctified</td><td>每条词缀的数值各自乘以 0.78–1.22 的随机倍率,之后不能再改</td><td>聖化之兆 Omen of Sanctification(113 崇高石)<span class="src site">数据站</span></td></tr>
+<tr><td>涂油(原文 <code>{enchant}Allocates …</code>)</td><td>直接点亮一个天赋大点</td><td>蒸馏情绪涂油;头盔要先插渡鴉碎片才能涂</td></tr>
+</table>
+<p class="note">下表「怎么做」一栏<b>全部是推断</b>:依据是词条的来源标记和上面的规则,没有 UP 本人的制作记录。步骤里没写具体用哪一种精髓 / 骨头的地方,是我没查到对应关系。</p>
+
+<table>
+<tr><th style="width:10%">槽位</th><th style="width:14%">装备</th><th style="width:7%">孔</th><th style="width:27%">插了什么 → 给哪条词条</th><th style="width:20%">其他词条的来源</th><th>大致怎么做(推断)</th></tr>
+
+<tr><td>主手匕首</td><td>Vengeance Scalpel<br>靈體曲刃 Spectral Kris,物品等级 82,品质 20</td><td>2</td>
+<td>① 費爾羅的狩獵符文 → 对稀有 / 传奇敌人攻击伤害 +50%<br>② 斯卡沃的天空符文 → 获得 5% 伤害的额外三种元素伤害(各 5%)</td>
+<td>破裂:用混沌技能命中时触发「吞没于黑暗」(<b>12-19 晚更正</b>:这是匕首血瓶——科馬凱的血瓶——重铸出的专属词缀,四选一)<br>亵渎:物理 +59%、命中 +135<br>工艺:所有攻击技能等级 +2<br>其余三条普通词缀(物理 +175%、附加物理 31–49、暴击率 +56%)</td>
+<td>单手武器巧匠石只能打 1 孔,这把没腐化却有 2 孔,所以是<b>卓越底子</b>(自带多 1 孔)。锁住破裂词缀 → 堆物理和暴击词缀 → 定向通货加「攻击技能 +2」→ 骨头补两条亵渎 → 品质打满 → 巧匠石补孔 → 插符文。</td></tr>
+
+<tr><td>主手(换手组)剑</td><td>Pain Song<br>卡爾葛短劍,物品等级 81,品质 0</td><td>2</td>
+<td>高阶鍛鐵符文 × 2 → 这把剑物理伤害 +36%(18% × 2)</td>
+<td>全是普通词缀:物理 +58%、附加物理 15–33、附加闪电 1–101、命中 +142、击杀回 26 魔力、晕眩累积 +74%、<b>破甲量提高 92%</b>。底子固有:+1 插槽上限。</td>
+<td>买或捡一把带「破甲量提高」词缀的卡爾葛短劍 → 巧匠石 × 2(底子上限 +1,所以能到 2)→ 两颗高阶鍛鐵。品质都没打,是很随意的功能装。总成本:巧匠石 2.4 + 符文 10.2 崇高石,加剑本身。</td></tr>
+
+<tr><td>副手匕首</td><td>Corpse Song<br>午夜短劍 Midnight Dirk,物品等级 76,品质 20</td><td>1</td>
+<td>菲恩絲的苦痛符文 → 获得 13% 伤害的额外混沌伤害</td>
+<td>底子固有:这把武器的伏击命中造成流血<br>破裂:智慧 +27<br>亵渎:物理 +72%、命中 +173<br>工艺:附加物理 22–42<br>普通:物理 +161%、近战技能等级 +2、暴击率 +42%</td>
+<td>普通底子,巧匠石打 1 孔到上限。做法同主手:破裂锁一条 → 物理 / 近战等级 / 暴击 → 精髓加附加物理 → 骨头补亵渎 → 品质 → 孔 → 符文。</td></tr>
+
+<tr><td>副手(换手组)剑</td><td>Demon Stinger<br>卡爾葛短劍,物品等级 81,品质 20</td><td>2</td>
+<td>高阶鍛鐵符文 × 2 → 这把剑物理伤害 +36%</td>
+<td>全是普通词缀:物理 +124%、附加物理 11–19、附加闪电 3–64、攻速 +17%、晕眩累积 +79%、<b>破甲量提高 63%</b>。</td>
+<td>同上一把剑。</td></tr>
+
+<tr><td>头盔</td><td>Ghoul Cowl<br>先祖頭冠 Ancestral Tiara,物品等级 80,品质 22</td><td>2</td>
+<td>① 傳承．灰製 → 全属性 +50<br>② 渡鴉碎片 → 让头盔可以涂油;涂的是「Staunch Deflection」这个天赋大点</td>
+<td>涂油:点亮 Staunch Deflection<br>破裂:暴击率 +34%<br>普通:能量护盾 +72、能量护盾 +120%、魔力 +29、冰抗 +37%、电抗 +34%</td>
+<td>品质 22 超过 20、且有 2 孔,是<b>卓越底子</b>。两颗都是绑定插槽,插上就定死。傳承．灰製的做法:买传奇头盔灰製(0.25 神圣石)→ 把阿德爾的傳承(48.4 神圣石)插进去 → 头盔销毁,得到符文。这一顶光镶嵌物就约 141 神圣石。</td></tr>
+
+<tr><td>胸甲</td><td>不敗亡者 Morior Invictus(传奇)<br>宏偉華服,物品等级 84,腐化</td><td>5</td>
+<td>① 奎爾珊的守護符文 → 你身上诅咒效果降低 50%<br>② 崇敬基準符文 → 这件 +30 护甲、+30 闪避、+10 能量护盾<br>③ 翔鷹魔偶 → 偏转值 +10%<br>④ 瑪薩里歐斯魔偶 → 护符槽 +1<br>⑤ 奎爾珊的恢復符文 → 能量护盾充能速度 +30%</td>
+<td>传奇固有:三防 +395%;<b>每填 1 个孔</b>:混沌抗 +11%、全局三防 +10%、全元素抗 +10%。5 孔填满 = 混沌抗 +55%、全局三防 +50%、全元素抗 +50%。</td>
+<td>裁决者(Arbiter of Ash)掉落,固定 4 孔,巧匠石不能再加;<b>第 5 个孔来自腐化</b>。这件的核心是「每填一个孔」的三条词条,插什么反而次要,所以他选的都是功能性的便宜货(5 颗合计约 153 崇高石)。快照价 3–13.7 神圣石(不同词条组合,未腐化 4 孔);腐化出第 5 孔的更贵。</td></tr>
+
+<tr><td>手套</td><td>Empyrean Grip<br>符文锻造的 Grim Gloves,物品等级 77,品质 20</td><td>1</td>
+<td>崇敬聲望符文 → <b>荣耀生成 +50%</b></td>
+<td>亵渎:攻击附加冰霜 13–20<br>普通:攻击附加物理 5–8、附加闪电 1–29、近战技能等级 +2、暴击率 +29%、冰抗 +36%</td>
+<td>底子名带「Runeforged 符文锻造」:在维里西姆铁砧上花维里西姆把普通手套改造成带「符文结界 Runic Ward」的版本(这副有 34),其余属性保留。<span class="src site">数据站</span> 之后巧匠石 1 孔 + 符文(40.7 崇高石)。</td></tr>
+
+<tr><td>靴子</td><td>Entropy Tread<br>絲克瑪便鞋 Sekhema Sandals,物品等级 82,品质 26,圣化</td><td>2</td>
+<td>① 吉卡尼的假說 → 移动速度的加减也作用于能量护盾充能速度<br>② 完美鍛鐵符文 → 这双三防 +32%(20% 被下面那条放大 60%)</td>
+<td>破裂:不会被冰冻(<b>12-19 晚更正</b>:来自艾爾德拉的血瓶重铸,鞋子三选一,不是破裂石)<br>工艺 + 破裂:<b>镶嵌物效果提高 60%</b>(極恐精髓)<br>亵渎:能量护盾 +82%<br>普通:移速 +30%、能量护盾 +63、充能速度 +18%</td>
+<td>品质 26、2 孔,<b>卓越底子</b>。详细的重新解读见 <a href="2026-12-19-鞋子做装-研究.html">鞋子做装研究</a> 第 4 节。精髓加「镶嵌物效果 +60%」→ 词缀做完 → 聖化之兆把数值再随机放大一轮(圣化后不能再改词缀,但普通符文仍能插)。完美鍛鐵 = 高阶鍛鐵插上后再用匠鍛符文升级。两颗合计约 48.5 神圣石,几乎全是假說的钱。</td></tr>
+
+<tr><td>项链</td><td>Torment Braid<br>Solar Amulet,物品等级 81</td><td>0</td><td>—(项链不能打孔)</td>
+<td>涂油:点亮 Toxic Tolerance<br>破裂:近战技能等级 +4<br><i>(12-20 更正:这条词缀最高档是 +3,显示 +4 是被催化剂品质放大的,品质 ≥34% 时 3×1.34 向下取整为 4;见小匀游戏实战 BV1uXUBzwEc6)</i><br>工艺 + 破裂:最大品质 +20%(裂痕精髓)<br>亵渎:全局三防 +22%<br>普通:精魂 +50、暴击率 +29%、火抗 +34%</td>
+<td>和符文无关,一句带过。</td></tr>
+
+<tr><td>戒指 1</td><td>Grip of Kulemak(传奇)</td><td>0</td><td>—</td><td>传奇固定词条</td><td>无孔。快照 2 崇高石。</td></tr>
+<tr><td>戒指 2</td><td>Phoenix Gyre,Gold Ring</td><td>0</td><td>—</td><td>亵渎:攻击附加物理 11–16;工艺:火抗 +34%</td><td>无孔。</td></tr>
+<tr><td>腰带</td><td>魔血 Mageblood(传奇)</td><td>0</td><td>—</td><td>传奇词条(四个法师遗产)</td><td>无孔。快照 404 神圣石。</td></tr>
+<tr><td>护符 1–3</td><td>The Fall of the Axe、Rite of Passage(传奇)、止血护符(魔法)</td><td>0</td><td>—</td><td>—</td><td>护符不能打孔。第 3 个护符槽来自胸甲里的瑪薩里歐斯魔偶(+1 护符槽)和腰带。</td></tr>
+<tr><td>药剂 1–2</td><td>生命 / 魔力药剂(魔法)</td><td>0</td><td>—</td><td>—</td><td>无孔。</td></tr>
+<tr><td>钱币 1–2</td><td>普洛斯彼罗之币 × 2(腐化)</td><td>0</td><td>—</td><td>—</td><td>无孔。之前的钱币研究已覆盖。</td></tr>
+</table>
+
+<h2>4. 获取与价格</h2>
+<p>价格是 poe.ninja 交易所快照(2026-12-19 09:07 UTC),不是实时成交;「7 日变化」很大的几项说明赛季初价格还在剧烈波动。来源一栏的依据是 <span class="src site">数据站</span>(poe2wiki、poe2db)。</p>
+<table>
+<tr><th>镶嵌物</th><th>繁中名</th><th>类别 / 限制</th><th>来源</th><th class="num">崇高石</th><th class="num">神圣石</th></tr>
+<tr><td>Greater Iron Rune</td><td>高階鍛鐵符文</td><td>普通符文,不限</td><td>全图掉落;普通鍛鐵 3 合 1</td><td class="num">5.1</td><td class="num">0.019</td></tr>
+<tr><td>Perfect Iron Rune</td><td>完美鍛鐵符文</td><td>普通符文,不限</td><td>匠鍛符文(109 崇高石)升级已插上的高阶鍛鐵;成品只能靠萃取石拆出来卖</td><td class="num">256.8</td><td class="num">0.96</td></tr>
+<tr><td>Farrul's Rune of the Hunt</td><td>費爾羅的狩獵符文</td><td>具名符文,限 1,武器</td><td>维里西姆遗迹 70 级以上符文形状组合</td><td class="num">12.4</td><td class="num">0.046</td></tr>
+<tr><td>Saqawal's Rune of the Sky</td><td>斯卡沃的天空符文</td><td>具名符文,限 1,武器</td><td>同上</td><td class="num">19.0</td><td class="num">0.071</td></tr>
+<tr><td>Fenumus' Rune of Agony</td><td>菲恩絲的苦痛符文</td><td>具名符文,限 1,武器</td><td>同上</td><td class="num">12.2</td><td class="num">0.045</td></tr>
+<tr><td>Craiceann's Rune of Recovery</td><td>奎爾珊的恢復符文</td><td>具名符文,限 1,胸甲</td><td>同上</td><td class="num">2.2</td><td class="num">0.008</td></tr>
+<tr><td>Craiceann's Rune of Warding</td><td>奎爾珊的守護符文</td><td>具名符文,限 1,胸甲</td><td>同上</td><td class="num">15.6</td><td class="num">0.058</td></tr>
+<tr><td>Rune of Foundations</td><td>崇敬基準符文</td><td>限 1,胸甲</td><td>维里西姆遗迹 65–74 级特定组合</td><td class="num">40.5</td><td class="num">0.151</td></tr>
+<tr><td>Rune of Renown</td><td>崇敬聲望符文</td><td>限 1,手套 / 施法武器</td><td>同上</td><td class="num">40.7</td><td class="num">0.152</td></tr>
+<tr><td>Hawk Idol</td><td>翔鷹魔偶</td><td>魔偶,限 1,胸甲 / 权杖</td><td>65 级以上地区,被阿兹莫里灵体附身的怪物</td><td class="num">35.9</td><td class="num">0.134</td></tr>
+<tr><td>Idol of Maxarius</td><td>瑪薩里歐斯魔偶</td><td>魔偶,限 1,胸甲 / 权杖</td><td>同上</td><td class="num">58.5</td><td class="num">0.218</td></tr>
+<tr><td>Jiquani's Thesis</td><td>吉卡尼的假說</td><td>灵魂核心,远古增幅物(全身限 1 个)</td><td>全图掉落;或核心擾亂器改造灵魂核心随机得到</td><td class="num">12,759</td><td class="num">47.59</td></tr>
+<tr><td>Legacy of Greymake</td><td>傳承．灰製</td><td>傳承符文(全身限 1 颗),绑定插槽,头盔</td><td>阿德爾的傳承(48.37 神圣石)+ 传奇头盔灰製(0.25 神圣石)。成品本身不在交易所里。</td><td class="num">约 13,035</td><td class="num">约 48.6</td></tr>
+<tr><td>Raven-Touched Shard</td><td>渡鴉碎片</td><td>凝雾,限 1,绑定插槽,头盔</td><td>首领「渡鸦诈术师」掉落</td><td class="num">24,834</td><td class="num">92.63</td></tr>
+</table>
+<p><b>小计</b>:前 11 种按他实际用量(高阶鍛鐵 4 颗)合计约 <b>514 崇高石 ≈ 1.9 神圣石</b>;后 3 种合计约 <b>189 神圣石</b>。</p>
+<p><b>相关通货</b>:巧匠石 1.2 崇高石;瓦爾寶珠 3.9;匠鍛符文 109;萃取石 311;核心擾亂器 77;聖化之兆 113;阿德爾的傳承 48.4 神圣石。</p>
+
+<h2>5. 对你的含义</h2>
+
+<h3>5.1 你现在身上的孔和符文</h3>
+<p>依据 <code>data/gear/latest.json</code>(12-18 09:40 UTC 的 77 级快照)。<b>快照不记录孔数</b>,只能从符文词条反推已经插了几颗,空孔看不出来;你的另一把主手(Ghoul Etcher / 五指短剑)不在这份快照里。</p>
+<table>
+<tr><th>槽位</th><th>装备</th><th>已插</th><th>实际得到</th><th>备注</th></tr>
+<tr><td>匕首(主)</td><td>Soul Scalpel,格擋匕首</td><td>高阶鍛鐵 × 1</td><td>这把物理 +18%</td><td>单手上限 1 孔,已满。这把没有物理百分比词缀,所以 18% 是实打实的。「完全破甲效果 +20%」不生效。</td></tr>
+<tr><td>匕首(副)</td><td>凛冬之噬 Winter's Bite(传奇)</td><td>无</td><td>—</td><td>传奇也能打孔插符文。它「没有物理伤害」,鍛鐵符文对它没用。</td></tr>
+<tr><td>剑(换手组)</td><td>Wicked Falchion,厚背刀(魔法)</td><td>无</td><td>—</td><td>可打 1 孔。</td></tr>
+<tr><td>头盔</td><td>Viper Crest,符文锻造的 Death Mask</td><td>高阶沙漠符文 × 1</td><td>火抗 +18%</td><td>上限 1 孔。</td></tr>
+<tr><td>胸甲</td><td>Sorrow Coat,Falconer's Jacket,腐化</td><td>高阶鍛鐵 × 3</td><td>这件三防 +54%</td><td>3 孔 = 上限 2 + 腐化 1,已经是这件能到的最多。「+60 生命 / 魔力」不生效。</td></tr>
+<tr><td>手套</td><td>Chimeric Paw,符文锻造的 Engraved Bracers</td><td>崇敬聲望符文 × 1</td><td><b>荣耀生成 +50%</b></td><td>和 UP 完全一样,已到位。</td></tr>
+<tr><td>靴子</td><td>Woe Hoof,符文锻造的 Embroidered Boots</td><td>无</td><td>—</td><td>可打 1 孔。</td></tr>
+</table>
+
+<h3>5.2 三处重点</h3>
+<table>
+<tr><th>重点</th><th>结论</th><th>具体做法和花费</th></tr>
+<tr><td><b>手套回荣耀</b></td><td class="ok">已经做完。</td><td>崇敬聲望符文限 1,不能叠第二颗。那条旗帜光环的连结词条不用管。要更多荣耀只能从别处找(你的梅吉諾德腰带已经在给每秒 10 点)。</td></tr>
+<tr><td><b>沙盘那套剑的「完全破甲效果」</b></td><td class="bad">这条拿不到,不要为它花钱。</td><td>它是鍛鐵符文的连结词条,要萨满才生效。UP 自己也没吃到。<br>
+卡爾葛短劍对你的价值只是多 1 个孔。真正和破甲有关的是剑上的词缀「破甲量提高 X%」,以及昨天日志里查到的:腐蝕沙塵的破甲量按沙暴冲击宝石等级走。<br>
+想加「完全破甲效果」的正路是天赋:1.0 树里有「完全破甲的效果提高 10% / 15%」的点。<span class="src">引擎</span> 繁中天赋文本<br>
+剑上的符文孔可以考虑:高阶鍛鐵(5.1 崇高,这把剑物理 +18%);或崩解保護符文(6.3 崇高,攻击破甲量 = 符文结界上限的 15%)——你头盔、手套、靴子都是符文锻造底子,有符文结界,但快照里没有数值,<b>值不值要先看你面板上的符文结界有多少</b>。</td></tr>
+<tr><td><b>匕首伤害</b></td><td>带高额物理词缀的匕首,用具名符文比鍛鐵划算;便宜,都在 20 崇高石以内。</td><td>
+鍛鐵的 18% 是和武器自己的物理百分比词缀<b>相加</b>的。在 UP 那种物理 +234% 的匕首上,多 18% 只等于面板多约 5%((3.34+0.18)÷3.34);在你现在这把没有物理百分比词缀的格擋匕首上才是整 18%。这就是 UP 在好匕首上插具名符文、只在白板一样的剑上插鍛鐵的原因。<span class="src infer">推算</span><br><br>
+候选(每种全身限 1,两把匕首各 1 孔正好各插一种):<br>
+• <b>菲恩絲的苦痛符文</b>(12.2 崇高):获得 13% 伤害的额外混沌伤害。全局生效,不看武器词缀。<br>
+• <b>費爾羅的狩獵符文</b>(12.4 崇高):对稀有 / 传奇敌人攻击伤害 +50%。和天赋里的「伤害提高」相加,只管打精英和首领。<br>
+• <b>斯卡沃的天空符文</b>(19 崇高):三种元素各获得 5% 额外伤害,合计 15%,要过怪物元素抗性。<br>
+• <b>遠古榨取符文</b>(6.8 崇高,只能插匕首):30% 几率多拔出一层穿刺。和你的拔刺 / 裂碎刺刃直接相关,机制细节未验证。<br>
+• 凛冬之噬没有物理伤害,鍛鐵无效,但上面这几颗全局效果的可以插在它上面。<br><br>
+注意:额外混沌 / 元素伤害<b>不增加穿刺</b>(穿刺只按物理算),对你走物理拔刺的部分没有帮助,只加直接命中。哪颗在你身上收益最高,建议让主会话用引擎对你的快照各跑一遍再定,我这里没有跑模拟。</td></tr>
+</table>
+
+<h3>5.3 其他便宜的顺手项</h3>
+<ul>
+<li><b>靴子、副手剑没孔的话先打孔</b>:巧匠石 1.2 崇高石一个。靴子可以插缺的那种抗性符文(高阶沙漠 / 冰川 / 暴風各约 1.2 崇高,抗性 +18%);想要移速是費爾羅的追擊符文(移速 +5%,50 崇高,限 1)。</li>
+<li><b>不值得现在做</b>:把高阶鍛鐵升完美(匠鍛符文 109 崇高石换 +2%);照抄 UP 头盔和靴子上的三颗(189 神圣石)。</li>
+<li><b>换装备时记得</b>:符文拿不回来。给过渡装备插便宜的普通符文;具名符文等装备定型再插,或者接受换装时再花十几崇高石。</li>
+</ul>
+
+<h2>6. 未验证项</h2>
+<table>
+<tr><th>#</th><th>没验证的内容</th><th>现在的依据</th><th>怎么验证</th></tr>
+<tr><td>1</td><td>连结效果在游戏里对非萨满确实不生效</td><td>引擎计算代码 + 天赋节点原文 + 两个数据站说法一致;没有游戏内实测</td><td>游戏里把鼠标放在符文词条上,连结那行应是灰色或带「需要…」提示;或对比面板上的生命值</td></tr>
+<tr><td>2</td><td>1.0 的孔数上限(2 / 1,卓越 +1,腐化 +1)</td><td>poe2wiki 页面顶部写着「正式版内容还在更新」;数值和引擎底子硬上限(4 / 3)对得上</td><td>游戏里对一件满孔装备再用巧匠石,看是否提示已达上限</td></tr>
+<tr><td>3</td><td>腐化加孔的概率约 27%</td><td>说明书里 0.x 版本的 248 件实测,1.0 没重测</td><td>—</td></tr>
+<tr><td>4</td><td>UP 的主手匕首、头盔、靴子是「卓越底子」</td><td>推断:未腐化却超过巧匠石上限;头盔和靴子品质超过 20</td><td>看 poe.ninja 上装备的原始显示</td></tr>
+<tr><td>5</td><td>每件装备的制作步骤</td><td>全部是按词条来源标记反推的;具体用哪种精髓、哪种骨头没有查</td><td>UP 的视频如果讲过做装过程,以视频为准</td></tr>
+<tr><td>6</td><td>具名符文(費爾羅等)的确切掉落方式</td><td>poe2db 把它们列在维里西姆遗迹的组合奖励里;poe2wiki 另外提到「艾兹麦巨石阵掉特定终局符文」,两处是否指同一批没有核对</td><td>查 poe2wiki 各符文单页的 Acquisition</td></tr>
+<tr><td>7</td><td>渡鸦诈术师怎么进、阿德爾的傳承具体从哪出</td><td>只查到「渡鸦诈术师掉落」和「遗迹 78 级以上组合 / 攻略站说巨石阵」</td><td>—</td></tr>
+<tr><td>8</td><td>换手组武器上的符文,在切到另一组时还生不生效;换手组上的限 1 符文算不算重复</td><td>没查到规则。按一般规律推断:不在手上的那组武器词条不生效</td><td>游戏里切组看面板</td></tr>
+<tr><td>9</td><td>遠古榨取符文「多拔出一层穿刺」的具体算法,和你的裂碎刺刃是否叠加</td><td>只有引擎里的一行词条原文</td><td>游戏内试</td></tr>
+<tr><td>10</td><td>5.2 里各候选符文在你身上的实际伤害增幅</td><td>只做了算术估计,没跑引擎模拟</td><td>主会话用引擎在你的快照上逐颗替换对比</td></tr>
+<tr><td>11</td><td>你各件装备的实际孔数和符文结界数值</td><td>快照不含这两项</td><td>游戏内看,或重新导出角色</td></tr>
+<tr><td>12</td><td>价格</td><td>交易所快照,赛季第 8 天,多数条目 7 日变化超过 100%;没有查交易站实盘</td><td>买之前游戏内交易所看一眼</td></tr>
+</table>
+
+<h2>7. 资料出处</h2>
+<ul class="note">
+<li>引擎数据:<code>~/.local/share/pob4agents2/engine/PoE2/Data/ModRunes.lua</code>(镶嵌物定义与连结词条)、<code>Bases/</code>(底子与孔数硬上限)、<code>TreeData/1_0/tree.lua</code>(节点 42253)、<code>Classes/Item.lua</code> 与 <code>Modules/CalcSetup.lua</code>(连结效果何时计入)。</li>
+<li>数据站(2026-12-19 访问):poe2db.tw 的 Wisdom of the Maji、Augment、Artificer's Orb、Orb of Extraction、Kalguuran Shortsword、Runeshape Combinations 及各镶嵌物单页;poe2wiki.net 的 Augment socket、Rune、Idol、Masterwork Rune、Morior Invictus、Raven-Touched Shard、Jiquani's Thesis、Runeforging、Sanctified、Crafted modifier。</li>
+<li>价格:<code>origin/main:data/prices/conquerorsofwraeclast/latest.json</code>。你的装备:<code>origin/main:data/gear/latest.json</code>。UP 装备:<code>state/research_inputs/up-姜大匕-2026-12-18-装备.txt</code>。</li>
+<li>繁中名:说明书 <code>docs/book/通货道具.md</code> 与 <code>data/ref/book/</code>。</li>
+</ul>
+</body>
+</html>

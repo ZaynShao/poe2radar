@@ -9,7 +9,7 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-22T18:05:35Z",
+  "fetched_at": "2026-12-22T19:57:34Z",
   "league": "Conquerors of Wraeclast",
   "level": 88
  },
@@ -77,19 +77,26 @@
    "rarity": "RARE"
   },
   "Boots": {
-   "base": "Charmed Shoes",
+   "base": "Wanderer Shoes",
    "class": "Boots",
    "explicits": [
-    "{fractured}Cannot be Frozen",
-    "35% increased Movement Speed",
-    "70% increased Evasion and Energy Shield",
-    "+154 to maximum Life",
-    "{desecrated}+31 to Intelligence",
+    "{fractured}Immune to Chill",
+    "+64 to Evasion Rating",
+    "+21 to maximum Energy Shield",
+    "53% increased Evasion and Energy Shield",
+    "+30% to Cold Resistance",
+    "{desecrated}30% increased Movement Speed",
     "{crafted}60% increased effect of Socketed Augment Items"
    ],
-   "ilvl": 82,
-   "implicits": [],
-   "name": "Foe Stride",
+   "ilvl": 80,
+   "implicits": [
+    "{enchant}{rune}8% increased Movement Speed",
+    "{enchant}{rune}28% increased Armour, Evasion and Energy Shield",
+    "{enchant}{rune}Bonded: +32 to maximum Life",
+    "{enchant}{rune}Bonded: +32 to maximum Mana",
+    "{enchant}{rune}Bonded: 16% increased Cooldown Recovery Rate"
+   ],
+   "name": "Plague Trail",
    "rarity": "RARE"
   },
   "Charm 1": {
@@ -866,7 +873,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 35.0,
+       "current": 30.0,
        "need": "≥20",
        "need_level": 33,
        "stat": "explicit.stat_2250533757",

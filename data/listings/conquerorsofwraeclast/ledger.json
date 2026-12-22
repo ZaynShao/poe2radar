@@ -34,7 +34,7 @@
  },
  "0b682cfa45bd661d8fa391f3f5695bc113f8a543925a5ea9f29d65c938793527": {
   "first_seen": "2026-12-21T02:09:43Z",
-  "gone": null,
+  "gone": "2026-12-22T14:08:50Z",
   "last_seen": "2026-12-22T02:09:50Z",
   "price": "4 Exalted",
   "price_div": 0.011967698717175184,
@@ -57,7 +57,7 @@
  "13027870eb36fa4492d4f99e2628e4d9a17af5fc7fc1cf987b7e2d20bba7f0e4": {
   "first_seen": "2026-12-17T14:09:53Z",
   "gone": null,
-  "last_seen": "2026-12-22T02:09:50Z",
+  "last_seen": "2026-12-22T14:08:50Z",
   "price": "1 chaos",
   "price_div": 0.03571,
   "qf_div": null,
@@ -89,7 +89,7 @@
  },
  "1b3c1edf161c0c51d9950c8b0632d7f29ef9c498fcf88f6fb700cae0cf87619e": {
   "first_seen": "2026-12-17T02:07:18Z",
-  "gone": null,
+  "gone": "2026-12-22T14:08:50Z",
   "last_seen": "2026-12-22T02:09:50Z",
   "price": "1 Exalted",
   "price_div": 0.004426003146682376,
@@ -100,7 +100,7 @@
  },
  "1f68f495ec67daf674a3a5f2e5dcfca66509dcee6ae15b64116e21bdf5c0fe4b": {
   "first_seen": "2026-12-21T14:09:40Z",
-  "gone": null,
+  "gone": "2026-12-22T14:08:50Z",
   "last_seen": "2026-12-22T02:09:50Z",
   "price": "1 chaos",
   "price_div": 0.04062,
@@ -112,7 +112,7 @@
  "1faa9fcf406ae3dfba2fa2e2c8a9a1d111c9c075a2cda460be1d046a8182cab9": {
   "first_seen": "2026-12-17T02:07:18Z",
   "gone": null,
-  "last_seen": "2026-12-22T02:09:50Z",
+  "last_seen": "2026-12-22T14:08:50Z",
   "price": "1 Exalted",
   "price_div": 0.004426003146682376,
   "qf_div": null,
@@ -134,7 +134,7 @@
  "28dbd8f8d5f695e2880457d02fe790689ab4bc1a77c5982908828a09bdea8963": {
   "first_seen": "2026-12-17T14:09:53Z",
   "gone": null,
-  "last_seen": "2026-12-22T02:09:50Z",
+  "last_seen": "2026-12-22T14:08:50Z",
   "price": "2 chaos",
   "price_div": 0.07142,
   "qf_div": null,
@@ -156,7 +156,7 @@
  "30e25e858193ed334f9696f9cf286fb67f603fffc58b5c01a53b9c8eb3a2b52c": {
   "first_seen": "2026-12-18T02:09:49Z",
   "gone": null,
-  "last_seen": "2026-12-22T02:09:50Z",
+  "last_seen": "2026-12-22T14:08:50Z",
   "price": "4 Exalted",
   "price_div": 0.016252676191060748,
   "qf_div": null,
@@ -210,7 +210,7 @@
  },
  "4cee2cee6e01b44a06747b42ce2c94ef80f8766496377bcf6f61271ca43c2821": {
   "first_seen": "2026-12-17T14:09:53Z",
-  "gone": null,
+  "gone": "2026-12-22T14:08:50Z",
   "last_seen": "2026-12-22T02:09:50Z",
   "price": "20 chaos",
   "price_div": 0.7142,
@@ -228,6 +228,28 @@
   "qf_div": null,
   "qp_div": null,
   "repriced": true,
+  "template": null
+ },
+ "59f2f37ea94f191ebc006efb6bc9158ee774623df193a04ad823853cc5acf5e6": {
+  "first_seen": "2026-12-22T14:08:50Z",
+  "gone": null,
+  "last_seen": "2026-12-22T14:08:50Z",
+  "price": "5 chaos",
+  "price_div": 0.18114999999999998,
+  "qf_div": null,
+  "qp_div": null,
+  "repriced": false,
+  "template": null
+ },
+ "5a4e17ae1d7156a675cc7023abb1ce479106c82ec93f16152b6cbf71871a326a": {
+  "first_seen": "2026-12-22T14:08:50Z",
+  "gone": null,
+  "last_seen": "2026-12-22T14:08:50Z",
+  "price": "1 chaos",
+  "price_div": 0.03623,
+  "qf_div": null,
+  "qp_div": null,
+  "repriced": false,
   "template": null
  },
  "5ddc3389ee0f42e2cf1ad4fae80a8ebb62b4e15dd821686a5035eca933cfac8a": {
@@ -255,7 +277,7 @@
  "622093fd04eacdfdc3c51562d24f150d7d42b03cc0f0c9498bb29720305cf456": {
   "first_seen": "2026-12-22T02:09:50Z",
   "gone": null,
-  "last_seen": "2026-12-22T02:09:50Z",
+  "last_seen": "2026-12-22T14:08:50Z",
   "price": "2 Exalted",
   "price_div": 0.0065502540882777785,
   "qf_div": null,
@@ -288,7 +310,7 @@
  "69fcede6ece1612872b9c3496879e8c2b0268fc1134587456ce769753fe449e4": {
   "first_seen": "2026-12-21T02:09:43Z",
   "gone": null,
-  "last_seen": "2026-12-22T02:09:50Z",
+  "last_seen": "2026-12-22T14:08:50Z",
   "price": "1 chaos",
   "price_div": 0.03961,
   "qf_div": null,
@@ -298,7 +320,7 @@
  },
  "6b755ee1c766e006403f2bd8b193bf878e4f3480c30451940a0742e07aca38e6": {
   "first_seen": "2026-12-22T02:09:50Z",
-  "gone": null,
+  "gone": "2026-12-22T14:08:50Z",
   "last_seen": "2026-12-22T02:09:50Z",
   "price": "3 Exalted",
   "price_div": 0.009825381132416667,
@@ -310,7 +332,7 @@
  "6ed043496d4fe84e69e445c3084a7aa30c147239f8952d1f509bb462ffe0ed3f": {
   "first_seen": "2026-12-22T02:09:50Z",
   "gone": null,
-  "last_seen": "2026-12-22T02:09:50Z",
+  "last_seen": "2026-12-22T14:08:50Z",
   "price": "3 chaos",
   "price_div": 0.10815,
   "qf_div": null,
@@ -331,7 +353,7 @@
  },
  "789aff2a2c805d3cbaccc1513b7b5f9870eae368ac686520e461352d2d697f59": {
   "first_seen": "2026-12-22T02:09:50Z",
-  "gone": null,
+  "gone": "2026-12-22T14:08:50Z",
   "last_seen": "2026-12-22T02:09:50Z",
   "price": "12 Exalted",
   "price_div": 0.03930152452966667,
@@ -376,12 +398,12 @@
  "7fd0a8b8e8cafc9c6ef7268eb51038bc1d4edf09d451ea17ebe2254b1dfa4088": {
   "first_seen": "2026-12-21T02:09:43Z",
   "gone": null,
-  "last_seen": "2026-12-22T02:09:50Z",
+  "last_seen": "2026-12-22T14:08:50Z",
   "price": "3 Exalted",
   "price_div": 0.008975774037881388,
   "qf_div": null,
   "qp_div": null,
-  "repriced": false,
+  "repriced": true,
   "template": null
  },
  "8090a87b8c5726d2ab38a7cc016d9ce70814b3b99ac63505b9d98e186e07ba89": {
@@ -409,7 +431,7 @@
  "8295780e409b325d55e496793d3722bf1f413c63523b0805078567b013ec1214": {
   "first_seen": "2026-12-21T14:09:40Z",
   "gone": null,
-  "last_seen": "2026-12-22T02:09:50Z",
+  "last_seen": "2026-12-22T14:08:50Z",
   "price": "5 chaos",
   "price_div": 0.2031,
   "qf_div": null,
@@ -463,7 +485,7 @@
  },
  "8a505bc1c10389a0005ef23d9740aefc2779c164579cfe055c1dcb338a693ccc": {
   "first_seen": "2026-12-21T02:09:43Z",
-  "gone": null,
+  "gone": "2026-12-22T14:08:50Z",
   "last_seen": "2026-12-22T02:09:50Z",
   "price": "3 Exalted",
   "price_div": 0.008975774037881388,
@@ -486,12 +508,12 @@
  "917db051a9b9016f0a4828a71e0173fa6d3e0e392510385d8cce60a89fadcabd": {
   "first_seen": "2026-12-20T14:09:56Z",
   "gone": null,
-  "last_seen": "2026-12-22T02:09:50Z",
+  "last_seen": "2026-12-22T14:08:50Z",
   "price": "5 Exalted",
   "price_div": 0.016456684518526138,
   "qf_div": null,
   "qp_div": null,
-  "repriced": false,
+  "repriced": true,
   "template": null
  },
  "9284067428d27f7c6b8d706b9741add557579640938e42a8c3492a2b3c902e32": {
@@ -511,6 +533,17 @@
   "last_seen": "2026-12-16T14:09:55Z",
   "price": "1 Exalted",
   "price_div": 0.005189805417067949,
+  "qf_div": null,
+  "qp_div": null,
+  "repriced": false,
+  "template": null
+ },
+ "948edd77365352390fbd26b2b9ccba78d0260f20678daabe7f68236a98bc33ad": {
+  "first_seen": "2026-12-22T14:08:50Z",
+  "gone": null,
+  "last_seen": "2026-12-22T14:08:50Z",
+  "price": "4 chaos",
+  "price_div": 0.14492,
   "qf_div": null,
   "qp_div": null,
   "repriced": false,
@@ -585,7 +618,7 @@
  "b349c47fc9027de5234cb73665d6cadcbda627555c67be6c3a2cd79213275b3b": {
   "first_seen": "2026-12-21T14:09:40Z",
   "gone": null,
-  "last_seen": "2026-12-22T02:09:50Z",
+  "last_seen": "2026-12-22T14:08:50Z",
   "price": "15 chaos",
   "price_div": 0.6093000000000001,
   "qf_div": null,
@@ -626,15 +659,37 @@
   "repriced": false,
   "template": null
  },
+ "ba861c1a2f2f188f0fd14ea12c4769c3a5136e534aa812d19a5c48075060b0b4": {
+  "first_seen": "2026-12-22T14:08:50Z",
+  "gone": null,
+  "last_seen": "2026-12-22T14:08:50Z",
+  "price": "1 chaos",
+  "price_div": 0.03623,
+  "qf_div": null,
+  "qp_div": null,
+  "repriced": false,
+  "template": null
+ },
+ "c382308a49556f0707d9d949f598c99e6a200d01765f126cfbddf0ad60e65125": {
+  "first_seen": "2026-12-22T14:08:50Z",
+  "gone": null,
+  "last_seen": "2026-12-22T14:08:50Z",
+  "price": "4 Exalted",
+  "price_div": 0.01323231806375912,
+  "qf_div": null,
+  "qp_div": null,
+  "repriced": false,
+  "template": null
+ },
  "c40001ad96b50de1ccf9b5c610eeb681ea25fad94e9d1fc8d69da2e8de6bb1eb": {
   "first_seen": "2026-12-21T14:09:40Z",
   "gone": null,
-  "last_seen": "2026-12-22T02:09:50Z",
+  "last_seen": "2026-12-22T14:08:50Z",
   "price": "3 chaos",
   "price_div": 0.12186000000000001,
   "qf_div": null,
   "qp_div": null,
-  "repriced": false,
+  "repriced": true,
   "template": null
  },
  "c50434836c9a9338b3698a5d7e4aec3778135203a66046aec790ac1806edf33d": {
@@ -651,12 +706,12 @@
  "cde1a736738215fa795af0a88e4da88373991fa41bdd30cb6c78b4d066afd005": {
   "first_seen": "2026-12-22T02:09:50Z",
   "gone": null,
-  "last_seen": "2026-12-22T02:09:50Z",
+  "last_seen": "2026-12-22T14:08:50Z",
   "price": "5 Divine",
   "price_div": 5.0,
   "qf_div": null,
   "qp_div": null,
-  "repriced": false,
+  "repriced": true,
   "template": null
  },
  "d06481ccbfeebaa1ac6d59eb9f1cb838fe29712f716abb972768807af8342eab": {
@@ -673,7 +728,7 @@
  "d29c86eafe270bef8948de258899d9f43e911cae5e97d3509acd3420e649effc": {
   "first_seen": "2026-12-21T02:09:43Z",
   "gone": null,
-  "last_seen": "2026-12-22T02:09:50Z",
+  "last_seen": "2026-12-22T14:08:50Z",
   "price": "10 chaos",
   "price_div": 0.3961,
   "qf_div": null,
@@ -695,7 +750,7 @@
  "dc154318125705a0e0687d66bc888d9c9a856bf16d722593547fe26b68dfde6e": {
   "first_seen": "2026-12-22T02:09:50Z",
   "gone": null,
-  "last_seen": "2026-12-22T02:09:50Z",
+  "last_seen": "2026-12-22T14:08:50Z",
   "price": "6 chaos",
   "price_div": 0.2163,
   "qf_div": null,
@@ -736,9 +791,20 @@
   "repriced": false,
   "template": null
  },
+ "ea1b818935e28f2fc2cb4f4be6d0b6c60102edfcf3d69b0171d8ff9edf8c7deb": {
+  "first_seen": "2026-12-22T14:08:50Z",
+  "gone": null,
+  "last_seen": "2026-12-22T14:08:50Z",
+  "price": "3 Exalted",
+  "price_div": 0.00992423854781934,
+  "qf_div": null,
+  "qp_div": null,
+  "repriced": false,
+  "template": null
+ },
  "f3cf24e0f623c7bd741a6c84e73f8d62f77695b3c900495aaca688ba7f8db85e": {
   "first_seen": "2026-12-21T02:09:43Z",
-  "gone": null,
+  "gone": "2026-12-22T14:08:50Z",
   "last_seen": "2026-12-22T02:09:50Z",
   "price": "2 chaos",
   "price_div": 0.07922,
@@ -772,7 +838,7 @@
  "fdac3d9b1e247f91925c4ce3762a8b7a4c6a65bee9f40385c548ba45ec57789b": {
   "first_seen": "2026-12-21T02:09:43Z",
   "gone": null,
-  "last_seen": "2026-12-22T02:09:50Z",
+  "last_seen": "2026-12-22T14:08:50Z",
   "price": "5 chaos",
   "price_div": 0.19805,
   "qf_div": null,

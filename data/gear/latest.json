@@ -9,9 +9,9 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-22T19:57:34Z",
+  "fetched_at": "2026-12-23T18:00:24Z",
   "league": "Conquerors of Wraeclast",
-  "level": 88
+  "level": 90
  },
  "current": {
   "Amulet": {
@@ -52,28 +52,26 @@
    "rarity": "UNIQUE"
   },
   "Body Armour": {
-   "base": "Umbral Garb",
+   "base": "Sleek Jacket",
    "class": "Body Armour",
    "explicits": [
-    "+148 to Evasion Rating",
-    "+45 to maximum Energy Shield",
-    "+27% to Fire Resistance",
-    "+21% to Cold Resistance",
-    "Gain Deflection Rating equal to 23% of Evasion Rating",
-    "41% increased Evasion and Energy Shield",
-    "+43 to maximum Life",
-    "77% increased Evasion and Energy Shield",
-    "18% increased Armour, Evasion and Energy Shield",
-    "50% reduced effect of Curses on you",
-    "Bonded: +20 to maximum Life",
-    "Bonded: +20 to maximum Mana",
-    "Bonded: 8% increased Curse Magnitudes"
+    "{fractured}+22% to Fire Resistance",
+    "+158 to Evasion Rating",
+    "+48 to maximum Energy Shield",
+    "+51 to Spirit",
+    "+21% to Lightning Resistance",
+    "Gain Deflection Rating equal to 17% of Evasion Rating",
+    "{desecrated}108% increased Evasion and Energy Shield"
    ],
-   "ilvl": 78,
+   "ilvl": 79,
    "implicits": [
-    "Gain Accuracy Rating equal to your Intelligence"
+    "{enchant}{rune}18% increased Armour, Evasion and Energy Shield",
+    "{enchant}{rune}Bonded: +20 to maximum Life",
+    "{enchant}{rune}Bonded: +20 to maximum Mana",
+    "{enchant}{rune}50% reduced effect of Curses on you",
+    "{enchant}{rune}Bonded: 8% increased Curse Magnitudes"
    ],
-   "name": "Rune Keep",
+   "name": "Maelstrom Wrap",
    "rarity": "RARE"
   },
   "Boots": {
@@ -269,19 +267,19 @@
    "base": "Honed Dagger",
    "class": "Dagger",
    "explicits": [
-    "38% increased Physical Damage",
-    "Adds 27 to 55 Physical Damage",
-    "Adds 65 to 93 Cold Damage",
-    "+89 to Accuracy Rating",
-    "+3 to Level of all Melee Skills",
-    "Gain 43 Mana per enemy killed",
+    "Adds 4 to 142 Lightning Damage",
+    "Adds 35 to 46 Physical Damage",
+    "Leeches 7.76% of Physical Damage as Mana",
+    "39% increased Critical Hit Chance",
+    "20% increased Physical Damage",
+    "+33 to Accuracy Rating",
     "25% increased Attack Speed",
     "18% increased Physical Damage",
     "Bonded: 20% increased effect of Fully Broken Armour"
    ],
-   "ilvl": 82,
+   "ilvl": 80,
    "implicits": [],
-   "name": "Apocalypse Thirst",
+   "name": "Blood Impaler",
    "rarity": "RARE"
   },
   "Weapon 1 Swap": {
@@ -307,19 +305,19 @@
    "base": "Honed Dagger",
    "class": "Dagger",
    "explicits": [
-    "Adds 4 to 142 Lightning Damage",
-    "Adds 35 to 46 Physical Damage",
-    "Leeches 7.76% of Physical Damage as Mana",
-    "39% increased Critical Hit Chance",
-    "20% increased Physical Damage",
-    "+33 to Accuracy Rating",
+    "38% increased Physical Damage",
+    "Adds 27 to 55 Physical Damage",
+    "Adds 65 to 93 Cold Damage",
+    "+89 to Accuracy Rating",
+    "+3 to Level of all Melee Skills",
+    "Gain 43 Mana per enemy killed",
     "25% increased Attack Speed",
     "18% increased Physical Damage",
     "Bonded: 20% increased effect of Fully Broken Armour"
    ],
-   "ilvl": 80,
+   "ilvl": 82,
    "implicits": [],
-   "name": "Blood Impaler",
+   "name": "Apocalypse Thirst",
    "rarity": "RARE"
   },
   "Weapon 2 Swap": {
@@ -534,7 +532,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 43.0,
+       "current": null,
        "need": "≥60",
        "need_level": 33,
        "stat": "explicit.stat_3299347043",
@@ -638,7 +636,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": 27.0,
+         "current": 22.0,
          "need": "≥20",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -705,7 +703,7 @@
         },
         {
          "affix": "suffix",
-         "current": 21.0,
+         "current": null,
          "need": "≥20",
          "need_level": 26,
          "stat": "explicit.stat_4220027924",
@@ -772,7 +770,7 @@
         },
         {
          "affix": "suffix",
-         "current": null,
+         "current": 21.0,
          "need": "≥20",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -838,7 +836,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 27.0,
+       "current": 22.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,

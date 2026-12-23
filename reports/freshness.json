@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-22T20:03Z",
+ "checked_at": "2026-12-23T07:53Z",
  "where": "GitHub Actions",
  "results": [
   {
@@ -86,7 +86,7 @@
     "docs/book"
    ],
    "current": "667a34877d48",
-   "upstream": "3f629b5155a5",
+   "upstream": "0a952c2847ac",
    "action": "交易网站元数据变了(Mac 每轮刷新 data/ref),按 docs/book/维护.md 刷新说明书。",
    "status": "落后"
   },
@@ -100,7 +100,7 @@
     "poe2radar.filtergen",
     "poe2radar.sample"
    ],
-   "current": "2026-12-22T14:06Z(6 小时前)",
+   "current": "2026-12-23T02:05Z(6 小时前)",
    "upstream": "≤30 小时",
    "status": "最新"
   },
@@ -112,7 +112,7 @@
     "过滤器价位档",
     "摘要 Divine 锚"
    ],
-   "current": "2026-12-22T16:42Z(3 小时前)",
+   "current": "2026-12-23T05:55Z(2 小时前)",
    "upstream": "≤9 小时",
    "status": "最新"
   },
@@ -147,8 +147,8 @@
     "poe2radar.simulate(Mac 本机)"
    ],
    "current": "3d6df1a6",
-   "upstream": "4ca8cb203a52",
-   "note": "上游比我们多 81 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。",
+   "upstream": "253ac8a8f8c1",
+   "note": "上游比我们多 88 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。",
    "status": "等上游"
   },
   {

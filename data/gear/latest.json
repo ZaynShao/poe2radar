@@ -2973,7 +2973,10 @@
        "zh": null
       }
      ],
-     "price": null,
+     "price": {
+      "source": "模板 base-spectral-kris(白板快卖价)",
+      "white_qf_div": 0.03820040744672936
+     },
      "zh": "靈體曲刃"
     }
    ],

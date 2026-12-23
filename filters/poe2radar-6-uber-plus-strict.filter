@@ -1,6 +1,6 @@
 #==============================================================================
 # poe2radar 规则层(自动生成,勿手改;改 strategy/ 下的 YAML)
-# strategy-version: 0430739a88cb  rules: 26
+# strategy-version: b8dd9248847c  rules: 26
 # prices: Conquerors of Wraeclast @ 2026-12-23T02:05:33Z(poe.ninja)
 # 样式 = 类别主色 × 价位档(S/A/B/C,T1/T2/T3 同 S/A/B);图例 reports/filter-legend.html;其余样式来自下方 NeverSink
 #==============================================================================
@@ -222,7 +222,7 @@ Show # poe2radar:price-base-b-i82 tier=B cat=rare conf=price
 
 Show # poe2radar:price-base-c-i82 tier=C cat=rare conf=price
 	Rarity Normal
-	BaseType == "Amethyst Ring" "Blacksteel Sabatons" "Crescent Dagger" "Daggerfoot Shoes" "Desolate Crossbow" "Falconer's Jacket" "Imperial Greathelm" "Kamasan Tiara" "Lunar Amulet" "Obliterator Bow" "Pearl Ring" "Sleek Jacket" "Unset Ring"
+	BaseType == "Amethyst Ring" "Blacksteel Sabatons" "Crescent Dagger" "Daggerfoot Shoes" "Desolate Crossbow" "Falconer's Jacket" "Imperial Greathelm" "Kamasan Tiara" "Lunar Amulet" "Mechanised Trap" "Obliterator Bow" "Ornate Knife" "Pearl Ring" "Ritual Dagger" "Siege Crossbow" "Sleek Jacket" "Slipstrike Vest" "Spectral Kris" "Storm Dagger" "Unset Ring"
 	ItemLevel >= 82
 	SetFontSize 34
 	SetTextColor 192 182 88 230

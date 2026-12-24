@@ -9,9 +9,9 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-24T17:56:59Z",
+  "fetched_at": "2026-12-24T20:05:24Z",
   "league": "Conquerors of Wraeclast",
-  "level": 90
+  "level": 91
  },
  "current": {
   "Amulet": {
@@ -34,23 +34,23 @@
    "rarity": "RARE"
   },
   "Belt": {
-   "base": "Mail Belt",
+   "base": "Plate Belt",
    "class": "Belt",
    "explicits": [
-    "5% increased Movement Speed",
-    "-11 to Strength",
-    "+27 to Dexterity",
-    "33% increased Life and Mana Recovery from Flasks",
-    "You are Cursed with Despair",
-    "You count as on Low Life"
+    "{fractured}17% increased bonuses gained from right Equipped Ring",
+    "+148 to Armour",
+    "+60 to maximum Mana",
+    "+37% to Cold Resistance",
+    "+42% to Lightning Resistance",
+    "7 to 10 Physical Thorns damage"
    ],
-   "ilvl": 80,
+   "ilvl": 82,
    "implicits": [
-    "10% reduced Flask Charges used",
+    "+145 to Armour",
     "Has 2 Charm Slots"
    ],
-   "name": "Coward's Legacy",
-   "rarity": "UNIQUE"
+   "name": "Wrath Snare",
+   "rarity": "RARE"
   },
   "Body Armour": {
    "base": "Grand Regalia",
@@ -233,33 +233,35 @@
    "rarity": "MAGIC"
   },
   "Ring 1": {
-   "base": "Prismatic Ring",
+   "base": "Abyssal Signet",
    "class": "Ring",
    "explicits": [
-    "Adds 11 to 20 Physical Damage to Attacks",
-    "Adds 5 to 10 Cold damage to Attacks",
-    "Adds 1 to 53 Lightning damage to Attacks",
-    "19% increased Cast Speed",
-    "+33 to Intelligence",
-    "+8% to all Elemental Resistances"
+    "Gain 11% of Damage as Extra Fire Damage",
+    "31% increased Evasion Rating",
+    "39% increased Critical Hit Chance",
+    "6% increased Strength",
+    "Gain Deflection Rating equal to 17% of Evasion Rating",
+    "20% reduced Presence Area of Effect",
+    "21% reduced Light Radius",
+    "100% increased Magnitude of Abyssal Wasting you inflict"
    ],
-   "ilvl": 81,
+   "ilvl": 82,
    "implicits": [
-    "+10% to all Elemental Resistances"
+    "Inflict Abyssal Wasting on Hit"
    ],
-   "name": "Corpse Twirl",
-   "rarity": "RARE"
+   "name": "Grip of Kulemak",
+   "rarity": "UNIQUE"
   },
   "Ring 2": {
    "base": "Ruby Ring",
    "class": "Ring",
    "explicits": [
     "Adds 15 to 21 Physical Damage to Attacks",
-    "Adds 2 to 47 Lightning damage to Attacks",
+    "Adds 2 to 52 Lightning damage to Attacks",
     "+87 to maximum Mana",
     "+15 to Dexterity",
     "+43% to Fire Resistance",
-    "+26% to Lightning Resistance"
+    "+28% to Lightning Resistance"
    ],
    "ilvl": 82,
    "implicits": [
@@ -1770,7 +1772,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 11.0,
+       "current": null,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_3032590688",
@@ -2430,7 +2432,7 @@
         },
         {
          "affix": "suffix",
-         "current": 26.0,
+         "current": 28.0,
          "need": "≥20",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",

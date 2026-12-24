@@ -523,6 +523,34 @@
     "divine": 1.0,
     "exalted": 0.0031964929311758456
    }
+  },
+  {
+   "capped": false,
+   "div_ex": 309.1929385769744,
+   "errors": [],
+   "rate": {
+    "fetch": {
+     "x-rate-limit-ip": "5:10:60,15:60:300,30:300:1800,600:21600:3600",
+     "x-rate-limit-ip-state": "1:10:0,1:60:0,1:300:0,9:21600:0",
+     "x-rate-limit-policy": "trade-search-request-limit",
+     "x-rate-limit-rules": "Ip"
+    },
+    "search": {
+     "x-rate-limit-ip": "5:10:60,15:60:300,30:300:1800,600:21600:3600",
+     "x-rate-limit-ip-state": "1:10:0,1:60:0,1:300:0,9:21600:0",
+     "x-rate-limit-policy": "trade-search-request-limit",
+     "x-rate-limit-rules": "Ip"
+    }
+   },
+   "requests": 2,
+   "results": [],
+   "stopped": "NetworkError: URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+   "ts": "2026-12-24T08:05:22Z",
+   "unit_div": {
+    "chaos": 0.04126554038156884,
+    "divine": 1.0,
+    "exalted": 0.003234226514364743
+   }
   }
  ]
 }

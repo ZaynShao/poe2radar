@@ -2109,3 +2109,27 @@ entries:
   status: 有效
   refs: ["Prospero's Coin", Lurk in the Shadows, Sustainable Practices]
   applies_to: [qa]
+
+- id: KN-0187
+  claim: 1.0.1 修复嗜血潛獵（Bloodstalker）可能迟迟不触发的问题；死亡之触（Deathtouched）目标由其他人击杀时也可触发 Death's Dagger。
+  why: GGG 正式补丁说明。死亡之触目标这一前提仍在；公告没有说任意附近敌人死亡均触发，也没有同步放宽治疗或冷却重置的归属条件。另修复存在击杀效果触发两次时治疗没有结算两次的问题，并让两次匕首触发错开。与 KN-0121 的 1.0.0 视频观察分开引用。低频清图先在同阶、相近怪群密度、未开日蚀的首包测试施放到第一次连锁的延迟及是否需要补刀；实际触发频率和清图增益未实测。
+  confidence: 官方
+  evidence:
+    - {type: url, ref: 'https://pathofexile2.com/community/post/24252', date: '2026-12-24'}
+  game_version: 1.0.1
+  checked: '2026-12-24'
+  status: 有效
+  refs: [Bloodstalker, First Blood, "Death's Dagger"]
+  applies_to: [qa]
+
+- id: KN-0188
+  claim: 1.0.1 修复进入新区时最大黑暗可能重置为 30 的错误。
+  why: GGG 正式补丁说明；修复的是容量错误，不是黑暗恢复速度或荣耀获取机制。KN-0186 的新硬币上限应按与现装的容量净差、舍弃的其他词缀以及日蚀循环消耗共同评估，不能直接将 +7 最大黑暗称作每秒恢复 +7。实际跨区保留及持续时间未在游戏验证。
+  confidence: 官方
+  evidence:
+    - {type: url, ref: 'https://pathofexile2.com/community/post/24252', date: '2026-12-24'}
+  game_version: 1.0.1
+  checked: '2026-12-24'
+  status: 有效
+  refs: [Eclipse, "Prospero's Coin", Lurk in the Shadows]
+  applies_to: [qa]

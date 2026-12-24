@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-24T02:05Z",
+ "checked_at": "2026-12-24T07:55Z",
  "where": "GitHub Actions",
  "results": [
   {
@@ -9,10 +9,10 @@
     "data/ref/game_version.json",
     "docs/kb(知识库“版本落后”提醒)"
    ],
-   "current": "1.0.0b Hotfix 2",
-   "upstream": "1.0.1 Hotfix 2",
+   "current": "1.0.1",
+   "upstream": "1.0.1 Hotfix 4",
    "action": "读官方补丁说明,改 data/ref/game_version.json:version 写三段(热修不升三段号),patch 写完整热修号 (如“1.0.0 Hotfix 5”);补丁改到数值的,把相关 KN 标“可能过期”。三段号变了,摘要的知识库版本落后提醒会自动列出要复核的条目。",
-   "note": "各上游:poepatchnotes.com 1.0.1 Hotfix 2;poe2k.com 1.0.0c Hotfix 5。",
+   "note": "各上游:poepatchnotes.com 1.0.1 Hotfix 4;poe2k.com 1.0.0c Hotfix 5。",
    "status": "落后"
   },
   {
@@ -37,7 +37,7 @@
     "data/ref/book(交易编号)"
    ],
    "current": "8b7f8153c5a6",
-   "upstream": "e9ff859f941d",
+   "upstream": "7d50c53db7b3",
    "action": "PoB2 dev 的主词条表变了:把 scripts/book_interim/README.md 第 2 步钉的提交换成 dev 最新,按过渡做法重新生成说明书, 看“无交易编号的词缀”数有没有下降;然后把这里的 current 改成新文件的 sha256(钉在 868135a 时的值见 git 历史)。",
    "status": "落后"
   },
@@ -86,7 +86,7 @@
     "docs/book"
    ],
    "current": "667a34877d48",
-   "upstream": "6d7e59b78eba",
+   "upstream": "118ff2a14af9",
    "action": "交易网站元数据变了(Mac 每轮刷新 data/ref),按 docs/book/维护.md 刷新说明书。",
    "status": "落后"
   },
@@ -100,7 +100,7 @@
     "poe2radar.filtergen",
     "poe2radar.sample"
    ],
-   "current": "2026-12-23T08:05Z(18 小时前)",
+   "current": "2026-12-24T02:05Z(6 小时前)",
    "upstream": "≤30 小时",
    "status": "最新"
   },
@@ -112,7 +112,7 @@
     "过滤器价位档",
     "摘要 Divine 锚"
    ],
-   "current": "2026-12-24T02:05Z(0 小时前)",
+   "current": "2026-12-24T02:05Z(6 小时前)",
    "upstream": "≤9 小时",
    "status": "最新"
   },
@@ -148,8 +148,8 @@
     "poe2radar.simulate(Mac 本机)"
    ],
    "current": "3d6df1a6",
-   "upstream": "253ac8a8f8c1",
-   "note": "上游比我们多 88 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。",
+   "upstream": "3efe42db984f",
+   "note": "上游比我们多 130 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。",
    "status": "等上游"
   },
   {
@@ -160,7 +160,7 @@
     "research/assassin_dmg_model.py"
    ],
    "current": "95be1a7d4014",
-   "upstream": "3fa51abb7bd0",
+   "upstream": "c03a9d305b81",
    "action": "从 PoB2 dev 新的 src/TreeData/1_0/tree.lua 重新生成 research/data/shadow_passive_tree_1_0.json(_meta 写新提交号), 重跑 research/assassin_dmg_model.py 看结论变没变,再把这里的 current 改成新文件的 sha256。",
    "status": "落后"
   }

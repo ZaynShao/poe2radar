@@ -1,6 +1,6 @@
 #==============================================================================
 # poe2radar 规则层(自动生成,勿手改;改 strategy/ 下的 YAML)
-# strategy-version: afee0b368588  rules: 26
+# strategy-version: e4c419eae1e3  rules: 26
 # prices: Conquerors of Wraeclast @ 2026-12-24T14:05:35Z(poe.ninja)
 # 样式 = 类别主色 × 价位档(S/A/B/C,T1/T2/T3 同 S/A/B);图例 reports/filter-legend.html;其余样式来自下方 NeverSink
 #==============================================================================
@@ -8,7 +8,7 @@ Show # poe2radar:gear-weapon-mods tier=S cat=gear conf=high
 	Identified True
 	Rarity Magic Rare
 	Class == "Daggers"
-	HasExplicitMod >=1 "Merciless" "Flaring"
+	HasExplicitMod >=1 "Merciless" "Tyrannical" "Cruel" "Flaring" "Tempered" "Razor-sharp"
 	SetFontSize 45
 	SetTextColor 20 16 10 255
 	SetBackgroundColor 94 240 138 255
@@ -21,7 +21,7 @@ Show # poe2radar:gear-weapon-unid tier=S cat=gear conf=high
 	Identified False
 	Rarity Rare
 	Class == "Daggers"
-	ItemLevel >= 75
+	ItemLevel >= 60
 	UnidentifiedItemTier >= 4
 	SetFontSize 45
 	SetTextColor 20 16 10 255

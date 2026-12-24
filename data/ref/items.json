@@ -3214,6 +3214,9 @@
      "type": "Runeforged Destroyer Mitts"
     },
     {
+     "type": "Runemastered Destroyer Mitts"
+    },
+    {
      "type": "Ringmail Gauntlets"
     },
     {
@@ -3641,6 +3644,9 @@
     },
     {
      "type": "Runeforged Shaded Mask"
+    },
+    {
+     "type": "Runemastered Shaded Mask"
     },
     {
      "type": "Death Mask"
@@ -4313,6 +4319,9 @@
     },
     {
      "type": "Runeforged Laminate Buckler"
+    },
+    {
+     "type": "Runemastered Laminate Buckler"
     },
     {
      "type": "Splintered Tower Shield"
@@ -6158,6 +6167,14 @@
      "flags": {
       "unique": true
      },
+     "name": "Fidelio",
+     "text": "Fidelio Runemastered Shaded Mask",
+     "type": "Runemastered Shaded Mask"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
      "name": "Forbidden Gaze",
      "text": "Forbidden Gaze Chain Tiara",
      "type": "Chain Tiara"
@@ -7717,6 +7734,14 @@
      "flags": {
       "unique": true
      },
+     "name": "Stalwart Ode",
+     "text": "Stalwart Ode Runemastered Laminate Buckler",
+     "type": "Runemastered Laminate Buckler"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
      "name": "Starkonja's Head",
      "text": "Starkonja's Head Leatherbound Hood",
      "type": "Leatherbound Hood"
@@ -7912,6 +7937,14 @@
      "name": "The Celestial Brace",
      "text": "The Celestial Brace Destroyer Mitts",
      "type": "Destroyer Mitts"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
+     "name": "The Celestial Brace",
+     "text": "The Celestial Brace Runemastered Destroyer Mitts",
+     "type": "Runemastered Destroyer Mitts"
     },
     {
      "flags": {
@@ -16558,14 +16591,6 @@
       "unique": true
      },
      "name": "INCOMPLETE",
-     "text": "INCOMPLETE Holy Flail",
-     "type": "Holy Flail"
-    },
-    {
-     "flags": {
-      "unique": true
-     },
-     "name": "INCOMPLETE",
      "text": "INCOMPLETE Chain Flail",
      "type": "Chain Flail"
     },
@@ -16574,8 +16599,8 @@
       "unique": true
      },
      "name": "INCOMPLETE",
-     "text": "INCOMPLETE Broadsword",
-     "type": "Broadsword"
+     "text": "INCOMPLETE Holy Flail",
+     "type": "Holy Flail"
     },
     {
      "flags": {
@@ -16584,6 +16609,14 @@
      "name": "INCOMPLETE",
      "text": "INCOMPLETE Splitting Greataxe",
      "type": "Splitting Greataxe"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
+     "name": "INCOMPLETE",
+     "text": "INCOMPLETE Broadsword",
+     "type": "Broadsword"
     },
     {
      "flags": {

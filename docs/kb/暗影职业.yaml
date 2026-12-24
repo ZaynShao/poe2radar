@@ -1962,6 +1962,7 @@ entries:
 - id: KN-0141
   claim: KSC 小波的 T15 展示确认成型刺客可用日蝕加冰霜之捷推图，操作是位移与伏击交替；视频内无须靠冰捷清怪也能在一场首领开局从零荣耀进入日蝕爆发。
   why: 约 00:37–01:10 可见清怪，作者指出冰捷吃怪群密度且非伏击伤害低，伏击持续时间关键。01:10–01:44 作者说明生命药剂触发腰带的荣耀生成，以手套 +50% 荣耀获取放大；他报每口基础 50、放大后 75，隐匿连耗生命辅助以制造可喝药的窗口。01:44–02:02 可见无荣耀开战、先攻击造影、位移并喝药、荣耀就绪后开大接背刺。50/75 属作者口述，不是无其他来源的药剂 A/B；与 KN-0137 按 4 秒推算 40/60 不同，不能确定结算跳数、药剂窗口或是否混入别的来源。手套数值吻合 Rune of Renown，腰带机制吻合梅吉諾德的力量泉源，视频未出可辨物品词条，腰带与手套具体识别仍是推定。玩家 12-15 补充确认视频中的冰匕首为寒冬嚙蝕，来源是玩家确认而非 Dot 从画面辨认。另据物品和关键词数据，必冻只绑定该武器的起手打擊，按命中前生命判定，普通／魔法／稀有／传奇基础门槛 65%／80%／90%／95%，不是仅限满血。夜刃双持伏击的两次命中顺序、致死一击能否同时击碎未验证；夜刃本身有死亡爆炸，不能仅凭画面爆炸认定触发冰捷。没有整图覆盖率、长期无小怪王续航、清图技能的准确连接或極圈装备核验；不可把同一段实战外推为 52 级起步门槛、所有图全程无间断，或冰捷独自支持日蝕续航。
+    待核：1.0.1 后寒冬嚙蝕每个敌人只能必冻一次，旧版循环须重验（KN-0184）。
   confidence: 实测
   evidence:
   - {type: url, ref: 'https://www.bilibili.com/video/BV1AYCRzHEsD/?t=37', n: 1, date: '2026-12-14'}
@@ -1971,7 +1972,7 @@ entries:
   - {type: url, ref: 'https://poe2db.tw/tw/Blade_of_Night', date: '2026-12-15'}
   game_version: 1.0.0
   checked: '2026-12-14'
-  status: 有效
+  status: 可能过期
   refs: [Eclipse, Herald of Ice, Meginord's Girdle, Rune of Renown, "Winter's Bite", Blade of Night]
   applies_to: [qa]
 
@@ -2071,3 +2072,40 @@ entries:
   status: 有效
   refs: [Greater Storm Rune, Perfect Storm Rune, "Artificer's Orb"]
   applies_to: [gear_targets, qa]
+
+
+- id: KN-0184
+  claim: 1.0.1 起寒冬嚙蝕（Winter's Bite）对同一个敌人的必定冰冻只可触发一次。
+  why: GGG 正式补丁说明的传奇物品改动。旧版依靠重复起手必冻同一敌人的假设不能再使用；首次冰冻、自然冰冻以及群怪清图中的实际冰捷覆盖率分别待核，不据此判定当前双稀有匕首需要换装。
+  confidence: 官方
+  evidence:
+    - {type: url, ref: 'https://pathofexile2.com/community/post/24252', date: '2026-12-24'}
+  game_version: 1.0.1
+  checked: '2026-12-24'
+  status: 有效
+  refs: ["Winter's Bite", Herald of Ice]
+  applies_to: [qa]
+
+- id: KN-0185
+  claim: 1.0.1 移除灵魂收集者（Soul Collector）连杀数带来的非预期隐藏伤害与移速增益，改为明确里程碑。
+  why: GGG 正式补丁说明，150 连杀给 30% increased Damage，200 连杀给范围内敌人 4 秒 Haunted，350 连杀击杀时 Intimidates 范围敌人，450 连杀给 10% increased Movement Speed；同一地图实例离开后再回可保留连杀里程碑。具体当前角色升华及常驻计入情况待核，不能把 increased 当 more 或将里程碑当无条件生效。
+  confidence: 官方
+  evidence:
+    - {type: url, ref: 'https://pathofexile2.com/community/post/24252', date: '2026-12-24'}
+  game_version: 1.0.1
+  checked: '2026-12-24'
+  status: 有效
+  refs: [Soul Collector]
+  applies_to: [qa]
+
+- id: KN-0186
+  claim: 1.0.1 提高多个普洛斯彼罗硬币的词缀数值，公告明确这些改动不自动升级已有硬币。
+  why: GGG 正式补丁说明，新硬币 Lurk in the Shadows 最大黑暗由 4–5 提高至 5–7；Sustainable Practices 由 15–20% 闪避值提供元素伤害减免提升至 25–30%；Consideration 的精魂词缀由 8% 提升为 8–12%。现有硬币仍按实际词条，不直接假定增益，交易候选需重新检查。
+  confidence: 官方
+  evidence:
+    - {type: url, ref: 'https://pathofexile2.com/community/post/24252', date: '2026-12-24'}
+  game_version: 1.0.1
+  checked: '2026-12-24'
+  status: 有效
+  refs: ["Prospero's Coin", Lurk in the Shadows, Sustainable Practices]
+  applies_to: [qa]

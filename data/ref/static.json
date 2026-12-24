@@ -133,6 +133,11 @@
      "text": "Cryptic Key"
     },
     {
+     "id": "mark-of-silas",
+     "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0Jsb29kbW9vbkN1cnJlbmN5SXRlbSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/18f951495b/BloodmoonCurrencyItem.png",
+     "text": "Mark of Silas"
+    },
+    {
      "id": "sep",
      "text": ""
     },
@@ -290,9 +295,24 @@
      "text": "Origin Cradle"
     },
     {
+     "id": "ravens-reflection",
+     "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UYW5nYW1henVLZXkiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/cbef895b25/TangamazuKey.png",
+     "text": "Raven's Reflection"
+    },
+    {
      "id": "origin-core",
      "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yU2VlZEVnZ0NvbWJpbmVkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/789160e327/PrecursorSeedEggCombined.png",
      "text": "Origin Core"
+    },
+    {
+     "id": "shattered-triskelion",
+     "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9EYW1hZ2VkS2FsZ3V1cmFuVHJpc2tlbGxpb24iLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1acf3960cf/DamagedKalguuranTriskellion.png",
+     "text": "Shattered Triskelion"
+    },
+    {
+     "id": "the-triskelion-reforged",
+     "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9LYWxndXVyYW5Ucmlza2VsbGlvbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/8a2221960b/KalguuranTriskellion.png",
+     "text": "The Triskelion Reforged"
     },
     {
      "id": "seviras-first-signet",
@@ -400,7 +420,7 @@
      "text": "Sovereign Iron"
     },
     {
-     "id": "crimson-copper",
+     "id": "sanguar-resin",
      "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJSZXNpbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/28a9d4b76a/SanguarResin.png",
      "text": "Sanguar Resin"
     },
@@ -420,7 +440,7 @@
      "text": "Undying Hide"
     },
     {
-     "id": "crimson-leather",
+     "id": "sanguar-thread",
      "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJUaHJlYWQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/0238cb87ab/SanguarThread.png",
      "text": "Sanguar Thread"
     },
@@ -440,7 +460,7 @@
      "text": "Eternal Gold"
     },
     {
-     "id": "crimson-silver",
+     "id": "sanguar-oil",
      "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJPaWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/65eb5ac9e4/SanguarOil.png",
      "text": "Sanguar Oil"
     },
@@ -2511,6 +2531,26 @@
      "text": "Rabbit Idol"
     },
     {
+     "id": "panther-idol",
+     "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVG9ybWVudGVkU3Bpcml0U29ja2V0YWJsZXMvQXptZXJpU29ja2V0YWJsZVBhbnRoZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/81e28aeb30/AzmeriSocketablePanther.png",
+     "text": "Panther Idol"
+    },
+    {
+     "id": "hawk-idol",
+     "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVG9ybWVudGVkU3Bpcml0U29ja2V0YWJsZXMvQXptZXJpU29ja2V0YWJsZUhhd2siLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/da82362302/AzmeriSocketableHawk.png",
+     "text": "Hawk Idol"
+    },
+    {
+     "id": "stoat-idol",
+     "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVG9ybWVudGVkU3Bpcml0U29ja2V0YWJsZXMvQXptZXJpU29ja2V0YWJsZVN0b2F0Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/ce6512360f/AzmeriSocketableStoat.png",
+     "text": "Stoat Idol"
+    },
+    {
+     "id": "bat-idol",
+     "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVG9ybWVudGVkU3Bpcml0U29ja2V0YWJsZXMvSWRvbG9mQmF0Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/52d5209933/IdolofBat.png",
+     "text": "Bat Idol"
+    },
+    {
      "id": "idol-of-sirrius",
      "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVG9ybWVudGVkU3Bpcml0U29ja2V0YWJsZXMvQXptZXJpU29ja2V0YWJsZVdvbGZTcGVjaWFsIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/53db9f9ba3/AzmeriSocketableWolfSpecial.png",
      "text": "Idol of Sirrius"
@@ -3104,6 +3144,16 @@
      "id": "essence-of-the-breach",
      "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9CcmVhY2hFc3NlbmNlIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/60e81fa5eb/BreachEssence.png",
      "text": "Essence of the Breach"
+    },
+    {
+     "id": "essence-of-the-sanguar",
+     "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9TYW5ndWFyRXNzZW5jZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/779e8bde71/SanguarEssence.png",
+     "text": "Essence of the Sanguar"
+    },
+    {
+     "id": "bloodbound-essence",
+     "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9CbG9vZGJvdW5kRXNzZW5jZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/1d6fae9eaf/BloodboundEssence.png",
+     "text": "Bloodbound Essence"
     }
    ],
    "id": "Essences",

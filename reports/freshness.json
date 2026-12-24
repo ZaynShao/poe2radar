@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-24T07:55Z",
+ "checked_at": "2026-12-24T08:05Z",
  "where": "GitHub Actions",
  "results": [
   {
@@ -112,7 +112,7 @@
     "过滤器价位档",
     "摘要 Divine 锚"
    ],
-   "current": "2026-12-24T02:05Z(6 小时前)",
+   "current": "2026-12-24T08:05Z(0 小时前)",
    "upstream": "≤9 小时",
    "status": "最新"
   },
@@ -124,10 +124,9 @@
     "filters/",
     "strategy/bases.yaml"
    ],
-   "current": "1.0.1a",
+   "current": "1.0.3",
    "upstream": "1.0.3",
-   "action": "neversink-watch 会自动开 bot/neversink-<版本> 分支和 PR;审核白装底子增减后合并。没开就从该分支开 PR(AGENTS.md 第 4 条)。",
-   "status": "落后"
+   "status": "最新"
   },
   {
    "id": "pob4agents",
@@ -148,8 +147,8 @@
     "poe2radar.simulate(Mac 本机)"
    ],
    "current": "3d6df1a6",
-   "upstream": "3efe42db984f",
-   "note": "上游比我们多 130 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。",
+   "upstream": "d542fe1053e9",
+   "note": "上游比我们多 131 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。",
    "status": "等上游"
   },
   {

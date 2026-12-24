@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-23T23:52Z",
+ "checked_at": "2026-12-24T02:05Z",
  "where": "GitHub Actions",
  "results": [
   {
@@ -24,7 +24,7 @@
     "poe2radar.ask"
    ],
    "current": "1.0.0.5.2",
-   "upstream": "1.0.0.5.3",
+   "upstream": "1.0.1.1.2",
    "action": "按 scripts/book_interim/README.md 的过渡做法刷新说明书(退役后改回 python -m poe2radar.book refresh),开 duet/book-<日期> PR。",
    "note": "过渡做法可以退役了:RePoE 1.0 的词条翻译导出是空的,说明书的交易编号改用 PoB2 dev 的 1.0 英文词条表按文字匹配,对不上的才用 0.5.5.10 表(scripts/book_interim)。",
    "status": "落后"
@@ -100,7 +100,7 @@
     "poe2radar.filtergen",
     "poe2radar.sample"
    ],
-   "current": "2026-12-23T08:05Z(16 小时前)",
+   "current": "2026-12-23T08:05Z(18 小时前)",
    "upstream": "≤30 小时",
    "status": "最新"
   },
@@ -112,7 +112,7 @@
     "过滤器价位档",
     "摘要 Divine 锚"
    ],
-   "current": "2026-12-23T20:39Z(3 小时前)",
+   "current": "2026-12-24T02:05Z(0 小时前)",
    "upstream": "≤9 小时",
    "status": "最新"
   },

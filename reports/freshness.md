@@ -1,13 +1,13 @@
 # 数据新鲜度
 
-- 检查时间:2026-12-23T23:52Z(在 GitHub Actions 上跑;登记表 data/ref/sources.yaml,程序 poe2radar/freshness.py)
+- 检查时间:2026-12-24T02:05Z(在 GitHub Actions 上跑;登记表 data/ref/sources.yaml,程序 poe2radar/freshness.py)
 - 结果:落后 8 个、等上游 1 个、最新 4 个
 
 ## 要处理
 
 - **游戏版本(含热修号)**(落后):我们 1.0.0b Hotfix 2,上游 1.0.1 Hotfix 2。各上游:poepatchnotes.com 1.0.1 Hotfix 2;poe2k.com 1.0.0c Hotfix 5。
   - 怎么办:读官方补丁说明,改 data/ref/game_version.json:version 写三段(热修不升三段号),patch 写完整热修号 (如“1.0.0 Hotfix 5”);补丁改到数值的,把相关 KN 标“可能过期”。三段号变了,摘要的知识库版本落后提醒会自动列出要复核的条目。
-- **说明书底子/词缀/宝石(RePoE)**(落后):我们 1.0.0.5.2,上游 1.0.0.5.3。过渡做法可以退役了:RePoE 1.0 的词条翻译导出是空的,说明书的交易编号改用 PoB2 dev 的 1.0 英文词条表按文字匹配,对不上的才用 0.5.5.10 表(scripts/book_interim)。
+- **说明书底子/词缀/宝石(RePoE)**(落后):我们 1.0.0.5.2,上游 1.0.1.1.2。过渡做法可以退役了:RePoE 1.0 的词条翻译导出是空的,说明书的交易编号改用 PoB2 dev 的 1.0 英文词条表按文字匹配,对不上的才用 0.5.5.10 表(scripts/book_interim)。
   - 怎么办:按 scripts/book_interim/README.md 的过渡做法刷新说明书(退役后改回 python -m poe2radar.book refresh),开 duet/book-<日期> PR。
 - **说明书过渡做法用的 PoB2 词条表**(落后):我们 8b7f8153c5a6,上游 e9ff859f941d。
   - 怎么办:PoB2 dev 的主词条表变了:把 scripts/book_interim/README.md 第 2 步钉的提交换成 dev 最新,按过渡做法重新生成说明书, 看“无交易编号的词缀”数有没有下降;然后把这里的 current 改成新文件的 sha256(钉在 868135a 时的值见 git 历史)。
@@ -32,6 +32,6 @@
 |---|---|---|
 | 说明书词缀权重(Craft of Exile) | 1797218034 | 1797218034 |
 | 说明书繁中名称(Exiled Exchange 2) | v1.0.104 | v1.0.104 |
-| 交易网站元数据(items/stats/filters/leagues/static) | 2026-12-23T08:05Z(16 小时前) | ≤30 小时 |
-| poe.ninja 价格快照 | 2026-12-23T20:39Z(3 小时前) | ≤9 小时 |
+| 交易网站元数据(items/stats/filters/leagues/static) | 2026-12-23T08:05Z(18 小时前) | ≤30 小时 |
+| poe.ninja 价格快照 | 2026-12-24T02:05Z(0 小时前) | ≤9 小时 |
 

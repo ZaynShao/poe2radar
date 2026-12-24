@@ -9,27 +9,28 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-24T10:39:22Z",
+  "fetched_at": "2026-12-24T17:56:59Z",
   "league": "Conquerors of Wraeclast",
   "level": 90
  },
  "current": {
   "Amulet": {
-   "base": "Azure Amulet",
+   "base": "Portent Amulet",
    "class": "Amulet",
    "explicits": [
-    "+70 to maximum Energy Shield",
-    "+117 to maximum Mana",
-    "+39 to Spirit",
-    "+2 to Level of all Melee Skills",
-    "+23% to Cold Resistance",
-    "+29% to Lightning Resistance"
+    "{fractured}33% increased maximum Energy Shield",
+    "{crafted}{fractured}+20% to Maximum Quality",
+    "17% increased Rarity of Items found",
+    "+4 to Level of all Melee Skills",
+    "{desecrated}+30 to Spirit"
    ],
-   "ilvl": 81,
+   "ilvl": 80,
    "implicits": [
-    "28% increased Mana Regeneration Rate"
+    "{enchant}Allocates Prospero's Due",
+    "-1 Suffix Modifier allowed",
+    "Grants Skill: Level 19 Cloak of Darkness"
    ],
-   "name": "Damnation Charm",
+   "name": "Damnation Locket",
    "rarity": "RARE"
   },
   "Belt": {
@@ -52,27 +53,31 @@
    "rarity": "UNIQUE"
   },
   "Body Armour": {
-   "base": "Sleek Jacket",
+   "base": "Grand Regalia",
    "class": "Body Armour",
    "explicits": [
-    "{fractured}+22% to Fire Resistance",
-    "+158 to Evasion Rating",
-    "+48 to maximum Energy Shield",
-    "+51 to Spirit",
-    "+21% to Lightning Resistance",
-    "Gain Deflection Rating equal to 17% of Evasion Rating",
-    "{desecrated}108% increased Evasion and Energy Shield"
+    "349% increased Armour, Evasion and Energy Shield",
+    "+12% to Chaos Resistance per Socket filled",
+    "12% increased Global Armour, Evasion and Energy Shield per Socket filled",
+    "+10% to all Elemental Resistances per Socket filled"
    ],
-   "ilvl": 79,
+   "ilvl": 84,
    "implicits": [
-    "{enchant}{rune}18% increased Armour, Evasion and Energy Shield",
+    "{enchant}{rune}+30 to Armour",
+    "{enchant}{rune}+30 to Evasion Rating",
+    "{enchant}{rune}+10 to maximum Energy Shield",
     "{enchant}{rune}Bonded: +20 to maximum Life",
     "{enchant}{rune}Bonded: +20 to maximum Mana",
+    "{enchant}{rune}Bonded: +12% to Cold Resistance",
+    "{enchant}{rune}30% increased Energy Shield Recharge Rate",
     "{enchant}{rune}50% reduced effect of Curses on you",
-    "{enchant}{rune}Bonded: 8% increased Curse Magnitudes"
+    "{enchant}{rune}Bonded: 8% increased Curse Magnitudes",
+    "{enchant}{rune}Bonded: Gain additional Ailment Threshold equal to 50% of maximum Energy Shield",
+    "{enchant}{rune}10% increased Deflection Rating",
+    "{enchant}{rune}Bonded: Gain additional Stun Threshold equal to 50% of maximum Energy Shield"
    ],
-   "name": "Maelstrom Wrap",
-   "rarity": "RARE"
+   "name": "Morior Invictus",
+   "rarity": "UNIQUE"
   },
   "Boots": {
    "base": "Wanderer Shoes",
@@ -164,22 +169,22 @@
    "rarity": "MAGIC"
   },
   "Gloves": {
-   "base": "Sirenscale Gloves",
+   "base": "Grim Gloves",
    "class": "Gloves",
    "explicits": [
-    "Adds 10 to 23 Physical Damage to Attacks",
-    "+80 to maximum Mana",
-    "22% increased Critical Hit Chance",
-    "7% increased Attack Speed",
-    "+16% to Lightning Resistance",
-    "{desecrated}96% increased Energy Shield"
+    "+43 to maximum Energy Shield",
+    "Adds 19 to 26 Physical Damage to Attacks",
+    "Adds 13 to 25 Fire damage to Attacks",
+    "26% increased Critical Hit Chance",
+    "+31% to Lightning Resistance",
+    "Leech 7.7% of Physical Attack Damage as Mana"
    ],
    "ilvl": 80,
    "implicits": [
     "{enchant}{rune}Bonded: Banner Skills have 20% increased Aura Magnitudes",
     "{enchant}{rune}50% increased Glory generation"
    ],
-   "name": "Ghoul Palm",
+   "name": "Beast Palm",
    "rarity": "RARE"
   },
   "Helmet": {
@@ -267,19 +272,18 @@
    "base": "Honed Dagger",
    "class": "Dagger",
    "explicits": [
-    "Adds 4 to 142 Lightning Damage",
-    "Adds 35 to 46 Physical Damage",
-    "Leeches 7.76% of Physical Damage as Mana",
-    "39% increased Critical Hit Chance",
-    "20% increased Physical Damage",
-    "+33 to Accuracy Rating",
-    "25% increased Attack Speed",
+    "142% increased Physical Damage",
+    "Adds 85 to 113 Fire Damage",
+    "17% increased Attack Speed",
+    "+2 to Level of all Melee Skills",
+    "45% increased Critical Hit Chance",
+    "76% increased damage with Shades",
     "18% increased Physical Damage",
     "Bonded: 20% increased effect of Fully Broken Armour"
    ],
-   "ilvl": 80,
+   "ilvl": 81,
    "implicits": [],
-   "name": "Blood Impaler",
+   "name": "Victory Fang",
    "rarity": "RARE"
   },
   "Weapon 1 Swap": {
@@ -386,7 +390,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": 2.0,
+         "current": 4.0,
          "need": "≥1",
          "need_level": 5,
          "stat": "explicit.stat_9187492",
@@ -491,7 +495,7 @@
          "zh": "#最大生命"
         }
        ],
-       "current": 2.0,
+       "current": 4.0,
        "need": "任一",
        "need_level": 5,
        "stat": null,
@@ -635,7 +639,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": 22.0,
+         "current": null,
          "need": "≥20",
          "need_level": 24,
          "stat": "explicit.stat_3372524247",
@@ -769,7 +773,7 @@
         },
         {
          "affix": "suffix",
-         "current": 21.0,
+         "current": null,
          "need": "≥20",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -835,7 +839,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 22.0,
+       "current": null,
        "need": "任一",
        "need_level": 24,
        "stat": null,
@@ -1215,7 +1219,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 10.0,
+       "current": 19.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_3032590688",
@@ -1291,7 +1295,7 @@
        "any_of": [
         {
          "affix": "suffix",
-         "current": 7.0,
+         "current": null,
          "need": "≥5",
          "need_level": 1,
          "stat": "explicit.stat_681332047",
@@ -1403,7 +1407,7 @@
          "zh": "#最大生命"
         }
        ],
-       "current": 7.0,
+       "current": null,
        "need": "任一",
        "need_level": 1,
        "stat": null,

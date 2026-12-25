@@ -1031,6 +1031,12 @@
   "category": "armour",
   "zh": "豪賭"
  },
+ "Gatecrasher": {
+  "base": "Sturdy Crossbow",
+  "base_zh": "堅固十字弓",
+  "category": "weapon",
+  "zh": null
+ },
  "Geofri's Sanctuary": {
   "base": "Revered Vestments",
   "base_zh": "尊敬法衣",
@@ -1084,6 +1090,12 @@
   "base_zh": "毛氈便帽",
   "category": "armour",
   "zh": "金縷帽"
+ },
+ "Goldshaper": {
+  "base": "Construct Hammer",
+  "base_zh": "建造錘",
+  "category": "weapon",
+  "zh": null
  },
  "Goregirdle": {
   "base": "Plate Belt",
@@ -1266,8 +1278,8 @@
   "zh": "希塞格之爪"
  },
  "INCOMPLETE": {
-  "base": "Charred Shortsword",
-  "base_zh": "焦黑短劍",
+  "base": "Dull Hatchet",
+  "base_zh": "鈍斧",
   "category": "weapon",
   "zh": "未完成"
  },
@@ -1944,8 +1956,8 @@
   "zh": "弱化圓飾"
  },
  "Runeseeker's Call": {
-  "base": "Runemastered Runic Fork",
-  "base_zh": "符煉符文尖叉",
+  "base": "Runic Fork",
+  "base_zh": "符文尖叉",
   "category": "weapon",
   "zh": "符文探求者之喚"
  },
@@ -3033,6 +3045,12 @@
   "base": "Ring",
   "base_zh": "戒指",
   "category": "accessory",
+  "zh": null
+ },
+ "Zalatl's Ire": {
+  "base": "Condemned Talisman",
+  "base_zh": "譴責魔符",
+  "category": "weapon",
   "zh": null
  },
  "Zerphi's Genesis": {

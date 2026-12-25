@@ -1,6 +1,6 @@
 # Amulet(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.1.2.2;trade2 be60ab408527
 
 ## 底子
 
@@ -14,6 +14,8 @@
 | Crimson Amulet | 赤紅項鍊 | 1 | — | — | (2-4) Life Regeneration per second | Amulet#1 |
 | Distorted Amulet | 歪曲護身符 | 1 | — | — | -1 Suffix Modifier allowed | Amulet#1 |
 | Dusk Amulet | 幽暗項鍊 | 1 | — | — | +1 Prefix Modifier allowed<br>-1 Suffix Modifier allowed | Amulet#1 |
+| Enriched Bloodstone Amulet | — | 65 | — | — | (5-7)% increased maximum Life | Amulet#1 |
+| Enriched Crimson Amulet | — | 65 | — | — | Regenerate (1.5-3)% of maximum Life per second | Amulet#1 |
 | Gloam Amulet | 黃昏項鍊 | 1 | — | — | -1 Prefix Modifier allowed<br>+1 Suffix Modifier allowed | Amulet#1 |
 | Gold Amulet | 帝金護身符 | 35 | — | — | (12-20)% increased Rarity of Items found | Amulet#1 |
 | Jade Amulet | 翠玉護身符 | 8 | — | — | +(10-15) to Dexterity | Amulet#1 |
@@ -33,7 +35,7 @@
 
 ## 词缀池 Amulet#1
 
-适用底子:Absent Amulet、Amber Amulet、Azure Amulet、Bloodstone Amulet、Corona Amulet、Crimson Amulet、Distorted Amulet、Dusk Amulet、Gloam Amulet、Gold Amulet、Jade Amulet、Lament Amulet、Lapis Amulet、Lunar Amulet、Pearlescent Amulet、Penumbra Amulet、Portent Amulet、Runemastered Veridical Chain、Scarlet Pendant、Solar Amulet、Stellar Amulet、Tenebrous Amulet、Twisted Amulet、Veridical Chain
+适用底子:Absent Amulet、Amber Amulet、Azure Amulet、Bloodstone Amulet、Corona Amulet、Crimson Amulet、Distorted Amulet、Dusk Amulet、Enriched Bloodstone Amulet、Enriched Crimson Amulet、Gloam Amulet、Gold Amulet、Jade Amulet、Lament Amulet、Lapis Amulet、Lunar Amulet、Pearlescent Amulet、Penumbra Amulet、Portent Amulet、Runemastered Veridical Chain、Scarlet Pendant、Solar Amulet、Stellar Amulet、Tenebrous Amulet、Twisted Amulet、Veridical Chain
 
 ### 前缀
 
@@ -171,12 +173,12 @@
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
-| T1 | Incanter's | 75 | (39-45)% increased Spell Damage | 1000 |
-| T2 | Occultist's | 60 | (33-38)% increased Spell Damage | 1000 |
-| T3 | Professor's | 46 | (27-32)% increased Spell Damage | 1000 |
-| T4 | Scholar's | 33 | (21-26)% increased Spell Damage | 1000 |
-| T5 | Adept's | 16 | (15-20)% increased Spell Damage | 1000 |
-| T6 | Apprentice's | 1 | (9-14)% increased Spell Damage | 1000 |
+| T1 | Incanter's | 75 | (42-48)% increased Spell Damage | 1000 |
+| T2 | Occultist's | 60 | (35-41)% increased Spell Damage | 1000 |
+| T3 | Professor's | 46 | (29-34)% increased Spell Damage | 1000 |
+| T4 | Scholar's | 33 | (24-28)% increased Spell Damage | 1000 |
+| T5 | Adept's | 16 | (19-23)% increased Spell Damage | 1000 |
+| T6 | Apprentice's | 1 | (14-18)% increased Spell Damage | 1000 |
 
 ### 后缀
 

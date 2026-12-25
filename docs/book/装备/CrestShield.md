@@ -1,6 +1,6 @@
 # CrestShield(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.1.2.2;trade2 be60ab408527
 
 ## 底子
 
@@ -39,6 +39,7 @@
 | Runeforged Vaal Crest Shield | 符鍛瓦爾紋章盾 | 75 | dexterity 0 intelligence 59 level 75 strength 59 | armour 126-126 block 25 energy_shield 35-35 movement_speed -150 | — | CrestShield#1 |
 | Runeforged Wayward Crest Shield | 符鍛剛愎紋章盾 | 45 | dexterity 0 intelligence 36 level 45 strength 36 | armour 80-80 block 25 energy_shield 23-23 movement_speed -150 | — | CrestShield#1 |
 | Runemastered Blazon Crest Shield | 符煉家徽紋章盾 | 40 | dexterity 0 intelligence 32 level 40 strength 32 | armour 43-43 block 25 energy_shield 13-13 movement_speed -150 | — | CrestShield#1 |
+| Runemastered Deified Crest Shield | — | 65 | dexterity 0 intelligence 50 level 65 strength 50 | armour 56-56 energy_shield 16-16 movement_speed -150 | — | CrestShield#1 |
 | Runemastered Emblem Crest Shield | 符煉徽印紋章盾 | 38 | dexterity 0 intelligence 31 level 38 strength 31 | armour 48-48 block 25 energy_shield 14-14 movement_speed -150 | — | CrestShield#1 |
 | Runemastered Intricate Crest Shield | 符煉錯綜紋章盾 | 65 | dexterity 0 intelligence 50 level 65 strength 50 | armour 78-78 block 25 energy_shield 22-22 movement_speed -150 | — | CrestShield#1 |
 | Runemastered Jingling Crest Shield | 符煉響聲紋章盾 | 38 | dexterity 0 intelligence 31 level 38 strength 31 | armour 41-41 block 25 energy_shield 12-12 movement_speed -150 | — | CrestShield#1 |
@@ -54,7 +55,7 @@
 
 ## 词缀池 CrestShield#1
 
-适用底子:Blacksteel Crest Shield、Blazon Crest Shield、Deified Crest Shield、Dekharan Crest Shield、Descry Crest Shield、Emblem Crest Shield、Empyreal Crest Shield、Engraved Crest Shield、Glowering Crest Shield、Intricate Crest Shield、Jingling Crest Shield、Omen Crest Shield、Painted Crest Shield、Quartered Crest Shield、Runeforged Blacksteel Crest Shield、Runeforged Blazon Crest Shield、Runeforged Deified Crest Shield、Runeforged Dekharan Crest Shield、Runeforged Emblem Crest Shield、Runeforged Empyreal Crest Shield、Runeforged Glowering Crest Shield、Runeforged Intricate Crest Shield、Runeforged Jingling Crest Shield、Runeforged Omen Crest Shield、Runeforged Quartered Crest Shield、Runeforged Sectarian Crest Shield、Runeforged Seer Crest Shield、Runeforged Sekheman Crest Shield、Runeforged Sigil Crest Shield、Runeforged Stoic Crest Shield、Runeforged Vaal Crest Shield、Runeforged Wayward Crest Shield、Runemastered Blazon Crest Shield、Runemastered Emblem Crest Shield、Runemastered Intricate Crest Shield、Runemastered Jingling Crest Shield、Runemastered Omen Crest Shield、Runemastered Sigil Crest Shield、Sectarian Crest Shield、Seer Crest Shield、Sekheman Crest Shield、Sigil Crest Shield、Stoic Crest Shield、Vaal Crest Shield、Wayward Crest Shield
+适用底子:Blacksteel Crest Shield、Blazon Crest Shield、Deified Crest Shield、Dekharan Crest Shield、Descry Crest Shield、Emblem Crest Shield、Empyreal Crest Shield、Engraved Crest Shield、Glowering Crest Shield、Intricate Crest Shield、Jingling Crest Shield、Omen Crest Shield、Painted Crest Shield、Quartered Crest Shield、Runeforged Blacksteel Crest Shield、Runeforged Blazon Crest Shield、Runeforged Deified Crest Shield、Runeforged Dekharan Crest Shield、Runeforged Emblem Crest Shield、Runeforged Empyreal Crest Shield、Runeforged Glowering Crest Shield、Runeforged Intricate Crest Shield、Runeforged Jingling Crest Shield、Runeforged Omen Crest Shield、Runeforged Quartered Crest Shield、Runeforged Sectarian Crest Shield、Runeforged Seer Crest Shield、Runeforged Sekheman Crest Shield、Runeforged Sigil Crest Shield、Runeforged Stoic Crest Shield、Runeforged Vaal Crest Shield、Runeforged Wayward Crest Shield、Runemastered Blazon Crest Shield、Runemastered Deified Crest Shield、Runemastered Emblem Crest Shield、Runemastered Intricate Crest Shield、Runemastered Jingling Crest Shield、Runemastered Omen Crest Shield、Runemastered Sigil Crest Shield、Sectarian Crest Shield、Seer Crest Shield、Sekheman Crest Shield、Sigil Crest Shield、Stoic Crest Shield、Vaal Crest Shield、Wayward Crest Shield
 
 ### 前缀
 

@@ -1,6 +1,6 @@
 # Gloves(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.1.2.2;trade2 be60ab408527
 
 ## 底子
 
@@ -150,6 +150,7 @@
 | Runemastered Bolstered Mitts | 符煉加固長手套 | 38 | dexterity 0 intelligence 0 level 38 strength 48 | armour 80-80 | — | Gloves#4 |
 | Runemastered Buckled Wraps | 符煉帶扣裹手 | 65 | dexterity 44 intelligence 44 level 65 strength 0 | energy_shield 19-19 evasion 61-61 | — | Gloves#3 |
 | Runemastered Burnished Gauntlets | 符煉拋光護手 | 52 | dexterity 36 intelligence 0 level 52 strength 36 | armour 36-36 evasion 33-33 | — | Gloves#6 |
+| Runemastered Destroyer Mitts | — | 65 | dexterity 0 intelligence 0 level 65 strength 80 | armour 195-195 | — | Gloves#4 |
 | Runemastered Doubled Gauntlets | 符煉雙層護手 | 55 | dexterity 38 intelligence 0 level 55 strength 38 | armour 61-61 evasion 56-56 | — | Gloves#6 |
 | Runemastered Embroidered Gloves | 符煉刺繡手套 | 52 | dexterity 0 intelligence 64 level 52 strength 0 | energy_shield 26-26 | — | Gloves#2 |
 | Runemastered Fine Bracers | 符煉精良護腕 | 45 | dexterity 56 intelligence 0 level 45 strength 0 | evasion 52-52 | — | Gloves#5 |
@@ -1197,7 +1198,7 @@
 
 ## 词缀池 Gloves#4
 
-适用底子:Ancient Mitts、Bolstered Mitts、Destroyer Mitts、Detailed Mitts、Elegant Mitts、Feathered Mitts、Knightly Mitts、Massive Mitts、Moulded Mitts、Ornate Mitts、Plated Mitts、Riveted Mitts、Runeforged Ancient Mitts、Runeforged Bolstered Mitts、Runeforged Destroyer Mitts、Runeforged Detailed Mitts、Runeforged Feathered Mitts、Runeforged Knightly Mitts、Runeforged Massive Mitts、Runeforged Moulded Mitts、Runeforged Ornate Mitts、Runeforged Riveted Mitts、Runeforged Stocky Mitts、Runeforged Tempered Mitts、Runeforged Titan Mitts、Runeforged Vaal Mitts、Runemastered Bolstered Mitts、Runemastered Moulded Mitts、Runemastered Riveted Mitts、Runemastered Stocky Mitts、Runemastered Tempered Mitts、Runemastered Titan Mitts、Stocky Mitts、Tempered Mitts、Titan Mitts、Vaal Mitts
+适用底子:Ancient Mitts、Bolstered Mitts、Destroyer Mitts、Detailed Mitts、Elegant Mitts、Feathered Mitts、Knightly Mitts、Massive Mitts、Moulded Mitts、Ornate Mitts、Plated Mitts、Riveted Mitts、Runeforged Ancient Mitts、Runeforged Bolstered Mitts、Runeforged Destroyer Mitts、Runeforged Detailed Mitts、Runeforged Feathered Mitts、Runeforged Knightly Mitts、Runeforged Massive Mitts、Runeforged Moulded Mitts、Runeforged Ornate Mitts、Runeforged Riveted Mitts、Runeforged Stocky Mitts、Runeforged Tempered Mitts、Runeforged Titan Mitts、Runeforged Vaal Mitts、Runemastered Bolstered Mitts、Runemastered Destroyer Mitts、Runemastered Moulded Mitts、Runemastered Riveted Mitts、Runemastered Stocky Mitts、Runemastered Tempered Mitts、Runemastered Titan Mitts、Stocky Mitts、Tempered Mitts、Titan Mitts、Vaal Mitts
 
 ### 前缀
 

@@ -10,8 +10,8 @@
 ```bash
 # 1) RePoE 1.0:raw.githubusercontent.com/repoe-fork/poe2/master/data/ 下载
 #    mods.json mods_by_base.json base_items.json skill_gems.json → vendor/book/repoe/
-# 2) 词条翻译:英文取 PoB2 dev 的 1.0 词条表,钉在提交 868135ae474ee4014a32e3bd6a4a1d7a6e1ad4e9
-#    (2026-12-12,“Report unrecognised skills and supports on character import (#2769)”):
+# 2) 词条翻译:英文取 PoB2 dev 的 1.0 词条表,钉在提交 cce19dded62c037ef570ebbcb7080dc18adb83cb
+#    (2026-12-24;主词条表 sha256 登记在 data/ref/sources.yaml 的 pob2-statdesc):
 #    raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/<提交>/src/Data/StatDescriptions/*.lua
 #    → 某个目录(只读的数据,脚本放别处)。
 #    后备:RePoE 0.5.5.10 最后一次导出(repoe-fork/poe2 提交 1905f2a)的 data/stat_translations/stat_descriptions.json。
@@ -27,7 +27,7 @@ curl -o vendor/book/coe/poec_data.json "https://www.craftofexile.com/json/poe2/m
 #     git show 47748dd:data/ref/book/mods.json > /tmp/book05_mods.json
 #     python -I scripts/book_interim/coe_from_book.py /tmp/book05_mods.json vendor/book/coe/poec_data.json)
 # 5) 生成(参数:repoe 版本、coe 版本、ee2 标签)
-python scripts/book_interim/refresh_offline.py 1.0.0.5.2 1797218034 v1.0.104
+python scripts/book_interim/refresh_offline.py 1.0.1.2.2 1797218034 v1.0.104
 ```
 
 2026-12-18 刷新(repoe 1.0.0.5.2、coe 1797218034、ee2 v1.0.104、PoB2 dev 18719539,主词条表 sha256 未变):
@@ -37,5 +37,11 @@ python scripts/book_interim/refresh_offline.py 1.0.0.5.2 1797218034 v1.0.104
 还对不上的:暗影刺客钱币 8 条(文字多行或交易网站没有)、护符持续时间 5 条(“#% increased Duration”交易网站有歧义)、
 “#% more Spell Damage” 21 条(交易网站有 3 个同文字编号)。
 
-什么时候退役:RePoE 导出的翻译恢复正常、Craft of Exile 出 1.0 数据后,回到 `python -m poe2radar.book refresh`,
+2026-12-25 刷新(repoe 1.0.1.2.2、coe 1797218034、ee2 v1.0.104、PoB2 dev cce19dde,主词条表 sha256 7d50c53d…):
+无交易编号的词缀 29/2043 → 29/2051;原有词缀里只有 AssassinCoinHulkingForm1 的编号变了(换成交易网站的专门编号)。
+**试过退役,没退成**:RePoE 1.0.1 的翻译恢复了,`book refresh` 能跑通,无编号的词缀还降到 6 条,但它把本地词缀指到全局编号
+(“#% increased Armour (Local)” 1062208444 → 2866361420 等,共 177 条;0.5.5.10 的翻译表也是这样),
+`gear.py` 按这些编号对装备门槛,会对不上,所以继续用过渡做法。
+
+什么时候退役:RePoE 导出的翻译把本地词缀指到带“(Local)”的编号后(Craft of Exile 1.0 数据 12-18 已有),回到 `python -m poe2radar.book refresh`,
 删掉本目录,并把 `poe2radar/book_build.py` 里临时放宽的覆盖率门槛改回去。

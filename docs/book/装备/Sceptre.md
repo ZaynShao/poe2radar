@@ -1,6 +1,6 @@
 # Sceptre(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.1.2.2;trade2 be60ab408527
 
 ## 底子
 
@@ -248,6 +248,13 @@
 | T4 | of Elation | 29 | (30-39)% increased Mana Regeneration Rate | 1000 |
 | T5 | of Joy | 18 | (20-29)% increased Mana Regeneration Rate | 1000 |
 | T6 | of Excitement | 1 | (10-19)% increased Mana Regeneration Rate | 未知 |
+
+#### MinionGainPuppetMasterOnCommand:#% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill(交易网站 explicit.stat_2840930496;繁中 每當你使用號令技能時，有#%滿溢機率獲得一層傀儡大師)
+
+| 档 | 名称 | 物品等级 | 数值 | 权重 |
+|---|---|---|---|---|
+| T1 | of the Master | 75 | (36-50)% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill | 未知 |
+| T2 | of Manipulation | 55 | (20-35)% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill | 未知 |
 
 #### MinionLife:Minions have #% increased maximum Life(交易网站 explicit.stat_770672621;繁中 召喚物增加#%最大生命)
 

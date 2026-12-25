@@ -1,6 +1,6 @@
 # 传奇装备:weapon
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.1.2.2;trade2 be60ab408527
 
 注意:本期没有传奇词条文字的数据源(见数据说明卡),这里只有名字和底子。
 
@@ -40,6 +40,8 @@
 | Font of Power | 力量水晶塔 | Omen Sceptre | 徵兆權杖 |
 | Frostbreath | 霜息 | Slim Mace | 纖細之錘 |
 | Fury of the King | 帝王之怒 | Ashbark Talisman | 燼木魔符 |
+| Gatecrasher | — | Sturdy Crossbow | 堅固十字弓 |
+| Goldshaper | — | Construct Hammer | 建造錘 |
 | Grasp of Undeath | 不死之握 | Galvanic Wand | 電能法杖 |
 | Greentusk | 綠獠牙 | Sanctuary Sword | 聖域之劍 |
 | Guiding Palm | 引導之掌 | Shrine Sceptre | 神殿權杖 |
@@ -51,7 +53,7 @@
 | Hoghunt | 獵豬 | Felled Greatclub | 伐倒巨棍棒 |
 | Hrimnor's Hymn | 雷姆諾的奪命樂具 | Oak Greathammer | 橡木巨錘 |
 | Hysseg's Claw | 希塞格之爪 | Familial Talisman | 家族魔符 |
-| INCOMPLETE | 未完成 | Charred Shortsword | 焦黑短劍 |
+| INCOMPLETE | 未完成 | Dull Hatchet | 鈍斧 |
 | Ironbound | 鐵縛者 | Warden Bow | 守護者之弓 |
 | Lifesprig | 生機之記 | Attuned Wand | 調和法杖 |
 | Liminal Coil | 臨界纏繞 | Twisted Wand | 扭曲法杖 |
@@ -75,7 +77,7 @@
 | Redbeak | 赤紅短刃 | Shortsword | 短劍 |
 | Redemption | 救贖 | Trarthan Cannon | 特拉特斯巨砲 |
 | Riptide | 碎浪 | Seaglass Spear | 海玻璃長矛 |
-| Runeseeker's Call | 符文探求者之喚 | Runemastered Runic Fork | 符煉符文尖叉 |
+| Runeseeker's Call | 符文探求者之喚 | Runic Fork | 符文尖叉 |
 | Sable Edge | 漆黑之刃 | Covetous Blade | 貪婪之劍 |
 | Sacred Flame | 神聖烈焰 | Shrine Sceptre | 神殿權杖 |
 | Sadist's Mercy | 殘虐者的慈悲 | Flanged Mace | 輪緣之錘 |
@@ -129,3 +131,4 @@
 | Windripper | 裂風 | Greatbow | 雙肢弓 |
 | Winter's Bite | 寒冬嚙蝕 | Glass Shank | 玻璃利片 |
 | Wylund's Stake | 威倫德的木樁 | Smithing Hammer | 鍛造錘 |
+| Zalatl's Ire | — | Condemned Talisman | 譴責魔符 |

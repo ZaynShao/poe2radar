@@ -1,6 +1,6 @@
 # Helmet(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.1.2.2;trade2 be60ab408527
 
 ## 底子
 
@@ -181,6 +181,7 @@
 | Runemastered Beaded Circlet | 符煉串珠頭環 | 38 | dexterity 0 intelligence 54 level 38 strength 0 | energy_shield 24-24 | — | Helmet#1 |
 | Runemastered Brimmed Helm | 符煉邊緣之盔 | 38 | dexterity 31 intelligence 0 level 38 strength 31 | armour 44-44 evasion 39-39 | — | Helmet#2 |
 | Runemastered Chain Tiara | 符煉鎖鍊頭冠 | 40 | dexterity 0 intelligence 58 level 40 strength 0 | energy_shield 62-62 | — | Helmet#1 |
+| Runemastered Closed Helm | — | 55 | dexterity 43 intelligence 0 level 55 strength 43 | armour 115-115 evasion 104-104 | — | Helmet#2 |
 | Runemastered Corsair Cap | 符煉海盜便帽 | 55 | dexterity 78 intelligence 0 level 55 strength 0 | evasion 202-202 | — | Helmet#6 |
 | Runemastered Covert Hood | 符煉隱蔽兜帽 | 56 | dexterity 79 intelligence 0 level 56 strength 0 | evasion 129-129 | — | Helmet#6 |
 | Runemastered Cowled Helm | 符煉斗篷之盔 | 40 | dexterity 32 intelligence 0 level 40 strength 32 | armour 104-104 evasion 93-93 | — | Helmet#2 |
@@ -193,6 +194,7 @@
 | Runemastered Felt Cap | 符煉毛氈便帽 | 38 | dexterity 54 intelligence 0 level 38 strength 0 | evasion 134-134 | — | Helmet#6 |
 | Runemastered Fierce Greathelm | 符煉兇猛巨盔 | 55 | dexterity 0 intelligence 0 level 55 strength 78 | armour 334-334 | — | Helmet#5 |
 | Runemastered Gold Circlet | 符煉黃金頭環 | 55 | dexterity 0 intelligence 78 level 55 strength 0 | energy_shield 16-16 | — | Helmet#1 |
+| Runemastered Goliath Greathelm | — | 65 | dexterity 0 intelligence 0 level 65 strength 91 | armour 260-260 | — | Helmet#5 |
 | Runemastered Grand Visage | 符煉宏偉面紗 | 65 | dexterity 36 intelligence 36 level 65 strength 36 | armour 95-95 energy_shield 26-26 evasion 87-87 | — | Helmet#8 |
 | Runemastered Guarded Helm | 符煉警惕之盔 | 38 | dexterity 31 intelligence 0 level 38 strength 31 | armour 275-275 evasion 247-247 | — | Helmet#2 |
 | Runemastered Heavy Crown | 符煉沉重之冠 | 55 | dexterity 0 intelligence 43 level 55 strength 43 | armour 77-77 energy_shield 22-22 | — | Helmet#3 |
@@ -203,12 +205,14 @@
 | Runemastered Iron Crown | 符煉鍛鐵之冠 | 38 | dexterity 0 intelligence 31 level 38 strength 31 | armour 72-72 energy_shield 21-21 | — | Helmet#3 |
 | Runemastered Jade Tiara | 符煉翠玉頭冠 | 65 | dexterity 0 intelligence 91 level 65 strength 0 | energy_shield 45-45 | — | Helmet#1 |
 | Runemastered Lace Hood | 符煉綁帶兜帽 | 38 | dexterity 54 intelligence 0 level 38 strength 0 | evasion 90-90 | — | Helmet#6 |
+| Runemastered Lavish Crown | — | 65 | dexterity 0 intelligence 50 level 65 strength 50 | armour 54-54 energy_shield 15-15 | — | Helmet#3 |
 | Runemastered Leatherbound Hood | 符煉皮革兜帽 | 65 | dexterity 91 intelligence 0 level 65 strength 0 | evasion 266-266 | — | Helmet#6 |
 | Runemastered Magus Tiara | 符煉瑪格思頭冠 | 65 | dexterity 0 intelligence 91 level 65 strength 0 | energy_shield 68-68 | — | Helmet#1 |
 | Runemastered Martyr Crown | 符煉殉難之冠 | 40 | dexterity 0 intelligence 32 level 40 strength 32 | armour 66-66 energy_shield 20-20 | — | Helmet#3 |
 | Runemastered Plumed Cap | 符煉羽毛便帽 | 65 | dexterity 91 intelligence 0 level 65 strength 0 | evasion 178-178 | — | Helmet#6 |
 | Runemastered Rusted Greathelm | 符煉鏽蝕巨盔 | 38 | dexterity 0 intelligence 0 level 38 strength 54 | armour 360-360 | — | Helmet#5 |
 | Runemastered Shabby Hood | 符煉破舊兜帽 | 38 | dexterity 54 intelligence 0 level 38 strength 0 | — | — | Helmet#6 |
+| Runemastered Shaded Mask | — | 65 | dexterity 50 intelligence 50 level 65 strength 0 | energy_shield 40-40 evasion 130-130 | — | Helmet#4 |
 | Runemastered Shielded Helm | 符煉庇護之盔 | 55 | dexterity 43 intelligence 0 level 55 strength 43 | armour 107-107 evasion 97-97 | — | Helmet#2 |
 | Runemastered Soldier Greathelm | 符煉士兵巨盔 | 38 | dexterity 0 intelligence 0 level 38 strength 54 | armour 140-140 | — | Helmet#5 |
 | Runemastered Solid Mask | 符煉堅固之面 | 55 | dexterity 43 intelligence 43 level 55 strength 0 | energy_shield 39-39 evasion 125-125 | — | Helmet#4 |
@@ -497,7 +501,7 @@
 
 ## 词缀池 Helmet#2
 
-适用底子:Ancient Visor、Brimmed Helm、Cabalist Helm、Cassis Helm、Champion Helm、Closed Helm、Cowled Helm、Cryptic Helm、Decorated Helm、Domed Helm、Engraved Helm、Gallant Helm、Gladiatorial Helm、Guarded Helm、Runeforged Brimmed Helm、Runeforged Cabalist Helm、Runeforged Champion Helm、Runeforged Closed Helm、Runeforged Cowled Helm、Runeforged Cryptic Helm、Runeforged Decorated Helm、Runeforged Gallant Helm、Runeforged Gladiatorial Helm、Runeforged Guarded Helm、Runeforged Shielded Helm、Runeforged Visored Helm、Runeforged Warded Helm、Runemastered Ancient Visor、Runemastered Brimmed Helm、Runemastered Cowled Helm、Runemastered Decorated Helm、Runemastered Guarded Helm、Runemastered Shielded Helm、Runemastered Visored Helm、Shielded Helm、Soldier Helm、Visored Helm、Warded Helm
+适用底子:Ancient Visor、Brimmed Helm、Cabalist Helm、Cassis Helm、Champion Helm、Closed Helm、Cowled Helm、Cryptic Helm、Decorated Helm、Domed Helm、Engraved Helm、Gallant Helm、Gladiatorial Helm、Guarded Helm、Runeforged Brimmed Helm、Runeforged Cabalist Helm、Runeforged Champion Helm、Runeforged Closed Helm、Runeforged Cowled Helm、Runeforged Cryptic Helm、Runeforged Decorated Helm、Runeforged Gallant Helm、Runeforged Gladiatorial Helm、Runeforged Guarded Helm、Runeforged Shielded Helm、Runeforged Visored Helm、Runeforged Warded Helm、Runemastered Ancient Visor、Runemastered Brimmed Helm、Runemastered Closed Helm、Runemastered Cowled Helm、Runemastered Decorated Helm、Runemastered Guarded Helm、Runemastered Shielded Helm、Runemastered Visored Helm、Shielded Helm、Soldier Helm、Visored Helm、Warded Helm
 
 ### 前缀
 
@@ -767,7 +771,7 @@
 
 ## 词缀池 Helmet#3
 
-适用底子:Archon Crown、Cryptic Crown、Cultist Crown、Divine Crown、Druidic Crown、Forest Crown、Hallowed Crown、Heavy Crown、Horned Crown、Inquisitor Crown、Iron Crown、Lavish Crown、Mailed Crown、Martyr Crown、Runeforged Archon Crown、Runeforged Cryptic Crown、Runeforged Cultist Crown、Runeforged Divine Crown、Runeforged Druidic Crown、Runeforged Hallowed Crown、Runeforged Heavy Crown、Runeforged Horned Crown、Runeforged Inquisitor Crown、Runeforged Iron Crown、Runeforged Lavish Crown、Runeforged Martyr Crown、Runeforged Saintly Crown、Runeforged Spiritbone Crown、Runemastered Cultist Crown、Runemastered Heavy Crown、Runemastered Horned Crown、Runemastered Iron Crown、Runemastered Martyr Crown、Runemastered Spiritbone Crown、Runemastered Tenebrous Crown、Saintly Crown、Spiritbone Crown、Tenebrous Crown、Zealot Crown
+适用底子:Archon Crown、Cryptic Crown、Cultist Crown、Divine Crown、Druidic Crown、Forest Crown、Hallowed Crown、Heavy Crown、Horned Crown、Inquisitor Crown、Iron Crown、Lavish Crown、Mailed Crown、Martyr Crown、Runeforged Archon Crown、Runeforged Cryptic Crown、Runeforged Cultist Crown、Runeforged Divine Crown、Runeforged Druidic Crown、Runeforged Hallowed Crown、Runeforged Heavy Crown、Runeforged Horned Crown、Runeforged Inquisitor Crown、Runeforged Iron Crown、Runeforged Lavish Crown、Runeforged Martyr Crown、Runeforged Saintly Crown、Runeforged Spiritbone Crown、Runemastered Cultist Crown、Runemastered Heavy Crown、Runemastered Horned Crown、Runemastered Iron Crown、Runemastered Lavish Crown、Runemastered Martyr Crown、Runemastered Spiritbone Crown、Runemastered Tenebrous Crown、Saintly Crown、Spiritbone Crown、Tenebrous Crown、Zealot Crown
 
 ### 前缀
 
@@ -1020,7 +1024,7 @@
 
 ## 词缀池 Helmet#4
 
-适用底子:Avian Mask、Bandit Mask、Brigand Mask、Death Mask、Face Mask、Faridun Mask、Grinning Mask、Hewn Mask、Hooded Mask、Oak Mask、Pariah Mask、Runeforged Avian Mask、Runeforged Brigand Mask、Runeforged Death Mask、Runeforged Face Mask、Runeforged Faridun Mask、Runeforged Grinning Mask、Runeforged Hewn Mask、Runeforged Hooded Mask、Runeforged Pariah Mask、Runeforged Shaded Mask、Runeforged Soaring Mask、Runeforged Solid Mask、Runeforged Tribal Mask、Runeforged Veiled Mask、Runemastered Death Mask、Runemastered Face Mask、Runemastered Hewn Mask、Runemastered Hooded Mask、Runemastered Solid Mask、Runemastered Tribal Mask、Runemastered Veiled Mask、Shaded Mask、Skulking Mask、Soaring Mask、Solid Mask、Tribal Mask、Veiled Mask
+适用底子:Avian Mask、Bandit Mask、Brigand Mask、Death Mask、Face Mask、Faridun Mask、Grinning Mask、Hewn Mask、Hooded Mask、Oak Mask、Pariah Mask、Runeforged Avian Mask、Runeforged Brigand Mask、Runeforged Death Mask、Runeforged Face Mask、Runeforged Faridun Mask、Runeforged Grinning Mask、Runeforged Hewn Mask、Runeforged Hooded Mask、Runeforged Pariah Mask、Runeforged Shaded Mask、Runeforged Soaring Mask、Runeforged Solid Mask、Runeforged Tribal Mask、Runeforged Veiled Mask、Runemastered Death Mask、Runemastered Face Mask、Runemastered Hewn Mask、Runemastered Hooded Mask、Runemastered Shaded Mask、Runemastered Solid Mask、Runemastered Tribal Mask、Runemastered Veiled Mask、Shaded Mask、Skulking Mask、Soaring Mask、Solid Mask、Tribal Mask、Veiled Mask
 
 ### 前缀
 
@@ -1273,7 +1277,7 @@
 
 ## 词缀池 Helmet#5
 
-适用底子:Commander Greathelm、Corroded Greathelm、Elegant Greathelm、Elite Greathelm、Fierce Greathelm、Goliath Greathelm、Guardian Greathelm、Homeguard Greathelm、Imperial Greathelm、Masked Greathelm、Mercenary Greathelm、Noble Greathelm、Paragon Greathelm、Runeforged Commander Greathelm、Runeforged Elegant Greathelm、Runeforged Elite Greathelm、Runeforged Fierce Greathelm、Runeforged Goliath Greathelm、Runeforged Guardian Greathelm、Runeforged Imperial Greathelm、Runeforged Masked Greathelm、Runeforged Noble Greathelm、Runeforged Paragon Greathelm、Runeforged Rusted Greathelm、Runeforged Sentinel Greathelm、Runeforged Soldier Greathelm、Runeforged Spired Greathelm、Runeforged Warmonger Greathelm、Runeforged Warrior Greathelm、Runeforged Wrapped Greathelm、Runemastered Elite Greathelm、Runemastered Fierce Greathelm、Runemastered Rusted Greathelm、Runemastered Soldier Greathelm、Runemastered Spired Greathelm、Runemastered Warrior Greathelm、Runemastered Wrapped Greathelm、Rusted Greathelm、Sentinel Greathelm、Soldier Greathelm、Spired Greathelm、Warmonger Greathelm、Warrior Greathelm、Wrapped Greathelm
+适用底子:Commander Greathelm、Corroded Greathelm、Elegant Greathelm、Elite Greathelm、Fierce Greathelm、Goliath Greathelm、Guardian Greathelm、Homeguard Greathelm、Imperial Greathelm、Masked Greathelm、Mercenary Greathelm、Noble Greathelm、Paragon Greathelm、Runeforged Commander Greathelm、Runeforged Elegant Greathelm、Runeforged Elite Greathelm、Runeforged Fierce Greathelm、Runeforged Goliath Greathelm、Runeforged Guardian Greathelm、Runeforged Imperial Greathelm、Runeforged Masked Greathelm、Runeforged Noble Greathelm、Runeforged Paragon Greathelm、Runeforged Rusted Greathelm、Runeforged Sentinel Greathelm、Runeforged Soldier Greathelm、Runeforged Spired Greathelm、Runeforged Warmonger Greathelm、Runeforged Warrior Greathelm、Runeforged Wrapped Greathelm、Runemastered Elite Greathelm、Runemastered Fierce Greathelm、Runemastered Goliath Greathelm、Runemastered Rusted Greathelm、Runemastered Soldier Greathelm、Runemastered Spired Greathelm、Runemastered Warrior Greathelm、Runemastered Wrapped Greathelm、Rusted Greathelm、Sentinel Greathelm、Soldier Greathelm、Spired Greathelm、Warmonger Greathelm、Warrior Greathelm、Wrapped Greathelm
 
 ### 前缀
 

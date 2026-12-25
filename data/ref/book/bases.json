@@ -1171,7 +1171,7 @@
   },
   "req": {
    "dexterity": 0,
-   "intelligence": 121,
+   "intelligence": 116,
    "level": 67,
    "strength": 0
   },
@@ -2426,7 +2426,7 @@
    "movement_speed": -300
   },
   "req": {
-   "dexterity": 121,
+   "dexterity": 116,
    "intelligence": 0,
    "level": 67,
    "strength": 0
@@ -4805,7 +4805,7 @@
   "class": "TrapTool",
   "drop_level": 57,
   "implicits": [
-   "Skills which Throw Traps have +1 Cooldown Use"
+   "Skills which Throw Traps have +1 Cooldown use"
   ],
   "pool": "TrapTool#1",
   "props": {
@@ -5170,7 +5170,7 @@
    "dexterity": 0,
    "intelligence": 0,
    "level": 67,
-   "strength": 121
+   "strength": 116
   },
   "tags": [
    "str_armour",
@@ -5440,9 +5440,9 @@
   },
   "req": {
    "dexterity": 0,
-   "intelligence": 67,
+   "intelligence": 65,
    "level": 67,
-   "strength": 67
+   "strength": 65
   },
   "tags": [
    "str_int_armour",
@@ -8325,6 +8325,36 @@
   ],
   "zh": "啟蒙長袍"
  },
+ "Enriched Bloodstone Amulet": {
+  "class": "Amulet",
+  "drop_level": 65,
+  "implicits": [
+   "(5-7)% increased maximum Life"
+  ],
+  "pool": "Amulet#1",
+  "props": {},
+  "req": {},
+  "tags": [
+   "amulet",
+   "default"
+  ],
+  "zh": null
+ },
+ "Enriched Crimson Amulet": {
+  "class": "Amulet",
+  "drop_level": 65,
+  "implicits": [
+   "Regenerate (1.5-3)% of maximum Life per second"
+  ],
+  "pool": "Amulet#1",
+  "props": {},
+  "req": {},
+  "tags": [
+   "amulet",
+   "default"
+  ],
+  "zh": null
+ },
  "Esoteric Crossbow": {
   "class": "Crossbow",
   "drop_level": 61,
@@ -8492,7 +8522,7 @@
    "movement_speed": -300
   },
   "req": {
-   "dexterity": 113,
+   "dexterity": 105,
    "intelligence": 0,
    "level": 61,
    "strength": 0
@@ -10495,7 +10525,7 @@
    "dexterity": 0,
    "intelligence": 0,
    "level": 61,
-   "strength": 113
+   "strength": 105
   },
   "tags": [
    "str_armour",
@@ -11855,7 +11885,7 @@
   },
   "req": {
    "dexterity": 0,
-   "intelligence": 113,
+   "intelligence": 105,
    "level": 61,
    "strength": 0
   },
@@ -12283,10 +12313,10 @@
    "movement_speed": -400
   },
   "req": {
-   "dexterity": 62,
+   "dexterity": 58,
    "intelligence": 0,
    "level": 61,
-   "strength": 62
+   "strength": 58
   },
   "tags": [
    "str_dex_armour",
@@ -15631,7 +15661,7 @@
   "class": "TrapTool",
   "drop_level": 79,
   "implicits": [
-   "Skills which Throw Traps have +1 Cooldown Use"
+   "Skills which Throw Traps have +1 Cooldown use"
   ],
   "pool": "TrapTool#1",
   "props": {
@@ -18896,8 +18926,8 @@
    "movement_speed": -300
   },
   "req": {
-   "dexterity": 62,
-   "intelligence": 62,
+   "dexterity": 58,
+   "intelligence": 58,
    "level": 61,
    "strength": 0
   },
@@ -19157,9 +19187,9 @@
   },
   "req": {
    "dexterity": 0,
-   "intelligence": 62,
+   "intelligence": 58,
    "level": 61,
-   "strength": 62
+   "strength": 58
   },
   "tags": [
    "str_int_armour",
@@ -20505,7 +20535,7 @@
   },
   "req": {
    "dexterity": 0,
-   "intelligence": 121,
+   "intelligence": 116,
    "level": 67,
    "strength": 0
   },
@@ -21102,7 +21132,7 @@
    "movement_speed": -300
   },
   "req": {
-   "dexterity": 121,
+   "dexterity": 116,
    "intelligence": 0,
    "level": 67,
    "strength": 0
@@ -21335,6 +21365,37 @@
    "default"
   ],
   "zh": "符鍛家徽紋章盾"
+ },
+ "Runeforged Bloodletting Dagger": {
+  "class": "Dagger",
+  "drop_level": 50,
+  "implicits": [
+   "Ambushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to (21-37)% of Damage dealt"
+  ],
+  "pool": "Dagger#1",
+  "props": {
+   "attack_time": 588,
+   "critical_strike_chance": 1600,
+   "physical_damage_max": 53,
+   "physical_damage_min": 20,
+   "range": 14
+  },
+  "req": {
+   "dexterity": 58,
+   "intelligence": 41,
+   "level": 50,
+   "strength": 0
+  },
+  "tags": [
+   "vaal_basetype",
+   "runeforged",
+   "dagger",
+   "one_hand_weapon",
+   "onehand",
+   "weapon",
+   "default"
+  ],
+  "zh": null
  },
  "Runeforged Bold Sabatons": {
   "class": "Boots",
@@ -22471,7 +22532,7 @@
    "dexterity": 0,
    "intelligence": 0,
    "level": 67,
-   "strength": 121
+   "strength": 116
   },
   "tags": [
    "str_armour",
@@ -22587,9 +22648,9 @@
   },
   "req": {
    "dexterity": 0,
-   "intelligence": 67,
+   "intelligence": 65,
    "level": 67,
-   "strength": 67
+   "strength": 65
   },
   "tags": [
    "str_int_armour",
@@ -22751,6 +22812,35 @@
    "default"
   ],
   "zh": "符鍛新月圓盾"
+ },
+ "Runeforged Crone Knife": {
+  "class": "Dagger",
+  "drop_level": 48,
+  "implicits": [],
+  "pool": "Dagger#1",
+  "props": {
+   "attack_time": 556,
+   "critical_strike_chance": 1700,
+   "physical_damage_max": 55,
+   "physical_damage_min": 27,
+   "range": 14
+  },
+  "req": {
+   "dexterity": 55,
+   "intelligence": 55,
+   "level": 48,
+   "strength": 0
+  },
+  "tags": [
+   "ezomyte_basetype",
+   "runeforged",
+   "dagger",
+   "one_hand_weapon",
+   "onehand",
+   "weapon",
+   "default"
+  ],
+  "zh": null
  },
  "Runeforged Crucible Tower Shield": {
   "class": "TowerShield",
@@ -24333,19 +24423,15 @@
   ],
   "pool": "Body Armour#3",
   "props": {
-   "energy_shield": {
-    "max": 58,
-    "min": 58
-   },
    "evasion": {
-    "max": 187,
-    "min": 187
+    "max": 340,
+    "min": 340
    },
    "movement_speed": -300
   },
   "req": {
-   "dexterity": 80,
-   "intelligence": 80,
+   "dexterity": 105,
+   "intelligence": 0,
    "level": 61,
    "strength": 0
   },
@@ -25405,6 +25491,35 @@
   ],
   "zh": "符鍛衛士之盔"
  },
+ "Runeforged Glass Shank": {
+  "class": "Dagger",
+  "drop_level": 50,
+  "implicits": [],
+  "pool": "Dagger#1",
+  "props": {
+   "attack_time": 541,
+   "critical_strike_chance": 1500,
+   "physical_damage_max": 56,
+   "physical_damage_min": 30,
+   "range": 14
+  },
+  "req": {
+   "dexterity": 58,
+   "intelligence": 41,
+   "level": 50,
+   "strength": 0
+  },
+  "tags": [
+   "ezomyte_basetype",
+   "runeforged",
+   "dagger",
+   "one_hand_weapon",
+   "onehand",
+   "weapon",
+   "default"
+  ],
+  "zh": null
+ },
  "Runeforged Gleaming Cuffs": {
   "class": "Gloves",
   "drop_level": 75,
@@ -25453,7 +25568,7 @@
    "dexterity": 0,
    "intelligence": 0,
    "level": 61,
-   "strength": 113
+   "strength": 105
   },
   "tags": [
    "str_armour",
@@ -26191,7 +26306,7 @@
   },
   "req": {
    "dexterity": 0,
-   "intelligence": 113,
+   "intelligence": 105,
    "level": 61,
    "strength": 0
   },
@@ -26405,10 +26520,10 @@
    "movement_speed": -400
   },
   "req": {
-   "dexterity": 62,
+   "dexterity": 58,
    "intelligence": 0,
    "level": 61,
-   "strength": 62
+   "strength": 58
   },
   "tags": [
    "str_dex_armour",
@@ -29216,6 +29331,38 @@
   ],
   "zh": "符鍛方陣塔盾"
  },
+ "Runeforged Piercing Crossbow": {
+  "class": "Crossbow",
+  "drop_level": 65,
+  "implicits": [
+   "Bolts Pierce 1 additional target"
+  ],
+  "pool": "Crossbow#1",
+  "props": {
+   "attack_time": 645,
+   "critical_strike_chance": 1200,
+   "physical_damage_max": 129,
+   "physical_damage_min": 27,
+   "range": 120
+  },
+  "req": {
+   "dexterity": 74,
+   "intelligence": 0,
+   "level": 65,
+   "strength": 74
+  },
+  "tags": [
+   "karui_basetype",
+   "runeforged",
+   "crossbow",
+   "ranged",
+   "two_hand_weapon",
+   "twohand",
+   "weapon",
+   "default"
+  ],
+  "zh": null
+ },
  "Runeforged Pilgrim Vestments": {
   "class": "Body Armour",
   "drop_level": 1,
@@ -29744,8 +29891,8 @@
    "movement_speed": -300
   },
   "req": {
-   "dexterity": 62,
-   "intelligence": 62,
+   "dexterity": 58,
+   "intelligence": 58,
    "level": 61,
    "strength": 0
   },
@@ -29861,9 +30008,9 @@
   },
   "req": {
    "dexterity": 0,
-   "intelligence": 62,
+   "intelligence": 58,
    "level": 61,
-   "strength": 62
+   "strength": 58
   },
   "tags": [
    "str_int_armour",
@@ -30458,6 +30605,35 @@
    "default"
   ],
   "zh": "符鍛聖徒之冠"
+ },
+ "Runeforged Sanctuary Sword": {
+  "class": "One Hand Sword",
+  "drop_level": 50,
+  "implicits": [],
+  "pool": "One Hand Sword#1",
+  "props": {
+   "attack_time": 690,
+   "critical_strike_chance": 500,
+   "physical_damage_max": 95,
+   "physical_damage_min": 57,
+   "range": 13
+  },
+  "req": {
+   "dexterity": 58,
+   "intelligence": 0,
+   "level": 50,
+   "strength": 41
+  },
+  "tags": [
+   "ezomyte_basetype",
+   "runeforged",
+   "sword",
+   "one_hand_weapon",
+   "onehand",
+   "weapon",
+   "default"
+  ],
+  "zh": null
  },
  "Runeforged Sandsworn Sandals": {
   "class": "Boots",
@@ -31175,6 +31351,35 @@
    "default"
   ],
   "zh": "符鍛短弓"
+ },
+ "Runeforged Shortsword": {
+  "class": "One Hand Sword",
+  "drop_level": 48,
+  "implicits": [],
+  "pool": "One Hand Sword#1",
+  "props": {
+   "attack_time": 645,
+   "critical_strike_chance": 500,
+   "physical_damage_max": 110,
+   "physical_damage_min": 74,
+   "range": 13
+  },
+  "req": {
+   "dexterity": 55,
+   "intelligence": 0,
+   "level": 48,
+   "strength": 40
+  },
+  "tags": [
+   "ezomyte_basetype",
+   "runeforged",
+   "sword",
+   "one_hand_weapon",
+   "onehand",
+   "weapon",
+   "default"
+  ],
+  "zh": null
  },
  "Runeforged Shrouded Mail": {
   "class": "Body Armour",
@@ -32606,6 +32811,36 @@
   ],
   "zh": "符鍛鑲釘背心"
  },
+ "Runeforged Sturdy Crossbow": {
+  "class": "Crossbow",
+  "drop_level": 38,
+  "implicits": [],
+  "pool": "Crossbow#1",
+  "props": {
+   "attack_time": 667,
+   "critical_strike_chance": 500,
+   "physical_damage_max": 271,
+   "physical_damage_min": 30,
+   "range": 120
+  },
+  "req": {
+   "dexterity": 39,
+   "intelligence": 0,
+   "level": 38,
+   "strength": 39
+  },
+  "tags": [
+   "ezomyte_basetype",
+   "runeforged",
+   "crossbow",
+   "ranged",
+   "two_hand_weapon",
+   "twohand",
+   "weapon",
+   "default"
+  ],
+  "zh": null
+ },
  "Runeforged Suede Bracers": {
   "class": "Gloves",
   "drop_level": 1,
@@ -33111,10 +33346,10 @@
    "movement_speed": -400
   },
   "req": {
-   "dexterity": 67,
+   "dexterity": 65,
    "intelligence": 0,
    "level": 67,
-   "strength": 67
+   "strength": 65
   },
   "tags": [
    "str_dex_armour",
@@ -33369,8 +33604,8 @@
    "movement_speed": -300
   },
   "req": {
-   "dexterity": 67,
-   "intelligence": 67,
+   "dexterity": 65,
+   "intelligence": 65,
    "level": 67,
    "strength": 0
   },
@@ -35260,6 +35495,38 @@
   ],
   "zh": "符煉排列輕盾"
  },
+ "Runemastered Ascetic Garb": {
+  "class": "Body Armour",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Body Armour#5",
+  "props": {
+   "energy_shield": {
+    "max": 64,
+    "min": 64
+   },
+   "evasion": {
+    "max": 211,
+    "min": 211
+   },
+   "movement_speed": -300
+  },
+  "req": {
+   "dexterity": 57,
+   "intelligence": 57,
+   "level": 65,
+   "strength": 0
+  },
+  "tags": [
+   "dex_int_armour",
+   "karui_basetype",
+   "runeforged",
+   "body_armour",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Runemastered Assassin Garb": {
   "class": "Body Armour",
   "drop_level": 73,
@@ -35413,6 +35680,37 @@
    "default"
   ],
   "zh": "符煉家徽紋章盾"
+ },
+ "Runemastered Bold Sabatons": {
+  "class": "Boots",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Boots#3",
+  "props": {
+   "armour": {
+    "max": 121,
+    "min": 121
+   },
+   "evasion": {
+    "max": 110,
+    "min": 110
+   }
+  },
+  "req": {
+   "dexterity": 47,
+   "intelligence": 0,
+   "level": 65,
+   "strength": 47
+  },
+  "tags": [
+   "str_dex_armour",
+   "thebeast_basetype",
+   "runeforged",
+   "boots",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Runemastered Bolstered Mitts": {
   "class": "Gloves",
@@ -35713,6 +36011,36 @@
   ],
   "zh": "符煉鎖鍊頭冠"
  },
+ "Runemastered Chieftain Cuirass": {
+  "class": "Body Armour",
+  "drop_level": 65,
+  "implicits": [
+   "+20 to Spirit"
+  ],
+  "pool": "Body Armour#1",
+  "props": {
+   "armour": {
+    "max": 297,
+    "min": 297
+   },
+   "movement_speed": -500
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "level": 65,
+   "strength": 103
+  },
+  "tags": [
+   "str_armour",
+   "karui_basetype",
+   "runeforged",
+   "body_armour",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Runemastered Cinched Boots": {
   "class": "Boots",
   "drop_level": 65,
@@ -35802,6 +36130,37 @@
    "default"
   ],
   "zh": "符煉斗篷鎖甲"
+ },
+ "Runemastered Closed Helm": {
+  "class": "Helmet",
+  "drop_level": 55,
+  "implicits": [],
+  "pool": "Helmet#2",
+  "props": {
+   "armour": {
+    "max": 115,
+    "min": 115
+   },
+   "evasion": {
+    "max": 104,
+    "min": 104
+   }
+  },
+  "req": {
+   "dexterity": 43,
+   "intelligence": 0,
+   "level": 55,
+   "strength": 43
+  },
+  "tags": [
+   "str_dex_armour",
+   "karui_basetype",
+   "runeforged",
+   "helmet",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Runemastered Corsair Cap": {
   "class": "Helmet",
@@ -36129,6 +36488,67 @@
    "default"
   ],
   "zh": "符煉裝飾之盔"
+ },
+ "Runemastered Deified Crest Shield": {
+  "class": "CrestShield",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "CrestShield#1",
+  "props": {
+   "armour": {
+    "max": 56,
+    "min": 56
+   },
+   "energy_shield": {
+    "max": 16,
+    "min": 16
+   },
+   "movement_speed": -150
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 50,
+   "level": 65,
+   "strength": 50
+  },
+  "tags": [
+   "str_int_armour",
+   "str_int_shield",
+   "thebeast_basetype",
+   "runeforged",
+   "crest",
+   "shield",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
+ "Runemastered Destroyer Mitts": {
+  "class": "Gloves",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Gloves#4",
+  "props": {
+   "armour": {
+    "max": 195,
+    "min": 195
+   }
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "level": 65,
+   "strength": 80
+  },
+  "tags": [
+   "str_armour",
+   "thebeast_basetype",
+   "runeforged",
+   "gloves",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Runemastered Doubled Gauntlets": {
   "class": "Gloves",
@@ -36568,6 +36988,27 @@
   ],
   "zh": "符煉羽毛頭冠"
  },
+ "Runemastered Featherweight Boots": {
+  "class": "Boots",
+  "drop_level": 1,
+  "implicits": [],
+  "pool": "Boots#5",
+  "props": {},
+  "req": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "level": 1,
+   "strength": 0
+  },
+  "tags": [
+   "dex_armour",
+   "runeforged",
+   "boots",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Runemastered Felled Greatclub": {
   "class": "Two Hand Mace",
   "drop_level": 55,
@@ -36704,6 +37145,39 @@
    "default"
   ],
   "zh": "符煉穩固護腕"
+ },
+ "Runemastered Frayed Shoes": {
+  "class": "Boots",
+  "drop_level": 48,
+  "implicits": [
+   "5% increased Movement Speed"
+  ],
+  "pool": "Boots#4",
+  "props": {
+   "energy_shield": {
+    "max": 15,
+    "min": 15
+   },
+   "evasion": {
+    "max": 46,
+    "min": 46
+   }
+  },
+  "req": {
+   "dexterity": 36,
+   "intelligence": 36,
+   "level": 48,
+   "strength": 0
+  },
+  "tags": [
+   "dex_int_armour",
+   "ezomyte_basetype",
+   "runeforged",
+   "boots",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Runemastered Full Plate": {
   "class": "Body Armour",
@@ -36845,6 +37319,40 @@
   ],
   "zh": "符煉冰川堡壘"
  },
+ "Runemastered Gladiator Armour": {
+  "class": "Body Armour",
+  "drop_level": 65,
+  "implicits": [
+   "Generate 1 Glory when Hit by an Enemy"
+  ],
+  "pool": "Body Armour#4",
+  "props": {
+   "armour": {
+    "max": 245,
+    "min": 245
+   },
+   "evasion": {
+    "max": 223,
+    "min": 223
+   },
+   "movement_speed": -400
+  },
+  "req": {
+   "dexterity": 57,
+   "intelligence": 0,
+   "level": 65,
+   "strength": 57
+  },
+  "tags": [
+   "str_dex_armour",
+   "oriath_basetype",
+   "runeforged",
+   "body_armour",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Runemastered Gold Circlet": {
   "class": "Helmet",
   "drop_level": 55,
@@ -36902,6 +37410,33 @@
    "default"
   ],
   "zh": "符煉金鑄腕帶"
+ },
+ "Runemastered Goliath Greathelm": {
+  "class": "Helmet",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Helmet#5",
+  "props": {
+   "armour": {
+    "max": 260,
+    "min": 260
+   }
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "level": 65,
+   "strength": 91
+  },
+  "tags": [
+   "str_armour",
+   "oriath_basetype",
+   "runeforged",
+   "helmet",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Runemastered Gothic Quarterstaff": {
   "class": "Warstaff",
@@ -37961,6 +38496,69 @@
   ],
   "zh": "符煉飾帶長靴"
  },
+ "Runemastered Lamellar Mail": {
+  "class": "Body Armour",
+  "drop_level": 65,
+  "implicits": [
+   "(15-20)% increased Cooldown Recovery Rate"
+  ],
+  "pool": "Body Armour#4",
+  "props": {
+   "armour": {
+    "max": 177,
+    "min": 177
+   },
+   "evasion": {
+    "max": 161,
+    "min": 161
+   },
+   "movement_speed": -400
+  },
+  "req": {
+   "dexterity": 57,
+   "intelligence": 0,
+   "level": 65,
+   "strength": 57
+  },
+  "tags": [
+   "str_dex_armour",
+   "oriath_basetype",
+   "runeforged",
+   "body_armour",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
+ "Runemastered Laminate Buckler": {
+  "class": "Buckler",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Buckler#1",
+  "props": {
+   "evasion": {
+    "max": 30,
+    "min": 30
+   }
+  },
+  "req": {
+   "dexterity": 91,
+   "intelligence": 0,
+   "level": 65,
+   "strength": 0
+  },
+  "tags": [
+   "dex_armour",
+   "dex_shield",
+   "karui_basetype",
+   "runeforged",
+   "buckler",
+   "shield",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Runemastered Lattice Sandals": {
   "class": "Boots",
   "drop_level": 38,
@@ -37989,6 +38587,37 @@
    "default"
   ],
   "zh": "符煉格子便鞋"
+ },
+ "Runemastered Lavish Crown": {
+  "class": "Helmet",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Helmet#3",
+  "props": {
+   "armour": {
+    "max": 54,
+    "min": 54
+   },
+   "energy_shield": {
+    "max": 15,
+    "min": 15
+   }
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 50,
+   "level": 65,
+   "strength": 50
+  },
+  "tags": [
+   "str_int_armour",
+   "oriath_basetype",
+   "runeforged",
+   "helmet",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Runemastered Layered Gauntlets": {
   "class": "Gloves",
@@ -38286,6 +38915,37 @@
   ],
   "zh": "符煉鎖甲法衣"
  },
+ "Runemastered Maji Platemail": {
+  "class": "Body Armour",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Body Armour#4",
+  "props": {
+   "armour": {
+    "max": 232,
+    "min": 232
+   },
+   "evasion": {
+    "max": 211,
+    "min": 211
+   },
+   "movement_speed": -400
+  },
+  "req": {
+   "dexterity": 67,
+   "intelligence": 0,
+   "level": 65,
+   "strength": 67
+  },
+  "tags": [
+   "str_dex_armour",
+   "runeforged",
+   "body_armour",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
  "Runemastered Marabout Garb": {
   "class": "Body Armour",
   "drop_level": 38,
@@ -38376,6 +39036,33 @@
    "default"
   ],
   "zh": "符煉殉難之冠"
+ },
+ "Runemastered Monument Greaves": {
+  "class": "Boots",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Boots#6",
+  "props": {
+   "armour": {
+    "max": 49,
+    "min": 49
+   }
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "level": 65,
+   "strength": 86
+  },
+  "tags": [
+   "str_armour",
+   "oriath_basetype",
+   "runeforged",
+   "boots",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Runemastered Moulded Mitts": {
   "class": "Gloves",
@@ -38878,6 +39565,66 @@
    "default"
   ],
   "zh": "符煉壁壘塔盾"
+ },
+ "Runemastered Reckoner Jacket": {
+  "class": "Body Armour",
+  "drop_level": 65,
+  "implicits": [
+   "Gain 1 Tailwind when you enter Stealth"
+  ],
+  "pool": "Body Armour#5",
+  "props": {
+   "energy_shield": {
+    "max": 68,
+    "min": 68
+   },
+   "evasion": {
+    "max": 223,
+    "min": 223
+   },
+   "movement_speed": -300
+  },
+  "req": {
+   "dexterity": 67,
+   "intelligence": 67,
+   "level": 65,
+   "strength": 0
+  },
+  "tags": [
+   "dex_int_armour",
+   "runeforged",
+   "body_armour",
+   "armour",
+   "default"
+  ],
+  "zh": null
+ },
+ "Runemastered Reefsteel Greaves": {
+  "class": "Boots",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Boots#6",
+  "props": {
+   "armour": {
+    "max": 146,
+    "min": 146
+   }
+  },
+  "req": {
+   "dexterity": 0,
+   "intelligence": 0,
+   "level": 65,
+   "strength": 86
+  },
+  "tags": [
+   "str_armour",
+   "karui_basetype",
+   "runeforged",
+   "boots",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Runemastered Revered Vestments": {
   "class": "Body Armour",
@@ -39495,6 +40242,37 @@
    "default"
   ],
   "zh": "符煉破舊兜帽"
+ },
+ "Runemastered Shaded Mask": {
+  "class": "Helmet",
+  "drop_level": 65,
+  "implicits": [],
+  "pool": "Helmet#4",
+  "props": {
+   "energy_shield": {
+    "max": 40,
+    "min": 40
+   },
+   "evasion": {
+    "max": 130,
+    "min": 130
+   }
+  },
+  "req": {
+   "dexterity": 50,
+   "intelligence": 50,
+   "level": 65,
+   "strength": 0
+  },
+  "tags": [
+   "dex_int_armour",
+   "oriath_basetype",
+   "runeforged",
+   "helmet",
+   "armour",
+   "default"
+  ],
+  "zh": null
  },
  "Runemastered Shaman Mantle": {
   "class": "Body Armour",
@@ -40541,39 +41319,6 @@
    "default"
   ],
   "zh": "符煉磨難棍棒"
- },
- "Runemastered Torment Jacket": {
-  "class": "Body Armour",
-  "drop_level": 65,
-  "implicits": [
-   "Gain 1 Tailwind when you enter Stealth"
-  ],
-  "pool": "Body Armour#5",
-  "props": {
-   "energy_shield": {
-    "max": 68,
-    "min": 68
-   },
-   "evasion": {
-    "max": 223,
-    "min": 223
-   },
-   "movement_speed": -300
-  },
-  "req": {
-   "dexterity": 67,
-   "intelligence": 67,
-   "level": 65,
-   "strength": 0
-  },
-  "tags": [
-   "dex_int_armour",
-   "runeforged",
-   "body_armour",
-   "armour",
-   "default"
-  ],
-  "zh": "符煉苦難外衣"
  },
  "Runemastered Torn Gloves": {
   "class": "Gloves",
@@ -46515,10 +47260,10 @@
    "movement_speed": -400
   },
   "req": {
-   "dexterity": 67,
+   "dexterity": 65,
    "intelligence": 0,
    "level": 67,
-   "strength": 67
+   "strength": 65
   },
   "tags": [
    "str_dex_armour",
@@ -47143,8 +47888,8 @@
    "movement_speed": -300
   },
   "req": {
-   "dexterity": 67,
-   "intelligence": 67,
+   "dexterity": 65,
+   "intelligence": 65,
    "level": 67,
    "strength": 0
   },

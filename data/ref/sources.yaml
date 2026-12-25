@@ -47,20 +47,22 @@ sources:
     used_by: [data/ref/book, docs/book, poe2radar.ask]
     current: {json: data/ref/book/sources.json, key: repoe}
     upstream: {kind: url_text, url: "https://raw.githubusercontent.com/repoe-fork/poe2/master/version.txt", pattern: '^\s*(\S+)'}
-    refresh: 按 scripts/book_interim/README.md 的过渡做法刷新说明书(退役后改回 python -m poe2radar.book refresh),开 duet/book-<日期> PR。
-    interim:
-      what: RePoE 1.0 的词条翻译导出是空的,说明书的交易编号改用 PoB2 dev 的 1.0 英文词条表按文字匹配,对不上的才用 0.5.5.10 表(scripts/book_interim)。
-      retire_when:
-        upstream: {kind: url_json_count, url: "https://raw.githubusercontent.com/repoe-fork/poe2/master/data/stat_translations/stat_descriptions.json", field: English}
-        when: nonzero
-      retire_steps: >-
-        回到 python -m poe2radar.book refresh;删掉 scripts/book_interim;
-        把 poe2radar/book_build.py 里临时放宽的覆盖率门槛改回(见 scripts/book_interim/README.md)。
+    refresh: >-
+      按 scripts/book_interim/README.md 的过渡做法刷新说明书,开 duet/book-<日期> PR。
+      顺带看 RePoE 自带翻译里 local_physical_damage_reduction_rating_+% 的 explicit 编号:
+      变成带“(Local)”的 1062208444 才能退役过渡做法(原因见下面 waiting)。
+    # 2026-12-25 前这里是 interim,退役条件只看“翻译不再是空的”。1.0.1.1.2 起翻译恢复了,但本地词缀(底子自身的护甲、
+    # 闪避、护盾、命中、攻速等)都指到全局编号,直接退役会让 177 条词缀的交易编号变错,所以改成 waiting。
+    waiting:
+      while_current: "1.0.1.2.2"
+      reason: >-
+        RePoE 的词条翻译已恢复,但把本地词缀指到了全局交易编号(“#% increased Armour (Local)”→“#% increased Armour”等 177 条),
+        所以说明书的交易编号继续用过渡做法(PoB2 dev 英文词条表按文字匹配,scripts/book_interim)。
 
   - id: pob2-statdesc
     name: 说明书过渡做法用的 PoB2 词条表
     used_by: [scripts/book_interim/sd_build.py, data/ref/book(交易编号)]
-    current: {value: 8b7f8153c5a62ab415156e9d3baa06f858e46e012d4fb946571845b645ec36cf}
+    current: {value: 7d50c53db7b3c16bd9ef5fadacf550d7cf4a423da209382e827c915cc2e42e24}
     upstream: {kind: url_sha256, url: "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/Data/StatDescriptions/stat_descriptions.lua"}
     refresh: >-
       PoB2 dev 的主词条表变了:把 scripts/book_interim/README.md 第 2 步钉的提交换成 dev 最新,按过渡做法重新生成说明书,
@@ -142,8 +144,8 @@ sources:
   - id: passive-tree
     name: 暗影天赋树数据(伤害模型用)
     used_by: [research/data/shadow_passive_tree_1_0.json, research/assassin_dmg_model.py]
-    current: {value: 95be1a7d40147d3c8fab7ebed05458d4340882ba8b81c246952d1b03e603b135}
+    current: {value: c03a9d305b8113aec2664d7072e75185a91288abf1f72e0dadb0c561f1f9066e}
     upstream: {kind: url_sha256, url: "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/TreeData/1_0/tree.lua"}
     refresh: >-
-      从 PoB2 dev 新的 src/TreeData/1_0/tree.lua 重新生成 research/data/shadow_passive_tree_1_0.json(_meta 写新提交号),
+      下载 PoB2 dev 新的 src/TreeData/1_0/tree.lua,用 research/extract_shadow_tree.py 重新生成 research/data/shadow_passive_tree_1_0.json,
       重跑 research/assassin_dmg_model.py 看结论变没变,再把这里的 current 改成新文件的 sha256。

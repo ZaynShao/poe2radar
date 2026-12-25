@@ -1,6 +1,6 @@
 # Crossbow(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.1.2.2;trade2 be60ab408527
 
 ## 底子
 
@@ -31,6 +31,8 @@
 | Robust Crossbow | 強健十字弓 | 48 | dexterity 48 intelligence 0 level 48 strength 48 | attack_time 690 critical_strike_chance 500 physical_damage_max 86 physical_damage_min 22 range 120 | — | Crossbow#1 |
 | Runeforged Dyad Crossbow | 符鍛雙生十字弓 | 40 | dexterity 40 intelligence 0 level 40 strength 40 | attack_time 645 critical_strike_chance 700 physical_damage_max 109 physical_damage_min 27 range 120 | Rain Skills fire an additional Projectile | Crossbow#1 |
 | Runeforged Makeshift Crossbow | 符鍛臨時十字弓 | 38 | dexterity 39 intelligence 0 level 38 strength 39 | attack_time 625 critical_strike_chance 500 physical_damage_max 128 physical_damage_min 69 range 120 | — | Crossbow#1 |
+| Runeforged Piercing Crossbow | — | 65 | dexterity 74 intelligence 0 level 65 strength 74 | attack_time 645 critical_strike_chance 1200 physical_damage_max 129 physical_damage_min 27 range 120 | Bolts Pierce 1 additional target | Crossbow#1 |
+| Runeforged Sturdy Crossbow | — | 38 | dexterity 39 intelligence 0 level 38 strength 39 | attack_time 667 critical_strike_chance 500 physical_damage_max 271 physical_damage_min 30 range 120 | — | Crossbow#1 |
 | Runeforged Tense Crossbow | 符鍛緊繃十字弓 | 38 | dexterity 39 intelligence 0 level 38 strength 39 | attack_time 625 critical_strike_chance 500 physical_damage_max 75 physical_damage_min 41 range 120 | (20-30)% increased Bolt Speed | Crossbow#1 |
 | Runemastered Dyad Crossbow | 符煉雙生十字弓 | 65 | dexterity 63 intelligence 0 level 65 strength 63 | attack_time 645 critical_strike_chance 1000 physical_damage_max 142 physical_damage_min 35 range 120 | Rain Skills fire an additional Projectile | Crossbow#1 |
 | Runemastered Tense Crossbow | 符煉緊繃十字弓 | 55 | dexterity 54 intelligence 0 level 55 strength 54 | attack_time 625 critical_strike_chance 500 physical_damage_max 105 physical_damage_min 57 range 120 | (20-30)% increased Bolt Speed | Crossbow#1 |
@@ -45,7 +47,7 @@
 
 ## 词缀池 Crossbow#1
 
-适用底子:Alloy Crossbow、Blackfire Crossbow、Bleak Crossbow、Bombard Crossbow、Cannonade Crossbow、Conscripted Instrument、Construct Crossbow、Cumbrous Crossbow、Dedalian Crossbow、Desolate Crossbow、Dyad Crossbow、Elegant Crossbow、Engraved Crossbow、Esoteric Crossbow、Extravagant Crossbow、Flexed Crossbow、Gemini Crossbow、Infernal Crossbow、Intricate Crossbow、Makeshift Crossbow、Painted Crossbow、Piercing Crossbow、Robust Crossbow、Runeforged Dyad Crossbow、Runeforged Makeshift Crossbow、Runeforged Tense Crossbow、Runemastered Dyad Crossbow、Runemastered Tense Crossbow、Siege Crossbow、Stout Crossbow、Sturdy Crossbow、Taut Crossbow、Tense Crossbow、Twin Crossbow、Varnished Crossbow
+适用底子:Alloy Crossbow、Blackfire Crossbow、Bleak Crossbow、Bombard Crossbow、Cannonade Crossbow、Conscripted Instrument、Construct Crossbow、Cumbrous Crossbow、Dedalian Crossbow、Desolate Crossbow、Dyad Crossbow、Elegant Crossbow、Engraved Crossbow、Esoteric Crossbow、Extravagant Crossbow、Flexed Crossbow、Gemini Crossbow、Infernal Crossbow、Intricate Crossbow、Makeshift Crossbow、Painted Crossbow、Piercing Crossbow、Robust Crossbow、Runeforged Dyad Crossbow、Runeforged Makeshift Crossbow、Runeforged Piercing Crossbow、Runeforged Sturdy Crossbow、Runeforged Tense Crossbow、Runemastered Dyad Crossbow、Runemastered Tense Crossbow、Siege Crossbow、Stout Crossbow、Sturdy Crossbow、Taut Crossbow、Tense Crossbow、Twin Crossbow、Varnished Crossbow
 
 ### 前缀
 

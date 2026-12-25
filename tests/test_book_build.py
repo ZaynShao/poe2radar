@@ -92,3 +92,30 @@ def test_zh_falls_back_to_trade_id_for_local_text():
             t["text"] = t["text"] + " (Local)"
     db = build(src)
     assert any(m["zh"] == "+# 最大生命" for m in db["mods"].values())
+
+
+def _src_with_stat_desc(entries):
+    src = tiny_src()
+    src["stat_desc"] = [{"ids": [sid], "trade_stats": [{"id": t, "text": text, "type": "explicit"} for t in tids]}
+                        for sid, tids, text in entries]
+    for i, (sid, _, _) in enumerate(entries):
+        src["mods"][["IncreasedLife1", "FireResist1"][i]]["stats"] = [{"id": sid, "min": 5, "max": 9}]
+    return src
+
+
+def test_local_crit_chance_gets_weapon_trade_id():
+    # 数据源把武器的本地暴击率也指到全局编号,按它搜匕首是 0 把(2026-12-25);武器挂单实际是 2375316951
+    text = "#% increased Critical Hit Chance"
+    db = build(_src_with_stat_desc([("local_critical_strike_chance_+%", ["explicit.stat_587431675"], text),
+                                    ("critical_strike_chance_+%", ["explicit.stat_587431675"], text)]))
+    local, glob = db["mods"]["IncreasedLife1"], db["mods"]["FireResist1"]
+    assert local["trade"] == ["explicit.stat_2375316951"] and local["trade_text"] == text
+    assert glob["trade"] == ["explicit.stat_587431675"] and glob["trade_text"] == text
+
+
+def test_spirit_percent_keeps_only_own_trade_id():
+    # 数据源给权杖的本地精魂和全局精魂都挂了两个编号,会被当成混合词缀;各留自己的那个
+    both, text = ["explicit.stat_1416406066", "explicit.stat_3984865854"], "#% increased Spirit"
+    db = build(_src_with_stat_desc([("local_spirit_+%", both, text), ("spirit_+%", both, text)]))
+    assert db["mods"]["IncreasedLife1"]["trade"] == ["explicit.stat_3984865854"]
+    assert db["mods"]["FireResist1"]["trade"] == ["explicit.stat_1416406066"]

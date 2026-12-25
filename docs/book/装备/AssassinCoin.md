@@ -1358,7 +1358,7 @@ to (10-12)% of your main hand Weapon's damage(交易网站 无;繁中 无)
 |---|---|---|---|---|
 | T1 | - Forged in Flame | 1 | +(1-3)% to all maximum Resistances | 未知 |
 
-#### MaximumSpiritPercentage:#% increased Spirit(交易网站 explicit.stat_1416406066, explicit.stat_3984865854;繁中 增加#%精魂)
+#### MaximumSpiritPercentage:#% increased Spirit(交易网站 explicit.stat_1416406066;繁中 增加#%精魂)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

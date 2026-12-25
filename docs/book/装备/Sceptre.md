@@ -114,7 +114,7 @@
 | T10 | Cobalt | 6 | +(15-24) to maximum Mana | 1000 |
 | T11 | Beryl | 1 | +(10-14) to maximum Mana | 1000 |
 
-#### LocalIncreasedSpiritAndMana:#% increased Spirit(交易网站 explicit.stat_1416406066, explicit.stat_3984865854, explicit.stat_1050105434;繁中 增加#%精魂)
+#### LocalIncreasedSpiritAndMana:#% increased Spirit(交易网站 explicit.stat_3984865854, explicit.stat_1050105434;繁中 增加#%精魂)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -126,7 +126,7 @@
 | T6 | Counselor's | 11 | (15-18)% increased Spirit<br>+(21-24) to maximum Mana | 1000 |
 | T7 | Advisor's | 2 | (10-14)% increased Spirit<br>+(17-20) to maximum Mana | 1000 |
 
-#### LocalIncreasedSpiritPercent:#% increased Spirit(交易网站 explicit.stat_1416406066, explicit.stat_3984865854;繁中 增加#%精魂)
+#### LocalIncreasedSpiritPercent:#% increased Spirit(交易网站 explicit.stat_3984865854;繁中 增加#%精魂)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

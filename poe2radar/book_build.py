@@ -18,6 +18,10 @@ PROP_KEYS = ("armour", "evasion", "energy_shield", "block", "movement_speed", "a
 # mods_no_trade 2026-12-13 由 0.10 收紧到 0.05:改用 PoB2 词条表后实际 0.0166(34/2044),收紧以免退回。
 MAX_MISSING = {"mods_no_trade": 0.05, "mods_no_zh": 0.20, "bases_no_zh": 0.13,
                "items_no_zh": 0.15, "uniques_no_zh": 0.14, "gems_no_zh": 0.14}
+# 本地和全局词条在交易网站上文字相同、编号不同,数据源分不清(都给全局编号,或两个都给),在这里指定。
+# 依据:交易编号是词条内部名的哈希,2026-12-25 逐条算过;武器挂单和权杖实搜用的也是这里的本地编号。
+SAME_TEXT_TRADE_ID = {"local_critical_strike_chance_+%": "explicit.stat_2375316951",
+                      "local_spirit_+%": "explicit.stat_3984865854", "spirit_+%": "explicit.stat_1416406066"}
 _MARKUP = re.compile(r"\[([^\]|]+)\|([^\]]+)\]|\[([^\]]+)\]")
 
 
@@ -33,7 +37,8 @@ def trade_index(stat_desc: List[Dict]) -> Dict[str, List[Dict]]:
         ts = [t for t in (e.get("trade_stats") or []) if t.get("type") == "explicit"]
         for sid in e.get("ids") or []:
             if ts and sid not in idx:
-                idx[sid] = ts
+                own = SAME_TEXT_TRADE_ID.get(sid)
+                idx[sid] = [{**ts[0], "id": own}] if own else ts
     return idx
 
 

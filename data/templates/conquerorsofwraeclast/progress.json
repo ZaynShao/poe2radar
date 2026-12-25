@@ -356,7 +356,7 @@
   "fp": "6ebf30d4d0b21819730546e330366eb2310550c955653b1acde547908bccd7d8"
  },
  "dagger-shade-limit-phys": {
-  "done": "explicit.stat_1509134228>=75",
+  "done": "base",
   "fp": "5b7fac14367eab918d545d550b941b36ee97ace78664321119396617191f62ae"
  },
  "dagger-skinning-knife-flat-phys": {
@@ -384,7 +384,7 @@
   "fp": "9a87f93a4587c4806e3e91d3fbe7c7c47c1b9049b967776430f6f63bf371131d"
  },
  "ring-ele-res": {
-  "done": "pseudo.pseudo_total_elemental_resistance>=100",
+  "done": "base",
   "fp": "680fed75d036796a298d390b8e7062e688a4f6df18aff92ffaebc144779ad37c"
  },
  "sceptre-blue-minion-level": {

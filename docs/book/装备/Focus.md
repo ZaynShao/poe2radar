@@ -64,7 +64,7 @@
 
 ### 前缀
 
-#### FocusMoreSpellDamage:(20-21)% more Spell Damage(交易网站 无;繁中 无)
+#### FocusMoreSpellDamage:#% more Spell Damage(交易网站 explicit.stat_3217704906;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

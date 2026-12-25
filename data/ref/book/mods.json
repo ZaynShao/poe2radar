@@ -3144,16 +3144,16 @@
     "id": "num_charm_slots",
     "max": 1,
     "min": 1,
-    "trade_text": "Has # Charm Slot"
+    "trade_text": "# Charm Slot (Global)"
    }
   ],
   "text": "+1 Charm Slot",
   "trade": [
-   "explicit.stat_2582079000"
+   "explicit.stat_554899692"
   ],
-  "trade_text": "Has # Charm Slot",
+  "trade_text": "# Charm Slot (Global)",
   "weight": null,
-  "zh": "擁有#護符欄位"
+  "zh": "#護符欄位"
  },
  "AssassinCoinIzarosPrototype1": {
   "affix": "suffix",
@@ -3767,14 +3767,16 @@
     "id": "real_weapon_attack_added_physical_damage_%_of_weapon_item_accuracy",
     "max": 12,
     "min": 10,
-    "trade_text": null
+    "trade_text": "Attacks using your Weapons have Added Physical Damage equal\nto #% of the Accuracy Rating on the Weapon"
    }
   ],
   "text": "Attacks using your Weapons have Added Physical Damage equal\nto (10-12)% of the Accuracy Rating on the Weapon",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_888649875"
+  ],
+  "trade_text": "Attacks using your Weapons have Added Physical Damage equal\nto #% of the Accuracy Rating on the Weapon",
   "weight": null,
-  "zh": null
+  "zh": "使用你的武器攻擊會附加等同於\n武器#%命中值的物理傷害"
  },
  "AssassinCoinPerfectCrime1": {
   "affix": "suffix",
@@ -8059,14 +8061,16 @@
     "id": "aura_grant_%_base_main_hand_attack_damage_to_nearby_allies",
     "max": 12,
     "min": 10,
-    "trade_text": null
+    "trade_text": "Allies in your Presence gain added Attack Damage equal\nto #% of your main hand Weapon's damage"
    }
   ],
   "text": "Allies in your Presence gain added Attack Damage equal\nto (10-12)% of your main hand Weapon's damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3868419741"
+  ],
+  "trade_text": "Allies in your Presence gain added Attack Damage equal\nto #% of your main hand Weapon's damage",
   "weight": null,
-  "zh": null
+  "zh": "你存在範圍內的友方獲得等同於\n你主手武器傷害#%的附加攻擊傷害"
  },
  "AssassinCoinWayOfTheMountain1": {
   "affix": "suffix",
@@ -21722,14 +21726,14 @@
     "id": "maximum_mana_%_gained_on_kill",
     "max": 2,
     "min": 1,
-    "trade_text": "Recover #% of maximum Mana on Kill"
+    "trade_text": "Recover #% of maximum Mana on Kill (Jewel)"
    }
   ],
   "text": "Recover (1-2)% of maximum Mana on Kill",
   "trade": [
-   "explicit.stat_1030153674"
+   "explicit.stat_1604736568"
   ],
-  "trade_text": "Recover #% of maximum Mana on Kill",
+  "trade_text": "Recover #% of maximum Mana on Kill (Jewel)",
   "weight": 100,
   "zh": "擊殺時恢復#%魔力"
  },
@@ -24362,14 +24366,14 @@
     "id": "maximum_mana_%_gained_on_kill",
     "max": 1,
     "min": 1,
-    "trade_text": "Recover #% of maximum Mana on Kill"
+    "trade_text": "Recover #% of maximum Mana on Kill (Jewel)"
    }
   ],
   "text": "Recover 1% of maximum Mana on Kill",
   "trade": [
-   "explicit.stat_1030153674"
+   "explicit.stat_1604736568"
   ],
-  "trade_text": "Recover #% of maximum Mana on Kill",
+  "trade_text": "Recover #% of maximum Mana on Kill (Jewel)",
   "weight": 100,
   "zh": "擊殺時恢復#%魔力"
  },
@@ -39349,7 +39353,7 @@
     "id": "staff_mod_all_spell_damage_+%_final",
     "max": 14,
     "min": 11,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    },
    {
     "id": "base_maximum_mana",
@@ -39360,11 +39364,12 @@
   ],
   "text": "(11-14)% more Spell Damage\n+(34-40) to maximum Mana",
   "trade": [
+   "explicit.stat_2886964002",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "# to maximum Mana",
+  "trade_text": "#% more Spell Damage",
   "weight": 1000,
-  "zh": "#最大魔力"
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageAndManaOnTwoHandWeapon2": {
   "affix": "prefix",
@@ -39376,7 +39381,7 @@
     "id": "staff_mod_all_spell_damage_+%_final",
     "max": 18,
     "min": 15,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    },
    {
     "id": "base_maximum_mana",
@@ -39387,11 +39392,12 @@
   ],
   "text": "(15-18)% more Spell Damage\n+(41-48) to maximum Mana",
   "trade": [
+   "explicit.stat_2886964002",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "# to maximum Mana",
+  "trade_text": "#% more Spell Damage",
   "weight": 1000,
-  "zh": "#最大魔力"
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageAndManaOnTwoHandWeapon3": {
   "affix": "prefix",
@@ -39403,7 +39409,7 @@
     "id": "staff_mod_all_spell_damage_+%_final",
     "max": 21,
     "min": 19,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    },
    {
     "id": "base_maximum_mana",
@@ -39414,11 +39420,12 @@
   ],
   "text": "(19-21)% more Spell Damage\n+(49-56) to maximum Mana",
   "trade": [
+   "explicit.stat_2886964002",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "# to maximum Mana",
+  "trade_text": "#% more Spell Damage",
   "weight": 1000,
-  "zh": "#最大魔力"
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageAndManaOnTwoHandWeapon4": {
   "affix": "prefix",
@@ -39430,7 +39437,7 @@
     "id": "staff_mod_all_spell_damage_+%_final",
     "max": 25,
     "min": 22,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    },
    {
     "id": "base_maximum_mana",
@@ -39441,11 +39448,12 @@
   ],
   "text": "(22-25)% more Spell Damage\n+(57-66) to maximum Mana",
   "trade": [
+   "explicit.stat_2886964002",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "# to maximum Mana",
+  "trade_text": "#% more Spell Damage",
   "weight": null,
-  "zh": "#最大魔力"
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageAndManaOnTwoHandWeapon5": {
   "affix": "prefix",
@@ -39457,7 +39465,7 @@
     "id": "staff_mod_all_spell_damage_+%_final",
     "max": 30,
     "min": 26,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    },
    {
     "id": "base_maximum_mana",
@@ -39468,11 +39476,12 @@
   ],
   "text": "(26-30)% more Spell Damage\n+(67-74) to maximum Mana",
   "trade": [
+   "explicit.stat_2886964002",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "# to maximum Mana",
+  "trade_text": "#% more Spell Damage",
   "weight": null,
-  "zh": "#最大魔力"
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageAndManaOnTwoHandWeapon6": {
   "affix": "prefix",
@@ -39484,7 +39493,7 @@
     "id": "staff_mod_all_spell_damage_+%_final",
     "max": 34,
     "min": 31,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    },
    {
     "id": "base_maximum_mana",
@@ -39495,11 +39504,12 @@
   ],
   "text": "(31-34)% more Spell Damage\n+(75-82) to maximum Mana",
   "trade": [
+   "explicit.stat_2886964002",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "# to maximum Mana",
+  "trade_text": "#% more Spell Damage",
   "weight": null,
-  "zh": "#最大魔力"
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageAndManaOnTwoHandWeapon7": {
   "affix": "prefix",
@@ -39511,7 +39521,7 @@
     "id": "staff_mod_all_spell_damage_+%_final",
     "max": 40,
     "min": 35,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    },
    {
     "id": "base_maximum_mana",
@@ -39522,11 +39532,12 @@
   ],
   "text": "(35-40)% more Spell Damage\n+(83-90) to maximum Mana",
   "trade": [
+   "explicit.stat_2886964002",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "# to maximum Mana",
+  "trade_text": "#% more Spell Damage",
   "weight": null,
-  "zh": "#最大魔力"
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageAndManaOnWeapon1": {
   "affix": "prefix",
@@ -39538,7 +39549,7 @@
     "id": "wand_mod_all_spell_damage_+%_final",
     "max": 10,
     "min": 9,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    },
    {
     "id": "base_maximum_mana",
@@ -39549,11 +39560,12 @@
   ],
   "text": "(9-10)% more Spell Damage\n+(17-20) to maximum Mana",
   "trade": [
+   "explicit.stat_586295982",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "# to maximum Mana",
+  "trade_text": "#% more Spell Damage",
   "weight": 1000,
-  "zh": "#最大魔力"
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageAndManaOnWeapon2": {
   "affix": "prefix",
@@ -39565,7 +39577,7 @@
     "id": "wand_mod_all_spell_damage_+%_final",
     "max": 12,
     "min": 11,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    },
    {
     "id": "base_maximum_mana",
@@ -39576,11 +39588,12 @@
   ],
   "text": "(11-12)% more Spell Damage\n+(21-24) to maximum Mana",
   "trade": [
+   "explicit.stat_586295982",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "# to maximum Mana",
+  "trade_text": "#% more Spell Damage",
   "weight": 1000,
-  "zh": "#最大魔力"
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageAndManaOnWeapon3": {
   "affix": "prefix",
@@ -39592,7 +39605,7 @@
     "id": "wand_mod_all_spell_damage_+%_final",
     "max": 15,
     "min": 13,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    },
    {
     "id": "base_maximum_mana",
@@ -39603,11 +39616,12 @@
   ],
   "text": "(13-15)% more Spell Damage\n+(25-28) to maximum Mana",
   "trade": [
+   "explicit.stat_586295982",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "# to maximum Mana",
+  "trade_text": "#% more Spell Damage",
   "weight": 1000,
-  "zh": "#最大魔力"
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageAndManaOnWeapon4": {
   "affix": "prefix",
@@ -39619,7 +39633,7 @@
     "id": "wand_mod_all_spell_damage_+%_final",
     "max": 18,
     "min": 16,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    },
    {
     "id": "base_maximum_mana",
@@ -39630,11 +39644,12 @@
   ],
   "text": "(16-18)% more Spell Damage\n+(29-33) to maximum Mana",
   "trade": [
+   "explicit.stat_586295982",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "# to maximum Mana",
+  "trade_text": "#% more Spell Damage",
   "weight": null,
-  "zh": "#最大魔力"
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageAndManaOnWeapon5": {
   "affix": "prefix",
@@ -39646,7 +39661,7 @@
     "id": "wand_mod_all_spell_damage_+%_final",
     "max": 21,
     "min": 19,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    },
    {
     "id": "base_maximum_mana",
@@ -39657,11 +39672,12 @@
   ],
   "text": "(19-21)% more Spell Damage\n+(34-37) to maximum Mana",
   "trade": [
+   "explicit.stat_586295982",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "# to maximum Mana",
+  "trade_text": "#% more Spell Damage",
   "weight": 400,
-  "zh": "#最大魔力"
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageAndManaOnWeapon6": {
   "affix": "prefix",
@@ -39673,7 +39689,7 @@
     "id": "wand_mod_all_spell_damage_+%_final",
     "max": 24,
     "min": 22,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    },
    {
     "id": "base_maximum_mana",
@@ -39684,11 +39700,12 @@
   ],
   "text": "(22-24)% more Spell Damage\n+(38-41) to maximum Mana",
   "trade": [
+   "explicit.stat_586295982",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "# to maximum Mana",
+  "trade_text": "#% more Spell Damage",
   "weight": 200,
-  "zh": "#最大魔力"
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageAndManaOnWeapon7": {
   "affix": "prefix",
@@ -39700,7 +39717,7 @@
     "id": "wand_mod_all_spell_damage_+%_final",
     "max": 28,
     "min": 25,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    },
    {
     "id": "base_maximum_mana",
@@ -39711,11 +39728,12 @@
   ],
   "text": "(25-28)% more Spell Damage\n+(42-45) to maximum Mana",
   "trade": [
+   "explicit.stat_586295982",
    "explicit.stat_1050105434"
   ],
-  "trade_text": "# to maximum Mana",
+  "trade_text": "#% more Spell Damage",
   "weight": 100,
-  "zh": "#最大魔力"
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageOnFocus1": {
   "affix": "prefix",
@@ -39727,14 +39745,16 @@
     "id": "foci_mod_all_spell_damage_+%_final",
     "max": 12,
     "min": 10,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    }
   ],
   "text": "(10-12)% more Spell Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3217704906"
+  ],
+  "trade_text": "#% more Spell Damage",
   "weight": null,
-  "zh": null
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageOnFocus2": {
   "affix": "prefix",
@@ -39746,14 +39766,16 @@
     "id": "foci_mod_all_spell_damage_+%_final",
     "max": 15,
     "min": 13,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    }
   ],
   "text": "(13-15)% more Spell Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3217704906"
+  ],
+  "trade_text": "#% more Spell Damage",
   "weight": 1000,
-  "zh": null
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageOnFocus3": {
   "affix": "prefix",
@@ -39765,14 +39787,16 @@
     "id": "foci_mod_all_spell_damage_+%_final",
     "max": 17,
     "min": 16,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    }
   ],
   "text": "(16-17)% more Spell Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3217704906"
+  ],
+  "trade_text": "#% more Spell Damage",
   "weight": 1000,
-  "zh": null
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageOnFocus4": {
   "affix": "prefix",
@@ -39784,14 +39808,16 @@
     "id": "foci_mod_all_spell_damage_+%_final",
     "max": 19,
     "min": 18,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    }
   ],
   "text": "(18-19)% more Spell Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3217704906"
+  ],
+  "trade_text": "#% more Spell Damage",
   "weight": 600,
-  "zh": null
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageOnFocus5": {
   "affix": "prefix",
@@ -39803,14 +39829,16 @@
     "id": "foci_mod_all_spell_damage_+%_final",
     "max": 21,
     "min": 20,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    }
   ],
   "text": "(20-21)% more Spell Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_3217704906"
+  ],
+  "trade_text": "#% more Spell Damage",
   "weight": 400,
-  "zh": null
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageOnTwoHandWeapon1": {
   "affix": "prefix",
@@ -39822,14 +39850,16 @@
     "id": "staff_mod_all_spell_damage_+%_final",
     "max": 37,
     "min": 32,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    }
   ],
   "text": "(32-37)% more Spell Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2886964002"
+  ],
+  "trade_text": "#% more Spell Damage",
   "weight": null,
-  "zh": null
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageOnTwoHandWeapon2": {
   "affix": "prefix",
@@ -39841,14 +39871,16 @@
     "id": "staff_mod_all_spell_damage_+%_final",
     "max": 43,
     "min": 38,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    }
   ],
   "text": "(38-43)% more Spell Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2886964002"
+  ],
+  "trade_text": "#% more Spell Damage",
   "weight": 1000,
-  "zh": null
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageOnTwoHandWeapon3": {
   "affix": "prefix",
@@ -39860,14 +39892,16 @@
     "id": "staff_mod_all_spell_damage_+%_final",
     "max": 50,
     "min": 44,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    }
   ],
   "text": "(44-50)% more Spell Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2886964002"
+  ],
+  "trade_text": "#% more Spell Damage",
   "weight": 1000,
-  "zh": null
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageOnTwoHandWeapon4": {
   "affix": "prefix",
@@ -39879,14 +39913,16 @@
     "id": "staff_mod_all_spell_damage_+%_final",
     "max": 57,
     "min": 51,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    }
   ],
   "text": "(51-57)% more Spell Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2886964002"
+  ],
+  "trade_text": "#% more Spell Damage",
   "weight": 600,
-  "zh": null
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageOnTwoHandWeapon5": {
   "affix": "prefix",
@@ -39898,14 +39934,16 @@
     "id": "staff_mod_all_spell_damage_+%_final",
     "max": 66,
     "min": 58,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    }
   ],
   "text": "(58-66)% more Spell Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2886964002"
+  ],
+  "trade_text": "#% more Spell Damage",
   "weight": 400,
-  "zh": null
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageOnTwoHandWeapon6": {
   "affix": "prefix",
@@ -39917,14 +39955,16 @@
     "id": "staff_mod_all_spell_damage_+%_final",
     "max": 76,
     "min": 67,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    }
   ],
   "text": "(67-76)% more Spell Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2886964002"
+  ],
+  "trade_text": "#% more Spell Damage",
   "weight": 200,
-  "zh": null
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageOnTwoHandWeapon7": {
   "affix": "prefix",
@@ -39936,14 +39976,16 @@
     "id": "staff_mod_all_spell_damage_+%_final",
     "max": 87,
     "min": 77,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    }
   ],
   "text": "(77-87)% more Spell Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2886964002"
+  ],
+  "trade_text": "#% more Spell Damage",
   "weight": 100,
-  "zh": null
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageOnTwoHandWeapon8": {
   "affix": "prefix",
@@ -39955,14 +39997,16 @@
     "id": "staff_mod_all_spell_damage_+%_final",
     "max": 99,
     "min": 88,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    }
   ],
   "text": "(88-99)% more Spell Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_2886964002"
+  ],
+  "trade_text": "#% more Spell Damage",
   "weight": 50,
-  "zh": null
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageOnWeapon1": {
   "affix": "prefix",
@@ -39974,14 +40018,16 @@
     "id": "wand_mod_all_spell_damage_+%_final",
     "max": 23,
     "min": 20,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    }
   ],
   "text": "(20-23)% more Spell Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_586295982"
+  ],
+  "trade_text": "#% more Spell Damage",
   "weight": null,
-  "zh": null
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageOnWeapon2": {
   "affix": "prefix",
@@ -39993,14 +40039,16 @@
     "id": "wand_mod_all_spell_damage_+%_final",
     "max": 26,
     "min": 24,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    }
   ],
   "text": "(24-26)% more Spell Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_586295982"
+  ],
+  "trade_text": "#% more Spell Damage",
   "weight": 1000,
-  "zh": null
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageOnWeapon3": {
   "affix": "prefix",
@@ -40012,14 +40060,16 @@
     "id": "wand_mod_all_spell_damage_+%_final",
     "max": 31,
     "min": 27,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    }
   ],
   "text": "(27-31)% more Spell Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_586295982"
+  ],
+  "trade_text": "#% more Spell Damage",
   "weight": 1000,
-  "zh": null
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageOnWeapon4": {
   "affix": "prefix",
@@ -40031,14 +40081,16 @@
     "id": "wand_mod_all_spell_damage_+%_final",
     "max": 36,
     "min": 32,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    }
   ],
   "text": "(32-36)% more Spell Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_586295982"
+  ],
+  "trade_text": "#% more Spell Damage",
   "weight": 600,
-  "zh": null
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageOnWeapon5": {
   "affix": "prefix",
@@ -40050,14 +40102,16 @@
     "id": "wand_mod_all_spell_damage_+%_final",
     "max": 41,
     "min": 37,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    }
   ],
   "text": "(37-41)% more Spell Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_586295982"
+  ],
+  "trade_text": "#% more Spell Damage",
   "weight": 400,
-  "zh": null
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageOnWeapon6": {
   "affix": "prefix",
@@ -40069,14 +40123,16 @@
     "id": "wand_mod_all_spell_damage_+%_final",
     "max": 46,
     "min": 42,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    }
   ],
   "text": "(42-46)% more Spell Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_586295982"
+  ],
+  "trade_text": "#% more Spell Damage",
   "weight": 200,
-  "zh": null
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageOnWeapon7": {
   "affix": "prefix",
@@ -40088,14 +40144,16 @@
     "id": "wand_mod_all_spell_damage_+%_final",
     "max": 51,
     "min": 47,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    }
   ],
   "text": "(47-51)% more Spell Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_586295982"
+  ],
+  "trade_text": "#% more Spell Damage",
   "weight": 100,
-  "zh": null
+  "zh": "#%更多法術傷害"
  },
  "MoreSpellDamageOnWeapon8": {
   "affix": "prefix",
@@ -40107,14 +40165,16 @@
     "id": "wand_mod_all_spell_damage_+%_final",
     "max": 57,
     "min": 52,
-    "trade_text": null
+    "trade_text": "#% more Spell Damage"
    }
   ],
   "text": "(52-57)% more Spell Damage",
-  "trade": [],
-  "trade_text": null,
+  "trade": [
+   "explicit.stat_586295982"
+  ],
+  "trade_text": "#% more Spell Damage",
   "weight": 50,
-  "zh": null
+  "zh": "#%更多法術傷害"
  },
  "MovementVelocity1": {
   "affix": "prefix",

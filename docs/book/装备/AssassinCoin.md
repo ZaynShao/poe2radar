@@ -682,7 +682,8 @@
 | T1 | - Overwhelming Toxicity | 1 | Targets can be affected by +1 of your Poisons at the same time<br>20% less Poison Duration | 未知 |
 
 #### AssassinCoinPenetrate:Attacks using your Weapons have Added Physical Damage equal
-to (10-12)% of the Accuracy Rating on the Weapon(交易网站 无;繁中 无)
+to #% of the Accuracy Rating on the Weapon(交易网站 explicit.stat_888649875;繁中 使用你的武器攻擊會附加等同於
+武器#%命中值的物理傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1176,7 +1177,7 @@ determining your Physical Damage Reduction from Armour(交易网站 无;繁中 �
 |---|---|---|---|---|
 | T1 | - Enduring Elixirs | 1 | (60-80)% increased Flask Effect Duration | 100 |
 
-#### GlobalAdditionalCharm:Has # Charm Slot(交易网站 explicit.stat_2582079000;繁中 擁有#護符欄位)
+#### GlobalAdditionalCharm:# Charm Slot (Global)(交易网站 explicit.stat_554899692;繁中 #護符欄位)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1310,7 +1311,8 @@ determining your Physical Damage Reduction from Armour(交易网站 无;繁中 �
 | T1 | - Multiplying Squalls | 1 | +1 to Limit for Lightning Skills | 未知 |
 
 #### MainHandWeaponDamageAura:Allies in your Presence gain added Attack Damage equal
-to (10-12)% of your main hand Weapon's damage(交易网站 无;繁中 无)
+to #% of your main hand Weapon's damage(交易网站 explicit.stat_3868419741;繁中 你存在範圍內的友方獲得等同於
+你主手武器傷害#%的附加攻擊傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

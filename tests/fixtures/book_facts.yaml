@@ -53,5 +53,5 @@ facts:
     kind: trade_id
     stat: local_critical_strike_chance_+%
     trade: explicit.stat_2375316951
-    source: data/listings 里匕首、矛、弩的公开挂单;全局暴击率(头盔、手套、项链)是 587431675,见 book_build.SAME_TEXT_TRADE_ID
+    source: data/listings 里匕首、矛、弩的公开挂单;全局暴击率(头盔、手套、项链)是 587431675,见 book_build.TRADE_OVERRIDES
     checked: 2026-12-25

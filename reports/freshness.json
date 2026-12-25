@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-25T08:06Z",
+ "checked_at": "2026-12-25T08:09Z",
  "where": "GitHub Actions",
  "results": [
   {
@@ -24,10 +24,10 @@
     "poe2radar.ask"
    ],
    "current": "1.0.0.5.2",
-   "status": "读取失败",
-   "upstream": "-",
-   "error": "HTTPError: HTTP Error 503: Backend.max_conn reached",
-   "action": "下次检查会再试;连续几天失败要查上游地址是不是变了"
+   "upstream": "1.0.1.2.2",
+   "action": "按 scripts/book_interim/README.md 的过渡做法刷新说明书(退役后改回 python -m poe2radar.book refresh),开 duet/book-<日期> PR。",
+   "note": "过渡做法可以退役了:RePoE 1.0 的词条翻译导出是空的,说明书的交易编号改用 PoB2 dev 的 1.0 英文词条表按文字匹配,对不上的才用 0.5.5.10 表(scripts/book_interim)。",
+   "status": "落后"
   },
   {
    "id": "pob2-statdesc",

@@ -1,12 +1,14 @@
 # 数据新鲜度
 
-- 检查时间:2026-12-25T08:06Z(在 GitHub Actions 上跑;登记表 data/ref/sources.yaml,程序 poe2radar/freshness.py)
-- 结果:落后 6 个、读取失败 1 个、等上游 1 个、最新 5 个
+- 检查时间:2026-12-25T08:09Z(在 GitHub Actions 上跑;登记表 data/ref/sources.yaml,程序 poe2radar/freshness.py)
+- 结果:落后 7 个、等上游 1 个、最新 5 个
 
 ## 要处理
 
 - **游戏版本(含热修号)**(落后):我们 1.0.1,上游 1.0.1 Hotfix 5。各上游:poepatchnotes.com 1.0.1 Hotfix 5;poe2k.com 1.0.0c Hotfix 5。
   - 怎么办:读官方补丁说明,改 data/ref/game_version.json:version 写三段(热修不升三段号),patch 写完整热修号 (如“1.0.0 Hotfix 5”);补丁改到数值的,把相关 KN 标“可能过期”。三段号变了,摘要的知识库版本落后提醒会自动列出要复核的条目。
+- **说明书底子/词缀/宝石(RePoE)**(落后):我们 1.0.0.5.2,上游 1.0.1.2.2。过渡做法可以退役了:RePoE 1.0 的词条翻译导出是空的,说明书的交易编号改用 PoB2 dev 的 1.0 英文词条表按文字匹配,对不上的才用 0.5.5.10 表(scripts/book_interim)。
+  - 怎么办:按 scripts/book_interim/README.md 的过渡做法刷新说明书(退役后改回 python -m poe2radar.book refresh),开 duet/book-<日期> PR。
 - **说明书过渡做法用的 PoB2 词条表**(落后):我们 8b7f8153c5a6,上游 7d50c53db7b3。
   - 怎么办:PoB2 dev 的主词条表变了:把 scripts/book_interim/README.md 第 2 步钉的提交换成 dev 最新,按过渡做法重新生成说明书, 看“无交易编号的词缀”数有没有下降;然后把这里的 current 改成新文件的 sha256(钉在 868135a 时的值见 git 历史)。
 - **繁中识别对照表(查价、商店/仓库正则)**(落后):我们 dc2a099b925d,上游 v1.0.104。
@@ -17,8 +19,6 @@
   - 怎么办:在 Mac 上按 mac/README.md「模拟引擎 pob4agents 升级」装新版(先验签名和 SHA256), 装在 ~/.local/share/pob4agents2;然后把这里的 current 和下面 pob2-engine 的 current 改成新版本。
 - **暗影天赋树数据(伤害模型用)**(落后):我们 95be1a7d4014,上游 c03a9d305b81。
   - 怎么办:从 PoB2 dev 新的 src/TreeData/1_0/tree.lua 重新生成 research/data/shadow_passive_tree_1_0.json(_meta 写新提交号), 重跑 research/assassin_dmg_model.py 看结论变没变,再把这里的 current 改成新文件的 sha256。
-- **说明书底子/词缀/宝石(RePoE)**(读取失败):我们 1.0.0.5.2,上游 -。原因:HTTPError: HTTP Error 503: Backend.max_conn reached。
-  - 怎么办:下次检查会再试;连续几天失败要查上游地址是不是变了
 
 ## 等上游
 

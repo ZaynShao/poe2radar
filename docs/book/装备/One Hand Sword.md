@@ -1,6 +1,6 @@
 # One Hand Sword(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.1.2.2;trade2 be60ab408527
 
 ## 底子
 
@@ -20,6 +20,8 @@
 | Messer | 梅瑟劍 | 77 | dexterity 98 intelligence 0 level 77 strength 78 | attack_time 667 critical_strike_chance 500 physical_damage_max 78 physical_damage_min 52 range 13 | Ready Stance has 25% less Movement Speed Penalty | One Hand Sword#1 |
 | Molten Shortsword | 熔火短劍 | 79 | dexterity 102 intelligence 0 level 79 strength 82 | attack_time 690 critical_strike_chance 500 physical_damage_max 114 physical_damage_min 62 range 13 | Ignites you inflict deal Damage (15-25)% faster | One Hand Sword#1 |
 | Mortuary Sword | 哀悼長劍 | 67 | dexterity 78 intelligence 0 level 67 strength 57 | attack_time 690 critical_strike_chance 500 physical_damage_max 67 physical_damage_min 40 range 13 | Parried Debuff lasts for an additional +1 second | One Hand Sword#1 |
+| Runeforged Sanctuary Sword | — | 50 | dexterity 58 intelligence 0 level 50 strength 41 | attack_time 690 critical_strike_chance 500 physical_damage_max 95 physical_damage_min 57 range 13 | — | One Hand Sword#1 |
+| Runeforged Shortsword | — | 48 | dexterity 55 intelligence 0 level 48 strength 40 | attack_time 645 critical_strike_chance 500 physical_damage_max 110 physical_damage_min 74 range 13 | — | One Hand Sword#1 |
 | Runic Shortsword | 符文短劍 | 48 | dexterity 55 intelligence 0 level 48 strength 40 | attack_time 667 critical_strike_chance 600 physical_damage_max 51 physical_damage_min 25 range 13 | +1 to maximum Sockets | One Hand Sword#1 |
 | Sabre | 軍刀 | 71 | dexterity 88 intelligence 0 level 71 strength 67 | attack_time 645 critical_strike_chance 500 physical_damage_max 70 physical_damage_min 42 range 13 | — | One Hand Sword#1 |
 | Sanctuary Sword | 聖域之劍 | 10 | dexterity 15 intelligence 0 level 10 strength 11 | attack_time 690 critical_strike_chance 500 physical_damage_max 17 physical_damage_min 10 range 13 | Parried Debuff lasts for an additional +1 second | One Hand Sword#1 |
@@ -32,7 +34,7 @@
 
 ## 词缀池 One Hand Sword#1
 
-适用底子:Broadsword、Charred Shortsword、Commander Sword、Cutlass、Dark Blade、Falchion、Gothic Sword、Imperial Sword、Kalguuran Shortsword、Kopis、Machete、Messer、Molten Shortsword、Mortuary Sword、Runic Shortsword、Sabre、Sanctuary Sword、Scimitar、Shortsword、Sickle Sword、Slaughter Blade、Treasured Blade、Vampiric Sword
+适用底子:Broadsword、Charred Shortsword、Commander Sword、Cutlass、Dark Blade、Falchion、Gothic Sword、Imperial Sword、Kalguuran Shortsword、Kopis、Machete、Messer、Molten Shortsword、Mortuary Sword、Runeforged Sanctuary Sword、Runeforged Shortsword、Runic Shortsword、Sabre、Sanctuary Sword、Scimitar、Shortsword、Sickle Sword、Slaughter Blade、Treasured Blade、Vampiric Sword
 
 ### 前缀
 

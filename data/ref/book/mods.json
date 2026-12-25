@@ -1818,7 +1818,7 @@
   ],
   "trade_text": "#% Surpassing chance to Pierce a target",
   "weight": 500,
-  "zh": "#% Surpassing chance to Pierce a target"
+  "zh": "有#%滿溢機率穿透一個目標"
  },
  "ArrowPierceChance2": {
   "affix": "suffix",
@@ -1839,7 +1839,7 @@
   ],
   "trade_text": "#% Surpassing chance to Pierce a target",
   "weight": 500,
-  "zh": "#% Surpassing chance to Pierce a target"
+  "zh": "有#%滿溢機率穿透一個目標"
  },
  "ArrowPierceChance3": {
   "affix": "suffix",
@@ -1860,7 +1860,7 @@
   ],
   "trade_text": "#% Surpassing chance to Pierce a target",
   "weight": 500,
-  "zh": "#% Surpassing chance to Pierce a target"
+  "zh": "有#%滿溢機率穿透一個目標"
  },
  "ArrowPierceChance4": {
   "affix": "suffix",
@@ -1881,7 +1881,7 @@
   ],
   "trade_text": "#% Surpassing chance to Pierce a target",
   "weight": 500,
-  "zh": "#% Surpassing chance to Pierce a target"
+  "zh": "有#%滿溢機率穿透一個目標"
  },
  "ArrowPierceChance5": {
   "affix": "suffix",
@@ -1902,7 +1902,7 @@
   ],
   "trade_text": "#% Surpassing chance to Pierce a target",
   "weight": 500,
-  "zh": "#% Surpassing chance to Pierce a target"
+  "zh": "有#%滿溢機率穿透一個目標"
  },
  "AssassinAdaptiveCapability1": {
   "affix": "suffix",
@@ -1986,7 +1986,7 @@
   ],
   "trade_text": "#% increased Reservation Efficiency of Skills",
   "weight": null,
-  "zh": null
+  "zh": "增加#%技能的保留效用"
  },
  "AssassinCoinAlteredFleshColdToFire1": {
   "affix": "suffix",
@@ -2039,11 +2039,11 @@
    {
     "id": "physical_damage_taken_%_as_fire",
     "max": 10,
-    "min": 6,
+    "min": 8,
     "trade_text": "#% of Physical Damage from Hits taken as Fire Damage"
    }
   ],
-  "text": "(6-10)% of Physical Damage from Hits taken as Fire Damage",
+  "text": "(8-10)% of Physical Damage from Hits taken as Fire Damage",
   "trade": [
    "explicit.stat_3342989455"
   ],
@@ -2080,12 +2080,12 @@
   "stats": [
    {
     "id": "armour_break_amount_+%",
-    "max": 40,
-    "min": 30,
+    "max": 60,
+    "min": 50,
     "trade_text": "Break #% increased Armour"
    }
   ],
-  "text": "Break (30-40)% increased Armour",
+  "text": "Break (50-60)% increased Armour",
   "trade": [
    "explicit.stat_1776411443"
   ],
@@ -2186,11 +2186,11 @@
    {
     "id": "hits_ignore_enemy_monster_physical_damage_reduction_%_chance",
     "max": 50,
-    "min": 35,
+    "min": 40,
     "trade_text": "Hits have #% chance to ignore Enemy Monster Physical Damage Reduction"
    }
   ],
-  "text": "Hits have (35-50)% chance to ignore Enemy Monster Physical Damage Reduction",
+  "text": "Hits have (40-50)% chance to ignore Enemy Monster Physical Damage Reduction",
   "trade": [
    "explicit.stat_2839577586"
   ],
@@ -2227,12 +2227,12 @@
   "stats": [
    {
     "id": "mark_effect_+%",
-    "max": 30,
-    "min": 25,
+    "max": 40,
+    "min": 35,
     "trade_text": "#% increased Effect of your Mark Skills"
    }
   ],
-  "text": "(25-30)% increased Effect of your Mark Skills",
+  "text": "(35-40)% increased Effect of your Mark Skills",
   "trade": [
    "explicit.stat_712554801"
   ],
@@ -2259,7 +2259,7 @@
   ],
   "trade_text": "Companions gain added Attack damage equal to #% of your main hand Weapon's damage",
   "weight": null,
-  "zh": null
+  "zh": "盟友造成等同於#%你主手武器傷害的額外攻擊傷害"
  },
  "AssassinCoinChayulasGift1": {
   "affix": "suffix",
@@ -2270,11 +2270,11 @@
    {
     "id": "physical_hit_and_dot_damage_%_taken_as_chaos",
     "max": 10,
-    "min": 5,
+    "min": 8,
     "trade_text": "#% of Physical Damage taken as Chaos Damage"
    }
   ],
-  "text": "(5-10)% of Physical Damage taken as Chaos Damage",
+  "text": "(8-10)% of Physical Damage taken as Chaos Damage",
   "trade": [
    "explicit.stat_4228756144"
   ],
@@ -2291,11 +2291,11 @@
    {
     "id": "base_maximum_chaos_damage_resistance_%",
     "max": 5,
-    "min": 3,
+    "min": 4,
     "trade_text": "#% to Maximum Chaos Resistance"
    }
   ],
-  "text": "+(3-5)% to Maximum Chaos Resistance",
+  "text": "+(4-5)% to Maximum Chaos Resistance",
   "trade": [
    "explicit.stat_1301765461"
   ],
@@ -2332,12 +2332,12 @@
   "stats": [
    {
     "id": "gain_%_life_from_body_es",
-    "max": 30,
-    "min": 15,
+    "max": 40,
+    "min": 30,
     "trade_text": "Gain additional maximum Life equal to #% of the Item Energy Shield on Equipped Body Armour"
    }
   ],
-  "text": "Gain additional maximum Life equal to (15-30)% of the Item Energy Shield on Equipped Body Armour",
+  "text": "Gain additional maximum Life equal to (30-40)% of the Item Energy Shield on Equipped Body Armour",
   "trade": [
    "explicit.stat_1428343098"
   ],
@@ -2353,12 +2353,12 @@
   "stats": [
    {
     "id": "titan_damage_+%_final_against_heavy_stunned_enemies",
-    "max": 10,
-    "min": 7,
+    "max": 12,
+    "min": 10,
     "trade_text": "#% more Damage against Heavy Stunned Enemies"
    }
   ],
-  "text": "(7-10)% more Damage against Heavy Stunned Enemies",
+  "text": "(10-12)% more Damage against Heavy Stunned Enemies",
   "trade": [
    "explicit.stat_1264234372"
   ],
@@ -2406,7 +2406,7 @@
   ],
   "trade_text": "Minions Revive #% faster if all your Minions are Companions",
   "weight": null,
-  "zh": null
+  "zh": "若你所有的召喚物皆為盟友，則召喚物復活速度加快#%"
  },
  "AssassinCoinEarthbreaker1": {
   "affix": "suffix",
@@ -2416,12 +2416,12 @@
   "stats": [
    {
     "id": "your_slam_aftershock_chance_%",
-    "max": 15,
-    "min": 10,
+    "max": 18,
+    "min": 15,
     "trade_text": "#% Surpassing chance for Slam Skills you use yourself to cause an Aftershock"
    }
   ],
-  "text": "(10-15)% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
+  "text": "(15-18)% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
   "trade": [
    "explicit.stat_2045949233"
   ],
@@ -2437,12 +2437,12 @@
   "stats": [
    {
     "id": "strength_+%",
-    "max": 10,
-    "min": 7,
+    "max": 12,
+    "min": 10,
     "trade_text": "#% increased Strength"
    }
   ],
-  "text": "(7-10)% increased Strength",
+  "text": "(10-12)% increased Strength",
   "trade": [
    "explicit.stat_734614379"
   ],
@@ -2458,12 +2458,12 @@
   "stats": [
    {
     "id": "dexterity_+%",
-    "max": 10,
-    "min": 7,
+    "max": 12,
+    "min": 10,
     "trade_text": "#% increased Dexterity"
    }
   ],
-  "text": "(7-10)% increased Dexterity",
+  "text": "(10-12)% increased Dexterity",
   "trade": [
    "explicit.stat_4139681126"
   ],
@@ -2479,12 +2479,12 @@
   "stats": [
    {
     "id": "intelligence_+%",
-    "max": 10,
-    "min": 7,
+    "max": 12,
+    "min": 10,
     "trade_text": "#% increased Intelligence"
    }
   ],
-  "text": "(7-10)% increased Intelligence",
+  "text": "(10-12)% increased Intelligence",
   "trade": [
    "explicit.stat_656461285"
   ],
@@ -2522,11 +2522,11 @@
    {
     "id": "chance_to_fire_1_additional_projectile_%_with_rollover",
     "max": 50,
-    "min": 40,
+    "min": 50,
     "trade_text": "#% Surpassing chance to fire an additional Projectile"
    }
   ],
-  "text": "+(40-50)% Surpassing chance to fire an additional Projectile",
+  "text": "+50% Surpassing chance to fire an additional Projectile",
   "trade": [
    "explicit.stat_1347539079"
   ],
@@ -2585,11 +2585,11 @@
    {
     "id": "deadeye_projectile_damage_+%_final_max_as_distance_travelled_decreases",
     "max": 10,
-    "min": 7,
+    "min": 9,
     "trade_text": "Projectiles deal #% more Hit damage to targets in the first 3.5 metres of their movement, scaling down with distance travelled to reach 0% after 7 metres"
    }
   ],
-  "text": "Projectiles deal (7-10)% more Hit damage to targets in the first 3.5 metres of their movement, scaling down with distance travelled to reach 0% after 7 metres",
+  "text": "Projectiles deal (9-10)% more Hit damage to targets in the first 3.5 metres of their movement, scaling down with distance travelled to reach 0% after 7 metres",
   "trade": [
    "explicit.stat_1799386149"
   ],
@@ -2638,18 +2638,18 @@
   "stats": [
    {
     "id": "arcane_surge_effect_on_self_+%_per_10%_missing_mana",
-    "max": 10,
-    "min": 8,
+    "max": 15,
+    "min": 12,
     "trade_text": "#% increased Effect of Arcane Surge on you per ten percent missing Mana"
    }
   ],
-  "text": "(8-10)% increased Effect of Arcane Surge on you per ten percent missing Mana",
+  "text": "(12-15)% increased Effect of Arcane Surge on you per ten percent missing Mana",
   "trade": [
    "explicit.stat_4075649078"
   ],
   "trade_text": "#% increased Effect of Arcane Surge on you per ten percent missing Mana",
   "weight": null,
-  "zh": null
+  "zh": "每損失10%魔力，增加#%你身上的秘能波動效果"
  },
  "AssassinCoinForgedInFlame1": {
   "affix": "suffix",
@@ -2702,11 +2702,11 @@
    {
     "id": "maximum_rage",
     "max": 10,
-    "min": 6,
+    "min": 8,
     "trade_text": "# to Maximum Rage"
    }
   ],
-  "text": "+(6-10) to Maximum Rage",
+  "text": "+(8-10) to Maximum Rage",
   "trade": [
    "explicit.stat_1181501418"
   ],
@@ -2744,11 +2744,11 @@
    {
     "id": "damage_with_shades_+%",
     "max": 60,
-    "min": 40,
+    "min": 50,
     "trade_text": "#% increased damage with Shades"
    }
   ],
-  "text": "(40-60)% increased damage with Shades",
+  "text": "(50-60)% increased damage with Shades",
   "trade": [
    "explicit.stat_218095694"
   ],
@@ -2765,11 +2765,11 @@
    {
     "id": "base_cooldown_speed_+%",
     "max": 30,
-    "min": 20,
+    "min": 25,
     "trade_text": "#% increased Cooldown Recovery Rate"
    }
   ],
-  "text": "(20-30)% increased Cooldown Recovery Rate",
+  "text": "(25-30)% increased Cooldown Recovery Rate",
   "trade": [
    "explicit.stat_1004011302"
   ],
@@ -2785,18 +2785,18 @@
   "stats": [
    {
     "id": "lose_%_of_life_loss_over_4_seconds_instead",
-    "max": 10,
-    "min": 6,
+    "max": 12,
+    "min": 10,
     "trade_text": "#% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead"
    }
   ],
-  "text": "(6-10)% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead",
+  "text": "(10-12)% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead",
   "trade": [
    "explicit.stat_2694936384"
   ],
   "trade_text": "#% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead",
   "weight": null,
-  "zh": "避免承受擊中傷害的#%生命損失，改為在4秒內逐漸被扣除"
+  "zh": "避免#%承受擊中傷害的生命損失，改為在4秒內逐漸被扣除"
  },
  "AssassinCoinHarmonyWithin1": {
   "affix": "suffix",
@@ -2806,12 +2806,12 @@
   "stats": [
    {
     "id": "base_damage_removed_from_mana_before_life_%",
-    "max": 30,
-    "min": 15,
+    "max": 40,
+    "min": 30,
     "trade_text": "#% of Damage is taken from Mana before Life"
    }
   ],
-  "text": "(15-30)% of Damage is taken from Mana before Life",
+  "text": "(30-40)% of Damage is taken from Mana before Life",
   "trade": [
    "explicit.stat_458438597"
   ],
@@ -2827,12 +2827,12 @@
   "stats": [
    {
     "id": "chill_effect_+%",
-    "max": 40,
-    "min": 30,
+    "max": 50,
+    "min": 40,
     "trade_text": "#% increased Magnitude of Chill you inflict"
    }
   ],
-  "text": "(30-40)% increased Magnitude of Chill you inflict",
+  "text": "(40-50)% increased Magnitude of Chill you inflict",
   "trade": [
    "explicit.stat_828179689"
   ],
@@ -2848,12 +2848,12 @@
   "stats": [
    {
     "id": "damage_+%_with_herald_skills",
-    "max": 60,
-    "min": 40,
+    "max": 70,
+    "min": 60,
     "trade_text": "Herald Skills deal #% increased Damage"
    }
   ],
-  "text": "Herald Skills deal (40-60)% increased Damage",
+  "text": "Herald Skills deal (60-70)% increased Damage",
   "trade": [
    "explicit.stat_21071013"
   ],
@@ -2891,11 +2891,11 @@
    {
     "id": "chance_to_gain_1_more_power_charge_%",
     "max": 25,
-    "min": 15,
+    "min": 20,
     "trade_text": "#% chance when you gain a Power Charge to gain an additional Power Charge"
    }
   ],
-  "text": "(15-25)% chance when you gain a Power Charge to gain an additional Power Charge",
+  "text": "(20-25)% chance when you gain a Power Charge to gain an additional Power Charge",
   "trade": [
    "explicit.stat_3537994888"
   ],
@@ -2931,17 +2931,17 @@
   "name": "- Hulking Form",
   "stats": [
    {
-    "id": "small_passives_effect_+%",
-    "max": 14,
-    "min": 10,
-    "trade_text": "#% increased effect of Small Passive Skills"
+    "id": "has_hulking_form",
+    "max": 1,
+    "min": 1,
+    "trade_text": "Hulking Form"
    }
   ],
-  "text": "(10-14)% increased effect of Small Passive Skills",
+  "text": "Hulking Form",
   "trade": [
-   "explicit.stat_1292410993"
+   "explicit.stat_3444701933"
   ],
-  "trade_text": "#% increased effect of Small Passive Skills",
+  "trade_text": "Hulking Form",
   "weight": null,
   "zh": null
  },
@@ -2953,12 +2953,12 @@
   "stats": [
    {
     "id": "non_skill_base_all_damage_%_to_gain_as_cold",
-    "max": 10,
-    "min": 5,
+    "max": 15,
+    "min": 12,
     "trade_text": "Gain #% of Damage as Extra Cold Damage"
    }
   ],
-  "text": "Gain (5-10)% of Damage as Extra Cold Damage",
+  "text": "Gain (12-15)% of Damage as Extra Cold Damage",
   "trade": [
    "explicit.stat_2505884597"
   ],
@@ -2995,12 +2995,12 @@
   "stats": [
    {
     "id": "non_skill_base_all_damage_%_to_gain_as_lightning",
-    "max": 10,
-    "min": 5,
+    "max": 15,
+    "min": 12,
     "trade_text": "Gain #% of Damage as Extra Lightning Damage"
    }
   ],
-  "text": "Gain (5-10)% of Damage as Extra Lightning Damage",
+  "text": "Gain (12-15)% of Damage as Extra Lightning Damage",
   "trade": [
    "explicit.stat_3278136794"
   ],
@@ -3121,12 +3121,12 @@
   "stats": [
    {
     "id": "created_remnants_have_%_chance_to_duplicate_pick_up_results",
-    "max": 25,
-    "min": 15,
+    "max": 30,
+    "min": 20,
     "trade_text": "#% chance for Remnants you pick up to count as picking up an additional Remnant"
    }
   ],
-  "text": "(15-25)% chance for Remnants you pick up to count as picking up an additional Remnant",
+  "text": "(20-30)% chance for Remnants you pick up to count as picking up an additional Remnant",
   "trade": [
    "explicit.stat_3422093970"
   ],
@@ -3155,6 +3155,27 @@
   "weight": null,
   "zh": "擁有#護符欄位"
  },
+ "AssassinCoinIzarosPrototype1": {
+  "affix": "suffix",
+  "group": "TrapRearmChance",
+  "level": 1,
+  "name": "- Izaro's Prototype",
+  "stats": [
+   {
+    "id": "trap_rearm_surpassing_%_chance",
+    "max": 35,
+    "min": 30,
+    "trade_text": "Traps have #% Surpassing Chance to Rearm"
+   }
+  ],
+  "text": "Traps have (30-35)% Surpassing Chance to Rearm",
+  "trade": [
+   "explicit.stat_138409382"
+  ],
+  "trade_text": "Traps have #% Surpassing Chance to Rearm",
+  "weight": null,
+  "zh": "陷阱有#%滿溢機率會於觸發後再次武裝"
+ },
  "AssassinCoinKeeperOfTheFlame1": {
   "affix": "suffix",
   "group": "CompanionDamage",
@@ -3164,11 +3185,11 @@
    {
     "id": "companion_damage_+%",
     "max": 60,
-    "min": 40,
+    "min": 50,
     "trade_text": "Companions deal #% increased Damage"
    }
   ],
-  "text": "Companions deal (40-60)% increased Damage",
+  "text": "Companions deal (50-60)% increased Damage",
   "trade": [
    "explicit.stat_234296660"
   ],
@@ -3185,11 +3206,11 @@
    {
     "id": "minion_hit_damage_stun_multiplier_+%",
     "max": 100,
-    "min": 50,
+    "min": 80,
     "trade_text": "Minions cause #% increased Stun Buildup"
    }
   ],
-  "text": "Minions cause (50-100)% increased Stun Buildup",
+  "text": "Minions cause (80-100)% increased Stun Buildup",
   "trade": [
    "explicit.stat_2528874562"
   ],
@@ -3205,12 +3226,12 @@
   "stats": [
    {
     "id": "blind_effect_+%",
-    "max": 50,
-    "min": 30,
+    "max": 60,
+    "min": 50,
     "trade_text": "#% increased Blind Effect"
    }
   ],
-  "text": "(30-50)% increased Blind Effect",
+  "text": "(50-60)% increased Blind Effect",
   "trade": [
    "explicit.stat_1585769763"
   ],
@@ -3227,11 +3248,11 @@
    {
     "id": "spirit_+%",
     "max": 15,
-    "min": 10,
+    "min": 12,
     "trade_text": "#% increased Spirit"
    }
   ],
-  "text": "(10-15)% increased Spirit",
+  "text": "(12-15)% increased Spirit",
   "trade": [
    "explicit.stat_1416406066"
   ],
@@ -3259,6 +3280,27 @@
   "trade_text": "Skills which require Glory generate # Glory every 2 seconds",
   "weight": null,
   "zh": "消耗榮耀的技能每2秒回復#榮耀"
+ },
+ "AssassinCoinLeaveNoTrace1": {
+  "affix": "suffix",
+  "group": "AssassinInfiltratorLeaveNoTrace",
+  "level": 1,
+  "name": "- Leave No Trace",
+  "stats": [
+   {
+    "id": "ascendancy_infiltrator_damage_+%_final_if_detonated_by_detonator",
+    "max": 10,
+    "min": 10,
+    "trade_text": "Skills detonated by Detonators deal #% more Damage"
+   }
+  ],
+  "text": "Skills detonated by Detonators deal 10% more Damage",
+  "trade": [
+   "explicit.stat_7517087"
+  ],
+  "trade_text": "Skills detonated by Detonators deal #% more Damage",
+  "weight": null,
+  "zh": null
  },
  "AssassinCoinLucidDreaming1": {
   "affix": "suffix",
@@ -3289,18 +3331,39 @@
   "stats": [
    {
     "id": "maximum_darkness",
-    "max": 5,
-    "min": 4,
+    "max": 7,
+    "min": 5,
     "trade_text": "# to Maximum Darkness"
    }
   ],
-  "text": "+(4-5) to Maximum Darkness",
+  "text": "+(5-7) to Maximum Darkness",
   "trade": [
    "explicit.stat_1953405407"
   ],
   "trade_text": "# to Maximum Darkness",
   "weight": null,
   "zh": "#最大黑暗"
+ },
+ "AssassinCoinMaligarosPerfection1": {
+  "affix": "suffix",
+  "group": "ImpaleSurpassingChanceExtraction",
+  "level": 1,
+  "name": "- Maligaro's Perfection",
+  "stats": [
+   {
+    "id": "surpassing_chance_%_to_extract_up_to_an_additional_impale_stack",
+    "max": 50,
+    "min": 40,
+    "trade_text": "#% Surpassing chance to extract an additional Impale"
+   }
+  ],
+  "text": "(40-50)% Surpassing chance to extract an additional Impale",
+  "trade": [
+   "explicit.stat_2158964500"
+  ],
+  "trade_text": "#% Surpassing chance to extract an additional Impale",
+  "weight": 100,
+  "zh": "#%滿溢機率穿刺可以被額外抽取一次"
  },
  "AssassinCoinManifestWeapon1": {
   "affix": "suffix",
@@ -3311,11 +3374,11 @@
    {
     "id": "damage_+%_while_in_presence_of_companion",
     "max": 50,
-    "min": 30,
+    "min": 40,
     "trade_text": "#% increased Damage while your Companion is in your Presence"
    }
   ],
-  "text": "(30-50)% increased Damage while your Companion is in your Presence",
+  "text": "(40-50)% increased Damage while your Companion is in your Presence",
   "trade": [
    "explicit.stat_693180608"
   ],
@@ -3327,7 +3390,7 @@
   "affix": "suffix",
   "group": "AdditionalComboChance",
   "level": 1,
-  "name": "- Martial Addept",
+  "name": "- Martial Adept",
   "stats": [
    {
     "id": "additional_combo_gain_chance_%",
@@ -3416,11 +3479,11 @@
    {
     "id": "your_aftershock_area_of_effect_+%",
     "max": 25,
-    "min": 15,
+    "min": 20,
     "trade_text": "Slam Skills you use yourself have #% increased Aftershock Area of Effect"
    }
   ],
-  "text": "Slam Skills you use yourself have (15-25)% increased Aftershock Area of Effect",
+  "text": "Slam Skills you use yourself have (20-25)% increased Aftershock Area of Effect",
   "trade": [
    "explicit.stat_4236459278"
   ],
@@ -3499,12 +3562,12 @@
   "stats": [
    {
     "id": "maximum_life_+%",
-    "max": 6,
-    "min": 4,
+    "max": 12,
+    "min": 10,
     "trade_text": "#% increased maximum Life"
    }
   ],
-  "text": "(4-6)% increased maximum Life",
+  "text": "(10-12)% increased maximum Life",
   "trade": [
    "explicit.stat_983749596"
   ],
@@ -3702,14 +3765,35 @@
   "stats": [
    {
     "id": "real_weapon_attack_added_physical_damage_%_of_weapon_item_accuracy",
-    "max": 11,
-    "min": 8,
+    "max": 12,
+    "min": 10,
     "trade_text": null
    }
   ],
-  "text": "Attacks using your Weapons have Added Physical Damage equal\nto (8-11)% of the Accuracy Rating on the Weapon",
+  "text": "Attacks using your Weapons have Added Physical Damage equal\nto (10-12)% of the Accuracy Rating on the Weapon",
   "trade": [],
   "trade_text": null,
+  "weight": null,
+  "zh": null
+ },
+ "AssassinCoinPerfectCrime1": {
+  "affix": "suffix",
+  "group": "ShadeTakeDamageBeforeYou",
+  "level": 1,
+  "name": "- Perfect Crime",
+  "stats": [
+   {
+    "id": "shade_takes_%_damage_before_you",
+    "max": 12,
+    "min": 10,
+    "trade_text": "#% of Damage from Hits is taken from your nearest Shade's Life before you"
+   }
+  ],
+  "text": "(10-12)% of Damage from Hits is taken from your nearest Shade's Life before you",
+  "trade": [
+   "explicit.stat_240994661"
+  ],
+  "trade_text": "#% of Damage from Hits is taken from your nearest Shade's Life before you",
   "weight": null,
   "zh": null
  },
@@ -3722,11 +3806,11 @@
    {
     "id": "deadeye_projectile_damage_+%_final_max_as_distance_travelled_increases",
     "max": 10,
-    "min": 7,
+    "min": 9,
     "trade_text": "Projectiles deal 0% more Hit damage to targets in the first 3.5 metres of their movement, scaling up with distance travelled to reach #% after 7 metres"
    }
   ],
-  "text": "Projectiles deal 0% more Hit damage to targets in the first 3.5 metres of their movement, scaling up with distance travelled to reach (7-10)% after 7 metres",
+  "text": "Projectiles deal 0% more Hit damage to targets in the first 3.5 metres of their movement, scaling up with distance travelled to reach (9-10)% after 7 metres",
   "trade": [
    "explicit.stat_4097623660"
   ],
@@ -6724,12 +6808,12 @@
   "stats": [
    {
     "id": "ascendancy_lich_spells_consume_power_charges_for_spell_damage_+%_final",
-    "max": 15,
-    "min": 10,
+    "max": 20,
+    "min": 15,
     "trade_text": "Spells which do not already consume Power Charges consume a Power Charge if able to deal #% more Damage"
    }
   ],
-  "text": "Spells which do not already consume Power Charges consume a Power Charge if able to deal (10-15)% more Damage",
+  "text": "Spells which do not already consume Power Charges consume a Power Charge if able to deal (15-20)% more Damage",
   "trade": [
    "explicit.stat_582172718"
   ],
@@ -6745,18 +6829,46 @@
   "stats": [
    {
     "id": "evasion_rating_%_to_gain_as_armour",
-    "max": 18,
-    "min": 12,
+    "max": 20,
+    "min": 16,
     "trade_text": "Gain #% of Evasion Rating as extra Armour"
    }
   ],
-  "text": "Gain (12-18)% of Evasion Rating as extra Armour",
+  "text": "Gain (16-20)% of Evasion Rating as extra Armour",
   "trade": [
    "explicit.stat_1546604934"
   ],
   "trade_text": "Gain #% of Evasion Rating as extra Armour",
   "weight": null,
   "zh": "獲得等同於#%閃避值的額外護甲值"
+ },
+ "AssassinCoinPyromanticPact1": {
+  "affix": "suffix",
+  "group": "AssassinCoinPyromanticPact",
+  "level": 1,
+  "name": "- Pyromantic Pact",
+  "stats": [
+   {
+    "id": "non_skill_base_all_damage_%_to_gain_as_fire_with_non_channelling_spells_per_100_current_mana",
+    "max": 1,
+    "min": 1,
+    "trade_text": "Non-Channelling Spells Gain #% of Damage as extra Fire damage for each 100 current Mana you have"
+   },
+   {
+    "id": "base_mana_cost_+_with_non_channelling_spells_%_maximum_mana",
+    "max": 2,
+    "min": 2,
+    "trade_text": "Non-Channelling Spells cost an additional #% of your maximum Mana"
+   }
+  ],
+  "text": "Non-Channelling Spells Gain 1% of Damage as extra Fire damage for each 100 current Mana you have\nNon-Channelling Spells cost an additional 2% of your maximum Mana",
+  "trade": [
+   "explicit.stat_2095463804",
+   "explicit.stat_772107001"
+  ],
+  "trade_text": "Non-Channelling Spells Gain #% of Damage as extra Fire damage for each 100 current Mana you have",
+  "weight": null,
+  "zh": null
  },
  "AssassinCoinReactiveGrowth1": {
   "affix": "suffix",
@@ -6822,11 +6934,11 @@
    {
     "id": "chance_%_for_extra_infusion_on_infused_remnant_pickup",
     "max": 50,
-    "min": 30,
+    "min": 50,
     "trade_text": "#% chance when collecting an Elemental Infusion to gain another different Elemental Infusion"
    }
   ],
-  "text": "(30-50)% chance when collecting an Elemental Infusion to gain another different Elemental Infusion",
+  "text": "50% chance when collecting an Elemental Infusion to gain another different Elemental Infusion",
   "trade": [
    "explicit.stat_251272389"
   ],
@@ -6842,12 +6954,12 @@
   "stats": [
    {
     "id": "base_slow_potency_+%",
-    "max": -25,
-    "min": -40,
+    "max": -35,
+    "min": -50,
     "trade_text": "#% increased Slowing Potency of Debuffs on You"
    }
   ],
-  "text": "(40-25)% reduced Slowing Potency of Debuffs on You",
+  "text": "(50-35)% reduced Slowing Potency of Debuffs on You",
   "trade": [
    "explicit.stat_924253255"
   ],
@@ -6926,12 +7038,12 @@
   "stats": [
    {
     "id": "movement_speed_penalty_+%_while_performing_action",
-    "max": -10,
-    "min": -15,
+    "max": -15,
+    "min": -20,
     "trade_text": "#% increased Movement Speed Penalty from using Skills while moving"
    }
   ],
-  "text": "(15-10)% reduced Movement Speed Penalty from using Skills while moving",
+  "text": "(20-15)% reduced Movement Speed Penalty from using Skills while moving",
   "trade": [
    "explicit.stat_2590797182"
   ],
@@ -6947,18 +7059,18 @@
   "stats": [
    {
     "id": "explode_cursed_enemies_for_25%_life_as_chaos_on_kill_chance_%",
-    "max": 6,
-    "min": 6,
+    "max": 12,
+    "min": 12,
     "trade_text": "Cursed Enemies you kill have a #% chance to explode, dealing a quarter of their maximum Life as Chaos damage"
    },
    {
     "id": "allies_in_presence_have_explode_cursed_enemies_for_25%_life_as_chaos_on_kill_chance_%",
-    "max": 6,
-    "min": 6,
+    "max": 12,
+    "min": 12,
     "trade_text": "Cursed Enemies you kill have a #% chance to explode, dealing a quarter of their maximum Life as Chaos damage"
    }
   ],
-  "text": "Cursed Enemies killed by you, or by Allies in your Presence, have a 6% chance to explode, dealing a quarter of their maximum Life as Chaos damage",
+  "text": "Cursed Enemies killed by you, or by Allies in your Presence, have a 12% chance to explode, dealing a quarter of their maximum Life as Chaos damage",
   "trade": [
    "explicit.stat_939568070"
   ],
@@ -6974,12 +7086,12 @@
   "stats": [
    {
     "id": "spirit_+_per_empty_charm_slot",
-    "max": 18,
-    "min": 12,
+    "max": 20,
+    "min": 15,
     "trade_text": "# to Spirit for each of your empty Charm slots"
    }
   ],
-  "text": "+(12-18) to Spirit for each of your empty Charm slots",
+  "text": "+(15-20) to Spirit for each of your empty Charm slots",
   "trade": [
    "explicit.stat_187400278"
   ],
@@ -6995,12 +7107,12 @@
   "stats": [
    {
     "id": "current_energy_shield_%_as_physical_damage_reduction",
-    "max": 20,
-    "min": 15,
+    "max": 25,
+    "min": 20,
     "trade_text": null
    }
   ],
-  "text": "(15-20)% of your current Energy Shield is added to your Armour for\ndetermining your Physical Damage Reduction from Armour",
+  "text": "(20-25)% of your current Energy Shield is added to your Armour for\ndetermining your Physical Damage Reduction from Armour",
   "trade": [],
   "trade_text": null,
   "weight": null,
@@ -7015,11 +7127,11 @@
    {
     "id": "base_skill_cost_life_instead_of_mana_%",
     "max": 50,
-    "min": 30,
+    "min": 50,
     "trade_text": "#% of Skill Mana Costs Converted to Life Costs"
    }
   ],
-  "text": "(30-50)% of Skill Mana Costs Converted to Life Costs",
+  "text": "50% of Skill Mana Costs Converted to Life Costs",
   "trade": [
    "explicit.stat_2480498143"
   ],
@@ -7035,7 +7147,7 @@
   "stats": [
    {
     "id": "base_life_leech_amount_+%",
-    "max": 50,
+    "max": 66,
     "min": 50,
     "trade_text": "#% increased amount of Life Leeched"
    },
@@ -7046,7 +7158,7 @@
     "trade_text": "Leech Life #% faster"
    }
   ],
-  "text": "50% increased amount of Life Leeched\nLeech Life 30% slower",
+  "text": "(50-66)% increased amount of Life Leeched\nLeech Life 30% slower",
   "trade": [
    "explicit.stat_2112395885",
    "explicit.stat_1570501432"
@@ -7270,7 +7382,7 @@
   ],
   "trade_text": "#% of Damage taken bypasses Energy Shield",
   "weight": null,
-  "zh": "所受傷害的#%會穿透能量護盾"
+  "zh": "#%的承受傷害會穿透能量護盾"
  },
  "AssassinCoinSoullessFormManaRecoveryBasedOnLife1": {
   "affix": "suffix",
@@ -7280,18 +7392,18 @@
   "stats": [
    {
     "id": "regenerate_mana_equal_to_x%_of_life_per_minute",
-    "max": 20,
-    "min": 20,
+    "max": 30,
+    "min": 30,
     "trade_text": "Regenerate Mana equal to #% of maximum Life per second"
    }
   ],
-  "text": "Regenerate Mana equal to 0.3% of maximum Life per second",
+  "text": "Regenerate Mana equal to 0.5% of maximum Life per second",
   "trade": [
    "explicit.stat_469662523"
   ],
   "trade_text": "Regenerate Mana equal to #% of maximum Life per second",
   "weight": null,
-  "zh": null
+  "zh": "每秒回復等同於#%最大生命的魔力"
  },
  "AssassinCoinStoneSkin1": {
   "affix": "suffix",
@@ -7302,11 +7414,11 @@
    {
     "id": "ascendancy_titan_damage_reduction_rating_from_body_armour_+%_final",
     "max": 24,
-    "min": 16,
+    "min": 20,
     "trade_text": "#% more Armour from Equipped Body Armour"
    }
   ],
-  "text": "(16-24)% more Armour from Equipped Body Armour",
+  "text": "(20-24)% more Armour from Equipped Body Armour",
   "trade": [
    "explicit.stat_964903593"
   ],
@@ -7392,12 +7504,12 @@
   "stats": [
    {
     "id": "shock_effect_+%",
-    "max": 40,
-    "min": 30,
+    "max": 50,
+    "min": 40,
     "trade_text": "#% increased Magnitude of Shock you inflict"
    }
   ],
-  "text": "(30-40)% increased Magnitude of Shock you inflict",
+  "text": "(40-50)% increased Magnitude of Shock you inflict",
   "trade": [
    "explicit.stat_2527686725"
   ],
@@ -7434,8 +7546,8 @@
   "stats": [
    {
     "id": "spell_additional_critical_strike_chance_permyriad",
-    "max": 300,
-    "min": 150,
+    "max": 350,
+    "min": 250,
     "trade_text": "#% to Spell Critical Hit Chance"
    },
    {
@@ -7445,14 +7557,14 @@
     "trade_text": "Maximum base Critical Hit Chance for Spells is 15%"
    }
   ],
-  "text": "+(1.5-3)% to Spell Critical Hit Chance\nMaximum base Critical Hit Chance for Spells is 15%",
+  "text": "+(2.5-3.5)% to Spell Critical Hit Chance\nMaximum base Critical Hit Chance for Spells is 15%",
   "trade": [
    "explicit.stat_791835907",
    "explicit.stat_1853099731"
   ],
   "trade_text": "#% to Spell Critical Hit Chance",
   "weight": null,
-  "zh": null
+  "zh": "#%法術暴擊率"
  },
  "AssassinCoinSustainablePractices1": {
   "affix": "suffix",
@@ -7462,12 +7574,12 @@
   "stats": [
    {
     "id": "elemental_damage_reduction_%_from_evasion_rating",
-    "max": 20,
-    "min": 15,
+    "max": 30,
+    "min": 25,
     "trade_text": "#% of Evasion Rating also grants Elemental Damage reduction"
    }
   ],
-  "text": "(15-20)% of Evasion Rating also grants Elemental Damage reduction",
+  "text": "(25-30)% of Evasion Rating also grants Elemental Damage reduction",
   "trade": [
    "explicit.stat_2733471571"
   ],
@@ -7526,11 +7638,11 @@
    {
     "id": "djinn_ascendancy_energy_shield_recharge_rate_+%_final_on_low_energy_shield",
     "max": 20,
-    "min": 14,
+    "min": 18,
     "trade_text": "#% more Energy Shield Recharge Rate while on Low Energy Shield"
    }
   ],
-  "text": "(14-20)% more Energy Shield Recharge Rate while on Low Energy Shield",
+  "text": "(18-20)% more Energy Shield Recharge Rate while on Low Energy Shield",
   "trade": [
    "explicit.stat_3867758038"
   ],
@@ -7567,12 +7679,12 @@
   "stats": [
    {
     "id": "reservation_efficiency_+%_of_meta_skills",
-    "max": 30,
-    "min": 20,
+    "max": 40,
+    "min": 30,
     "trade_text": "Meta Skills have #% increased Reservation Efficiency"
    }
   ],
-  "text": "Meta Skills have (20-30)% increased Reservation Efficiency",
+  "text": "Meta Skills have (30-40)% increased Reservation Efficiency",
   "trade": [
    "explicit.stat_1672384027"
   ],
@@ -7637,12 +7749,12 @@
   "stats": [
    {
     "id": "damage_+%_per_enemy_elemental_ailment",
-    "max": 15,
-    "min": 10,
+    "max": 20,
+    "min": 15,
     "trade_text": "#% increased Damage for each type of Elemental Ailment on Enemy"
    }
   ],
-  "text": "(10-15)% increased Damage for each type of Elemental Ailment on Enemy",
+  "text": "(15-20)% increased Damage for each type of Elemental Ailment on Enemy",
   "trade": [
    "explicit.stat_3388405805"
   ],
@@ -7658,12 +7770,12 @@
   "stats": [
    {
     "id": "chance_%_to_double_effect_of_removing_frenzy_charges",
-    "max": 20,
-    "min": 15,
+    "max": 25,
+    "min": 20,
     "trade_text": "Benefits from consuming Frenzy Charges for your Skills have #% chance to be doubled"
    }
   ],
-  "text": "Benefits from consuming Frenzy Charges for your Skills have (15-20)% chance to be doubled",
+  "text": "Benefits from consuming Frenzy Charges for your Skills have (20-25)% chance to be doubled",
   "trade": [
    "explicit.stat_4193188499"
   ],
@@ -7679,12 +7791,12 @@
   "stats": [
    {
     "id": "non_skill_base_physical_damage_%_to_gain_as_random_element",
-    "max": 15,
-    "min": 10,
+    "max": 18,
+    "min": 15,
     "trade_text": "Gain #% of Physical Damage as Extra Damage of a random Element"
    }
   ],
-  "text": "Gain (10-15)% of Physical Damage as Extra Damage of a random Element",
+  "text": "Gain (15-18)% of Physical Damage as Extra Damage of a random Element",
   "trade": [
    "explicit.stat_915546383"
   ],
@@ -7706,12 +7818,12 @@
    },
    {
     "id": "exposure_effect_+%",
-    "max": 20,
-    "min": 10,
+    "max": 25,
+    "min": 15,
     "trade_text": "#% increased Exposure Effect"
    }
   ],
-  "text": "Gain 10% of Physical Damage as Extra Damage of a random Element\n(10-20)% increased Exposure Effect",
+  "text": "Gain 10% of Physical Damage as Extra Damage of a random Element\n(15-25)% increased Exposure Effect",
   "trade": [
    "explicit.stat_915546383",
    "explicit.stat_2074866941"
@@ -7749,12 +7861,12 @@
   "stats": [
    {
     "id": "elemental_damage_+%",
-    "max": 30,
-    "min": 20,
+    "max": 45,
+    "min": 40,
     "trade_text": "#% increased Elemental Damage"
    }
   ],
-  "text": "(20-30)% increased Elemental Damage",
+  "text": "(40-45)% increased Elemental Damage",
   "trade": [
    "explicit.stat_3141070085"
   ],
@@ -7841,11 +7953,11 @@
    {
     "id": "skills_used_by_totem_mana_cost_efficiency_+%",
     "max": 100,
-    "min": 50,
+    "min": 80,
     "trade_text": "#% increased Mana Cost Efficiency of Skills used by Totems"
    }
   ],
-  "text": "(50-100)% increased Mana Cost Efficiency of Skills used by Totems",
+  "text": "(80-100)% increased Mana Cost Efficiency of Skills used by Totems",
   "trade": [
    "explicit.stat_519646095"
   ],
@@ -7862,11 +7974,11 @@
    {
     "id": "elemental_damage_removed_from_mana_before_life_%",
     "max": 50,
-    "min": 30,
+    "min": 50,
     "trade_text": "#% of Elemental Damage is taken from Mana before Life"
    }
   ],
-  "text": "(30-50)% of Elemental Damage is taken from Mana before Life",
+  "text": "50% of Elemental Damage is taken from Mana before Life",
   "trade": [
    "explicit.stat_2776884566"
   ],
@@ -7882,18 +7994,18 @@
   "stats": [
    {
     "id": "base_life_leech_from_all_spell_damage_permyriad",
-    "max": 750,
-    "min": 500,
+    "max": 800,
+    "min": 700,
     "trade_text": "#% of Spell Damage Leeched as Life"
    }
   ],
-  "text": "(5-7.5)% of Spell Damage Leeched as Life",
+  "text": "(7-8)% of Spell Damage Leeched as Life",
   "trade": [
    "explicit.stat_782941180"
   ],
   "trade_text": "#% of Spell Damage Leeched as Life",
   "weight": null,
-  "zh": "法術傷害的#%轉化為生命偷取"
+  "zh": "#%的法術傷害偷取為生命"
  },
  "AssassinCoinWarcallersBellow1": {
   "affix": "suffix",
@@ -7903,18 +8015,39 @@
   "stats": [
    {
     "id": "corpses_in_your_area_of_effect_explode_dealing_%_maximum_life_physical_damage_on_warcry",
-    "max": 8,
-    "min": 5,
+    "max": 12,
+    "min": 10,
     "trade_text": "Warcries Explode Corpses dealing #% of their Life as Physical Damage"
    }
   ],
-  "text": "Warcries Explode Corpses dealing (5-8)% of their Life as Physical Damage",
+  "text": "Warcries Explode Corpses dealing (10-12)% of their Life as Physical Damage",
   "trade": [
    "explicit.stat_11014011"
   ],
   "trade_text": "Warcries Explode Corpses dealing #% of their Life as Physical Damage",
   "weight": null,
   "zh": "戰吼引爆附近屍體，造成等同於其#%生命的物理傷害"
+ },
+ "AssassinCoinWarcallersBellow2": {
+  "affix": "suffix",
+  "group": "WarcryCooldownSpeed",
+  "level": 1,
+  "name": "- Warcaller's Bellow",
+  "stats": [
+   {
+    "id": "warcry_cooldown_speed_+%",
+    "max": 80,
+    "min": 60,
+    "trade_text": "#% increased Warcry Cooldown Recovery Rate"
+   }
+  ],
+  "text": "(60-80)% increased Warcry Cooldown Recovery Rate",
+  "trade": [
+   "explicit.stat_4159248054"
+  ],
+  "trade_text": "#% increased Warcry Cooldown Recovery Rate",
+  "weight": 100,
+  "zh": "增加#%戰吼冷卻時間恢復率"
  },
  "AssassinCoinWatchHowIDoIt1": {
   "affix": "suffix",
@@ -7964,12 +8097,12 @@
   "stats": [
    {
     "id": "unarmed_damage_+%",
-    "max": 60,
-    "min": 40,
+    "max": 70,
+    "min": 60,
     "trade_text": "#% increased Damage with Unarmed Attacks"
    }
   ],
-  "text": "(40-60)% increased Damage with Unarmed Attacks",
+  "text": "(60-70)% increased Damage with Unarmed Attacks",
   "trade": [
    "explicit.stat_2037855018"
   ],
@@ -7985,12 +8118,12 @@
   "stats": [
    {
     "id": "repeatable_attacks_repeat_chance_%",
-    "max": 15,
-    "min": 10,
+    "max": 20,
+    "min": 15,
     "trade_text": "Repeatable Attacks have #% chance to Repeat an additional time"
    }
   ],
-  "text": "Repeatable Attacks have (10-15)% chance to Repeat an additional time",
+  "text": "Repeatable Attacks have (15-20)% chance to Repeat an additional time",
   "trade": [
    "explicit.stat_3182919012"
   ],
@@ -8007,11 +8140,11 @@
    {
     "id": "base_additional_chain_chance_%",
     "max": 50,
-    "min": 30,
+    "min": 40,
     "trade_text": "Projectiles have #% additional chance to Chain"
    }
   ],
-  "text": "Projectiles have (30-50)% additional chance to Chain",
+  "text": "Projectiles have (40-50)% additional chance to Chain",
   "trade": [
    "explicit.stat_3919642001"
   ],
@@ -8027,12 +8160,12 @@
   "stats": [
    {
     "id": "additional_block_%",
-    "max": 10,
-    "min": 8,
+    "max": 15,
+    "min": 13,
     "trade_text": "#% to Block chance"
    }
   ],
-  "text": "+(8-10)% to Block chance",
+  "text": "+(13-15)% to Block chance",
   "trade": [
    "explicit.stat_1702195217"
   ],
@@ -8048,12 +8181,12 @@
   "stats": [
    {
     "id": "spirit_+%",
-    "max": 8,
+    "max": 12,
     "min": 8,
     "trade_text": "#% increased Spirit"
    }
   ],
-  "text": "8% increased Spirit",
+  "text": "(8-12)% increased Spirit",
   "trade": [
    "explicit.stat_1416406066"
   ],
@@ -8237,12 +8370,12 @@
   "stats": [
    {
     "id": "ambushing_strikes_inflict_corrupted_blood_%_damage_dealt",
-    "max": 25,
-    "min": 15,
+    "max": 30,
+    "min": 20,
     "trade_text": "Ambushing Hits are Corrupting"
    }
   ],
-  "text": "Ambushing Hits inflict Corrupted Blood equal to (15-25)% of Damage",
+  "text": "Ambushing Hits inflict Corrupted Blood equal to (20-30)% of Damage",
   "trade": [
    "explicit.stat_2530234429"
   ],
@@ -8259,11 +8392,11 @@
    {
     "id": "master_at_arms_ignite_duration_+%_final",
     "max": 20,
-    "min": 15,
+    "min": 18,
     "trade_text": "#% more Ignite duration"
    }
   ],
-  "text": "(15-20)% more Ignite duration",
+  "text": "(18-20)% more Ignite duration",
   "trade": [
    "explicit.stat_1953229354"
   ],
@@ -8363,12 +8496,12 @@
   "stats": [
    {
     "id": "enemies_cursed_by_you_have_life_regeneration_rate_+%",
-    "max": -50,
+    "max": -100,
     "min": -100,
     "trade_text": "Targets Cursed by you have #% increased Life Regeneration Rate"
    }
   ],
-  "text": "Targets Cursed by you have (100-50)% reduced Life Regeneration Rate",
+  "text": "Targets Cursed by you have 100% reduced Life Regeneration Rate",
   "trade": [
    "explicit.stat_3679978192"
   ],
@@ -8426,18 +8559,18 @@
   "stats": [
    {
     "id": "damage_removed_from_your_nearest_totem_before_life_or_es_%",
-    "max": 12,
-    "min": 8,
+    "max": 14,
+    "min": 10,
     "trade_text": "#% of Damage from Hits is taken from your nearest Totem's Life before you"
    }
   ],
-  "text": "(8-12)% of Damage from Hits is taken from your nearest Totem's Life before you",
+  "text": "(10-14)% of Damage from Hits is taken from your nearest Totem's Life before you",
   "trade": [
    "explicit.stat_2762445213"
   ],
   "trade_text": "#% of Damage from Hits is taken from your nearest Totem's Life before you",
   "weight": null,
-  "zh": null
+  "zh": "擊中傷害在扣除你的生命前，其#%傷害先從距離你最近的圖騰扣除生命"
  },
  "AssassinIntegratedEfficiency1": {
   "affix": "suffix",
@@ -8542,7 +8675,7 @@
   ],
   "trade_text": "# to Level of all Skills with a Dexterity requirement",
   "weight": null,
-  "zh": null
+  "zh": "#全部具有敏捷需求的技能等級"
  },
  "AssassinPolishThatGear1": {
   "affix": "suffix",
@@ -8668,7 +8801,7 @@
   ],
   "trade_text": "+1% to Maximum Fire Resistance per Red Support Gem Socketed",
   "weight": null,
-  "zh": null
+  "zh": "每插入#顆紅色輔助寶石，最大火焰抗性+1%"
  },
  "AssassinThaumaturgicalInfusion2": {
   "affix": "suffix",
@@ -8689,7 +8822,7 @@
   ],
   "trade_text": "+1% to Maximum Lightning Resistance per Green Support Gem Socketed",
   "weight": null,
-  "zh": null
+  "zh": "每插入#顆綠色輔助寶石，最大閃電抗性+1%"
  },
  "AssassinThaumaturgicalInfusion3": {
   "affix": "suffix",
@@ -8710,7 +8843,7 @@
   ],
   "trade_text": "+1% to Maximum Cold Resistance per Blue Support Gem Socketed",
   "weight": null,
-  "zh": null
+  "zh": "每插入#顆藍色輔助寶石，最大冰冷抗性+1%"
  },
  "AssassinWhoeverPaysBest1": {
   "affix": "suffix",
@@ -10337,12 +10470,12 @@
   "stats": [
    {
     "id": "chaos_damage_+%",
-    "max": 12,
-    "min": 8,
+    "max": 14,
+    "min": 12,
     "trade_text": "#% increased Chaos Damage"
    }
   ],
-  "text": "(8-12)% increased Chaos Damage",
+  "text": "(12-14)% increased Chaos Damage",
   "trade": [
    "explicit.stat_736967255"
   ],
@@ -10358,12 +10491,12 @@
   "stats": [
    {
     "id": "chaos_damage_+%",
-    "max": 17,
-    "min": 13,
+    "max": 18,
+    "min": 15,
     "trade_text": "#% increased Chaos Damage"
    }
   ],
-  "text": "(13-17)% increased Chaos Damage",
+  "text": "(15-18)% increased Chaos Damage",
   "trade": [
    "explicit.stat_736967255"
   ],
@@ -10379,12 +10512,12 @@
   "stats": [
    {
     "id": "chaos_damage_+%",
-    "max": 22,
-    "min": 18,
+    "max": 23,
+    "min": 19,
     "trade_text": "#% increased Chaos Damage"
    }
   ],
-  "text": "(18-22)% increased Chaos Damage",
+  "text": "(19-23)% increased Chaos Damage",
   "trade": [
    "explicit.stat_736967255"
   ],
@@ -10401,11 +10534,11 @@
    {
     "id": "chaos_damage_+%",
     "max": 28,
-    "min": 23,
+    "min": 24,
     "trade_text": "#% increased Chaos Damage"
    }
   ],
-  "text": "(23-28)% increased Chaos Damage",
+  "text": "(24-28)% increased Chaos Damage",
   "trade": [
    "explicit.stat_736967255"
   ],
@@ -11146,12 +11279,12 @@
   "stats": [
    {
     "id": "cold_damage_+%",
-    "max": 12,
-    "min": 8,
+    "max": 14,
+    "min": 12,
     "trade_text": "#% increased Cold Damage"
    }
   ],
-  "text": "(8-12)% increased Cold Damage",
+  "text": "(12-14)% increased Cold Damage",
   "trade": [
    "explicit.stat_3291658075"
   ],
@@ -11167,12 +11300,12 @@
   "stats": [
    {
     "id": "cold_damage_+%",
-    "max": 17,
-    "min": 13,
+    "max": 18,
+    "min": 15,
     "trade_text": "#% increased Cold Damage"
    }
   ],
-  "text": "(13-17)% increased Cold Damage",
+  "text": "(15-18)% increased Cold Damage",
   "trade": [
    "explicit.stat_3291658075"
   ],
@@ -11188,12 +11321,12 @@
   "stats": [
    {
     "id": "cold_damage_+%",
-    "max": 22,
-    "min": 18,
+    "max": 23,
+    "min": 19,
     "trade_text": "#% increased Cold Damage"
    }
   ],
-  "text": "(18-22)% increased Cold Damage",
+  "text": "(19-23)% increased Cold Damage",
   "trade": [
    "explicit.stat_3291658075"
   ],
@@ -11210,11 +11343,11 @@
    {
     "id": "cold_damage_+%",
     "max": 28,
-    "min": 23,
+    "min": 24,
     "trade_text": "#% increased Cold Damage"
    }
   ],
-  "text": "(23-28)% increased Cold Damage",
+  "text": "(24-28)% increased Cold Damage",
   "trade": [
    "explicit.stat_3291658075"
   ],
@@ -12616,12 +12749,12 @@
   "stats": [
    {
     "id": "fire_damage_+%",
-    "max": 12,
-    "min": 8,
+    "max": 14,
+    "min": 12,
     "trade_text": "#% increased Fire Damage"
    }
   ],
-  "text": "(8-12)% increased Fire Damage",
+  "text": "(12-14)% increased Fire Damage",
   "trade": [
    "explicit.stat_3962278098"
   ],
@@ -12637,12 +12770,12 @@
   "stats": [
    {
     "id": "fire_damage_+%",
-    "max": 17,
-    "min": 13,
+    "max": 18,
+    "min": 15,
     "trade_text": "#% increased Fire Damage"
    }
   ],
-  "text": "(13-17)% increased Fire Damage",
+  "text": "(15-18)% increased Fire Damage",
   "trade": [
    "explicit.stat_3962278098"
   ],
@@ -12658,12 +12791,12 @@
   "stats": [
    {
     "id": "fire_damage_+%",
-    "max": 22,
-    "min": 18,
+    "max": 23,
+    "min": 19,
     "trade_text": "#% increased Fire Damage"
    }
   ],
-  "text": "(18-22)% increased Fire Damage",
+  "text": "(19-23)% increased Fire Damage",
   "trade": [
    "explicit.stat_3962278098"
   ],
@@ -12680,11 +12813,11 @@
    {
     "id": "fire_damage_+%",
     "max": 28,
-    "min": 23,
+    "min": 24,
     "trade_text": "#% increased Fire Damage"
    }
   ],
-  "text": "(23-28)% increased Fire Damage",
+  "text": "(24-28)% increased Fire Damage",
   "trade": [
    "explicit.stat_3962278098"
   ],
@@ -22102,7 +22235,7 @@
   ],
   "trade_text": "#% Surpassing chance to Pierce a target",
   "weight": 100,
-  "zh": "#% Surpassing chance to Pierce a target"
+  "zh": "有#%滿溢機率穿透一個目標"
  },
  "JewelPinBuildup": {
   "affix": "suffix",
@@ -24750,7 +24883,7 @@
   ],
   "trade_text": "#% Surpassing chance to Pierce a target",
   "weight": 100,
-  "zh": "#% Surpassing chance to Pierce a target"
+  "zh": "有#%滿溢機率穿透一個目標"
  },
  "JewelRadiusPinBuildup": {
   "affix": "suffix",
@@ -27259,12 +27392,12 @@
   "stats": [
    {
     "id": "lightning_damage_+%",
-    "max": 12,
-    "min": 8,
+    "max": 14,
+    "min": 12,
     "trade_text": "#% increased Lightning Damage"
    }
   ],
-  "text": "(8-12)% increased Lightning Damage",
+  "text": "(12-14)% increased Lightning Damage",
   "trade": [
    "explicit.stat_2231156303"
   ],
@@ -27280,12 +27413,12 @@
   "stats": [
    {
     "id": "lightning_damage_+%",
-    "max": 17,
-    "min": 13,
+    "max": 18,
+    "min": 15,
     "trade_text": "#% increased Lightning Damage"
    }
   ],
-  "text": "(13-17)% increased Lightning Damage",
+  "text": "(15-18)% increased Lightning Damage",
   "trade": [
    "explicit.stat_2231156303"
   ],
@@ -27301,12 +27434,12 @@
   "stats": [
    {
     "id": "lightning_damage_+%",
-    "max": 22,
-    "min": 18,
+    "max": 23,
+    "min": 19,
     "trade_text": "#% increased Lightning Damage"
    }
   ],
-  "text": "(18-22)% increased Lightning Damage",
+  "text": "(19-23)% increased Lightning Damage",
   "trade": [
    "explicit.stat_2231156303"
   ],
@@ -27323,11 +27456,11 @@
    {
     "id": "lightning_damage_+%",
     "max": 28,
-    "min": 23,
+    "min": 24,
     "trade_text": "#% increased Lightning Damage"
    }
   ],
-  "text": "(23-28)% increased Lightning Damage",
+  "text": "(24-28)% increased Lightning Damage",
   "trade": [
    "explicit.stat_2231156303"
   ],
@@ -42194,6 +42327,48 @@
   "weight": 1000,
   "zh": "增加#%投射物速度"
  },
+ "PuppetMasterChance1": {
+  "affix": "suffix",
+  "group": "MinionGainPuppetMasterOnCommand",
+  "level": 55,
+  "name": "of Manipulation",
+  "stats": [
+   {
+    "id": "surpassing_chance_%_to_gain_1_puppeteer_stack_on_using_command_skill",
+    "max": 35,
+    "min": 20,
+    "trade_text": "#% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill"
+   }
+  ],
+  "text": "(20-35)% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill",
+  "trade": [
+   "explicit.stat_2840930496"
+  ],
+  "trade_text": "#% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill",
+  "weight": null,
+  "zh": "每當你使用號令技能時，有#%滿溢機率獲得一層傀儡大師"
+ },
+ "PuppetMasterChance2": {
+  "affix": "suffix",
+  "group": "MinionGainPuppetMasterOnCommand",
+  "level": 75,
+  "name": "of the Master",
+  "stats": [
+   {
+    "id": "surpassing_chance_%_to_gain_1_puppeteer_stack_on_using_command_skill",
+    "max": 50,
+    "min": 36,
+    "trade_text": "#% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill"
+   }
+  ],
+  "text": "(36-50)% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill",
+  "trade": [
+   "explicit.stat_2840930496"
+  ],
+  "trade_text": "#% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill",
+  "weight": null,
+  "zh": "每當你使用號令技能時，有#%滿溢機率獲得一層傀儡大師"
+ },
  "ReducedBleedDuration1": {
   "affix": "suffix",
   "group": "ReducedAilmentDuration",
@@ -43714,12 +43889,12 @@
   "stats": [
    {
     "id": "spell_damage_+%",
-    "max": 14,
-    "min": 9,
+    "max": 18,
+    "min": 14,
     "trade_text": "#% increased Spell Damage"
    }
   ],
-  "text": "(9-14)% increased Spell Damage",
+  "text": "(14-18)% increased Spell Damage",
   "trade": [
    "explicit.stat_2974417149"
   ],
@@ -43735,12 +43910,12 @@
   "stats": [
    {
     "id": "spell_damage_+%",
-    "max": 20,
-    "min": 15,
+    "max": 23,
+    "min": 19,
     "trade_text": "#% increased Spell Damage"
    }
   ],
-  "text": "(15-20)% increased Spell Damage",
+  "text": "(19-23)% increased Spell Damage",
   "trade": [
    "explicit.stat_2974417149"
   ],
@@ -43756,12 +43931,12 @@
   "stats": [
    {
     "id": "spell_damage_+%",
-    "max": 26,
-    "min": 21,
+    "max": 28,
+    "min": 24,
     "trade_text": "#% increased Spell Damage"
    }
   ],
-  "text": "(21-26)% increased Spell Damage",
+  "text": "(24-28)% increased Spell Damage",
   "trade": [
    "explicit.stat_2974417149"
   ],
@@ -43777,12 +43952,12 @@
   "stats": [
    {
     "id": "spell_damage_+%",
-    "max": 32,
-    "min": 27,
+    "max": 34,
+    "min": 29,
     "trade_text": "#% increased Spell Damage"
    }
   ],
-  "text": "(27-32)% increased Spell Damage",
+  "text": "(29-34)% increased Spell Damage",
   "trade": [
    "explicit.stat_2974417149"
   ],
@@ -43798,12 +43973,12 @@
   "stats": [
    {
     "id": "spell_damage_+%",
-    "max": 38,
-    "min": 33,
+    "max": 41,
+    "min": 35,
     "trade_text": "#% increased Spell Damage"
    }
   ],
-  "text": "(33-38)% increased Spell Damage",
+  "text": "(35-41)% increased Spell Damage",
   "trade": [
    "explicit.stat_2974417149"
   ],
@@ -43819,12 +43994,12 @@
   "stats": [
    {
     "id": "spell_damage_+%",
-    "max": 45,
-    "min": 39,
+    "max": 48,
+    "min": 42,
     "trade_text": "#% increased Spell Damage"
    }
   ],
-  "text": "(39-45)% increased Spell Damage",
+  "text": "(42-48)% increased Spell Damage",
   "trade": [
    "explicit.stat_2974417149"
   ],

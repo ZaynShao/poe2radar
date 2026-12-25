@@ -1,6 +1,6 @@
 # Boots(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.1.2.2;trade2 be60ab408527
 
 ## 底子
 
@@ -142,12 +142,15 @@
 | Runeforged Weaver Leggings | 符鍛編織者護腿 | 45 | dexterity 0 intelligence 34 level 45 strength 34 | armour 96-96 energy_shield 28-28 | — | Boots#1 |
 | Runeforged Wrapped Sandals | 符鍛裹腳便鞋 | 11 | dexterity 0 intelligence 17 level 11 strength 0 | energy_shield 22-22 | — | Boots#2 |
 | Runemastered Ancient Leggings | 符煉遠古護腿 | 65 | dexterity 0 intelligence 56 level 65 strength 56 | armour 107-107 energy_shield 30-30 | — | Boots#1 |
+| Runemastered Bold Sabatons | — | 65 | dexterity 47 intelligence 0 level 65 strength 47 | armour 121-121 evasion 110-110 | — | Boots#3 |
 | Runemastered Braced Sabatons | 符煉加固鎧靴 | 38 | dexterity 29 intelligence 0 level 38 strength 29 | armour 66-66 evasion 59-59 | 5% increased Movement Speed | Boots#3 |
 | Runemastered Bronze Greaves | 符煉青銅脛甲 | 38 | dexterity 0 intelligence 0 level 38 strength 51 | armour 135-135 | 5% increased Movement Speed | Boots#6 |
 | Runemastered Cinched Boots | 符煉繫帶長靴 | 65 | dexterity 86 intelligence 0 level 65 strength 0 | evasion 178-178 | — | Boots#5 |
 | Runemastered Covered Sabatons | 符煉遮蓋鎧靴 | 55 | dexterity 41 intelligence 0 level 55 strength 41 | armour 69-69 evasion 63-63 | — | Boots#3 |
 | Runemastered Embossed Boots | 符煉浮雕長靴 | 38 | dexterity 51 intelligence 0 level 38 strength 0 | evasion 94-94 | 5% increased Movement Speed | Boots#5 |
 | Runemastered Feathered Sandals | 符煉羽毛便鞋 | 40 | dexterity 0 intelligence 54 level 40 strength 0 | energy_shield 33-33 | — | Boots#2 |
+| Runemastered Featherweight Boots | — | 1 | dexterity 0 intelligence 0 level 1 strength 0 | — | — | Boots#5 |
+| Runemastered Frayed Shoes | — | 48 | dexterity 36 intelligence 36 level 48 strength 0 | energy_shield 15-15 evasion 46-46 | 5% increased Movement Speed | Boots#4 |
 | Runemastered Grand Cuisses | 符煉宏偉腿甲 | 65 | dexterity 34 intelligence 34 level 65 strength 34 | armour 67-67 energy_shield 19-19 evasion 61-61 | — | Boots#7 |
 | Runemastered Hunting Shoes | 符煉狩獵輕鞋 | 40 | dexterity 30 intelligence 30 level 40 strength 0 | energy_shield 23-23 evasion 70-70 | — | Boots#4 |
 | Runemastered Iron Greaves | 符煉鐵鍛脛甲 | 38 | dexterity 0 intelligence 0 level 38 strength 51 | armour 120-120 | 5% increased Movement Speed | Boots#6 |
@@ -155,6 +158,8 @@
 | Runemastered Lattice Sandals | 符煉格子便鞋 | 38 | dexterity 0 intelligence 51 level 38 strength 0 | energy_shield 34-34 | 5% increased Movement Speed | Boots#2 |
 | Runemastered Lizardscale Boots | 符煉蜥蜴鱗長靴 | 40 | dexterity 54 intelligence 0 level 40 strength 0 | evasion 99-99 | — | Boots#5 |
 | Runemastered Mail Sabatons | 符煉鎖甲鎧靴 | 38 | dexterity 29 intelligence 0 level 38 strength 29 | armour 50-50 evasion 44-44 | 5% increased Movement Speed | Boots#3 |
+| Runemastered Monument Greaves | — | 65 | dexterity 0 intelligence 0 level 65 strength 86 | armour 49-49 | — | Boots#6 |
+| Runemastered Reefsteel Greaves | — | 65 | dexterity 0 intelligence 0 level 65 strength 86 | armour 146-146 | — | Boots#6 |
 | Runemastered Rough Greaves | 符煉粗糙脛甲 | 38 | dexterity 0 intelligence 0 level 38 strength 51 | armour 150-150 | 10% increased Movement Speed | Boots#6 |
 | Runemastered Secured Leggings | 符煉牢固護腿 | 38 | dexterity 0 intelligence 29 level 38 strength 29 | armour 58-58 energy_shield 17-17 | 5% increased Movement Speed | Boots#1 |
 | Runemastered Silk Slippers | 符煉絲綢便鞋 | 38 | dexterity 0 intelligence 51 level 38 strength 0 | energy_shield 36-36 | — | Boots#2 |
@@ -673,7 +678,7 @@
 
 ## 词缀池 Boots#3
 
-适用底子:Bastion Sabatons、Blacksteel Sabatons、Bold Sabatons、Braced Sabatons、Covered Sabatons、Flexile Sabatons、Fortress Sabatons、Goldwork Sabatons、Mail Sabatons、Noble Sabatons、Runeforged Bastion Sabatons、Runeforged Blacksteel Sabatons、Runeforged Bold Sabatons、Runeforged Braced Sabatons、Runeforged Covered Sabatons、Runeforged Flexile Sabatons、Runeforged Fortress Sabatons、Runeforged Mail Sabatons、Runeforged Noble Sabatons、Runeforged Stacked Sabatons、Runeforged Veteran Sabatons、Runemastered Braced Sabatons、Runemastered Covered Sabatons、Runemastered Mail Sabatons、Runemastered Stacked Sabatons、Soldiering Sabatons、Stacked Sabatons、Veteran Sabatons
+适用底子:Bastion Sabatons、Blacksteel Sabatons、Bold Sabatons、Braced Sabatons、Covered Sabatons、Flexile Sabatons、Fortress Sabatons、Goldwork Sabatons、Mail Sabatons、Noble Sabatons、Runeforged Bastion Sabatons、Runeforged Blacksteel Sabatons、Runeforged Bold Sabatons、Runeforged Braced Sabatons、Runeforged Covered Sabatons、Runeforged Flexile Sabatons、Runeforged Fortress Sabatons、Runeforged Mail Sabatons、Runeforged Noble Sabatons、Runeforged Stacked Sabatons、Runeforged Veteran Sabatons、Runemastered Bold Sabatons、Runemastered Braced Sabatons、Runemastered Covered Sabatons、Runemastered Mail Sabatons、Runemastered Stacked Sabatons、Soldiering Sabatons、Stacked Sabatons、Veteran Sabatons
 
 ### 前缀
 
@@ -925,7 +930,7 @@
 
 ## 词缀池 Boots#4
 
-适用底子:Bladed Shoes、Charmed Shoes、Daggerfoot Shoes、Frayed Shoes、Hunting Shoes、Quickslip Shoes、Runeforged Bladed Shoes、Runeforged Charmed Shoes、Runeforged Daggerfoot Shoes、Runeforged Frayed Shoes、Runeforged Hunting Shoes、Runeforged Quickslip Shoes、Runeforged Steelpoint Shoes、Runeforged Threaded Shoes、Runeforged Treerunner Shoes、Runeforged Velour Shoes、Runeforged Wanderer Shoes、Runemastered Hunting Shoes、Runemastered Threaded Shoes、Runemastered Velour Shoes、Silverbuckled Shoes、Steelpoint Shoes、Threaded Shoes、Treerunner Shoes、Velour Shoes、Wanderer Shoes、Wayfarer Shoes
+适用底子:Bladed Shoes、Charmed Shoes、Daggerfoot Shoes、Frayed Shoes、Hunting Shoes、Quickslip Shoes、Runeforged Bladed Shoes、Runeforged Charmed Shoes、Runeforged Daggerfoot Shoes、Runeforged Frayed Shoes、Runeforged Hunting Shoes、Runeforged Quickslip Shoes、Runeforged Steelpoint Shoes、Runeforged Threaded Shoes、Runeforged Treerunner Shoes、Runeforged Velour Shoes、Runeforged Wanderer Shoes、Runemastered Frayed Shoes、Runemastered Hunting Shoes、Runemastered Threaded Shoes、Runemastered Velour Shoes、Silverbuckled Shoes、Steelpoint Shoes、Threaded Shoes、Treerunner Shoes、Velour Shoes、Wanderer Shoes、Wayfarer Shoes
 
 ### 前缀
 
@@ -1173,7 +1178,7 @@
 
 ## 词缀池 Boots#5
 
-适用底子:Bound Boots、Cavalry Boots、Cinched Boots、Dragonscale Boots、Drakeskin Boots、Embossed Boots、Embroidered Boots、Featherweight Boots、Flared Boots、Laced Boots、Leatherplate Boots、Lizardscale Boots、Rawhide Boots、Runeforged Cavalry Boots、Runeforged Cinched Boots、Runeforged Dragonscale Boots、Runeforged Drakeskin Boots、Runeforged Embossed Boots、Runeforged Embroidered Boots、Runeforged Flared Boots、Runeforged Laced Boots、Runeforged Leatherplate Boots、Runeforged Lizardscale Boots、Runeforged Rawhide Boots、Runeforged Serpentscale Boots、Runeforged Studded Boots、Runemastered Cinched Boots、Runemastered Embossed Boots、Runemastered Laced Boots、Runemastered Lizardscale Boots、Runemastered Studded Boots、Serpentscale Boots、Sleek Boots、Studded Boots
+适用底子:Bound Boots、Cavalry Boots、Cinched Boots、Dragonscale Boots、Drakeskin Boots、Embossed Boots、Embroidered Boots、Featherweight Boots、Flared Boots、Laced Boots、Leatherplate Boots、Lizardscale Boots、Rawhide Boots、Runeforged Cavalry Boots、Runeforged Cinched Boots、Runeforged Dragonscale Boots、Runeforged Drakeskin Boots、Runeforged Embossed Boots、Runeforged Embroidered Boots、Runeforged Flared Boots、Runeforged Laced Boots、Runeforged Leatherplate Boots、Runeforged Lizardscale Boots、Runeforged Rawhide Boots、Runeforged Serpentscale Boots、Runeforged Studded Boots、Runemastered Cinched Boots、Runemastered Embossed Boots、Runemastered Featherweight Boots、Runemastered Laced Boots、Runemastered Lizardscale Boots、Runemastered Studded Boots、Serpentscale Boots、Sleek Boots、Studded Boots
 
 ### 前缀
 
@@ -1405,7 +1410,7 @@
 
 ## 词缀池 Boots#6
 
-适用底子:Bronze Greaves、Bulwark Greaves、Carved Greaves、Elegant Greaves、Iron Greaves、Lionheart Greaves、Monument Greaves、Ornate Greaves、Plated Greaves、Reefsteel Greaves、Rough Greaves、Runeforged Bronze Greaves、Runeforged Bulwark Greaves、Runeforged Carved Greaves、Runeforged Elegant Greaves、Runeforged Iron Greaves、Runeforged Monument Greaves、Runeforged Ornate Greaves、Runeforged Reefsteel Greaves、Runeforged Rough Greaves、Runeforged Stone Greaves、Runeforged Tasalian Greaves、Runeforged Totemic Greaves、Runeforged Trimmed Greaves、Runeforged Vaal Greaves、Runemastered Bronze Greaves、Runemastered Iron Greaves、Runemastered Rough Greaves、Runemastered Stone Greaves、Runemastered Trimmed Greaves、Stone Greaves、Tasalian Greaves、Totemic Greaves、Trimmed Greaves、Vaal Greaves
+适用底子:Bronze Greaves、Bulwark Greaves、Carved Greaves、Elegant Greaves、Iron Greaves、Lionheart Greaves、Monument Greaves、Ornate Greaves、Plated Greaves、Reefsteel Greaves、Rough Greaves、Runeforged Bronze Greaves、Runeforged Bulwark Greaves、Runeforged Carved Greaves、Runeforged Elegant Greaves、Runeforged Iron Greaves、Runeforged Monument Greaves、Runeforged Ornate Greaves、Runeforged Reefsteel Greaves、Runeforged Rough Greaves、Runeforged Stone Greaves、Runeforged Tasalian Greaves、Runeforged Totemic Greaves、Runeforged Trimmed Greaves、Runeforged Vaal Greaves、Runemastered Bronze Greaves、Runemastered Iron Greaves、Runemastered Monument Greaves、Runemastered Reefsteel Greaves、Runemastered Rough Greaves、Runemastered Stone Greaves、Runemastered Trimmed Greaves、Stone Greaves、Tasalian Greaves、Totemic Greaves、Trimmed Greaves、Vaal Greaves
 
 ### 前缀
 

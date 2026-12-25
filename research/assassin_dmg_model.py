@@ -26,7 +26,7 @@
   Shade     https://poe2db.tw/us/Shade     默认 6 秒、上限 3；伏击近战攻击时 Shade 回响该攻击（伤害总降 50%）
   Eclipse   https://poe2db.tw/us/Eclipse   开着时所有攻击视为从潜行中使用并消耗最大 Darkness
   天赋树    data/shadow_passive_tree_1_0.json，取自 Path of Building PoE2 的 1.0 树数据
-            （PathOfBuildingCommunity/PathOfBuilding-PoE2，src/TreeData/1_0/tree.lua，commit 868135a）
+            （PathOfBuildingCommunity/PathOfBuilding-PoE2，src/TreeData/1_0/tree.lua，提交号见该文件 _meta；2026-12-25 换成 1.0.1 的树，输出不变）
   小波的规划 ksc小波《暗影/刺客匕首开荒教程》里的三张天赋图（https://www.bilibili.com/opus/1280254039317020672），
             我把截图按连线颜色对到树数据上得到节点；是我对的，不是作者给的节点表
   小波的视频 BV1NNyNznEXF（https://www.bilibili.com/video/BV1NNyNznEXF/），逐字稿在

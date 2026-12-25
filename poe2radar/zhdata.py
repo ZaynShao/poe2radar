@@ -15,7 +15,7 @@ from pathlib import Path
 from typing import Dict, Iterable
 
 EE2_REPO = "Kvan7/Exiled-Exchange-2"
-EE2_COMMIT = "dc2a099b925dd3812540d1cf4188a3da0a8f68ea"   # v1.0.101
+EE2_COMMIT = "a025aebee21c7cda8076186806df482bba791204"   # v1.0.104
 DOMAINS = ("explicit", "implicit", "rune", "fractured", "desecrated", "crafted", "enchant")
 
 # EE2 的物品类别(英文 item class)→ 交易站 category

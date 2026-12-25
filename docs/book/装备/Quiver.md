@@ -1,6 +1,6 @@
 # Quiver(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.1.2.2;trade2 be60ab408527
 
 ## 底子
 
@@ -143,7 +143,7 @@
 | T5 | of Anger | 21 | (15-19)% increased Critical Damage Bonus for Attack Damage | 1000 |
 | T6 | of Ire | 8 | (10-14)% increased Critical Damage Bonus for Attack Damage | 1000 |
 
-#### ChanceToPierce:#% Surpassing chance to Pierce a target(交易网站 explicit.stat_2321178454;繁中 #% Surpassing chance to Pierce a target)
+#### ChanceToPierce:#% Surpassing chance to Pierce a target(交易网站 explicit.stat_2321178454;繁中 有#%滿溢機率穿透一個目標)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

@@ -1,6 +1,6 @@
 # Dagger(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.0.5.2;trade2 667a34877d48
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.1.2.2;trade2 be60ab408527
 
 ## 底子
 
@@ -24,6 +24,9 @@
 | Phantom Kris | 幻影曲刃 | 49 | dexterity 57 intelligence 40 level 49 strength 0 | attack_time 571 critical_strike_chance 1500 physical_damage_max 43 physical_damage_min 14 range 14 | +(5-7) to Maximum Darkness | Dagger#1 |
 | Plate Piercer | 穿甲匕首 | 75 | dexterity 94 intelligence 74 level 75 strength 0 | attack_time 556 critical_strike_chance 1500 physical_damage_max 50 physical_damage_min 24 range 14 | Ambushing Hits with this weapon Break (1500-2000) Armour | Dagger#1 |
 | Ritual Dagger | 儀式匕首 | 78 | dexterity 100 intelligence 80 level 78 strength 0 | attack_time 588 critical_strike_chance 1600 physical_damage_max 53 physical_damage_min 20 range 14 | Ambushing Hits with this Weapon inflict Corrupted Blood on<br>Hit equal to (21-37)% of Damage dealt | Dagger#1 |
+| Runeforged Bloodletting Dagger | — | 50 | dexterity 58 intelligence 41 level 50 strength 0 | attack_time 588 critical_strike_chance 1600 physical_damage_max 53 physical_damage_min 20 range 14 | Ambushing Hits with this Weapon inflict Corrupted Blood on<br>Hit equal to (21-37)% of Damage dealt | Dagger#1 |
+| Runeforged Crone Knife | — | 48 | dexterity 55 intelligence 55 level 48 strength 0 | attack_time 556 critical_strike_chance 1700 physical_damage_max 55 physical_damage_min 27 range 14 | — | Dagger#1 |
+| Runeforged Glass Shank | — | 50 | dexterity 58 intelligence 41 level 50 strength 0 | attack_time 541 critical_strike_chance 1500 physical_damage_max 56 physical_damage_min 30 range 14 | — | Dagger#1 |
 | Simple Dagger | 簡易匕首 | 10 | dexterity 15 intelligence 11 level 10 strength 0 | attack_time 526 critical_strike_chance 1500 physical_damage_max 14 physical_damage_min 6 range 14 | — | Dagger#1 |
 | Skinning Knife | 剝皮刀 | 16 | dexterity 21 intelligence 16 level 16 strength 0 | attack_time 588 critical_strike_chance 1400 physical_damage_max 21 physical_damage_min 8 range 14 | Gain (8-12) Life per enemy killed | Dagger#1 |
 | Spectral Kris | 靈體曲刃 | 76 | dexterity 96 intelligence 76 level 76 strength 0 | attack_time 571 critical_strike_chance 1500 physical_damage_max 55 physical_damage_min 18 range 14 | +(5-7) to Maximum Darkness | Dagger#1 |
@@ -32,7 +35,7 @@
 
 ## 词缀池 Dagger#1
 
-适用底子:Bloodletting Dagger、Charged Dirk、Cinquedea、Crescent Dagger、Crone Knife、Engraved Knife、Glass Shank、Hexed Blade、Honed Dagger、Mail Breaker、Midnight Dirk、Moon Dagger、Obsidian Dagger、Ornate Knife、Parrying Dagger、Phantom Kris、Plate Piercer、Ritual Dagger、Simple Dagger、Skinning Knife、Spectral Kris、Storm Dagger、Winged Dagger
+适用底子:Bloodletting Dagger、Charged Dirk、Cinquedea、Crescent Dagger、Crone Knife、Engraved Knife、Glass Shank、Hexed Blade、Honed Dagger、Mail Breaker、Midnight Dirk、Moon Dagger、Obsidian Dagger、Ornate Knife、Parrying Dagger、Phantom Kris、Plate Piercer、Ritual Dagger、Runeforged Bloodletting Dagger、Runeforged Crone Knife、Runeforged Glass Shank、Simple Dagger、Skinning Knife、Spectral Kris、Storm Dagger、Winged Dagger
 
 ### 前缀
 

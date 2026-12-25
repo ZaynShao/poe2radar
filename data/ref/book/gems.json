@@ -3428,6 +3428,7 @@
    "attack",
    "trigger",
    "trap",
+   "projectile",
    "area",
    "duration",
    "payoff",
@@ -4473,6 +4474,7 @@
    "dexterity",
    "intelligence",
    "grants_active_skill",
+   "spell",
    "trap",
    "detonator"
   ],
@@ -7311,7 +7313,7 @@
    "strength": 0
   },
   "color": "g",
-  "support_text": "Supports Buried Blade skills, causing you and Allies to gain damage from neaby supported  Buried Blades.",
+  "support_text": "Supports Buried Blade skills, causing you and Allies to gain damage from nearby supported  Buried Blades.",
   "tags": [
    "support"
   ],
@@ -10530,7 +10532,7 @@
    "strength": 0
   },
   "color": "g",
-  "support_text": "Supports Trap Skills, making them throw an additional Trap but deal less damage. Each Trap thrown spends a Cooldown use.",
+  "support_text": "Supports Trap Skills, making them throw additional Traps but have one less Cooldown use. This can cause the Skill to become unusable if it has no Cooldown uses.",
   "tags": [
    "support",
    "trap"
@@ -12029,7 +12031,7 @@
    "strength": 0
   },
   "color": "g",
-  "support_text": "Supports Melee Attacks that Hit. Supported Skills deal more Melee damage if you have struck with a Projectile Attack Hit in the last two seconds, but cannot themselves deal Projectile damage.",
+  "support_text": "Supports Melee Attacks that Hit. Supported Skills deal more Melee damage if you have struck with a Projectile Attack Hit in the last four seconds, but cannot themselves deal Projectile damage.",
   "tags": [
    "support",
    "attack",
@@ -12556,7 +12558,7 @@
    "strength": 100
   },
   "color": "r",
-  "support_text": "Supports Banner Skills, causing those affected by Auras they create to gain Refractive Plating, a Buff which grants Deflection Rating and causes Armour to partially apply to Elemental Hit damage.",
+  "support_text": "Supports Banner Skills, causing those affected by Auras of Banners you place to gain Refractive Plating, a Buff which grants Deflection Rating and causes Armour to partially apply to Elemental Hit damage.",
   "tags": [
    "support",
    "buff",
@@ -12572,7 +12574,7 @@
    "strength": 100
   },
   "color": "r",
-  "support_text": "Supports Banner Skills, causing those affected by Auras they create to gain Refractive Plating, a Buff which grants Deflection Rating and causes Armour to partially apply to Elemental Hit damage.",
+  "support_text": "Supports Banner Skills, causing those affected by Auras of Banners you place to gain Refractive Plating, a Buff which grants Deflection Rating and causes Armour to partially apply to Elemental Hit damage.",
   "tags": [
    "support",
    "buff",
@@ -13404,6 +13406,21 @@
   ],
   "type": "active",
   "zh": "殘猛狂怒"
+ },
+ "Scattered Fragments": {
+  "attr": {
+   "dexterity": 100,
+   "intelligence": 0,
+   "strength": 0
+  },
+  "color": "g",
+  "support_text": "Supports Skills which create Fragments, causing those Fragments to be ejected with highly variable angle and speed to spread over a wider area.",
+  "tags": [
+   "support",
+   "projectile"
+  ],
+  "type": "support",
+  "zh": null
  },
  "Scavenged Plating": {
   "attr": {
@@ -15269,7 +15286,7 @@
    "strength": 100
   },
   "color": "r",
-  "support_text": "Supports Strikes you use yourself, cvausing enemies Heavily Stunned bythose Strikes to grant Forged in Flame when Struck.",
+  "support_text": "Supports Strikes you use yourself, causing enemies Heavily Stunned by those Strikes to grant Forged in Flame when Struck.",
   "tags": [
    "support",
    "attack",
@@ -15317,7 +15334,7 @@
    "strength": 100
   },
   "color": "r",
-  "support_text": "Supports Banner Skills, causing enemies within their area to have lowered Elemental Resistances.",
+  "support_text": "Supports Banner Skills, causing enemies within the area of Banners you place to have lowered Elemental Resistances.",
   "tags": [
    "support",
    "buff",
@@ -15916,6 +15933,22 @@
   ],
   "type": "active",
   "zh": "毒素植栽"
+ },
+ "Toxic Residue": {
+  "attr": {
+   "dexterity": 100,
+   "intelligence": 0,
+   "strength": 0
+  },
+  "color": "g",
+  "support_text": "Supports Skills that create Poisonous gas clouds, causing them to apply a Poison coating to Projectiles fired by you or your Allies that pass through the cloud. Coated Projectiles Poison on Hit.",
+  "tags": [
+   "support",
+   "projectile",
+   "chaos"
+  ],
+  "type": "support",
+  "zh": null
  },
  "Trail of Caltrops": {
   "attr": {

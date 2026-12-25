@@ -9,6 +9,8 @@
    "Crimson Amulet",
    "Distorted Amulet",
    "Dusk Amulet",
+   "Enriched Bloodstone Amulet",
+   "Enriched Crimson Amulet",
    "Gloam Amulet",
    "Gold Amulet",
    "Jade Amulet",
@@ -694,6 +696,9 @@
    "AssassinCoinPriceofPower": [
     "AssassinCoinPriceofPower1"
    ],
+   "AssassinCoinPyromanticPact": [
+    "AssassinCoinPyromanticPact1"
+   ],
    "AssassinCoinReactiveGrowth": [
     "AssassinCoinReactiveGrowth1"
    ],
@@ -744,6 +749,9 @@
    ],
    "AssassinGainVampiricBoostPerDuration": [
     "AssassinCoinWeaponMasteryDetermination3"
+   ],
+   "AssassinInfiltratorLeaveNoTrace": [
+    "AssassinCoinLeaveNoTrace1"
    ],
    "AssassinIntegratedEfficiencyDamage": [
     "AssassinIntegratedEfficiency1"
@@ -965,6 +973,9 @@
    "ImmobilisationBuildup": [
     "AssassinCoinWayOfTheMountain1"
    ],
+   "ImpaleSurpassingChanceExtraction": [
+    "AssassinCoinMaligarosPerfection1"
+   ],
    "IntimidateOnKillChance": [
     "AssassinCoinWeaponMasteryDetermination1"
    ],
@@ -1096,6 +1107,9 @@
    "RingIgniteProliferation": [
     "AssassinCoinFromtheAshes1"
    ],
+   "ShadeTakeDamageBeforeYou": [
+    "AssassinCoinPerfectCrime1"
+   ],
    "ShareComboAcrossWeaponSetsAndTypes": [
     "AssassinCoinMartialMaster2"
    ],
@@ -1123,6 +1137,9 @@
    "TotemTakeDamageBeforeYou": [
     "AssassinCoinWoodenWall1"
    ],
+   "TrapRearmChance": [
+    "AssassinCoinIzarosPrototype1"
+   ],
    "UnarmedDamage": [
     "AssassinCoinWayOfTheStonefist1"
    ],
@@ -1131,6 +1148,9 @@
    ],
    "WarcriesExertAnAdditionalAttack": [
     "AssassinCoinWeaponMasteryRuin3"
+   ],
+   "WarcryCooldownSpeed": [
+    "AssassinCoinWarcallersBellow2"
    ],
    "WarcryCorpseExplosion": [
     "AssassinCoinWarcallersBellow1"
@@ -1382,6 +1402,7 @@
    "Runeforged Utzaal Cuirass",
    "Runeforged Vaal Cuirass",
    "Runeforged Warlord Cuirass",
+   "Runemastered Chieftain Cuirass",
    "Runemastered Full Plate",
    "Runemastered Iron Cuirass",
    "Runemastered Maraketh Cuirass",
@@ -2124,8 +2145,11 @@
    "Runemastered Chain Mail",
    "Runemastered Cloaked Mail",
    "Runemastered Explorer Armour",
+   "Runemastered Gladiator Armour",
    "Runemastered Heroic Armour",
    "Runemastered Knight Armour",
+   "Runemastered Lamellar Mail",
+   "Runemastered Maji Platemail",
    "Runemastered Rogue Armour",
    "Runemastered Scale Mail",
    "Runemastered Vagabond Armour",
@@ -2381,12 +2405,13 @@
    "Runeforged Waxed Jacket",
    "Runeforged Wayfarer Jacket",
    "Runemastered Anchorite Garb",
+   "Runemastered Ascetic Garb",
    "Runemastered Assassin Garb",
    "Runemastered Hermit Garb",
    "Runemastered Marabout Garb",
    "Runemastered Primal Markings",
+   "Runemastered Reckoner Jacket",
    "Runemastered Scalper's Jacket",
-   "Runemastered Torment Jacket",
    "Runemastered Waxed Jacket",
    "Runemastered Wayfarer Jacket",
    "Scalper's Jacket",
@@ -3574,6 +3599,7 @@
    "Runeforged Noble Sabatons",
    "Runeforged Stacked Sabatons",
    "Runeforged Veteran Sabatons",
+   "Runemastered Bold Sabatons",
    "Runemastered Braced Sabatons",
    "Runemastered Covered Sabatons",
    "Runemastered Mail Sabatons",
@@ -3788,6 +3814,7 @@
    "Runeforged Treerunner Shoes",
    "Runeforged Velour Shoes",
    "Runeforged Wanderer Shoes",
+   "Runemastered Frayed Shoes",
    "Runemastered Hunting Shoes",
    "Runemastered Threaded Shoes",
    "Runemastered Velour Shoes",
@@ -4012,6 +4039,7 @@
    "Runeforged Studded Boots",
    "Runemastered Cinched Boots",
    "Runemastered Embossed Boots",
+   "Runemastered Featherweight Boots",
    "Runemastered Laced Boots",
    "Runemastered Lizardscale Boots",
    "Runemastered Studded Boots",
@@ -4221,6 +4249,8 @@
    "Runeforged Vaal Greaves",
    "Runemastered Bronze Greaves",
    "Runemastered Iron Greaves",
+   "Runemastered Monument Greaves",
+   "Runemastered Reefsteel Greaves",
    "Runemastered Rough Greaves",
    "Runemastered Stone Greaves",
    "Runemastered Trimmed Greaves",
@@ -4919,6 +4949,7 @@
    "Runeforged Wooden Buckler",
    "Runemastered Array Buckler",
    "Runemastered Iron Buckler",
+   "Runemastered Laminate Buckler",
    "Runemastered Leather Buckler",
    "Runemastered Ornate Buckler",
    "Runemastered Plated Buckler",
@@ -5126,6 +5157,7 @@
    "Runeforged Vaal Crest Shield",
    "Runeforged Wayward Crest Shield",
    "Runemastered Blazon Crest Shield",
+   "Runemastered Deified Crest Shield",
    "Runemastered Emblem Crest Shield",
    "Runemastered Intricate Crest Shield",
    "Runemastered Jingling Crest Shield",
@@ -5348,6 +5380,8 @@
    "Robust Crossbow",
    "Runeforged Dyad Crossbow",
    "Runeforged Makeshift Crossbow",
+   "Runeforged Piercing Crossbow",
+   "Runeforged Sturdy Crossbow",
    "Runeforged Tense Crossbow",
    "Runemastered Dyad Crossbow",
    "Runemastered Tense Crossbow",
@@ -5806,6 +5840,9 @@
    "Phantom Kris",
    "Plate Piercer",
    "Ritual Dagger",
+   "Runeforged Bloodletting Dagger",
+   "Runeforged Crone Knife",
+   "Runeforged Glass Shank",
    "Simple Dagger",
    "Skinning Knife",
    "Spectral Kris",
@@ -7311,6 +7348,7 @@
    "Runeforged Titan Mitts",
    "Runeforged Vaal Mitts",
    "Runemastered Bolstered Mitts",
+   "Runemastered Destroyer Mitts",
    "Runemastered Moulded Mitts",
    "Runemastered Riveted Mitts",
    "Runemastered Stocky Mitts",
@@ -8658,6 +8696,7 @@
    "Runeforged Warded Helm",
    "Runemastered Ancient Visor",
    "Runemastered Brimmed Helm",
+   "Runemastered Closed Helm",
    "Runemastered Cowled Helm",
    "Runemastered Decorated Helm",
    "Runemastered Guarded Helm",
@@ -8901,6 +8940,7 @@
    "Runemastered Heavy Crown",
    "Runemastered Horned Crown",
    "Runemastered Iron Crown",
+   "Runemastered Lavish Crown",
    "Runemastered Martyr Crown",
    "Runemastered Spiritbone Crown",
    "Runemastered Tenebrous Crown",
@@ -9125,6 +9165,7 @@
    "Runemastered Face Mask",
    "Runemastered Hewn Mask",
    "Runemastered Hooded Mask",
+   "Runemastered Shaded Mask",
    "Runemastered Solid Mask",
    "Runemastered Tribal Mask",
    "Runemastered Veiled Mask",
@@ -9354,6 +9395,7 @@
    "Runeforged Wrapped Greathelm",
    "Runemastered Elite Greathelm",
    "Runemastered Fierce Greathelm",
+   "Runemastered Goliath Greathelm",
    "Runemastered Rusted Greathelm",
    "Runemastered Soldier Greathelm",
    "Runemastered Spired Greathelm",
@@ -13018,6 +13060,8 @@
    "Messer",
    "Molten Shortsword",
    "Mortuary Sword",
+   "Runeforged Sanctuary Sword",
+   "Runeforged Shortsword",
    "Runic Shortsword",
    "Sabre",
    "Sanctuary Sword",
@@ -13881,6 +13925,10 @@
     "ManaRegeneration3",
     "ManaRegeneration2",
     "ManaRegeneration1"
+   ],
+   "MinionGainPuppetMasterOnCommand": [
+    "PuppetMasterChance2",
+    "PuppetMasterChance1"
    ],
    "MinionLife": [
     "MinionLife6",

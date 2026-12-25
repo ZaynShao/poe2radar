@@ -97,7 +97,7 @@
 | T10 | Cobalt | 6 | +(29-48) to maximum Mana | 1000 |
 | T11 | Beryl | 1 | +(20-28) to maximum Mana | 1000 |
 
-#### StaffMoreSpellDamage:(88-99)% more Spell Damage(交易网站 无;繁中 无)
+#### StaffMoreSpellDamage:#% more Spell Damage(交易网站 explicit.stat_2886964002;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -110,7 +110,7 @@
 | T7 | Adept's | 8 | (38-43)% more Spell Damage | 1000 |
 | T8 | Apprentice's | 1 | (32-37)% more Spell Damage | 未知 |
 
-#### StaffMoreSpellDamageManaHybrid:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
+#### StaffMoreSpellDamageManaHybrid:#% more Spell Damage(交易网站 explicit.stat_2886964002, explicit.stat_1050105434;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -378,7 +378,7 @@
 | T10 | Cobalt | 6 | +(29-48) to maximum Mana | 1000 |
 | T11 | Beryl | 1 | +(20-28) to maximum Mana | 1000 |
 
-#### StaffMoreSpellDamage:(88-99)% more Spell Damage(交易网站 无;繁中 无)
+#### StaffMoreSpellDamage:#% more Spell Damage(交易网站 explicit.stat_2886964002;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -391,7 +391,7 @@
 | T7 | Adept's | 8 | (38-43)% more Spell Damage | 1000 |
 | T8 | Apprentice's | 1 | (32-37)% more Spell Damage | 未知 |
 
-#### StaffMoreSpellDamageManaHybrid:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
+#### StaffMoreSpellDamageManaHybrid:#% more Spell Damage(交易网站 explicit.stat_2886964002, explicit.stat_1050105434;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -659,7 +659,7 @@
 | T10 | Cobalt | 6 | +(29-48) to maximum Mana | 1000 |
 | T11 | Beryl | 1 | +(20-28) to maximum Mana | 1000 |
 
-#### StaffMoreSpellDamage:(88-99)% more Spell Damage(交易网站 无;繁中 无)
+#### StaffMoreSpellDamage:#% more Spell Damage(交易网站 explicit.stat_2886964002;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -672,7 +672,7 @@
 | T7 | Adept's | 8 | (38-43)% more Spell Damage | 1000 |
 | T8 | Apprentice's | 1 | (32-37)% more Spell Damage | 未知 |
 
-#### StaffMoreSpellDamageManaHybrid:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
+#### StaffMoreSpellDamageManaHybrid:#% more Spell Damage(交易网站 explicit.stat_2886964002, explicit.stat_1050105434;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -882,7 +882,7 @@
 | T10 | Cobalt | 6 | +(29-48) to maximum Mana | 1000 |
 | T11 | Beryl | 1 | +(20-28) to maximum Mana | 1000 |
 
-#### StaffMoreSpellDamage:(88-99)% more Spell Damage(交易网站 无;繁中 无)
+#### StaffMoreSpellDamage:#% more Spell Damage(交易网站 explicit.stat_2886964002;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -895,7 +895,7 @@
 | T7 | Adept's | 8 | (38-43)% more Spell Damage | 1000 |
 | T8 | Apprentice's | 1 | (32-37)% more Spell Damage | 未知 |
 
-#### StaffMoreSpellDamageManaHybrid:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
+#### StaffMoreSpellDamageManaHybrid:#% more Spell Damage(交易网站 explicit.stat_2886964002, explicit.stat_1050105434;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1123,7 +1123,7 @@
 | T10 | Cobalt | 6 | +(29-48) to maximum Mana | 1000 |
 | T11 | Beryl | 1 | +(20-28) to maximum Mana | 1000 |
 
-#### StaffMoreSpellDamage:(88-99)% more Spell Damage(交易网站 无;繁中 无)
+#### StaffMoreSpellDamage:#% more Spell Damage(交易网站 explicit.stat_2886964002;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1136,7 +1136,7 @@
 | T7 | Adept's | 8 | (38-43)% more Spell Damage | 1000 |
 | T8 | Apprentice's | 1 | (32-37)% more Spell Damage | 未知 |
 
-#### StaffMoreSpellDamageManaHybrid:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
+#### StaffMoreSpellDamageManaHybrid:#% more Spell Damage(交易网站 explicit.stat_2886964002, explicit.stat_1050105434;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1364,7 +1364,7 @@
 | T10 | Cobalt | 6 | +(29-48) to maximum Mana | 1000 |
 | T11 | Beryl | 1 | +(20-28) to maximum Mana | 1000 |
 
-#### StaffMoreSpellDamage:(88-99)% more Spell Damage(交易网站 无;繁中 无)
+#### StaffMoreSpellDamage:#% more Spell Damage(交易网站 explicit.stat_2886964002;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1377,7 +1377,7 @@
 | T7 | Adept's | 8 | (38-43)% more Spell Damage | 1000 |
 | T8 | Apprentice's | 1 | (32-37)% more Spell Damage | 未知 |
 
-#### StaffMoreSpellDamageManaHybrid:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
+#### StaffMoreSpellDamageManaHybrid:#% more Spell Damage(交易网站 explicit.stat_2886964002, explicit.stat_1050105434;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

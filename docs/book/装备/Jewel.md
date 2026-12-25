@@ -749,7 +749,7 @@
 |---|---|---|---|---|
 | T1 | of Fountains | 1 | (12-18)% increased Mana Flask Charges gained | 100 |
 
-#### ManaGainedOnKillPercentage:Recover #% of maximum Mana on Kill(交易网站 explicit.stat_1030153674;繁中 擊殺時恢復#%魔力)
+#### ManaGainedOnKillPercentage:Recover #% of maximum Mana on Kill (Jewel)(交易网站 explicit.stat_1604736568;繁中 擊殺時恢復#%魔力)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -2027,7 +2027,7 @@
 |---|---|---|---|---|
 | T1 | of Infusion | 1 | (2-3)% of Damage taken Recouped as Life | 100 |
 
-#### ManaGainedOnKillPercentage:Recover #% of maximum Mana on Kill(交易网站 explicit.stat_1030153674;繁中 擊殺時恢復#%魔力)
+#### ManaGainedOnKillPercentage:Recover #% of maximum Mana on Kill (Jewel)(交易网站 explicit.stat_1604736568;繁中 擊殺時恢復#%魔力)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -2875,7 +2875,7 @@
 |---|---|---|---|---|
 | T1 | of Fountains | 1 | (6-9)% increased Mana Flask Charges gained | 100 |
 
-#### ManaGainedOnKillPercentage:Recover #% of maximum Mana on Kill(交易网站 explicit.stat_1030153674;繁中 擊殺時恢復#%魔力)
+#### ManaGainedOnKillPercentage:Recover #% of maximum Mana on Kill (Jewel)(交易网站 explicit.stat_1604736568;繁中 擊殺時恢復#%魔力)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -4189,7 +4189,7 @@
 |---|---|---|---|---|
 | T1 | of Infusion | 1 | 1% of Damage taken Recouped as Life | 100 |
 
-#### ManaGainedOnKillPercentage:Recover #% of maximum Mana on Kill(交易网站 explicit.stat_1030153674;繁中 擊殺時恢復#%魔力)
+#### ManaGainedOnKillPercentage:Recover #% of maximum Mana on Kill (Jewel)(交易网站 explicit.stat_1604736568;繁中 擊殺時恢復#%魔力)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

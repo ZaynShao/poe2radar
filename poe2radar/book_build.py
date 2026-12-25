@@ -18,10 +18,25 @@ PROP_KEYS = ("armour", "evasion", "energy_shield", "block", "movement_speed", "a
 # mods_no_trade 2026-12-13 由 0.10 收紧到 0.05:改用 PoB2 词条表后实际 0.0166(34/2044),收紧以免退回。
 MAX_MISSING = {"mods_no_trade": 0.05, "mods_no_zh": 0.20, "bases_no_zh": 0.13,
                "items_no_zh": 0.15, "uniques_no_zh": 0.14, "gems_no_zh": 0.14}
-# 本地和全局词条在交易网站上文字相同、编号不同,数据源分不清(都给全局编号,或两个都给),在这里指定。
-# 依据:交易编号是词条内部名的哈希,2026-12-25 逐条算过;武器挂单和权杖实搜用的也是这里的本地编号。
-SAME_TEXT_TRADE_ID = {"local_critical_strike_chance_+%": "explicit.stat_2375316951",
-                      "local_spirit_+%": "explicit.stat_3984865854", "spirit_+%": "explicit.stat_1416406066"}
+# 数据源给错或给不出交易编号的词条,在这里指定(编号, 交易网站文字)。多半是几个词条在交易网站上文字相同、编号不同。
+# 依据:交易编号是词条内部名的哈希,测试里逐个重算,并核对 data/ref/stats.json 里有这个编号和文字。
+# 护符持续时间(local_charm_duration_+%)等文字和交易网站对不上的不写,见 2026-12-25 补编号的 PR。
+TRADE_OVERRIDES = {
+    "local_critical_strike_chance_+%": ("explicit.stat_2375316951", "#% increased Critical Hit Chance"),
+    "local_spirit_+%": ("explicit.stat_3984865854", "#% increased Spirit"),
+    "spirit_+%": ("explicit.stat_1416406066", "#% increased Spirit"),
+    "foci_mod_all_spell_damage_+%_final": ("explicit.stat_3217704906", "#% more Spell Damage"),
+    "staff_mod_all_spell_damage_+%_final": ("explicit.stat_2886964002", "#% more Spell Damage"),
+    "wand_mod_all_spell_damage_+%_final": ("explicit.stat_586295982", "#% more Spell Damage"),
+    "real_weapon_attack_added_physical_damage_%_of_weapon_item_accuracy": (
+        "explicit.stat_888649875",
+        "Attacks using your Weapons have Added Physical Damage equal\nto #% of the Accuracy Rating on the Weapon"),
+    "aura_grant_%_base_main_hand_attack_damage_to_nearby_allies": (
+        "explicit.stat_3868419741",
+        "Allies in your Presence gain added Attack Damage equal\nto #% of your main hand Weapon's damage"),
+    "num_charm_slots": ("explicit.stat_554899692", "# Charm Slot (Global)"),
+    "maximum_mana_%_gained_on_kill": ("explicit.stat_1604736568", "Recover #% of maximum Mana on Kill (Jewel)"),
+}
 _MARKUP = re.compile(r"\[([^\]|]+)\|([^\]]+)\]|\[([^\]]+)\]")
 
 
@@ -32,13 +47,12 @@ def strip_markup(s: Optional[str]) -> Optional[str]:
 
 
 def trade_index(stat_desc: List[Dict]) -> Dict[str, List[Dict]]:
-    idx: Dict[str, List[Dict]] = {}
+    idx: Dict[str, List[Dict]] = {sid: [{"id": tid, "text": text}] for sid, (tid, text) in TRADE_OVERRIDES.items()}
     for e in stat_desc:
         ts = [t for t in (e.get("trade_stats") or []) if t.get("type") == "explicit"]
         for sid in e.get("ids") or []:
             if ts and sid not in idx:
-                own = SAME_TEXT_TRADE_ID.get(sid)
-                idx[sid] = [{**ts[0], "id": own}] if own else ts
+                idx[sid] = ts
     return idx
 
 

@@ -128,7 +128,7 @@
 | T10 | Cobalt | 6 | +(15-24) to maximum Mana | 1000 |
 | T11 | Beryl | 1 | +(10-14) to maximum Mana | 1000 |
 
-#### WandMoreSpellDamage:(52-57)% more Spell Damage(交易网站 无;繁中 无)
+#### WandMoreSpellDamage:#% more Spell Damage(交易网站 explicit.stat_586295982;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -141,7 +141,7 @@
 | T7 | Adept's | 8 | (24-26)% more Spell Damage | 1000 |
 | T8 | Apprentice's | 1 | (20-23)% more Spell Damage | 未知 |
 
-#### WandMoreSpellDamageManaHybrid:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
+#### WandMoreSpellDamageManaHybrid:#% more Spell Damage(交易网站 explicit.stat_586295982, explicit.stat_1050105434;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -407,7 +407,7 @@
 | T10 | Cobalt | 6 | +(15-24) to maximum Mana | 1000 |
 | T11 | Beryl | 1 | +(10-14) to maximum Mana | 1000 |
 
-#### WandMoreSpellDamage:(52-57)% more Spell Damage(交易网站 无;繁中 无)
+#### WandMoreSpellDamage:#% more Spell Damage(交易网站 explicit.stat_586295982;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -420,7 +420,7 @@
 | T7 | Adept's | 8 | (24-26)% more Spell Damage | 1000 |
 | T8 | Apprentice's | 1 | (20-23)% more Spell Damage | 未知 |
 
-#### WandMoreSpellDamageManaHybrid:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
+#### WandMoreSpellDamageManaHybrid:#% more Spell Damage(交易网站 explicit.stat_586295982, explicit.stat_1050105434;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -628,7 +628,7 @@
 | T10 | Cobalt | 6 | +(15-24) to maximum Mana | 1000 |
 | T11 | Beryl | 1 | +(10-14) to maximum Mana | 1000 |
 
-#### WandMoreSpellDamage:(52-57)% more Spell Damage(交易网站 无;繁中 无)
+#### WandMoreSpellDamage:#% more Spell Damage(交易网站 explicit.stat_586295982;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -641,7 +641,7 @@
 | T7 | Adept's | 8 | (24-26)% more Spell Damage | 1000 |
 | T8 | Apprentice's | 1 | (20-23)% more Spell Damage | 未知 |
 
-#### WandMoreSpellDamageManaHybrid:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
+#### WandMoreSpellDamageManaHybrid:#% more Spell Damage(交易网站 explicit.stat_586295982, explicit.stat_1050105434;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -867,7 +867,7 @@
 | T10 | Cobalt | 6 | +(15-24) to maximum Mana | 1000 |
 | T11 | Beryl | 1 | +(10-14) to maximum Mana | 1000 |
 
-#### WandMoreSpellDamage:(52-57)% more Spell Damage(交易网站 无;繁中 无)
+#### WandMoreSpellDamage:#% more Spell Damage(交易网站 explicit.stat_586295982;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -880,7 +880,7 @@
 | T7 | Adept's | 8 | (24-26)% more Spell Damage | 1000 |
 | T8 | Apprentice's | 1 | (20-23)% more Spell Damage | 未知 |
 
-#### WandMoreSpellDamageManaHybrid:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
+#### WandMoreSpellDamageManaHybrid:#% more Spell Damage(交易网站 explicit.stat_586295982, explicit.stat_1050105434;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1106,7 +1106,7 @@
 | T10 | Cobalt | 6 | +(15-24) to maximum Mana | 1000 |
 | T11 | Beryl | 1 | +(10-14) to maximum Mana | 1000 |
 
-#### WandMoreSpellDamage:(52-57)% more Spell Damage(交易网站 无;繁中 无)
+#### WandMoreSpellDamage:#% more Spell Damage(交易网站 explicit.stat_586295982;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1119,7 +1119,7 @@
 | T7 | Adept's | 8 | (24-26)% more Spell Damage | 1000 |
 | T8 | Apprentice's | 1 | (20-23)% more Spell Damage | 未知 |
 
-#### WandMoreSpellDamageManaHybrid:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
+#### WandMoreSpellDamageManaHybrid:#% more Spell Damage(交易网站 explicit.stat_586295982, explicit.stat_1050105434;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1345,7 +1345,7 @@
 | T10 | Cobalt | 6 | +(15-24) to maximum Mana | 1000 |
 | T11 | Beryl | 1 | +(10-14) to maximum Mana | 1000 |
 
-#### WandMoreSpellDamage:(52-57)% more Spell Damage(交易网站 无;繁中 无)
+#### WandMoreSpellDamage:#% more Spell Damage(交易网站 explicit.stat_586295982;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1358,7 +1358,7 @@
 | T7 | Adept's | 8 | (24-26)% more Spell Damage | 1000 |
 | T8 | Apprentice's | 1 | (20-23)% more Spell Damage | 未知 |
 
-#### WandMoreSpellDamageManaHybrid:# to maximum Mana(交易网站 explicit.stat_1050105434;繁中 #最大魔力)
+#### WandMoreSpellDamageManaHybrid:#% more Spell Damage(交易网站 explicit.stat_586295982, explicit.stat_1050105434;繁中 #%更多法術傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

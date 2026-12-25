@@ -248,7 +248,7 @@
 | T4 | of the Apt | 32 | 20% reduced Attribute Requirements | 未知 |
 | T5 | of the Worthy | 24 | 15% reduced Attribute Requirements | 未知 |
 
-#### LocalCriticalStrikeChance:#% increased Critical Hit Chance(交易网站 explicit.stat_587431675;繁中 增加#%暴擊率)
+#### LocalCriticalStrikeChance:#% increased Critical Hit Chance(交易网站 explicit.stat_2375316951;繁中 增加#%暴擊率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

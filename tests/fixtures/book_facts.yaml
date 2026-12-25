@@ -49,3 +49,9 @@ facts:
     weight: 1000
     source: Craft of Exile poec_data.json(v=1781640702)力量胸甲生命 13 档权重均为 1000
     checked: 2026-12-11
+  - id: F7
+    kind: trade_id
+    stat: local_critical_strike_chance_+%
+    trade: explicit.stat_2375316951
+    source: data/listings 里匕首、矛、弩的公开挂单;全局暴击率(头盔、手套、项链)是 587431675,见 book_build.SAME_TEXT_TRADE_ID
+    checked: 2026-12-25

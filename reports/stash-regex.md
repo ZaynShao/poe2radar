@@ -1,6 +1,6 @@
 # 仓库搜索正则 · Conquerors of Wraeclast
 
-> 价格时间 2026-12-26T02:05:55Z(UTC)。只含已通过市场闸的模板;每档按建议标价(快卖价)分:S ≥5 Div、A ≥1 Div、B ≥0.1 Div、C ≥0.02 Div。
+> 价格时间 2026-12-26T08:05:54Z(UTC)。只含已通过市场闸的模板;每档按建议标价(快卖价)分:S ≥5 Div、A ≥1 Div、B ≥0.1 Div、C ≥0.02 Div。
 
 用法:整行复制(含引号)粘进仓库或商人窗口的搜索框,发亮的就是可能值钱的;再对它按 Ctrl+C、按查价键看具体价格。正则只是粗筛(每个档位只按一条关键词条),以热键查价为准。搜索框长度上限待实测,超过 250 字已拆成多行。
 
@@ -28,7 +28,7 @@
 ## C 档
 
 ```
-"物品等級: (9\d|8[2-9]|\d{3,})" "捷足輕鞋|新月匕首|毀滅者之弓|紫晶戒指|風暴匕首"
+"物品等級: (9\d|8[2-9]|\d{3,})" "新月匕首|毀滅者之弓|風暴匕首"
 ```
 ```
 "物品等級: (9\d|8[1-9]|\d{3,})" "狂戰者之弓"
@@ -40,10 +40,8 @@
 |---|---|---|---|
 | S | amulet-blue-melee-level | 基础条件(正则按:explicit.stat_9187492 ≥3) | 7D(同档 9/10 标 D) |
 | A | amulet-blue-spell-level | 基础条件(正则按:explicit.stat_124131830 ≥3) | 2D(同档 5/10 标 D) |
-| C | base-amethyst-ring | 底子 | 2C(同档 10/10 标 C) |
-| B | base-ancestral-tiara | 底子 | 7C(同档 10/10 标 C) |
+| B | base-ancestral-tiara | 底子 | 3C(同档 10/10 标 C) |
 | C | base-crescent-dagger | 底子 | 1C(同档 10/10 标 C) |
-| C | base-daggerfoot-shoes | 底子 | 2C(同档 10/10 标 C) |
 | B | base-gold-amulet | 底子 | 15C(同档 10/10 标 C) |
 | B | base-gold-ring | 底子 | 15C(同档 9/10 标 C) |
 | C | base-obliterator-bow | 底子 | 1C(同档 9/10 标 C) |

@@ -1,0 +1,619 @@
+{
+ "build": {
+  "character_level": 43,
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "sha": "2b2deaddf866",
+  "source": "data/builds/latest.json"
+ },
+ "caveats": [
+  "引擎未计月之匕首固有词条 Lunaris Boosted",
+  "任务奖励(精魂/抗性/生命)未计,精魂在引擎里为负",
+  "面板未与游戏校准",
+  "候选件是按说明书档位中值构造的假想件,不是市场上的具体物品"
+ ],
+ "cli": "pob4agents 0.2.8",
+ "date": "2026-12-15",
+ "enemy_configs": {
+  "None": "enemyIsBoss=None(普通怪)",
+  "Pinnacle": "引擎默认(enemyIsBoss=Pinnacle)"
+ },
+ "gamePatch": "1.0.0",
+ "id": "2026-12-15-023",
+ "item_text": "Rarity: RARE\nSim W1-F\nParrying Dagger\nItem Level: 55\nImplicits: 0\n122% increased Physical Damage\nAdds 16 to 29 Physical Damage\nAdds 2 to 72 Lightning Damage\n18% increased Attack Speed\n\n---\nRarity: RARE\nSim W2-D\nPhantom Kris\nItem Level: 50\nImplicits: 1\n+6 to Maximum Darkness\n122% increased Physical Damage\nAdds 12 to 22 Physical Damage\nAdds 2 to 57 Lightning Damage\n18% increased Attack Speed\n\n---\nRarity: RARE\nSim G-C\nRope Cuffs\nItem Level: 54\nImplicits: 0\nAdds 8 to 14 Physical Damage to Attacks\nAdds 1 to 36 Lightning damage to Attacks\n+110 to maximum Life\n12% increased Attack Speed\n+28% to Cold Resistance\n\n---\nRarity: RARE\nSim R2-A\nSapphire Ring\nItem Level: 43\nImplicits: 1\n+25% to Cold Resistance\nAdds 5 to 10 Physical Damage to Attacks\nAdds 1 to 25 Lightning damage to Attacks\n+70 to maximum Life\n+23% to Cold Resistance\n\n---\nRarity: RARE\nSim R1-A\nRuby Ring\nItem Level: 43\nImplicits: 1\n+25% to Fire Resistance\nAdds 5 to 10 Physical Damage to Attacks\nAdds 1 to 25 Lightning damage to Attacks\n+70 to maximum Life\n+23% to Cold Resistance\n\n---\nRarity: RARE\nSim A-B\nSolar Amulet\nItem Level: 46\nImplicits: 1\n+12 to Spirit\n+90 to maximum Life\n+44 to Spirit\n+2 to Level of all Melee Skills\n+22 to Dexterity\n\n---\nRarity: RARE\nSim H-A\nVeiled Mask\nItem Level: 46\nImplicits: 0\n+105 to maximum Life\n+28% to Fire Resistance\n+28% to Cold Resistance\n35% increased Evasion and Energy Shield\n\n---\nRarity: RARE\nSim B-A\nShaman Mantle\nItem Level: 46\nImplicits: 0\n+110 to maximum Life\n+44 to Spirit\n+28% to Fire Resistance\n+28% to Cold Resistance\n\n---\nRarity: RARE\nSim BT-A\nPadded Leggings\nItem Level: 46\nImplicits: 0\n25% increased Movement Speed\n+105 to maximum Life\n+28% to Fire Resistance\n+28% to Cold Resistance\n\n---\nRarity: RARE\nSim BL-A\nRawhide Belt\nItem Level: 46\nImplicits: 2\nHas 2 Charm Slots\n39% increased Life Recovery from Flasks\n+105 to maximum Life\n+28% to Fire Resistance\n+28% to Cold Resistance\n",
+ "kind": "equip-combo",
+ "label": "套 3:进图前(格挡匕首好货主手 + 幻影曲刃副手 + 手套 G-C + 两个戒指 + 项链 +2 + 头胸鞋腰带)",
+ "main_skills": [
+  "Shadow Assault",
+  "Blade of Night"
+ ],
+ "note": "多件同时换",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "results": {
+  "Blade of Night|None": {
+   "baseline_dps": 501.71401334901,
+   "dps_key": "CombinedDPS",
+   "load_warnings": [
+    "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+   ],
+   "metrics": {
+    "Armour": {
+     "after": 162,
+     "before": 293,
+     "delta": -131,
+     "deltaPct": -44.71
+    },
+    "AverageDamage": {
+     "after": 702.73250816913,
+     "before": 231.23232179292,
+     "delta": 471.50018637621,
+     "deltaPct": 203.91
+    },
+    "ColdMaximumHitTaken": {
+     "after": 5776,
+     "before": 719,
+     "delta": 5057,
+     "deltaPct": 703.34
+    },
+    "ColdResist": {
+     "after": 75,
+     "before": -51,
+     "delta": 126,
+     "deltaPct": 247.06
+    },
+    "CombinedDPS": {
+     "after": 2001.9403440741,
+     "before": 501.71401334901,
+     "delta": 1500.22633072509,
+     "deltaPct": 299.02
+    },
+    "Dex": {
+     "after": 78,
+     "before": 62,
+     "delta": 16,
+     "deltaPct": 25.81
+    },
+    "EnergyShield": {
+     "after": 93,
+     "before": 140,
+     "delta": -47,
+     "deltaPct": -33.57
+    },
+    "FireMaximumHitTaken": {
+     "after": 5776,
+     "before": 829,
+     "delta": 4947,
+     "deltaPct": 596.74
+    },
+    "FireResist": {
+     "after": 75,
+     "before": -31,
+     "delta": 106,
+     "deltaPct": 341.94
+    },
+    "Int": {
+     "after": 41,
+     "before": 127,
+     "delta": -86,
+     "deltaPct": -67.72
+    },
+    "Life": {
+     "after": 1351,
+     "before": 946,
+     "delta": 405,
+     "deltaPct": 42.81
+    },
+    "LightningMaximumHitTaken": {
+     "after": 903,
+     "before": 1724,
+     "delta": -821,
+     "deltaPct": -47.62
+    },
+    "LightningResist": {
+     "after": -60,
+     "before": 37,
+     "delta": -97,
+     "deltaPct": -262.16
+    },
+    "Mana": {
+     "after": 284,
+     "before": 506,
+     "delta": -222,
+     "deltaPct": -43.87
+    },
+    "ManaCost": {
+     "after": 15,
+     "before": 13,
+     "delta": 2,
+     "deltaPct": 15.38
+    },
+    "PhysicalMaximumHitTaken": {
+     "after": 1460,
+     "before": 1114,
+     "delta": 346,
+     "deltaPct": 31.06
+    },
+    "Speed": {
+     "after": 2.8487942720764,
+     "before": 2.1682285714286,
+     "delta": 0.6805657006477999,
+     "deltaPct": 31.39
+    },
+    "Spirit": {
+     "after": 100,
+     "before": 36,
+     "delta": 64,
+     "deltaPct": 177.78
+    },
+    "SpiritUnreserved": {
+     "after": 40,
+     "before": -24,
+     "delta": 64,
+     "deltaPct": 266.67
+    },
+    "TotalDPS": {
+     "after": 2001.9403440741,
+     "before": 501.36452674918,
+     "delta": 1500.57581732492,
+     "deltaPct": 299.3
+    },
+    "TotalEHP": {
+     "after": 2051.1069061325,
+     "before": 1114.8870009207,
+     "delta": 936.2199052118001,
+     "deltaPct": 83.97
+    }
+   },
+   "warnings": [
+    "You do not meet the Strength requirement of your total Strength support gems.",
+    "You do not meet the Intelligence requirement of Sim W1-F, Parrying Dagger",
+    "You have too many gem groups allocated. Max allowed is 9. You have 11 non-item/non-granted gem groups allocated."
+   ]
+  },
+  "Blade of Night|Pinnacle": {
+   "baseline_dps": 188.82687093883,
+   "dps_key": "CombinedDPS",
+   "load_warnings": [
+    "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+   ],
+   "metrics": {
+    "Armour": {
+     "after": 162,
+     "before": 293,
+     "delta": -131,
+     "deltaPct": -44.71
+    },
+    "AverageDamage": {
+     "after": 285.4967946986,
+     "before": 87.086132869407,
+     "delta": 198.41066182919303,
+     "deltaPct": 227.83
+    },
+    "ColdMaximumHitTaken": {
+     "after": 5157,
+     "before": 719,
+     "delta": 4438,
+     "deltaPct": 617.25
+    },
+    "ColdResist": {
+     "after": 75,
+     "before": -51,
+     "delta": 126,
+     "deltaPct": 247.06
+    },
+    "CombinedDPS": {
+     "after": 813.32163343355,
+     "before": 188.82687093883,
+     "delta": 624.49476249472,
+     "deltaPct": 330.72
+    },
+    "CritChance": {
+     "after": 12.6,
+     "before": 12.375,
+     "delta": 0.22499999999999964,
+     "deltaPct": 1.82
+    },
+    "Dex": {
+     "after": 78,
+     "before": 62,
+     "delta": 16,
+     "deltaPct": 25.81
+    },
+    "EnergyShield": {
+     "after": 93,
+     "before": 140,
+     "delta": -47,
+     "deltaPct": -33.57
+    },
+    "FireMaximumHitTaken": {
+     "after": 5157,
+     "before": 829,
+     "delta": 4328,
+     "deltaPct": 522.07
+    },
+    "FireResist": {
+     "after": 75,
+     "before": -31,
+     "delta": 106,
+     "deltaPct": 341.94
+    },
+    "HitChance": {
+     "after": 84,
+     "before": 82.5,
+     "delta": 1.5,
+     "deltaPct": 1.82
+    },
+    "Int": {
+     "after": 41,
+     "before": 127,
+     "delta": -86,
+     "deltaPct": -67.72
+    },
+    "Life": {
+     "after": 1351,
+     "before": 946,
+     "delta": 405,
+     "deltaPct": 42.81
+    },
+    "LightningMaximumHitTaken": {
+     "after": 903,
+     "before": 1645,
+     "delta": -742,
+     "deltaPct": -45.11
+    },
+    "LightningResist": {
+     "after": -60,
+     "before": 37,
+     "delta": -97,
+     "deltaPct": -262.16
+    },
+    "Mana": {
+     "after": 284,
+     "before": 506,
+     "delta": -222,
+     "deltaPct": -43.87
+    },
+    "ManaCost": {
+     "after": 15,
+     "before": 13,
+     "delta": 2,
+     "deltaPct": 15.38
+    },
+    "PhysicalMaximumHitTaken": {
+     "after": 1460,
+     "before": 1114,
+     "delta": 346,
+     "deltaPct": 31.06
+    },
+    "Speed": {
+     "after": 2.8487942720764,
+     "before": 2.1682285714286,
+     "delta": 0.6805657006477999,
+     "deltaPct": 31.39
+    },
+    "Spirit": {
+     "after": 100,
+     "before": 36,
+     "delta": 64,
+     "deltaPct": 177.78
+    },
+    "SpiritUnreserved": {
+     "after": 40,
+     "before": -24,
+     "delta": 64,
+     "deltaPct": 266.67
+    },
+    "TotalDPS": {
+     "after": 813.32163343355,
+     "before": 188.82264146267,
+     "delta": 624.4989919708801,
+     "deltaPct": 330.73
+    },
+    "TotalEHP": {
+     "after": 1728.8773329367,
+     "before": 917.41871467584,
+     "delta": 811.45861826086,
+     "deltaPct": 88.45
+    }
+   },
+   "warnings": [
+    "You do not meet the Strength requirement of your total Strength support gems.",
+    "You do not meet the Intelligence requirement of Sim W1-F, Parrying Dagger",
+    "You have too many gem groups allocated. Max allowed is 9. You have 11 non-item/non-granted gem groups allocated."
+   ]
+  },
+  "Shadow Assault|None": {
+   "baseline_dps": 378.08369256753,
+   "dps_key": "CombinedDPS",
+   "load_warnings": [
+    "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+   ],
+   "metrics": {
+    "Armour": {
+     "after": 162,
+     "before": 293,
+     "delta": -131,
+     "deltaPct": -44.71
+    },
+    "AverageDamage": {
+     "after": 523.59568706637,
+     "before": 164.66189095143,
+     "delta": 358.93379611494004,
+     "deltaPct": 217.98
+    },
+    "ColdMaximumHitTaken": {
+     "after": 5776,
+     "before": 719,
+     "delta": 5057,
+     "deltaPct": 703.34
+    },
+    "ColdResist": {
+     "after": 75,
+     "before": -51,
+     "delta": 126,
+     "deltaPct": 247.06
+    },
+    "CombinedDPS": {
+     "after": 1580.4553117942,
+     "before": 378.08369256753,
+     "delta": 1202.37161922667,
+     "deltaPct": 318.02
+    },
+    "Dex": {
+     "after": 78,
+     "before": 62,
+     "delta": 16,
+     "deltaPct": 25.81
+    },
+    "EnergyShield": {
+     "after": 93,
+     "before": 140,
+     "delta": -47,
+     "deltaPct": -33.57
+    },
+    "FireMaximumHitTaken": {
+     "after": 5776,
+     "before": 829,
+     "delta": 4947,
+     "deltaPct": 596.74
+    },
+    "FireResist": {
+     "after": 75,
+     "before": -31,
+     "delta": 106,
+     "deltaPct": 341.94
+    },
+    "Int": {
+     "after": 41,
+     "before": 127,
+     "delta": -86,
+     "deltaPct": -67.72
+    },
+    "Life": {
+     "after": 1351,
+     "before": 946,
+     "delta": 405,
+     "deltaPct": 42.81
+    },
+    "LightningMaximumHitTaken": {
+     "after": 903,
+     "before": 1724,
+     "delta": -821,
+     "deltaPct": -47.62
+    },
+    "LightningResist": {
+     "after": -60,
+     "before": 37,
+     "delta": -97,
+     "deltaPct": -262.16
+    },
+    "Mana": {
+     "after": 284,
+     "before": 506,
+     "delta": -222,
+     "deltaPct": -43.87
+    },
+    "ManaCost": {
+     "after": 15,
+     "before": 13,
+     "delta": 2,
+     "deltaPct": 15.38
+    },
+    "PhysicalMaximumHitTaken": {
+     "after": 1460,
+     "before": 1114,
+     "delta": 346,
+     "deltaPct": 31.06
+    },
+    "Speed": {
+     "after": 3.0184651073986,
+     "before": 2.28888,
+     "delta": 0.7295851073986004,
+     "deltaPct": 31.88
+    },
+    "Spirit": {
+     "after": 100,
+     "before": 36,
+     "delta": 64,
+     "deltaPct": 177.78
+    },
+    "SpiritUnreserved": {
+     "after": 40,
+     "before": -24,
+     "delta": 64,
+     "deltaPct": 266.67
+    },
+    "TotalDPS": {
+     "after": 1580.4553117942,
+     "before": 376.89130896091,
+     "delta": 1203.56400283329,
+     "deltaPct": 319.34
+    },
+    "TotalEHP": {
+     "after": 2051.1069061325,
+     "before": 1114.8870009207,
+     "delta": 936.2199052118001,
+     "deltaPct": 83.97
+    }
+   },
+   "warnings": [
+    "You do not meet the Strength requirement of your total Strength support gems.",
+    "You do not meet the Intelligence requirement of Sim W1-F, Parrying Dagger",
+    "You have too many gem groups allocated. Max allowed is 9. You have 11 non-item/non-granted gem groups allocated."
+   ]
+  },
+  "Shadow Assault|Pinnacle": {
+   "baseline_dps": 142.3733828129,
+   "dps_key": "CombinedDPS",
+   "load_warnings": [
+    "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+   ],
+   "metrics": {
+    "Armour": {
+     "after": 162,
+     "before": 293,
+     "delta": -131,
+     "deltaPct": -44.71
+    },
+    "AverageDamage": {
+     "after": 198.94926443186,
+     "before": 62.1968615625,
+     "delta": 136.75240286936,
+     "deltaPct": 219.87
+    },
+    "ColdMaximumHitTaken": {
+     "after": 5157,
+     "before": 719,
+     "delta": 4438,
+     "deltaPct": 617.25
+    },
+    "ColdResist": {
+     "after": 75,
+     "before": -51,
+     "delta": 126,
+     "deltaPct": 247.06
+    },
+    "CombinedDPS": {
+     "after": 600.52141283017,
+     "before": 142.3733828129,
+     "delta": 458.14803001727,
+     "deltaPct": 321.79
+    },
+    "CritChance": {
+     "after": 12.6,
+     "before": 12.375,
+     "delta": 0.22499999999999964,
+     "deltaPct": 1.82
+    },
+    "Dex": {
+     "after": 78,
+     "before": 62,
+     "delta": 16,
+     "deltaPct": 25.81
+    },
+    "EnergyShield": {
+     "after": 93,
+     "before": 140,
+     "delta": -47,
+     "deltaPct": -33.57
+    },
+    "FireMaximumHitTaken": {
+     "after": 5157,
+     "before": 829,
+     "delta": 4328,
+     "deltaPct": 522.07
+    },
+    "FireResist": {
+     "after": 75,
+     "before": -31,
+     "delta": 106,
+     "deltaPct": 341.94
+    },
+    "HitChance": {
+     "after": 84,
+     "before": 82.5,
+     "delta": 1.5,
+     "deltaPct": 1.82
+    },
+    "Int": {
+     "after": 41,
+     "before": 127,
+     "delta": -86,
+     "deltaPct": -67.72
+    },
+    "Life": {
+     "after": 1351,
+     "before": 946,
+     "delta": 405,
+     "deltaPct": 42.81
+    },
+    "LightningMaximumHitTaken": {
+     "after": 903,
+     "before": 1645,
+     "delta": -742,
+     "deltaPct": -45.11
+    },
+    "LightningResist": {
+     "after": -60,
+     "before": 37,
+     "delta": -97,
+     "deltaPct": -262.16
+    },
+    "Mana": {
+     "after": 284,
+     "before": 506,
+     "delta": -222,
+     "deltaPct": -43.87
+    },
+    "ManaCost": {
+     "after": 15,
+     "before": 13,
+     "delta": 2,
+     "deltaPct": 15.38
+    },
+    "PhysicalMaximumHitTaken": {
+     "after": 1460,
+     "before": 1114,
+     "delta": 346,
+     "deltaPct": 31.06
+    },
+    "Speed": {
+     "after": 3.0184651073986,
+     "before": 2.28888,
+     "delta": 0.7295851073986004,
+     "deltaPct": 31.88
+    },
+    "Spirit": {
+     "after": 100,
+     "before": 36,
+     "delta": 64,
+     "deltaPct": 177.78
+    },
+    "SpiritUnreserved": {
+     "after": 40,
+     "before": -24,
+     "delta": 64,
+     "deltaPct": 266.67
+    },
+    "TotalDPS": {
+     "after": 600.52141283017,
+     "before": 142.36115249318,
+     "delta": 458.16026033699,
+     "deltaPct": 321.83
+    },
+    "TotalEHP": {
+     "after": 1728.8773329367,
+     "before": 917.41871467584,
+     "delta": 811.45861826086,
+     "deltaPct": 88.45
+    }
+   },
+   "warnings": [
+    "You do not meet the Strength requirement of your total Strength support gems.",
+    "You do not meet the Intelligence requirement of Sim W1-F, Parrying Dagger",
+    "You have too many gem groups allocated. Max allowed is 9. You have 11 non-item/non-granted gem groups allocated."
+   ]
+  }
+ },
+ "slot": "Weapon 1+Weapon 2+Gloves+Ring 2+Ring 1+Amulet+Helmet+Body Armour+Boots+Belt",
+ "tool": "pob4agents"
+}

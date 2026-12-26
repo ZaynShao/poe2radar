@@ -1,0 +1,156 @@
+{
+ "baseline": {
+  "dot": 0.01,
+  "dps": 142.3733828129,
+  "hit": 142.36
+ },
+ "build": {
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "level": 43,
+  "sha": "2b2deaddf866",
+  "source": "latest.json"
+ },
+ "calls": {
+  "fetch": 1,
+  "search": 1
+ },
+ "id": "2026-12-15-002",
+ "kind": "market",
+ "league": "Conquerors of Wraeclast",
+ "load_warnings": [
+  "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+ ],
+ "main_skill": "Shadow Assault",
+ "note": "对照 001:把面板 DPS 下限抬到 200,看 10 混沌内更好的匕首要多少钱、增益到哪;决定花 1–3 混沌还是多花一点",
+ "objective": "dps_pct",
+ "query": {
+  "query": {
+   "filters": {
+    "equipment_filters": {
+     "filters": {
+      "dps": {
+       "min": 200.0
+      }
+     }
+    },
+    "misc_filters": {
+     "filters": {
+      "corrupted": {
+       "option": "false"
+      }
+     }
+    },
+    "req_filters": {
+     "filters": {
+      "lvl": {
+       "max": 43
+      }
+     }
+    },
+    "trade_filters": {
+     "filters": {
+      "price": {
+       "max": 10.0,
+       "option": "chaos"
+      }
+     }
+    },
+    "type_filters": {
+     "filters": {
+      "category": {
+       "option": "weapon.dagger"
+      },
+      "rarity": {
+       "option": "rare"
+      }
+     }
+    }
+   },
+   "status": {
+    "option": "securable"
+   }
+  },
+  "sort": {
+   "price": "asc"
+  }
+ },
+ "query_id": "H4sIAAAAAAAAA3VQSQ7CMAz8i88VKsupn0EmcUukpEkdB6iq_J02SEAPOXkbz4y9QBSUFKFbwAcxfoQOIqnEeLMEuYHeWCEuAJkDXf_qv1Sh0OB53vE8CYMfDxqHgXjjYmQje8zaWmXyNqSpQm4fdgsOX9BdzgVMUzLB0SiVFR1KcGbVOLVt2RFGXfMf2Cj6ihzb5udQ3dHHj0Vnoqo9wDOnIKR31_VoYzkv5zeKLc_lagEAAA",
+ "rows": [
+  {
+   "base": "Obsidian Dagger",
+   "dps": 201,
+   "edps": 53,
+   "frontier": true,
+   "id": "a29a0344696c4988b4ce7433c3c747ba4dd9c9867f61579e8fcc6c52836e861f",
+   "ilvl": 34,
+   "name": "Demon Spiker",
+   "pdps": 148,
+   "price": "5 chaos",
+   "price_div": 0.19224999999999998,
+   "req_level": 33,
+   "sim": {
+    "dot_pct": 3.38,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 39.0,
+    "ehp_pct": 0.0,
+    "hit_pct": 39,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDemon Spiker\nObsidian Dagger\nItem Level: 34\nImplicits: 1\nAmbushing Hits with this weapon inflict Bleeding\n78% increased Physical Damage\nAdds 9 to 21 Physical Damage\nAdds 1 to 41 Lightning Damage\n+15 to Accuracy Rating\n11% increased Attack Speed\nGain 5 Mana per enemy killed\n5% increased Light Radius\nAdds 1 to 10 Lightning Damage\nBonded: 30% increased Magnitude of Shock you inflict\n"
+  },
+  {
+   "base": "Bloodletting Dagger",
+   "dps": 200.97,
+   "edps": 44.55,
+   "frontier": false,
+   "id": "f6c1cdf3dbbf4ad4cd5bf0473cfb4e7008add1de1a0d702e0250803e3865e5e5",
+   "ilvl": 41,
+   "name": "Fate Gutter",
+   "pdps": 156.42,
+   "price": "10 chaos",
+   "price_div": 0.38449999999999995,
+   "req_level": 39,
+   "sim": {
+    "dot_pct": 2190.85,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 46.83,
+    "ehp_pct": 0.0,
+    "hit_pct": 46.65,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nFate Gutter\nBloodletting Dagger\nQuality: +20%\nItem Level: 41\nImplicits: 1\nAmbushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to 21% of Damage dealt\nAdds 16 to 29 Fire Damage\nGrants 2 Life per Enemy Hit\nGain 7 Life per enemy killed\n41% increased Physical Damage\n+89 to Accuracy Rating\n16% increased Attack Speed\nAdds 12 to 25 Physical Damage\n16% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Obsidian Dagger",
+   "dps": 207,
+   "edps": 111.6,
+   "frontier": true,
+   "id": "196001475e430f8d4d4fc8e83b0dadf04c4a17e5ffa5fdda11626fdc36b83dbb",
+   "ilvl": 55,
+   "name": "Brimstone Song",
+   "pdps": 95.4,
+   "price": "10 chaos",
+   "price_div": 0.38449999999999995,
+   "req_level": 43,
+   "sim": {
+    "dot_pct": 8.85,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 65.99,
+    "ehp_pct": 0.0,
+    "hit_pct": 66,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBrimstone Song\nObsidian Dagger\nItem Level: 55\nImplicits: 1\nAmbushing Hits with this weapon inflict Bleeding\nAdds 4 to 72 Lightning Damage\nAdds 17 to 33 Physical Damage\nAdds 17 to 31 Cold Damage\n+20 to Dexterity\nGain 15 Mana per enemy killed\n18% increased Critical Hit Chance\n"
+  }
+ ],
+ "slot": "Weapon 1",
+ "total": 3,
+ "ts": "2026-12-15T14:25:21Z",
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3VQSQ7CMAz8i88VKsupn0EmcUukpEkdB6iq_J02SEAPOXkbz4y9QBSUFKFbwAcxfoQOIqnEeLMEuYHeWCEuAJkDXf_qv1Sh0OB53vE8CYMfDxqHgXjjYmQje8zaWmXyNqSpQm4fdgsOX9BdzgVMUzLB0SiVFR1KcGbVOLVt2RFGXfMf2Cj6ihzb5udQ3dHHj0Vnoqo9wDOnIKR31_VoYzkv5zeKLc_lagEAAA"
+}

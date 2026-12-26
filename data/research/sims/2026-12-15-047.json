@@ -1,0 +1,652 @@
+{
+ "build": {
+  "character_level": 43,
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "sha": "2b2deaddf866",
+  "source": "data/builds/latest.json"
+ },
+ "caveats": [
+  "挂单会被买走,价格只在取样时刻有效",
+  "引擎未计 Lunaris Boosted;换掉月之匕首会失去它带来的冻结(Ice Bite II、寒冰之捷受影响),这部分未量化"
+ ],
+ "cli": "pob4agents 0.2.8",
+ "date": "2026-12-15",
+ "gamePatch": "1.0.0",
+ "id": "2026-12-15-047",
+ "kind": "market-replay",
+ "label": "交易站取回件的离线重算(夜刃、普通怪口径)与三件组合",
+ "note": "物品来自 data/research/market/2026-12-15-001~003(取样 22:23–22:26 北京时间,最便宜的若干件,不是整个市场);这里只是离线重算,没有新的交易站请求",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "results": {
+  "combo": {
+   "Blade of Night|None": {
+    "after": {
+     "ColdResist": -51,
+     "CombinedDPS": 1000.8736126806,
+     "Dex": 94,
+     "FireResist": -7,
+     "Int": 114,
+     "Life": 946,
+     "LightningResist": 37,
+     "Str": 27,
+     "TotalEHP": 1249.7527811132
+    },
+    "before": {
+     "ColdResist": -51,
+     "CombinedDPS": 501.71401334901,
+     "Dex": 62,
+     "FireResist": -31,
+     "Int": 127,
+     "Life": 946,
+     "LightningResist": 37,
+     "Str": 27,
+     "TotalEHP": 1114.8870009207
+    },
+    "steps": [
+     {
+      "Dex": 82,
+      "Int": 113,
+      "dps": 742.00554326629,
+      "ehp": 1114.8870009207,
+      "item": "Brimstone Song Obsidian Dagger",
+      "price": "10 chaos",
+      "slot": "Weapon 1",
+      "warnings": []
+     },
+     {
+      "Dex": 82,
+      "Int": 114,
+      "dps": 927.39151056897,
+      "ehp": 1114.8870009207,
+      "item": "Gloom Impaler Bloodletting Dagger",
+      "price": "3 chaos",
+      "slot": "Weapon 2",
+      "warnings": []
+     },
+     {
+      "Dex": 94,
+      "Int": 114,
+      "dps": 1000.8736126806,
+      "ehp": 1249.7527811132,
+      "item": "Brimstone Vise Spined Bracers",
+      "price": "1 chaos",
+      "slot": "Gloves",
+      "warnings": []
+     }
+    ]
+   },
+   "Blade of Night|Pinnacle": {
+    "after": {
+     "ColdResist": -51,
+     "CombinedDPS": 417.4987714903,
+     "Dex": 94,
+     "FireResist": -7,
+     "Int": 114,
+     "Life": 946,
+     "LightningResist": 37,
+     "Str": 27,
+     "TotalEHP": 982.4625551569
+    },
+    "before": {
+     "ColdResist": -51,
+     "CombinedDPS": 188.82687093883,
+     "Dex": 62,
+     "FireResist": -31,
+     "Int": 127,
+     "Life": 946,
+     "LightningResist": 37,
+     "Str": 27,
+     "TotalEHP": 917.41871467584
+    },
+    "steps": [
+     {
+      "Dex": 82,
+      "Int": 113,
+      "dps": 297.60806073938,
+      "ehp": 917.41871467584,
+      "item": "Brimstone Song Obsidian Dagger",
+      "price": "10 chaos",
+      "slot": "Weapon 1",
+      "warnings": []
+     },
+     {
+      "Dex": 82,
+      "Int": 114,
+      "dps": 370.72158050086,
+      "ehp": 917.41871467584,
+      "item": "Gloom Impaler Bloodletting Dagger",
+      "price": "3 chaos",
+      "slot": "Weapon 2",
+      "warnings": []
+     },
+     {
+      "Dex": 94,
+      "Int": 114,
+      "dps": 417.4987714903,
+      "ehp": 982.4625551569,
+      "item": "Brimstone Vise Spined Bracers",
+      "price": "1 chaos",
+      "slot": "Gloves",
+      "warnings": []
+     }
+    ]
+   },
+   "Shadow Assault|None": {
+    "after": {
+     "ColdResist": -51,
+     "CombinedDPS": 889.82301079153,
+     "Dex": 94,
+     "FireResist": -7,
+     "Int": 114,
+     "Life": 946,
+     "LightningResist": 37,
+     "Str": 27,
+     "TotalEHP": 1249.7527811132
+    },
+    "before": {
+     "ColdResist": -51,
+     "CombinedDPS": 378.08369256753,
+     "Dex": 62,
+     "FireResist": -31,
+     "Int": 127,
+     "Life": 946,
+     "LightningResist": 37,
+     "Str": 27,
+     "TotalEHP": 1114.8870009207
+    },
+    "steps": [
+     {
+      "Dex": 82,
+      "Int": 113,
+      "dps": 587.63060106353,
+      "ehp": 1114.8870009207,
+      "item": "Brimstone Song Obsidian Dagger",
+      "price": "10 chaos",
+      "slot": "Weapon 1",
+      "warnings": []
+     },
+     {
+      "Dex": 82,
+      "Int": 114,
+      "dps": 768.46941231173,
+      "ehp": 1114.8870009207,
+      "item": "Gloom Impaler Bloodletting Dagger",
+      "price": "3 chaos",
+      "slot": "Weapon 2",
+      "warnings": []
+     },
+     {
+      "Dex": 94,
+      "Int": 114,
+      "dps": 889.82301079153,
+      "ehp": 1249.7527811132,
+      "item": "Brimstone Vise Spined Bracers",
+      "price": "1 chaos",
+      "slot": "Gloves",
+      "warnings": []
+     }
+    ]
+   },
+   "Shadow Assault|Pinnacle": {
+    "after": {
+     "ColdResist": -51,
+     "CombinedDPS": 370.82904337376,
+     "Dex": 94,
+     "FireResist": -7,
+     "Int": 114,
+     "Life": 946,
+     "LightningResist": 37,
+     "Str": 27,
+     "TotalEHP": 982.4625551569
+    },
+    "before": {
+     "ColdResist": -51,
+     "CombinedDPS": 142.3733828129,
+     "Dex": 62,
+     "FireResist": -31,
+     "Int": 127,
+     "Life": 946,
+     "LightningResist": 37,
+     "Str": 27,
+     "TotalEHP": 917.41871467584
+    },
+    "steps": [
+     {
+      "Dex": 82,
+      "Int": 113,
+      "dps": 236.33169556095,
+      "ehp": 917.41871467584,
+      "item": "Brimstone Song Obsidian Dagger",
+      "price": "10 chaos",
+      "slot": "Weapon 1",
+      "warnings": []
+     },
+     {
+      "Dex": 82,
+      "Int": 114,
+      "dps": 305.28808580565,
+      "ehp": 917.41871467584,
+      "item": "Gloom Impaler Bloodletting Dagger",
+      "price": "3 chaos",
+      "slot": "Weapon 2",
+      "warnings": []
+     },
+     {
+      "Dex": 94,
+      "Int": 114,
+      "dps": 370.82904337376,
+      "ehp": 982.4625551569,
+      "item": "Brimstone Vise Spined Bracers",
+      "price": "1 chaos",
+      "slot": "Gloves",
+      "warnings": []
+     }
+    ]
+   }
+  },
+  "daggers": [
+   {
+    "archive": "2026-12-15-001",
+    "base": "Bloodletting Dagger",
+    "bon_boss": 20.96,
+    "dps": 153.85,
+    "edps": 37.11,
+    "name": "Victory Bane",
+    "pdps": 116.75,
+    "price": "1 chaos",
+    "req": 39,
+    "sa_boss": 24.07,
+    "sa_none": 26.82
+   },
+   {
+    "archive": "2026-12-15-001",
+    "base": "Bloodletting Dagger",
+    "bon_boss": 33.19,
+    "dps": 150.92,
+    "edps": 37.24,
+    "name": "Horror Scalpel",
+    "pdps": 113.68,
+    "price": "1 chaos",
+    "req": 39,
+    "sa_boss": 28.31,
+    "sa_none": 31.73
+   },
+   {
+    "archive": "2026-12-15-001",
+    "base": "Bloodletting Dagger",
+    "bon_boss": 24.59,
+    "dps": 159.08,
+    "edps": 86.33,
+    "name": "Brood Scratch",
+    "pdps": 72.75,
+    "price": "2 chaos",
+    "req": 39,
+    "sa_boss": 38.84,
+    "sa_none": 35.59
+   },
+   {
+    "archive": "2026-12-15-001",
+    "base": "Bloodletting Dagger",
+    "bon_boss": 33.33,
+    "dps": 161.5,
+    "edps": 47.6,
+    "name": "Victory Edge",
+    "pdps": 113.9,
+    "price": "2 chaos",
+    "req": 39,
+    "sa_boss": 36.42,
+    "sa_none": 37.43
+   },
+   {
+    "archive": "2026-12-15-001",
+    "base": "Obsidian Dagger",
+    "bon_boss": 31.73,
+    "dps": 165.6,
+    "edps": 77.4,
+    "name": "Rapture Impaler",
+    "pdps": 88.2,
+    "price": "2 chaos",
+    "req": 33,
+    "sa_boss": 42.22,
+    "sa_none": 46.84
+   },
+   {
+    "archive": "2026-12-15-001",
+    "base": "Bloodletting Dagger",
+    "bon_boss": 23.55,
+    "dps": 150.49,
+    "edps": 46.46,
+    "name": "Kraken Spiker",
+    "pdps": 104.03,
+    "price": "2 chaos",
+    "req": 39,
+    "sa_boss": 30.12,
+    "sa_none": 34.35
+   },
+   {
+    "archive": "2026-12-15-001",
+    "base": "Bloodletting Dagger",
+    "bon_boss": 32.46,
+    "dps": 155.53,
+    "edps": 50.47,
+    "name": "Agony Slicer",
+    "pdps": 105.06,
+    "price": "2 chaos",
+    "req": 39,
+    "sa_boss": 29.72,
+    "sa_none": 30.89
+   },
+   {
+    "archive": "2026-12-15-001",
+    "base": "Obsidian Dagger",
+    "bon_boss": 34.92,
+    "dps": 153,
+    "edps": 79.2,
+    "name": "Brood Spiker",
+    "pdps": 73.8,
+    "price": "2 chaos",
+    "req": 33,
+    "sa_boss": 42.21,
+    "sa_none": 45.33
+   },
+   {
+    "archive": "2026-12-15-001",
+    "base": "Bloodletting Dagger",
+    "bon_boss": 25.49,
+    "dps": 157.25,
+    "edps": 62.9,
+    "name": "Horror Fang",
+    "pdps": 94.35,
+    "price": "2 chaos",
+    "req": 39,
+    "sa_boss": 33.27,
+    "sa_none": 40.04
+   },
+   {
+    "archive": "2026-12-15-001",
+    "base": "Obsidian Dagger",
+    "bon_boss": 27.67,
+    "dps": 154.44,
+    "edps": 58.41,
+    "name": "Plague Thirst",
+    "pdps": 96.03,
+    "price": "2 chaos",
+    "req": 33,
+    "sa_boss": 32.0,
+    "sa_none": 32.9
+   },
+   {
+    "archive": "2026-12-15-001",
+    "base": "Bloodletting Dagger",
+    "bon_boss": 35.44,
+    "dps": 172.55,
+    "edps": 124.1,
+    "name": "Gale Etcher",
+    "pdps": 48.45,
+    "price": "2 chaos",
+    "req": 39,
+    "sa_boss": 50.88,
+    "sa_none": 46.83
+   },
+   {
+    "archive": "2026-12-15-001",
+    "base": "Obsidian Dagger",
+    "bon_boss": 22.39,
+    "dps": 150.22,
+    "edps": 58.87,
+    "name": "Beast Sever",
+    "pdps": 91.35,
+    "price": "3 chaos",
+    "req": 33,
+    "sa_boss": 31.25,
+    "sa_none": 36.06
+   },
+   {
+    "archive": "2026-12-15-001",
+    "base": "Bloodletting Dagger",
+    "bon_boss": 33.85,
+    "dps": 154.56,
+    "edps": 84.48,
+    "name": "Corruption Hunger",
+    "pdps": 70.08,
+    "price": "3 chaos",
+    "req": 39,
+    "sa_boss": 44.84,
+    "sa_none": 44.24
+   },
+   {
+    "archive": "2026-12-15-001",
+    "base": "Obsidian Dagger",
+    "bon_boss": 34.66,
+    "dps": 150.15,
+    "edps": 39,
+    "name": "Kraken Bite",
+    "pdps": 111.15,
+    "price": "3 chaos",
+    "req": 33,
+    "sa_boss": 36.81,
+    "sa_none": 35.73
+   },
+   {
+    "archive": "2026-12-15-001",
+    "base": "Bloodletting Dagger",
+    "bon_boss": 32.94,
+    "dps": 162.35,
+    "edps": 45.05,
+    "name": "Blood Fang",
+    "pdps": 117.3,
+    "price": "3 chaos",
+    "req": 39,
+    "sa_boss": 35.22,
+    "sa_none": 45.27
+   },
+   {
+    "archive": "2026-12-15-001",
+    "base": "Bloodletting Dagger",
+    "bon_boss": 34.05,
+    "dps": 161.99,
+    "edps": 63.05,
+    "name": "Kraken Hunger",
+    "pdps": 98.94,
+    "price": "3 chaos",
+    "req": 39,
+    "sa_boss": 39.0,
+    "sa_none": 41.06
+   },
+   {
+    "archive": "2026-12-15-001",
+    "base": "Bloodletting Dagger",
+    "bon_boss": 40.6,
+    "dps": 160.89,
+    "edps": 66.96,
+    "name": "Brimstone Razor",
+    "pdps": 93.93,
+    "price": "3 chaos",
+    "req": 39,
+    "sa_boss": 41.95,
+    "sa_none": 34.93
+   },
+   {
+    "archive": "2026-12-15-001",
+    "base": "Bloodletting Dagger",
+    "bon_boss": 46.02,
+    "dps": 196.35,
+    "edps": 114.07,
+    "name": "Gloom Impaler",
+    "pdps": 82.28,
+    "price": "3 chaos",
+    "req": 39,
+    "sa_boss": 60.48,
+    "sa_none": 65.62
+   },
+   {
+    "archive": "2026-12-15-001",
+    "base": "Bloodletting Dagger",
+    "bon_boss": 26.37,
+    "dps": 152.15,
+    "edps": 37.4,
+    "name": "Victory Gutter",
+    "pdps": 114.75,
+    "price": "3 chaos",
+    "req": 39,
+    "sa_boss": 27.83,
+    "sa_none": 38.49
+   },
+   {
+    "archive": "2026-12-15-001",
+    "base": "Bloodletting Dagger",
+    "bon_boss": 40.26,
+    "dps": 175.1,
+    "edps": 93.5,
+    "name": "Dragon Razor",
+    "pdps": 81.6,
+    "price": "3 chaos",
+    "req": 39,
+    "sa_boss": 45.4,
+    "sa_none": 49.97
+   },
+   {
+    "archive": "2026-12-15-002",
+    "base": "Obsidian Dagger",
+    "bon_boss": 35.44,
+    "dps": 201,
+    "edps": 53,
+    "name": "Demon Spiker",
+    "pdps": 148,
+    "price": "5 chaos",
+    "req": 33,
+    "sa_boss": 39.0,
+    "sa_none": 44.12
+   },
+   {
+    "archive": "2026-12-15-002",
+    "base": "Bloodletting Dagger",
+    "bon_boss": 46.88,
+    "dps": 200.97,
+    "edps": 44.55,
+    "name": "Fate Gutter",
+    "pdps": 156.42,
+    "price": "10 chaos",
+    "req": 39,
+    "sa_boss": 46.83,
+    "sa_none": 55.86
+   },
+   {
+    "archive": "2026-12-15-002",
+    "base": "Obsidian Dagger",
+    "bon_boss": 57.61,
+    "dps": 207,
+    "edps": 111.6,
+    "name": "Brimstone Song",
+    "pdps": 95.4,
+    "price": "10 chaos",
+    "req": 43,
+    "sa_boss": 65.99,
+    "sa_none": 55.42
+   }
+  ],
+  "gloves": [
+   {
+    "archive": "2026-12-15-003",
+    "base": "Ringmail Gauntlets",
+    "bon_boss": -9.87,
+    "ehp": 8.99,
+    "name": "Gale Hold",
+    "price": "1 chaos",
+    "req": 12,
+    "sa_boss": -5.5
+   },
+   {
+    "archive": "2026-12-15-003",
+    "base": "Moulded Mitts",
+    "bon_boss": -7.32,
+    "ehp": 3.78,
+    "name": "Demon Touch",
+    "price": "1 chaos",
+    "req": 33,
+    "sa_boss": -1.06
+   },
+   {
+    "archive": "2026-12-15-003",
+    "base": "Sectioned Bracers",
+    "bon_boss": -0.23,
+    "ehp": 2.64,
+    "name": "Behemoth Hold",
+    "price": "1 chaos",
+    "req": 28,
+    "sa_boss": 6.32
+   },
+   {
+    "archive": "2026-12-15-003",
+    "base": "Stitched Gloves",
+    "bon_boss": -16.81,
+    "ehp": 1.28,
+    "name": "Corpse Clutches",
+    "price": "1 chaos",
+    "req": 16,
+    "sa_boss": -17.75
+   },
+   {
+    "archive": "2026-12-15-003",
+    "base": "Sectioned Bracers",
+    "bon_boss": 8.69,
+    "ehp": 5.71,
+    "name": "Gale Fingers",
+    "price": "1 chaos",
+    "req": 32,
+    "sa_boss": 21.49
+   },
+   {
+    "archive": "2026-12-15-003",
+    "base": "Firm Bracers",
+    "bon_boss": -7.62,
+    "ehp": 6.63,
+    "name": "Brimstone Vise",
+    "price": "1 chaos",
+    "req": 15,
+    "sa_boss": -3.61
+   },
+   {
+    "archive": "2026-12-15-003",
+    "base": "Intricate Gloves",
+    "bon_boss": 15.08,
+    "ehp": 7.88,
+    "name": "Rage Mitts",
+    "price": "1 chaos",
+    "req": 39,
+    "sa_boss": 21.27
+   },
+   {
+    "archive": "2026-12-15-003",
+    "base": "Spined Bracers",
+    "bon_boss": 20.66,
+    "ehp": 7.09,
+    "name": "Brimstone Vise",
+    "price": "1 chaos",
+    "req": 43,
+    "sa_boss": 38.47
+   },
+   {
+    "archive": "2026-12-15-003",
+    "base": "Ringmail Gauntlets",
+    "bon_boss": -7.46,
+    "ehp": 5.44,
+    "name": "Beast Talons",
+    "price": "1 chaos",
+    "req": 12,
+    "sa_boss": -4.24
+   },
+   {
+    "archive": "2026-12-15-003",
+    "base": "Linen Wraps",
+    "bon_boss": -13.64,
+    "ehp": 6.13,
+    "name": "Onslaught Mitts",
+    "price": "1 chaos",
+    "req": 16,
+    "sa_boss": -10.99
+   }
+  ]
+ },
+ "tool": "pob4agents"
+}

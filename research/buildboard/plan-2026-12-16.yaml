@@ -1,0 +1,355 @@
+# 配装板的方案文件:每个 loadout 是一整套(装备 + 技能 + 天赋),由 build.py 整套载入引擎计算后画成页面。
+# 这是 Claude Code 2026-12-15/16 的提案,待 Dot 复核;依据见 docs/research/2026-12-15-当前角色实测模拟-研究.html。
+# items 里:tag = market(交易站取样的实物,text 从 market 存档按 ref 取)/ target(按说明书档位中值构造的目标件)。
+#          没写的槽位 = 现有装备不动。
+# skills 里:只写改动;notes 给页面上的说明。kb_only 是引擎不算、按知识库列出的项,不进模拟。
+title: "暗影刺客 · 暗影突袭 + 夜刃 配装板"
+build: data/research/builds/2026-12-15-lv43.json   # 12-15 导入的 43 级快照,只作这次研究的输入;不动 data/builds/latest.json
+date: "2026-12-16"
+main_skills: [Shadow Assault, Blade of Night]
+
+# 升华:已点的从角色读;下一步按知识库,没有模拟。
+asc_next:
+  - {name: "Reaper's Touch", note: "第三次升华。知识库 KN-0096(推算):对稀有和传奇怪伤害总增 15%。"}
+  - {name: "Dark Fortune", note: "第四次升华。知识库 KN-0096:走夜刃 + 日蚀时点它(每秒回 3 点黑暗);小波文档点的是 Soul Collector。"}
+
+roles:
+  Shadow Assault: 单体主技能
+  Blade of Night: 清图主技能
+  Eclipse: 52 级起的爆发(引擎不算)
+  Herald of Ice: 常驻 · 30 精魂
+  Jagged Edge: 常驻 · 30 精魂
+  Shroud: 位移 / 进潜行
+  Shadow Extraction: 抽取穿刺、造残迹
+  Ethereal Knives: 叠穿刺
+  Bloodstalker: 升华给的技能
+  Viper Strike: 不在路线里(可以拆)
+  Dagger Stab: 匕首自带的普攻
+  Shrapnel Trap: 第二武器组的陷阱自带
+
+gem_notes:
+  Chaos Attunement: "加孔后放这颗。单加它:暗影突袭 +58% / 夜刃 +51%(首领口径),普通怪 +25% / +22%(存档 048、051)。3 阶,魔力消耗更高。"
+  Lightning Attunement: "没有冰冻来源时代替冰冷同调。别和冰冷同调放同一个技能,互相压低 11%(存档 048)。"
+  Rapid Attacks I: "没有冰冻来源时代替落空的霜咬 II,+12%(存档 048)。"
+  Cold Attunement: "冻得住时留着:冻结生效时换掉它亏 10.7%(存档 048)。"
+  Ice Bite II: "要先冻结过敌人才生效,生效时全局 +38–43%(存档 030)。冻不住就是空的。"
+  Crescendo I: "引擎没给它建效果(游戏里是终结击可连用两次)。别照着模拟拆。"
+  Concentrated Area: "引擎把 +30% 记在范围伤害上,主击为 0。对 Shade 冲刺有没有用没算,别照着模拟拆。"
+  Close Combat I: "默认距离约 +12%,贴脸再 +7%(存档 039、032)。"
+  Elemental Armament II: "在捷上放大的是爆炸伤害,引擎没算。挪到主技能上值 +15–17%(存档 051)。"
+  Elemental Focus: "所在技能不能施加元素异常;夜刃要靠冻结就不能带。"
+  Glorious Carnage: "按知识库 KN-0071 的作者配置,引擎不算。"
+
+# ---- 复用的物品 ----
+x-items:
+  w2_market: &w2_market
+    tag: market
+    ref: {archive: "2026-12-15-002", name: Brimstone Song, base: Obsidian Dagger}
+    note: "交易站取样的实物(10 混沌,需求 43)。留着主手月之匕首、只换这一把:冻结生效时 暗影突袭 204 → 289、夜刃 260 → 365(存档 052)。3 混沌的 Gloom Impaler 是便宜替代(279 / 340)。挂单会被买走,照这个条件搜:匕首、稀有、未腐化、需求 ≤43、总 DPS ≥150、一口价 ≤10 混沌。"
+  w1_market: &w1_market
+    tag: market
+    ref: {archive: "2026-12-15-001", name: Gloom Impaler, base: Bloodletting Dagger}
+    note: "交易站取样的实物(3 混沌,需求 39)。换掉月之匕首 = 放弃月神强化带来的冻结。单换这一把:暗影突袭 +60%、夜刃 +46%(market 001、存档 047)。"
+  gloves_market: &gloves_market
+    tag: market
+    ref: {archive: "2026-12-15-003", name: Brimstone Vise, base: Spined Bracers}
+    note: "交易站取样的实物(1 混沌,需求 33 级底子)。两条攻击附加伤害。单换:暗影突袭 +38%、夜刃 +21%、有效生命 +7%(market 003、存档 047)。买手套看附加伤害一共几条,只有一条的会比现在这双差。"
+  boots_43: &boots_43
+    tag: target
+    title: 目标:移速 + 生命 + 冰火双抗
+    text: |
+      Rarity: RARE
+      Target Boots
+      Padded Leggings
+      Item Level: 43
+      Implicits: 0
+      20% increased Movement Speed
+      +85 to maximum Life
+      +23% to Fire Resistance
+      +23% to Cold Resistance
+    note: "目标件(词条取物品等级 ≤43 能出的档位中值,底子不限)。NPC 商店每升一级刷新,优先看这里;也可以交易。现在的鞋没有生命。"
+  belt_43: &belt_43
+    tag: target
+    title: 目标:生命 + 冰抗 + 力量
+    text: |
+      Rarity: RARE
+      Target Belt
+      Rawhide Belt
+      Item Level: 43
+      Implicits: 2
+      Has 2 Charm Slots
+      39% increased Life Recovery from Flasks
+      +90 to maximum Life
+      +23% to Cold Resistance
+      +18 to Strength
+    note: "目标件。力量那条用来补“力量系辅助合计要 30、现在 27”的缺口;等点了 Tenfold Attacks(+10 力量)就不需要了。"
+  w2_55: &w2_55
+    tag: target
+    title: 目标:54 级底子的好匕首
+    text: |
+      Rarity: RARE
+      Target Dagger
+      Parrying Dagger
+      Item Level: 55
+      Implicits: 0
+      122% increased Physical Damage
+      Adds 16 to 29 Physical Damage
+      Adds 2 to 72 Lightning Damage
+      18% increased Attack Speed
+      Leeches 6.5% of Physical Damage as Mana
+    note: "目标件:物理 T4 + 附加物理 T4 + 附加闪电 T5 + 攻速 T4 + 偷取魔力(物品等级 54–55 能出)。这套每秒耗蓝比回蓝高得多,武器上要有偷取魔力或击杀回魔。要敏捷 62、智力 44。到时走交易并重新取样,现在的价格那时已失效。单换主手的假想件对照见存档 006。"
+  w1_55: &w1_55
+    tag: target
+    title: 目标:第二把好匕首(带近战技能 +2)
+    text: |
+      Rarity: RARE
+      Target Dagger II
+      Parrying Dagger
+      Item Level: 55
+      Implicits: 0
+      122% increased Physical Damage
+      Adds 16 to 29 Physical Damage
+      Adds 2 to 72 Lightning Damage
+      +2 to Level of all Melee Skills
+      Leeches 6.5% of Physical Damage as Mana
+    note: "目标件。把攻速换成近战技能 +2,略好一点(存档 007 对 006)。放弃冰冻链时才走这格。"
+  gloves_55: &gloves_55
+    tag: target
+    title: 目标:两条附加伤害 + 攻速 + 生命
+    text: |
+      Rarity: RARE
+      Target Gloves
+      Spined Bracers
+      Item Level: 54
+      Implicits: 0
+      Adds 8 to 14 Physical Damage to Attacks
+      Adds 1 to 36 Lightning damage to Attacks
+      +110 to maximum Life
+      12% increased Attack Speed
+      +28% to Cold Resistance
+      +22 to Dexterity
+    note: "目标件(物品等级 54)。知识库 KN-0141 的成型配法里手套要镶荣耀符文(Rune of Renown),那是日蚀成型后的事,这里没算。"
+  ring1_55: &ring1_55
+    tag: target
+    title: 目标:附加物理 + 闪电 + 生命 + 电抗
+    text: |
+      Rarity: RARE
+      Target Ring
+      Ruby Ring
+      Item Level: 46
+      Implicits: 1
+      +25% to Fire Resistance
+      Adds 6 to 11 Physical Damage to Attacks
+      Adds 1 to 30 Lightning damage to Attacks
+      +105 to maximum Life
+      +28% to Lightning Resistance
+      +12 to all Attributes
+    note: "目标件(物品等级 46 起能出)。底子的固有抗性选你缺的那一项。单换一个戒指 +12–21%(存档 013、014)。"
+  ring2_55: &ring2_55
+    tag: target
+    title: 目标:附加物理 + 闪电 + 生命 + 电抗
+    text: |
+      Rarity: RARE
+      Target Ring II
+      Sapphire Ring
+      Item Level: 46
+      Implicits: 1
+      +25% to Cold Resistance
+      Adds 6 to 11 Physical Damage to Attacks
+      Adds 1 to 30 Lightning damage to Attacks
+      +105 to maximum Life
+      +28% to Lightning Resistance
+      +12 to all Attributes
+    note: "目标件。两个戒指把换头、换项链丢掉的电抗和智力补回来。"
+  amulet_55: &amulet_55
+    tag: target
+    title: 目标:近战技能 +2 + 精魂 + 生命
+    text: |
+      Rarity: RARE
+      Target Amulet
+      Solar Amulet
+      Item Level: 54
+      Implicits: 1
+      +12 to Spirit
+      +110 to maximum Life
+      +48 to Spirit
+      +2 to Level of all Melee Skills
+      +13% to all Elemental Resistances
+      +22 to Dexterity
+    note: "目标件。近战技能 +2 物品等级 41 起能出;精魂 T1 要物品等级 54。剧情里稀有项链很少(KN-0031),大概率要交易。假想件对照见存档 016。"
+  helmet_55: &helmet_55
+    tag: target
+    title: 目标:生命 + 冰火双抗
+    text: |
+      Rarity: RARE
+      Target Helmet
+      Veiled Mask
+      Item Level: 54
+      Implicits: 0
+      35% increased Evasion and Energy Shield
+      +125 to maximum Life
+      +28% to Fire Resistance
+      +28% to Cold Resistance
+    note: "目标件(物品等级 54:生命 120–139)。现在的头上有 20 点智力和 25 电抗,换掉后由戒指补。"
+  body_55: &body_55
+    tag: target
+    title: 目标:生命 + 精魂 + 冰电双抗
+    text: |
+      Rarity: RARE
+      Target Body
+      Shaman Mantle
+      Item Level: 54
+      Implicits: 0
+      +125 to maximum Life
+      +48 to Spirit
+      +28% to Cold Resistance
+      +28% to Lightning Resistance
+    note: "目标件。防具走护甲系还是闪避系知识库没定(KN-0069),所以底子不限,只看词条。"
+  boots_55: &boots_55
+    tag: target
+    title: 目标:移速 25% + 生命 + 火电双抗
+    text: |
+      Rarity: RARE
+      Target Boots II
+      Padded Leggings
+      Item Level: 54
+      Implicits: 0
+      25% increased Movement Speed
+      +125 to maximum Life
+      +28% to Fire Resistance
+      +28% to Lightning Resistance
+    note: "目标件(移速 25% 物品等级 46 起能出)。"
+  belt_55: &belt_55
+    tag: target
+    title: 目标:生命 + 火电双抗
+    text: |
+      Rarity: RARE
+      Target Belt II
+      Rawhide Belt
+      Item Level: 54
+      Implicits: 2
+      Has 2 Charm Slots
+      39% increased Life Recovery from Flasks
+      +125 to maximum Life
+      +28% to Fire Resistance
+      +28% to Lightning Resistance
+    note: "目标件。知识库 KN-0141 的成型配法用的是“喝生命药剂产荣耀”的传奇腰带,那是日蚀成型后的取舍,由 Dot 定,这里按普通稀有腰带算。"
+
+x-tree: &tree_plan
+  steps:
+    - title: Tenfold Attacks
+      zh: "攻击速度 4% + 3%,力量 +10(被击中后另有 6% 攻速,没算)"
+      nodes: [50635, 25971]
+      note: "2 点。两种口径、两个技能都是 +5.8–5.9%;顺手把力量补到 37,过“力量系辅助要 30”的线。"
+    - title: Pure Chaos
+      zh: "获得 11% 伤害的额外混沌伤害;路上 4 个混沌伤害 +13%、3 个属性点(按敏捷点)"
+      nodes: [59538, 58022, 47976, 32438, 14446, 6800, 5186, 55149]
+      attrs: {14446: dex, 47976: dex, 59538: dex}
+      note: "8 点。暗影突袭 +28% / 夜刃 +16%(首领口径),普通怪口径相同。路上三个属性点都按敏捷点,共 +15 敏捷。"
+    - title: Crashing Wave
+      zh: "过去 8 秒内暴击过则伤害提高 35%"
+      nodes: [34168, 4157]
+      note: "2 点,+5%。带条件(要暴击过),你暴击率约 12%、每秒两刀多,打起来基本常驻。"
+  caveat: "这是按引擎面板挑的:在“43 级留冰冻链”那一整套上,对两个主技能、两种敌人口径取平均,按每点收益排。Shade 上限、Shade 持续时间、黑暗相关的天赋引擎不算,没参与排名;小波路线说 30 点以后去拿 Shade 上限和持续时间。天赋路线由 Dot 定。"
+
+loadouts:
+  - id: now
+    stage: 现在
+    variant: ""
+    level: 43
+    blurb: "12-15 21:47 导入的实际配置,什么都没改。"
+
+  - id: s1_ice
+    stage: 现在就能做
+    variant: 留冰冻链
+    recommended: true
+    level: 43
+    blurb: "主手月之匕首不动(它在撑冰霜之捷),只换副手、手套、鞋、腰带,宝石升 11 级,两个主技能各加一颗混沌同调。约 11 混沌 + 商店。单看面板,“两把都换”更高;留这条换来的是冰冻和冰霜之捷的爆炸,这部分引擎不算。"
+    extra_conf: {frozen: {conditionFrozenEnemyRecently: "true"}}
+    items:
+      Weapon 2: *w2_market
+      Gloves: *gloves_market
+      Boots: *boots_43
+      Belt: *belt_43
+    skills:
+      - {skill: Shadow Assault, level: 11, add: [Chaos Attunement]}
+      - {skill: Blade of Night, level: 11, add: [Chaos Attunement]}
+    drop_groups: [Viper Strike]
+    tree: {}
+
+  - id: s1_dmg
+    stage: 现在就能做
+    variant: 两把都换
+    level: 43
+    blurb: "连月之匕首也换掉,放弃冰冻,夜刃的冰系辅助换成闪电同调 + 疾速攻击。面板比“留冰冻链”高(数字见右侧),代价是冰霜之捷大概率不响,清图的碎冰爆炸没了——这部分引擎不算。"
+    items:
+      Weapon 1: *w1_market
+      Weapon 2: *w2_market
+      Gloves: *gloves_market
+      Boots: *boots_43
+      Belt: *belt_43
+    skills:
+      - {skill: Shadow Assault, level: 11, add: [Chaos Attunement]}
+      - {skill: Blade of Night, level: 11, remove: [Cold Attunement, Ice Bite II], add: [Lightning Attunement, Rapid Attacks I, Chaos Attunement]}
+    drop_groups: [Viper Strike]
+    tree: {}
+    flags:
+      Herald of Ice: "没有冰冻来源时大概率不响。这 30 精魂换成什么更好,这次算不出来(捷和裂碎刺刃在引擎里对主技能都是 0)。不建议直接换闪电之捷:它要击杀已感电的怪,纸面上秒杀白怪时感电几率很低。"
+
+  - id: s2_ice
+    stage: 进图前(55 级)
+    variant: 留冰冻链
+    recommended: true
+    level: 55
+    blurb: "54–55 级的目标配置:副手换 54 级底子的好匕首,全身防具和饰品换成生命 + 抗性齐的目标件,宝石 13 级,开日蚀,天赋再点 12 点。主手这格留给冰冻来源。"
+    extra_conf: {frozen: {conditionFrozenEnemyRecently: "true"}}
+    items:
+      Weapon 1:
+        tag: keep
+        note: "这一格留给冰冻来源:现在是月之匕首;知识库 KN-0141 记的主播做法是换成传奇寒冬嚙蝕(起手打击必定冰冻)。引擎里没有寒冬嚙蝕,也不算月神强化,所以这套的面板是按月之匕首算的,偏低。"
+      Weapon 2: *w2_55
+      Gloves: *gloves_55
+      Ring 1: *ring1_55
+      Ring 2: *ring2_55
+      Amulet: *amulet_55
+      Helmet: *helmet_55
+      Body Armour: *body_55
+      Boots: *boots_55
+      Belt: *belt_55
+    skills:
+      - {skill: Shadow Assault, level: 13, add: [Chaos Attunement]}
+      - {skill: Blade of Night, level: 13, add: [Chaos Attunement]}
+    add_groups:
+      - {gems: [Eclipse, Glorious Carnage], level: 13}
+    drop_groups: [Viper Strike]
+    tree: *tree_plan
+    kb_only:
+      - {name: Grim Bargain, note: "幽冥血契,60 精魂。知识库 KN-0140:日蚀 + 一个捷 + 幽冥血契要 90 精魂,再加裂碎刺刃要 120。目标件给了 108 点装备精魂,任务奖励另算。引擎不算它的效果。"}
+
+  - id: s2_dmg
+    stage: 进图前(55 级)
+    variant: 两把都换
+    level: 55
+    blurb: "同上,但主手也换成好匕首,放弃冰冻链,夜刃的冰系辅助换成闪电同调 + 疾速攻击。纯面板最高;日蚀期间每一下都算伏击,到时冰冻链值多少引擎算不出来,这是 Dot 那边的日蚀 + 捷配法要定的事。"
+    items:
+      Weapon 1: *w1_55
+      Weapon 2: *w2_55
+      Gloves: *gloves_55
+      Ring 1: *ring1_55
+      Ring 2: *ring2_55
+      Amulet: *amulet_55
+      Helmet: *helmet_55
+      Body Armour: *body_55
+      Boots: *boots_55
+      Belt: *belt_55
+    skills:
+      - {skill: Shadow Assault, level: 13, add: [Chaos Attunement]}
+      - {skill: Blade of Night, level: 13, remove: [Cold Attunement, Ice Bite II], add: [Lightning Attunement, Rapid Attacks I, Chaos Attunement]}
+    add_groups:
+      - {gems: [Eclipse, Glorious Carnage], level: 13}
+    drop_groups: [Viper Strike]
+    tree: *tree_plan
+    flags:
+      Herald of Ice: "没有冰冻来源时大概率不响,这 30 精魂要另找用处(没算)。"
+    kb_only:
+      - {name: Grim Bargain, note: "幽冥血契,60 精魂(知识库 KN-0140)。引擎不算它的效果。"}

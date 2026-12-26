@@ -1,0 +1,69 @@
+{
+ "build": {
+  "character_level": 43,
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "sha": "2b2deaddf866",
+  "source": "data/builds/latest.json"
+ },
+ "caveats": [
+  "引擎未计月之匕首固有词条 Lunaris Boosted",
+  "任务奖励未计,精魂在引擎里为负",
+  "面板未与游戏校准"
+ ],
+ "cli": "pob4agents 0.2.8",
+ "date": "2026-12-15",
+ "enemy_config": "引擎默认(enemyIsBoss=Pinnacle),另有说明除外",
+ "gamePatch": "1.0.0",
+ "id": "2026-12-15-030",
+ "kind": "config",
+ "label": "条件:最近冻结过敌人(Ice Bite II 生效)",
+ "main_skills": [
+  "Shadow Assault",
+  "Blade of Night"
+ ],
+ "note": "conditionFrozenEnemyRecently=true;夜刃组的 Ice Bite II 是全局增益,对暗影突袭也生效",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "results": {
+  "Blade of Night": {
+   "dps_key": "CombinedDPS",
+   "metrics": {
+    "AverageDamage": {
+     "after": 120.09,
+     "before": 87.09,
+     "delta": 33,
+     "deltaPct": 37.89
+    },
+    "CombinedDPS": {
+     "after": 260.38,
+     "before": 188.83,
+     "delta": 71.55,
+     "deltaPct": 37.89
+    }
+   },
+   "warnings": [
+    "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+   ]
+  },
+  "Shadow Assault": {
+   "dps_key": "CombinedDPS",
+   "metrics": {
+    "AverageDamage": {
+     "after": 89.08,
+     "before": 62.2,
+     "delta": 26.88,
+     "deltaPct": 43.22
+    },
+    "CombinedDPS": {
+     "after": 203.91,
+     "before": 142.37,
+     "delta": 61.53,
+     "deltaPct": 43.22
+    }
+   },
+   "warnings": [
+    "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+   ]
+  }
+ },
+ "tool": "pob4agents"
+}

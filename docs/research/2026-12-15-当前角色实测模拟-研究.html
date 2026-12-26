@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>当前角色实测模拟:43 级暗影匕首,往哪提升、从哪来</title>
+<style>
+  :root { --fg:#1f2328; --mute:#59636e; --line:#d1d9e0; --bg:#fff; --soft:#f6f8fa; --ok:#1a7f37; --mid:#9a6700; --bad:#cf222e; --acc:#0969da; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --mute:#9198a1; --line:#3d444d; --bg:#0d1117; --soft:#151b23; --ok:#3fb950; --mid:#d29922; --bad:#f85149; --acc:#4493f8; } }
+  body { font: 16px/1.7 -apple-system, "PingFang SC", "Helvetica Neue", sans-serif; color:var(--fg); background:var(--bg); max-width: 980px; margin: 0 auto; padding: 32px 20px 80px; }
+  h1 { font-size: 26px; line-height:1.3; margin: 0 0 6px; }
+  h2 { font-size: 20px; margin: 44px 0 10px; padding-top: 14px; border-top: 1px solid var(--line); }
+  h3 { font-size: 16.5px; margin: 26px 0 6px; }
+  .meta { color: var(--mute); font-size: 14px; }
+  .answer { background: var(--soft); border-left: 4px solid var(--acc); padding: 14px 18px; margin: 20px 0; border-radius: 4px; }
+  .answer p, .answer li { margin: 6px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 14.5px; }
+  th, td { border: 1px solid var(--line); padding: 7px 9px; vertical-align: top; text-align: left; }
+  th { background: var(--soft); font-weight: 600; }
+  td.n { text-align: center; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .ok { color: var(--ok); font-weight: 600; } .mid { color: var(--mid); font-weight: 600; } .bad { color: var(--bad); font-weight: 600; }
+  code { background: var(--soft); padding: 1px 5px; border-radius: 3px; font-size: 13.5px; }
+  pre { background: var(--soft); padding: 10px 12px; border-radius: 6px; overflow-x: auto; font-size: 13px; white-space: pre-wrap; word-break: break-all; }
+  .wrap { overflow-x: auto; }
+  ul, ol { padding-left: 22px; } li { margin: 4px 0; }
+  .small { font-size: 13.5px; color: var(--mute); font-weight: 400; }
+  .tag { display:inline-block; font-size: 12.5px; padding: 0 7px; border-radius: 10px; border: 1px solid var(--line); margin-right: 4px; white-space: nowrap; }
+  .tag.sim { color: var(--ok); border-color: var(--ok); } .tag.paper { color: var(--mid); border-color: var(--mid); } .tag.un { color: var(--bad); border-color: var(--bad); }
+  .note { margin: 10px 0; padding: 10px 16px; border: 1px solid var(--line); border-radius: 6px; background: var(--soft); font-size: 15px; }
+</style></head><body>
+
+<h1>当前角色实测模拟:往哪提升、从哪来</h1>
+<p class="meta">暗影(刺客)双匕首 · 43 级 · 联赛 Conquerors of Wraeclast · 角色快照 2026-12-15 13:47 UTC(北京 21:47)导入 · 模拟引擎 pob4agents 0.2.8 / PoB2 0.26.0(游戏 1.0.0)· Claude Code 按用户点名做的分析,<b>结论待 Dot 复核</b></p>
+
+<div class="answer">
+<p><b>现在最该做的五件事</b>(按先后;百分比是模拟里主 DPS 的前后变化,写两个数时前一个是暗影突袭、后一个是夜刃)</p>
+<ol>
+<li><b>把主手那把 22 级的月之匕首换掉,副手也可以一起换。</b>交易站上 1–3 混沌、需求 33–39 级的匕首,取回的最便宜 20 件全部是提升:+24% 到 +60% / +21% 到 +46%。10 混沌的一把到 +66% / +58%。主手、副手、手套三件一起换(合计约 14 混沌),暗影突袭 142 → 371,夜刃 189 → 418。<span class='tag sim'>交易站取样 + 模拟</span><br><span class="small">代价:月之匕首的“伏击打击月神强化”(转冰、冻结积蓄翻倍)会没有,引擎不算这条,损失量不出来。换下来的月之匕首先留着,见第 6 节。</span></li>
+<li><b>手套要换,但必须带至少两条攻击附加伤害。</b>现在这双 8 级手套有三条附加伤害,撑着约四分之一的输出;只带一条附加物理的新手套反而掉 13–20%。交易站 1 混沌的一双到 +38% / +21%,有效生命 +7%。<span class='tag sim'>交易站取样 + 模拟</span></li>
+<li><b>暗影突袭和夜刃的宝石现在就能升到 11 级</b>(需求 41 级,你 43):+3.9% / +6.0%。46 级升 12 级:+9.2% / +11.2%;52 级升 13 级:+15.8% / +17.1%。<span class='tag sim'>模拟算过</span></li>
+<li><b>给两个主技能各加一颗辅助(先加孔,不拆现有的)。</b>暗影突袭加闪电同调(Lightning Attunement)+20%;夜刃加急速攻击 I(Rapid Attacks I)、元素军械 I 或近战搏击 I,各 +12–13%。混沌同调(Chaos Attunement,3 阶)在模拟里最高(+58% / +51%,普通怪口径 +25% / +22%),值得优先找一颗试。<span class='tag sim'>模拟算过</span></li>
+<li><b>补冰抗、火抗和生命,先换鞋和腰带。</b>装备上的抗性合计是火 29、冰 9、电 97,电抗溢出、冰火几乎没有。鞋(22 级,没有生命)换成带生命和双抗的:有效生命 +21%;腰带 +16%;头胸鞋腰带四件一起 +74%。<span class='tag sim'>模拟算过</span></li>
+</ol>
+<p class="small">“首领口径”是引擎默认的敌人设定(顶级首领:高护甲、50% 元素抗性、要命中值);“普通怪”是把敌人改成普通怪。两种口径下方向一致的才写进上面。引擎的绝对数值还没和你的游戏面板对过,只看前后变化。</p>
+</div>
+
+<h2>1. 角色核对和基线</h2>
+<h3>导入核对(RR1)</h3>
+<table>
+<tr><th>项目</th><th>结果</th></tr>
+<tr><td>角色 / 联赛 / 等级</td><td>刺客(Shadow → Assassin),Conquerors of Wraeclast,43 级。上一份快照是 12-14 的 31 级。</td></tr>
+<tr><td>导入时间</td><td>2026-12-15T13:47:04Z,PoB2 自己的授权导入,状态“已导入并保存”。</td></tr>
+<tr><td>技能补回(<code>skills_added</code>)</td><td>Mac 版 PoB2 不认识的 10 组技能按官方角色数据补回:Dagger Stab、Bloodstalker、Shrapnel Trap、Ethereal Knives、Jagged Edge、Viper Strike、Blade of Night、Shadow Assault、Shroud、Shadow Extraction。</td></tr>
+<tr><td>实际技能组</td><td>暗影突袭(10 级)+ Crescendo I、Concentrated Area、Close Combat I;夜刃(10 级)+ Cold Attunement、Ice Bite II;寒冰之捷(9 级)+ Elemental Armament II、Elemental Focus;Jagged Edge(6 级)+ Prolonged Duration I;Shadow Extraction(10 级)+ Rapid Attacks I、Efficiency I;Shroud + Conceal;Ethereal Knives + Brutality II;Bloodstalker + Conceal。毒蛇打击还插着,按约定不算路线。</td></tr>
+<tr><td>主技能</td><td>固定为 Shadow Assault 和 Blade of Night,每次载入后核对主技能组没有被引擎换掉。DPS 键都是 <code>CombinedDPS</code>。</td></tr>
+<tr><td>载入警告</td><td>没有导入警告。有三条引擎提示:① 未保留精魂为负(引擎算出精魂 36,寒冰之捷 + Jagged Edge 占 60);② 力量 27,力量系辅助合计要 30;③ 技能组 11 个,超过 9 个上限。①② 见第 7 节,需要你报面板数才能定。</td></tr>
+<tr><td>和任务书说法不一样的地方</td><td>快照里月之匕首在<b>主手</b>(Weapon 1),出血匕首在副手;任务书写的是“副手的月之匕首”。引擎里主副手对调前后 DPS 一样(142.37 / 188.83),所以不影响下面的数。</td></tr>
+</table>
+
+<h3>基线</h3>
+<div class="wrap"><table>
+<tr><th>主技能</th><th>首领口径(引擎默认)</th><th>普通怪口径</th><th>12-14 旧快照(31 级)</th><th>存档</th></tr>
+<tr><td>暗影突袭 Shadow Assault</td><td class="n">142.4</td><td class="n">378.1</td><td class="n">64.6</td><td class="n" rowspan="2"><code>025</code> <code>026</code></td></tr>
+<tr><td>夜刃 Blade of Night(普通打击形态)</td><td class="n">188.8</td><td class="n">501.7</td><td class="n">106.2</td></tr>
+</table></div>
+<p>和旧快照比是 2.2 倍和 1.8 倍:升了 12 级、副手换成了 41 级的出血匕首、宝石升了级,量级合理。</p>
+<p>其他面板(引擎,首领口径):生命 946,魔力 506,能量护盾 140,护甲 293,闪避 108,有效生命 917;命中率 82.5%(普通怪 100%),暴击率 12.4%;力 27 / 敏 62 / 智 127。</p>
+<p>抗性:引擎默认按终局惩罚 −60% 显示成火 -31 / 冰 -51 / 电 37。倒推回去,<b>装备合计是火 29 / 冰 9 / 电 97</b>。按 −30% 惩罚算是火 -1 / 冰 -21 / 电 67(存档 <code>034</code>)。你现在所在章节的实际惩罚是多少、任务给的抗性拿了没有,引擎都不知道,所以面板上的数以游戏为准。</p>
+<p class="small">这些数没有计入:月之匕首的月神强化、任务奖励(精魂、抗性、生命)、Jagged Edge 的碎片、寒冰之捷的爆炸、Shade 的冲刺、日蚀。详见第 7 节。</p>
+
+<h2>2. 现在的水平和瓶颈</h2>
+<h3>每件装备现在贡献多少(逐个卸下,首领口径,存档 <code>049</code>)<span class='tag sim'>模拟算过</span></h3>
+<div class="wrap"><table>
+<tr><th>卸下</th><th>暗影突袭 DPS</th><th>夜刃 DPS</th><th>有效生命</th></tr>
+<tr><td>主手 月之匕首(22 级)</td><td class='n'><span class="bad">-100.0%</span></td><td class='n'><span class="bad">-100.0%</span></td><td class='n'><span class="small">+0.0%</span></td></tr>
+<tr><td>副手 出血匕首(41 级)</td><td class='n'><span class="bad">-21.7%</span></td><td class='n'><span class="bad">-35.4%</span></td><td class='n'><span class="small">+0.0%</span></td></tr>
+<tr><td>头</td><td class='n'><span class="small">+0.0%</span></td><td class='n'><span class="small">+0.0%</span></td><td class='n'><span class="bad">-15.7%</span></td></tr>
+<tr><td>胸</td><td class='n'><span class="small">+0.0%</span></td><td class='n'><span class="small">+0.0%</span></td><td class='n'><span class="bad">-14.3%</span></td></tr>
+<tr><td>手套(8 级)</td><td class='n'><span class="bad">-25.9%</span></td><td class='n'><span class="bad">-24.3%</span></td><td class='n'><span class="bad">-0.3%</span></td></tr>
+<tr><td>鞋(22 级)</td><td class='n'><span class="small">+0.0%</span></td><td class='n'><span class="small">+0.0%</span></td><td class='n'><span class="bad">-3.0%</span></td></tr>
+<tr><td>项链</td><td class='n'><span class="small">+0.0%</span></td><td class='n'><span class="small">+0.0%</span></td><td class='n'><span class="bad">-6.6%</span></td></tr>
+<tr><td>戒指 1</td><td class='n'><span class="bad">-11.0%</span></td><td class='n'><span class="bad">-7.3%</span></td><td class='n'><span class="bad">-13.6%</span></td></tr>
+<tr><td>戒指 2</td><td class='n'><span class="bad">-9.7%</span></td><td class='n'><span class="bad">-11.6%</span></td><td class='n'><span class="bad">-6.7%</span></td></tr>
+<tr><td>腰带</td><td class='n'><span class="small">+0.0%</span></td><td class='n'><span class="small">+0.0%</span></td><td class='n'><span class="bad">-8.1%</span></td></tr>
+</table></div>
+<ul>
+<li><b>输出几乎全靠附加伤害。</b>一双 8 级手套(物理 2–5、火 5–8、冰 4–7)占四分之一,两个戒指各占一成。主手月之匕首本身是全身最低级的武器:面板约 66 DPS,副手出血匕首约 122。</li>
+<li><b>防御靠头、胸和戒指 1 的生命。</b>鞋(22 级)没有生命,腰带没有抗性,项链除了生命和智力没有别的。</li>
+</ul>
+
+<h3>单条词缀值多少(存档 <code>044</code> <code>046</code>)<span class='tag sim'>模拟算过</span></h3>
+<div class="wrap"><table>
+<tr><th rowspan="2">加一条</th><th colspan="2">首领口径</th><th colspan="2">普通怪口径</th></tr>
+<tr><th>暗影突袭</th><th>夜刃</th><th>暗影突袭</th><th>夜刃</th></tr>
+<tr><td>近战技能等级 +1</td><td class='n'><span class="ok">+3.9%</span></td><td class='n'><span class="ok">+6.0%</span></td><td class='n'><span class="ok">+4.1%</span></td><td class='n'><span class="ok">+6.5%</span></td></tr>
+<tr><td>命中值 +100</td><td class='n'><span class="ok">+4.9%</span></td><td class='n'><span class="ok">+4.9%</span></td><td class='n'><span class="small">+0.0%</span></td><td class='n'><span class="small">+0.0%</span></td></tr>
+<tr><td>近战技能等级 +2</td><td class='n'><span class="ok">+9.2%</span></td><td class='n'><span class="ok">+11.2%</span></td><td class='n'><span class="ok">+10.4%</span></td><td class='n'><span class="ok">+11.6%</span></td></tr>
+<tr><td>敏捷 +20</td><td class='n'><span class="ok">+5.4%</span></td><td class='n'><span class="ok">+5.4%</span></td><td class='n'><span class="small">+0.0%</span></td><td class='n'><span class="small">+0.0%</span></td></tr>
+<tr><td>攻击速度 +10%</td><td class='n'><span class="ok">+8.4%</span></td><td class='n'><span class="ok">+8.4%</span></td><td class='n'><span class="ok">+8.4%</span></td><td class='n'><span class="ok">+8.4%</span></td></tr>
+<tr><td>暴击率提高 20%</td><td class='n'><span class="ok">+2.2%</span></td><td class='n'><span class="ok">+2.2%</span></td><td class='n'><span class="ok">+3.0%</span></td><td class='n'><span class="ok">+2.9%</span></td></tr>
+<tr><td>物理伤害提高 20%(全局)</td><td class='n'><span class="ok">+3.0%</span></td><td class='n'><span class="ok">+2.8%</span></td><td class='n'><span class="ok">+4.9%</span></td><td class='n'><span class="ok">+4.3%</span></td></tr>
+<tr><td>攻击附加 1–40 闪电</td><td class='n'><span class="ok">+35.2%</span></td><td class='n'><span class="ok">+23.4%</span></td><td class='n'><span class="ok">+30.1%</span></td><td class='n'><span class="ok">+20.0%</span></td></tr>
+<tr><td>攻击附加 10–16 冰冷</td><td class='n'><span class="ok">+23.1%</span></td><td class='n'><span class="ok">+25.6%</span></td><td class='n'><span class="ok">+20.2%</span></td><td class='n'><span class="ok">+22.0%</span></td></tr>
+<tr><td>攻击附加 10–16 物理</td><td class='n'><span class="ok">+11.4%</span></td><td class='n'><span class="ok">+16.2%</span></td><td class='n'><span class="ok">+17.5%</span></td><td class='n'><span class="ok">+19.8%</span></td></tr>
+</table></div>
+<ul>
+<li>附加闪电、附加冰冷、附加物理是最值钱的三样,两种口径都成立。门槛表和商店正则现在只盯“攻击附加物理”一条,闪电和冰冷没进去(给 Dot 的建议见第 8 节)。</li>
+<li>全局“物理伤害提高”和暴击率几乎没用。武器上那条“物理伤害提高”是本地词条,直接抬武器面板,不在此列。</li>
+<li>命中值和敏捷只在首领口径下有用(那里命中率只有 82.5%)。</li>
+<li>生存:最大生命 +100 → 有效生命 +9.8%、冰抗 +30% → 有效生命 +6.6%、火抗 +30% → 有效生命 +6.6%、电抗 +30% → 有效生命 +6.6%。</li>
+</ul>
+
+<h2>3. 逐项模拟</h2>
+<h3>3.1 匕首</h3>
+<p><b>交易站实际挂单</b><span class='tag sim'>交易站取样 + 模拟</span>:需求等级 ≤43、稀有、未腐化、一口价 ≤10 混沌、面板总 DPS ≥150 的匕首共 178 件(存档 market <code>001</code>),取回最便宜的 20 件;把下限抬到 200 时只有 3 件(market <code>002</code>)。全部 23 件放到主手都是提升,最差的一件(1 混沌)暗影突袭也有 +24.1%。夜刃和普通怪口径是离线重算(sims <code>047</code>)。按两个技能合计排的前十:</p>
+<div class="wrap"><table>
+<tr><th>价格</th><th>物品</th><th>面板 DPS</th><th>暗影突袭<br><span class="small">首领 / 普通怪</span></th><th>夜刃<br><span class="small">首领</span></th><th>market</th></tr>
+<tr><td class='n'>10 chaos</td><td>Brimstone Song · Obsidian Dagger(需求 43)</td><td class='n'>207<span class='small'>(物 95 + 元素 112)</span></td><td class='n'><span class="ok">+66.0%</span><br><span class="ok">+55.4%</span></td><td class='n'><span class="ok">+57.6%</span></td><td class='n'><code>002</code></td></tr>
+<tr><td class='n'>3 chaos</td><td>Gloom Impaler · Bloodletting Dagger(需求 39)</td><td class='n'>196<span class='small'>(物 82 + 元素 114)</span></td><td class='n'><span class="ok">+60.5%</span><br><span class="ok">+65.6%</span></td><td class='n'><span class="ok">+46.0%</span></td><td class='n'><code>001</code></td></tr>
+<tr><td class='n'>10 chaos</td><td>Fate Gutter · Bloodletting Dagger(需求 39)</td><td class='n'>201<span class='small'>(物 156 + 元素 45)</span></td><td class='n'><span class="ok">+46.8%</span><br><span class="ok">+55.9%</span></td><td class='n'><span class="ok">+46.9%</span></td><td class='n'><code>002</code></td></tr>
+<tr><td class='n'>2 chaos</td><td>Gale Etcher · Bloodletting Dagger(需求 39)</td><td class='n'>173<span class='small'>(物 48 + 元素 124)</span></td><td class='n'><span class="ok">+50.9%</span><br><span class="ok">+46.8%</span></td><td class='n'><span class="ok">+35.4%</span></td><td class='n'><code>001</code></td></tr>
+<tr><td class='n'>3 chaos</td><td>Dragon Razor · Bloodletting Dagger(需求 39)</td><td class='n'>175<span class='small'>(物 82 + 元素 94)</span></td><td class='n'><span class="ok">+45.4%</span><br><span class="ok">+50.0%</span></td><td class='n'><span class="ok">+40.3%</span></td><td class='n'><code>001</code></td></tr>
+<tr><td class='n'>3 chaos</td><td>Brimstone Razor · Bloodletting Dagger(需求 39)</td><td class='n'>161<span class='small'>(物 94 + 元素 67)</span></td><td class='n'><span class="ok">+42.0%</span><br><span class="ok">+34.9%</span></td><td class='n'><span class="ok">+40.6%</span></td><td class='n'><code>001</code></td></tr>
+<tr><td class='n'>3 chaos</td><td>Corruption Hunger · Bloodletting Dagger(需求 39)</td><td class='n'>155<span class='small'>(物 70 + 元素 84)</span></td><td class='n'><span class="ok">+44.8%</span><br><span class="ok">+44.2%</span></td><td class='n'><span class="ok">+33.9%</span></td><td class='n'><code>001</code></td></tr>
+<tr><td class='n'>2 chaos</td><td>Brood Spiker · Obsidian Dagger(需求 33)</td><td class='n'>153<span class='small'>(物 74 + 元素 79)</span></td><td class='n'><span class="ok">+42.2%</span><br><span class="ok">+45.3%</span></td><td class='n'><span class="ok">+34.9%</span></td><td class='n'><code>001</code></td></tr>
+<tr><td class='n'>5 chaos</td><td>Demon Spiker · Obsidian Dagger(需求 33)</td><td class='n'>201<span class='small'>(物 148 + 元素 53)</span></td><td class='n'><span class="ok">+39.0%</span><br><span class="ok">+44.1%</span></td><td class='n'><span class="ok">+35.4%</span></td><td class='n'><code>002</code></td></tr>
+<tr><td class='n'>2 chaos</td><td>Rapture Impaler · Obsidian Dagger(需求 33)</td><td class='n'>166<span class='small'>(物 88 + 元素 77)</span></td><td class='n'><span class="ok">+42.2%</span><br><span class="ok">+46.8%</span></td><td class='n'><span class="ok">+31.7%</span></td><td class='n'><code>001</code></td></tr>
+</table></div>
+<p class="small">取样时间 12-15 22:23–22:26(北京)。按价格从低到高取的,不代表整个市场;挂单随时会被买走,价格只在取样时刻有效。面板 DPS 同样高的两把,带元素伤害的那把通常更好(首领口径下护甲吃掉一部分物理)。</p>
+<p><b>三件一起换</b>(sims <code>047</code>):Brimstone Song Obsidian Dagger(10 chaos) + Gloom Impaler Bloodletting Dagger(3 chaos) + Brimstone Vise Spined Bracers(1 chaos)。暗影突袭 142 → 236 → 305 → 371(普通怪 378 → 588 → 768 → 890);夜刃 189 → 298 → 371 → 417(普通怪 502 → 742 → 927 → 1001)。没有新增的属性或需求警告。</p>
+
+<p><b>假想件</b><span class='tag sim'>模拟算过</span>:按说明书里各物品等级能出的词缀档位,取中间值构造。用来看“到了那个等级,什么样的匕首值多少”。</p>
+<div class="wrap"><table><tr><th>候选(按说明书档位中值构造的假想件)</th><th>暗影突袭 DPS<br><span class='small'>首领口径 / 普通怪</span></th><th>夜刃 DPS<br><span class='small'>首领口径 / 普通怪</span></th><th>有效生命</th><th>存档</th></tr>
+<tr><td>W1-A 出血匕首·两条物理(商店/掉落档)<div class='small'>主手换成 39 级底子,只要物理% T5 + 附加物理 T6</div></td><td class='n'><span class="ok">+11.0%</span><br><span class="ok">+21.0%</span></td><td class='n'><span class="ok">+16.4%</span><br><span class="ok">+24.2%</span></td><td class='n'><span class="small">+0.0%</span></td><td class='n'><code>001</code></td></tr>
+<tr><td>W1-B 出血匕首·物理+闪电<div class='small'>在 W1-A 上多一条附加闪电 T7</div></td><td class='n'><span class="ok">+29.6%</span><br><span class="ok">+37.4%</span></td><td class='n'><span class="ok">+28.7%</span><br><span class="ok">+35.1%</span></td><td class='n'><span class="small">+0.0%</span></td><td class='n'><code>002</code></td></tr>
+<tr><td>W1-C 锁甲破坏者·45 级好货<div class='small'>45 级底子,物理% T4 + 附加物理 T5 + 闪电 T6 + 攻速 T4</div></td><td class='n'><span class="ok">+62.6%</span><br><span class="ok">+75.3%</span></td><td class='n'><span class="ok">+63.5%</span><br><span class="ok">+73.2%</span></td><td class='n'><span class="small">+0.0%</span></td><td class='n'><code>003</code></td></tr>
+<tr><td>W1-D 幻影曲刃·49 级同词条<div class='small'>49 级底子,词条同 W1-C</div></td><td class='n'><span class="ok">+64.0%</span><br><span class="ok">+77.8%</span></td><td class='n'><span class="ok">+67.1%</span><br><span class="ok">+75.8%</span></td><td class='n'><span class="small">+0.0%</span></td><td class='n'><code>004</code></td></tr>
+<tr><td>W1-E 格挡匕首·门槛线(75% 物理 + T7 附加)<div class='small'>门槛表进图前的最低线</div></td><td class='n'><span class="ok">+14.5%</span><br><span class="ok">+24.8%</span></td><td class='n'><span class="ok">+20.2%</span><br><span class="ok">+28.0%</span></td><td class='n'><span class="small">+0.0%</span></td><td class='n'><code>005</code></td></tr>
+<tr><td>W1-F 格挡匕首·54 级好货<div class='small'>物理% T4 + 附加物理 T4 + 闪电 T5 + 攻速 T4</div></td><td class='n'><span class="ok">+85.2%</span><br><span class="ok">+100.2%</span></td><td class='n'><span class="ok">+92.6%</span><br><span class="ok">+98.1%</span></td><td class='n'><span class="small">+0.0%</span></td><td class='n'><code>006</code></td></tr>
+<tr><td>W1-G 格挡匕首·好货 + 近战技能 +2<div class='small'>把攻速换成近战技能等级 +2</div></td><td class='n'><span class="ok">+90.9%</span><br><span class="ok">+104.2%</span></td><td class='n'><span class="ok">+102.1%</span><br><span class="ok">+104.3%</span></td><td class='n'><span class="small">+0.0%</span></td><td class='n'><code>007</code></td></tr>
+<tr><td>W2-D 副手也换幻影曲刃<div class='small'>副手现为出血匕首 26-68 + 闪电 1-49</div></td><td class='n'><span class="ok">+42.8%</span><br><span class="ok">+55.5%</span></td><td class='n'><span class="ok">+52.2%</span><br><span class="ok">+59.1%</span></td><td class='n'><span class="small">+0.0%</span></td><td class='n'><code>008</code></td></tr>
+</table></div>
+<ul>
+<li>门槛表里进图前的最低线(格挡匕首,物理 75% + 附加物理 T7,<code>005</code>)只比现在 +15% / +20%,还不如今天 3 混沌能买到的 39 级匕首。<b>这条线定低了</b>(给 Dot 的建议)。</li>
+<li>同样的词条,45 级底子(锁甲破坏者,<code>003</code>)和 49 级底子(幻影曲刃,<code>004</code>)只差 1–4 个点。不用为了换底子专门等 49 级。</li>
+<li>匕首后缀“近战技能等级 +2”换掉攻速,略好一点(<code>007</code> 对 <code>006</code>)。</li>
+</ul>
+
+<h3>3.2 手套、戒指、项链</h3>
+<div class="wrap"><table><tr><th>候选(按说明书档位中值构造的假想件)</th><th>暗影突袭 DPS<br><span class='small'>首领口径 / 普通怪</span></th><th>夜刃 DPS<br><span class='small'>首领口径 / 普通怪</span></th><th>有效生命</th><th>存档</th></tr>
+<tr><td>G-A 手套·附加物理 T6 + 生命(商店档)<div class='small'>现手套是 8 级的:物理 2-5、火 5-8、冰 4-7</div></td><td class='n'><span class="bad">-19.7%</span><br><span class="bad">-13.1%</span></td><td class='n'><span class="bad">-15.5%</span><br><span class="bad">-9.4%</span></td><td class='n'><span class="ok">+6.9%</span></td><td class='n'><code>009</code></td></tr>
+<tr><td>G-B 手套·物理 T6 + 闪电 T6 + 攻速 T3 + 生命<div class='small'>33–38 级物品等级就能出的一双</div></td><td class='n'><span class="ok">+10.0%</span><br><span class="ok">+14.1%</span></td><td class='n'><span class="ok">+5.9%</span><br><span class="ok">+10.7%</span></td><td class='n'><span class="ok">+12.2%</span></td><td class='n'><code>010</code></td></tr>
+<tr><td>G-C 手套·54 级档<div class='small'>物理 T4 + 闪电 T4 + 攻速 T2</div></td><td class='n'><span class="ok">+25.8%</span><br><span class="ok">+30.8%</span></td><td class='n'><span class="ok">+19.6%</span><br><span class="ok">+24.8%</span></td><td class='n'><span class="ok">+17.6%</span></td><td class='n'><code>011</code></td></tr>
+<tr><td>G-D 手套·只换成近战技能 +2<div class='small'>手套后缀近战 +2 物品等级 41 可出</div></td><td class='n'><span class="bad">-12.4%</span><br><span class="bad">-3.9%</span></td><td class='n'><span class="bad">-6.2%</span><br><span class="ok">+1.4%</span></td><td class='n'><span class="ok">+6.9%</span></td><td class='n'><code>012</code></td></tr>
+<tr><td>R2-A 蓝宝石戒指·物理 T6 + 闪电 T6 + 生命 + 冰抗<div class='small'>换掉戒指 2(冰 3-7、闪抗 26、冰抗 9)</div></td><td class='n'><span class="ok">+19.3%</span><br><span class="ok">+20.7%</span></td><td class='n'><span class="ok">+11.6%</span><br><span class="ok">+13.7%</span></td><td class='n'><span class="ok">+9.8%</span></td><td class='n'><code>013</code></td></tr>
+<tr><td>R1-A 红宝石戒指·物理 T6 + 闪电 T6 + 生命 + 冰抗<div class='small'>换掉戒指 1(闪电 1-12、生命 49、火抗 29、闪抗 20)</div></td><td class='n'><span class="ok">+17.6%</span><br><span class="ok">+19.5%</span></td><td class='n'><span class="ok">+16.5%</span><br><span class="ok">+17.9%</span></td><td class='n'><span class="ok">+1.9%</span></td><td class='n'><code>014</code></td></tr>
+<tr><td>A-A 项链·近战技能 +1 + 生命<div class='small'>现项链:生命 67、智 20+15、回蓝 38%</div></td><td class='n'><span class="ok">+3.9%</span><br><span class="ok">+4.1%</span></td><td class='n'><span class="ok">+6.0%</span><br><span class="ok">+6.5%</span></td><td class='n'><span class="ok">+2.3%</span></td><td class='n'><code>015</code></td></tr>
+<tr><td>A-B 项链·近战技能 +2 + 生命 + 精魂<div class='small'>进图前项链目标;换掉后智力 -35</div></td><td class='n'><span class="ok">+16.1%</span><br><span class="ok">+10.4%</span></td><td class='n'><span class="ok">+18.1%</span><br><span class="ok">+11.6%</span></td><td class='n'><span class="ok">+2.3%</span></td><td class='n'><code>016</code></td></tr>
+</table></div>
+<p><b>交易站实际挂单(手套)</b><span class='tag sim'>交易站取样 + 模拟</span>:需求 ≤43、≤5 混沌、带“攻击附加闪电”的手套共 5216 件(market <code>003</code>),只取回最便宜的 10 件(第二次取回超时,按规定没有重试)。只按闪电一条筛,样本有偏。</p>
+<div class="wrap"><table>
+<tr><th>价格</th><th>物品</th><th>暗影突袭</th><th>夜刃</th><th>有效生命</th></tr>
+<tr><td class='n'>1 chaos</td><td>Brimstone Vise · Spined Bracers(需求 43)</td><td class='n'><span class="ok">+38.5%</span></td><td class='n'><span class="ok">+20.7%</span></td><td class='n'><span class="ok">+7.1%</span></td></tr>
+<tr><td class='n'>1 chaos</td><td>Gale Fingers · Sectioned Bracers(需求 32)</td><td class='n'><span class="ok">+21.5%</span></td><td class='n'><span class="ok">+8.7%</span></td><td class='n'><span class="ok">+5.7%</span></td></tr>
+<tr><td class='n'>1 chaos</td><td>Rage Mitts · Intricate Gloves(需求 39)</td><td class='n'><span class="ok">+21.3%</span></td><td class='n'><span class="ok">+15.1%</span></td><td class='n'><span class="ok">+7.9%</span></td></tr>
+<tr><td class='n'>1 chaos</td><td>Behemoth Hold · Sectioned Bracers(需求 28)</td><td class='n'><span class="ok">+6.3%</span></td><td class='n'><span class="bad">-0.2%</span></td><td class='n'><span class="ok">+2.6%</span></td></tr>
+<tr><td class='n'>1 chaos</td><td>Demon Touch · Moulded Mitts(需求 33)</td><td class='n'><span class="bad">-1.1%</span></td><td class='n'><span class="bad">-7.3%</span></td><td class='n'><span class="ok">+3.8%</span></td></tr>
+<tr><td class='n'>1 chaos</td><td>Brimstone Vise · Firm Bracers(需求 15)</td><td class='n'><span class="bad">-3.6%</span></td><td class='n'><span class="bad">-7.6%</span></td><td class='n'><span class="ok">+6.6%</span></td></tr>
+<tr><td class='n'>1 chaos</td><td>Beast Talons · Ringmail Gauntlets(需求 12)</td><td class='n'><span class="bad">-4.2%</span></td><td class='n'><span class="bad">-7.5%</span></td><td class='n'><span class="ok">+5.4%</span></td></tr>
+<tr><td class='n'>1 chaos</td><td>Gale Hold · Ringmail Gauntlets(需求 12)</td><td class='n'><span class="bad">-5.5%</span></td><td class='n'><span class="bad">-9.9%</span></td><td class='n'><span class="ok">+9.0%</span></td></tr>
+<tr><td class='n'>1 chaos</td><td>Onslaught Mitts · Linen Wraps(需求 16)</td><td class='n'><span class="bad">-11.0%</span></td><td class='n'><span class="bad">-13.6%</span></td><td class='n'><span class="ok">+6.1%</span></td></tr>
+<tr><td class='n'>1 chaos</td><td>Corpse Clutches · Stitched Gloves(需求 16)</td><td class='n'><span class="bad">-17.8%</span></td><td class='n'><span class="bad">-16.8%</span></td><td class='n'><span class="ok">+1.3%</span></td></tr>
+</table></div>
+<ul>
+<li>10 件里 6 件比现在的手套差。<b>买手套不能只看一条词缀</b>,要看附加伤害一共几条、合计多少。</li>
+<li>戒指:带“附加物理 + 附加闪电 + 生命 + 一条缺的抗性”的戒指,每个 +12% 到 +21%,同时补抗性(<code>013</code> <code>014</code>)。换戒指 1 会丢掉它的火抗 29 和电抗 20,换戒指 2 会丢电抗 26。</li>
+<li>项链:近战技能 +1 约 +4% / +6%,+2 约 +9% / +11%(<code>015</code> <code>016</code>,后者还带敏捷所以首领口径更高)。但现在的项链有 35 点智力,换掉要看第 3.6 节的属性账。</li>
+</ul>
+
+<h3>3.3 防具、生命和抗性</h3>
+<div class="wrap"><table><tr><th>候选(按说明书档位中值构造的假想件)</th><th>暗影突袭 DPS<br><span class='small'>首领口径 / 普通怪</span></th><th>夜刃 DPS<br><span class='small'>首领口径 / 普通怪</span></th><th>有效生命</th><th>存档</th></tr>
+<tr><td>H-A 头·生命 100 + 双抗<div class='small'>现头:生命 58(+符文 30)、智 20、闪抗 25</div></td><td class='n'><span class="small">+0.0%</span><br><span class="small">+0.0%</span></td><td class='n'><span class="small">+0.0%</span><br><span class="small">+0.0%</span></td><td class='n'><span class="ok">+8.6%</span></td><td class='n'><code>017</code></td></tr>
+<tr><td>B-A 胸·生命 110 + 精魂 + 双抗<div class='small'>现胸:生命 74、精魂 36、闪抗 16、带 2 个符文(模拟件无符文)</div></td><td class='n'><span class="small">+0.0%</span><br><span class="small">+0.0%</span></td><td class='n'><span class="small">+0.0%</span><br><span class="small">+0.0%</span></td><td class='n'><span class="ok">+10.6%</span></td><td class='n'><code>018</code></td></tr>
+<tr><td>BT-A 鞋·移速 25 + 生命 + 双抗<div class='small'>现鞋:移速 20、闪抗 10,无生命</div></td><td class='n'><span class="small">+0.0%</span><br><span class="small">+0.0%</span></td><td class='n'><span class="small">+0.0%</span><br><span class="small">+0.0%</span></td><td class='n'><span class="ok">+21.4%</span></td><td class='n'><code>019</code></td></tr>
+<tr><td>BL-A 腰带·生命 105 + 双抗<div class='small'>现腰带:生命 82,无抗性</div></td><td class='n'><span class="small">+0.0%</span><br><span class="small">+0.0%</span></td><td class='n'><span class="small">+0.0%</span><br><span class="small">+0.0%</span></td><td class='n'><span class="ok">+15.6%</span></td><td class='n'><code>020</code></td></tr>
+</table></div>
+<p>假想件按物品等级 46 能出的档位:生命 100–119、单抗 26–30%、鞋移速 25%。鞋和腰带最划算,因为现在这两件最空。</p>
+
+<h3>3.4 几套组合(假想件)<span class='tag sim'>模拟算过</span></h3>
+<div class="wrap"><table>
+<tr><th>组合</th><th>暗影突袭<br><span class="small">首领 / 普通怪</span></th><th>夜刃<br><span class="small">首领 / 普通怪</span></th><th>有效生命</th><th>生命</th><th>火 / 冰 / 电<br><span class="small">终局口径</span></th><th>力 / 敏 / 智</th><th>存档</th></tr>
+<tr><td>套 1:现在就能做(换主手 W1-B + 手套 G-B + 戒指 2 R2-A)</td><td class='n'>142 → 229<br>378 → 670</td><td class='n'>189 → 279<br>502 → 814</td><td class='n'>917 → 1120</td><td class='n'>946 → 1086</td><td class='n'>同前 / 11 / 11</td><td class='n'>同前 / 56 / 113</td><td class='n'><code>021</code></td></tr>
+<tr><td>套 2:49 级(两把幻影曲刃 + 手套 G-B + 两个戒指 + 项链 +1)</td><td class='n'>142 → 429<br>378 → 1286</td><td class='n'>189 → 590<br>502 → 1645</td><td class='n'>917 → 1168</td><td class='n'>946 → 1130</td><td class='n'>-35 / 34 / -9</td><td class='n'>同前 / 56 / 96</td><td class='n'><code>022</code></td></tr>
+<tr><td>套 3:进图前(格挡匕首好货主手 + 幻影曲刃副手 + 手套 G-C + 两个戒指 + 项链 +2 + 头胸鞋腰带)</td><td class='n'>142 → 601<br>378 → 1580</td><td class='n'>189 → 813<br>502 → 2002</td><td class='n'>917 → 1729</td><td class='n'>946 → 1351</td><td class='n'>75 / 75 / -60</td><td class='n'>同前 / 78 / 41</td><td class='n'><code>023</code></td></tr>
+<tr><td>套 D:只换防具四件(头胸鞋腰带)</td><td class='n'>不变<br>不变</td><td class='n'>不变<br>不变</td><td class='n'>917 → 1596</td><td class='n'>946 → 1127</td><td class='n'>75 / 61 / -14</td><td class='n'>同前 / 同前 / 107</td><td class='n'><code>024</code></td></tr>
+</table></div>
+<p><b>组合暴露出两个坑</b>,换装时要一起算:</p>
+<ul>
+<li><b>电抗和智力都挂在要换掉的装备上。</b>套 3 里电抗掉到 −60、智力掉到 41(格挡匕首要智 44,13 级宝石要智约 51)。这是假想件没配电抗和智力造成的,但说明:换头、项链、戒指时,新装备要把电抗和智力补回来。</li>
+<li><b>敏捷只有 62。</b>手套上还有 6 点,换手套后 56,幻影曲刃要 57、格挡匕首要 62、充能短剑要 66。</li>
+</ul>
+
+<h3>3.5 技能等级和辅助宝石</h3>
+<div class="wrap"><table>
+<tr><th>主技能宝石</th><th>需求等级</th><th>暗影突袭</th><th>夜刃</th><th>存档</th></tr>
+<tr><td>10 → 11 级</td><td class='n'>41</td><td class='n'><span class="ok">+3.9%</span></td><td class='n'><span class="ok">+6.0%</span></td><td class='n'><code>027</code></td></tr>
+<tr><td>10 → 12 级</td><td class='n'>46</td><td class='n'><span class="ok">+9.2%</span></td><td class='n'><span class="ok">+11.2%</span></td><td class='n'><code>028</code></td></tr>
+<tr><td>10 → 13 级</td><td class='n'>52</td><td class='n'><span class="ok">+15.8%</span></td><td class='n'><span class="ok">+17.1%</span></td><td class='n'><code>029</code></td></tr>
+</table></div>
+<p class="small">你的 Dagger Stab 和 Bloodstalker 已经是 11 级,说明 11 级的宝石你拿得到。</p>
+
+<p><b>现有辅助各值多少</b>(逐颗停用,存档 <code>037</code>–<code>043</code>)<span class='tag sim'>模拟算过</span></p>
+<div class="wrap"><table>
+<tr><th>辅助 / 常驻技能</th><th>停用后主 DPS</th><th>说明</th></tr>
+<tr><td>暗影突袭 · Close Combat I</td><td class="n"><span class="bad">-10.9%</span></td><td>默认距离约 +12%;贴脸(距离 10)再 +7.3%(<code>032</code>)</td></tr>
+<tr><td>暗影突袭 · Crescendo I</td><td class="n">0</td><td><b>引擎没给它建任何效果</b>。游戏里是终结击可以连用两次,这部分没算。</td></tr>
+<tr><td>暗影突袭 · Concentrated Area</td><td class="n">0</td><td><b>引擎把 +30% 记在范围伤害上,暗影突袭的主击不算范围</b>。它对 Shade 冲刺有没有用,没算。</td></tr>
+<tr><td>夜刃 · Cold Attunement</td><td class="n"><span class="bad">-12.6%</span></td><td></td></tr>
+<tr><td>夜刃 · Ice Bite II</td><td class="n">0</td><td>默认条件下为 0。“最近冻结过敌人”时,它是全局增益:暗影突袭 <span class="ok">+43.2%</span>、夜刃 <span class="ok">+37.9%</span>(<code>030</code>)。能不能冻住是关键。</td></tr>
+<tr><td>寒冰之捷(30 精魂)</td><td class="n">0</td><td>增益形态不加面板;爆炸要打碎冻住的怪,引擎没算进主技能。</td></tr>
+<tr><td>Jagged Edge(30 精魂)</td><td class="n">0</td><td>要先抽取穿刺才有碎片,引擎默认没有。</td></tr>
+</table></div>
+
+<p><b>替换和加孔</b>(存档 <code>048</code>)<span class='tag sim'>模拟算过</span></p>
+<div class="wrap"><table>
+<tr><th>暗影突袭</th><th>首领口径</th><th>普通怪口径</th></tr>
+<tr><td>Concentrated Area → Lightning Attunement</td><td class='n'><span class="ok">+20.0%</span></td><td class='n'><span class="ok">+16.5%</span></td></tr>
+<tr><td>Concentrated Area → Rapid Attacks I</td><td class='n'><span class="ok">+12.6%</span></td><td class='n'><span class="ok">+12.7%</span></td></tr>
+<tr><td>Concentrated Area → Elemental Armament I</td><td class='n'><span class="ok">+12.4%</span></td><td class='n'><span class="ok">+11.1%</span></td></tr>
+<tr><td>Concentrated Area → Cold Attunement</td><td class='n'><span class="ok">+15.1%</span></td><td class='n'><span class="ok">+11.9%</span></td></tr>
+<tr><td>Concentrated Area → Chaos Attunement(3 阶)</td><td class='n'><span class="ok">+57.9%</span></td><td class='n'><span class="ok">+25.2%</span></td></tr>
+<tr><td>Concentrated Area → Heightened Accuracy I</td><td class='n'><span class="ok">+13.7%</span></td><td class='n'><span class="small">+0.0%</span></td></tr>
+<tr><td>多一个孔,加 Lightning Attunement</td><td class='n'><span class="ok">+20.0%</span></td><td class='n'><span class="ok">+16.5%</span></td></tr>
+<tr><td>多两个孔,加 Lightning Attunement + Rapid Attacks I</td><td class='n'><span class="ok">+35.1%</span></td><td class='n'><span class="ok">+31.1%</span></td></tr>
+<tr><td>Crescendo I → Crescendo II(4 阶,以后)</td><td class='n'><span class="ok">+21.0%</span></td><td class='n'><span class="ok">+21.1%</span></td></tr>
+</table></div>
+<div class="wrap"><table>
+<tr><th>夜刃</th><th>首领口径</th><th>普通怪口径</th></tr>
+<tr><td>Cold Attunement → Lightning Attunement(没冻结时)</td><td class='n'><span class="ok">+4.3%</span></td><td class='n'><span class="ok">+3.6%</span></td></tr>
+<tr><td>Cold Attunement → Lightning Attunement(冻结生效时)</td><td class='n'><span class="bad">-10.7%</span></td><td class='n'><span class="bad">-9.6%</span></td></tr>
+<tr><td>Ice Bite II → Rapid Attacks I(没冻结时)</td><td class='n'><span class="ok">+12.3%</span></td><td class='n'><span class="ok">+12.3%</span></td></tr>
+<tr><td>Ice Bite II → Rapid Attacks I(冻结生效时,等于丢掉 Ice Bite)</td><td class='n'><span class="bad">-18.6%</span></td><td class='n'><span class="bad">-15.5%</span></td></tr>
+<tr><td>Ice Bite II → Elemental Armament I(没冻结时)</td><td class='n'><span class="ok">+13.4%</span></td><td class='n'><span class="ok">+11.8%</span></td></tr>
+<tr><td>Ice Bite II → Lightning Attunement(与 Cold Attunement 并存,没冻结时)</td><td class='n'><span class="bad">-11.2%</span></td><td class='n'><span class="bad">-9.7%</span></td></tr>
+<tr><td>两颗都换成 Lightning Attunement + Rapid Attacks I(换掉月之匕首后的无冻结配置)</td><td class='n'><span class="ok">+17.1%</span></td><td class='n'><span class="ok">+16.3%</span></td></tr>
+<tr><td>多一个孔,加 Rapid Attacks I</td><td class='n'><span class="ok">+12.3%</span></td><td class='n'><span class="ok">+12.3%</span></td></tr>
+<tr><td>多一个孔,加 Elemental Armament I</td><td class='n'><span class="ok">+13.4%</span></td><td class='n'><span class="ok">+11.8%</span></td></tr>
+<tr><td>多一个孔,加 Close Combat I</td><td class='n'><span class="ok">+12.5%</span></td><td class='n'><span class="ok">+13.6%</span></td></tr>
+<tr><td>多一个孔,加 Chaos Attunement(3 阶)</td><td class='n'><span class="ok">+50.9%</span></td><td class='n'><span class="ok">+22.0%</span></td></tr>
+</table></div>
+<ul>
+<li>暗影突袭那几行“Concentrated Area → X”的增幅,和“多一个孔加 X”是同一个数,因为引擎里 Concentrated Area 本来就是 0。<b>所以别照着模拟把它拆了</b>:能加孔就加孔;一定要替换时,先在游戏里看拆掉后 Shade 冲刺的伤害有没有变。</li>
+<li>夜刃现在这套(Cold Attunement + Ice Bite II)<b>只有在冻得住的时候才是对的</b>:冻结生效时,把任何一颗换掉都亏 10–19%;冻不住时,Ice Bite II 是空的,换成急速攻击 I 或元素军械 I 都 +12–13%。冻不冻得住取决于月之匕首,见第 6 节。</li>
+<li>冰冷同调和闪电同调不要放在同一个技能上:互相压低(−11%)。</li>
+<li>Heightened Accuracy I 只在首领口径下有用(+13.7%),打普通怪是 0。</li>
+<li>Crescendo II(4 阶)+21%,是以后的事。</li>
+<li>寒冰之捷上现在连着的元素军械 II 和元素集中,在模拟里对两个主技能没有任何贡献;同样两颗放到主技能上各值 +15–17%(宽筛表)。元素军械 II 可以考虑挪到暗影突袭或夜刃上。元素集中会让所在技能无法施加元素异常,夜刃要靠冻结就不能带。它们在捷上放大的是爆炸伤害,那部分引擎没算,挪不挪由你看清图手感。</li>
+</ul>
+<h3>宽筛:把引擎里全部 657 颗辅助逐颗加进技能组(存档 <code>051</code>)</h3><p>做法:每次只多加一颗,重新载入算主 DPS(首领口径)。暗影突袭有变化的 61 颗,夜刃有变化的 61 颗。下表是去重后的前列,已经去掉两类:流血 / 中毒类(增幅来自引擎对持续伤害的估算,而且你不走毒),和引擎数据里阶级标为 0 的(传承一类的特殊辅助,来源没核)。完整名单在存档里。</p><div class='wrap'><table><tr><th>暗影突袭:多加这一颗</th><th>主 DPS</th><th>阶级 · 颜色</th><th></th></tr><tr><td>Chaos Attunement</td><td class='n'><span class="ok">+57.9%</span></td><td class='n'>3 阶 · 智</td><td class='small'>获得混沌伤害,魔力消耗更高</td></tr>
+<tr><td>Hit and Run</td><td class='n'><span class="ok">+40.3%</span></td><td class='n'>4 阶 · 敏</td><td class='small'>要先移动一段距离才能用,面板不代表实战</td></tr>
+<tr><td>Elemental Penetration</td><td class='n'><span class="ok">+37.0%</span></td><td class='n'>2 阶 · 智</td><td class='small'>只对有元素抗性的目标有用</td></tr>
+<tr><td>Ambrosia II</td><td class='n'><span class="ok">+36.0%</span></td><td class='n'>3 阶 · 智</td><td class='small'>每次消耗魔力药剂充能</td></tr>
+<tr><td>Ambrosia I</td><td class='n'><span class="ok">+27.8%</span></td><td class='n'>2 阶 · 智</td><td class='small'>每次消耗魔力药剂充能</td></tr>
+<tr><td>Crescendo II</td><td class='n'><span class="ok">+21.0%</span></td><td class='n'>4 阶 · 智</td><td class='small'>已有 Crescendo I,这是升阶</td></tr>
+<tr><td>Lightning Attunement</td><td class='n'><span class="ok">+20.0%</span></td><td class='n'>1 阶 · 敏</td><td class='small'></td></tr>
+<tr><td>Rapid Attacks II</td><td class='n'><span class="ok">+16.8%</span></td><td class='n'>4 阶 · 敏</td><td class='small'></td></tr>
+<tr><td>Elemental Armament II</td><td class='n'><span class="ok">+15.6%</span></td><td class='n'>2 阶 · 力</td><td class='small'></td></tr>
+<tr><td>Elemental Focus</td><td class='n'><span class="ok">+15.5%</span></td><td class='n'>3 阶 · 智</td><td class='small'></td></tr>
+<tr><td>Cold Attunement</td><td class='n'><span class="ok">+15.1%</span></td><td class='n'>1 阶 · 智</td><td class='small'></td></tr>
+<tr><td>Heightened Accuracy I</td><td class='n'><span class="ok">+13.7%</span></td><td class='n'>1 阶 · 敏</td><td class='small'>只在命中不满时有用</td></tr>
+<tr><td>Heightened Accuracy II</td><td class='n'><span class="ok">+13.7%</span></td><td class='n'>3 阶 · 敏</td><td class='small'>只在命中不满时有用</td></tr>
+<tr><td>Rapid Attacks I</td><td class='n'><span class="ok">+12.6%</span></td><td class='n'>1 阶 · 敏</td><td class='small'></td></tr></table></div><div class='wrap'><table><tr><th>夜刃:多加这一颗</th><th>主 DPS</th><th>阶级 · 颜色</th><th></th></tr><tr><td>Chaos Attunement</td><td class='n'><span class="ok">+50.9%</span></td><td class='n'>3 阶 · 智</td><td class='small'>获得混沌伤害,魔力消耗更高</td></tr>
+<tr><td>Hit and Run</td><td class='n'><span class="ok">+40.0%</span></td><td class='n'>4 阶 · 敏</td><td class='small'>要先移动一段距离才能用,面板不代表实战</td></tr>
+<tr><td>Elemental Penetration</td><td class='n'><span class="ok">+39.9%</span></td><td class='n'>2 阶 · 智</td><td class='small'>只对有元素抗性的目标有用</td></tr>
+<tr><td>Close Combat II</td><td class='n'><span class="ok">+18.6%</span></td><td class='n'>5 阶 · 敏</td><td class='small'>已有 I,这是升阶</td></tr>
+<tr><td>Elemental Focus</td><td class='n'><span class="ok">+16.8%</span></td><td class='n'>3 阶 · 智</td><td class='small'></td></tr>
+<tr><td>Elemental Armament II</td><td class='n'><span class="ok">+16.8%</span></td><td class='n'>2 阶 · 力</td><td class='small'></td></tr>
+<tr><td>Rapid Attacks II</td><td class='n'><span class="ok">+16.8%</span></td><td class='n'>4 阶 · 敏</td><td class='small'></td></tr>
+<tr><td>Ambrosia II</td><td class='n'><span class="ok">+15.5%</span></td><td class='n'>3 阶 · 智</td><td class='small'>每次消耗魔力药剂充能</td></tr>
+<tr><td>Heightened Accuracy I</td><td class='n'><span class="ok">+13.7%</span></td><td class='n'>1 阶 · 敏</td><td class='small'>只在命中不满时有用</td></tr>
+<tr><td>Heightened Accuracy II</td><td class='n'><span class="ok">+13.7%</span></td><td class='n'>3 阶 · 敏</td><td class='small'>只在命中不满时有用</td></tr>
+<tr><td>Elemental Armament I</td><td class='n'><span class="ok">+13.4%</span></td><td class='n'>1 阶 · 力</td><td class='small'></td></tr>
+<tr><td>Close Combat I</td><td class='n'><span class="ok">+12.5%</span></td><td class='n'>3 阶 · 敏</td><td class='small'></td></tr>
+<tr><td>Rapid Attacks I</td><td class='n'><span class="ok">+12.3%</span></td><td class='n'>1 阶 · 敏</td><td class='small'></td></tr>
+<tr><td>Ambrosia I</td><td class='n'><span class="ok">+11.8%</span></td><td class='n'>2 阶 · 智</td><td class='small'>每次消耗魔力药剂充能</td></tr></table></div>
+
+<h3>3.6 属性、精魂、天赋</h3>
+<p><b>属性</b><span class='tag sim'>模拟算过</span>:力 27 / 敏 62 / 智 127。</p>
+<ul>
+<li>力量:引擎提示力量系辅助合计要 30,差 3 点。加 10 点力量后 DPS 不变(<code>036</code>),说明引擎只提示、不停用。游戏里辅助有没有变红,你看一眼就知道。</li>
+<li>智力 127 里有 69 点在要换的装备上:月之匕首 14、项链 35、头 20。</li>
+<li>敏捷 62 是下一阶段最紧的一项(见 3.4)。敏捷 +20 在首领口径下还值 +5.4% 输出。</li>
+</ul>
+<p><b>精魂</b><span class='tag un'>未验证</span>:引擎只看到胸甲上的 36 点,而你开着寒冰之捷和 Jagged Edge 共 60 点,说明游戏里你至少有 60。引擎的任务奖励清单里有两个 +30 精魂(第 1 章 King in the Mists、第 3 章 Ignagduk),都打开是 96(<code>033</code>),那样你还空着 36 点。这要你报一下面板上的精魂总数。两个常驻技能在引擎里都是 0 增益,所以“换成什么更好”这次算不出来。</p>
+<p><b>天赋</b><span class='tag sim'>模拟算过</span>:引擎对“还没点、够得着的天赋轮”按每点收益排名(存档 <code>045</code> 首领口径,<code>050</code> 普通怪口径)。接下来到 52 级还有 9 点左右。</p>
+<div class="wrap"><table>
+<tr><th>天赋轮(大点)</th><th>要几点</th><th>暗影突袭<br><span class="small">首领</span></th><th>夜刃<br><span class="small">首领</span></th><th>暗影突袭<br><span class="small">普通怪</span></th></tr>
+<tr><td>Wild Storm<div class='small'>Gain 4% of Damage as Extra Lightning Damage / Gain 4% of Damage as Extra Cold Damage / +10 to Dexterity</div></td><td class='n'>5</td><td class='n'><span class="ok">+21.5%</span></td><td class='n'><span class="ok">+13.6%</span></td><td class='n'><span class="ok">+16.0%</span></td></tr>
+<tr><td>Tenfold Attacks<div class='small'>4% increased Attack Speed / 6% increased Attack Speed if you&#x27;ve been Hit Recently / +10 to Strength</div></td><td class='n'>2</td><td class='n'><span class="ok">+5.9%</span></td><td class='n'><span class="ok">+5.8%</span></td><td class='n'><span class="ok">+5.9%</span></td></tr>
+<tr><td>Moment of Truth<div class='small'>40% increased Critical Damage Bonus if you haven&#x27;t dealt a Critical Hit Recently</div></td><td class='n'>3</td><td class='n'><span class="ok">+8.4%</span></td><td class='n'><span class="ok">+9.4%</span></td><td class='n'><span class="ok">+10.8%</span></td></tr>
+<tr><td>Blinding Strike<div class='small'>10% increased Stun Buildup / 20% increased Attack Damage / 10% increased Blind Effect</div></td><td class='n'>6</td><td class='n'><span class="ok">+15.3%</span></td><td class='n'><span class="ok">+15.7%</span></td><td class='n'><span class="ok">+18.4%</span></td></tr>
+<tr><td>Chakra of Impact<div class='small'>20% increased Attack Damage / Skills deal 8% increased Damage per Combo consumed, up to 40%</div></td><td class='n'>7</td><td class='n'><span class="ok">+17.0%</span></td><td class='n'><span class="ok">+17.4%</span></td><td class='n'><span class="ok">+21.3%</span></td></tr>
+<tr><td>Finesse<div class='small'>10% increased Accuracy Rating / Gain Accuracy Rating equal to your Intelligence</div></td><td class='n'>3</td><td class='n'><span class="ok">+14.5%</span></td><td class='n'><span class="ok">+14.5%</span></td><td class='n'><span class=small>未进前列</span></td></tr>
+<tr><td>Storm Surge<div class='small'>Damage Penetrates 8% Cold Resistance / Damage Penetrates 15% Lightning Resistance</div></td><td class='n'>3</td><td class='n'><span class="ok">+16.4%</span></td><td class='n'><span class="ok">+13.5%</span></td><td class='n'><span class=small>未进前列</span></td></tr>
+<tr><td>Exposed to the Cosmos<div class='small'>Damage Penetrates 18% Cold Resistance / 20% increased chance to inflict Ailments against Enemies with Exposure</div></td><td class='n'>4</td><td class='n'><span class="ok">+11.4%</span></td><td class='n'><span class="ok">+28.7%</span></td><td class='n'><span class=small>未进前列</span></td></tr>
+<tr><td>Honed Blade<div class='small'>15% increased Accuracy Rating / 50% increased Damage with Hits against Rare and Unique Enemies</div></td><td class='n'>7</td><td class='n'><span class="ok">+33.0%</span></td><td class='n'><span class="ok">+33.3%</span></td><td class='n'><span class=small>未进前列</span></td></tr>
+<tr><td>Pure Chaos<div class='small'>Gain 11% of Damage as Extra Chaos Damage</div></td><td class='n'>8</td><td class='n'><span class="ok">+37.8%</span></td><td class='n'><span class="ok">+33.1%</span></td><td class='n'><span class=small>未进前列</span></td></tr>
+</table></div>
+<ul>
+<li>两种口径都靠前的:Wild Storm(5 点)、Tenfold Attacks(2 点)、Moment of Truth(3 点)、Blinding Strike(6 点)。</li>
+<li>穿透类(Storm Surge、Exposed to the Cosmos)和命中类(Finesse、Honed Blade)只在首领口径下靠前。Finesse 的“按智力给命中值”还会随着你换掉智力装备而缩水。</li>
+<li>路上的 +5 属性小点,引擎默认按力量算,点成敏捷更对你的缺口。</li>
+<li>这只是面板排名,没有考虑 Shade 上限、持续时间这类引擎不算的天赋。天赋路线由 Dot 定。</li>
+</ul>
+
+<h2>4. 下一个阶段是哪一段</h2>
+<p>按门槛表(<code>strategy/gear_targets.yaml</code>)的四个换装点,你 43 级处在<b>换装点 3“第 3–4 章(27–33 级起)”</b>的后段。下一个阶段是<b>换装点 4“进图前(约 54–65 级)”</b>。中间有四个节点:</p>
+<div class="wrap"><table>
+<tr><th>等级</th><th>解锁什么</th><th>模拟里值多少</th></tr>
+<tr><td class="n">现在(43)</td><td>11 级宝石;33–43 级底子的匕首;物品等级 ≤43 的词缀档</td><td>见结论 1–5</td></tr>
+<tr><td class="n">45–46</td><td>锁甲破坏者(45);12 级宝石(46);物品等级 46 的档位:武器物理 T4(110–134%)、附加物理 T5、生命 100–119、鞋移速 25%、项链精魂 43–46</td><td>宝石 +9% / +11%(<code>028</code>)</td></tr>
+<tr><td class="n">49</td><td>幻影曲刃(固有:最大黑暗 +5–7;要敏 57 / 智 40)</td><td>同词条比 45 级底子多 1–4 个点(<code>003</code> <code>004</code>)</td></tr>
+<tr><td class="n">52</td><td>13 级宝石;日蚀(Eclipse)</td><td>宝石 +16% / +17%(<code>029</code>);日蚀引擎不算,见第 6 节</td></tr>
+<tr><td class="n">54–55</td><td>格挡匕首(54,要敏 62 / 智 44);物品等级 54–55 的档位:附加物理 T4、附加闪电 T5、生命 120–139、匕首“近战技能 +3”“Shade 上限 +1”(55)</td><td>好货主手 +85% / +93%(<code>006</code>);整套见 <code>023</code></td></tr>
+</table></div>
+<p>只升到 52 级、什么都不换:DPS +2.7%,生命 +11%(<code>035</code>)。等级本身给得很少,提升主要来自装备、宝石等级和辅助。</p>
+
+<h2>5. 提升清单和获取渠道</h2>
+<div class="wrap"><table>
+<tr><th>顺序</th><th>要什么</th><th>模拟里值多少</th><th>从哪来</th><th>大概代价</th></tr>
+<tr><td class="n">1</td><td>主手匕首:需求 ≤43,面板总 DPS ≥150,最好物理和闪电都有</td><td>+24–66% / +21–58%</td><td><b>交易</b>。搜索条件:匕首、稀有、未腐化、需求等级 ≤43、总 DPS ≥150、一口价 ≤10 混沌,按价格升序。取样时有 178 件。</td><td>1–3 混沌;到 +66% 那把 10 混沌</td></tr>
+<tr><td class="n">2</td><td>副手匕首:同上</td><td>在已换主手的基础上暗影突袭再 +29%,夜刃再 +25%(<code>047</code> 三件组合的第二步)</td><td>交易,同一个搜索。副手攻速别明显慢于主手(KN-0065)。</td><td>1–3 混沌</td></tr>
+<tr><td class="n">3</td><td>手套:至少两条攻击附加伤害(物理、闪电、冰冷任意),再带生命或攻速</td><td>市场件 +21–38% / +9–21%;假想件 G-B +10% / +6%、有效生命 +12%</td><td><b>交易</b>(1 混沌档就有)或 <b>NPC 商店</b>。商店每升一级刷新,用下面的正则扫。</td><td>1 混沌起</td></tr>
+<tr><td class="n">4</td><td>暗影突袭、夜刃宝石升 11 级</td><td>+3.9% / +6.0%</td><td><b>掉落</b>的未切割技能宝石(11 级)。你已有 11 级的 Dagger Stab,说明这一档在掉。</td><td>刷图自带;各级的掉落点位没核</td></tr>
+<tr><td class="n">5</td><td>辅助:闪电同调、急速攻击 I、元素军械 I(都是 1 阶);混沌同调(3 阶)</td><td>每颗 +12–20%;混沌同调 +25–58%</td><td><b>掉落</b>的未切割辅助宝石自己刻。你已经有 3 阶的(Close Combat I、Elemental Focus),说明 1–3 阶都刻得出。加孔要工匠石一类的道具,具体哪种、现在掉不掉没核。</td><td>各 1 颗未切割辅助宝石</td></tr>
+<tr><td class="n">6</td><td>鞋:生命 + 冰抗 / 火抗 + 移速 ≥20%</td><td>有效生命 +21%</td><td><b>NPC 商店</b>优先(鞋是商店最容易出的部位,KN-0030),或交易。</td><td>金币或 1–2 混沌</td></tr>
+<tr><td class="n">7</td><td>腰带:生命 + 冰抗 / 火抗</td><td>有效生命 +16%</td><td>NPC 商店 / 掉落 / 交易</td><td>同上</td></tr>
+<tr><td class="n">8</td><td>戒指:附加物理 + 附加闪电 + 生命,底子选蓝宝石(冰抗)或红宝石(火抗)</td><td>每个 +12–21%,有效生命 +2–10%</td><td>交易或商店。换的时候看电抗别掉穿。</td><td>没查价</td></tr>
+<tr><td class="n">9(46 级后)</td><td>12 级宝石;头、胸换成生命 100+ 加双抗;项链换近战技能 +1/+2 并带敏捷</td><td>宝石 +9% / +11%;头 +9%、胸 +7–11% 有效生命;项链 +4–18%</td><td>宝石掉落;防具商店 / 交易;项链交易(剧情里稀有项链很少,KN-0031)</td><td>没查价</td></tr>
+<tr><td class="n">10(52–55 级)</td><td>13 级宝石;两把 54 级底子的好匕首;日蚀</td><td>宝石 +16% / +17%;匕首见 <code>006</code> <code>007</code>;整套 <code>023</code>:暗影突袭 142 → 600、夜刃 189 → 813、有效生命 917 → 1729</td><td>宝石掉落;匕首交易(到时重新取样);日蚀是 13 阶技能宝石</td><td>到时再查,现在的价格那时已经失效</td></tr>
+</table></div>
+
+<h3>NPC 商店正则(繁中客户端)</h3>
+<p>现在用换装点 3 的合并版,46 级以后可以换成换装点 4 的。出处:<code>reports/shop-regex.md</code>(程序按门槛表生成)。<b>全部未经游戏核对</b>:1.0 商店搜索框认不认正则、长度上限、繁中实际字面都还没试过。</p>
+<p>换装点 3:</p>
+<pre>"近戰技能的等級.?\+?\d+|([4-9]\d|\d{3,}).?最大生命|增加.?\d{2,}%.?移動速度|附加.?([2-9]|\d{2,}).?至.?\d+.?物理傷害|增加.?([5-9]\d|\d{3,})%.?物理傷害|(高階|巨大)(生命|魔力)藥劑"</pre>
+<p>换装点 4:</p>
+<pre>"近戰技能的等級.?\+?\d+|([6-9]\d|\d{3,}).?最大生命|增加.?([2-9]\d|\d{3,})%.?移動速度|附加.?([2-9]|\d{2,}).?至.?\d+.?物理傷害|增加.?([8-9]\d|7[5-9]|\d{3,})%.?物理傷害|(卓越|終極)(生命|魔力)藥劑"</pre>
+<p class="small">这两条只认“附加物理”,不认附加闪电和冰冷,而模拟里后两样更值钱。说明书里这两条词缀还没有繁中写法(EE2 上游缺),所以这次没法给出可靠的繁中正则;在商店里看到“附加 X 至 Y 閃電 / 冰冷傷害”的手套和戒指,请人工留意。</p>
+
+<h3>自己做</h3>
+<p><span class='tag paper'>纸面推导</span> 说明书核过可出性:物品等级 33 起,手套和戒指能出攻击附加物理 T6(4–6 至 8–11)、闪电 T6(1 至 23–27)、冰冷 T6;物品等级 41 起,手套和项链后缀能出近战技能 +2;物品等级 46 起,武器物理 T4(110–134%)、附加物理 T5(10–15 至 18–26)、闪电 T6(1–3 至 55–60)。权重数据是“未知”,<b>算不了出货概率</b>。在 1–3 混沌就能买到 +40% 以上匕首的行情下,这个阶段自己做武器不划算,通货留到 54 级那两把。</p>
+
+<h2>6. 月之匕首、冰冻和日蚀 + 捷(成套配法,按 RR8 写)</h2>
+<p><b>这一节没有模拟。</b>引擎不认月神强化,日蚀加进去 DPS 一点不变(52 级,暗影突袭 146.23 → 146.23),夜刃的伏击形态这次也没能切换出来。下面只有数据和纸面推导。</p>
+<h3>目标和收支</h3>
+<ul>
+<li>清图:靠夜刃伏击 + 寒冰之捷的碎冰爆炸。决定成败的是“怪死的那一下是不是冻住的”。</li>
+<li>首领:靠暗影突袭 + Shade。决定成败的是武器面板和 Shade 数量;52 级后加上日蚀能开多久。</li>
+<li>你现在的配置(夜刃 + 冰冷同调 + Ice Bite II + 寒冰之捷)是一套“冰冻链”,<b>链头是月之匕首的月神强化</b>(伏击打击物理全转冰、冻结积蓄翻倍;引擎数据 <code>Bases</code> 里有这条固有词条,效果解析为空)。</li>
+</ul>
+<h3>最难的相关场景:把月之匕首换掉以后</h3>
+<ol>
+<li>换成普通匕首:面板涨 46–66%(第 3.1 节,模拟)。</li>
+<li>伏击那一下不再转冰,冻结只能靠冰冷同调给的那部分冰伤和戒指手套上的附加冰冷。能不能冻住白怪,<span class='tag un'>未验证</span>。</li>
+<li>冻不住 → Ice Bite II 不触发(损失最多是 38–43%,<code>030</code>)→ 寒冰之捷不炸。</li>
+</ol>
+<p><b>纸面上的账</b><span class='tag paper'>纸面推导</span>:就算现在冻结一直生效(暗影突袭 204、夜刃 260,<code>030</code>),换上 3 混沌那把匕首且完全失去冻结(229、276,<code>047</code>),持续输出也不亏;再把落空的 Ice Bite II 换成急速攻击 I,夜刃再 +12%(<code>048</code>)。亏的是清图的碎冰爆炸,这部分引擎不算。</p>
+<h3>做法(用条件分支,不用你先选)</h3>
+<ul>
+<li>先买一把 1–3 混沌的匕首换上主手,月之匕首留在背包。清一张图:<b>怪还炸不炸</b>。</li>
+<li>还炸(或你不在乎):就这样,夜刃的 Ice Bite II 换成急速攻击 I 或元素军械 I。寒冰之捷如果不响,30 精魂换别的。</li>
+<li>明显不炸、清图变慢:把新匕首放一只手,月之匕首放另一只手(月神强化在哪只手上才生效,<span class='tag un'>未验证</span>,两种都试一下),夜刃的辅助保持现状。</li>
+<li><b>追加(用户追问后,存档 <code>052</code>,模拟算过):留着主手月之匕首、只把副手换成交易站那把 10 混沌的匕首</b>,冻结生效时是暗影突袭 289、夜刃 365;两把都换掉且冻不住时是 305、371(<code>047</code>)。两条路面板几乎一样,而前一条保住了冰冻链和寒冰之捷,所以<b>优先走“留月之匕首、换副手”</b>。前提是月神强化确实在让你冻住怪。<b>更正(12-16,做配装板时整套重算,存档 <code>2026-12-16-002</code>、<code>-003</code>):</b>上面只比了换武器。把夜刃的辅助也按“没有冰冻”重配(闪电同调 + 疾速攻击 I)之后,两把都换的面板更高:43 级整套是暗影突袭 581 对 522、夜刃 808 对 617(后者是留冰冻链且冻结生效时)。留冰冻链换来的是冰冻和冰霜之捷的爆炸,这部分引擎不算,所以哪条更好要看你清图时的实际效果,不能只凭面板定。不建议直接换闪电之捷:它要击杀已感电的怪,引擎不出感电几率,纸面上一刀秒掉白怪时感电几率很低(复盘报告第 4 节的公式),未验证。</li>
+<li>长期的冰冻来源是寒冬嚙蝕(Winter's Bite,起手打击必定冰冻)那条线,Dot 在知识库里已经纠正过它的起手条件和冰捷对照,以知识库为准,这里不重复。</li>
+</ul>
+<h3>52 级的日蚀</h3>
+<p><span class='tag un'>未验证</span> 日蚀期间每一下攻击都算伏击,所以到那时“伏击转冰”的价值会变大,月神底子或寒冬嚙蝕才真正上场。复盘报告(<code>docs/audits/2026-12-15-日蚀盲测复盘.html</code> 第 4 节)列的四种首领战闭合办法、选哪个捷,这次都<b>没能用模拟验证</b>,仍然只是待验证的假设。结论分三档:能同装(是);纸面闭合(复盘报告里的第 1 轮推演,假设见原文);对应场景实测跑通(没有)。</p>
+<h3>和复盘报告纸面结论的对照</h3>
+<div class="wrap"><table>
+<tr><th>复盘报告的纸面说法</th><th>这次模拟</th></tr>
+<tr><td>夜刃的闪电同调要换成冰冷同调和霜咬</td><td>你已经换了。模拟:冻结生效时这套比闪电同调好 10.7%;冻不住时闪电同调反而好 4.4%(<code>048</code>)。<b>方向一致,但前提是冻得住</b>,而冻不冻得住模拟不出来。</td></tr>
+<tr><td>选哪个捷取决于冰冻来源</td><td>模拟无法反驳也无法证实:寒冰之捷在引擎里对主技能是 0。</td></tr>
+<tr><td>月之匕首和闪电同调可能互相抵消</td><td>现配置已经没有闪电同调,这条不再适用。新发现的是反过来的问题:<b>月之匕首本身面板太低</b>,换掉它是这次最大的一项提升。</td></tr>
+<tr><td>副手的月之匕首</td><td>快照里它在主手。</td></tr>
+</table></div>
+
+<h2>7. 没验证的部分</h2>
+<h3>引擎没算、会影响结论的</h3>
+<ul>
+<li>月神强化(Lunaris Boosted):解析为空。影响:换掉月之匕首的真实得失。</li>
+<li>Crescendo I、Concentrated Area 对暗影突袭:引擎里是 0。影响:辅助替换的建议只能给“加孔”,不能给“拆谁”。</li>
+<li>Shade 的冲刺、Jagged Edge 的碎片、寒冰之捷的爆炸、日蚀、夜刃的伏击形态和它触发的黑暗之握:都不在主 DPS 里。影响:暗影突袭和夜刃的绝对数值偏低,精魂怎么用算不出来。</li>
+<li>任务奖励:导入不带。影响:精魂、抗性、生命的绝对值。</li>
+<li>敌人:默认是顶级首领。你在剧情里打的怪介于两种口径之间,所以每项都给了两个数。</li>
+<li>面板没校准:引擎的 DPS 和游戏技能面板没对过。只用了前后变化的百分比。</li>
+</ul>
+<h3>想请你报的三个数(一次说完就行,不报也不影响上面的五件事)</h3>
+<ol>
+<li>角色面板:精魂总数和已占用、三项元素抗性、力量。用来确认任务奖励拿了几个、力量够不够。</li>
+<li>技能面板上暗影突袭和夜刃各自的 DPS(或每击伤害和攻击速度)。用来校准引擎。</li>
+<li>位移(Shroud)之后的第一下夜刃,伤害数字是不是冰的颜色,白怪有没有被冻住。用来确认月神强化在不在起作用。</li>
+</ol>
+<h3>工具缺口(给 Dot 提验收、CC 实现)</h3>
+<ul>
+<li><code>poe2radar.simulate</code> 只有换装,而且不指定主技能。这次换辅助、改宝石等级、改条件、排天赋都是直接调 pob4agents 的离线命令(<code>what-if skill / config / equip</code>、<code>tree rank-wheels</code>、改存档后 <code>load</code> + <code>summary</code>)做的,没有用它的交易、价格、推荐命令。</li>
+<li>pob4agents 的 <code>ablate</code> 在这份存档上全部跳过(FullDPS 为 0),改成手动逐件卸下。</li>
+<li><code>market</code> 默认读主检出的 build;从工作树跑要显式给 <code>--build</code>,否则会拿旧的 31 级快照算。</li>
+<li>夜刃的伏击形态(statSet 2)没找到切换办法。</li>
+</ul>
+
+<h2>8. 给 Dot 的建议(我没有改 strategy/、docs/kb/)</h2>
+<ol>
+<li><b>门槛表的匕首线偏低。</b>进图前“物理 75% + 附加物理 T7”的假想件只比现状 +15% / +20%(<code>005</code>),而今天 1–3 混沌、需求 ≤39 的市场件已经 +24–60%。建议门槛改用面板总 DPS 或把元素附加算进去,并补一个 39–45 级的换装点。</li>
+<li><b>手套和戒指的核心词条只写了附加物理。</b>模拟里同等档位的附加闪电、附加冰冷更值钱(<code>044</code> <code>046</code>),而且“只有一条附加物理”的手套比现状差(<code>009</code>)。建议改成“附加伤害条数 / 合计”,商店正则加上闪电和冰冷(繁中写法要先核)。</li>
+<li><b>知识库可以补两条模拟证据:</b>全局物理伤害提高和暴击率对这个角色几乎没用;混沌同调在两种口径下都是辅助里最高的(<code>048</code>,待你复核引擎对它的建模)。</li>
+<li><b>待你复核的结论:</b>第 6 节关于月之匕首的条件分支;天赋排名(<code>045</code> <code>050</code>);“先加孔不拆 Concentrated Area”的处理;精魂是否有 36 点空余。</li>
+<li>主干 <code>data/ref/sources.yaml</code> 里引擎版本还是 0.2.3,实际是 0.2.8(PR #39 未合)。</li>
+</ol>
+
+<p class='note'>配套的可视化页面:<code>docs/research/2026-12-16-配装板.html</code>(PoB2 / ninja 式的装备格、技能连接、面板和天赋树,三个阶段可切换,每一套都整套进引擎算过)。</p>
+<h2>9. 重放信息</h2>
+<ul>
+<li>角色快照:<code>data/research/builds/2026-12-15-lv43.json</code>(12-15 13:47Z 导入的 43 级快照,只作这次研究的输入;存档里 <code>build.source</code> 写的是当时读取的路径 <code>data/builds/latest.json</code>,sha <code>2b2deaddf866</code> 相同。<code>data/builds/latest.json</code> 本分支不改。原始角色数据在 <code>state/</code>,不提交)。</li>
+<li>模拟存档:<code>data/research/sims/2026-12-15-001</code> 到 <code>-052</code>。001–024 换装假想件和组合;025–026 基线;027–029 宝石等级;030–036 条件和配置;037–043 逐颗停用;044、046 敏感度;045、050 天赋;047 市场件离线重算;048 辅助替换;049 逐件卸下;051 辅助宽筛;052 只换副手。</li>
+<li>交易站:<code>data/research/market/2026-12-15-001</code> 到 <code>-003</code>。<b>一共 3 次搜索、4 次成功取回</b>,另有 1 次取回超时(手套那次的第二次,没有重试),时间 22:23–22:26(北京),避开了 22:05 的定时采样;查之前主检出的限速状态里有一条 22:12 记下的 600 秒罚时,等它过期后才查的。</li>
+<li>什么时候要重算:换了任何一件装备、换了辅助或主技能、升到 46 / 49 / 52 级、游戏补丁、引擎升级。交易站价格只在取样当时有效。</li>
+<li>独立的模拟进程:用了两个自己的后台进程(各自的运行目录和端口),没有碰 Dot 共用的那个,跑完已停。</li>
+</ul>
+</body></html>

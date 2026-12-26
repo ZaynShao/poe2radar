@@ -1,5 +1,5 @@
 // 所有编辑和导入共用同一套 1_0 拓扑及点数检查。仅在通过后交给界面提交。
-const SETS = ['共享', '武器组 I', '武器组 II', '武器组 III'];
+const SETS = ['共享', '武器組 I', '武器組 II', '武器組 III'];
 const ATTR = {str:'力量', dex:'敏捷', int:'智慧'};
 function requirePlan(ok, message) {
     if (!ok) throw new Error(message);
@@ -7,28 +7,28 @@ function requirePlan(ok, message) {
 function ids(text) {
     if (!text) return [];
     const list = text.split(',').map(x => x.trim());
-    requirePlan(list.every(x => /^[1-9]\d*$/.test(x)) && new Set(list).size === list.length, '节点编号格式有误或重复');
+    requirePlan(list.every(x => /^[1-9]\d*$/.test(x)) && new Set(list).size === list.length, '節點編號格式有誤或重複');
     return list.map(Number);
 }
 function fromSpec({spec, level, sets, sockets, attrs, variants}) {
-    requirePlan(['', '0', 'nil'].includes(spec.secondaryAscendClassId || ''), '暂不支持第二升华');
+    requirePlan(['', '0', 'nil'].includes(spec.secondaryAscendClassId || ''), '暫不支援第二昇華');
     const points = Object.fromEntries(ids(spec.nodes).map(i => [i, 0]));
     sets.forEach((list, k) => {
         for (const id of ids(list)) {
-            requirePlan(points[id] === 0, '武器组包含未分配或重复的点 ' + id);
+            requirePlan(points[id] === 0, '武器組包含未分配或重複的點 ' + id);
             points[id] = k + 1;
         }
     });
     const attributes = {}, choices = {};
     for (const key of Object.keys(ATTR)) {
         for (const id of ids(attrs[key+'Nodes'])) {
-            requirePlan(!attributes[id], '属性点重复分配 ' + id);
+            requirePlan(!attributes[id], '屬性點重複分配 ' + id);
             attributes[id] = key;
         }
     }
     for (const v of variants) {
         const id = Number(v.nodeId);
-        requirePlan(!choices[id], '升华选择重复 ' + id);
+        requirePlan(!choices[id], '昇華選擇重複 ' + id);
         choices[id] = Number(v.effectId);
     }
     return {version:spec.treeVersion, classId:Number(spec.classInternalId || spec.classId),
@@ -39,13 +39,13 @@ function fromSpec({spec, level, sets, sockets, attrs, variants}) {
 
 class Planner {
     constructor(tree, plan) {
-        requirePlan(plan.version === '1_0', '仅支持 PoB2 天赋树版本 1_0');
+        requirePlan(plan.version === '1_0', '僅支援 PoB2 天賦樹版本 1_0');
         const cls = tree.classes[plan.classId];
-        requirePlan(Number.isInteger(plan.classId) && cls, '未知职业');
+        requirePlan(Number.isInteger(plan.classId) && cls, '未知職業');
         this.job = cls.name;
         const asc = plan.ascInternal ? cls.asc.find(a => a[1] === plan.ascInternal) : cls.asc[plan.ascId-1];
-        requirePlan(!plan.ascInternal || !plan.ascId || asc === cls.asc[plan.ascId-1], '职业和升华编号不一致');
-        requirePlan(Number.isInteger(plan.ascId) && ((!plan.ascId && !plan.ascInternal) || asc), '职业和升华不匹配');
+        requirePlan(!plan.ascInternal || !plan.ascId || asc === cls.asc[plan.ascId-1], '職業和昇華編號不一致');
+        requirePlan(Number.isInteger(plan.ascId) && ((!plan.ascId && !plan.ascInternal) || asc), '職業和昇華不相符');
         this.asc = asc?.[0];
         const family = this.asc === 'Abyssal Lich' ? 'Lich' : this.asc;
         this.nodes = {};
@@ -58,7 +58,7 @@ class Planner {
             if (n.kind === 'ascStart') this.ascStart = id;
             this.nodes[id] = n;
         }
-        requirePlan(this.start && (!this.asc || this.ascStart), '未找到职业或升华起点');
+        requirePlan(this.start && (!this.asc || this.ascStart), '找不到職業或昇華起點');
         for (const edge of tree.edges) {
             const a = this.nodes[edge[0]], b = this.nodes[edge[1]];
             if (!a || !b || a.asc !== b.asc) continue;
@@ -90,38 +90,38 @@ class Planner {
     check(p) {
         const {points, attrs, variants, sockets}=p;
         requirePlan(Number.isInteger(p.level) && p.level>=1 && p.level<=100 &&
-            Number.isInteger(p.quests) && p.quests>=0 && p.quests<=24, '规划等级须为 1–100，任务点须为 0–24');
-        requirePlan(Number.isInteger(p.sourceLevel) && p.sourceLevel>=1 && p.sourceLevel<=100, '角色等级无效');
+            Number.isInteger(p.quests) && p.quests>=0 && p.quests<=24, '規劃等級須為 1–100，任務點須為 0–24');
+        requirePlan(Number.isInteger(p.sourceLevel) && p.sourceLevel>=1 && p.sourceLevel<=100, '角色等級無效');
         requirePlan([points,attrs,variants].every(obj=>obj && typeof obj==='object' && !Array.isArray(obj)) &&
-            Array.isArray(sockets), '方案字段不完整');
-        requirePlan(Object.keys(points).every(id=>/^[1-9]\d*$/.test(id)), '节点编号格式有误');
-        requirePlan(points[this.start]===0 && (!this.ascStart || points[this.ascStart]===0), '职业或升华起点缺失，不能退起点');
+            Array.isArray(sockets), '方案欄位不完整');
+        requirePlan(Object.keys(points).every(id=>/^[1-9]\d*$/.test(id)), '節點編號格式有誤');
+        requirePlan(points[this.start]===0 && (!this.ascStart || points[this.ascStart]===0), '職業或昇華起點缺失，不能退起點');
         const allocated=Object.keys(points).map(Number);
         for (const id of allocated) {
             const n=this.nodes[id], m=points[id];
-            requirePlan(n, '未知、隐藏或其他升华的节点 '+id);
-            requirePlan(!n.special, '暂不支持此特殊专精分支 '+id);
-            requirePlan(Number.isInteger(m) && m>=0 && m<=(points[50042]===0?3:2), '无效武器组 '+id);
-            requirePlan(n.kind!=='start' || id===this.start, '不能使用其他职业的起点');
-            requirePlan(!m || (!n.asc && n.kind!=='key' && n.kind!=='socket'), '升华、基石与珠宝槽只允许共享分配');
+            requirePlan(n, '未知、隱藏或其他昇華的節點 '+id);
+            requirePlan(!n.special, '暫不支援此特殊專精分支 '+id);
+            requirePlan(Number.isInteger(m) && m>=0 && m<=(points[50042]===0?3:2), '無效武器組 '+id);
+            requirePlan(n.kind!=='start' || id===this.start, '不能使用其他職業的起點');
+            requirePlan(!m || (!n.asc && n.kind!=='key' && n.kind!=='socket'), '昇華、基石與珠寶槽只允許共享分配');
             for (const pre of n.requires || []) {
-                requirePlan(points[pre]===0 || points[pre]===m, n.name+' 需要前置天赋 '+(this.nodes[pre]?.name || '')+' #'+pre);
+                requirePlan(points[pre]===0 || points[pre]===m, n.name+' 需要前置天賦 '+(this.nodes[pre]?.name || '')+' #'+pre);
             }
-            if (n.kind==='attr') requirePlan(typeof attrs[id]==='string' && Object.hasOwn(ATTR,attrs[id]), '请指定属性点 '+id+' 的属性');
-            if (n.variants) requirePlan(Number.isInteger(variants[id]) && Object.hasOwn(n.variants,variants[id]), '请指定有效的升华选项 '+id);
+            if (n.kind==='attr') requirePlan(typeof attrs[id]==='string' && Object.hasOwn(ATTR,attrs[id]), '請指定屬性點 '+id+' 的屬性');
+            if (n.variants) requirePlan(Number.isInteger(variants[id]) && Object.hasOwn(n.variants,variants[id]), '請指定有效的昇華選項 '+id);
         }
         for (const id of Object.keys(attrs)) {
-            requirePlan(points[id]!=null && this.nodes[id]?.kind==='attr', '属性覆盖指向错误的节点 '+id);
+            requirePlan(points[id]!=null && this.nodes[id]?.kind==='attr', '屬性覆蓋指向錯誤的節點 '+id);
         }
         for (const id of Object.keys(variants)) {
-            requirePlan(points[id]!=null && this.nodes[id]?.variants, '升华选项指向错误的节点 '+id);
+            requirePlan(points[id]!=null && this.nodes[id]?.variants, '昇華選項指向錯誤的節點 '+id);
         }
         requirePlan(sockets.every(id => Number.isInteger(id) && points[id]===0 && this.nodes[id]?.kind==='socket') &&
-            new Set(sockets).size===sockets.length, '已镶嵌珠宝的槽位不能退点或重复使用');
+            new Set(sockets).size===sockets.length, '已鑲嵌珠寶的槽位不能退點或重複使用');
         const c=this.count(p);
-        requirePlan(c.asc<=8, '升华点数不足，最多 8 点');
-        c.sets.forEach((num,k)=>requirePlan(num<=p.quests+c.weaponExtra, SETS[k+1]+' 超出可用专精点数'));
-        requirePlan(c.used<=p.level-1+p.quests+c.extra, '普通点数不足，请先退点或提高规划等级');
+        requirePlan(c.asc<=8, '昇華點數不足，最多 8 點');
+        c.sets.forEach((num,k)=>requirePlan(num<=p.quests+c.weaponExtra, SETS[k+1]+' 超出可用專精點數'));
+        requirePlan(c.used<=p.level-1+p.quests+c.extra, '普通點數不足，請先退點或提高規劃等級');
         // 从各自起点遍历。共享不能借用专属路线，武器之间也不能互相借路。
         for (const mode of [0,...c.sets.map((_,i)=>i+1)]) {
             const queue=[this.start];
@@ -136,15 +136,15 @@ class Planner {
                 }
             }
             const lost=allocated.filter(i=>points[i]===mode && !seen.has(i));
-            requirePlan(!lost.length, SETS[mode]+'路径会断开，影响 '+lost.length+' 个点。请先退末端，或连接相邻节点。');
+            requirePlan(!lost.length, SETS[mode]+'路徑會斷開，影響 '+lost.length+' 個點。請先退末端，或連接相鄰節點。');
         }
         return c;
     }
 
     change(p, id, mode, attr, variant) {
         const n=this.nodes[id];
-        requirePlan(n, '请选择当前职业或升华的天赋');
-        requirePlan(n.kind!=='start' && n.kind!=='ascStart', '职业或升华起点不能加减');
+        requirePlan(n, '請選擇目前職業或昇華的天賦');
+        requirePlan(n.kind!=='start' && n.kind!=='ascStart', '職業或昇華起點不能加減');
         const next={...p, points:{...p.points}, attrs:{...p.attrs}, variants:{...p.variants}};
         if (p.points[id]!=null) {
             delete next.points[id];
@@ -159,4 +159,8 @@ class Planner {
         return next;
     }
 }
-if (typeof module!=='undefined') module.exports={Planner, fromSpec};
+// 未来加点图层：规划里还没点上的点，保留原顺序和序号。
+function plannedLeft(points, planned) {
+    return (planned || []).map(([id, mode, attr], i) => ({id, mode, attr, step:i+1})).filter(x => points[x.id]==null);
+}
+if (typeof module!=='undefined') module.exports={Planner, fromSpec, plannedLeft};

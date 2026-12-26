@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>石板詞綴價值速查｜PoE2</title>
+<style>
+:root{color-scheme:light;--ink:#142928;--muted:#506762;--teal:#145c50;--paper:#f3f5f0;--line:#d4dfd7;--white:#fff;--soft:#e8f0e9;--warm:#faf3e3;--warmline:#e6d5ae}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.62 system-ui,-apple-system,BlinkMacSystemFont,"PingFang TC",sans-serif}
+main{max-width:920px;margin:auto;padding:18px 16px 52px}
+a{color:var(--teal);text-underline-offset:.2em}
+a:focus-visible,button:focus-visible,code:focus-visible{outline:3px solid #996319;outline-offset:3px}
+h1,h2,h3{line-height:1.27;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(28px,4.6vw,44px);margin:.15em 0 .25em}
+h2{font-size:clamp(21px,2.8vw,28px);margin:0 0 .5rem}
+h3{font-size:1.08rem;margin:1.1rem 0 .3rem}
+p,li{margin:.4rem 0}
+ul{padding-left:1.3rem;margin:.3rem 0}
+small,.muted{color:var(--muted);font-size:.9rem}
+nav{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.92rem;margin-bottom:10px}
+header,section{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:12px 0}
+header{background:var(--soft)}
+section[id]{scroll-margin-top:10px}
+.note{background:var(--warm);border:1px solid var(--warmline);border-radius:9px;padding:9px 13px;margin:.7rem 0}
+.rxline{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:.4rem 0 1rem;min-width:0}
+.rxline>span:first-child{width:100%;font-size:.9rem;color:var(--muted)}
+.rxline>span:first-child b{color:var(--ink);font-size:1rem}
+.rxline code{display:block;white-space:pre-wrap;overflow-wrap:anywhere;width:100%;padding:.5rem .6rem;border:1px solid var(--line);border-radius:7px;background:var(--paper);font:14px/1.5 ui-monospace,Menlo,monospace;user-select:all}
+.copy{border:1px solid var(--warmline);background:var(--warm);border-radius:6px;padding:.32rem .7rem;font:inherit;font-size:.86rem;font-weight:700;color:#594320;cursor:pointer}
+.copy:hover{background:#f3e6c4}
+.status{color:var(--muted);font-size:.9rem}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:520px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:.84rem;color:var(--muted);font-weight:700}
+td.price,th.price{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700}
+tr.type td{background:var(--soft);font-weight:700;border-bottom:0}
+tr.type td small{font-weight:400}
+.mod{font-weight:600}
+.plus{color:var(--teal);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:9px;margin:.6rem 0}
+.card{background:var(--soft);border-radius:8px;padding:9px 12px}
+.card b{display:block}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="頁內導覽">
+<a href="index.html">← 開荒手冊</a>
+<a href="#rx">搜尋正則</a>
+<a href="#rules">通用規律</a>
+<a href="#types">各類石板</a>
+<a href="#uniques">傳奇石板</a>
+<a href="#status">來源與核對</a>
+</nav>
+
+<header>
+<small>2026-12-20 整理 · 國際服 Conquerors of Wraeclast · 價格是影片作者當天的說法，未對交易站</small>
+<h1>石板詞綴價值速查</h1>
+<p>哪些石板詞綴別當垃圾賣，以及一條貼進倉庫搜尋框就能把它們全部點亮的正則。貨幣縮寫：C＝混沌石，E＝崇高石，D＝神聖石。</p>
+</header>
+
+<section id="rx">
+<h2>倉庫搜尋正則</h2>
+<p>整行複製（含引號）貼進倉庫搜尋框。亮起來的石板帶有至少一條值錢詞綴，再對照下面的表看價。</p>
+<div class="rxline">
+<span><b>總篩．完整版</b>　任一條關鍵詞綴就亮，71 字</span>
+<code class="rx" tabindex="0" data-max="250" data-targets="Map has # additional random Modifier||Abysses in Map have #% increased chance to lead to an Abyssal Depths||Map is inhabited by # additional Rogue Exile||#% increased chance for Desecrated Currency from Abysses in Map||#% increased Stack size of Simulacrum Splinters found in Map||Delirium Encounters in Map are #% more likely to spawn Unique Bosses||#% chance to gain an additional Crystal from Vaal Beacons in Map||#% chance to add a Vaal Beacon Unique Monster to the Map||Unique Monsters have # additional Rare Modifier||Unstable Breaches in Map spawn an additional Rare Monster when Stabilised||Ritual Altars in Map allow rerolling Favours an additional time">"圖有..?.?個額外|無盡深淵|額外.*盜賊|褻瀆通貨|幻像斷片|譫妄.*傳奇頭目|額外水晶|烽塔傳奇|傳奇怪物會擁有|穩定後|重骰.*次"</code>
+<button type="button" class="copy" data-copy>複製正則</button><span class="status" aria-live="polite"></span>
+</div>
+<div class="rxline">
+<span><b>總篩．短版</b>　搜尋框只收 50 字時用，41 字；會多亮「增加盜賊流亡者機率」那條</span>
+<code class="rx" tabindex="0" data-max="50" data-targets="Map has # additional random Modifier||Abysses in Map have #% increased chance to lead to an Abyssal Depths||Map is inhabited by # additional Rogue Exile||#% increased chance for Desecrated Currency from Abysses in Map||#% increased Stack size of Simulacrum Splinters found in Map||Delirium Encounters in Map are #% more likely to spawn Unique Bosses||#% chance to gain an additional Crystal from Vaal Beacons in Map||#% chance to add a Vaal Beacon Unique Monster to the Map||Unique Monsters have # additional Rare Modifier||Unstable Breaches in Map spawn an additional Rare Monster when Stabilised||Ritual Altars in Map allow rerolling Favours an additional time">"圖有..?.?個|無盡|盜賊|瀆通|幻像|傳奇[怪頭]|水晶|定後|重骰.*次"</code>
+<button type="button" class="copy" data-copy>複製正則</button><span class="status" aria-live="polite"></span>
+</div>
+<div class="rxline">
+<span><b>大獎篩</b>　「額外詞綴」加任一條通用副詞綴才亮（兩段之間的空格表示「且」）</span>
+<code class="rx" tabindex="0" data-max="50" data-targets="Map has # additional random Modifier;;Monsters have #% increased Effectiveness||Map has #% increased Monster Rarity||#% increased Rarity of Items found in Map||Map has #% increased number of Rare Monsters">"圖有..?.?個額外" "效用|怪物稀有度|物品稀有度|稀有怪物"</code>
+<button type="button" class="copy" data-copy>複製正則</button><span class="status" aria-live="polite"></span>
+</div>
+<p class="note"><b>還沒在遊戲裡試過。</b>先貼完整版，看搜尋框裡是不是整條都在；被截斷就改用短版。某條該亮沒亮時，把那條詞綴的遊戲內原文記下來，回頭改正則。</p>
+<h3>正則篩不到的</h3>
+<ul>
+<li>「任意 2 條譫妄詞綴」：正則數不了條數，只能靠兩條譫妄關鍵詞綴亮了再看。</li>
+<li>祭祀石板的重骰次數：1、2、3 次都會亮，價差要自己看數字。</li>
+<li>傳奇石板：沒寫進正則，看名字對下面的表。</li>
+<li>探險石板單獨一條「額外維里西姆遺物」：單條不值錢，沒放進總篩；它值錢的組合帶額外詞綴，兩條正則都會亮。</li>
+</ul>
+</section>
+
+<section id="rules">
+<h2>通用規律</h2>
+<p><b>最值錢的一條：<span class="mod">地圖有 1 個額外變動詞綴</span>。</b>所有石板都可能出，有這條就別丟。再配上下面任一條通用副詞綴，基本就是神聖石價起步。</p>
+<div class="grid">
+<div class="card"><b>怪物效用</b>增加 10–15% 怪物的效用</div>
+<div class="card"><b>怪物稀有度</b>地圖增加 15–20% 怪物稀有度</div>
+<div class="card"><b>稀有怪物數量</b>增加 25–35% 地圖含有的稀有怪物數量</div>
+<div class="card"><b>物品稀有度</b>增加 8–12% 地圖內找到的物品稀有度</div>
+</div>
+<h3>點白板的順序</h3>
+<p>蛻變石 → 增幅石；沒出高價詞綴就直接用點金石拉滿 4 條。<b>不要用富豪石</b>：那樣只到 3 條，少一次出詞機會，還要再貼一顆崇高石。</p>
+</section>
+
+<section id="types">
+<h2>各類石板</h2>
+<p class="muted">只列國際服價。「＋」表示在上一條的基礎上再配這條。</p>
+<div class="scroll">
+<table>
+<thead><tr><th>詞綴（繁中）</th><th class="price">國際服價</th></tr></thead>
+<tbody>
+<tr class="type"><td colspan="2">Irradiated Tablet（輻照）<small>　白板 4C</small></td></tr>
+<tr><td class="mod">地圖有 1 個額外變動詞綴</td><td class="price">44C 起</td></tr>
+<tr><td><span class="plus">＋</span> 增加地圖內找到的物品稀有度</td><td class="price">58C</td></tr>
+<tr><td><span class="plus">＋</span> 地圖增加怪物稀有度</td><td class="price">150C</td></tr>
+<tr><td><span class="plus">＋</span> 增加怪物的效用</td><td class="price">140C</td></tr>
+<tr><td>湊齊 3–4 條能用的（還可算上稀有怪物 25–35%、魔法怪物 30–40%、怪物群大小 5–7%）</td><td class="price">更高，影片沒給數</td></tr>
+
+<tr class="type"><td colspan="2">Expedition Tablet（探險）<small>　白板 6E</small></td></tr>
+<tr><td class="mod">探險擁有 15–25% 滿溢機率含有額外一個維里西姆遺物</td><td class="price">單條 4E</td></tr>
+<tr><td><span class="plus">＋</span> 地圖有 1 個額外變動詞綴</td><td class="price">30D</td></tr>
+<tr><td>其他兩條的組合基本不值錢；要 3 條探險或通用好詞綴才有價</td><td class="price">—</td></tr>
+
+<tr class="type"><td colspan="2">Delirium Tablet（譫妄）<small>　白板 11C</small></td></tr>
+<tr><td>任意 2 條譫妄相關詞綴</td><td class="price">2D 起</td></tr>
+<tr><td class="mod">地圖內的譫妄有更多機率生成傳奇頭目 <span class="plus">＋</span> 增加地圖內掉落的幻像斷片數量</td><td class="price">4D</td></tr>
+
+<tr class="type"><td colspan="2">Abyss Tablet（深淵）<small>　白板 5C</small></td></tr>
+<tr><td class="mod">地圖內的深淵增加機率前往無盡深淵</td><td class="price">12–20C，看數值</td></tr>
+<tr><td class="mod">地圖內含有 1 名額外盜賊流亡者</td><td class="price">26C</td></tr>
+<tr><td><span class="plus">＋</span> 增加來自地圖內深淵的褻瀆通貨掉落機率</td><td class="price">25–30C</td></tr>
+<tr><td>上面三條湊齊</td><td class="price">2D</td></tr>
+<tr><td>影片裡的成交案例（國服 9D）：物品稀有度、魔法怪物數量、已關閉坑洞的深淵怪物效用、額外變動詞綴</td><td class="price">—</td></tr>
+
+<tr class="type"><td colspan="2">Temple Tablet（神廟）<small>　白板 1C</small></td></tr>
+<tr><td class="mod">有機率從地圖內的瓦爾烽塔獲得額外水晶</td><td class="price">14C</td></tr>
+<tr><td class="mod">傳奇怪物會擁有 1 個額外的詞綴 <span class="plus">＋</span> 有機率為地圖新增一名瓦爾烽塔傳奇怪物</td><td class="price">4D</td></tr>
+<tr><td>作者說這類賣得少，不確定還有什麼值錢</td><td class="price">—</td></tr>
+
+<tr class="type"><td colspan="2">Breach Tablet（裂痕）<small>　白板 4C</small></td></tr>
+<tr><td class="mod">地圖內的不穩定裂痕會在穩定後生成 2 名額外稀有怪物</td><td class="price">17C</td></tr>
+<tr><td><span class="plus">＋</span> 增加怪物的效用，或增加地圖內稀有裂痕怪物的效用</td><td class="price">2D</td></tr>
+<tr><td>其他裂痕效果詞綴每多一條多賣幾 C；3 條實用的</td><td class="price">1D 以上</td></tr>
+
+<tr class="type"><td colspan="2">Ritual Tablet（祭祀）<small>　白板 8C</small></td></tr>
+<tr><td class="mod">地圖內的祭祀神壇可以額外重骰 1 / 2 / 3 次</td><td class="price">7D / 8D / 11D</td></tr>
+<tr><td>沒有重骰這條：任意兩條</td><td class="price">10–20C</td></tr>
+<tr><td>加分：怪物數量類詞綴（怪物群大小、稀有怪物數量）</td><td class="price">—</td></tr>
+
+<tr class="type"><td colspan="2">Overseer Tablet（霸主）<small>　沒有白板，魔法 1C</small></td></tr>
+<tr><td class="mod">地圖內含有 1 名額外盜賊流亡者</td><td class="price">2D</td></tr>
+<tr><td><span class="plus">＋</span> 增加怪物的效用</td><td class="price">影片說 50C，比單條還低，存疑</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="uniques">
+<h2>傳奇石板</h2>
+<div class="scroll">
+<table>
+<thead><tr><th>名稱</th><th>底子</th><th>影片裡的國服譯名</th><th class="price">國際服價</th></tr></thead>
+<tbody>
+<tr><td class="mod">The Grand Project</td><td>Irradiated</td><td>宏偉計劃</td><td class="price">7D</td></tr>
+<tr><td class="mod">Visions of Paradise</td><td>Irradiated</td><td>樂園幻象</td><td class="price">30C</td></tr>
+<tr><td class="mod">Unforeseen Consequences</td><td>Abyss</td><td>無常因果</td><td class="price">20C</td></tr>
+<tr><td class="mod">Freedom of Faith</td><td>Ritual</td><td>信念的自由</td><td class="price">5C</td></tr>
+<tr><td>Mastered Domain、Clear Skies、Wraeclast Besieged、Cruel Hegemony、Season of the Hunt</td><td>—</td><td>疆域主宰、萬里晴空、圍困瓦爾克拉斯、殘酷霸權、狩獵時節</td><td class="price">基本不值錢</td></tr>
+</tbody>
+</table>
+</div>
+<p class="muted">英文名取自交易站物品表；和影片譯名是按字面意思與底子類型對上的。交易站另有一張 Forgotten By Time（Expedition），影片沒提。</p>
+</section>
+
+<section id="status">
+<h2>來源與核對狀態</h2>
+<ul>
+<li><b>來源：</b>抖音影片《【流放之路2】價值25D石板被你4C賣了嗎？》，作者「得意（遊戲分享）」，2026-12-20 08:55 發布，合集「流放之路2 1.0」第 5 集。<a href="https://www.douyin.com/video/7721183492259859750">影片連結</a></li>
+<li><b>價格：</b>全部是作者在影片裡報的國際服價，<b>沒有和交易站核對</b>。影片同時報了國服價，這裡沒列。</li>
+<li><b>詞綴原文：</b>取自交易站的繁中寫法（倉庫裡的繁中對照表）。同一條詞綴交易站有兩三種寫法，表裡只寫一種，正則三種都涵蓋；遊戲內實際顯示哪一種沒見過。</li>
+<li><b>正則：</b>對著繁中對照表逐條驗過，<b>沒有在遊戲裡試過</b>。搜尋框字數上限有 50 和 250 兩種說法，未實測。</li>
+<li><b>類別中文名：</b>輻照、霸主等是影片的叫法，遊戲內繁中名未核對，所以表頭以英文底子名為準。</li>
+<li>影片 2:46–3:06 是交易平台廣告，未收錄。</li>
+</ul>
+<h3>更新紀錄</h3>
+<ul>
+<li>2026-12-20　初版：依上述影片整理，加上三條倉庫搜尋正則。</li>
+</ul>
+</section>
+</main>
+<script>
+document.addEventListener("click",async e=>{
+ const button=e.target.closest("button[data-copy]");
+ if(!button)return;
+ const code=button.previousElementSibling,status=button.nextElementSibling;
+ let ok=false;
+ try{await navigator.clipboard.writeText(code.textContent);ok=true}catch{
+  const r=document.createRange();r.selectNodeContents(code);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);
+  try{ok=document.execCommand("copy")}catch{}
+ }
+ status.textContent=ok?" 已複製":" 已選取，請自行複製";
+});
+</script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # PoE2 说明书
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.1.2.2;trade2 be60ab408527
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.1.2.2;trade2 ae45b679fe4e
 
 先读 [数据说明卡.md](数据说明卡.md)(已知的坑)和 [机制.md](机制.md)(做装规则)。更新与测试见 [维护.md](维护.md)。
 

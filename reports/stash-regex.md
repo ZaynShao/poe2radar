@@ -1,6 +1,6 @@
 # 仓库搜索正则 · Conquerors of Wraeclast
 
-> 价格时间 2026-12-25T14:05:57Z(UTC)。只含已通过市场闸的模板;每档按建议标价(快卖价)分:S ≥5 Div、A ≥1 Div、B ≥0.1 Div、C ≥0.02 Div。
+> 价格时间 2026-12-26T02:05:55Z(UTC)。只含已通过市场闸的模板;每档按建议标价(快卖价)分:S ≥5 Div、A ≥1 Div、B ≥0.1 Div、C ≥0.02 Div。
 
 用法:整行复制(含引号)粘进仓库或商人窗口的搜索框,发亮的就是可能值钱的;再对它按 Ctrl+C、按查价键看具体价格。正则只是粗筛(每个档位只按一条关键词条),以热键查价为准。搜索框长度上限待实测,超过 250 字已拆成多行。
 
@@ -57,7 +57,7 @@
 | B | base-vile-robe | 底子 | 3C(同档 10/10 标 C) |
 | C | base-warmonger-bow | 底子 | 1C(同档 10/10 标 C) |
 | B | boots-daggerfoot-blue-ms35 | 基础条件(正则按:explicit.stat_2250533757 ≥35) | 10C(同档 4/10 标 C) |
-| A | boots-ms35-life-res | 基础条件(正则按:移速 ≥35) | 3D(同档 10/10 标 D) |
+| B | boots-ms35-life-res | 基础条件(正则按:移速 ≥35) | 10C(同档 5/10 标 C) |
 | A | boots-sekhema-blue-ms35 | 基础条件(正则按:explicit.stat_2250533757 ≥35) | 2D(同档 10/10 标 D) |
 | A | boots-tasalian-blue-ms35 | 基础条件(正则按:explicit.stat_2250533757 ≥35) | 2D(同档 9/10 标 D) |
 | A | bow-blue-phys-pct | 基础条件(正则按:explicit.stat_1509134228 ≥155) | 3D(同档 10/10 标 D) |
@@ -74,4 +74,5 @@
 ## 正则表达不了的(请用热键查价)
 
 - belt-ele-res-life:总元素抗 ≥70:条件都是合计值,单行正则表达不了
+- ring-ele-res:总生命 ≥50:条件都是合计值,单行正则表达不了
 

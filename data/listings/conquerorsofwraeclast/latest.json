@@ -1,6 +1,6 @@
 {
  "gone_since_last": [
-  "32756d7f46eea634ed297fad8bd4f98c0b7b82951f54f3cb9ed668cc0cf17c76"
+  "406c09adac3ca0f83f18f9c4024b4efa3c96936b62e3428563aa5f539b792efb"
  ],
  "items": [
   {
@@ -31,7 +31,7 @@
    ],
    "name": "Corruption Charm Crimson Amulet",
    "price": "1 Exalted",
-   "price_div": 0.003201814149068662,
+   "price_div": 0.0028485999801913546,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -92,7 +92,7 @@
    ],
    "name": "Tempest Eye Topaz Ring",
    "price": "3 Exalted",
-   "price_div": 0.009605442447205986,
+   "price_div": 0.008545799940574063,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -125,64 +125,6 @@
   {
    "advice": {
     "advice": "不在模板内",
-    "evidence_url": null,
-    "qf_div": null,
-    "qp_div": null,
-    "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
-    "step": null,
-    "target": null,
-    "target_div": null,
-    "template": null
-   },
-   "base_type": "Kamasan Tiara",
-   "corrupted": false,
-   "currency": "exalted",
-   "id": "406c09adac3ca0f83f18f9c4024b4efa3c96936b62e3428563aa5f539b792efb",
-   "ilvl": 81,
-   "indexed": "2026-12-24T19:22:03Z",
-   "mods": [
-    "+123 to maximum Life",
-    "+111 to maximum Mana",
-    "19% increased [ItemRarity|Rarity of Items] found",
-    "+35 to [Intelligence|Intelligence]",
-    "+35% to [Resistances|Fire Resistance]",
-    "+36% to [Resistances|Cold Resistance]"
-   ],
-   "name": "Rune Corona Kamasan Tiara",
-   "price": "3 Exalted",
-   "price_div": 0.009605442447205986,
-   "price_type": "~b/o",
-   "rarity": "Rare",
-   "stats": [
-    [
-     "explicit.stat_3299347043",
-     123.0
-    ],
-    [
-     "explicit.stat_1050105434",
-     111.0
-    ],
-    [
-     "explicit.stat_3917489142",
-     19.0
-    ],
-    [
-     "explicit.stat_328541901",
-     35.0
-    ],
-    [
-     "explicit.stat_3372524247",
-     35.0
-    ],
-    [
-     "explicit.stat_4220027924",
-     36.0
-    ]
-   ]
-  },
-  {
-   "advice": {
-    "advice": "不在模板内",
     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QrCMAxF_yXPInWdc_NXRKTOKIVuHWk6FOm_m86XDR15aZJ77k3fENhwDHB8gx_Y-h6OELCNZK4OIW3gbh0jTQJ-DXiZ9bNnaxgfnl4LH0Odj7R9OD9iyF5kyPJSIyOJSbLsbGjX3D1RHBhvC_RuXJhYgfMvRHr6Hpmz-xvMjpeFFRrwOTjbWt5m4KKLptHlQZVatKNxEXNAZ8V9p8T2P6R0sW9UVde_0BpT1TutC1UefpB9SmepD-76gXqIAQAA",
     "qf_div": null,
     "qp_div": null,
@@ -206,7 +148,7 @@
    ],
    "name": "Carrion Touch Ornate Mitts",
    "price": "4 Exalted",
-   "price_div": 0.012807256596274647,
+   "price_div": 0.011394399920765418,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -225,137 +167,6 @@
     [
      "explicit.stat_3695891184",
      53.0
-    ]
-   ]
-  },
-  {
-   "advice": {
-    "advice": "不在模板内",
-    "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QrCMAxF_yXPMuYGCvsVkRG7KIFuLU0qiuzfTZ0PGyJ9aJrce276AlHULNC9IETlMEEHQi4nvHiCeQdX9krpI9BnpH71XpUOlW4hPTccdI5ErFvhmD1pwSVMrFuZtSxptuHI4v4FhJRyVBo21it6-XjNXD5i0tOyZ4mfBljtbwM2N9AjenasVTH0-6Zu2np_OLamvaPPVAJGNnpj1K8nCuUhVMvVa1D0PXkaaSpVImGDTY5-GG09z2c7bzGHtMNoAQAA",
-    "qf_div": null,
-    "qp_div": null,
-    "reason": "",
-    "step": null,
-    "target": null,
-    "target_div": null,
-    "template": null
-   },
-   "base_type": "Lunar Amulet",
-   "corrupted": false,
-   "currency": "chaos",
-   "id": "b349c47fc9027de5234cb73665d6cadcbda627555c67be6c3a2cd79213275b3b",
-   "ilvl": 78,
-   "indexed": "2026-12-23T16:57:59Z",
-   "mods": [
-    "13% increased [Spell] Damage",
-    "+71 to maximum [EnergyShield|Energy Shield]",
-    "+141 to maximum Life",
-    "+1 to Level of all [Spell|Spell] Skills",
-    "32% increased [CriticalDamageBonus|Critical Damage Bonus]",
-    "+38% to [Resistances|Cold Resistance]"
-   ],
-   "name": "Hate Braid Lunar Amulet",
-   "price": "1 chaos",
-   "price_div": 0.04083,
-   "price_type": "~b/o",
-   "rarity": "Rare",
-   "stats": [
-    [
-     "implicit.stat_3489782002",
-     20.0
-    ],
-    [
-     "explicit.stat_2974417149",
-     13.0
-    ],
-    [
-     "explicit.stat_3489782002",
-     71.0
-    ],
-    [
-     "explicit.stat_3299347043",
-     141.0
-    ],
-    [
-     "explicit.stat_124131830",
-     1.0
-    ],
-    [
-     "explicit.stat_3556824919",
-     32.0
-    ],
-    [
-     "explicit.stat_4220027924",
-     38.0
-    ]
-   ]
-  },
-  {
-   "advice": {
-    "advice": "不在模板内",
-    "evidence_url": null,
-    "qf_div": null,
-    "qp_div": null,
-    "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
-    "step": null,
-    "target": null,
-    "target_div": null,
-    "template": null
-   },
-   "base_type": "Maji Talisman",
-   "corrupted": false,
-   "currency": "chaos",
-   "id": "0df6929336b766fe5b17b08f69b35aa5265965b35c76ad66548e609ca3f207e0",
-   "ilvl": 81,
-   "indexed": "2026-12-24T04:28:29Z",
-   "mods": [],
-   "name": "Maji Talisman",
-   "price": "1 chaos",
-   "price_div": 0.04083,
-   "price_type": "~b/o",
-   "rarity": "Normal",
-   "stats": [
-    [
-     "implicit.stat_1181501418",
-     7.0
-    ]
-   ]
-  },
-  {
-   "advice": {
-    "advice": "不在模板内",
-    "evidence_url": null,
-    "qf_div": null,
-    "qp_div": null,
-    "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
-    "step": null,
-    "target": null,
-    "target_div": null,
-    "template": null
-   },
-   "base_type": "Prospero's Coin",
-   "corrupted": true,
-   "currency": "chaos",
-   "id": "13027870eb36fa4492d4f99e2628e4d9a17af5fc7fc1cf987b7e2d20bba7f0e4",
-   "ilvl": 70,
-   "indexed": "2026-12-17T06:33:06Z",
-   "mods": [
-    "Enemies in your [Presence|Presence] are [Slow|Slowed] by 10%",
-    "15% [Surpassing] chance to extract an additional [Impale]"
-   ],
-   "name": " Prospero's Coin - Apex of the Moment",
-   "price": "1 chaos",
-   "price_div": 0.04083,
-   "price_type": "~price",
-   "rarity": "Magic",
-   "stats": [
-    [
-     "explicit.stat_219621047",
-     10.0
-    ],
-    [
-     "explicit.stat_2158964500",
-     15.0
     ]
    ]
   },
@@ -388,7 +199,7 @@
    ],
    "name": "Behemoth Sanctuary Runeforged Umbral Garb",
    "price": "1 chaos",
-   "price_div": 0.04083,
+   "price_div": 0.03951,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -450,29 +261,122 @@
     "target_div": null,
     "template": null
    },
-   "base_type": "Ancestral Sword",
+   "base_type": "Maji Talisman",
    "corrupted": false,
    "currency": "chaos",
-   "id": "97dba03ccf02a8b57392fc535d9e2349e531e0f54478fe446ade6d1b1922da5e",
-   "ilvl": 82,
+   "id": "0df6929336b766fe5b17b08f69b35aa5265965b35c76ad66548e609ca3f207e0",
+   "ilvl": 81,
    "indexed": "2026-12-24T04:28:29Z",
-   "mods": [
-    "Adds 36 to 58 [Physical|Physical] Damage",
-    "35% reduced [Attributes|Attribute] Requirements"
-   ],
-   "name": "Flaring Ancestral Sword of the Proficient",
-   "price": "2 chaos",
-   "price_div": 0.08166,
+   "mods": [],
+   "name": "Maji Talisman",
+   "price": "1 chaos",
+   "price_div": 0.03951,
    "price_type": "~b/o",
+   "rarity": "Normal",
+   "stats": [
+    [
+     "implicit.stat_1181501418",
+     7.0
+    ]
+   ]
+  },
+  {
+   "advice": {
+    "advice": "不在模板内",
+    "evidence_url": null,
+    "qf_div": null,
+    "qp_div": null,
+    "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
+    "step": null,
+    "target": null,
+    "target_div": null,
+    "template": null
+   },
+   "base_type": "Prospero's Coin",
+   "corrupted": true,
+   "currency": "chaos",
+   "id": "13027870eb36fa4492d4f99e2628e4d9a17af5fc7fc1cf987b7e2d20bba7f0e4",
+   "ilvl": 70,
+   "indexed": "2026-12-17T06:33:06Z",
+   "mods": [
+    "Enemies in your [Presence|Presence] are [Slow|Slowed] by 10%",
+    "15% [Surpassing] chance to extract an additional [Impale]"
+   ],
+   "name": " Prospero's Coin - Apex of the Moment",
+   "price": "1 chaos",
+   "price_div": 0.03951,
+   "price_type": "~price",
    "rarity": "Magic",
    "stats": [
     [
-     "explicit.stat_1940865751",
-     47.0
+     "explicit.stat_219621047",
+     10.0
     ],
     [
-     "explicit.stat_3639275092",
-     -35.0
+     "explicit.stat_2158964500",
+     15.0
+    ]
+   ]
+  },
+  {
+   "advice": {
+    "advice": "不在模板内",
+    "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QrCMAxF_yXPMuYGCvsVkRG7KIFuLU0qiuzfTZ0PGyJ9aJrce276AlHULNC9IETlMEEHQi4nvHiCeQdX9krpI9BnpH71XpUOlW4hPTccdI5ErFvhmD1pwSVMrFuZtSxptuHI4v4FhJRyVBo21it6-XjNXD5i0tOyZ4mfBljtbwM2N9AjenasVTH0-6Zu2np_OLamvaPPVAJGNnpj1K8nCuUhVMvVa1D0PXkaaSpVImGDTY5-GG09z2c7bzGHtMNoAQAA",
+    "qf_div": null,
+    "qp_div": null,
+    "reason": "",
+    "step": null,
+    "target": null,
+    "target_div": null,
+    "template": null
+   },
+   "base_type": "Lunar Amulet",
+   "corrupted": false,
+   "currency": "chaos",
+   "id": "b349c47fc9027de5234cb73665d6cadcbda627555c67be6c3a2cd79213275b3b",
+   "ilvl": 78,
+   "indexed": "2026-12-23T16:57:59Z",
+   "mods": [
+    "13% increased [Spell] Damage",
+    "+71 to maximum [EnergyShield|Energy Shield]",
+    "+141 to maximum Life",
+    "+1 to Level of all [Spell|Spell] Skills",
+    "32% increased [CriticalDamageBonus|Critical Damage Bonus]",
+    "+38% to [Resistances|Cold Resistance]"
+   ],
+   "name": "Hate Braid Lunar Amulet",
+   "price": "1 chaos",
+   "price_div": 0.03951,
+   "price_type": "~b/o",
+   "rarity": "Rare",
+   "stats": [
+    [
+     "implicit.stat_3489782002",
+     20.0
+    ],
+    [
+     "explicit.stat_2974417149",
+     13.0
+    ],
+    [
+     "explicit.stat_3489782002",
+     71.0
+    ],
+    [
+     "explicit.stat_3299347043",
+     141.0
+    ],
+    [
+     "explicit.stat_124131830",
+     1.0
+    ],
+    [
+     "explicit.stat_3556824919",
+     32.0
+    ],
+    [
+     "explicit.stat_4220027924",
+     38.0
     ]
    ]
   },
@@ -504,7 +408,7 @@
    ],
    "name": "Ghoul Skin Seastorm Mantle",
    "price": "2 chaos",
-   "price_div": 0.08166,
+   "price_div": 0.07902,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -550,6 +454,44 @@
     "target_div": null,
     "template": null
    },
+   "base_type": "Ancestral Sword",
+   "corrupted": false,
+   "currency": "chaos",
+   "id": "97dba03ccf02a8b57392fc535d9e2349e531e0f54478fe446ade6d1b1922da5e",
+   "ilvl": 82,
+   "indexed": "2026-12-24T04:28:29Z",
+   "mods": [
+    "Adds 36 to 58 [Physical|Physical] Damage",
+    "35% reduced [Attributes|Attribute] Requirements"
+   ],
+   "name": "Flaring Ancestral Sword of the Proficient",
+   "price": "2 chaos",
+   "price_div": 0.07902,
+   "price_type": "~b/o",
+   "rarity": "Magic",
+   "stats": [
+    [
+     "explicit.stat_1940865751",
+     47.0
+    ],
+    [
+     "explicit.stat_3639275092",
+     -35.0
+    ]
+   ]
+  },
+  {
+   "advice": {
+    "advice": "不在模板内",
+    "evidence_url": null,
+    "qf_div": null,
+    "qp_div": null,
+    "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
+    "step": null,
+    "target": null,
+    "target_div": null,
+    "template": null
+   },
    "base_type": "Masked Greathelm",
    "corrupted": false,
    "currency": "chaos",
@@ -565,7 +507,7 @@
    ],
    "name": "Glyph Visage Masked Greathelm",
    "price": "8 chaos",
-   "price_div": 0.32664,
+   "price_div": 0.31608,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -618,7 +560,7 @@
    ],
    "name": "Fate Spell Voltaic Staff",
    "price": "11 chaos",
-   "price_div": 0.44913,
+   "price_div": 0.43461000000000005,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -674,7 +616,7 @@
    ],
    "name": "Dread Urge Quickslip Shoes",
    "price": "12 chaos",
-   "price_div": 0.48995999999999995,
+   "price_div": 0.47412000000000004,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -1104,6 +1046,6 @@
   }
  ],
  "league": "Conquerors of Wraeclast",
- "total": 19,
- "ts": "2026-12-25T14:09:52Z"
+ "total": 18,
+ "ts": "2026-12-26T02:09:49Z"
 }

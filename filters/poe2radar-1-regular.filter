@@ -1,6 +1,6 @@
 #==============================================================================
 # poe2radar 规则层(自动生成,勿手改;改 strategy/ 下的 YAML)
-# strategy-version: 801f91e551dc  rules: 26
+# strategy-version: d55d7d6ac767  rules: 26
 # prices: Conquerors of Wraeclast @ 2026-12-26T08:05:45Z(poe.ninja)
 # 样式 = 类别主色 × 价位档(S/A/B/C,T1/T2/T3 同 S/A/B);图例 reports/filter-legend.html;其余样式来自下方 NeverSink
 #==============================================================================
@@ -222,7 +222,7 @@ Show # poe2radar:price-base-b-i82 tier=B cat=rare conf=price
 
 Show # poe2radar:price-base-c-i82 tier=C cat=rare conf=price
 	Rarity Normal
-	BaseType == "Amber Amulet" "Amethyst Ring" "Blacksteel Sabatons" "Bloodstone Amulet" "Crescent Dagger" "Daggerfoot Shoes" "Desolate Crossbow" "Falconer's Jacket" "Imperial Greathelm" "Jade Amulet" "Kamasan Tiara" "Lapis Amulet" "Lunar Amulet" "Mechanised Trap" "Obliterator Bow" "Ornate Knife" "Pearl Ring" "Plate Belt" "Ritual Dagger" "Siege Crossbow" "Sleek Jacket" "Slipstrike Vest" "Spectral Kris" "Storm Dagger" "Tyrant Blade" "Unset Ring" "Vaal Greaves" "Vaal Mitts" "Warlord Cuirass"
+	BaseType == "Amber Amulet" "Amethyst Ring" "Blacksteel Sabatons" "Bloodstone Amulet" "Crescent Dagger" "Desolate Crossbow" "Falconer's Jacket" "Imperial Greathelm" "Jade Amulet" "Kamasan Tiara" "Lapis Amulet" "Lunar Amulet" "Mechanised Trap" "Obliterator Bow" "Ornate Knife" "Pearl Ring" "Plate Belt" "Ritual Dagger" "Siege Crossbow" "Sleek Jacket" "Slipstrike Vest" "Spectral Kris" "Storm Dagger" "Tyrant Blade" "Unset Ring" "Vaal Greaves" "Vaal Mitts" "Warlord Cuirass"
 	ItemLevel >= 82
 	SetFontSize 34
 	SetTextColor 192 182 88 230

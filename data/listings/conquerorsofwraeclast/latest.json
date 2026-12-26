@@ -1,7 +1,5 @@
 {
- "gone_since_last": [
-  "37b1b81d718fc32df5678ea2061d9052f07c789beb0b8c3d4166305615f127b3"
- ],
+ "gone_since_last": [],
  "items": [
   {
    "advice": {
@@ -31,7 +29,7 @@
    ],
    "name": "Corruption Charm Crimson Amulet",
    "price": "1 Exalted",
-   "price_div": 0.0028214008922244787,
+   "price_div": 0.002914112817724825,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -91,7 +89,7 @@
    ],
    "name": "Carrion Touch Ornate Mitts",
    "price": "4 Exalted",
-   "price_div": 0.011285603568897915,
+   "price_div": 0.0116564512708993,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -142,7 +140,7 @@
    ],
    "name": "Behemoth Sanctuary Runeforged Umbral Garb",
    "price": "1 chaos",
-   "price_div": 0.03976,
+   "price_div": 0.04064,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -216,7 +214,7 @@
    ],
    "name": " Prospero's Coin - Apex of the Moment",
    "price": "1 chaos",
-   "price_div": 0.03976,
+   "price_div": 0.04064,
    "price_type": "~price",
    "rarity": "Magic",
    "stats": [
@@ -251,7 +249,7 @@
    "mods": [],
    "name": "Maji Talisman",
    "price": "1 chaos",
-   "price_div": 0.03976,
+   "price_div": 0.04064,
    "price_type": "~b/o",
    "rarity": "Normal",
    "stats": [
@@ -289,7 +287,7 @@
    ],
    "name": "Hate Braid Lunar Amulet",
    "price": "1 chaos",
-   "price_div": 0.03976,
+   "price_div": 0.04064,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -326,44 +324,6 @@
   {
    "advice": {
     "advice": "不在模板内",
-    "evidence_url": null,
-    "qf_div": null,
-    "qp_div": null,
-    "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
-    "step": null,
-    "target": null,
-    "target_div": null,
-    "template": null
-   },
-   "base_type": "Ancestral Sword",
-   "corrupted": false,
-   "currency": "chaos",
-   "id": "97dba03ccf02a8b57392fc535d9e2349e531e0f54478fe446ade6d1b1922da5e",
-   "ilvl": 82,
-   "indexed": "2026-12-24T04:28:29Z",
-   "mods": [
-    "Adds 36 to 58 [Physical|Physical] Damage",
-    "35% reduced [Attributes|Attribute] Requirements"
-   ],
-   "name": "Flaring Ancestral Sword of the Proficient",
-   "price": "2 chaos",
-   "price_div": 0.07952,
-   "price_type": "~b/o",
-   "rarity": "Magic",
-   "stats": [
-    [
-     "explicit.stat_1940865751",
-     47.0
-    ],
-    [
-     "explicit.stat_3639275092",
-     -35.0
-    ]
-   ]
-  },
-  {
-   "advice": {
-    "advice": "不在模板内",
     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP2YrDMAxF_8XPQ-g6XX6lFONx1Fbg2EaSy4SSfx-57UNCpvjBi3TPkR-GxUlhc3yYlAVTNEfD4Au5nwBm-DIXDAL0bJA-gx3dR0fvBK6J-gnHUZcKNf4GLBVFjlCmLfqklkGLHbL_BE9EJQu0k-jFBX5mNVw_oa2n14xVHVszml0LqGmTGUqbmtdmJYkLFiLQtbd8Qwg1dHehQDV1qJrlfqGCdxx-c0CP0lSfXR_2y9Vmsdt9z1LrUWjq9KlEsRCgg1jtBIxKix54Rll9grwH_wcyY2y3w3DW9Qdiaj-M6QEAAA",
     "qf_div": null,
     "qp_div": null,
@@ -389,7 +349,7 @@
    ],
    "name": "Ghoul Skin Seastorm Mantle",
    "price": "2 chaos",
-   "price_div": 0.07952,
+   "price_div": 0.08128,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -435,6 +395,44 @@
     "target_div": null,
     "template": null
    },
+   "base_type": "Ancestral Sword",
+   "corrupted": false,
+   "currency": "chaos",
+   "id": "97dba03ccf02a8b57392fc535d9e2349e531e0f54478fe446ade6d1b1922da5e",
+   "ilvl": 82,
+   "indexed": "2026-12-24T04:28:29Z",
+   "mods": [
+    "Adds 36 to 58 [Physical|Physical] Damage",
+    "35% reduced [Attributes|Attribute] Requirements"
+   ],
+   "name": "Flaring Ancestral Sword of the Proficient",
+   "price": "2 chaos",
+   "price_div": 0.08128,
+   "price_type": "~b/o",
+   "rarity": "Magic",
+   "stats": [
+    [
+     "explicit.stat_1940865751",
+     47.0
+    ],
+    [
+     "explicit.stat_3639275092",
+     -35.0
+    ]
+   ]
+  },
+  {
+   "advice": {
+    "advice": "不在模板内",
+    "evidence_url": null,
+    "qf_div": null,
+    "qp_div": null,
+    "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
+    "step": null,
+    "target": null,
+    "target_div": null,
+    "template": null
+   },
    "base_type": "Masked Greathelm",
    "corrupted": false,
    "currency": "chaos",
@@ -450,7 +448,7 @@
    ],
    "name": "Glyph Visage Masked Greathelm",
    "price": "8 chaos",
-   "price_div": 0.31808,
+   "price_div": 0.32512,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -503,7 +501,7 @@
    ],
    "name": "Fate Spell Voltaic Staff",
    "price": "11 chaos",
-   "price_div": 0.43735999999999997,
+   "price_div": 0.44704000000000005,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -559,7 +557,7 @@
    ],
    "name": "Dread Urge Quickslip Shoes",
    "price": "12 chaos",
-   "price_div": 0.47712,
+   "price_div": 0.48768,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -678,44 +676,6 @@
   {
    "advice": {
     "advice": "不在模板内",
-    "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QqDMAxF_yXPQ6xTpv7KGJJplEK1pY3bRPz3RfeibCMvTe49N-kMgZHHAOUM1rG2A5QQqB493g3BcoJWGya_GXhyVO363bNGps766ZDzJHR2iBrsOvJrlkev-eiRkaxZROx1qP-lW-9Hx9Qc0BZN2FiB11-I9fo5UkQcGtgdL4IWGujljK41RytQpXGeJUpdili8DzQjrQt6LelKUn8yKosLdU6TJP9isnhZblJv751oi1UBAAA",
-    "qf_div": null,
-    "qp_div": null,
-    "reason": "",
-    "step": null,
-    "target": null,
-    "target_div": null,
-    "template": null
-   },
-   "base_type": "Cinquedea",
-   "corrupted": false,
-   "currency": "divine",
-   "id": "c6244c23e07c2712eebc7f875c79cb22c8e072b70dcbfe2581500fc6029dc026",
-   "ilvl": 82,
-   "indexed": "2026-12-24T04:28:29Z",
-   "mods": [
-    "135% increased [Physical] Damage",
-    "35% reduced [Attributes|Attribute] Requirements"
-   ],
-   "name": "Cruel Cinquedea of the Proficient",
-   "price": "4 Divine",
-   "price_div": 4.0,
-   "price_type": "~b/o",
-   "rarity": "Magic",
-   "stats": [
-    [
-     "explicit.stat_1509134228",
-     135.0
-    ],
-    [
-     "explicit.stat_3639275092",
-     -35.0
-    ]
-   ]
-  },
-  {
-   "advice": {
-    "advice": "不在模板内",
     "evidence_url": null,
     "qf_div": null,
     "qp_div": null,
@@ -785,6 +745,44 @@
     [
      "rune.stat_2926029365",
      20.0
+    ]
+   ]
+  },
+  {
+   "advice": {
+    "advice": "不在模板内",
+    "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QqDMAxF_yXPQ6xTpv7KGJJplEK1pY3bRPz3RfeibCMvTe49N-kMgZHHAOUM1rG2A5QQqB493g3BcoJWGya_GXhyVO363bNGps766ZDzJHR2iBrsOvJrlkev-eiRkaxZROx1qP-lW-9Hx9Qc0BZN2FiB11-I9fo5UkQcGtgdL4IWGujljK41RytQpXGeJUpdili8DzQjrQt6LelKUn8yKosLdU6TJP9isnhZblJv751oi1UBAAA",
+    "qf_div": null,
+    "qp_div": null,
+    "reason": "",
+    "step": null,
+    "target": null,
+    "target_div": null,
+    "template": null
+   },
+   "base_type": "Cinquedea",
+   "corrupted": false,
+   "currency": "divine",
+   "id": "c6244c23e07c2712eebc7f875c79cb22c8e072b70dcbfe2581500fc6029dc026",
+   "ilvl": 82,
+   "indexed": "2026-12-24T04:28:29Z",
+   "mods": [
+    "135% increased [Physical] Damage",
+    "35% reduced [Attributes|Attribute] Requirements"
+   ],
+   "name": "Cruel Cinquedea of the Proficient",
+   "price": "4 Divine",
+   "price_div": 4.0,
+   "price_type": "~b/o",
+   "rarity": "Magic",
+   "stats": [
+    [
+     "explicit.stat_1509134228",
+     135.0
+    ],
+    [
+     "explicit.stat_3639275092",
+     -35.0
     ]
    ]
   },
@@ -990,5 +988,5 @@
  ],
  "league": "Conquerors of Wraeclast",
  "total": 17,
- "ts": "2026-12-26T08:09:49Z"
+ "ts": "2026-12-26T14:08:35Z"
 }

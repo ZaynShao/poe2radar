@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T14:06Z",
+ "checked_at": "2026-12-26T18:27Z",
  "where": "GitHub Actions",
  "results": [
   {
@@ -11,7 +11,7 @@
    ],
    "current": "1.0.1 Hotfix 5",
    "upstream": "1.0.1 Hotfix 5",
-   "note": "各上游:poepatchnotes.com 1.0.1 Hotfix 5;poe2k.com 1.0.0c Hotfix 5。",
+   "note": "各上游:poepatchnotes.com 1.0.1 Hotfix 5;poe2k.com 读取失败(HTTPError: HTTP Error 403: Forbidden)。",
    "status": "最新"
   },
   {
@@ -82,8 +82,9 @@
     "docs/book"
    ],
    "current": "ae45b679fe4e",
-   "upstream": "ae45b679fe4e",
-   "status": "最新"
+   "upstream": "456ca0751c2d",
+   "action": "交易网站元数据变了(Mac 每轮刷新 data/ref),按 docs/book/维护.md 刷新说明书。",
+   "status": "落后"
   },
   {
    "id": "trade-meta",
@@ -95,7 +96,7 @@
     "poe2radar.filtergen",
     "poe2radar.sample"
    ],
-   "current": "2026-12-26T08:05Z(6 小时前)",
+   "current": "2026-12-26T14:05Z(4 小时前)",
    "upstream": "≤30 小时",
    "status": "最新"
   },
@@ -107,7 +108,7 @@
     "过滤器价位档",
     "摘要 Divine 锚"
    ],
-   "current": "2026-12-26T14:05Z(0 小时前)",
+   "current": "2026-12-26T17:39Z(1 小时前)",
    "upstream": "≤9 小时",
    "status": "最新"
   },

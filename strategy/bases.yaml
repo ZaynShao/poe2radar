@@ -24,33 +24,7 @@ templates:
   ilvl_min: 82
   every_hours: 24
   evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group2t2;$type->endgame->jewellery $tier->jt1ideallevel
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-ancestral-sword
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Ancestral Sword
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-ancestral-tiara
-  kind: base
-  status: trial
-  category: armour
-  rarity: normal
-  base_type: Ancestral Tiara
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1;$type->endgame->normalcraft->economy $tier->group2t2;$type->endgame->normalcraft->economy $tier->group3t2
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt1ideallevel
     date: '2026-12-11'
     claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
   note: 白装底子;每天抽一次一口价
@@ -64,32 +38,6 @@ templates:
   every_hours: 24
   evidence:
   - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt2ideallevel
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-balanced-longsword
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Balanced Longsword
-  ilvl_min: 81
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group2t2
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-blacksteel-sabatons
-  kind: base
-  status: trial
-  category: armour
-  rarity: normal
-  base_type: Blacksteel Sabatons
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
     date: '2026-12-11'
     claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
   note: 白装底子;每天抽一次一口价
@@ -119,123 +67,6 @@ templates:
     date: '2026-12-11'
     claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
   note: 白装底子;每天抽一次一口价
-- id: base-cinquedea
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Cinquedea
-  ilvl_min: 81
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group2t2
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-crescent-dagger
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Crescent Dagger
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-daggerfoot-shoes
-  kind: base
-  status: trial
-  category: armour
-  rarity: normal
-  base_type: Daggerfoot Shoes
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-desolate-crossbow
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Desolate Crossbow
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-drakeskin-boots
-  kind: base
-  status: trial
-  category: armour
-  rarity: normal
-  base_type: Drakeskin Boots
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-extravagant-crossbow
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Extravagant Crossbow
-  ilvl_min: 81
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group2t1
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-falconer-s-jacket
-  kind: base
-  status: trial
-  category: armour
-  rarity: normal
-  base_type: Falconer's Jacket
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-gemini-bow
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Gemini Bow
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-gemini-crossbow
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Gemini Crossbow
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
 - id: base-gold-amulet
   kind: base
   status: trial
@@ -245,7 +76,7 @@ templates:
   ilvl_min: 82
   every_hours: 24
   evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group2t2;$type->endgame->normalcraft->economy $tier->group3t2;$type->endgame->jewellery $tier->jt2ideallevel
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt1ideallevel
     date: '2026-12-11'
     claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
   note: 白装底子;每天抽一次一口价
@@ -258,59 +89,7 @@ templates:
   ilvl_min: 82
   every_hours: 24
   evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group2t2;$type->endgame->jewellery $tier->jt2ideallevel
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-greatsword
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Greatsword
-  ilvl_min: 79
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group3t2
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-heavy-trap
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Heavy Trap
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-holy-longsword
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Holy Longsword
-  ilvl_min: 81
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group2t1
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-imperial-greathelm
-  kind: base
-  status: trial
-  category: armour
-  rarity: normal
-  base_type: Imperial Greathelm
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2;$type->endgame->normalcraft->economy $tier->group2t2
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt2ideallevel
     date: '2026-12-11'
     claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
   note: 白装底子;每天抽一次一口价
@@ -324,32 +103,6 @@ templates:
   every_hours: 24
   evidence:
   - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt2ideallevel
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-kamasan-tiara
-  kind: base
-  status: trial
-  category: armour
-  rarity: normal
-  base_type: Kamasan Tiara
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-khanda
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Khanda
-  ilvl_min: 81
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group2t1
     date: '2026-12-11'
     claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
   note: 白装底子;每天抽一次一口价
@@ -379,84 +132,6 @@ templates:
     date: '2026-12-11'
     claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
   note: 白装底子;每天抽一次一口价
-- id: base-maji-talisman
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Maji Talisman
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-massive-mitts
-  kind: base
-  status: trial
-  category: armour
-  rarity: normal
-  base_type: Massive Mitts
-  ilvl_min: 81
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group2t2;$type->endgame->normalcraft->economy $tier->group3t2
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-masterwork-trap
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Masterwork Trap
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-mechanised-trap
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Mechanised Trap
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-obliterator-bow
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Obliterator Bow
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-ornate-knife
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Ornate Knife
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
 - id: base-pearl-ring
   kind: base
   status: trial
@@ -479,7 +154,7 @@ templates:
   ilvl_min: 82
   every_hours: 24
   evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group2t1;$type->endgame->jewellery $tier->jt2ideallevel
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt2ideallevel
     date: '2026-12-11'
     claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
   note: 白装底子;每天抽一次一口价
@@ -492,20 +167,7 @@ templates:
   ilvl_min: 82
   every_hours: 24
   evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group2t2;$type->endgame->normalcraft->economy $tier->group3t2;$type->endgame->jewellery $tier->jt1ideallevel
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-ritual-dagger
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Ritual Dagger
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt1ideallevel
     date: '2026-12-11'
     claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
   note: 白装底子;每天抽一次一口价
@@ -518,20 +180,7 @@ templates:
   ilvl_min: 82
   every_hours: 24
   evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group2t2;$type->endgame->normalcraft->economy $tier->group3t2;$type->endgame->jewellery $tier->jt2ideallevel
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-sanctified-staff
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Sanctified Staff
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt2ideallevel
     date: '2026-12-11'
     claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
   note: 白装底子;每天抽一次一口价
@@ -544,59 +193,7 @@ templates:
   ilvl_min: 82
   every_hours: 24
   evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group2t2;$type->endgame->jewellery $tier->jt2ideallevel
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-siege-crossbow
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Siege Crossbow
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-sirenscale-gloves
-  kind: base
-  status: trial
-  category: armour
-  rarity: normal
-  base_type: Sirenscale Gloves
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-sleek-jacket
-  kind: base
-  status: trial
-  category: armour
-  rarity: normal
-  base_type: Sleek Jacket
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2;$type->endgame->normalcraft->economy $tier->group2t2
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-slipstrike-vest
-  kind: base
-  status: trial
-  category: armour
-  rarity: normal
-  base_type: Slipstrike Vest
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1;$type->endgame->normalcraft->economy $tier->group2t2
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt2ideallevel
     date: '2026-12-11'
     claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
   note: 白装底子;每天抽一次一口价
@@ -609,20 +206,7 @@ templates:
   ilvl_min: 82
   every_hours: 24
   evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group2t1;$type->endgame->normalcraft->economy $tier->group3t2;$type->endgame->jewellery $tier->jt1ideallevel
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-spectral-kris
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Spectral Kris
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt1ideallevel
     date: '2026-12-11'
     claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
   note: 白装底子;每天抽一次一口价
@@ -639,58 +223,6 @@ templates:
     date: '2026-12-11'
     claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
   note: 白装底子;每天抽一次一口价
-- id: base-storm-dagger
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Storm Dagger
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-swiftstalker-coat
-  kind: base
-  status: trial
-  category: armour
-  rarity: normal
-  base_type: Swiftstalker Coat
-  ilvl_min: 81
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group2t2
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-tasalian-focus
-  kind: base
-  status: trial
-  category: armour
-  rarity: normal
-  base_type: Tasalian Focus
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-tawhoan-tower-shield
-  kind: base
-  status: trial
-  category: armour
-  rarity: normal
-  base_type: Tawhoan Tower Shield
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
 - id: base-topaz-ring
   kind: base
   status: trial
@@ -700,20 +232,7 @@ templates:
   ilvl_min: 82
   every_hours: 24
   evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group2t2;$type->endgame->jewellery $tier->jt2ideallevel
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-tyrant-blade
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Tyrant Blade
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1
+  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt2ideallevel
     date: '2026-12-11'
     claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
   note: 白装底子;每天抽一次一口价
@@ -740,71 +259,6 @@ templates:
   every_hours: 24
   evidence:
   - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->jewellery $tier->jt2ideallevel
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-vaal-greaves
-  kind: base
-  status: trial
-  category: armour
-  rarity: normal
-  base_type: Vaal Greaves
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-vaal-mitts
-  kind: base
-  status: trial
-  category: armour
-  rarity: normal
-  base_type: Vaal Mitts
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t2
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-vile-robe
-  kind: base
-  status: trial
-  category: armour
-  rarity: normal
-  base_type: Vile Robe
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1;$type->endgame->normalcraft->economy $tier->group2t2;$type->endgame->normalcraft->economy $tier->group3t2
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-warlord-cuirass
-  kind: base
-  status: trial
-  category: armour
-  rarity: normal
-  base_type: Warlord Cuirass
-  ilvl_min: 82
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group1t1
-    date: '2026-12-11'
-    claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
-  note: 白装底子;每天抽一次一口价
-- id: base-warmonger-bow
-  kind: base
-  status: trial
-  category: weapon
-  rarity: normal
-  base_type: Warmonger Bow
-  ilvl_min: 81
-  every_hours: 24
-  evidence:
-  - source: NeverSink 0.10.4a 静态版过滤器 $type->endgame->normalcraft->economy $tier->group2t2
     date: '2026-12-11'
     claim: NeverSink 把它列为高等级白装做装底子(上赛季分档,需新赛季市场验证)
   note: 白装底子;每天抽一次一口价

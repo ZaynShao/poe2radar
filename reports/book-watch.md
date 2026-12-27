@@ -2,4 +2,4 @@
 
 - 状态:**待处理**(Duet 按 docs/book/维护.md 更新说明书)
 
-- trade2:be60ab408527 → 3a294a8d7909
+- trade2:ae45b679fe4e → 0a1d82e27fdf

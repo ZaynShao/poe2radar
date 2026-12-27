@@ -47,18 +47,16 @@ metadata_path,english_name,price,price_div,volume
 ,Cultist Greathammer,近戰+5≈1.5D,1.5,20
 ,Cursed Blade,近戰+5≈2D|物%≈2D,2,20
 ,Daggerfoot Shoes,白82+7E|移速35≈10C,0.0197498,20
-,Desolate Crossbow,白82+13E,0.037497,20
+,Desolate Crossbow,白82+3E,0.0084818,20
 ,Disintegrating Maul,近戰+5≈1.5D,1.5,20
 ,Distorted Amulet,近戰+3≈7D|法術+3≈2D,7,15
 ,Double Limb Bow,物%≈3D,3,19
-,Drakeskin Boots,白82+3.9E,0.0112491,20
 ,Dread Longsword,近戰+5≈2D|物%≈2D,2,20
 ,Druidic Staff,法術+4≈5D,5,17
 ,Dualstring Bow,物%≈3D,3,19
 ,Dusk Amulet,近戰+3≈7D|法術+3≈2D,7,15
 ,Engraved Knife,物%≈3D,3,20
 ,Execratus Hammer,近戰+4≈10D,10,19
-,Falconer's Jacket,白82+13E,0.037497,18
 ,Fanatic Bow,物%≈3D,3,19
 ,Fanatic Greathammer,近戰+5≈1.5D,1.5,20
 ,Felled Greatclub,近戰+5≈1.5D,1.5,20
@@ -69,7 +67,8 @@ metadata_path,english_name,price,price_div,volume
 ,Forge Maul,近戰+5≈1.5D,1.5,20
 ,Fortified Hammer,近戰+4≈10D,10,19
 ,Gelid Staff,法術+4≈5D,5,17
-,Gemini Bow,白82+3.9E|物%≈3D,0.0112491,19
+,Gemini Bow,白82+7E|物%≈3D,0.0197909,19
+,Gemini Crossbow,白82+7E,0.0197909,20
 ,Giant Maul,近戰+5≈1.5D,1.5,20
 ,Glass Shank,物%≈3D,3,20
 ,Gloam Amulet,近戰+3≈7D|法術+3≈2D,7,15
@@ -77,13 +76,12 @@ metadata_path,english_name,price,price_div,volume
 ,Gold Ring,白82+19C,0.852153,19
 ,Greatbow,物%≈3D,3,19
 ,Greatmace,近戰+5≈1.5D,1.5,20
-,Greatsword,白79+2.6E|近戰+5≈2D|物%≈2D,0.0074994,16
+,Greatsword,白79+10E|近戰+5≈2D|物%≈2D,0.0282727,19
 ,Guardian Bow,物%≈3D,3,19
 ,Heartwood Shortbow,物%≈3D,3,19
 ,Heavy Belt,白50+15E,0.0429354,19
 ,Heavy Bow,物%≈3D,3,19
 ,Heavy Greathammer,近戰+5≈1.5D,1.5,20
-,Heavy Trap,白82+3.8E,0.0107224,20
 ,Holy Longsword,白81+12E|近戰+5≈2D|物%≈2D,0.0357412,20
 ,Honed Dagger,物%≈3D,3,20
 ,Hungering Longsword,近戰+5≈2D|物%≈2D,2,20
@@ -128,9 +126,9 @@ metadata_path,english_name,price,price_div,volume
 ,Penumbra Amulet,近戰+3≈7D|法術+3≈2D,7,15
 ,Perching Staff,法術+4≈5D,5,17
 ,Permafrost Staff,法術+4≈5D,5,17
-,Phantom Kris,物%≈3D,3,20
+,Phantom Kris,★物%≈3D,3,20
 ,Plate Belt,白82+10E,0.028486,20
-,Plate Piercer,物%≈3D,3,20
+,Plate Piercer,★物%≈3D,3,20
 ,Plated Mace,近戰+4≈10D,10,19
 ,Pointed Maul,近戰+5≈1.5D,1.5,20
 ,Portent Amulet,近戰+3≈7D|法術+3≈2D,7,15
@@ -204,7 +202,7 @@ metadata_path,english_name,price,price_div,volume
 ,Snakewood Shortbow,物%≈3D,3,19
 ,Solar Amulet,白82+2.8C|近戰+3≈7D|法術+3≈2D,0.126605,18
 ,Solemn Maul,近戰+5≈1.5D,1.5,20
-,Spectral Kris,白82+13E|物%≈3D,0.0382004,20
+,Spectral Kris,★白82+13E|物%≈3D,0.0382004,20
 ,Spiked Club,近戰+4≈10D,10,19
 ,Stellar Amulet,近戰+3≈7D|法術+3≈2D,7,15
 ,Stoic Sceptre,召喚+4≈4.9C,0.219339,20
@@ -226,6 +224,8 @@ metadata_path,english_name,price,price_div,volume
 ,Twin Bow,物%≈3D,3,19
 ,Twisted Amulet,近戰+3≈7D|法術+3≈2D,7,15
 ,Tyrant Blade,白82+12E|近戰+5≈2D|物%≈2D,0.0343301,20
+,Ultimate Life Flask,★,,0
+,Ultimate Mana Flask,★,,0
 ,Unset Ring,白82+14E,0.0400858,20
 ,Utility Belt,白82+2.8C,0.125451,17
 ,Vaal Greaves,白82+12E,0.0343301,19

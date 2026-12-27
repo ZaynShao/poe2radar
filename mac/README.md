@@ -13,6 +13,14 @@
 - 查看状态:`launchctl print gui/$(id -u)/com.poe2radar.daily | head -30`
 - 账号名只放在 `state/account.txt`(不进 git),写进 `data/` 前会被去掉。
 
+## PoB2 角色导入与重新登录
+
+- `pob2/refresh_build.sh`:用 PoB2 自己的授权导入角色,无人值守,授权失效时只报错、不弹浏览器。
+- `pob2/login.sh`:授权失效后由用户运行。自动按下 PoB2 的授权按钮、弹出官网授权页,用户在 60 秒内点同意,然后接着导入并退出。
+- `pob2/install_hook.sh`:把钩子装进 `/Applications` 的 PoB2。改了钩子或 PoB2 更新后要重跑,PoB2 要先关掉。
+- 授权期限(GGG 开发者文档,2026-12-27 查):访问凭据 10 小时,续期凭据 7 天且续期不能延长,所以最多约 7 天要登录一次。
+- 不到 7 天就失效:PoB2 0.25.0 / 0.26.0 导入途中续期后不存盘(上游 [PR #2919](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/pull/2919),0.27.0 才修),钩子已在退出前补存。手动打开 PoB2 查价页有同类问题,钩子管不到。
+
 ## NAS 价签交付（可选）
 
 复制 `mac/nas.conf.example` 为不入 Git 的 `mac/nas.conf`。填目标联赛与一种传输：

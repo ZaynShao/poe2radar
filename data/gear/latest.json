@@ -9,7 +9,7 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-27T12:36:16Z",
+  "fetched_at": "2026-12-27T14:11:26Z",
   "league": "Conquerors of Wraeclast",
   "level": 91
  },
@@ -53,7 +53,7 @@
    "rarity": "RARE"
   },
   "Body Armour": {
-   "base": "Grand Regalia",
+   "base": "Runemastered Grand Regalia",
    "class": "Body Armour",
    "explicits": [
     "349% increased Armour, Evasion and Energy Shield",
@@ -80,7 +80,7 @@
    "rarity": "UNIQUE"
   },
   "Boots": {
-   "base": "Wanderer Shoes",
+   "base": "Runeforged Wanderer Shoes",
    "class": "Boots",
    "explicits": [
     "{fractured}Immune to Chill",
@@ -99,7 +99,7 @@
     "{enchant}{rune}Bonded: +32 to maximum Mana",
     "{enchant}{rune}Bonded: 16% increased Cooldown Recovery Rate"
    ],
-   "name": "Plague Trail",
+   "name": "Vengeance Pace",
    "rarity": "RARE"
   },
   "Charm 1": {
@@ -169,7 +169,7 @@
    "rarity": "MAGIC"
   },
   "Gloves": {
-   "base": "Grim Gloves",
+   "base": "Runeforged Grim Gloves",
    "class": "Gloves",
    "explicits": [
     "+43 to maximum Energy Shield",
@@ -184,11 +184,11 @@
     "{enchant}{rune}Bonded: Banner Skills have 20% increased Aura Magnitudes",
     "{enchant}{rune}50% increased Glory generation"
    ],
-   "name": "Beast Palm",
+   "name": "Woe Fingers",
    "rarity": "RARE"
   },
   "Helmet": {
-   "base": "Brigand Mask",
+   "base": "Runeforged Brigand Mask",
    "class": "Helmet",
    "explicits": [
     "+67 to Evasion Rating",
@@ -205,7 +205,7 @@
     "{enchant}{rune}Bonded: +20 to maximum Life",
     "{enchant}{rune}Bonded: +20 to maximum Mana"
    ],
-   "name": "Viper Crown",
+   "name": "Pandemonium Shelter",
    "rarity": "RARE"
   },
   "Prospero's Coin 1": {
@@ -289,23 +289,24 @@
    "rarity": "RARE"
   },
   "Weapon 1 Swap": {
-   "base": "Falchion",
+   "base": "Sanctuary Sword",
    "class": "One Hand Sword",
    "explicits": [
-    "Adds 29 to 49 Fire Damage",
-    "57% increased Elemental Damage with Attacks",
-    "24% increased Attack Speed",
-    "+31 to Dexterity",
-    "Break 90% increased Armour"
+    "Adds 8 to 16 Physical Damage",
+    "15% increased Attack Speed",
+    "+10 to Dexterity",
+    "Engage applies Parried on Hit while in Off-hand",
+    "Hits do not remove the Parried Debuff while in your Main Hand",
+    "All Hits count as Consuming the Parried Debuff while in your Main Hand",
+    "Attacks Break Armour equal to 15% of maximum Runic Ward",
+    "Bonded: Break 10% increased Armour"
    ],
-   "ilvl": 74,
+   "ilvl": 82,
    "implicits": [
-    "{enchant}{rune}Bonded: Adds 6 to 10 Physical Damage to Attacks",
-    "{enchant}{rune}Bonded: Adds 6 to 10 Fire damage to Attacks",
-    "{enchant}{rune}+12 to Strength"
+    "Parried lasts for an additional +1 second"
    ],
-   "name": "Kraken Stinger",
-   "rarity": "RARE"
+   "name": "Greentusk",
+   "rarity": "UNIQUE"
   },
   "Weapon 2": {
    "base": "Honed Dagger",
@@ -327,22 +328,22 @@
    "rarity": "RARE"
   },
   "Weapon 2 Swap": {
-   "base": "Sabre",
+   "base": "Falchion",
    "class": "One Hand Sword",
    "explicits": [
-    "61% increased Physical Damage",
-    "Adds 3 to 81 Lightning Damage",
-    "+24 to Accuracy Rating",
-    "20% increased Attack Speed",
-    "+2 to Level of all Melee Skills",
-    "Break 88% increased Armour",
-    "+12 to Strength",
-    "Bonded: Adds 6 to 10 Physical Damage to Attacks",
-    "Bonded: Adds 6 to 10 Fire damage to Attacks"
+    "Adds 29 to 49 Fire Damage",
+    "57% increased Elemental Damage with Attacks",
+    "24% increased Attack Speed",
+    "+31 to Dexterity",
+    "Break 90% increased Armour"
    ],
-   "ilvl": 76,
-   "implicits": [],
-   "name": "Woe Scalpel",
+   "ilvl": 74,
+   "implicits": [
+    "{enchant}{rune}Bonded: Adds 6 to 10 Physical Damage to Attacks",
+    "{enchant}{rune}Bonded: Adds 6 to 10 Fire damage to Attacks",
+    "{enchant}{rune}+12 to Strength"
+   ],
+   "name": "Kraken Stinger",
    "rarity": "RARE"
   }
  },
@@ -2534,7 +2535,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 61.0,
+       "current": null,
        "need": "T5",
        "need_level": 33,
        "stat": "explicit.stat_1509134228",
@@ -2685,7 +2686,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 61.0,
+       "current": null,
        "need": "T5",
        "need_level": 33,
        "stat": "explicit.stat_1509134228",
@@ -2836,7 +2837,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 61.0,
+       "current": null,
        "need": "T5",
        "need_level": 33,
        "stat": "explicit.stat_1509134228",

@@ -1,8 +1,5 @@
 {
- "gone_since_last": [
-  "2acefd7032a98b9cf055e4e61bef6c7a051d9b7b0abfb7ff4f9c4ea8f6f303fa",
-  "b349c47fc9027de5234cb73665d6cadcbda627555c67be6c3a2cd79213275b3b"
- ],
+ "gone_since_last": [],
  "items": [
   {
    "advice": {
@@ -32,7 +29,7 @@
    ],
    "name": "Corruption Charm Crimson Amulet",
    "price": "1 Exalted",
-   "price_div": 0.0026553395741172104,
+   "price_div": 0.002672384759778921,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -92,7 +89,7 @@
    ],
    "name": "Carrion Touch Ornate Mitts",
    "price": "4 Exalted",
-   "price_div": 0.010621358296468842,
+   "price_div": 0.010689539039115684,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -126,29 +123,22 @@
     "target_div": null,
     "template": null
    },
-   "base_type": "Prospero's Coin",
-   "corrupted": true,
+   "base_type": "Maji Talisman",
+   "corrupted": false,
    "currency": "chaos",
-   "id": "13027870eb36fa4492d4f99e2628e4d9a17af5fc7fc1cf987b7e2d20bba7f0e4",
-   "ilvl": 70,
-   "indexed": "2026-12-17T06:33:06Z",
-   "mods": [
-    "Enemies in your [Presence|Presence] are [Slow|Slowed] by 10%",
-    "15% [Surpassing] chance to extract an additional [Impale]"
-   ],
-   "name": " Prospero's Coin - Apex of the Moment",
+   "id": "0df6929336b766fe5b17b08f69b35aa5265965b35c76ad66548e609ca3f207e0",
+   "ilvl": 81,
+   "indexed": "2026-12-24T04:28:29Z",
+   "mods": [],
+   "name": "Maji Talisman",
    "price": "1 chaos",
-   "price_div": 0.03987,
-   "price_type": "~price",
-   "rarity": "Magic",
+   "price_div": 0.0402,
+   "price_type": "~b/o",
+   "rarity": "Normal",
    "stats": [
     [
-     "explicit.stat_219621047",
-     10.0
-    ],
-    [
-     "explicit.stat_2158964500",
-     15.0
+     "implicit.stat_1181501418",
+     7.0
     ]
    ]
   },
@@ -164,22 +154,29 @@
     "target_div": null,
     "template": null
    },
-   "base_type": "Maji Talisman",
-   "corrupted": false,
+   "base_type": "Prospero's Coin",
+   "corrupted": true,
    "currency": "chaos",
-   "id": "0df6929336b766fe5b17b08f69b35aa5265965b35c76ad66548e609ca3f207e0",
-   "ilvl": 81,
-   "indexed": "2026-12-24T04:28:29Z",
-   "mods": [],
-   "name": "Maji Talisman",
+   "id": "13027870eb36fa4492d4f99e2628e4d9a17af5fc7fc1cf987b7e2d20bba7f0e4",
+   "ilvl": 70,
+   "indexed": "2026-12-17T06:33:06Z",
+   "mods": [
+    "Enemies in your [Presence|Presence] are [Slow|Slowed] by 10%",
+    "15% [Surpassing] chance to extract an additional [Impale]"
+   ],
+   "name": " Prospero's Coin - Apex of the Moment",
    "price": "1 chaos",
-   "price_div": 0.03987,
-   "price_type": "~b/o",
-   "rarity": "Normal",
+   "price_div": 0.0402,
+   "price_type": "~price",
+   "rarity": "Magic",
    "stats": [
     [
-     "implicit.stat_1181501418",
-     7.0
+     "explicit.stat_219621047",
+     10.0
+    ],
+    [
+     "explicit.stat_2158964500",
+     15.0
     ]
    ]
   },
@@ -212,7 +209,7 @@
    ],
    "name": "Behemoth Sanctuary Runeforged Umbral Garb",
    "price": "1 chaos",
-   "price_div": 0.03987,
+   "price_div": 0.0402,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -265,44 +262,6 @@
   {
    "advice": {
     "advice": "不在模板内",
-    "evidence_url": null,
-    "qf_div": null,
-    "qp_div": null,
-    "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
-    "step": null,
-    "target": null,
-    "target_div": null,
-    "template": null
-   },
-   "base_type": "Ancestral Sword",
-   "corrupted": false,
-   "currency": "chaos",
-   "id": "97dba03ccf02a8b57392fc535d9e2349e531e0f54478fe446ade6d1b1922da5e",
-   "ilvl": 82,
-   "indexed": "2026-12-24T04:28:29Z",
-   "mods": [
-    "Adds 36 to 58 [Physical|Physical] Damage",
-    "35% reduced [Attributes|Attribute] Requirements"
-   ],
-   "name": "Flaring Ancestral Sword of the Proficient",
-   "price": "2 chaos",
-   "price_div": 0.07974,
-   "price_type": "~b/o",
-   "rarity": "Magic",
-   "stats": [
-    [
-     "explicit.stat_1940865751",
-     47.0
-    ],
-    [
-     "explicit.stat_3639275092",
-     -35.0
-    ]
-   ]
-  },
-  {
-   "advice": {
-    "advice": "不在模板内",
     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP2YrDMAxF_8XPQ-g6XX6lFONx1Fbg2EaSy4SSfx-57UNCpvjBi3TPkR-GxUlhc3yYlAVTNEfD4Au5nwBm-DIXDAL0bJA-gx3dR0fvBK6J-gnHUZcKNf4GLBVFjlCmLfqklkGLHbL_BE9EJQu0k-jFBX5mNVw_oa2n14xVHVszml0LqGmTGUqbmtdmJYkLFiLQtbd8Qwg1dHehQDV1qJrlfqGCdxx-c0CP0lSfXR_2y9Vmsdt9z1LrUWjq9KlEsRCgg1jtBIxKix54Rll9grwH_wcyY2y3w3DW9Qdiaj-M6QEAAA",
     "qf_div": null,
     "qp_div": null,
@@ -328,7 +287,7 @@
    ],
    "name": "Ghoul Skin Seastorm Mantle",
    "price": "2 chaos",
-   "price_div": 0.07974,
+   "price_div": 0.0804,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -374,6 +333,44 @@
     "target_div": null,
     "template": null
    },
+   "base_type": "Ancestral Sword",
+   "corrupted": false,
+   "currency": "chaos",
+   "id": "97dba03ccf02a8b57392fc535d9e2349e531e0f54478fe446ade6d1b1922da5e",
+   "ilvl": 82,
+   "indexed": "2026-12-24T04:28:29Z",
+   "mods": [
+    "Adds 36 to 58 [Physical|Physical] Damage",
+    "35% reduced [Attributes|Attribute] Requirements"
+   ],
+   "name": "Flaring Ancestral Sword of the Proficient",
+   "price": "2 chaos",
+   "price_div": 0.0804,
+   "price_type": "~b/o",
+   "rarity": "Magic",
+   "stats": [
+    [
+     "explicit.stat_1940865751",
+     47.0
+    ],
+    [
+     "explicit.stat_3639275092",
+     -35.0
+    ]
+   ]
+  },
+  {
+   "advice": {
+    "advice": "不在模板内",
+    "evidence_url": null,
+    "qf_div": null,
+    "qp_div": null,
+    "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
+    "step": null,
+    "target": null,
+    "target_div": null,
+    "template": null
+   },
    "base_type": "Masked Greathelm",
    "corrupted": false,
    "currency": "chaos",
@@ -389,7 +386,7 @@
    ],
    "name": "Glyph Visage Masked Greathelm",
    "price": "8 chaos",
-   "price_div": 0.31896,
+   "price_div": 0.3216,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -442,7 +439,7 @@
    ],
    "name": "Fate Spell Voltaic Staff",
    "price": "11 chaos",
-   "price_div": 0.43857,
+   "price_div": 0.4422,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -498,7 +495,7 @@
    ],
    "name": "Dread Urge Quickslip Shoes",
    "price": "12 chaos",
-   "price_div": 0.47844000000000003,
+   "price_div": 0.4824,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -867,5 +864,5 @@
  ],
  "league": "Conquerors of Wraeclast",
  "total": 15,
- "ts": "2026-12-27T02:09:48Z"
+ "ts": "2026-12-27T08:09:47Z"
 }

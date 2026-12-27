@@ -9,7 +9,7 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-27T18:04:47Z",
+  "fetched_at": "2026-12-27T19:57:05Z",
   "league": "Conquerors of Wraeclast",
   "level": 91
  },
@@ -271,21 +271,23 @@
    "rarity": "RARE"
   },
   "Weapon 1": {
-   "base": "Honed Dagger",
+   "base": "Ritual Dagger",
    "class": "Dagger",
    "explicits": [
-    "142% increased Physical Damage",
-    "Adds 85 to 113 Fire Damage",
-    "17% increased Attack Speed",
-    "+2 to Level of all Melee Skills",
-    "45% increased Critical Hit Chance",
-    "76% increased damage with Shades",
-    "18% increased Physical Damage",
-    "Bonded: 20% increased effect of Fully Broken Armour"
+    "Hit equal to 31% of Damage dealt",
+    "19% increased Attack Speed",
+    "42% increased Magnitude of Damaging Ailments you inflict",
+    "179% increased Physical Damage",
+    "41% increased Critical Hit Chance",
+    "Adds 16 to 41 Physical Damage",
+    "Gain 20% of Damage as Extra Physical Damage",
+    "Can have 1 additional Crafted Modifier"
    ],
-   "ilvl": 81,
-   "implicits": [],
-   "name": "Victory Fang",
+   "ilvl": 82,
+   "implicits": [
+    "Ambushing Hits with this Weapon inflict Corrupted Blood on"
+   ],
+   "name": "Brimstone Slicer",
    "rarity": "RARE"
   },
   "Weapon 1 Swap": {
@@ -312,19 +314,18 @@
    "base": "Honed Dagger",
    "class": "Dagger",
    "explicits": [
-    "38% increased Physical Damage",
-    "Adds 27 to 55 Physical Damage",
-    "Adds 65 to 93 Cold Damage",
-    "+89 to Accuracy Rating",
-    "+3 to Level of all Melee Skills",
-    "Gain 43 Mana per enemy killed",
-    "25% increased Attack Speed",
+    "142% increased Physical Damage",
+    "Adds 85 to 113 Fire Damage",
+    "17% increased Attack Speed",
+    "+2 to Level of all Melee Skills",
+    "45% increased Critical Hit Chance",
+    "76% increased damage with Shades",
     "18% increased Physical Damage",
     "Bonded: 20% increased effect of Fully Broken Armour"
    ],
-   "ilvl": 82,
+   "ilvl": 81,
    "implicits": [],
-   "name": "Apocalypse Thirst",
+   "name": "Victory Fang",
    "rarity": "RARE"
   },
   "Weapon 2 Swap": {

@@ -9,7 +9,7 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-28T10:00:09Z",
+  "fetched_at": "2026-12-28T11:59:07Z",
   "league": "Conquerors of Wraeclast",
   "level": 91
  },
@@ -271,6 +271,40 @@
    "rarity": "RARE"
   },
   "Weapon 1": {
+   "base": "Crescent Dagger",
+   "class": "Dagger",
+   "explicits": [
+    "176% increased Physical Damage",
+    "99% increased Elemental Damage with Attacks",
+    "25% increased Attack Speed",
+    "+1 to Shade Limit",
+    "Adds 17 to 37 Physical Damage",
+    "+2 to Level of all Attack Skills"
+   ],
+   "ilvl": 82,
+   "implicits": [
+    "Ambushing Strikes are Lunaris Boosted"
+   ],
+   "name": "Brood Skewer",
+   "rarity": "RARE"
+  },
+  "Weapon 1 Swap": {
+   "base": "Runeforged Glass Shank",
+   "class": "Dagger",
+   "explicits": [
+    "No Physical Damage",
+    "Adds 8 to 17 Cold Damage",
+    "Hits with this Weapon Impale Frozen Enemies 5 times",
+    "Treat Cold Damage as though it was Physical for determining Impale Magnitude",
+    "Freezes targets with Opening Blows, no more than once per enemy",
+    "50% less Freeze Duration on Enemies"
+   ],
+   "ilvl": 79,
+   "implicits": [],
+   "name": "Winter's Bite",
+   "rarity": "UNIQUE"
+  },
+  "Weapon 2": {
    "base": "Ritual Dagger",
    "class": "Dagger",
    "explicits": [
@@ -288,62 +322,6 @@
     "Ambushing Hits with this Weapon inflict Corrupted Blood on"
    ],
    "name": "Brimstone Slicer",
-   "rarity": "RARE"
-  },
-  "Weapon 1 Swap": {
-   "base": "Sanctuary Sword",
-   "class": "One Hand Sword",
-   "explicits": [
-    "Adds 8 to 16 Physical Damage",
-    "15% increased Attack Speed",
-    "+10 to Dexterity",
-    "Engage applies Parried on Hit while in Off-hand",
-    "Hits do not remove the Parried Debuff while in your Main Hand",
-    "All Hits count as Consuming the Parried Debuff while in your Main Hand",
-    "Attacks Break Armour equal to 15% of maximum Runic Ward",
-    "Bonded: Break 10% increased Armour"
-   ],
-   "ilvl": 82,
-   "implicits": [
-    "Parried lasts for an additional +1 second"
-   ],
-   "name": "Greentusk",
-   "rarity": "UNIQUE"
-  },
-  "Weapon 2": {
-   "base": "Honed Dagger",
-   "class": "Dagger",
-   "explicits": [
-    "142% increased Physical Damage",
-    "Adds 85 to 113 Fire Damage",
-    "17% increased Attack Speed",
-    "+2 to Level of all Melee Skills",
-    "45% increased Critical Hit Chance",
-    "76% increased damage with Shades",
-    "18% increased Physical Damage",
-    "Bonded: 20% increased effect of Fully Broken Armour"
-   ],
-   "ilvl": 81,
-   "implicits": [],
-   "name": "Victory Fang",
-   "rarity": "RARE"
-  },
-  "Weapon 2 Swap": {
-   "base": "Falchion",
-   "class": "One Hand Sword",
-   "explicits": [
-    "Adds 29 to 49 Fire Damage",
-    "57% increased Elemental Damage with Attacks",
-    "24% increased Attack Speed",
-    "+31 to Dexterity",
-    "Break 90% increased Armour"
-   ],
-   "ilvl": 74,
-   "implicits": [
-    "{enchant}{rune}Bonded: Break 10% increased Armour",
-    "{enchant}{rune}Attacks Break Armour equal to 15% of maximum Runic Ward"
-   ],
-   "name": "Kraken Stinger",
    "rarity": "RARE"
   }
  },

@@ -9,9 +9,9 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-28T11:59:07Z",
+  "fetched_at": "2026-12-28T14:00:51Z",
   "league": "Conquerors of Wraeclast",
-  "level": 91
+  "level": 92
  },
  "current": {
   "Amulet": {
@@ -212,24 +212,24 @@
    "base": "Prospero's Coin",
    "class": "AssassinCoin",
    "explicits": [
-    "Gain 59% of Evasion Rating as extra Ailment Threshold",
-    "Empowered Attacks deal 30% increased Damage"
+    "+20 to Dexterity",
+    "+1 to Shade Limit"
    ],
-   "ilvl": 70,
+   "ilvl": 73,
    "implicits": [],
-   "name": "Prospero's Coin - Polish That Gear",
+   "name": "Prospero's Coin - Shademaster",
    "rarity": "MAGIC"
   },
   "Prospero's Coin 2": {
    "base": "Prospero's Coin",
    "class": "AssassinCoin",
    "explicits": [
-    "+4 to Maximum Darkness",
-    "Physical Damage with Hits is Lucky"
+    "Gain 50% of Evasion Rating as extra Ailment Threshold",
+    "+6 to Maximum Darkness"
    ],
-   "ilvl": 51,
+   "ilvl": 81,
    "implicits": [],
-   "name": "Prospero's Coin - Weapon Mastery: Conviction",
+   "name": "Prospero's Coin - Polish That Gear",
    "rarity": "MAGIC"
   },
   "Ring 1": {
@@ -271,21 +271,23 @@
    "rarity": "RARE"
   },
   "Weapon 1": {
-   "base": "Crescent Dagger",
+   "base": "Ritual Dagger",
    "class": "Dagger",
    "explicits": [
-    "176% increased Physical Damage",
-    "99% increased Elemental Damage with Attacks",
-    "25% increased Attack Speed",
-    "+1 to Shade Limit",
-    "Adds 17 to 37 Physical Damage",
-    "+2 to Level of all Attack Skills"
+    "Hit equal to 31% of Damage dealt",
+    "19% increased Attack Speed",
+    "42% increased Magnitude of Damaging Ailments you inflict",
+    "179% increased Physical Damage",
+    "41% increased Critical Hit Chance",
+    "Adds 16 to 41 Physical Damage",
+    "Gain 20% of Damage as Extra Physical Damage",
+    "Can have 1 additional Crafted Modifier"
    ],
    "ilvl": 82,
    "implicits": [
-    "Ambushing Strikes are Lunaris Boosted"
+    "Ambushing Hits with this Weapon inflict Corrupted Blood on"
    ],
-   "name": "Brood Skewer",
+   "name": "Brimstone Slicer",
    "rarity": "RARE"
   },
   "Weapon 1 Swap": {
@@ -305,24 +307,39 @@
    "rarity": "UNIQUE"
   },
   "Weapon 2": {
-   "base": "Ritual Dagger",
+   "base": "Crescent Dagger",
    "class": "Dagger",
    "explicits": [
-    "Hit equal to 31% of Damage dealt",
-    "19% increased Attack Speed",
-    "42% increased Magnitude of Damaging Ailments you inflict",
-    "179% increased Physical Damage",
-    "41% increased Critical Hit Chance",
-    "Adds 16 to 41 Physical Damage",
-    "Gain 20% of Damage as Extra Physical Damage",
-    "Can have 1 additional Crafted Modifier"
+    "176% increased Physical Damage",
+    "99% increased Elemental Damage with Attacks",
+    "25% increased Attack Speed",
+    "+1 to Shade Limit",
+    "Adds 17 to 37 Physical Damage",
+    "+2 to Level of all Attack Skills"
    ],
    "ilvl": 82,
    "implicits": [
-    "Ambushing Hits with this Weapon inflict Corrupted Blood on"
+    "Ambushing Strikes are Lunaris Boosted"
    ],
-   "name": "Brimstone Slicer",
+   "name": "Brood Skewer",
    "rarity": "RARE"
+  },
+  "Weapon 2 Swap": {
+   "base": "Winged Dagger",
+   "class": "Dagger",
+   "explicits": [
+    "204% increased Physical Damage",
+    "+6.35% to Critical Hit Chance",
+    "Hits with this Weapon Impale 5 times",
+    "Extracting Impales causes you to recover 1% of Extracted damage as life over 4 seconds",
+    "Targets you have Extracted Impale from cannot ever recover life"
+   ],
+   "ilvl": 82,
+   "implicits": [
+    "Projectile Attacks Chain an additional time"
+   ],
+   "name": "Belmund's Bane",
+   "rarity": "UNIQUE"
   }
  },
  "filter": [
@@ -2513,7 +2530,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": null,
+       "current": 204.0,
        "need": "T5",
        "need_level": 33,
        "stat": "explicit.stat_1509134228",
@@ -2664,7 +2681,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": null,
+       "current": 204.0,
        "need": "T5",
        "need_level": 33,
        "stat": "explicit.stat_1509134228",
@@ -2815,7 +2832,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": null,
+       "current": 204.0,
        "need": "T5",
        "need_level": 33,
        "stat": "explicit.stat_1509134228",

@@ -1,6 +1,6 @@
 #==============================================================================
 # poe2radar 规则层(自动生成,勿手改;改 strategy/ 下的 YAML)
-# strategy-version: e3dd75e71fcc  rules: 27
+# strategy-version: 6eb937ed9d6f  rules: 28
 # prices: Conquerors of Wraeclast @ 2026-12-28T14:05:37Z(poe.ninja)
 # 样式 = 类别主色 × 价位档(S/A/B/C,T1/T2/T3 同 S/A/B);图例 reports/filter-legend.html;其余样式来自下方 NeverSink
 #==============================================================================
@@ -242,6 +242,15 @@ Show # poe2radar:price-base-c-i79 tier=C cat=rare conf=price
 	Rarity Normal
 	BaseType == "Greatsword"
 	ItemLevel >= 79
+	SetFontSize 34
+	SetTextColor 192 182 88 230
+	SetBackgroundColor 24 20 17 200
+	SetBorderColor 24 20 17 200
+
+Show # poe2radar:price-base-c-i54 tier=C cat=rare conf=price
+	Rarity Normal
+	BaseType == "Utility Belt"
+	ItemLevel >= 54
 	SetFontSize 34
 	SetTextColor 192 182 88 230
 	SetBackgroundColor 24 20 17 200

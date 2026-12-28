@@ -9,7 +9,7 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-28T18:01:03Z",
+  "fetched_at": "2026-12-28T20:01:49Z",
   "league": "Conquerors of Wraeclast",
   "level": 92
  },
@@ -87,7 +87,7 @@
     "+64 to Evasion Rating",
     "+21 to maximum Energy Shield",
     "53% increased Evasion and Energy Shield",
-    "+28% to Fire Resistance",
+    "+26% to Lightning Resistance",
     "{desecrated}30% increased Movement Speed",
     "{crafted}60% increased effect of Socketed Augment Items"
    ],
@@ -162,7 +162,7 @@
     "Adds 19 to 26 Physical Damage to Attacks",
     "Adds 13 to 25 Fire damage to Attacks",
     "26% increased Critical Hit Chance",
-    "+31% to Lightning Resistance",
+    "+32% to Cold Resistance",
     "Leech 7.7% of Physical Attack Damage as Mana"
    ],
    "ilvl": 80,
@@ -174,24 +174,24 @@
    "rarity": "RARE"
   },
   "Helmet": {
-   "base": "Runeforged Brigand Mask",
+   "base": "Sorcerous Tiara",
    "class": "Helmet",
    "explicits": [
-    "+67 to Evasion Rating",
-    "+24 to maximum Energy Shield",
-    "75% increased Evasion and Energy Shield",
-    "12% increased Rarity of Items found",
-    "28% increased Critical Hit Chance",
-    "+34% to Cold Resistance",
-    "+22% to Chaos Resistance"
+    "+66 to maximum Energy Shield",
+    "42% increased Energy Shield",
+    "+47 to maximum Life",
+    "26% increased Critical Hit Chance",
+    "+21% to Chaos Resistance",
+    "{desecrated}63% increased Energy Shield",
+    "{crafted}+34% to Lightning Resistance"
    ],
    "ilvl": 80,
    "implicits": [
-    "{enchant}{rune}18% increased Armour, Evasion and Energy Shield",
-    "{enchant}{rune}Bonded: +20 to maximum Life",
-    "{enchant}{rune}Bonded: +20 to maximum Mana"
+    "{enchant}{rune}36% increased Armour, Evasion and Energy Shield",
+    "{enchant}{rune}Bonded: +40 to maximum Life",
+    "{enchant}{rune}Bonded: +40 to maximum Mana"
    ],
-   "name": "Pandemonium Shelter",
+   "name": "Honour Shelter",
    "rarity": "RARE"
   },
   "Prospero's Coin 1": {
@@ -279,19 +279,23 @@
    "rarity": "RARE"
   },
   "Weapon 1 Swap": {
-   "base": "Runeforged Glass Shank",
-   "class": "Dagger",
+   "base": "Sanctuary Sword",
+   "class": "One Hand Sword",
    "explicits": [
-    "No Physical Damage",
-    "Adds 8 to 17 Cold Damage",
-    "Hits with this Weapon Impale Frozen Enemies 5 times",
-    "Treat Cold Damage as though it was Physical for determining Impale Magnitude",
-    "Freezes targets with Opening Blows, no more than once per enemy",
-    "50% less Freeze Duration on Enemies"
+    "Adds 8 to 16 Physical Damage",
+    "15% increased Attack Speed",
+    "+10 to Dexterity",
+    "Engage applies Parried on Hit while in Off-hand",
+    "Hits do not remove the Parried Debuff while in your Main Hand",
+    "All Hits count as Consuming the Parried Debuff while in your Main Hand",
+    "Attacks Break Armour equal to 15% of maximum Runic Ward",
+    "Bonded: Break 10% increased Armour"
    ],
-   "ilvl": 79,
-   "implicits": [],
-   "name": "Winter's Bite",
+   "ilvl": 82,
+   "implicits": [
+    "Parried lasts for an additional +1 second"
+   ],
+   "name": "Greentusk",
    "rarity": "UNIQUE"
   },
   "Weapon 2": {
@@ -315,21 +319,22 @@
    "rarity": "RARE"
   },
   "Weapon 2 Swap": {
-   "base": "Winged Dagger",
-   "class": "Dagger",
+   "base": "Falchion",
+   "class": "One Hand Sword",
    "explicits": [
-    "204% increased Physical Damage",
-    "+6.35% to Critical Hit Chance",
-    "Hits with this Weapon Impale 5 times",
-    "Extracting Impales causes you to recover 1% of Extracted damage as life over 4 seconds",
-    "Targets you have Extracted Impale from cannot ever recover life"
+    "Adds 29 to 49 Fire Damage",
+    "57% increased Elemental Damage with Attacks",
+    "24% increased Attack Speed",
+    "+31 to Dexterity",
+    "Break 90% increased Armour"
    ],
-   "ilvl": 82,
+   "ilvl": 74,
    "implicits": [
-    "Projectile Attacks Chain an additional time"
+    "{enchant}{rune}Bonded: Break 10% increased Armour",
+    "{enchant}{rune}Attacks Break Armour equal to 15% of maximum Runic Ward"
    ],
-   "name": "Belmund's Bane",
-   "rarity": "UNIQUE"
+   "name": "Kraken Stinger",
+   "rarity": "RARE"
   }
  },
  "filter": [
@@ -1435,7 +1440,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": null,
+       "current": 47.0,
        "need": "≥60",
        "need_level": 33,
        "stat": "explicit.stat_3299347043",
@@ -1585,7 +1590,7 @@
         },
         {
          "affix": "suffix",
-         "current": 34.0,
+         "current": null,
          "need": "≥20",
          "need_level": 26,
          "stat": "explicit.stat_4220027924",
@@ -1652,7 +1657,7 @@
         },
         {
          "affix": "suffix",
-         "current": null,
+         "current": 34.0,
          "need": "≥20",
          "need_level": 25,
          "stat": "explicit.stat_1671376347",
@@ -2520,7 +2525,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 204.0,
+       "current": null,
        "need": "T5",
        "need_level": 33,
        "stat": "explicit.stat_1509134228",
@@ -2671,7 +2676,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 204.0,
+       "current": null,
        "need": "T5",
        "need_level": 33,
        "stat": "explicit.stat_1509134228",
@@ -2822,7 +2827,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 204.0,
+       "current": null,
        "need": "T5",
        "need_level": 33,
        "stat": "explicit.stat_1509134228",

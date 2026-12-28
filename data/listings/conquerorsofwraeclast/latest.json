@@ -29,7 +29,7 @@
    ],
    "name": "Corruption Charm Crimson Amulet",
    "price": "1 Exalted",
-   "price_div": 0.002763404027665873,
+   "price_div": 0.0028982273267224704,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -89,7 +89,7 @@
    ],
    "name": "Carrion Touch Ornate Mitts",
    "price": "4 Exalted",
-   "price_div": 0.011053616110663493,
+   "price_div": 0.011592909306889882,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -138,7 +138,7 @@
    ],
    "name": "Storm Peak Paragon Greathelm",
    "price": "6 Exalted",
-   "price_div": 0.016580424165995238,
+   "price_div": 0.017389363960334824,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -160,6 +160,123 @@
     ],
     [
      "explicit.stat_1671376347",
+     34.0
+    ]
+   ]
+  },
+  {
+   "advice": {
+    "advice": "不在模板内",
+    "evidence_url": null,
+    "qf_div": null,
+    "qp_div": null,
+    "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
+    "step": null,
+    "target": null,
+    "target_div": null,
+    "template": null
+   },
+   "base_type": "Prospero's Coin",
+   "corrupted": true,
+   "currency": "chaos",
+   "id": "13027870eb36fa4492d4f99e2628e4d9a17af5fc7fc1cf987b7e2d20bba7f0e4",
+   "ilvl": 70,
+   "indexed": "2026-12-17T06:33:06Z",
+   "mods": [
+    "Enemies in your [Presence|Presence] are [Slow|Slowed] by 10%",
+    "15% [Surpassing] chance to extract an additional [Impale]"
+   ],
+   "name": " Prospero's Coin - Apex of the Moment",
+   "price": "1 chaos",
+   "price_div": 0.04721,
+   "price_type": "~price",
+   "rarity": "Magic",
+   "stats": [
+    [
+     "explicit.stat_219621047",
+     10.0
+    ],
+    [
+     "explicit.stat_2158964500",
+     15.0
+    ]
+   ]
+  },
+  {
+   "advice": {
+    "advice": "不在模板内",
+    "evidence_url": null,
+    "qf_div": null,
+    "qp_div": null,
+    "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
+    "step": null,
+    "target": null,
+    "target_div": null,
+    "template": null
+   },
+   "base_type": "Maji Talisman",
+   "corrupted": false,
+   "currency": "chaos",
+   "id": "0df6929336b766fe5b17b08f69b35aa5265965b35c76ad66548e609ca3f207e0",
+   "ilvl": 81,
+   "indexed": "2026-12-24T04:28:29Z",
+   "mods": [],
+   "name": "Maji Talisman",
+   "price": "1 chaos",
+   "price_div": 0.04721,
+   "price_type": "~b/o",
+   "rarity": "Normal",
+   "stats": [
+    [
+     "implicit.stat_1181501418",
+     7.0
+    ]
+   ]
+  },
+  {
+   "advice": {
+    "advice": "不在模板内",
+    "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QrCMAxF_yXPInWdc_NXRKTOKIVuHWk6FOm_m86XDR15aZJ77k3fENhwDHB8gx_Y-h6OELCNZK4OIW3gbh0jTQJ-DXiZ9bNnaxgfnl4LH0Odj7R9OD9iyF5kyPJSIyOJSbLsbGjX3D1RHBhvC_RuXJhYgfMvRHr6Hpmz-xvMjpeFFRrwOTjbWt5m4KKLptHlQZVatKNxEXNAZ8V9p8T2P6R0sW9UVde_0BpT1TutC1UefpB9SmepD-76gXqIAQAA",
+    "qf_div": null,
+    "qp_div": null,
+    "reason": "",
+    "step": null,
+    "target": null,
+    "target_div": null,
+    "template": null
+   },
+   "base_type": "Ornate Mitts",
+   "corrupted": false,
+   "currency": "chaos",
+   "id": "4675db9023fd1be8d7e6bf19a75042d4c65c11493a678b266522b835f4d60a52",
+   "ilvl": 80,
+   "indexed": "2026-12-27T16:45:50Z",
+   "mods": [
+    "Adds 13 to 18 [Physical|Physical] Damage to [Attack|Attacks]",
+    "Adds 16 to 32 [Fire] damage to [Attack|Attacks]",
+    "+21 to [Strength|Strength]",
+    "+34% to [Resistances|Cold Resistance]"
+   ],
+   "name": "Gloom Hand Ornate Mitts",
+   "price": "1 chaos",
+   "price_div": 0.04721,
+   "price_type": "~b/o",
+   "rarity": "Rare",
+   "stats": [
+    [
+     "explicit.stat_3032590688",
+     15.5
+    ],
+    [
+     "explicit.stat_1573130764",
+     24.0
+    ],
+    [
+     "explicit.stat_4080418644",
+     21.0
+    ],
+    [
+     "explicit.stat_4220027924",
      34.0
     ]
    ]
@@ -193,7 +310,7 @@
    ],
    "name": "Behemoth Sanctuary Runeforged Umbral Garb",
    "price": "1 chaos",
-   "price_div": 0.04425,
+   "price_div": 0.04721,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -255,29 +372,29 @@
     "target_div": null,
     "template": null
    },
-   "base_type": "Prospero's Coin",
-   "corrupted": true,
+   "base_type": "Ancestral Sword",
+   "corrupted": false,
    "currency": "chaos",
-   "id": "13027870eb36fa4492d4f99e2628e4d9a17af5fc7fc1cf987b7e2d20bba7f0e4",
-   "ilvl": 70,
-   "indexed": "2026-12-17T06:33:06Z",
+   "id": "97dba03ccf02a8b57392fc535d9e2349e531e0f54478fe446ade6d1b1922da5e",
+   "ilvl": 82,
+   "indexed": "2026-12-24T04:28:29Z",
    "mods": [
-    "Enemies in your [Presence|Presence] are [Slow|Slowed] by 10%",
-    "15% [Surpassing] chance to extract an additional [Impale]"
+    "Adds 36 to 58 [Physical|Physical] Damage",
+    "35% reduced [Attributes|Attribute] Requirements"
    ],
-   "name": " Prospero's Coin - Apex of the Moment",
-   "price": "1 chaos",
-   "price_div": 0.04425,
-   "price_type": "~price",
+   "name": "Flaring Ancestral Sword of the Proficient",
+   "price": "2 chaos",
+   "price_div": 0.09442,
+   "price_type": "~b/o",
    "rarity": "Magic",
    "stats": [
     [
-     "explicit.stat_219621047",
-     10.0
+     "explicit.stat_1940865751",
+     47.0
     ],
     [
-     "explicit.stat_2158964500",
-     15.0
+     "explicit.stat_3639275092",
+     -35.0
     ]
    ]
   },
@@ -293,70 +410,39 @@
     "target_div": null,
     "template": null
    },
-   "base_type": "Maji Talisman",
+   "base_type": "Freebooter Cap",
    "corrupted": false,
    "currency": "chaos",
-   "id": "0df6929336b766fe5b17b08f69b35aa5265965b35c76ad66548e609ca3f207e0",
+   "id": "7c3a29c7d0f8346e8d5aa881bb0c8c6e4210aae9e06f9159ffe77e100ed1cbf0",
    "ilvl": 81,
-   "indexed": "2026-12-24T04:28:29Z",
-   "mods": [],
-   "name": "Maji Talisman",
-   "price": "1 chaos",
-   "price_div": 0.04425,
-   "price_type": "~b/o",
-   "rarity": "Normal",
-   "stats": [
-    [
-     "implicit.stat_1181501418",
-     7.0
-    ]
-   ]
-  },
-  {
-   "advice": {
-    "advice": "不在模板内",
-    "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QrCMAxF_yXPInWdc_NXRKTOKIVuHWk6FOm_m86XDR15aZJ77k3fENhwDHB8gx_Y-h6OELCNZK4OIW3gbh0jTQJ-DXiZ9bNnaxgfnl4LH0Odj7R9OD9iyF5kyPJSIyOJSbLsbGjX3D1RHBhvC_RuXJhYgfMvRHr6Hpmz-xvMjpeFFRrwOTjbWt5m4KKLptHlQZVatKNxEXNAZ8V9p8T2P6R0sW9UVde_0BpT1TutC1UefpB9SmepD-76gXqIAQAA",
-    "qf_div": null,
-    "qp_div": null,
-    "reason": "",
-    "step": null,
-    "target": null,
-    "target_div": null,
-    "template": null
-   },
-   "base_type": "Ornate Mitts",
-   "corrupted": false,
-   "currency": "chaos",
-   "id": "4675db9023fd1be8d7e6bf19a75042d4c65c11493a678b266522b835f4d60a52",
-   "ilvl": 80,
-   "indexed": "2026-12-27T16:45:50Z",
+   "indexed": "2026-12-27T14:40:30Z",
    "mods": [
-    "Adds 13 to 18 [Physical|Physical] Damage to [Attack|Attacks]",
-    "Adds 16 to 32 [Fire] damage to [Attack|Attacks]",
-    "+21 to [Strength|Strength]",
-    "+34% to [Resistances|Cold Resistance]"
+    "+201 to [Evasion] Rating",
+    "+169 to maximum Life",
+    "30% increased [Critical|Critical Hit] Chance",
+    "+19 to [Dexterity|Dexterity]"
    ],
-   "name": "Gloom Hand Ornate Mitts",
-   "price": "1 chaos",
-   "price_div": 0.04425,
+   "name": "Ghoul Glance Freebooter Cap",
+   "price": "2 chaos",
+   "price_div": 0.09442,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
     [
-     "explicit.stat_3032590688",
-     15.5
+     "explicit.stat_53045048",
+     201.0
     ],
     [
-     "explicit.stat_1573130764",
-     24.0
+     "explicit.stat_3299347043",
+     169.0
     ],
     [
-     "explicit.stat_4080418644",
-     21.0
+     "explicit.stat_587431675",
+     30.0
     ],
     [
-     "explicit.stat_4220027924",
-     34.0
+     "explicit.stat_3261801346",
+     19.0
     ]
    ]
   },
@@ -388,7 +474,7 @@
    ],
    "name": "Ghoul Skin Seastorm Mantle",
    "price": "2 chaos",
-   "price_div": 0.0885,
+   "price_div": 0.09442,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -434,92 +520,6 @@
     "target_div": null,
     "template": null
    },
-   "base_type": "Ancestral Sword",
-   "corrupted": false,
-   "currency": "chaos",
-   "id": "97dba03ccf02a8b57392fc535d9e2349e531e0f54478fe446ade6d1b1922da5e",
-   "ilvl": 82,
-   "indexed": "2026-12-24T04:28:29Z",
-   "mods": [
-    "Adds 36 to 58 [Physical|Physical] Damage",
-    "35% reduced [Attributes|Attribute] Requirements"
-   ],
-   "name": "Flaring Ancestral Sword of the Proficient",
-   "price": "2 chaos",
-   "price_div": 0.0885,
-   "price_type": "~b/o",
-   "rarity": "Magic",
-   "stats": [
-    [
-     "explicit.stat_1940865751",
-     47.0
-    ],
-    [
-     "explicit.stat_3639275092",
-     -35.0
-    ]
-   ]
-  },
-  {
-   "advice": {
-    "advice": "不在模板内",
-    "evidence_url": null,
-    "qf_div": null,
-    "qp_div": null,
-    "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
-    "step": null,
-    "target": null,
-    "target_div": null,
-    "template": null
-   },
-   "base_type": "Freebooter Cap",
-   "corrupted": false,
-   "currency": "chaos",
-   "id": "7c3a29c7d0f8346e8d5aa881bb0c8c6e4210aae9e06f9159ffe77e100ed1cbf0",
-   "ilvl": 81,
-   "indexed": "2026-12-27T14:40:30Z",
-   "mods": [
-    "+201 to [Evasion] Rating",
-    "+169 to maximum Life",
-    "30% increased [Critical|Critical Hit] Chance",
-    "+19 to [Dexterity|Dexterity]"
-   ],
-   "name": "Ghoul Glance Freebooter Cap",
-   "price": "2 chaos",
-   "price_div": 0.0885,
-   "price_type": "~b/o",
-   "rarity": "Rare",
-   "stats": [
-    [
-     "explicit.stat_53045048",
-     201.0
-    ],
-    [
-     "explicit.stat_3299347043",
-     169.0
-    ],
-    [
-     "explicit.stat_587431675",
-     30.0
-    ],
-    [
-     "explicit.stat_3261801346",
-     19.0
-    ]
-   ]
-  },
-  {
-   "advice": {
-    "advice": "不在模板内",
-    "evidence_url": null,
-    "qf_div": null,
-    "qp_div": null,
-    "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
-    "step": null,
-    "target": null,
-    "target_div": null,
-    "template": null
-   },
    "base_type": "Gloam Ring",
    "corrupted": false,
    "currency": "chaos",
@@ -535,7 +535,7 @@
    ],
    "name": "Morbid Loop Gloam Ring",
    "price": "3 chaos",
-   "price_div": 0.13274999999999998,
+   "price_div": 0.14163,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -595,7 +595,7 @@
    ],
    "name": "Doom Blow Stoic Sceptre",
    "price": "4 chaos",
-   "price_div": 0.177,
+   "price_div": 0.18884,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -644,7 +644,7 @@
    ],
    "name": "Glyph Visage Masked Greathelm",
    "price": "8 chaos",
-   "price_div": 0.354,
+   "price_div": 0.37768,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -698,7 +698,7 @@
    ],
    "name": "Loath Clasp Jade Amulet",
    "price": "10 chaos",
-   "price_div": 0.4425,
+   "price_div": 0.4721,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -759,7 +759,7 @@
    ],
    "name": "Fate Spell Voltaic Staff",
    "price": "11 chaos",
-   "price_div": 0.48674999999999996,
+   "price_div": 0.51931,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -815,7 +815,7 @@
    ],
    "name": "Dread Urge Quickslip Shoes",
    "price": "12 chaos",
-   "price_div": 0.5309999999999999,
+   "price_div": 0.56652,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -889,7 +889,7 @@
    ],
    "name": "Bountiful Abyss Tablet of the Depths",
    "price": "20 chaos",
-   "price_div": 0.885,
+   "price_div": 0.9442,
    "price_type": "~b/o",
    "rarity": "Magic",
    "stats": [
@@ -1072,9 +1072,43 @@
      16.0
     ]
    ]
+  },
+  {
+   "advice": {
+    "advice": "不在模板内",
+    "evidence_url": null,
+    "qf_div": null,
+    "qp_div": null,
+    "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
+    "step": null,
+    "target": null,
+    "target_div": null,
+    "template": null
+   },
+   "base_type": "Prospero's Coin",
+   "corrupted": true,
+   "currency": "divine",
+   "id": "5c302210c6ecc3390f2cfffba7e51260d3dd5ada8362526d95da66ab629338ab",
+   "ilvl": 51,
+   "indexed": "2026-12-28T12:30:33Z",
+   "mods": [
+    "+4 to Maximum [Darkness]",
+    "[Physical] Damage with [Hit|Hits] is [Lucky]"
+   ],
+   "name": " Prospero's Coin - Weapon Mastery: Conviction",
+   "price": "24 Divine",
+   "price_div": 24.0,
+   "price_type": "~b/o",
+   "rarity": "Magic",
+   "stats": [
+    [
+     "explicit.stat_1953405407",
+     4.0
+    ]
+   ]
   }
  ],
  "league": "Conquerors of Wraeclast",
- "total": 20,
- "ts": "2026-12-28T08:08:47Z"
+ "total": 21,
+ "ts": "2026-12-28T14:09:49Z"
 }

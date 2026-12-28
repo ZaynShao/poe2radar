@@ -9,7 +9,7 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-28T15:58:33Z",
+  "fetched_at": "2026-12-28T18:01:03Z",
   "league": "Conquerors of Wraeclast",
   "level": 92
  },
@@ -34,22 +34,22 @@
    "rarity": "RARE"
   },
   "Belt": {
-   "base": "Plate Belt",
+   "base": "Rawhide Belt",
    "class": "Belt",
    "explicits": [
-    "{fractured}17% increased bonuses gained from right Equipped Ring",
-    "+148 to Armour",
-    "+60 to maximum Mana",
-    "+37% to Cold Resistance",
-    "+42% to Lightning Resistance",
-    "7 to 10 Physical Thorns damage"
+    "{fractured}19% increased bonuses gained from right Equipped Ring",
+    "+126 to maximum Life",
+    "+102 to maximum Mana",
+    "12% increased Charm Effect Duration",
+    "+40% to Fire Resistance",
+    "{desecrated}+3.94% to Thorns Critical Hit Chance"
    ],
-   "ilvl": 82,
+   "ilvl": 81,
    "implicits": [
-    "+145 to Armour",
-    "Has 2 Charm Slots"
+    "Has 1 Charm Slot",
+    "33% increased Life Recovery from Flasks"
    ],
-   "name": "Wrath Snare",
+   "name": "Brood Girdle",
    "rarity": "RARE"
   },
   "Body Armour": {
@@ -87,7 +87,7 @@
     "+64 to Evasion Rating",
     "+21 to maximum Energy Shield",
     "53% increased Evasion and Energy Shield",
-    "+30% to Cold Resistance",
+    "+28% to Fire Resistance",
     "{desecrated}30% increased Movement Speed",
     "{crafted}60% increased effect of Socketed Augment Items"
    ],
@@ -103,17 +103,17 @@
    "rarity": "RARE"
   },
   "Charm 1": {
-   "base": "Thawing Charm",
+   "base": "Staunching Charm",
    "class": "UtilityFlask",
    "explicits": [
-    "Recover 22 Mana when Used",
-    "37% increased maximum Charges"
+    "23% increased Duration",
+    "45% increased Charges gained"
    ],
-   "ilvl": 27,
+   "ilvl": 38,
    "implicits": [
-    "Used when you become Frozen"
+    "Used when you start Bleeding"
    ],
-   "name": "Drizzling Thawing Charm of the Copious",
+   "name": "Analyst's Staunching Charm of the Endless",
    "rarity": "MAGIC"
   },
   "Charm 2": {
@@ -129,20 +129,6 @@
    ],
    "name": "Arakaali's Gift",
    "rarity": "UNIQUE"
-  },
-  "Charm 3": {
-   "base": "Staunching Charm",
-   "class": "UtilityFlask",
-   "explicits": [
-    "23% increased Duration",
-    "45% increased Charges gained"
-   ],
-   "ilvl": 38,
-   "implicits": [
-    "Used when you start Bleeding"
-   ],
-   "name": "Analyst's Staunching Charm of the Endless",
-   "rarity": "MAGIC"
   },
   "Flask 1": {
    "base": "Ultimate Life Flask",
@@ -212,12 +198,12 @@
    "base": "Prospero's Coin",
    "class": "AssassinCoin",
    "explicits": [
-    "+20 to Dexterity",
-    "+1 to Shade Limit"
+    "19% increased Critical Hit Chance",
+    "+11% to all Elemental Resistances"
    ],
-   "ilvl": 73,
+   "ilvl": 82,
    "implicits": [],
-   "name": "Prospero's Coin - Shademaster",
+   "name": "Prospero's Coin - Coal Stoker",
    "rarity": "MAGIC"
   },
   "Prospero's Coin 2": {
@@ -233,6 +219,24 @@
    "rarity": "MAGIC"
   },
   "Ring 1": {
+   "base": "Ruby Ring",
+   "class": "Ring",
+   "explicits": [
+    "Adds 15 to 21 Physical Damage to Attacks",
+    "Adds 2 to 52 Lightning damage to Attacks",
+    "+87 to maximum Mana",
+    "+15 to Dexterity",
+    "+43% to Fire Resistance",
+    "+28% to Lightning Resistance"
+   ],
+   "ilvl": 82,
+   "implicits": [
+    "+27% to Fire Resistance"
+   ],
+   "name": "Pandemonium Coil",
+   "rarity": "RARE"
+  },
+  "Ring 2": {
    "base": "Abyssal Signet",
    "class": "Ring",
    "explicits": [
@@ -252,42 +256,26 @@
    "name": "Grip of Kulemak",
    "rarity": "UNIQUE"
   },
-  "Ring 2": {
-   "base": "Ruby Ring",
-   "class": "Ring",
-   "explicits": [
-    "Adds 15 to 21 Physical Damage to Attacks",
-    "Adds 2 to 52 Lightning damage to Attacks",
-    "+87 to maximum Mana",
-    "+15 to Dexterity",
-    "+43% to Fire Resistance",
-    "+28% to Lightning Resistance"
-   ],
-   "ilvl": 82,
-   "implicits": [
-    "+27% to Fire Resistance"
-   ],
-   "name": "Pandemonium Coil",
-   "rarity": "RARE"
-  },
   "Weapon 1": {
    "base": "Ritual Dagger",
    "class": "Dagger",
    "explicits": [
-    "Hit equal to 31% of Damage dealt",
-    "19% increased Attack Speed",
-    "42% increased Magnitude of Damaging Ailments you inflict",
-    "179% increased Physical Damage",
-    "41% increased Critical Hit Chance",
-    "Adds 16 to 41 Physical Damage",
-    "Gain 20% of Damage as Extra Physical Damage",
-    "Can have 1 additional Crafted Modifier"
+    "Hit equal to 25% of Damage dealt",
+    "+19% to Critical Damage Bonus",
+    "Adds 59 to 93 Fire Damage",
+    "Adds 79 to 119 Cold Damage",
+    "92% increased Elemental Damage with Attacks",
+    "+3 to Level of all Melee Skills",
+    "45% increased Critical Hit Chance",
+    "Gain 13% of Damage as Extra Chaos Damage",
+    "40% increased Elemental Damage with Attacks",
+    "Bonded: Gain 8% of Damage as Extra Physical Damage"
    ],
-   "ilvl": 82,
+   "ilvl": 81,
    "implicits": [
     "Ambushing Hits with this Weapon inflict Corrupted Blood on"
    ],
-   "name": "Brimstone Slicer",
+   "name": "Woe Stinger",
    "rarity": "RARE"
   },
   "Weapon 1 Swap": {
@@ -1770,389 +1758,6 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": null,
-       "need": "T7",
-       "need_level": 16,
-       "stat": "explicit.stat_3032590688",
-       "tiers": [
-        {
-         "level": 75,
-         "max": 19,
-         "min": 12,
-         "name": "Flaring",
-         "tier": 1
-        },
-        {
-         "level": 65,
-         "max": 15,
-         "min": 10,
-         "name": "Tempered",
-         "tier": 2
-        },
-        {
-         "level": 60,
-         "max": 11,
-         "min": 7,
-         "name": "Razor-sharp",
-         "tier": 3
-        },
-        {
-         "level": 54,
-         "max": 10,
-         "min": 6,
-         "name": "Annealed",
-         "tier": 4
-        },
-        {
-         "level": 46,
-         "max": 7,
-         "min": 5,
-         "name": "Gleaming",
-         "tier": 5
-        },
-        {
-         "level": 33,
-         "max": 6,
-         "min": 4,
-         "name": "Honed",
-         "tier": 6
-        },
-        {
-         "level": 16,
-         "max": 4,
-         "min": 2,
-         "name": "Polished",
-         "tier": 7
-        },
-        {
-         "level": 8,
-         "max": 3,
-         "min": 2,
-         "name": "Burnished",
-         "tier": 8
-        },
-        {
-         "level": 1,
-         "max": 2,
-         "min": 1,
-         "name": "Glinting",
-         "tier": 9
-        }
-       ],
-       "trade_text": "Adds # to # Physical Damage to Attacks",
-       "zh": null
-      },
-      {
-       "affix": "prefix",
-       "current": null,
-       "need": "≥50",
-       "need_level": 24,
-       "stat": "explicit.stat_3299347043",
-       "tiers": [
-        {
-         "level": 54,
-         "max": 139,
-         "min": 120,
-         "name": "Virile",
-         "tier": 1
-        },
-        {
-         "level": 46,
-         "max": 119,
-         "min": 100,
-         "name": "Rotund",
-         "tier": 2
-        },
-        {
-         "level": 38,
-         "max": 99,
-         "min": 80,
-         "name": "Robust",
-         "tier": 3
-        },
-        {
-         "level": 33,
-         "max": 79,
-         "min": 60,
-         "name": "Stout",
-         "tier": 4
-        },
-        {
-         "level": 24,
-         "max": 59,
-         "min": 40,
-         "name": "Stalwart",
-         "tier": 5
-        },
-        {
-         "level": 16,
-         "max": 39,
-         "min": 30,
-         "name": "Sanguine",
-         "tier": 6
-        },
-        {
-         "level": 6,
-         "max": 29,
-         "min": 20,
-         "name": "Healthy",
-         "tier": 7
-        },
-        {
-         "level": 1,
-         "max": 19,
-         "min": 10,
-         "name": "Hale",
-         "tier": 8
-        }
-       ],
-       "trade_text": "# to maximum Life",
-       "zh": "#最大生命"
-      },
-      {
-       "any_of": [
-        {
-         "affix": "suffix",
-         "current": null,
-         "need": "≥20",
-         "need_level": 24,
-         "stat": "explicit.stat_3372524247",
-         "tiers": [
-          {
-           "level": 82,
-           "max": 45,
-           "min": 41,
-           "name": "of Tzteosh",
-           "tier": 1
-          },
-          {
-           "level": 71,
-           "max": 40,
-           "min": 36,
-           "name": "of Magma",
-           "tier": 2
-          },
-          {
-           "level": 60,
-           "max": 35,
-           "min": 31,
-           "name": "of the Volcano",
-           "tier": 3
-          },
-          {
-           "level": 48,
-           "max": 30,
-           "min": 26,
-           "name": "of the Furnace",
-           "tier": 4
-          },
-          {
-           "level": 36,
-           "max": 25,
-           "min": 21,
-           "name": "of the Kiln",
-           "tier": 5
-          },
-          {
-           "level": 24,
-           "max": 20,
-           "min": 16,
-           "name": "of the Drake",
-           "tier": 6
-          },
-          {
-           "level": 12,
-           "max": 15,
-           "min": 11,
-           "name": "of the Salamander",
-           "tier": 7
-          },
-          {
-           "level": 1,
-           "max": 10,
-           "min": 6,
-           "name": "of the Whelpling",
-           "tier": 8
-          }
-         ],
-         "trade_text": "#% to Fire Resistance",
-         "zh": "#%火焰抗性"
-        },
-        {
-         "affix": "suffix",
-         "current": null,
-         "need": "≥20",
-         "need_level": 26,
-         "stat": "explicit.stat_4220027924",
-         "tiers": [
-          {
-           "level": 82,
-           "max": 45,
-           "min": 41,
-           "name": "of Haast",
-           "tier": 1
-          },
-          {
-           "level": 71,
-           "max": 40,
-           "min": 36,
-           "name": "of the Ice",
-           "tier": 2
-          },
-          {
-           "level": 60,
-           "max": 35,
-           "min": 31,
-           "name": "of the Polar Bear",
-           "tier": 3
-          },
-          {
-           "level": 50,
-           "max": 30,
-           "min": 26,
-           "name": "of the Walrus",
-           "tier": 4
-          },
-          {
-           "level": 38,
-           "max": 25,
-           "min": 21,
-           "name": "of the Yeti",
-           "tier": 5
-          },
-          {
-           "level": 26,
-           "max": 20,
-           "min": 16,
-           "name": "of the Narwhal",
-           "tier": 6
-          },
-          {
-           "level": 14,
-           "max": 15,
-           "min": 11,
-           "name": "of the Penguin",
-           "tier": 7
-          },
-          {
-           "level": 1,
-           "max": 10,
-           "min": 6,
-           "name": "of the Seal",
-           "tier": 8
-          }
-         ],
-         "trade_text": "#% to Cold Resistance",
-         "zh": "#%冰冷抗性"
-        },
-        {
-         "affix": "suffix",
-         "current": null,
-         "need": "≥20",
-         "need_level": 25,
-         "stat": "explicit.stat_1671376347",
-         "tiers": [
-          {
-           "level": 82,
-           "max": 45,
-           "min": 41,
-           "name": "of Ephij",
-           "tier": 1
-          },
-          {
-           "level": 71,
-           "max": 40,
-           "min": 36,
-           "name": "of the Lightning",
-           "tier": 2
-          },
-          {
-           "level": 60,
-           "max": 35,
-           "min": 31,
-           "name": "of the Maelstrom",
-           "tier": 3
-          },
-          {
-           "level": 49,
-           "max": 30,
-           "min": 26,
-           "name": "of the Tempest",
-           "tier": 4
-          },
-          {
-           "level": 37,
-           "max": 25,
-           "min": 21,
-           "name": "of the Thunderhead",
-           "tier": 5
-          },
-          {
-           "level": 25,
-           "max": 20,
-           "min": 16,
-           "name": "of the Storm",
-           "tier": 6
-          },
-          {
-           "level": 13,
-           "max": 15,
-           "min": 11,
-           "name": "of the Squall",
-           "tier": 7
-          },
-          {
-           "level": 1,
-           "max": 10,
-           "min": 6,
-           "name": "of the Cloud",
-           "tier": 8
-          }
-         ],
-         "trade_text": "#% to Lightning Resistance",
-         "zh": "#%閃電抗性"
-        }
-       ],
-       "current": null,
-       "need": "任一",
-       "need_level": 24,
-       "stat": null,
-       "tiers": [],
-       "trade_text": "#% to Fire Resistance ≥20 / #% to Cold Resistance ≥20 / #% to Lightning Resistance ≥20",
-       "zh": "#%火焰抗性 / #%冰冷抗性 / #%閃電抗性"
-      }
-     ],
-     "zh": "戒指"
-    }
-   ],
-   "evidence": "KN-0094(推算)、KN-0113、KN-0082、KN-0032 2026-12-13",
-   "note": "攻击附加物理伤害(T7,第一个数 ≥2),戒指第一词条(KN-0094、KN-0113)。武器和戒指差是第二章掉队的原因(KN-0082)。进图前再要生命 ≥50 和抗性(KN-0094);抗性单条 ≥20 取自 KN-0041。剧情期不用堆满抗性,可以备单抗戒指打对应 BOSS(KN-0032)。",
-   "priority": 4,
-   "shop_base_alone": false,
-   "slot": "Ring 1",
-   "tag": null
-  },
-  {
-   "acquire": [
-    {
-     "evidence": "KN-0094 2026-12-13",
-     "note": "捡到带攻击附加物理的就换",
-     "way": "drop"
-    },
-    {
-     "evidence": "KN-0083 2026-12-13",
-     "note": "商店带正则扫",
-     "way": "buy"
-    }
-   ],
-   "bases": [],
-   "classes": [
-    {
-     "class": "Ring",
-     "ilvl_min": 24,
-     "mods": [
-      {
-       "affix": "prefix",
        "current": 15.0,
        "need": "T7",
        "need_level": 16,
@@ -2497,6 +2102,389 @@
         }
        ],
        "current": 43.0,
+       "need": "任一",
+       "need_level": 24,
+       "stat": null,
+       "tiers": [],
+       "trade_text": "#% to Fire Resistance ≥20 / #% to Cold Resistance ≥20 / #% to Lightning Resistance ≥20",
+       "zh": "#%火焰抗性 / #%冰冷抗性 / #%閃電抗性"
+      }
+     ],
+     "zh": "戒指"
+    }
+   ],
+   "evidence": "KN-0094(推算)、KN-0113、KN-0082、KN-0032 2026-12-13",
+   "note": "攻击附加物理伤害(T7,第一个数 ≥2),戒指第一词条(KN-0094、KN-0113)。武器和戒指差是第二章掉队的原因(KN-0082)。进图前再要生命 ≥50 和抗性(KN-0094);抗性单条 ≥20 取自 KN-0041。剧情期不用堆满抗性,可以备单抗戒指打对应 BOSS(KN-0032)。",
+   "priority": 4,
+   "shop_base_alone": false,
+   "slot": "Ring 1",
+   "tag": null
+  },
+  {
+   "acquire": [
+    {
+     "evidence": "KN-0094 2026-12-13",
+     "note": "捡到带攻击附加物理的就换",
+     "way": "drop"
+    },
+    {
+     "evidence": "KN-0083 2026-12-13",
+     "note": "商店带正则扫",
+     "way": "buy"
+    }
+   ],
+   "bases": [],
+   "classes": [
+    {
+     "class": "Ring",
+     "ilvl_min": 24,
+     "mods": [
+      {
+       "affix": "prefix",
+       "current": null,
+       "need": "T7",
+       "need_level": 16,
+       "stat": "explicit.stat_3032590688",
+       "tiers": [
+        {
+         "level": 75,
+         "max": 19,
+         "min": 12,
+         "name": "Flaring",
+         "tier": 1
+        },
+        {
+         "level": 65,
+         "max": 15,
+         "min": 10,
+         "name": "Tempered",
+         "tier": 2
+        },
+        {
+         "level": 60,
+         "max": 11,
+         "min": 7,
+         "name": "Razor-sharp",
+         "tier": 3
+        },
+        {
+         "level": 54,
+         "max": 10,
+         "min": 6,
+         "name": "Annealed",
+         "tier": 4
+        },
+        {
+         "level": 46,
+         "max": 7,
+         "min": 5,
+         "name": "Gleaming",
+         "tier": 5
+        },
+        {
+         "level": 33,
+         "max": 6,
+         "min": 4,
+         "name": "Honed",
+         "tier": 6
+        },
+        {
+         "level": 16,
+         "max": 4,
+         "min": 2,
+         "name": "Polished",
+         "tier": 7
+        },
+        {
+         "level": 8,
+         "max": 3,
+         "min": 2,
+         "name": "Burnished",
+         "tier": 8
+        },
+        {
+         "level": 1,
+         "max": 2,
+         "min": 1,
+         "name": "Glinting",
+         "tier": 9
+        }
+       ],
+       "trade_text": "Adds # to # Physical Damage to Attacks",
+       "zh": null
+      },
+      {
+       "affix": "prefix",
+       "current": null,
+       "need": "≥50",
+       "need_level": 24,
+       "stat": "explicit.stat_3299347043",
+       "tiers": [
+        {
+         "level": 54,
+         "max": 139,
+         "min": 120,
+         "name": "Virile",
+         "tier": 1
+        },
+        {
+         "level": 46,
+         "max": 119,
+         "min": 100,
+         "name": "Rotund",
+         "tier": 2
+        },
+        {
+         "level": 38,
+         "max": 99,
+         "min": 80,
+         "name": "Robust",
+         "tier": 3
+        },
+        {
+         "level": 33,
+         "max": 79,
+         "min": 60,
+         "name": "Stout",
+         "tier": 4
+        },
+        {
+         "level": 24,
+         "max": 59,
+         "min": 40,
+         "name": "Stalwart",
+         "tier": 5
+        },
+        {
+         "level": 16,
+         "max": 39,
+         "min": 30,
+         "name": "Sanguine",
+         "tier": 6
+        },
+        {
+         "level": 6,
+         "max": 29,
+         "min": 20,
+         "name": "Healthy",
+         "tier": 7
+        },
+        {
+         "level": 1,
+         "max": 19,
+         "min": 10,
+         "name": "Hale",
+         "tier": 8
+        }
+       ],
+       "trade_text": "# to maximum Life",
+       "zh": "#最大生命"
+      },
+      {
+       "any_of": [
+        {
+         "affix": "suffix",
+         "current": null,
+         "need": "≥20",
+         "need_level": 24,
+         "stat": "explicit.stat_3372524247",
+         "tiers": [
+          {
+           "level": 82,
+           "max": 45,
+           "min": 41,
+           "name": "of Tzteosh",
+           "tier": 1
+          },
+          {
+           "level": 71,
+           "max": 40,
+           "min": 36,
+           "name": "of Magma",
+           "tier": 2
+          },
+          {
+           "level": 60,
+           "max": 35,
+           "min": 31,
+           "name": "of the Volcano",
+           "tier": 3
+          },
+          {
+           "level": 48,
+           "max": 30,
+           "min": 26,
+           "name": "of the Furnace",
+           "tier": 4
+          },
+          {
+           "level": 36,
+           "max": 25,
+           "min": 21,
+           "name": "of the Kiln",
+           "tier": 5
+          },
+          {
+           "level": 24,
+           "max": 20,
+           "min": 16,
+           "name": "of the Drake",
+           "tier": 6
+          },
+          {
+           "level": 12,
+           "max": 15,
+           "min": 11,
+           "name": "of the Salamander",
+           "tier": 7
+          },
+          {
+           "level": 1,
+           "max": 10,
+           "min": 6,
+           "name": "of the Whelpling",
+           "tier": 8
+          }
+         ],
+         "trade_text": "#% to Fire Resistance",
+         "zh": "#%火焰抗性"
+        },
+        {
+         "affix": "suffix",
+         "current": null,
+         "need": "≥20",
+         "need_level": 26,
+         "stat": "explicit.stat_4220027924",
+         "tiers": [
+          {
+           "level": 82,
+           "max": 45,
+           "min": 41,
+           "name": "of Haast",
+           "tier": 1
+          },
+          {
+           "level": 71,
+           "max": 40,
+           "min": 36,
+           "name": "of the Ice",
+           "tier": 2
+          },
+          {
+           "level": 60,
+           "max": 35,
+           "min": 31,
+           "name": "of the Polar Bear",
+           "tier": 3
+          },
+          {
+           "level": 50,
+           "max": 30,
+           "min": 26,
+           "name": "of the Walrus",
+           "tier": 4
+          },
+          {
+           "level": 38,
+           "max": 25,
+           "min": 21,
+           "name": "of the Yeti",
+           "tier": 5
+          },
+          {
+           "level": 26,
+           "max": 20,
+           "min": 16,
+           "name": "of the Narwhal",
+           "tier": 6
+          },
+          {
+           "level": 14,
+           "max": 15,
+           "min": 11,
+           "name": "of the Penguin",
+           "tier": 7
+          },
+          {
+           "level": 1,
+           "max": 10,
+           "min": 6,
+           "name": "of the Seal",
+           "tier": 8
+          }
+         ],
+         "trade_text": "#% to Cold Resistance",
+         "zh": "#%冰冷抗性"
+        },
+        {
+         "affix": "suffix",
+         "current": null,
+         "need": "≥20",
+         "need_level": 25,
+         "stat": "explicit.stat_1671376347",
+         "tiers": [
+          {
+           "level": 82,
+           "max": 45,
+           "min": 41,
+           "name": "of Ephij",
+           "tier": 1
+          },
+          {
+           "level": 71,
+           "max": 40,
+           "min": 36,
+           "name": "of the Lightning",
+           "tier": 2
+          },
+          {
+           "level": 60,
+           "max": 35,
+           "min": 31,
+           "name": "of the Maelstrom",
+           "tier": 3
+          },
+          {
+           "level": 49,
+           "max": 30,
+           "min": 26,
+           "name": "of the Tempest",
+           "tier": 4
+          },
+          {
+           "level": 37,
+           "max": 25,
+           "min": 21,
+           "name": "of the Thunderhead",
+           "tier": 5
+          },
+          {
+           "level": 25,
+           "max": 20,
+           "min": 16,
+           "name": "of the Storm",
+           "tier": 6
+          },
+          {
+           "level": 13,
+           "max": 15,
+           "min": 11,
+           "name": "of the Squall",
+           "tier": 7
+          },
+          {
+           "level": 1,
+           "max": 10,
+           "min": 6,
+           "name": "of the Cloud",
+           "tier": 8
+          }
+         ],
+         "trade_text": "#% to Lightning Resistance",
+         "zh": "#%閃電抗性"
+        }
+       ],
+       "current": null,
        "need": "任一",
        "need_level": 24,
        "stat": null,

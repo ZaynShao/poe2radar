@@ -1,6 +1,6 @@
 # 数据新鲜度
 
-- 检查时间:2026-12-28T08:06Z(在 GitHub Actions 上跑;登记表 data/ref/sources.yaml,程序 poe2radar/freshness.py)
+- 检查时间:2026-12-28T14:05Z(在 GitHub Actions 上跑;登记表 data/ref/sources.yaml,程序 poe2radar/freshness.py)
 - 结果:落后 3 个、等上游 2 个、最新 8 个
 
 ## 要处理
@@ -9,7 +9,7 @@
   - 怎么办:交易网站元数据变了(Mac 每轮刷新 data/ref),按 docs/book/维护.md 刷新说明书。
 - **NeverSink 基础过滤器**(落后):我们 1.0.3,上游 1.0.3a。
   - 怎么办:neversink-watch 会自动开 bot/neversink-<版本> 分支和 PR;审核白装底子增减后合并。没开就从该分支开 PR(AGENTS.md 第 4 条)。
-- **Mac 模拟引擎 pob4agents**(落后):我们 0.2.19,上游 0.3.0。
+- **Mac 模拟引擎 pob4agents**(落后):我们 0.2.19,上游 0.3.1。
   - 怎么办:在 Mac 上按 mac/README.md「模拟引擎 pob4agents 升级」装新版(先验签名和 SHA256), 装在 ~/.local/share/pob4agents2;然后把这里的 current 和下面 pob2-engine 的 current 改成新版本。
 
 ## 等上游
@@ -26,7 +26,7 @@
 | 说明书词缀权重(Craft of Exile) | 1797218034 | 1797218034 |
 | 说明书繁中名称(Exiled Exchange 2) | v1.0.104 | v1.0.104 |
 | 繁中识别对照表(查价、商店/仓库正则) | a025aebee21c | v1.0.104 |
-| 交易网站元数据(items/stats/filters/leagues/static) | 2026-12-27T14:06Z(18 小时前) | ≤30 小时 |
-| poe.ninja 价格快照 | 2026-12-28T08:05Z(0 小时前) | ≤9 小时 |
+| 交易网站元数据(items/stats/filters/leagues/static) | 2026-12-28T08:05Z(6 小时前) | ≤30 小时 |
+| poe.ninja 价格快照 | 2026-12-28T14:05Z(0 小时前) | ≤9 小时 |
 | 暗影天赋树数据(伤害模型用) | c03a9d305b81 | c03a9d305b81 |
 

@@ -9,7 +9,7 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-29T14:04:16Z",
+  "fetched_at": "2026-12-29T16:00:37Z",
   "league": "Conquerors of Wraeclast",
   "level": 92
  },
@@ -38,16 +38,16 @@
    "class": "Belt",
    "explicits": [
     "{fractured}19% increased bonuses gained from right Equipped Ring",
-    "+126 to maximum Life",
-    "+102 to maximum Mana",
-    "12% increased Charm Effect Duration",
-    "+40% to Fire Resistance",
-    "{desecrated}+3.94% to Thorns Critical Hit Chance"
+    "+136 to maximum Life",
+    "+93 to maximum Mana",
+    "15% increased Charm Effect Duration",
+    "+37% to Fire Resistance",
+    "{desecrated}+4% to Thorns Critical Hit Chance"
    ],
    "ilvl": 81,
    "implicits": [
-    "Has 1 Charm Slot",
-    "33% increased Life Recovery from Flasks"
+    "Has 2 Charm Slots",
+    "31% increased Life Recovery from Flasks"
    ],
    "name": "Brood Girdle",
    "rarity": "RARE"
@@ -129,6 +129,20 @@
    ],
    "name": "Arakaali's Gift",
    "rarity": "UNIQUE"
+  },
+  "Charm 3": {
+   "base": "Thawing Charm",
+   "class": "UtilityFlask",
+   "explicits": [
+    "Recover 22 Mana when Used",
+    "37% increased maximum Charges"
+   ],
+   "ilvl": 27,
+   "implicits": [
+    "Used when you become Frozen"
+   ],
+   "name": "Drizzling Thawing Charm of the Copious",
+   "rarity": "MAGIC"
   },
   "Flask 1": {
    "base": "Ultimate Life Flask",

@@ -16567,6 +16567,14 @@
       "unique": true
      },
      "name": "INCOMPLETE",
+     "text": "INCOMPLETE Splintered Flail",
+     "type": "Splintered Flail"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
+     "name": "INCOMPLETE",
      "text": "INCOMPLETE Chain Flail",
      "type": "Chain Flail"
     },
@@ -16593,14 +16601,6 @@
      "name": "INCOMPLETE",
      "text": "INCOMPLETE Ritual Sword",
      "type": "Ritual Sword"
-    },
-    {
-     "flags": {
-      "unique": true
-     },
-     "name": "INCOMPLETE",
-     "text": "INCOMPLETE Splintered Flail",
-     "type": "Splintered Flail"
     },
     {
      "flags": {
@@ -17033,16 +17033,16 @@
       "unique": true
      },
      "name": "Runeseeker's Call",
-     "text": "Runeseeker's Call Runemastered Runic Fork",
-     "type": "Runemastered Runic Fork"
+     "text": "Runeseeker's Call Runic Fork",
+     "type": "Runic Fork"
     },
     {
      "flags": {
       "unique": true
      },
      "name": "Runeseeker's Call",
-     "text": "Runeseeker's Call Runic Fork",
-     "type": "Runic Fork"
+     "text": "Runeseeker's Call Runemastered Runic Fork",
+     "type": "Runemastered Runic Fork"
     },
     {
      "flags": {

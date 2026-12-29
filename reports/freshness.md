@@ -1,13 +1,13 @@
 # 数据新鲜度
 
-- 检查时间:2026-12-29T08:06Z(在 GitHub Actions 上跑;登记表 data/ref/sources.yaml,程序 poe2radar/freshness.py)
+- 检查时间:2026-12-29T20:58Z(在 GitHub Actions 上跑;登记表 data/ref/sources.yaml,程序 poe2radar/freshness.py)
 - 结果:落后 4 个、等上游 2 个、最新 7 个
 
 ## 要处理
 
 - **游戏版本(含热修号)**(落后):我们 1.0.1 Hotfix 5,上游 1.0.1 Hotfix 7。各上游:poepatchnotes.com 1.0.1 Hotfix 7;poe2k.com 读取失败(HTTPError: HTTP Error 403: Forbidden)。
   - 怎么办:读官方补丁说明,改 data/ref/game_version.json:version 写三段(热修不升三段号),patch 写完整热修号 (如“1.0.0 Hotfix 5”);补丁改到数值的,把相关 KN 标“可能过期”。三段号变了,摘要的知识库版本落后提醒会自动列出要复核的条目。
-- **说明书里的交易网站编号**(落后):我们 ae45b679fe4e,上游 e524bdd9bf2f。
+- **说明书里的交易网站编号**(落后):我们 ae45b679fe4e,上游 c2624f9743f3。
   - 怎么办:交易网站元数据变了(Mac 每轮刷新 data/ref),按 docs/book/维护.md 刷新说明书。
 - **NeverSink 基础过滤器**(落后):我们 1.0.3,上游 1.0.3a。
   - 怎么办:neversink-watch 会自动开 bot/neversink-<版本> 分支和 PR;审核白装底子增减后合并。没开就从该分支开 PR(AGENTS.md 第 4 条)。
@@ -27,7 +27,7 @@
 | 说明书词缀权重(Craft of Exile) | 1797218034 | 1797218034 |
 | 说明书繁中名称(Exiled Exchange 2) | v1.0.104 | v1.0.104 |
 | 繁中识别对照表(查价、商店/仓库正则) | a025aebee21c | v1.0.104 |
-| 交易网站元数据(items/stats/filters/leagues/static) | 2026-12-29T02:05Z(6 小时前) | ≤30 小时 |
-| poe.ninja 价格快照 | 2026-12-29T08:05Z(0 小时前) | ≤9 小时 |
+| 交易网站元数据(items/stats/filters/leagues/static) | 2026-12-29T14:05Z(7 小时前) | ≤30 小时 |
+| poe.ninja 价格快照 | 2026-12-29T17:13Z(4 小时前) | ≤9 小时 |
 | 暗影天赋树数据(伤害模型用) | c03a9d305b81 | c03a9d305b81 |
 

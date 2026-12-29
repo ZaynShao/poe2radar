@@ -1,6 +1,6 @@
 {
  "gone_since_last": [
-  "013b6b976d612d8bcb45eeccb5ca19a5ed8fe8043951a787a338e64c333b40da"
+  "0a801fa990859fadd4631f0dc554de151136df668c344db9fc89c2f0c0544b2b"
  ],
  "items": [
   {
@@ -31,7 +31,7 @@
    ],
    "name": "Corruption Charm Crimson Amulet",
    "price": "1 Exalted",
-   "price_div": 0.0027737109835262357,
+   "price_div": 0.002787440561091167,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -91,7 +91,7 @@
    ],
    "name": "Carrion Touch Ornate Mitts",
    "price": "4 Exalted",
-   "price_div": 0.011094843934104943,
+   "price_div": 0.011149762244364668,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -140,7 +140,7 @@
    ],
    "name": "Storm Peak Paragon Greathelm",
    "price": "6 Exalted",
-   "price_div": 0.016642265901157416,
+   "price_div": 0.016724643366547002,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -178,44 +178,6 @@
     "target_div": null,
     "template": null
    },
-   "base_type": "Prospero's Coin",
-   "corrupted": true,
-   "currency": "chaos",
-   "id": "f111d09999691acedcb6dc9a444e3f538744ae8f3bc6bfe973e508447ab3c751",
-   "ilvl": 70,
-   "indexed": "2026-12-28T15:28:06Z",
-   "mods": [
-    "[Gain] 59% of [Evasion|Evasion Rating] as extra [AilmentThreshold|Ailment Threshold]",
-    "[Empowered|Empowered Attacks] deal 30% increased Damage"
-   ],
-   "name": " Prospero's Coin - Polish That Gear",
-   "price": "1 chaos",
-   "price_div": 0.05474,
-   "price_type": "~b/o",
-   "rarity": "Magic",
-   "stats": [
-    [
-     "explicit.stat_3846708615",
-     59.0
-    ],
-    [
-     "explicit.stat_1569101201",
-     30.0
-    ]
-   ]
-  },
-  {
-   "advice": {
-    "advice": "不在模板内",
-    "evidence_url": null,
-    "qf_div": null,
-    "qp_div": null,
-    "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
-    "step": null,
-    "target": null,
-    "target_div": null,
-    "template": null
-   },
    "base_type": "Maji Talisman",
    "corrupted": false,
    "currency": "chaos",
@@ -225,7 +187,7 @@
    "mods": [],
    "name": "Maji Talisman",
    "price": "1 chaos",
-   "price_div": 0.05474,
+   "price_div": 0.05569,
    "price_type": "~b/o",
    "rarity": "Normal",
    "stats": [
@@ -264,7 +226,7 @@
    ],
    "name": "Behemoth Sanctuary Runeforged Umbral Garb",
    "price": "1 chaos",
-   "price_div": 0.05474,
+   "price_div": 0.05569,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -317,6 +279,44 @@
   {
    "advice": {
     "advice": "不在模板内",
+    "evidence_url": null,
+    "qf_div": null,
+    "qp_div": null,
+    "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
+    "step": null,
+    "target": null,
+    "target_div": null,
+    "template": null
+   },
+   "base_type": "Prospero's Coin",
+   "corrupted": true,
+   "currency": "chaos",
+   "id": "13027870eb36fa4492d4f99e2628e4d9a17af5fc7fc1cf987b7e2d20bba7f0e4",
+   "ilvl": 70,
+   "indexed": "2026-12-17T06:33:06Z",
+   "mods": [
+    "Enemies in your [Presence|Presence] are [Slow|Slowed] by 10%",
+    "15% [Surpassing] chance to extract an additional [Impale]"
+   ],
+   "name": " Prospero's Coin - Apex of the Moment",
+   "price": "1 chaos",
+   "price_div": 0.05569,
+   "price_type": "~price",
+   "rarity": "Magic",
+   "stats": [
+    [
+     "explicit.stat_219621047",
+     10.0
+    ],
+    [
+     "explicit.stat_2158964500",
+     15.0
+    ]
+   ]
+  },
+  {
+   "advice": {
+    "advice": "不在模板内",
     "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QrCMAxF_yXPInWdc_NXRKTOKIVuHWk6FOm_m86XDR15aZJ77k3fENhwDHB8gx_Y-h6OELCNZK4OIW3gbh0jTQJ-DXiZ9bNnaxgfnl4LH0Odj7R9OD9iyF5kyPJSIyOJSbLsbGjX3D1RHBhvC_RuXJhYgfMvRHr6Hpmz-xvMjpeFFRrwOTjbWt5m4KKLptHlQZVatKNxEXNAZ8V9p8T2P6R0sW9UVde_0BpT1TutC1UefpB9SmepD-76gXqIAQAA",
     "qf_div": null,
     "qp_div": null,
@@ -340,7 +340,7 @@
    ],
    "name": "Gloom Hand Ornate Mitts",
    "price": "1 chaos",
-   "price_div": 0.05474,
+   "price_div": 0.05569,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -377,26 +377,26 @@
    "base_type": "Prospero's Coin",
    "corrupted": true,
    "currency": "chaos",
-   "id": "13027870eb36fa4492d4f99e2628e4d9a17af5fc7fc1cf987b7e2d20bba7f0e4",
+   "id": "f111d09999691acedcb6dc9a444e3f538744ae8f3bc6bfe973e508447ab3c751",
    "ilvl": 70,
-   "indexed": "2026-12-17T06:33:06Z",
+   "indexed": "2026-12-28T15:28:06Z",
    "mods": [
-    "Enemies in your [Presence|Presence] are [Slow|Slowed] by 10%",
-    "15% [Surpassing] chance to extract an additional [Impale]"
+    "[Gain] 59% of [Evasion|Evasion Rating] as extra [AilmentThreshold|Ailment Threshold]",
+    "[Empowered|Empowered Attacks] deal 30% increased Damage"
    ],
-   "name": " Prospero's Coin - Apex of the Moment",
+   "name": " Prospero's Coin - Polish That Gear",
    "price": "1 chaos",
-   "price_div": 0.05474,
-   "price_type": "~price",
+   "price_div": 0.05569,
+   "price_type": "~b/o",
    "rarity": "Magic",
    "stats": [
     [
-     "explicit.stat_219621047",
-     10.0
+     "explicit.stat_3846708615",
+     59.0
     ],
     [
-     "explicit.stat_2158964500",
-     15.0
+     "explicit.stat_1569101201",
+     30.0
     ]
    ]
   },
@@ -426,7 +426,7 @@
    ],
    "name": "Ghoul Glance Freebooter Cap",
    "price": "2 chaos",
-   "price_div": 0.10948,
+   "price_div": 0.11138,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -476,7 +476,7 @@
    ],
    "name": "Ghoul Skin Seastorm Mantle",
    "price": "2 chaos",
-   "price_div": 0.10948,
+   "price_div": 0.11138,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -534,7 +534,7 @@
    ],
    "name": "Flaring Ancestral Sword of the Proficient",
    "price": "2 chaos",
-   "price_div": 0.10948,
+   "price_div": 0.11138,
    "price_type": "~b/o",
    "rarity": "Magic",
    "stats": [
@@ -575,7 +575,7 @@
    ],
    "name": "Morbid Loop Gloam Ring",
    "price": "3 chaos",
-   "price_div": 0.16421999999999998,
+   "price_div": 0.16707,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -635,7 +635,7 @@
    ],
    "name": "Doom Blow Stoic Sceptre",
    "price": "4 chaos",
-   "price_div": 0.21896,
+   "price_div": 0.22276,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -684,7 +684,7 @@
    ],
    "name": "Fate Spell Voltaic Staff",
    "price": "7 chaos",
-   "price_div": 0.38317999999999997,
+   "price_div": 0.38983,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -737,7 +737,7 @@
    ],
    "name": "Glyph Visage Masked Greathelm",
    "price": "8 chaos",
-   "price_div": 0.43792,
+   "price_div": 0.44552,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -791,7 +791,7 @@
    ],
    "name": "Wrath Snare Plate Belt",
    "price": "10 chaos",
-   "price_div": 0.5474,
+   "price_div": 0.5569000000000001,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -859,7 +859,7 @@
    ],
    "name": "Dread Urge Quickslip Shoes",
    "price": "12 chaos",
-   "price_div": 0.6568799999999999,
+   "price_div": 0.66828,
    "price_type": "~b/o",
    "rarity": "Rare",
    "stats": [
@@ -924,26 +924,26 @@
    "base_type": "Prospero's Coin",
    "corrupted": true,
    "currency": "divine",
-   "id": "0a801fa990859fadd4631f0dc554de151136df668c344db9fc89c2f0c0544b2b",
-   "ilvl": 73,
-   "indexed": "2026-12-28T16:49:37Z",
+   "id": "b222d9d2394cba1e73455c2daf7dd41d93606ef3de04f50f73c3b984e91f4407",
+   "ilvl": 81,
+   "indexed": "2026-12-28T19:23:39Z",
    "mods": [
-    "+20 to [Dexterity|Dexterity]",
-    "+1 to [Shade] Limit"
+    "[Gain] 50% of [Evasion|Evasion Rating] as extra [AilmentThreshold|Ailment Threshold]",
+    "+6 to Maximum [Darkness]"
    ],
-   "name": " Prospero's Coin - Shademaster",
-   "price": "1 Divine",
-   "price_div": 1.0,
+   "name": " Prospero's Coin - Polish That Gear",
+   "price": "2 Divine",
+   "price_div": 2.0,
    "price_type": "~b/o",
    "rarity": "Magic",
    "stats": [
     [
-     "explicit.stat_3261801346",
-     20.0
+     "explicit.stat_3846708615",
+     50.0
     ],
     [
-     "explicit.stat_4085211790",
-     1.0
+     "explicit.stat_1953405407",
+     6.0
     ]
    ]
   },
@@ -1010,44 +1010,6 @@
     [
      "rune.stat_1039491398",
      20.0
-    ]
-   ]
-  },
-  {
-   "advice": {
-    "advice": "不在模板内",
-    "evidence_url": null,
-    "qf_div": null,
-    "qp_div": null,
-    "reason": "现有模板没覆盖这件,不代表不值钱;词缀好的话去交易站按词条查一下",
-    "step": null,
-    "target": null,
-    "target_div": null,
-    "template": null
-   },
-   "base_type": "Prospero's Coin",
-   "corrupted": true,
-   "currency": "divine",
-   "id": "b222d9d2394cba1e73455c2daf7dd41d93606ef3de04f50f73c3b984e91f4407",
-   "ilvl": 81,
-   "indexed": "2026-12-28T19:23:39Z",
-   "mods": [
-    "[Gain] 50% of [Evasion|Evasion Rating] as extra [AilmentThreshold|Ailment Threshold]",
-    "+6 to Maximum [Darkness]"
-   ],
-   "name": " Prospero's Coin - Polish That Gear",
-   "price": "2 Divine",
-   "price_div": 2.0,
-   "price_type": "~b/o",
-   "rarity": "Magic",
-   "stats": [
-    [
-     "explicit.stat_3846708615",
-     50.0
-    ],
-    [
-     "explicit.stat_1953405407",
-     6.0
     ]
    ]
   },
@@ -1154,6 +1116,68 @@
   {
    "advice": {
     "advice": "不在模板内",
+    "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA32PQWoDMQxF76J1CAkhi-YqpRjHoykC2zKSHAghd6882cyQtnhh2frvf-kBatG6wuUB3Iy4wgUUU5d4zQjPHcyUDWUR2L1hWL1XZYqG3yz3jU-Uwl32V2bTYSVRyLYS__KUpzcLafrLnEV6M5w26ByzLqzDYwmXfr5mHNF1gtXs3iCnoSn2ifevK1BNglFxCoVvWLBa0IY4yFvMHUdcIc86nT3kVwtjizlkmvENOh4O_1OYl0yvBJV8hZreXT7c5MvPD_cmukupAQAA",
+    "qf_div": null,
+    "qp_div": null,
+    "reason": "",
+    "step": null,
+    "target": null,
+    "target_div": null,
+    "template": null
+   },
+   "base_type": "Charmed Shoes",
+   "corrupted": false,
+   "currency": "divine",
+   "id": "3afe7d71bf027e1f32e6afa49ae2ef76d0f8fee52331b559caaf9dc9d7f22486",
+   "ilvl": 82,
+   "indexed": "2026-12-28T19:23:39Z",
+   "mods": [
+    "Cannot be [Frozen]",
+    "35% increased Movement Speed",
+    "70% increased [Evasion] and [EnergyShield|Energy Shield]",
+    "+154 to maximum Life",
+    "+31 to [Intelligence|Intelligence]",
+    "60% increased effect of Socketed [Augment] Items"
+   ],
+   "name": "Foe Stride Charmed Shoes",
+   "price": "10 Divine",
+   "price_div": 10.0,
+   "price_type": "~b/o",
+   "rarity": "Rare",
+   "stats": [
+    [
+     "explicit.stat_2250533757",
+     35.0
+    ],
+    [
+     "explicit.stat_1999113824",
+     70.0
+    ],
+    [
+     "explicit.stat_3299347043",
+     154.0
+    ],
+    [
+     "desecrated.stat_328541901",
+     31.0
+    ],
+    [
+     "crafted.stat_2081918629",
+     60.0
+    ],
+    [
+     "rune.stat_2250533757",
+     8.0
+    ],
+    [
+     "rune.stat_232299587",
+     16.0
+    ]
+   ]
+  },
+  {
+   "advice": {
+    "advice": "不在模板内",
     "evidence_url": null,
     "qf_div": null,
     "qp_div": null,
@@ -1225,71 +1249,9 @@
      20.0
     ]
    ]
-  },
-  {
-   "advice": {
-    "advice": "不在模板内",
-    "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA32PQWoDMQxF76J1CAkhi-YqpRjHoykC2zKSHAghd6882cyQtnhh2frvf-kBatG6wuUB3Iy4wgUUU5d4zQjPHcyUDWUR2L1hWL1XZYqG3yz3jU-Uwl32V2bTYSVRyLYS__KUpzcLafrLnEV6M5w26ByzLqzDYwmXfr5mHNF1gtXs3iCnoSn2ifevK1BNglFxCoVvWLBa0IY4yFvMHUdcIc86nT3kVwtjizlkmvENOh4O_1OYl0yvBJV8hZreXT7c5MvPD_cmukupAQAA",
-    "qf_div": null,
-    "qp_div": null,
-    "reason": "",
-    "step": null,
-    "target": null,
-    "target_div": null,
-    "template": null
-   },
-   "base_type": "Charmed Shoes",
-   "corrupted": false,
-   "currency": "divine",
-   "id": "3afe7d71bf027e1f32e6afa49ae2ef76d0f8fee52331b559caaf9dc9d7f22486",
-   "ilvl": 82,
-   "indexed": "2026-12-28T19:23:39Z",
-   "mods": [
-    "Cannot be [Frozen]",
-    "35% increased Movement Speed",
-    "70% increased [Evasion] and [EnergyShield|Energy Shield]",
-    "+154 to maximum Life",
-    "+31 to [Intelligence|Intelligence]",
-    "60% increased effect of Socketed [Augment] Items"
-   ],
-   "name": "Foe Stride Charmed Shoes",
-   "price": "10 Divine",
-   "price_div": 10.0,
-   "price_type": "~b/o",
-   "rarity": "Rare",
-   "stats": [
-    [
-     "explicit.stat_2250533757",
-     35.0
-    ],
-    [
-     "explicit.stat_1999113824",
-     70.0
-    ],
-    [
-     "explicit.stat_3299347043",
-     154.0
-    ],
-    [
-     "desecrated.stat_328541901",
-     31.0
-    ],
-    [
-     "crafted.stat_2081918629",
-     60.0
-    ],
-    [
-     "rune.stat_2250533757",
-     8.0
-    ],
-    [
-     "rune.stat_232299587",
-     16.0
-    ]
-   ]
   }
  ],
  "league": "Conquerors of Wraeclast",
- "total": 24,
- "ts": "2026-12-29T08:08:01Z"
+ "total": 23,
+ "ts": "2026-12-29T14:07:09Z"
 }

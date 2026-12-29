@@ -9,7 +9,7 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-29T18:05:08Z",
+  "fetched_at": "2026-12-29T19:58:25Z",
   "league": "Conquerors of Wraeclast",
   "level": 92
  },
@@ -157,16 +157,16 @@
    "rarity": "MAGIC"
   },
   "Flask 2": {
-   "base": "Ultimate Mana Flask",
+   "base": "Gargantuan Mana Flask",
    "class": "ManaFlask",
    "explicits": [
-    "Gains 0.25 Charges per Second",
-    "47% increased Recovery rate"
+    "This Flask cannot be Used but applies its Effect constantly",
+    "74% reduced Amount Recovered"
    ],
-   "ilvl": 61,
+   "ilvl": 79,
    "implicits": [],
-   "name": "Undiluted Ultimate Mana Flask of the Sylvan",
-   "rarity": "MAGIC"
+   "name": "Lavianga's Spirits",
+   "rarity": "UNIQUE"
   },
   "Gloves": {
    "base": "Runeforged Grim Gloves",
@@ -1152,7 +1152,7 @@
         },
         {
          "affix": "suffix",
-         "current": 0.25,
+         "current": null,
          "need": "T3",
          "need_level": 8,
          "stat": "explicit.stat_1873752457",
@@ -1183,7 +1183,7 @@
          "zh": "每秒獲得#充能"
         }
        ],
-       "current": 0.25,
+       "current": null,
        "need": "任一",
        "need_level": 1,
        "stat": null,

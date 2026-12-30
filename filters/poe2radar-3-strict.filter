@@ -1,7 +1,7 @@
 #==============================================================================
 # poe2radar 规则层(自动生成,勿手改;改 strategy/ 下的 YAML)
-# strategy-version: dadbf6b65fd2  rules: 28
-# prices: Conquerors of Wraeclast @ 2026-12-30T02:05:50Z(poe.ninja)
+# strategy-version: fc5bbb829c22  rules: 28
+# prices: Conquerors of Wraeclast @ 2026-12-30T06:13:31Z(poe.ninja)
 # 样式 = 类别主色 × 价位档(S/A/B/C,T1/T2/T3 同 S/A/B);图例 reports/filter-legend.html;其余样式来自下方 NeverSink
 #==============================================================================
 Show # poe2radar:gear-weapon-mods tier=S cat=gear conf=high
@@ -32,7 +32,7 @@ Show # poe2radar:gear-weapon-unid tier=S cat=gear conf=high
 	PlayAlertSound 12 300
 
 Show # poe2radar:price-currency-s tier=S cat=currency conf=price
-	BaseType == "Amanamu's Gaze" "Ancient Jawbone" "Hinekora's Lock" "Mirror of Kalandra" "Omen of Chance" "Omen of Chaotic Effectiveness" "Omen of Chaotic Monsters" "Omen of Chaotic Rarity" "Omen of Dextral Annulment" "Omen of Dextral Erasure" "Omen of Light" "Omen of Secret Compartments" "Omen of Sinistral Annulment" "Omen of Sinistral Erasure" "Omen of Whittling" "Omen of the Hunt" "Perfect Flux" "Tecrod's Gaze" "Ulaman's Gaze"
+	BaseType == "Amanamu's Gaze" "Ancient Jawbone" "Hinekora's Lock" "Mirror of Kalandra" "Omen of Chance" "Omen of Chaotic Effectiveness" "Omen of Chaotic Monsters" "Omen of Chaotic Quantity" "Omen of Chaotic Rarity" "Omen of Dextral Annulment" "Omen of Dextral Erasure" "Omen of Light" "Omen of Secret Compartments" "Omen of Sinistral Annulment" "Omen of Sinistral Erasure" "Omen of Whittling" "Omen of the Hunt" "Perfect Flux" "Tecrod's Gaze" "Ulaman's Gaze"
 	SetFontSize 45
 	SetTextColor 20 16 10 255
 	SetBackgroundColor 240 186 82 255
@@ -52,7 +52,7 @@ Show # poe2radar:price-fragment-s tier=S cat=fragment conf=price
 	PlayAlertSound 6 300
 
 Show # poe2radar:price-socketable-s tier=S cat=socketable conf=price
-	BaseType == "Aldur's Legacy" "Bat Idol" "Carved Majesty" "Emergent Possibility" "Emergent Protection" "Emergent Vigour" "Guatelitzi's Thesis" "Idol of Ralakesh" "Jiquani's Soul Core of Quaking" "Jiquani's Soul Core of Severing" "Jiquani's Thesis" "Opiloti's Soul Core of Assault" "Quipolatl's Thesis" "Raven-Touched Shard"
+	BaseType == "Aldur's Legacy" "Bat Idol" "Carved Majesty" "Emergent Possibility" "Emergent Protection" "Emergent Vigour" "Guatelitzi's Thesis" "Idol of Greust" "Idol of Ralakesh" "Jiquani's Soul Core of Quaking" "Jiquani's Soul Core of Severing" "Jiquani's Thesis" "Opiloti's Soul Core of Assault" "Quipolatl's Thesis" "Raven-Touched Shard"
 	SetFontSize 45
 	SetTextColor 20 16 10 255
 	SetBackgroundColor 120 180 245 255
@@ -62,7 +62,7 @@ Show # poe2radar:price-socketable-s tier=S cat=socketable conf=price
 	PlayAlertSound 6 300
 
 Show # poe2radar:price-gem-s tier=S cat=gem conf=price
-	BaseType == "Atalui's Bloodletting" "Atziri's Communion" "Dialla's Desire" "Esh's Radiance" "Her Declaration" "Hyrri's Draw" "Khatal's Rejuvenation" "Lundara's Gale" "Rakiata's Flow" "Rigwald's Ferocity" "Seraph's Heart" "Silas' Hunger" "Tul's Stillness" "Uhtred's Augury" "Uhtred's Exodus" "Uhtred's Omen" "Uul-Netol's Embrace" "Vorana's Siege" "Xoph's Pyre"
+	BaseType == "Atalui's Bloodletting" "Atziri's Communion" "Dialla's Desire" "Esh's Radiance" "Her Declaration" "Hyrri's Draw" "Khatal's Rejuvenation" "Mórrigan's Insight" "Rakiata's Flow" "Rigwald's Ferocity" "Seraph's Heart" "Silas' Hunger" "Tul's Stillness" "Uhtred's Augury" "Uhtred's Exodus" "Uhtred's Omen" "Uul-Netol's Embrace" "Vorana's Siege" "Xoph's Pyre"
 	SetFontSize 45
 	SetTextColor 20 16 10 255
 	SetBackgroundColor 96 206 190 255
@@ -103,7 +103,7 @@ Show # poe2radar:price-fragment-a tier=A cat=fragment conf=price
 	PlayAlertSound 1 200
 
 Show # poe2radar:price-socketable-a tier=A cat=socketable conf=price
-	BaseType == "Astrid's Creativity" "Atziri's Soul Core of Vitality" "Carved Cunning" "Carved Tenacity" "Greater Rune of Alacrity" "Greater Rune of Leadership" "Idol of Greust" "Idol of Sirrius" "Jiquani's Soul Core of Malediction" "Perfect Adept Rune" "Perfect Body Rune" "Perfect Charging Rune" "Perfect Desert Rune" "Perfect Glacial Rune" "Perfect Inspiration Rune" "Perfect Iron Rune" "Perfect Mind Rune" "Perfect Rebirth Rune" "Perfect Resolve Rune" "Perfect Robust Rune" "Perfect Stone Rune" "Perfect Storm Rune" "Perfect Ward Rune" "Primate Idol" "Quipolatl's Soul Core of Flow" "Soul Core of Azcapa" "Soul Core of Jiquani" "Tzamoto's Soul Core of Ferocity"
+	BaseType == "Astrid's Creativity" "Atziri's Soul Core of Vitality" "Carved Cunning" "Carved Tenacity" "Charging Rune" "Greater Rune of Alacrity" "Idol of Sirrius" "Jiquani's Soul Core of Malediction" "Perfect Adept Rune" "Perfect Body Rune" "Perfect Charging Rune" "Perfect Desert Rune" "Perfect Glacial Rune" "Perfect Inspiration Rune" "Perfect Iron Rune" "Perfect Mind Rune" "Perfect Rebirth Rune" "Perfect Resolve Rune" "Perfect Robust Rune" "Perfect Stone Rune" "Perfect Storm Rune" "Perfect Ward Rune" "Primate Idol" "Quipolatl's Soul Core of Flow" "Soul Core of Azcapa" "Soul Core of Jiquani" "Tzamoto's Soul Core of Ferocity"
 	SetFontSize 42
 	SetTextColor 120 180 245 255
 	SetBackgroundColor 24 20 17 245
@@ -113,7 +113,7 @@ Show # poe2radar:price-socketable-a tier=A cat=socketable conf=price
 	PlayAlertSound 1 200
 
 Show # poe2radar:price-gem-a tier=A cat=gem conf=price
-	BaseType == "Amanamu's Tithe" "Arbiter's Ignition" "Breachlord's Rift" "Medved's Felling" "Mórrigan's Insight" "Sevira's Devotion" "Uncut Skill Gem (Level 20)" "Uncut Spirit Gem (Level 20)" "Uncut Spirit Gem (Level 8)" "Zerphi's Infamy"
+	BaseType == "Amanamu's Tithe" "Arbiter's Ignition" "Breachlord's Rift" "Lundara's Gale" "Medved's Felling" "Sevira's Devotion" "Uncut Skill Gem (Level 20)" "Uncut Spirit Gem (Level 20)" "Uncut Spirit Gem (Level 8)" "Zerphi's Infamy"
 	SetFontSize 42
 	SetTextColor 96 206 190 255
 	SetBackgroundColor 24 20 17 245
@@ -134,7 +134,7 @@ Show # poe2radar:price-unique-a tier=A cat=unique conf=price
 	PlayAlertSound 1 200
 
 Show # poe2radar:price-currency-b tier=B cat=currency conf=price
-	BaseType == "Ancient Concentrated Liquid Isolation" "Ancient Concentrated Liquid Suffering" "Ancient Infuser" "Celestial Alloy" "Chilling Flux" "Concentrated Liquid Fear" "Core Destabiliser" "Cryptic Key" "Crystallised Corruption" "Essence of Battle" "Essence of Hysteria" "Essence of Insanity" "Essence of Opulence" "Essence of the Breach" "Essence of the Sanguar" "Greater Chaos Orb" "Kamasa's Orb of Sacrifice" "Kopec's Orb of Sacrifice" "Kurgal's Gaze" "Lesser Essence of Ruin" "Liquid Despair" "Medved's Saga" "Olroth's Saga" "Omen of Amelioration" "Omen of Answered Prayers" "Omen of Catalysing Exaltation" "Omen of Dextral Crystallisation" "Omen of Dextral Necromancy" "Omen of Reinforcements" "Omen of Sanctification" "Omen of Sinistral Crystallisation" "Omen of Sinistral Necromancy" "Omen of the Blessed" "Orb of Annulment" "Perfect Essence of Battle" "Perfect Essence of Haste" "Perfect Jeweller's Orb" "Perfect Orb of Augmentation" "Potent Liquid Contempt" "Preserved Cranium" "Protective Alloy" "Sovereign Alloy" "The Runebinder's Alloy" "The Runefather's Alloy" "Transcendent Alloy" "Uhtred's Saga" "Vaal Armourer's Infuser" "Void Flux" "Warding Starlit Ore"
+	BaseType == "Ancient Concentrated Liquid Isolation" "Ancient Concentrated Liquid Suffering" "Ancient Infuser" "Blazing Flux" "Celestial Alloy" "Chilling Flux" "Concentrated Liquid Fear" "Core Destabiliser" "Cryptic Key" "Crystallised Corruption" "Essence of Hysteria" "Essence of Insanity" "Essence of Opulence" "Essence of the Breach" "Essence of the Sanguar" "Greater Chaos Orb" "Kamasa's Orb of Sacrifice" "Kopec's Orb of Sacrifice" "Kurgal's Gaze" "Lesser Essence of Abrasion" "Lesser Essence of Alacrity" "Liquid Despair" "Medved's Saga" "Olroth's Saga" "Omen of Amelioration" "Omen of Answered Prayers" "Omen of Catalysing Exaltation" "Omen of Dextral Crystallisation" "Omen of Dextral Necromancy" "Omen of Reinforcements" "Omen of Sanctification" "Omen of Sinistral Crystallisation" "Omen of Sinistral Necromancy" "Omen of the Blessed" "Orb of Annulment" "Perfect Essence of Battle" "Perfect Essence of Haste" "Perfect Jeweller's Orb" "Perfect Orb of Augmentation" "Potent Liquid Contempt" "Preserved Cranium" "Protective Alloy" "Sovereign Alloy" "The Runebinder's Alloy" "The Runefather's Alloy" "Transcendent Alloy" "Uhtred's Saga" "Vaal Armourer's Infuser" "Void Flux" "Warding Starlit Ore" "Yaomac's Orb of Sacrifice" "Yugul's Orb of Sacrifice"
 	SetFontSize 38
 	SetTextColor 240 186 82 255
 	SetBackgroundColor 24 20 17 230
@@ -142,7 +142,7 @@ Show # poe2radar:price-currency-b tier=B cat=currency conf=price
 	MinimapIcon 2 Yellow Circle
 
 Show # poe2radar:price-fragment-b tier=B cat=fragment conf=price
-	BaseType == "An Audience with the King" "Breachstone" "Cowardly Fate" "Deadly Fate" "Origin Cradle" "Reaver Catalyst" "Refined Chayula's Catalyst" "Refined Esh's Catalyst" "Refined Reaver Catalyst" "Refined Sibilant Catalyst" "Refined Tul's Catalyst" "Refined Xoph's Catalyst" "Shattered Triskelion" "Sibilant Catalyst" "The Triskelion Reforged" "Victorious Fate" "Xoph's Catalyst"
+	BaseType == "An Audience with the King" "Breachstone" "Cowardly Fate" "Deadly Fate" "Origin Cradle" "Reaver Catalyst" "Refined Chayula's Catalyst" "Refined Esh's Catalyst" "Refined Reaver Catalyst" "Refined Sibilant Catalyst" "Refined Skittering Catalyst" "Refined Tul's Catalyst" "Refined Xoph's Catalyst" "Shattered Triskelion" "Sibilant Catalyst" "The Triskelion Reforged" "Victorious Fate" "Xoph's Catalyst"
 	SetFontSize 38
 	SetTextColor 196 160 240 255
 	SetBackgroundColor 24 20 17 230
@@ -150,7 +150,7 @@ Show # poe2radar:price-fragment-b tier=B cat=fragment conf=price
 	MinimapIcon 2 Purple Hexagon
 
 Show # poe2radar:price-socketable-b tier=B cat=socketable conf=price
-	BaseType == "Ancient Rune of Blades" "Atziri's Soul Core of Alacrity" "Atziri's Soul Core of Devotion" "Betrayal of Aldur" "Cadigan's Epiphany" "Carved Mischief" "Citaqualotl's Thesis" "Farrul's Rune of the Chase" "Fox Idol" "Greater Rune of Nobility" "Greater Rune of Tithing" "Guatelitzi's Soul Core of Endurance" "Hedgewitch Assandra's Rune of Wisdom" "Idol of Eeshta" "Idol of Maxarius" "Idol of the Sycophant" "Jiquani's Soul Core of Abundance" "Jiquani's Soul Core of Radiance" "Jiquani's Soul Core of Squalls" "Jiquani's Soul Core of Thundering" "Katla's Gloom" "Kolr's Hunt" "Masterwork Rune" "Medved's Tending" "Rabbit Idol" "Rune of Foundations" "Rune of Renown" "Serle's Triumph" "Soul Core of Atmohua" "Soul Core of Cholotl" "Soul Core of Citaqualotl" "Soul Core of Puhuarte" "Soul Core of Quipolatl" "Soul Core of Tacati" "Soul Core of Ticaba" "Soul Core of Zalatl" "Soul Core of Zantipi" "Uhtred's Sidereus" "Vorana's Carnage" "Xopec's Soul Core of Power"
+	BaseType == "Atziri's Soul Core of Alacrity" "Atziri's Soul Core of Devotion" "Cadigan's Epiphany" "Carved Mischief" "Citaqualotl's Thesis" "Farrul's Rune of the Chase" "Fox Idol" "Greater Rune of Leadership" "Greater Rune of Nobility" "Greater Rune of Tithing" "Guatelitzi's Soul Core of Endurance" "Hedgewitch Assandra's Rune of Wisdom" "Idol of Eeshta" "Idol of Maxarius" "Idol of the Sycophant" "Jiquani's Soul Core of Abundance" "Jiquani's Soul Core of Radiance" "Jiquani's Soul Core of Squalls" "Jiquani's Soul Core of Thundering" "Katla's Gloom" "Kolr's Hunt" "Masterwork Rune" "Medved's Tending" "Rabbit Idol" "Rune of Foundations" "Rune of Renown" "Serle's Triumph" "Soul Core of Atmohua" "Soul Core of Cholotl" "Soul Core of Citaqualotl" "Soul Core of Quipolatl" "Soul Core of Tacati" "Soul Core of Ticaba" "Soul Core of Zalatl" "Soul Core of Zantipi" "Uhtred's Sidereus" "Vorana's Carnage" "Xopec's Soul Core of Power"
 	SetFontSize 38
 	SetTextColor 120 180 245 255
 	SetBackgroundColor 24 20 17 230
@@ -158,7 +158,7 @@ Show # poe2radar:price-socketable-b tier=B cat=socketable conf=price
 	MinimapIcon 2 Blue Kite
 
 Show # poe2radar:price-gem-b tier=B cat=gem conf=price
-	BaseType == "Arbiter's Reach" "Atziri's Allure" "Breachlord's Amalgam" "Doedre's Undoing" "Esh's Prowess" "Garukhan's Resolve" "Greatwolf's Bane" "Hayoxi's Fulmination" "Ixchel's Torment" "Kaom's Madness" "Meginord's Pride" "Prototype Seventeen" "Sione's Temper" "Solerai's Spite" "Styrn's Ferocity" "Tecrod's Revenge" "Tul's Avalanche" "Uhtred's Constellation" "Uhtred's Rite" "Uncut Spirit Gem (Level 14)" "Uncut Spirit Gem (Level 15)" "Uncut Spirit Gem (Level 16)" "Uncut Spirit Gem (Level 19)" "Uncut Spirit Gem (Level 4)" "Uncut Spirit Gem (Level 9)" "Viridi's Lead" "Zarokh's Revolt"
+	BaseType == "Arbiter's Reach" "Atziri's Allure" "Breachlord's Amalgam" "Doedre's Undoing" "Dominus' Grasp" "Esh's Prowess" "Garukhan's Resolve" "Greatwolf's Bane" "Hayoxi's Fulmination" "Innocence's Ambition" "Ixchel's Torment" "Kaom's Madness" "Meginord's Pride" "Olroth's Hubris" "Prototype Seventeen" "Sione's Temper" "Styrn's Ferocity" "Tecrod's Revenge" "Trickster's Shard" "Uhtred's Constellation" "Uhtred's Rite" "Uncut Spirit Gem (Level 14)" "Uncut Spirit Gem (Level 15)" "Uncut Spirit Gem (Level 16)" "Uncut Spirit Gem (Level 19)" "Uncut Spirit Gem (Level 4)" "Uncut Spirit Gem (Level 9)" "Viridi's Lead"
 	SetFontSize 38
 	SetTextColor 96 206 190 255
 	SetBackgroundColor 24 20 17 230
@@ -175,28 +175,28 @@ Show # poe2radar:price-unique-b tier=B cat=unique conf=price
 	MinimapIcon 2 Orange Star
 
 Show # poe2radar:price-currency-c tier=C cat=currency conf=price
-	BaseType == "Adaptive Alloy" "Ancient Concentrated Liquid Fear" "Ancient Liquid Despair" "Ancient Potent Liquid Ferocity" "Blazing Flux" "Chaos Orb" "Crackling Flux" "Essence of Abrasion" "Essence of Command" "Essence of Delirium" "Essence of Haste" "Essence of the Abyss" "Essence of the Body" "Expansive Alloy" "Expedition Logbook" "Gnawed Collarbone" "Gnawed Jawbone" "Gnawed Rib" "Greater Essence of Haste" "Greater Essence of Opulence" "Lesser Essence of Abrasion" "Lesser Essence of Battle" "Lesser Essence of Haste" "Lesser Essence of Opulence" "Lesser Essence of Seeking" "Liquid Disgust" "Liquid Paranoia" "Liquid Verisium" "Mystic Alloy" "Olroth's Crest of the Sun" "Omen of Bartering" "Omen of Dextral Exaltation" "Omen of Putrefaction" "Omen of Sinistral Exaltation" "Omen of the Ancients" "Omen of the Blackblooded" "Orb of Chance" "Perfect Essence of Command" "Perfect Essence of Enhancement" "Perfect Essence of Opulence" "Perfect Orb of Transmutation" "Perfect Regal Orb" "Potent Liquid Melancholy" "Preserved Collarbone" "Prismatic Alloy" "Runic Alloy" "Swift Alloy" "Thaumaturgic Flux (Level 15)" "Thaumaturgic Flux (Level 20)" "Vorana's Saga" "Yaomac's Orb of Sacrifice" "Yugul's Orb of Sacrifice"
+	BaseType == "Adaptive Alloy" "Ancient Concentrated Liquid Fear" "Ancient Liquid Despair" "Ancient Potent Liquid Ferocity" "Ancient Potent Liquid Melancholy" "Chaos Orb" "Crackling Flux" "Essence of Abrasion" "Essence of Delirium" "Essence of Haste" "Essence of the Abyss" "Essence of the Body" "Expedition Logbook" "Gnawed Collarbone" "Gnawed Rib" "Greater Essence of Haste" "Greater Essence of Opulence" "Lesser Essence of Haste" "Lesser Essence of Opulence" "Lesser Essence of Seeking" "Liquid Disgust" "Liquid Paranoia" "Liquid Verisium" "Mystic Alloy" "Olroth's Crest of the Sun" "Omen of Bartering" "Omen of Dextral Exaltation" "Omen of Putrefaction" "Omen of Sinistral Exaltation" "Omen of the Ancients" "Omen of the Blackblooded" "Orb of Chance" "Perfect Essence of Command" "Perfect Essence of Enhancement" "Perfect Essence of Opulence" "Perfect Orb of Transmutation" "Perfect Regal Orb" "Potent Liquid Melancholy" "Preserved Collarbone" "Prismatic Alloy" "Revered Starlit Ore" "Runic Alloy" "Thaumaturgic Flux (Level 15)" "Thaumaturgic Flux (Level 20)" "Vorana's Saga"
 	SetFontSize 34
 	SetTextColor 192 148 65 230
 	SetBackgroundColor 24 20 17 200
 	SetBorderColor 24 20 17 200
 
 Show # poe2radar:price-fragment-c tier=C cat=fragment conf=price
-	BaseType == "Adaptive Catalyst" "Call of the Shadows" "Chayula's Catalyst" "Esh's Catalyst" "Flesh Catalyst" "Necrotic Catalyst" "Neural Catalyst" "Refined Adaptive Catalyst" "Refined Carapace Catalyst" "Refined Flesh Catalyst" "Refined Neural Catalyst" "Refined Skittering Catalyst" "Refined Uul-Netol's Catalyst" "Simulacrum Splinter" "Skittering Catalyst" "Tul's Catalyst" "Twilight Reliquary Key" "Uul-Netol's Catalyst"
+	BaseType == "Adaptive Catalyst" "Call of the Shadows" "Chayula's Catalyst" "Esh's Catalyst" "Flesh Catalyst" "Necrotic Catalyst" "Neural Catalyst" "Refined Adaptive Catalyst" "Refined Carapace Catalyst" "Refined Flesh Catalyst" "Refined Neural Catalyst" "Refined Uul-Netol's Catalyst" "Simulacrum Splinter" "Skittering Catalyst" "Tul's Catalyst" "Twilight Reliquary Key" "Uul-Netol's Catalyst"
 	SetFontSize 34
 	SetTextColor 156 128 192 230
 	SetBackgroundColor 24 20 17 200
 	SetBorderColor 24 20 17 200
 
 Show # poe2radar:price-socketable-c tier=C cat=socketable conf=price
-	BaseType == "Ancient Rune of Animosity" "Ancient Rune of Decay" "Atmohua's Soul Core of Retreat" "Atziri's Soul Core of Inoculation" "Bear Idol" "Body Rune" "Charging Rune" "Countess Seske's Rune of Archery" "Courtesan Mannan's Rune of Cruelty" "Craiceann's Rune of Warding" "Emergent Instinct" "Estazunti's Soul Core of Convalescence" "Farrul's Rune of the Hunt" "Fenumus' Rune of Agony" "Fenumus' Rune of Draining" "Fenumus' Rune of Spinning" "Hawk Idol" "Idol of Egrin" "Idol of Thruldana" "Idol of the Martyr" "Iron Rune" "Jiquani's Soul Core of Munitions" "Jiquani's Soul Core of Rallying" "Lesser Body Rune" "Lesser Iron Rune" "Lesser Robust Rune" "Owl Idol" "Ox Idol" "Panther Idol" "Passion of Aldur" "Rune of Accumulation" "Rune of Confrontation" "Rune of Liberation" "Rune of Reach" "Rune of Vital Flame" "Rune of the Blossom" "Rune of the Hunt" "Saqawal's Rune of Erosion" "Saqawal's Rune of the Sky" "Soul Core of Opiloti" "Soul Core of Topotante" "Soul Core of Tzamoto" "Soul Core of Vizoma" "Soul Core of Xopec" "Tacati's Soul Core of Affliction" "The Greatwolf's Rune of Willpower" "Thrud's Might" "Topotante's Soul Core of Dampening" "Uromoti's Soul Core of Attenuation" "Ward Rune" "Warding Rune of Desperation" "Zalatl's Soul Core of Insulation"
+	BaseType == "Ancient Rune of Detonation" "Atmohua's Soul Core of Retreat" "Atziri's Soul Core of Inoculation" "Bear Idol" "Betrayal of Aldur" "Body Rune" "Cholotl's Soul Core of War" "Citaqualotl's Soul Core of Foulness" "Countess Seske's Rune of Archery" "Courtesan Mannan's Rune of Cruelty" "Craiceann's Rune of Warding" "Emergent Instinct" "Estazunti's Soul Core of Convalescence" "Farrul's Rune of the Hunt" "Fenumus' Rune of Agony" "Fenumus' Rune of Draining" "Hawk Idol" "Idol of Egrin" "Idol of Eramir" "Idol of Oak" "Idol of Thruldana" "Idol of the Martyr" "Ire of Aldur" "Iron Rune" "Jiquani's Soul Core of Munitions" "Jiquani's Soul Core of Rallying" "Jiquani's Soul Core of Rippling" "Jiquani's Soul Core of Snares" "Lesser Body Rune" "Lesser Iron Rune" "Lesser Robust Rune" "Owl Idol" "Ox Idol" "Panther Idol" "Passion of Aldur" "Robust Rune" "Rune of Accumulation" "Rune of Liberation" "Rune of Reach" "Rune of the Blossom" "Rune of the Hunt" "Saqawal's Rune of Erosion" "Saqawal's Rune of the Sky" "Soul Core of Opiloti" "Soul Core of Puhuarte" "Soul Core of Topotante" "Soul Core of Tzamoto" "Soul Core of Vizoma" "Soul Core of Xopec" "Stoat Idol" "Stone Rune" "Tacati's Soul Core of Affliction" "The Greatwolf's Rune of Willpower" "Thrud's Might" "Topotante's Soul Core of Dampening" "Uromoti's Soul Core of Attenuation" "Warding Rune of Annihilation" "Warding Rune of Armature" "Warding Rune of Heart"
 	SetFontSize 34
 	SetTextColor 96 144 196 230
 	SetBackgroundColor 24 20 17 200
 	SetBorderColor 24 20 17 200
 
 Show # poe2radar:price-gem-c tier=C cat=gem conf=price
-	BaseType == "Ahn's Citadel" "Ailith's Chimes" "Darktongue's Reproach" "Dominus' Grasp" "Eonyr's Thunder" "Kalisa's Crescendo" "Olroth's Conviction" "Olroth's Hubris" "Paquate's Pact" "Styrn's Mountain" "Tangmazu's Thurible" "Trickster's Shard" "Uncut Skill Gem (Level 1)" "Uncut Skill Gem (Level 19)" "Uncut Skill Gem (Level 7)" "Uncut Spirit Gem (Level 11)" "Uncut Spirit Gem (Level 17)" "Uncut Spirit Gem (Level 18)" "Uncut Spirit Gem (Level 5)" "Uncut Spirit Gem (Level 7)" "Uruk's Smelting" "Xibaqua's Rending" "Zarokh's Refrain"
+	BaseType == "Ahn's Citadel" "Ailith's Chimes" "Eonyr's Thunder" "Kalisa's Crescendo" "Olroth's Conviction" "Paquate's Pact" "Sevira's Malice" "Solerai's Spite" "Styrn's Mountain" "Tangmazu's Thurible" "Tasalio's Rhythm" "Uncut Skill Gem (Level 1)" "Uncut Skill Gem (Level 19)" "Uncut Skill Gem (Level 7)" "Uncut Spirit Gem (Level 11)" "Uncut Spirit Gem (Level 17)" "Uncut Spirit Gem (Level 18)" "Uncut Spirit Gem (Level 5)" "Uncut Spirit Gem (Level 7)" "Uruk's Smelting" "Xibaqua's Rending" "Zarokh's Refrain" "Zarokh's Revolt"
 	SetFontSize 34
 	SetTextColor 76 164 152 230
 	SetBackgroundColor 24 20 17 200

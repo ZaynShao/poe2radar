@@ -9,7 +9,7 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-30T17:57:40Z",
+  "fetched_at": "2026-12-30T19:56:19Z",
   "league": "Conquerors of Wraeclast",
   "level": 93
  },
@@ -21,7 +21,7 @@
     "{fractured}33% increased maximum Energy Shield",
     "{crafted}{fractured}+20% to Maximum Quality",
     "+4 to Level of all Melee Skills",
-    "+40% to Cold Resistance",
+    "+36% to Fire Resistance",
     "{desecrated}+35 to Spirit"
    ],
    "ilvl": 80,
@@ -32,6 +32,24 @@
    ],
    "name": "Damnation Locket",
    "rarity": "RARE"
+  },
+  "Belt": {
+   "base": "Utility Belt",
+   "class": "Belt",
+   "explicits": [
+    "Legacy of Diamond",
+    "Legacy of Jade",
+    "Legacy of Diamond",
+    "Legacy of Quicksilver",
+    "All Mage's Legacies have 27% increased effect per duplicate Mage's Legacy you have"
+   ],
+   "ilvl": 80,
+   "implicits": [
+    "Has 2 Charm Slots",
+    "20% of Flask Recovery applied Instantly"
+   ],
+   "name": "Mageblood",
+   "rarity": "UNIQUE"
   },
   "Body Armour": {
    "base": "Runemastered Grand Regalia",
@@ -68,7 +86,7 @@
     "+64 to Evasion Rating",
     "+21 to maximum Energy Shield",
     "53% increased Evasion and Energy Shield",
-    "+26% to Lightning Resistance",
+    "+28% to Fire Resistance",
     "{desecrated}30% increased Movement Speed",
     "{crafted}60% increased effect of Socketed Augment Items"
    ],
@@ -150,22 +168,24 @@
    "rarity": "UNIQUE"
   },
   "Gloves": {
-   "base": "Runeforged Grim Gloves",
+   "base": "Runeforged Opulent Gloves",
    "class": "Gloves",
    "explicits": [
-    "+43 to maximum Energy Shield",
-    "Adds 19 to 26 Physical Damage to Attacks",
-    "Adds 13 to 25 Fire damage to Attacks",
-    "26% increased Critical Hit Chance",
-    "+35% to Fire Resistance",
-    "Leech 7.7% of Physical Attack Damage as Mana"
+    "{fractured}73% increased Energy Shield",
+    "{fractured}Adds 1 to 38 Lightning damage to Attacks",
+    "{fractured}+27% to Lightning Resistance",
+    "Adds 16 to 23 Physical Damage to Attacks",
+    "+33% to Cold Resistance",
+    "{desecrated}29% increased Critical Hit Chance"
    ],
    "ilvl": 80,
    "implicits": [
+    "{enchant}{rune}8% increased Attack Speed",
     "{enchant}{rune}Bonded: Banner Skills have 20% increased Aura Magnitudes",
+    "{enchant}{rune}Bonded: 20% reduced Slowing Potency of Debuffs on You",
     "{enchant}{rune}50% increased Glory generation"
    ],
-   "name": "Woe Fingers",
+   "name": "Blight Grip",
    "rarity": "RARE"
   },
   "Helmet": {
@@ -218,11 +238,11 @@
    "class": "Ring",
    "explicits": [
     "Adds 14 to 21 Physical Damage to Attacks",
-    "Adds 14 to 23 Cold damage to Attacks",
+    "Adds 15 to 25 Cold damage to Attacks",
     "Adds 3 to 54 Lightning damage to Attacks",
     "+26 to Strength",
-    "+14% to all Elemental Resistances",
-    "+43% to Cold Resistance"
+    "+15% to all Elemental Resistances",
+    "+47% to Cold Resistance"
    ],
    "ilvl": 82,
    "implicits": [
@@ -274,7 +294,7 @@
    "rarity": "RARE"
   },
   "Weapon 1 Swap": {
-   "base": "Sanctuary Sword",
+   "base": "Runeforged Sanctuary Sword",
    "class": "One Hand Sword",
    "explicits": [
     "Adds 8 to 16 Physical Damage",
@@ -1206,7 +1226,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 19.0,
+       "current": 16.0,
        "need": "T7",
        "need_level": 16,
        "stat": "explicit.stat_3032590688",
@@ -1967,7 +1987,7 @@
         },
         {
          "affix": "suffix",
-         "current": 43.0,
+         "current": 47.0,
          "need": "≥20",
          "need_level": 26,
          "stat": "explicit.stat_4220027924",
@@ -2100,7 +2120,7 @@
          "zh": "#%閃電抗性"
         }
        ],
-       "current": 43.0,
+       "current": 47.0,
        "need": "任一",
        "need_level": 24,
        "stat": null,

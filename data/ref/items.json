@@ -10468,6 +10468,9 @@
      "type": "Greater Charging Rune"
     },
     {
+     "type": "Lesser Charging Rune"
+    },
+    {
      "type": "Charging Rune"
     },
     {
@@ -16543,6 +16546,14 @@
       "unique": true
      },
      "name": "INCOMPLETE",
+     "text": "INCOMPLETE Chain Flail",
+     "type": "Chain Flail"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
+     "name": "INCOMPLETE",
      "text": "INCOMPLETE Light Halberd",
      "type": "Light Halberd"
     },
@@ -16583,14 +16594,6 @@
       "unique": true
      },
      "name": "INCOMPLETE",
-     "text": "INCOMPLETE Chain Flail",
-     "type": "Chain Flail"
-    },
-    {
-     "flags": {
-      "unique": true
-     },
-     "name": "INCOMPLETE",
      "text": "INCOMPLETE Splitting Greataxe",
      "type": "Splitting Greataxe"
     },
@@ -16601,6 +16604,14 @@
      "name": "INCOMPLETE",
      "text": "INCOMPLETE Ritual Sword",
      "type": "Ritual Sword"
+    },
+    {
+     "flags": {
+      "unique": true
+     },
+     "name": "INCOMPLETE",
+     "text": "INCOMPLETE Arched Greataxe",
+     "type": "Arched Greataxe"
     },
     {
      "flags": {
@@ -16633,14 +16644,6 @@
      "name": "INCOMPLETE",
      "text": "INCOMPLETE Bastard Sword",
      "type": "Bastard Sword"
-    },
-    {
-     "flags": {
-      "unique": true
-     },
-     "name": "INCOMPLETE",
-     "text": "INCOMPLETE Arched Greataxe",
-     "type": "Arched Greataxe"
     },
     {
      "flags": {
@@ -17033,16 +17036,16 @@
       "unique": true
      },
      "name": "Runeseeker's Call",
-     "text": "Runeseeker's Call Runic Fork",
-     "type": "Runic Fork"
+     "text": "Runeseeker's Call Runemastered Runic Fork",
+     "type": "Runemastered Runic Fork"
     },
     {
      "flags": {
       "unique": true
      },
      "name": "Runeseeker's Call",
-     "text": "Runeseeker's Call Runemastered Runic Fork",
-     "type": "Runemastered Runic Fork"
+     "text": "Runeseeker's Call Runic Fork",
+     "type": "Runic Fork"
     },
     {
      "flags": {

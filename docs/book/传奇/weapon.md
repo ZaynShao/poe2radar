@@ -1,6 +1,6 @@
 # 传奇装备:weapon
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.1.2.2;trade2 ae45b679fe4e
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.105;repoe 1.0.1.2.3;trade2 a2b52a93951b
 
 注意:本期没有传奇词条文字的数据源(见数据说明卡),这里只有名字和底子。
 
@@ -40,8 +40,8 @@
 | Font of Power | 力量水晶塔 | Omen Sceptre | 徵兆權杖 |
 | Frostbreath | 霜息 | Slim Mace | 纖細之錘 |
 | Fury of the King | 帝王之怒 | Ashbark Talisman | 燼木魔符 |
-| Gatecrasher | — | Sturdy Crossbow | 堅固十字弓 |
-| Goldshaper | — | Construct Hammer | 建造錘 |
+| Gatecrasher | 破門者 | Sturdy Crossbow | 堅固十字弓 |
+| Goldshaper | 塑金者 | Construct Hammer | 建造錘 |
 | Grasp of Undeath | 不死之握 | Galvanic Wand | 電能法杖 |
 | Greentusk | 綠獠牙 | Sanctuary Sword | 聖域之劍 |
 | Guiding Palm | 引導之掌 | Shrine Sceptre | 神殿權杖 |
@@ -131,4 +131,4 @@
 | Windripper | 裂風 | Greatbow | 雙肢弓 |
 | Winter's Bite | 寒冬嚙蝕 | Glass Shank | 玻璃利片 |
 | Wylund's Stake | 威倫德的木樁 | Smithing Hammer | 鍛造錘 |
-| Zalatl's Ire | — | Condemned Talisman | 譴責魔符 |
+| Zalatl's Ire | 札爾特之怒 | Condemned Talisman | 譴責魔符 |

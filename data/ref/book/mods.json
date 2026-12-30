@@ -3300,7 +3300,7 @@
   ],
   "trade_text": "Skills detonated by Detonators deal #% more Damage",
   "weight": null,
-  "zh": null
+  "zh": "由引爆器所引爆的技能會造成#%更多傷害"
  },
  "AssassinCoinLucidDreaming1": {
   "affix": "suffix",
@@ -3797,7 +3797,7 @@
   ],
   "trade_text": "#% of Damage from Hits is taken from your nearest Shade's Life before you",
   "weight": null,
-  "zh": null
+  "zh": "承受擊中傷害的#%會先由離你最近的幽影生命扣除"
  },
  "AssassinCoinPointBlank1": {
   "affix": "suffix",
@@ -6821,7 +6821,7 @@
   ],
   "trade_text": "Spells which do not already consume Power Charges consume a Power Charge if able to deal #% more Damage",
   "weight": null,
-  "zh": null
+  "zh": "原先不會消耗暴擊球的法術若允許，則會消耗一顆暴擊球並造成#%更多傷害"
  },
  "AssassinCoinProtectMeFromHarm1": {
   "affix": "suffix",
@@ -6870,7 +6870,7 @@
   ],
   "trade_text": "Non-Channelling Spells Gain #% of Damage as extra Fire damage for each 100 current Mana you have",
   "weight": null,
-  "zh": null
+  "zh": "你當下每有100魔力，非引導法術會獲得等同於#%傷害的額外火焰傷害"
  },
  "AssassinCoinReactiveGrowth1": {
   "affix": "suffix",
@@ -7986,7 +7986,7 @@
   ],
   "trade_text": "#% of Elemental Damage is taken from Mana before Life",
   "weight": 100,
-  "zh": null
+  "zh": "承受的#%元素傷害在減少生命之前會先減少魔力"
  },
  "AssassinCoinVitalitySiphon1": {
   "affix": "suffix",
@@ -8595,7 +8595,7 @@
   ],
   "trade_text": "Skills deal #% increased Damage per Connected Red Support Gem",
   "weight": null,
-  "zh": "增加#%每個連接的紅色輔助寶石使技能傷害"
+  "zh": "每個連接的紅色輔助寶石都會增加#%技能傷害"
  },
  "AssassinIntegratedEfficiency2": {
   "affix": "suffix",
@@ -8616,7 +8616,7 @@
   ],
   "trade_text": "Skills have #% increased Skill Speed per Connected Green Support Gem",
   "weight": null,
-  "zh": "增加#%每個連接的綠色輔助寶石使技能技能速度"
+  "zh": "每個連接的綠色輔助寶石都會增加#%技能速度"
  },
  "AssassinIntegratedEfficiency3": {
   "affix": "suffix",
@@ -8637,7 +8637,7 @@
   ],
   "trade_text": "Skills have #% increased Critical Hit Chance per Connected Blue Support Gem",
   "weight": null,
-  "zh": "增加#%每個連接的藍色輔助寶石使技能暴擊率"
+  "zh": "每個連接的藍色輔助寶石都會增加#%技能暴擊率"
  },
  "AssassinMotoricImplants1": {
   "affix": "suffix",

@@ -1,6 +1,6 @@
 # Buckler(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.1.2.2;trade2 ae45b679fe4e
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.105;repoe 1.0.1.2.3;trade2 a2b52a93951b
 
 ## 底子
 
@@ -27,7 +27,7 @@
 | Ringed Buckler | 環紋輕盾 | 33 | dexterity 48 intelligence 0 level 33 strength 0 | block 20 evasion 79-79 | — | Buckler#1 |
 | Runeforged Aegis Buckler | 符鍛神禦輕盾 | 61 | dexterity 86 intelligence 0 level 61 strength 0 | block 20 evasion 111-111 | — | Buckler#1 |
 | Runeforged Ancient Buckler | 符鍛遠古輕盾 | 75 | dexterity 107 intelligence 0 level 75 strength 0 | block 20 evasion 155-155 | — | Buckler#1 |
-| Runeforged Array Buckler | — | 59 | dexterity 83 intelligence 0 level 59 strength 0 | block 20 evasion 122-122 | — | Buckler#1 |
+| Runeforged Array Buckler | 符鍛排列輕盾 | 59 | dexterity 83 intelligence 0 level 59 strength 0 | block 20 evasion 122-122 | — | Buckler#1 |
 | Runeforged Bladeguard Buckler | 符鍛刃衛輕盾 | 61 | dexterity 86 intelligence 0 level 61 strength 0 | block 20 evasion 111-111 | — | Buckler#1 |
 | Runeforged Desert Buckler | 符鍛沙漠輕盾 | 80 | dexterity 115 intelligence 0 level 80 strength 0 | block 20 evasion 87-87 | — | Buckler#1 |
 | Runeforged Edged Buckler | 符鍛刃緣輕盾 | 39 | dexterity 56 intelligence 0 level 39 strength 0 | block 20 evasion 92-92 | — | Buckler#1 |
@@ -46,7 +46,7 @@
 | Runeforged Wooden Buckler | 符鍛木頭輕盾 | 5 | dexterity 10 intelligence 0 level 5 strength 0 | block 20 evasion 18-18 | — | Buckler#1 |
 | Runemastered Array Buckler | 符煉排列輕盾 | 60 | dexterity 85 intelligence 0 level 60 strength 0 | block 20 evasion 103-103 | — | Buckler#1 |
 | Runemastered Iron Buckler | 符煉鍛鐵輕盾 | 38 | dexterity 54 intelligence 0 level 38 strength 0 | block 20 evasion 45-45 | — | Buckler#1 |
-| Runemastered Laminate Buckler | — | 65 | dexterity 91 intelligence 0 level 65 strength 0 | evasion 30-30 | — | Buckler#1 |
+| Runemastered Laminate Buckler | 符煉層壓輕盾 | 65 | dexterity 91 intelligence 0 level 65 strength 0 | evasion 30-30 | — | Buckler#1 |
 | Runemastered Leather Buckler | 符煉皮革輕盾 | 38 | dexterity 54 intelligence 0 level 38 strength 0 | block 20 evasion 108-108 | — | Buckler#1 |
 | Runemastered Ornate Buckler | 符煉華麗輕盾 | 55 | dexterity 78 intelligence 0 level 55 strength 0 | block 20 evasion 114-114 | — | Buckler#1 |
 | Runemastered Plated Buckler | 符煉鋼板輕盾 | 38 | dexterity 54 intelligence 0 level 38 strength 0 | block 20 evasion 67-67 | — | Buckler#1 |

@@ -1,6 +1,6 @@
 # Helmet(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.1.2.2;trade2 ae45b679fe4e
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.105;repoe 1.0.1.2.3;trade2 a2b52a93951b
 
 ## 底子
 
@@ -181,7 +181,7 @@
 | Runemastered Beaded Circlet | 符煉串珠頭環 | 38 | dexterity 0 intelligence 54 level 38 strength 0 | energy_shield 24-24 | — | Helmet#1 |
 | Runemastered Brimmed Helm | 符煉邊緣之盔 | 38 | dexterity 31 intelligence 0 level 38 strength 31 | armour 44-44 evasion 39-39 | — | Helmet#2 |
 | Runemastered Chain Tiara | 符煉鎖鍊頭冠 | 40 | dexterity 0 intelligence 58 level 40 strength 0 | energy_shield 62-62 | — | Helmet#1 |
-| Runemastered Closed Helm | — | 55 | dexterity 43 intelligence 0 level 55 strength 43 | armour 115-115 evasion 104-104 | — | Helmet#2 |
+| Runemastered Closed Helm | 符煉緊閉之盔 | 55 | dexterity 43 intelligence 0 level 55 strength 43 | armour 115-115 evasion 104-104 | — | Helmet#2 |
 | Runemastered Corsair Cap | 符煉海盜便帽 | 55 | dexterity 78 intelligence 0 level 55 strength 0 | evasion 202-202 | — | Helmet#6 |
 | Runemastered Covert Hood | 符煉隱蔽兜帽 | 56 | dexterity 79 intelligence 0 level 56 strength 0 | evasion 129-129 | — | Helmet#6 |
 | Runemastered Cowled Helm | 符煉斗篷之盔 | 40 | dexterity 32 intelligence 0 level 40 strength 32 | armour 104-104 evasion 93-93 | — | Helmet#2 |
@@ -194,7 +194,7 @@
 | Runemastered Felt Cap | 符煉毛氈便帽 | 38 | dexterity 54 intelligence 0 level 38 strength 0 | evasion 134-134 | — | Helmet#6 |
 | Runemastered Fierce Greathelm | 符煉兇猛巨盔 | 55 | dexterity 0 intelligence 0 level 55 strength 78 | armour 334-334 | — | Helmet#5 |
 | Runemastered Gold Circlet | 符煉黃金頭環 | 55 | dexterity 0 intelligence 78 level 55 strength 0 | energy_shield 16-16 | — | Helmet#1 |
-| Runemastered Goliath Greathelm | — | 65 | dexterity 0 intelligence 0 level 65 strength 91 | armour 260-260 | — | Helmet#5 |
+| Runemastered Goliath Greathelm | 符煉巨靈巨盔 | 65 | dexterity 0 intelligence 0 level 65 strength 91 | armour 260-260 | — | Helmet#5 |
 | Runemastered Grand Visage | 符煉宏偉面紗 | 65 | dexterity 36 intelligence 36 level 65 strength 36 | armour 95-95 energy_shield 26-26 evasion 87-87 | — | Helmet#8 |
 | Runemastered Guarded Helm | 符煉警惕之盔 | 38 | dexterity 31 intelligence 0 level 38 strength 31 | armour 275-275 evasion 247-247 | — | Helmet#2 |
 | Runemastered Heavy Crown | 符煉沉重之冠 | 55 | dexterity 0 intelligence 43 level 55 strength 43 | armour 77-77 energy_shield 22-22 | — | Helmet#3 |
@@ -205,14 +205,14 @@
 | Runemastered Iron Crown | 符煉鍛鐵之冠 | 38 | dexterity 0 intelligence 31 level 38 strength 31 | armour 72-72 energy_shield 21-21 | — | Helmet#3 |
 | Runemastered Jade Tiara | 符煉翠玉頭冠 | 65 | dexterity 0 intelligence 91 level 65 strength 0 | energy_shield 45-45 | — | Helmet#1 |
 | Runemastered Lace Hood | 符煉綁帶兜帽 | 38 | dexterity 54 intelligence 0 level 38 strength 0 | evasion 90-90 | — | Helmet#6 |
-| Runemastered Lavish Crown | — | 65 | dexterity 0 intelligence 50 level 65 strength 50 | armour 54-54 energy_shield 15-15 | — | Helmet#3 |
+| Runemastered Lavish Crown | 符煉奢華之冠 | 65 | dexterity 0 intelligence 50 level 65 strength 50 | armour 54-54 energy_shield 15-15 | — | Helmet#3 |
 | Runemastered Leatherbound Hood | 符煉皮革兜帽 | 65 | dexterity 91 intelligence 0 level 65 strength 0 | evasion 266-266 | — | Helmet#6 |
 | Runemastered Magus Tiara | 符煉瑪格思頭冠 | 65 | dexterity 0 intelligence 91 level 65 strength 0 | energy_shield 68-68 | — | Helmet#1 |
 | Runemastered Martyr Crown | 符煉殉難之冠 | 40 | dexterity 0 intelligence 32 level 40 strength 32 | armour 66-66 energy_shield 20-20 | — | Helmet#3 |
 | Runemastered Plumed Cap | 符煉羽毛便帽 | 65 | dexterity 91 intelligence 0 level 65 strength 0 | evasion 178-178 | — | Helmet#6 |
 | Runemastered Rusted Greathelm | 符煉鏽蝕巨盔 | 38 | dexterity 0 intelligence 0 level 38 strength 54 | armour 360-360 | — | Helmet#5 |
 | Runemastered Shabby Hood | 符煉破舊兜帽 | 38 | dexterity 54 intelligence 0 level 38 strength 0 | — | — | Helmet#6 |
-| Runemastered Shaded Mask | — | 65 | dexterity 50 intelligence 50 level 65 strength 0 | energy_shield 40-40 evasion 130-130 | — | Helmet#4 |
+| Runemastered Shaded Mask | 符煉陰影之面 | 65 | dexterity 50 intelligence 50 level 65 strength 0 | energy_shield 40-40 evasion 130-130 | — | Helmet#4 |
 | Runemastered Shielded Helm | 符煉庇護之盔 | 55 | dexterity 43 intelligence 0 level 55 strength 43 | armour 107-107 evasion 97-97 | — | Helmet#2 |
 | Runemastered Soldier Greathelm | 符煉士兵巨盔 | 38 | dexterity 0 intelligence 0 level 38 strength 54 | armour 140-140 | — | Helmet#5 |
 | Runemastered Solid Mask | 符煉堅固之面 | 55 | dexterity 43 intelligence 43 level 55 strength 0 | energy_shield 39-39 evasion 125-125 | — | Helmet#4 |

@@ -9,9 +9,9 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-30T16:05:39Z",
+  "fetched_at": "2026-12-30T17:57:40Z",
   "league": "Conquerors of Wraeclast",
-  "level": 92
+  "level": 93
  },
  "current": {
   "Amulet": {
@@ -31,25 +31,6 @@
     "Grants Skill: Level 19 Cloak of Darkness"
    ],
    "name": "Damnation Locket",
-   "rarity": "RARE"
-  },
-  "Belt": {
-   "base": "Rawhide Belt",
-   "class": "Belt",
-   "explicits": [
-    "{fractured}19% increased bonuses gained from right Equipped Ring",
-    "+136 to maximum Life",
-    "+93 to maximum Mana",
-    "15% increased Charm Effect Duration",
-    "+37% to Fire Resistance",
-    "{desecrated}+4% to Thorns Critical Hit Chance"
-   ],
-   "ilvl": 81,
-   "implicits": [
-    "Has 2 Charm Slots",
-    "31% increased Life Recovery from Flasks"
-   ],
-   "name": "Brood Girdle",
    "rarity": "RARE"
   },
   "Body Armour": {
@@ -224,12 +205,12 @@
    "base": "Prospero's Coin",
    "class": "AssassinCoin",
    "explicits": [
-    "19% increased Critical Hit Chance",
-    "+11% to all Elemental Resistances"
+    "8% increased Critical Hit Chance",
+    "Gain 1 Tailwind when you enter Stealth"
    ],
    "ilvl": 82,
    "implicits": [],
-   "name": "Prospero's Coin - Coal Stoker",
+   "name": "Prospero's Coin - Gathering Winds",
    "rarity": "MAGIC"
   },
   "Ring 1": {

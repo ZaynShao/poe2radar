@@ -9,7 +9,7 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-30T13:55:49Z",
+  "fetched_at": "2026-12-30T16:05:39Z",
   "league": "Conquerors of Wraeclast",
   "level": 92
  },
@@ -212,24 +212,24 @@
    "base": "Prospero's Coin",
    "class": "AssassinCoin",
    "explicits": [
-    "19% increased Critical Hit Chance",
-    "+11% to all Elemental Resistances"
-   ],
-   "ilvl": 82,
-   "implicits": [],
-   "name": "Prospero's Coin - Coal Stoker",
-   "rarity": "MAGIC"
-  },
-  "Prospero's Coin 2": {
-   "base": "Prospero's Coin",
-   "class": "AssassinCoin",
-   "explicits": [
     "17% increased Critical Hit Chance",
     "Gain 53% of Evasion Rating as extra Ailment Threshold"
    ],
    "ilvl": 82,
    "implicits": [],
    "name": "Prospero's Coin - Polish That Gear",
+   "rarity": "MAGIC"
+  },
+  "Prospero's Coin 2": {
+   "base": "Prospero's Coin",
+   "class": "AssassinCoin",
+   "explicits": [
+    "19% increased Critical Hit Chance",
+    "+11% to all Elemental Resistances"
+   ],
+   "ilvl": 82,
+   "implicits": [],
+   "name": "Prospero's Coin - Coal Stoker",
    "rarity": "MAGIC"
   },
   "Ring 1": {

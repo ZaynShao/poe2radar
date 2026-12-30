@@ -1,6 +1,6 @@
 #==============================================================================
 # poe2radar 规则层(自动生成,勿手改;改 strategy/ 下的 YAML)
-# strategy-version: 45c2fa080997  rules: 28
+# strategy-version: 79764dcf5c67  rules: 28
 # prices: Conquerors of Wraeclast @ 2026-12-30T08:05:36Z(poe.ninja)
 # 样式 = 类别主色 × 价位档(S/A/B/C,T1/T2/T3 同 S/A/B);图例 reports/filter-legend.html;其余样式来自下方 NeverSink
 #==============================================================================
@@ -222,7 +222,7 @@ Show # poe2radar:price-base-b-i82 tier=B cat=rare conf=price
 
 Show # poe2radar:price-base-c-i82 tier=C cat=rare conf=price
 	Rarity Normal
-	BaseType == "Amber Amulet" "Amethyst Ring" "Blacksteel Sabatons" "Bloodstone Amulet" "Crescent Dagger" "Imperial Greathelm" "Jade Amulet" "Lapis Amulet" "Lunar Amulet" "Obliterator Bow" "Ornate Knife" "Pearl Ring" "Plate Belt" "Prismatic Ring" "Ritual Dagger" "Sapphire Ring" "Spectral Kris" "Storm Dagger" "Topaz Ring" "Tyrant Blade" "Unset Ring" "Vaal Greaves" "Vaal Mitts" "Vile Robe" "Warlord Cuirass"
+	BaseType == "Amber Amulet" "Amethyst Ring" "Azure Amulet" "Blacksteel Sabatons" "Bloodstone Amulet" "Crescent Dagger" "Imperial Greathelm" "Jade Amulet" "Lapis Amulet" "Lunar Amulet" "Obliterator Bow" "Ornate Knife" "Pearl Ring" "Plate Belt" "Prismatic Ring" "Ritual Dagger" "Sapphire Ring" "Spectral Kris" "Storm Dagger" "Tawhoan Tower Shield" "Topaz Ring" "Unset Ring" "Vaal Greaves" "Vaal Mitts" "Vile Robe" "Warlord Cuirass"
 	ItemLevel >= 82
 	SetFontSize 34
 	SetTextColor 192 182 88 230

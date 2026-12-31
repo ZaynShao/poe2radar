@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-30T20:28Z",
+ "checked_at": "2026-12-31T02:06Z",
  "where": "GitHub Actions",
  "results": [
   {
@@ -47,10 +47,8 @@
     "docs/book(权重)"
    ],
    "current": "1797218034",
-   "status": "读取失败",
-   "upstream": "-",
-   "error": "HTTPError: HTTP Error 502: Bad Gateway",
-   "action": "下次检查会再试;连续几天失败要查上游地址是不是变了"
+   "upstream": "1797218034",
+   "status": "最新"
   },
   {
    "id": "ee2-book",
@@ -60,7 +58,7 @@
     "docs/book(繁中名)"
    ],
    "current": "v1.0.104",
-   "upstream": "v1.0.105",
+   "upstream": "v1.0.106",
    "action": "仅更新繁中时用 scripts/book_interim/refresh_ee2_locale.py;其他数据更新见 docs/book/维护.md。",
    "status": "落后"
   },
@@ -75,7 +73,7 @@
     "poe2radar.listings"
    ],
    "current": "a025aebee21c",
-   "upstream": "v1.0.105",
+   "upstream": "v1.0.106",
    "action": "python -m poe2radar.zhdata --commit <上游新标签的提交号>(顺手改 zhdata.py 的 EE2_COMMIT),再跑 pytest 和 python -m poe2radar.shopregex。",
    "status": "落后"
   },
@@ -101,7 +99,7 @@
     "poe2radar.filtergen",
     "poe2radar.sample"
    ],
-   "current": "2026-12-30T14:05Z(6 小时前)",
+   "current": "2026-12-30T14:05Z(12 小时前)",
    "upstream": "≤30 小时",
    "status": "最新"
   },
@@ -113,7 +111,7 @@
     "过滤器价位档",
     "摘要 Divine 锚"
    ],
-   "current": "2026-12-30T14:16Z(6 小时前)",
+   "current": "2026-12-31T02:05Z(0 小时前)",
    "upstream": "≤9 小时",
    "status": "最新"
   },

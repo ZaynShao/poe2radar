@@ -9,7 +9,7 @@
   "ascendancy": null,
   "character": "Zayn_Shao",
   "class": "Shadow1",
-  "fetched_at": "2026-12-31T06:04:23Z",
+  "fetched_at": "2026-12-31T08:03:34Z",
   "league": "Conquerors of Wraeclast",
   "level": 93
  },
@@ -79,27 +79,21 @@
    "rarity": "UNIQUE"
   },
   "Boots": {
-   "base": "Runeforged Wanderer Shoes",
+   "base": "Runemastered Frayed Shoes",
    "class": "Boots",
    "explicits": [
-    "{fractured}Immune to Chill",
-    "+64 to Evasion Rating",
-    "+21 to maximum Energy Shield",
-    "53% increased Evasion and Energy Shield",
-    "+28% to Fire Resistance",
-    "{desecrated}30% increased Movement Speed",
-    "{crafted}60% increased effect of Socketed Augment Items"
+    "10% increased Movement Speed",
+    "+20 to Evasion Rating",
+    "+22 to maximum Energy Shield",
+    "27% increased Damage with Ambushing Skills",
+    "10% increased Movement Speed while in Stealth"
    ],
-   "ilvl": 80,
+   "ilvl": 81,
    "implicits": [
-    "{enchant}{rune}8% increased Movement Speed",
-    "{enchant}{rune}28% increased Armour, Evasion and Energy Shield",
-    "{enchant}{rune}Bonded: +32 to maximum Life",
-    "{enchant}{rune}Bonded: +32 to maximum Mana",
-    "{enchant}{rune}Bonded: 16% increased Cooldown Recovery Rate"
+    "5% increased Movement Speed"
    ],
-   "name": "Vengeance Pace",
-   "rarity": "RARE"
+   "name": "Nightwalker",
+   "rarity": "UNIQUE"
   },
   "Charm 1": {
    "base": "Staunching Charm",
@@ -156,15 +150,18 @@
    "rarity": "MAGIC"
   },
   "Flask 2": {
-   "base": "Gargantuan Mana Flask",
+   "base": "Transcendent Mana Flask",
    "class": "ManaFlask",
    "explicits": [
-    "This Flask cannot be Used but applies its Effect constantly",
-    "74% reduced Amount Recovered"
+    "289% increased Amount Recovered",
+    "70% reduced Recovery rate",
+    "56% reduced maximum Charges",
+    "Lose 5% Life per second while you have no Runic Ward during Effect",
+    "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
    ],
-   "ilvl": 79,
+   "ilvl": 81,
    "implicits": [],
-   "name": "Lavianga's Spirits",
+   "name": "Uhtred's Chalice",
    "rarity": "UNIQUE"
   },
   "Gloves": {
@@ -175,7 +172,7 @@
     "{fractured}Adds 1 to 38 Lightning damage to Attacks",
     "{fractured}+27% to Lightning Resistance",
     "Adds 16 to 23 Physical Damage to Attacks",
-    "+33% to Cold Resistance",
+    "+31% to Fire Resistance",
     "{desecrated}29% increased Critical Hit Chance"
    ],
    "ilvl": 80,
@@ -881,7 +878,7 @@
      "mods": [
       {
        "affix": "prefix",
-       "current": 30.0,
+       "current": 10.0,
        "need": "≥20",
        "need_level": 33,
        "stat": "explicit.stat_2250533757",
@@ -1086,7 +1083,7 @@
        "any_of": [
         {
          "affix": "prefix",
-         "current": null,
+         "current": 289.0,
          "need": "T8",
          "need_level": 1,
          "stat": "explicit.stat_700317374",
@@ -1184,7 +1181,7 @@
          "zh": "每秒獲得#充能"
         }
        ],
-       "current": null,
+       "current": 289.0,
        "need": "任一",
        "need_level": 1,
        "stat": null,

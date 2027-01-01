@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-01T08:06Z",
+ "checked_at": "2027-01-01T08:56Z",
  "where": "GitHub Actions",
  "results": [
   {
@@ -99,7 +99,7 @@
     "poe2radar.filtergen",
     "poe2radar.sample"
    ],
-   "current": "2027-01-01T02:05Z(6 小时前)",
+   "current": "2027-01-01T02:05Z(7 小时前)",
    "upstream": "≤30 小时",
    "status": "最新"
   },
@@ -111,7 +111,7 @@
     "过滤器价位档",
     "摘要 Divine 锚"
    ],
-   "current": "2027-01-01T08:05Z(0 小时前)",
+   "current": "2027-01-01T08:05Z(1 小时前)",
    "upstream": "≤9 小时",
    "status": "最新"
   },
@@ -147,8 +147,8 @@
     "poe2radar.simulate(Mac 本机)"
    ],
    "current": "3d6df1a6",
-   "upstream": "20bed7d779d5",
-   "note": "上游比我们多 181 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。",
+   "upstream": "fcd1c1804309",
+   "note": "上游比我们多 186 个提交。PoB2 dev 有新提交,但 Mac 引擎是 pob4agents 发布包里的 PoB2 快照,要等 pob4agents 出新版再升级(上面 pob4agents 那条会先变成“落后”)。",
    "status": "等上游"
   },
   {

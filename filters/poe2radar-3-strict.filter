@@ -1,6 +1,6 @@
 #==============================================================================
 # poe2radar 规则层(自动生成,勿手改;改 strategy/ 下的 YAML)
-# strategy-version: 8ba4a39d4b91  rules: 28
+# strategy-version: 844b9daef302  rules: 28
 # prices: Conquerors of Wraeclast @ 2027-01-01T14:05:52Z(poe.ninja)
 # 样式 = 类别主色 × 价位档(S/A/B/C,T1/T2/T3 同 S/A/B);图例 reports/filter-legend.html;其余样式来自下方 NeverSink
 #==============================================================================
@@ -212,7 +212,7 @@ Show # poe2radar:price-unique-c tier=C cat=unique conf=price
 
 Show # poe2radar:price-base-b-i82 tier=B cat=rare conf=price
 	Rarity Normal
-	BaseType == "Gold Amulet" "Gold Ring" "Solar Amulet" "Stellar Amulet" "Utility Belt"
+	BaseType == "Gold Amulet" "Gold Ring" "Solar Amulet" "Stellar Amulet" "Utility Belt" "Vile Robe"
 	ItemLevel >= 82
 	SetFontSize 38
 	SetTextColor 240 228 110 255
@@ -222,7 +222,7 @@ Show # poe2radar:price-base-b-i82 tier=B cat=rare conf=price
 
 Show # poe2radar:price-base-c-i82 tier=C cat=rare conf=price
 	Rarity Normal
-	BaseType == "Amber Amulet" "Amethyst Ring" "Ancestral Tiara" "Azure Amulet" "Blacksteel Sabatons" "Bloodstone Amulet" "Crescent Dagger" "Imperial Greathelm" "Lapis Amulet" "Lunar Amulet" "Obliterator Bow" "Ornate Knife" "Pearl Ring" "Plate Belt" "Prismatic Ring" "Ritual Dagger" "Ruby Ring" "Sapphire Ring" "Sirenscale Gloves" "Spectral Kris" "Storm Dagger" "Tawhoan Tower Shield" "Topaz Ring" "Unset Ring" "Vile Robe"
+	BaseType == "Amber Amulet" "Amethyst Ring" "Ancestral Tiara" "Azure Amulet" "Bloodstone Amulet" "Crescent Dagger" "Imperial Greathelm" "Lapis Amulet" "Lunar Amulet" "Obliterator Bow" "Ornate Knife" "Pearl Ring" "Plate Belt" "Prismatic Ring" "Ritual Dagger" "Ruby Ring" "Sapphire Ring" "Sirenscale Gloves" "Spectral Kris" "Storm Dagger" "Tawhoan Tower Shield" "Topaz Ring"
 	ItemLevel >= 82
 	SetFontSize 34
 	SetTextColor 192 182 88 230

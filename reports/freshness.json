@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-01T08:56Z",
+ "checked_at": "2027-01-01T14:06Z",
  "where": "GitHub Actions",
  "results": [
   {
@@ -99,7 +99,7 @@
     "poe2radar.filtergen",
     "poe2radar.sample"
    ],
-   "current": "2027-01-01T02:05Z(7 小时前)",
+   "current": "2027-01-01T02:05Z(12 小时前)",
    "upstream": "≤30 小时",
    "status": "最新"
   },
@@ -111,7 +111,7 @@
     "过滤器价位档",
     "摘要 Divine 锚"
    ],
-   "current": "2027-01-01T08:05Z(1 小时前)",
+   "current": "2027-01-01T14:05Z(0 小时前)",
    "upstream": "≤9 小时",
    "status": "最新"
   },
@@ -158,10 +158,9 @@
     "research/data/shadow_passive_tree_1_0.json",
     "research/assassin_dmg_model.py"
    ],
-   "current": "d50d1f8d2e02",
+   "current": "1b53211f5209",
    "upstream": "1b53211f5209",
-   "action": "下载 PoB2 dev 新的 src/TreeData/1_0/tree.lua,用 research/extract_shadow_tree.py 重新生成 research/data/shadow_passive_tree_1_0.json, 重跑 research/assassin_dmg_model.py 看结论变没变,再把这里的 current 改成新文件的 sha256。",
-   "status": "落后"
+   "status": "最新"
   }
  ]
 }

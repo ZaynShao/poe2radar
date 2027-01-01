@@ -1,7 +1,7 @@
 # 数据新鲜度
 
-- 检查时间:2027-01-01T08:56Z(在 GitHub Actions 上跑;登记表 data/ref/sources.yaml,程序 poe2radar/freshness.py)
-- 结果:落后 8 个、等上游 1 个、最新 4 个
+- 检查时间:2027-01-01T14:06Z(在 GitHub Actions 上跑;登记表 data/ref/sources.yaml,程序 poe2radar/freshness.py)
+- 结果:落后 7 个、等上游 1 个、最新 5 个
 
 ## 要处理
 
@@ -19,8 +19,6 @@
   - 怎么办:neversink-watch 会自动开 bot/neversink-<版本> 分支和 PR;审核白装底子增减后合并。没开就从该分支开 PR(AGENTS.md 第 4 条)。
 - **Mac 模拟引擎 pob4agents**(落后):我们 0.2.19,上游 0.3.2。
   - 怎么办:在 Mac 上按 mac/README.md「模拟引擎 pob4agents 升级」装新版(先验签名和 SHA256), 装在 ~/.local/share/pob4agents2;然后把这里的 current 和下面 pob2-engine 的 current 改成新版本。
-- **暗影天赋树数据(伤害模型用)**(落后):我们 d50d1f8d2e02,上游 1b53211f5209。
-  - 怎么办:下载 PoB2 dev 新的 src/TreeData/1_0/tree.lua,用 research/extract_shadow_tree.py 重新生成 research/data/shadow_passive_tree_1_0.json, 重跑 research/assassin_dmg_model.py 看结论变没变,再把这里的 current 改成新文件的 sha256。
 
 ## 等上游
 
@@ -32,6 +30,7 @@
 |---|---|---|
 | 说明书过渡做法用的 PoB2 词条表 | 7d50c53db7b3 | 7d50c53db7b3 |
 | 说明书词缀权重(Craft of Exile) | 1797218034 | 1797218034 |
-| 交易网站元数据(items/stats/filters/leagues/static) | 2027-01-01T02:05Z(7 小时前) | ≤30 小时 |
-| poe.ninja 价格快照 | 2027-01-01T08:05Z(1 小时前) | ≤9 小时 |
+| 交易网站元数据(items/stats/filters/leagues/static) | 2027-01-01T02:05Z(12 小时前) | ≤30 小时 |
+| poe.ninja 价格快照 | 2027-01-01T14:05Z(0 小时前) | ≤9 小时 |
+| 暗影天赋树数据(伤害模型用) | 1b53211f5209 | 1b53211f5209 |
 

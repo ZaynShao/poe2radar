@@ -144,7 +144,7 @@ sources:
   - id: passive-tree
     name: 暗影天赋树数据(伤害模型用)
     used_by: [research/data/shadow_passive_tree_1_0.json, research/assassin_dmg_model.py]
-    current: {value: c03a9d305b8113aec2664d7072e75185a91288abf1f72e0dadb0c561f1f9066e}
+    current: {value: d50d1f8d2e02a82bbde7a108ca5f6bdd63c1a1a353993c98021290bc75bce6f5}
     upstream: {kind: url_sha256, url: "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/TreeData/1_0/tree.lua"}
     refresh: >-
       下载 PoB2 dev 新的 src/TreeData/1_0/tree.lua,用 research/extract_shadow_tree.py 重新生成 research/data/shadow_passive_tree_1_0.json,

@@ -7,7 +7,7 @@ name: filter
 
 on:
   pull_request:
-    paths: ["strategy/**", "poe2radar/**", "tests/**", "scripts/**", "data/ref/**", "docs/kb/**", "data/research/**", ".github/workflows/filter.yml"]
+    paths: ["strategy/**", "poe2radar/**", "tests/**", "scripts/**", "data/ref/**", "docs/kb/**", "docs/guides/**", "data/research/**", ".github/workflows/filter.yml"]
   push:
     branches: [main]
     paths: ["strategy/**", "scripts/neversink.ref", "data/ref/items.json", "data/builds/**", "docs/kb/**", "data/research/**", ".github/workflows/filter.yml"]

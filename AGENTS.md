@@ -19,6 +19,7 @@
 - `data/templates/<联赛>/latest.json`:程序对每个模板的抽样结果、建议标价和市场闸状态;`data/listings/`:用户自己的公开挂单;`data/prices/`、`data/cx/`:公开价格快照。都由程序写,不要手改。
 - `reports/digest/<日期>.md`:程序每天生成的数据摘要,**你每天先读它**;`reports/brief/<日期>.md`:你写给用户的简报。
 - `reports/stash-regex.md`:按价位档的仓库搜索正则(程序生成);`reports/shop-regex.md`:按装备门槛表每个换装点生成的开荒 NPC 商店正则(每个换装点一条全品类合并版 + 各部位严格版,繁中、英文各一,外加匕首跨换装点合并版;程序生成,`poe2radar/shopregex.py`);`data/ref/zh-Hant.json`:繁中识别对照表(来自开源查价器 EE2,固定提交,见 `poe2radar/zhdata.py`);`poe2radar/appraise.py`:单件查价核心(PC 热键工具和你的备选查价共用)。
+- `docs/guides/`:长期维护的速查页(词缀价值表、价格速查、搜索正则等用户会反复查的内容)。单文件繁体 HTML,固定文件名、原地更新;git 是正本,NAS 手册目录 `poe2radar/guide/` 放同名副本,上传后回读校验,不动手册首页。页面里的正则由 `tests/test_guides.py` 对着繁中对照表检查。用户 2026-12-20 决定:这类内容以后都按这个方式维护,约定见 `docs/guides/README.md`。
 - `docs/book/`:PoE2 说明书(装备底子与词缀分档、通货道具、传奇、宝石、做装机制、补丁变更)。**回答“这是什么/这条词缀几档/这个底子能出什么”前先查它**;能运行程序时用 `python -m poe2radar.ask <工具>`(本机 MCP `poe2radar` 同样的工具)。先读 `docs/book/数据说明卡.md` 的“已知的坑”。
 - **引擎原始数据（本机只读）**：说明书缺少技能完整说明、符文部位效果、独有词条或底子固有词条时，查本机安装的 `~/.local/share/pob4agents2/engine/PoE2/Data/`（如 `Skills/`、`ModRunes.lua`、`ModItemExclusive.lua`、`Bases/`、`Misc.lua`）。引用注明游戏版本、实际安装引擎的版本或提交（见安装清单）、文件与字段；`data/ref/sources.yaml` 是登记，不代替实查。词条存在不等于能定位所属物品，也不等于客户端已实现或 PoB 已模拟。来源冲突时分开记载并标明取舍，未裁决就保留为待核；不把旧模板、操作限制的缺失或引擎未实现当作反证。
 

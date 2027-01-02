@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>配装板</title>
+<style>
+  :root { --bg:#0f1114; --panel:#171a1f; --panel2:#1e2228; --line:#2c323b; --fg:#d9dce1; --mute:#8b929c; --gold:#d0aa5c;
+          --green:#5fbf7a; --amber:#e3a53f; --cyan:#4cc9dc; --red:#e57373; --purple:#b594ff; --blue:#7fa8ff;
+          --rare:#f0dc82; --magic:#8f9dff; --unique:#e08a3c; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font: 14.5px/1.6 -apple-system, "PingFang SC", "Helvetica Neue", sans-serif; }
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 18px 16px 120px; }
+  h1 { font-size: 21px; margin: 0 0 2px; }
+  h2 { font-size: 15px; margin: 0 0 10px; color: var(--gold); font-weight: 600; letter-spacing: .5px; }
+  .meta { color: var(--mute); font-size: 12.5px; }
+  .warnbar { margin: 10px 0 0; padding: 8px 12px; border: 1px solid var(--line); border-left: 3px solid var(--amber); background: var(--panel); border-radius: 4px; font-size: 13px; color: var(--mute); }
+  .tabs { display:flex; flex-wrap:wrap; gap:8px; margin: 16px 0 6px; align-items:center; }
+  .tabs button { background: var(--panel); color: var(--fg); border:1px solid var(--line); padding: 7px 14px; border-radius: 6px; font: inherit; cursor:pointer; }
+  .tabs button.on { border-color: var(--gold); color: var(--gold); background: var(--panel2); }
+  .tabs .sep { width:1px; height:22px; background: var(--line); margin: 0 4px; }
+  .tabs .lab { color: var(--mute); font-size: 12.5px; }
+  .blurb { color: var(--fg); margin: 6px 0 12px; }
+  .hero { display:flex; flex-wrap:wrap; gap:10px; margin: 0 0 14px; }
+  .hero .card { background: var(--panel); border:1px solid var(--line); border-radius:6px; padding: 8px 14px; min-width: 150px; }
+  .hero .k { color: var(--mute); font-size: 12px; }
+  .hero .v { font-size: 20px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .hero .d { font-size: 12.5px; color: var(--green); }
+  .cols { display:grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, .95fr); gap: 14px; align-items:start; }
+  @media (max-width: 1050px) { .cols { grid-template-columns: 1fr; } }
+  .panel { background: var(--panel); border:1px solid var(--line); border-radius: 8px; padding: 12px; }
+  /* 装备格 */
+  .doll { display:grid; gap:8px; grid-template-columns: repeat(3, minmax(0,1fr));
+          grid-template-areas: "w1 helm w2" "ring1 body ring2" "gloves amu boots" "f1 belt f2" "c1 c2 c3"; }
+  @media (max-width: 560px) { .doll { grid-template-columns: repeat(2, minmax(0,1fr)); grid-template-areas: none; } .doll .tile { grid-area: auto !important; } }
+  .slot { flex-wrap: wrap; }
+  .tile { background: var(--panel2); border:1px solid var(--line); border-radius: 6px; padding: 7px 8px; min-height: 92px; cursor:pointer; position:relative; overflow:hidden; }
+  .tile:hover, .tile.sel { border-color: var(--gold); }
+  .tile.market { border-left: 3px solid var(--green); } .tile.target { border-left: 3px solid var(--amber); } .tile.keep { border-left: 3px solid #3a414c; }
+  .tile.empty { opacity:.35; cursor:default; }
+  .slot { font-size: 11.5px; color: var(--mute); display:flex; justify-content:space-between; gap:6px; }
+  .chip { font-size: 11px; padding: 0 6px; border-radius: 9px; border:1px solid currentColor; white-space:nowrap; line-height: 1.5; }
+  .chip.market { color: var(--green); } .chip.target { color: var(--amber); } .chip.keep { color: #6c7480; } .chip.add { color: var(--green); } .chip.drop { color: var(--red); } .chip.kb { color: var(--purple); }
+  .iname { font-weight:600; font-size: 13.5px; line-height:1.35; margin-top:2px; }
+  .r-RARE { color: var(--rare); } .r-MAGIC { color: var(--magic); } .r-UNIQUE { color: var(--unique); } .r-NORMAL { color: var(--fg); }
+  .ibase { font-size: 12px; color: var(--mute); }
+  .imods { font-size: 11.5px; color: #aab1bb; margin-top: 3px; line-height:1.45; }
+  .imods div { white-space: nowrap; overflow:hidden; text-overflow: ellipsis; }
+  /* 技能 */
+  .grp { background: var(--panel2); border:1px solid var(--line); border-radius: 6px; padding: 7px 9px; margin-bottom: 7px; }
+  .grp.main { border-color: #5a4a26; }
+  .grp.drop { opacity:.45; } .grp.kb { border-style: dashed; border-color: var(--purple); }
+  .ghead { display:flex; flex-wrap:wrap; align-items:baseline; gap: 6px; }
+  .gname { font-weight:600; } .gen { color: var(--mute); font-size: 12px; } .glv { font-variant-numeric: tabular-nums; font-size: 12.5px; color: var(--gold); }
+  .grole { color: var(--mute); font-size: 12px; margin-left:auto; }
+  .sups { display:flex; flex-wrap:wrap; gap:5px; margin-top:5px; }
+  .sup { font-size: 12.5px; padding: 2px 8px; border-radius: 4px; border:1px solid var(--line); background:#12151a; cursor:pointer; }
+  .sup.c-r { border-left: 3px solid #d9644f; } .sup.c-g { border-left: 3px solid #62b86a; } .sup.c-b { border-left: 3px solid #5b8fe0; }
+  .sup.add { border-color: var(--green); color: var(--green); } .sup.drop { text-decoration: line-through; opacity:.55; }
+  .gflag { font-size: 12px; color: var(--amber); margin-top: 5px; }
+  /* 面板 */
+  table.st { width:100%; border-collapse: collapse; font-size: 13px; table-layout: fixed; }
+  table.st col.c1 { width: 44%; } table.st col.c2 { width: 33%; } table.st col.c3 { width: 23%; }
+  table.st td.n .small { white-space: normal; }
+  table.st td, table.st th { padding: 4px 6px; border-bottom: 1px solid var(--line); text-align:left; vertical-align: top; }
+  table.st th { color: var(--mute); font-weight: 400; font-size: 12px; }
+  table.st td.n { text-align:right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .up { color: var(--green); } .down { color: var(--red); } .mute { color: var(--mute); } .amber { color: var(--amber); } .small { font-size: 12px; color: var(--mute); }
+  ul.warns { margin: 8px 0 0; padding-left: 18px; font-size: 12.5px; color: var(--amber); }
+  /* 天赋树 */
+  .treewrap { display:grid; grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr); gap: 14px; margin-top: 14px; }
+  @media (max-width: 1050px) { .treewrap { grid-template-columns: 1fr; } }
+  .cv { position:relative; background:#0b0d10; border:1px solid var(--line); border-radius: 8px; overflow:hidden; height: 600px; touch-action: none; }
+  .cv canvas { width:100%; height:100%; display:block; cursor: grab; }
+  .cv .btns { position:absolute; left:8px; top:8px; display:flex; gap:6px; flex-wrap:wrap; }
+  .cv .btns button { background: rgba(23,26,31,.92); color: var(--fg); border:1px solid var(--line); border-radius: 5px; padding: 4px 9px; font: inherit; font-size: 12.5px; cursor:pointer; }
+  .legend { position:absolute; left:8px; bottom:8px; font-size: 12px; color: var(--mute); background: rgba(15,17,20,.85); padding: 4px 8px; border-radius: 5px; display:flex; gap:12px; flex-wrap:wrap; }
+  .dot { display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:4px; vertical-align: -1px; }
+  #tip { position:absolute; pointer-events:none; background: rgba(20,23,28,.97); border:1px solid var(--gold); border-radius:6px; padding: 7px 10px; font-size: 12.5px; max-width: 300px; display:none; z-index: 5; }
+  #tip b { color: var(--rare); }
+  .step { background: var(--panel2); border:1px solid var(--line); border-radius: 6px; padding: 7px 9px; margin-bottom: 7px; cursor:pointer; }
+  .step:hover { border-color: var(--cyan); }
+  .step .no { display:inline-block; min-width: 46px; color: var(--cyan); font-variant-numeric: tabular-nums; font-weight:600; }
+  .asc div.a { padding: 4px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
+  /* 详情 */
+  #detail { position: fixed; right: 16px; bottom: 16px; width: min(460px, calc(100vw - 32px)); max-height: 62vh; overflow:auto; background: #14171c; border:1px solid var(--gold); border-radius: 8px; padding: 12px 14px; box-shadow: 0 10px 40px rgba(0,0,0,.6); display:none; z-index: 20; }
+  #detail .x { position:absolute; right:8px; top:6px; background:none; border:none; color: var(--mute); font-size: 20px; cursor:pointer; }
+  #detail h3 { margin: 0 24px 2px 0; font-size: 15px; }
+  #detail .m { margin: 2px 0; font-size: 13px; } #detail .m .en { color: var(--mute); font-size: 11.5px; display:block; }
+  #detail .m.implicit { color: #9fb4d8; } #detail .m.rune { color: #8ecfc0; }
+  #detail .note { margin-top: 8px; padding: 8px 10px; background: var(--panel2); border-left: 3px solid var(--gold); border-radius: 4px; font-size: 13px; }
+  #detail .was { margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--line); color: var(--mute); font-size: 12.5px; }
+  footer { margin-top: 22px; color: var(--mute); font-size: 12.5px; }
+  footer li { margin: 3px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1 id="title"></h1>
+  <div class="meta" id="meta"></div>
+  <div class="warnbar">这是 Claude Code 按用户点名做的<b>提案</b>,天赋路线和成套配法待 Dot 复核。数字是本机模拟引擎整套算出来的,<b>没有和游戏面板校准</b>,只适合看“这套比现在高多少”。引擎不算:月神强化、日蚀、Shade 冲刺、捷的爆炸、裂碎刺刃、任务奖励。</div>
+
+  <div class="tabs" id="tabs"></div>
+  <div class="blurb" id="blurb"></div>
+  <div class="hero" id="hero"></div>
+
+  <div class="cols">
+    <div class="panel"><h2>装备</h2><div class="doll" id="doll"></div>
+      <div class="small" style="margin-top:8px"><span class="chip keep">不动</span> 现有装备 · <span class="chip market">实物</span> 交易站取样时真实挂着的 · <span class="chip target">目标</span> 按说明书档位构造,照这个词条去找。点任意一格看全部词条和依据。</div></div>
+    <div class="panel"><h2>技能</h2><div id="skills"></div>
+      <div class="small"><span class="chip add">加</span> 新加的辅助(要先有孔) · <span class="chip drop">拆</span> · <span class="chip kb">知识库</span> 引擎不算、按 Dot 的知识库列的。点辅助看依据。</div></div>
+    <div class="panel"><h2>面板(引擎口径)</h2><div id="stats"></div></div>
+  </div>
+
+  <div class="treewrap">
+    <div class="cv" id="cvbox"><canvas id="cv"></canvas>
+      <div class="btns"><button id="bFit">看已点和建议</button><button id="bAll">看全图</button><button id="bIn">放大</button><button id="bOut">缩小</button></div>
+      <div class="legend"><span><span class="dot" style="background:#d0aa5c"></span>已点</span><span><span class="dot" style="background:#4cc9dc"></span>建议新点(数字是顺序)</span><span><span class="dot" style="background:#3a404a"></span>未点</span><span>拖动平移 · 滚轮或双指缩放 · 悬停或点一下看说明</span></div>
+      <div id="tip"></div></div>
+    <div>
+      <div class="panel"><h2>天赋:接下来怎么点</h2><div id="steps"></div></div>
+      <div class="panel asc" style="margin-top:14px"><h2>升华(刺客)</h2><div id="asc"></div></div>
+    </div>
+  </div>
+
+  <footer><ul>
+    <li><b>首领口径</b>是引擎默认的敌人(顶级首领:高护甲、50% 元素抗性、要命中值);<b>普通怪</b>是把敌人改成普通怪。你在剧情里打的怪介于两者之间。</li>
+    <li><b>冻结生效时</b>:假设最近冻结过敌人,霜咬 II 的增益在。能不能冻住取决于月之匕首的月神强化,引擎不算,要在游戏里看。</li>
+    <li>抗性显示的是<b>装备合计</b>(没扣章节惩罚,也没加任务奖励);终局惩罚是 −60%,合计到 135 才满 75%。</li>
+    <li>词条的繁中写法来自仓库的繁中对照表(EE2),对不上的保留英文;天赋节点是引擎里的英文原文。</li>
+    <li id="src"></li>
+  </ul></footer>
+</div>
+<div id="detail"><button class="x" id="dx">×</button><div id="dbody"></div></div>
+
+<script>
+const DATA = /*__DATA__*/null;
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const fmt = (n) => (n == null ? "—" : Math.round(n).toLocaleString("en-US"));
+const SK = { "Shadow Assault": "暗影突袭", "Blade of Night": "夜刃" };
+const TAG = { keep: "不动", market: "实物", target: "目标", add: "加", drop: "拆", kb: "知识库" };
+const AREA = { "Weapon 1": "w1", "Weapon 2": "w2", "Helmet": "helm", "Body Armour": "body", "Gloves": "gloves", "Boots": "boots", "Amulet": "amu",
+  "Ring 1": "ring1", "Ring 2": "ring2", "Belt": "belt", "Flask 1": "f1", "Flask 2": "f2", "Charm 1": "c1", "Charm 2": "c2", "Charm 3": "c3" };
+const NOW = DATA.loadouts[0];
+let cur = null;
+
+// ---------- 标签页 ----------
+const stages = [...new Set(DATA.loadouts.map((l) => l.stage))];
+function pick(stage, variant) {
+  const ls = DATA.loadouts.filter((l) => l.stage === stage);
+  cur = ls.find((l) => l.variant === variant) || ls.find((l) => l.recommended) || ls[0];
+  render();
+}
+function renderTabs() {
+  const ls = DATA.loadouts.filter((l) => l.stage === cur.stage);
+  let h = '<span class="lab">阶段</span>' + stages.map((s) => `<button data-s="${esc(s)}" class="${s === cur.stage ? "on" : ""}">${esc(s)}</button>`).join("");
+  if (ls.length > 1) h += '<span class="sep"></span><span class="lab">主手方案</span>' + ls.map((l) => `<button data-v="${esc(l.variant)}" class="${l === cur ? "on" : ""}">${esc(l.variant)}${l.recommended ? "(你现在的路线)" : ""}</button>`).join("");
+  $("#tabs").innerHTML = h;
+  $("#tabs").querySelectorAll("button[data-s]").forEach((b) => (b.onclick = () => pick(b.dataset.s)));
+  $("#tabs").querySelectorAll("button[data-v]").forEach((b) => (b.onclick = () => pick(cur.stage, b.dataset.v)));
+}
+
+// ---------- 装备 ----------
+function modText(m) { return m.zh || m.en; }
+function renderDoll() {
+  const h = Object.keys(AREA).map((slot) => {
+    const it = cur.items[slot];
+    if (!it) return `<div class="tile empty" style="grid-area:${AREA[slot]}"><div class="slot"><span>${esc(slot)}</span></div><div class="ibase">空</div></div>`;
+    const key = it.mods.filter((m) => m.kind === "explicit").slice(0, 4);
+    return `<div class="tile ${it.tag}" style="grid-area:${AREA[slot]}" data-slot="${esc(slot)}">
+      <div class="slot"><span>${esc(it.slot_zh)}</span><span class="chip ${it.tag}">${TAG[it.tag]}${it.price ? " · " + esc(it.price.replace("chaos", "混沌")) : ""}</span></div>
+      <div class="iname r-${it.rarity}">${esc(it.tag === "target" ? it.title : it.name_zh || it.name)}</div>
+      <div class="ibase">${esc(it.rarity === "RARE" || it.rarity === "UNIQUE" ? (it.base_zh || it.base) + (it.base_zh ? " " + it.base : "") : "")}${it.ilvl ? " · 物等 " + it.ilvl : ""}</div>
+      <div class="imods">${key.map((m) => `<div>${esc(modText(m))}</div>`).join("")}${it.mods.filter((m) => m.kind === "explicit").length > 4 ? "<div>…</div>" : ""}</div></div>`;
+  }).join("");
+  $("#doll").innerHTML = h;
+  $("#doll").querySelectorAll(".tile[data-slot]").forEach((t) => (t.onclick = () => showItem(t.dataset.slot)));
+}
+function modsHtml(it) {
+  return it.mods.map((m) => `<div class="m ${m.kind}">${m.kind === "rune" ? "〔符文〕" : m.kind === "implicit" ? "〔固有〕" : ""}${esc(modText(m))}${m.flags.length ? " <span class='small'>(" + m.flags.join("、").replace("fractured", "破裂").replace("desecrated", "亵渎").replace("crafted", "工艺") + ")</span>" : ""}${m.zh ? `<span class="en">${esc(m.en)}</span>` : ""}</div>`).join("");
+}
+function showItem(slot) {
+  const it = cur.items[slot];
+  let h = `<h3 class="r-${it.rarity}">${esc(it.tag === "target" ? it.title : it.name_zh || it.name)}</h3>
+    <div class="small">${esc(it.slot_zh)} · <span class="chip ${it.tag}">${TAG[it.tag]}</span> ${esc(it.tag === "target" ? "" : it.name)} ${esc(it.base_zh || "")} ${esc(it.base)}${it.ilvl ? " · 物品等级 " + it.ilvl : ""}${it.quality ? " · 品质 " + esc(it.quality) : ""}</div>`;
+  if (it.price) h += `<div class="small">取样价 ${esc(it.price.replace("chaos", "混沌"))} · ${esc(it.src || "")}</div>`;
+  h += `<div style="margin-top:8px">${modsHtml(it)}</div>`;
+  if (it.runes && it.runes.length) h += `<div class="small">镶嵌:${esc(it.runes.join("、"))}</div>`;
+  if (it.note) h += `<div class="note">${esc(it.note)}</div>`;
+  if (it.tag === "keep" && !it.note) h += `<div class="note">这一格这个阶段不用动。</div>`;
+  if (it.was) h += `<div class="was">换下来的:<b class="r-${it.was.rarity}">${esc(it.was.name)}</b> ${esc(it.was.base_zh || it.was.base)}${it.was.ilvl ? "(物品等级 " + it.was.ilvl + ")" : ""}<div style="margin-top:4px">${it.was.mods.map((m) => `<div>${esc(modText(m))}</div>`).join("")}</div></div>`;
+  openDetail(h);
+}
+
+// ---------- 技能 ----------
+function renderSkills() {
+  $("#skills").innerHTML = cur.skills.map((g, gi) => {
+    const lv = g.level == null ? "" : g.level_was ? `<span class="glv">${g.level_was} → ${g.level} 级</span>` : `<span class="glv">${g.level} 级</span>`;
+    const tag = g.tag === "drop" ? '<span class="chip drop">拆掉</span>' : g.tag === "add" ? '<span class="chip add">新增</span>' : g.tag === "kb" ? '<span class="chip kb">知识库</span>' : "";
+    const sups = g.supports.map((s, si) => `<span class="sup c-${s.color || ""} ${s.tag}" data-g="${gi}" data-s="${si}">${s.tag === "add" ? "＋" : ""}${esc(s.zh || s.name)}</span>`).join("");
+    return `<div class="grp ${g.main ? "main" : ""} ${g.tag}"><div class="ghead"><span class="gname">${esc(g.zh || g.name)}</span><span class="gen">${esc(g.name)}</span>${lv}${tag}<span class="grole">${esc(g.role || "")}</span></div>
+      ${sups ? `<div class="sups">${sups}</div>` : ""}${g.flag ? `<div class="gflag">${esc(g.flag)}</div>` : ""}</div>`;
+  }).join("");
+  $("#skills").querySelectorAll(".sup").forEach((el) => (el.onclick = () => {
+    const g = cur.skills[+el.dataset.g], s = g.supports[+el.dataset.s];
+    openDetail(`<h3>${esc(s.zh || s.name)} <span class="small">${esc(s.name)}</span></h3><div class="small">连在 ${esc(g.zh || g.name)} 上 · <span class="chip ${s.tag}">${TAG[s.tag]}</span></div>
+      <div class="note">${esc(s.note || (s.tag === "keep" ? "现有的辅助,这个阶段不动。" : "见方案说明。"))}</div>`);
+  }));
+}
+
+// ---------- 面板 ----------
+function mult(a, b) { if (!b || a == null) return ""; const r = a / b; return `<span class="${r >= 1.005 ? "up" : r <= 0.995 ? "down" : "mute"}">×${r.toFixed(2)}</span>`; }
+function renderStats() {
+  const s = cur.stats, n = NOW.stats, isNow = cur === NOW;
+  let h = '<table class="st"><colgroup><col class="c1"><col class="c2"><col class="c3"></colgroup><tr><th></th><th style="text-align:right">这一套</th><th style="text-align:right">比现在</th></tr>';
+  for (const sk of Object.keys(s.dps)) {
+    h += `<tr><td><b>${SK[sk] || sk}</b> 首领口径</td><td class="n">${fmt(s.dps[sk].boss)}</td><td class="n">${isNow ? "" : mult(s.dps[sk].boss, n.dps[sk].boss)}</td></tr>`;
+    h += `<tr><td class="mute">　普通怪</td><td class="n">${fmt(s.dps[sk].normal)}</td><td class="n">${isNow ? "" : mult(s.dps[sk].normal, n.dps[sk].normal)}</td></tr>`;
+    if (s.dps[sk].frozen != null) h += `<tr><td class="mute">　冻结生效时(首领)</td><td class="n">${fmt(s.dps[sk].frozen)}</td><td class="n">${mult(s.dps[sk].frozen, n.dps[sk].boss)}</td></tr>`;
+  }
+  h += `<tr><td>生命</td><td class="n">${fmt(s.life)}</td><td class="n">${isNow ? "" : mult(s.life, n.life)}</td></tr>`;
+  h += `<tr><td>有效生命(首领口径)</td><td class="n">${fmt(s.ehp)}</td><td class="n">${isNow ? "" : mult(s.ehp, n.ehp)}</td></tr>`;
+  const rc = (v) => `<span class="${v >= 135 ? "up" : v >= 75 ? "amber" : "down"}">${v}</span>`;
+  h += `<tr><td>抗性 火 / 冰 / 电<div class="small">装备合计;终局 −60% 后</div></td><td class="n">${rc(s.res_raw.Fire)} / ${rc(s.res_raw.Cold)} / ${rc(s.res_raw.Lightning)}<div class="small">${s.res_raw.Fire - 60} / ${s.res_raw.Cold - 60} / ${Math.min(75, s.res_raw.Lightning - 60)}</div></td><td class="n small">${isNow ? "" : `原 ${n.res_raw.Fire} / ${n.res_raw.Cold} / ${n.res_raw.Lightning}`}</td></tr>`;
+  const ac = (v, need) => `<span class="${v >= need ? "" : "down"}">${v}</span>`;
+  h += `<tr><td>力 / 敏 / 智<div class="small">力 ≥30 辅助;敏 ≥62 格挡匕首;智 ≥51 十三级宝石</div></td><td class="n">${ac(s.attr.Str, 30)} / ${ac(s.attr.Dex, 62)} / ${ac(s.attr.Int, 51)}</td><td class="n small">${isNow ? "" : `原 ${n.attr.Str} / ${n.attr.Dex} / ${n.attr.Int}`}</td></tr>`;
+  h += `<tr><td>精魂<div class="small">装备给的;任务奖励没计</div></td><td class="n">${s.spirit}<div class="small">引擎里剩 ${s.spirit_free}</div></td><td class="n small">${isNow ? "" : "原 " + n.spirit}</td></tr>`;
+  const mps = Object.entries(s.mana_per_sec).map(([k, v]) => `${SK[k] || k} ${v}`).join(" / ");
+  const worst = Math.max(...Object.values(s.mana_per_sec));
+  h += `<tr><td>魔力<div class="small">连续按每秒消耗;不含偷取、击杀回魔、药剂</div></td><td class="n">${fmt(s.mana)}<div class="small ${worst > s.mana_regen ? "down" : ""}">每秒耗 ${mps}<br>每秒回 ${s.mana_regen}</div></td><td class="n small">${isNow ? "" : "原 " + n.mana}</td></tr>`;
+  h += `<tr><td>命中率(首领口径)</td><td class="n">${s.hit}%</td><td class="n small">${isNow ? "" : "原 " + n.hit + "%"}</td></tr>`;
+  h += "</table>";
+  if (worst > s.mana_regen) h += `<ul class="warns"><li>蓝不够连续按:每秒耗蓝高于自然回蓝。要靠武器上的偷取魔力 / 击杀回魔和魔力药剂补,补不上就先别加混沌同调。</li></ul>`;
+  if (s.warnings.length) h += `<ul class="warns">${s.warnings.map((w) => `<li>引擎提示:${esc(w)}</li>`).join("")}</ul>`;
+  if (cur.sim_id) h += `<div class="small" style="margin-top:8px">整套模拟存档 <code>${esc(cur.sim_id)}</code></div>`;
+  $("#stats").innerHTML = h;
+  // 顶部大数字
+  const cards = [];
+  for (const sk of Object.keys(s.dps)) {
+    const v = s.dps[sk].frozen != null ? s.dps[sk].frozen : s.dps[sk].boss, lab = s.dps[sk].frozen != null ? "冻结生效时" : "首领口径";
+    cards.push(`<div class="card"><div class="k">${SK[sk] || sk} · ${lab}</div><div class="v">${fmt(v)}</div><div class="d">${isNow ? "&nbsp;" : "现在 " + fmt(n.dps[sk].boss) + " → ×" + (v / n.dps[sk].boss).toFixed(1)}</div></div>`);
+  }
+  cards.push(`<div class="card"><div class="k">有效生命</div><div class="v">${fmt(s.ehp)}</div><div class="d">${isNow ? "&nbsp;" : "现在 " + fmt(n.ehp) + " → ×" + (s.ehp / n.ehp).toFixed(1)}</div></div>`);
+  cards.push(`<div class="card"><div class="k">等级</div><div class="v">${cur.level}</div><div class="d">&nbsp;</div></div>`);
+  $("#hero").innerHTML = cards.join("");
+}
+
+// ---------- 天赋树 ----------
+const T = DATA.tree, NODES = T.nodes, R = { s: 44, a: 44, n: 72, k: 98, j: 62, c: 110 };
+const baseAlloc = new Set(T.alloc.map(String));
+let newOrder = new Map(), view = { k: 0.1, x: 0, y: 0 };
+const cv = $("#cv"), ctx = cv.getContext("2d"), box = $("#cvbox");
+const EDGES = T.edges.map(([a, b, o]) => {
+  const A = NODES[a], B = NODES[b]; if (!A || !B) return null;
+  const e = { a: String(a), b: String(b), x1: A[0], y1: A[1], x2: B[0], y2: B[1], arc: null };
+  const r = T.radii[Math.abs(o)];
+  if (o !== 0 && r) {
+    const dx = e.x2 - e.x1, dy = e.y2 - e.y1, d = Math.hypot(dx, dy);
+    if (d < 2 * r && d > 0) {
+      const perp = Math.sqrt(r * r - (d * d) / 4) * (o > 0 ? 1 : -1);
+      const cx = e.x1 + dx / 2 + perp * (dy / d), cy = e.y1 + dy / 2 - perp * (dx / d);
+      const a1 = Math.atan2(e.y1 - cy, e.x1 - cx), a2 = Math.atan2(e.y2 - cy, e.x2 - cx);
+      let da = a2 - a1; while (da > Math.PI) da -= 2 * Math.PI; while (da <= -Math.PI) da += 2 * Math.PI;
+      e.arc = { cx, cy, r, a1, a2: a1 + da, ccw: da < 0 };
+    }
+  }
+  return e;
+}).filter(Boolean);
+function stateOf(id) { return newOrder.has(id) ? 2 : baseAlloc.has(id) ? 1 : 0; }
+function resize() { const d = window.devicePixelRatio || 1; cv.width = box.clientWidth * d; cv.height = box.clientHeight * d; draw(); }
+function fit(ids) {
+  let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+  for (const id of ids) { const n = NODES[id]; if (!n) continue; x0 = Math.min(x0, n[0]); y0 = Math.min(y0, n[1]); x1 = Math.max(x1, n[0]); y1 = Math.max(y1, n[1]); }
+  const w = box.clientWidth, h = box.clientHeight, pad = 420;
+  view.k = Math.min(w / (x1 - x0 + 2 * pad), h / (y1 - y0 + 2 * pad));
+  view.x = w / 2 - ((x0 + x1) / 2) * view.k; view.y = h / 2 - ((y0 + y1) / 2) * view.k; draw();
+}
+function draw() {
+  const d = window.devicePixelRatio || 1, w = cv.width / d, h = cv.height / d;
+  ctx.setTransform(d, 0, 0, d, 0, 0); ctx.clearRect(0, 0, w, h);
+  ctx.setTransform(d * view.k, 0, 0, d * view.k, d * view.x, d * view.y);
+  const vx0 = -view.x / view.k - 200, vy0 = -view.y / view.k - 200, vx1 = (w - view.x) / view.k + 200, vy1 = (h - view.y) / view.k + 200;
+  const inView = (x, y) => x >= vx0 && x <= vx1 && y >= vy0 && y <= vy1;
+  for (const pass of [0, 1, 2]) {
+    ctx.beginPath();
+    for (const e of EDGES) {
+      if (!inView(e.x1, e.y1) && !inView(e.x2, e.y2)) continue;
+      const sa = stateOf(e.a), sb = stateOf(e.b), st = sa && sb ? (sa === 2 || sb === 2 ? 2 : 1) : 0;
+      if (st !== pass) continue;
+      if (e.arc) { ctx.moveTo(e.x1, e.y1); ctx.arc(e.arc.cx, e.arc.cy, e.arc.r, e.arc.a1, e.arc.a2, e.arc.ccw); }
+      else { ctx.moveTo(e.x1, e.y1); ctx.lineTo(e.x2, e.y2); }
+    }
+    ctx.strokeStyle = ["#2a2f38", "#d0aa5c", "#4cc9dc"][pass]; ctx.lineWidth = [9, 22, 26][pass]; ctx.stroke();
+  }
+  const labels = [];
+  for (const id in NODES) {
+    const n = NODES[id]; if (!inView(n[0], n[1])) continue;
+    const st = stateOf(id), r = R[n[2]] || 44;
+    ctx.beginPath();
+    if (n[2] === "k") { ctx.moveTo(n[0], n[1] - r); ctx.lineTo(n[0] + r, n[1]); ctx.lineTo(n[0], n[1] + r); ctx.lineTo(n[0] - r, n[1]); ctx.closePath(); }
+    else if (n[2] === "j") ctx.rect(n[0] - r * 0.8, n[1] - r * 0.8, r * 1.6, r * 1.6);
+    else ctx.arc(n[0], n[1], r, 0, 6.2832);
+    ctx.fillStyle = st === 2 ? "#17404a" : st === 1 ? "#5a4720" : n[2] === "c" ? "#20242b" : "#171a20";
+    ctx.fill(); ctx.lineWidth = st ? 12 : 7; ctx.strokeStyle = st === 2 ? "#4cc9dc" : st === 1 ? "#d0aa5c" : n[2] === "n" || n[2] === "k" ? "#5b6370" : "#3a404a"; ctx.stroke();
+    if (st === 2) labels.push([n, String(newOrder.get(id)), r, true]);
+    if ((st || view.k > 0.28) && (n[2] === "n" || n[2] === "k") ) labels.push([n, n[3], r, false]);
+  }
+  ctx.textAlign = "center";
+  for (const [n, text, r, inside] of labels) {
+    if (inside) { if (r * view.k < 5) continue; ctx.font = `600 ${r * 1.2}px sans-serif`; ctx.textBaseline = "middle"; ctx.fillStyle = "#e9fbff"; ctx.fillText(text, n[0], n[1] + 1); }
+    else { const fs = Math.max(13 / view.k, 0); if (view.k < 0.12) continue; ctx.font = `${fs}px sans-serif`; ctx.textBaseline = "top"; ctx.fillStyle = "#c9ced6"; ctx.fillText(text, n[0], n[1] + r + 6 / view.k); }
+  }
+}
+function nodeAt(px, py) {
+  const x = (px - view.x) / view.k, y = (py - view.y) / view.k; let best = null, bd = 1e9;
+  for (const id in NODES) { const n = NODES[id], d = Math.hypot(n[0] - x, n[1] - y), r = (R[n[2]] || 44) + 14; if (d < r && d < bd) { bd = d; best = id; } }
+  return best;
+}
+function tipFor(id, px, py) {
+  const tip = $("#tip"); if (!id) { tip.style.display = "none"; return; }
+  const n = NODES[id], st = stateOf(id), at = (cur.tree.attrs || {})[id] || T.attrs[id];
+  const AT = { str: "力量", dex: "敏捷", int: "智力" };
+  tip.innerHTML = `<b>${esc(n[3])}</b><div>${esc(n[4]).replace(/ \/ /g, "<br>")}</div>${at ? `<div class="up">按${AT[at]}点</div>` : ""}<div class="small">${st === 2 ? "建议第 " + newOrder.get(id) + " 点" : st === 1 ? "已点" : "未点"}</div>`;
+  tip.style.display = "block";
+  const bw = box.clientWidth, bh = box.clientHeight; tip.style.left = Math.min(px + 14, bw - tip.offsetWidth - 6) + "px"; tip.style.top = Math.min(py + 14, bh - tip.offsetHeight - 6) + "px";
+}
+const ptrs = new Map(); let moved = false, pinch = 0;
+function zoomAt(px, py, f) { const k = Math.max(0.02, Math.min(2.5, view.k * f)); view.x = px - ((px - view.x) / view.k) * k; view.y = py - ((py - view.y) / view.k) * k; view.k = k; draw(); }
+cv.addEventListener("pointerdown", (e) => { cv.setPointerCapture(e.pointerId); ptrs.set(e.pointerId, [e.offsetX, e.offsetY]); moved = false; cv.style.cursor = "grabbing"; if (ptrs.size === 2) { const [a, b] = [...ptrs.values()]; pinch = Math.hypot(a[0] - b[0], a[1] - b[1]); } });
+cv.addEventListener("pointermove", (e) => {
+  if (!ptrs.has(e.pointerId)) { tipFor(nodeAt(e.offsetX, e.offsetY), e.offsetX, e.offsetY); return; }
+  const p = ptrs.get(e.pointerId), dx = e.offsetX - p[0], dy = e.offsetY - p[1]; ptrs.set(e.pointerId, [e.offsetX, e.offsetY]);
+  if (ptrs.size === 1) { if (Math.abs(dx) + Math.abs(dy) > 2) moved = true; view.x += dx; view.y += dy; draw(); }
+  else if (ptrs.size === 2) { const [a, b] = [...ptrs.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]); if (pinch) zoomAt((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, d / pinch); pinch = d; moved = true; }
+});
+const up = (e) => { if (ptrs.has(e.pointerId) && !moved && ptrs.size === 1) tipFor(nodeAt(e.offsetX, e.offsetY), e.offsetX, e.offsetY); ptrs.delete(e.pointerId); pinch = 0; cv.style.cursor = "grab"; };
+cv.addEventListener("pointerup", up); cv.addEventListener("pointercancel", up); cv.addEventListener("pointerleave", () => { if (!ptrs.size) tipFor(null); });
+cv.addEventListener("wheel", (e) => { e.preventDefault(); zoomAt(e.offsetX, e.offsetY, e.deltaY < 0 ? 1.18 : 1 / 1.18); }, { passive: false });
+$("#bFit").onclick = () => fit([...baseAlloc, ...newOrder.keys()]);
+$("#bAll").onclick = () => fit(Object.keys(NODES));
+$("#bIn").onclick = () => zoomAt(box.clientWidth / 2, box.clientHeight / 2, 1.35);
+$("#bOut").onclick = () => zoomAt(box.clientWidth / 2, box.clientHeight / 2, 1 / 1.35);
+window.addEventListener("resize", resize);
+
+function renderTree() {
+  newOrder = new Map(cur.tree.new.map((id, i) => [String(id), i + 1]));
+  const st = cur.tree.steps || [];
+  let h = st.length ? "" : `<div class="small">这个阶段没有新的天赋点可点(52 点已用完)。下面的树上是你现在点的。</div>`;
+  h += st.map((s, i) => `<div class="step" data-i="${i}"><span class="no">${s.from}–${s.to}</span><b>${esc(s.title)}</b><div>${esc(s.zh || "")}</div><div class="small">${esc(s.note || "")}</div></div>`).join("");
+  if (cur.tree.caveat) h += `<div class="small">${esc(cur.tree.caveat)}</div>`;
+  $("#steps").innerHTML = h;
+  $("#steps").querySelectorAll(".step").forEach((el) => (el.onclick = () => fit(st[+el.dataset.i].nodes.map(String))));
+  fit([...baseAlloc, ...newOrder.keys()]);
+}
+function renderAsc() {
+  const A = DATA.asc;
+  $("#asc").innerHTML = A.nodes.filter((n) => n.notable).map((n) => {
+    const nx = A.next.indexOf(n.name);
+    const tag = n.alloc ? '<span class="chip keep" style="color:var(--gold)">已点</span>' : nx >= 0 ? `<span class="chip kb">下一步 ${nx + 1}</span>` : '<span class="chip keep">未点</span>';
+    return `<div class="a">${tag} <b>${esc(n.name)}</b><div class="small">${esc(n.stats.join(";"))}</div>${nx >= 0 ? `<div class="small" style="color:var(--purple)">${esc(A.notes[n.name] || "")}</div>` : ""}</div>`;
+  }).join("") + `<div class="small" style="margin-top:6px">小点已点:${esc(A.nodes.filter((n) => !n.notable && n.alloc).map((n) => n.name).join("、") || "无")}。升华的下一步没有模拟,照知识库列的。</div>`;
+}
+
+// ---------- 详情 ----------
+function openDetail(h) { $("#dbody").innerHTML = h; $("#detail").style.display = "block"; }
+$("#dx").onclick = () => ($("#detail").style.display = "none");
+
+function render() {
+  renderTabs(); $("#blurb").textContent = cur.blurb || ""; renderDoll(); renderSkills(); renderStats(); renderTree();
+  $("#detail").style.display = "none";
+}
+$("#title").textContent = DATA.title; document.title = DATA.title;
+$("#meta").textContent = `${DATA.meta.class} · ${DATA.meta.league} · 角色快照 ${DATA.meta.fetched_at.replace("T", " ").replace("Z", " UTC")}(当时 ${DATA.meta.level} 级)· ${DATA.meta.engine} · 生成于 ${DATA.date}`;
+$("#src").textContent = "依据:docs/research/2026-12-15-当前角色实测模拟-研究.html 和 data/research/sims、data/research/market 下的存档;页面由 research/buildboard/build.py 按方案文件生成。";
+renderAsc();
+cur = DATA.loadouts.find((l) => l.recommended) || DATA.loadouts[0];
+resize(); render();
+</script>
+</body>
+</html>

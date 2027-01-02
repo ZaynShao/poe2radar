@@ -1,0 +1,101 @@
+{
+ "build": {
+  "character_level": 43,
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "sha": "2b2deaddf866",
+  "source": "data/builds/latest.json"
+ },
+ "caveats": [
+  "引擎未计月之匕首固有词条 Lunaris Boosted",
+  "任务奖励未计,精魂在引擎里为负",
+  "面板未与游戏校准"
+ ],
+ "cli": "pob4agents 0.2.8",
+ "date": "2026-12-15",
+ "enemy_config": "enemyIsBoss=None",
+ "gamePatch": "1.0.0",
+ "id": "2026-12-15-026",
+ "kind": "baseline",
+ "label": "基线:普通怪口径(enemyIsBoss=None)",
+ "main_skills": [
+  "Shadow Assault",
+  "Blade of Night"
+ ],
+ "note": "同上,敌人设为普通怪",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "results": {
+  "Blade of Night": {
+   "dps_key": "CombinedDPS",
+   "metrics": {
+    "Armour": 293,
+    "AverageDamage": 231.23232179292,
+    "ChaosResist": 0,
+    "ColdMaximumHitTaken": 719,
+    "ColdResist": -51,
+    "CombinedDPS": 501.71401334901,
+    "CritChance": 15,
+    "Dex": 62,
+    "EnergyShield": 140,
+    "Evasion": 108,
+    "FireMaximumHitTaken": 829,
+    "FireResist": -31,
+    "HitChance": 100,
+    "Int": 127,
+    "Life": 946,
+    "LightningMaximumHitTaken": 1724,
+    "LightningResist": 37,
+    "Mana": 506,
+    "ManaCost": 13,
+    "PhysicalMaximumHitTaken": 1114,
+    "Speed": 2.1682285714286,
+    "Spirit": 36,
+    "SpiritUnreserved": -24,
+    "Str": 27,
+    "TotalDPS": 501.36452674918,
+    "TotalEHP": 1114.8870009207
+   },
+   "warnings": [
+    "You do not meet the Strength requirement of your total Strength support gems.",
+    "Your unreserved Spirit is negative",
+    "You have too many gem groups allocated. Max allowed is 9. You have 11 non-item/non-granted gem groups allocated."
+   ]
+  },
+  "Shadow Assault": {
+   "dps_key": "CombinedDPS",
+   "metrics": {
+    "Armour": 293,
+    "AverageDamage": 164.66189095143,
+    "ChaosResist": 0,
+    "ColdMaximumHitTaken": 719,
+    "ColdResist": -51,
+    "CombinedDPS": 378.08369256753,
+    "CritChance": 15,
+    "Dex": 62,
+    "EnergyShield": 140,
+    "Evasion": 108,
+    "FireMaximumHitTaken": 829,
+    "FireResist": -31,
+    "HitChance": 100,
+    "Int": 127,
+    "Life": 946,
+    "LightningMaximumHitTaken": 1724,
+    "LightningResist": 37,
+    "Mana": 506,
+    "ManaCost": 13,
+    "PhysicalMaximumHitTaken": 1114,
+    "Speed": 2.28888,
+    "Spirit": 36,
+    "SpiritUnreserved": -24,
+    "Str": 27,
+    "TotalDPS": 376.89130896091,
+    "TotalEHP": 1114.8870009207
+   },
+   "warnings": [
+    "You do not meet the Strength requirement of your total Strength support gems.",
+    "Your unreserved Spirit is negative",
+    "You have too many gem groups allocated. Max allowed is 9. You have 11 non-item/non-granted gem groups allocated."
+   ]
+  }
+ },
+ "tool": "pob4agents"
+}

@@ -1,0 +1,564 @@
+{
+ "baseline": {
+  "dot": 0.01,
+  "dps": 142.3733828129,
+  "hit": 142.36
+ },
+ "build": {
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "level": 43,
+  "sha": "2b2deaddf866",
+  "source": "latest.json"
+ },
+ "calls": {
+  "fetch": 2,
+  "search": 1
+ },
+ "id": "2026-12-15-001",
+ "kind": "market",
+ "league": "Conquerors of Wraeclast",
+ "load_warnings": [
+  "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+ ],
+ "main_skill": "Shadow Assault",
+ "note": "43 级现在能拿的主手匕首:10 混沌以内、面板总 DPS ≥150(现主手 66、副手 122)能换到多少暗影突袭增益;决定主手是走交易还是等商店/掉落",
+ "objective": "dps_pct",
+ "query": {
+  "query": {
+   "filters": {
+    "equipment_filters": {
+     "filters": {
+      "dps": {
+       "min": 150.0
+      }
+     }
+    },
+    "misc_filters": {
+     "filters": {
+      "corrupted": {
+       "option": "false"
+      }
+     }
+    },
+    "req_filters": {
+     "filters": {
+      "lvl": {
+       "max": 43
+      }
+     }
+    },
+    "trade_filters": {
+     "filters": {
+      "price": {
+       "max": 10.0,
+       "option": "chaos"
+      }
+     }
+    },
+    "type_filters": {
+     "filters": {
+      "category": {
+       "option": "weapon.dagger"
+      },
+      "rarity": {
+       "option": "rare"
+      }
+     }
+    }
+   },
+   "status": {
+    "option": "securable"
+   }
+  },
+  "sort": {
+   "price": "asc"
+  }
+ },
+ "query_id": "H4sIAAAAAAAAA3VQ2w6CMAz9lz4TA1Ff-BlTt4JLNja6TiVk_y7MROGBp95OzzntDFFQUoR2Bh_E-AFaiKQS490S5Ao6Y4W4AGQKdNvUm1ShUO952vG8CIMfThr7nnjlYmQje8zSWmTyOqTxgNw-7RocvqG9nAuYxmSCo0EOVnQowZlFo7nWZUcY9ZH_wEbRT6Spq79D9UAfvxadieroAZ45BSG9u65DG8t5OX8Al5NqWmoBAAA",
+ "rows": [
+  {
+   "base": "Bloodletting Dagger",
+   "dps": 153.85,
+   "edps": 37.11,
+   "frontier": false,
+   "id": "9f34e58256ac4acf142be7a3ed234a7640349b85fcc0e6e821b83703f551c555",
+   "ilvl": 41,
+   "name": "Victory Bane",
+   "pdps": 116.75,
+   "price": "1 chaos",
+   "price_div": 0.03845,
+   "req_level": 39,
+   "sim": {
+    "dot_pct": -5.21,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 24.07,
+    "ehp_pct": 0.0,
+    "hit_pct": 24.07,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nVictory Bane\nBloodletting Dagger\nItem Level: 41\nImplicits: 1\nAmbushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to 27% of Damage dealt\nGrants 3 Life per Enemy Hit\n128% increased Physical Damage\nAdds 2 to 39 Lightning Damage\n+39 to Accuracy Rating\n6% increased Attack Speed\n+11 to Intelligence\nLeeches 5% of Physical Damage as Mana\nBonded: 5% increased maximum Mana\n"
+  },
+  {
+   "base": "Bloodletting Dagger",
+   "dps": 150.92,
+   "edps": 37.24,
+   "frontier": true,
+   "id": "6ef88c7a11a5f0a9bd580ef8ccfbf72afaece54a97fb75b9951ffeb59f164a84",
+   "ilvl": 41,
+   "name": "Horror Scalpel",
+   "pdps": 113.68,
+   "price": "1 chaos",
+   "price_div": 0.03845,
+   "req_level": 39,
+   "sim": {
+    "dot_pct": 2.27,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 28.31,
+    "ehp_pct": 0.0,
+    "hit_pct": 28.31,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nHorror Scalpel\nBloodletting Dagger\nQuality: +14%\nItem Level: 41\nImplicits: 1\nAmbushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to 22% of Damage dealt\n105% increased Physical Damage\nAdds 14 to 24 Cold Damage\n+58 to Accuracy Rating\n15% increased Attack Speed\n"
+  },
+  {
+   "base": "Bloodletting Dagger",
+   "dps": 159.08,
+   "edps": 86.33,
+   "frontier": false,
+   "id": "fdac0470a76c1daf8c670bb79496ee870a07b68d331186d120389f5fad2fb171",
+   "ilvl": 40,
+   "name": "Brood Scratch",
+   "pdps": 72.75,
+   "price": "2 chaos",
+   "price_div": 0.0769,
+   "req_level": 39,
+   "sim": {
+    "dot_pct": 129.89,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 38.84,
+    "ehp_pct": 0.0,
+    "hit_pct": 38.83,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBrood Scratch\nBloodletting Dagger\nItem Level: 40\nImplicits: 1\nAmbushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to 21% of Damage dealt\nAdds 6 to 9 Physical Damage\nAdds 1 to 5 Fire Damage\n+16% to Critical Damage Bonus\n14% increased Attack Speed\nGain 5 Mana per enemy killed\nAdds 2 to 60 Lightning Damage\nAdds 1 to 20 Lightning Damage\nBonded: 30% increased Magnitude of Shock you inflict\n"
+  },
+  {
+   "base": "Bloodletting Dagger",
+   "dps": 161.5,
+   "edps": 47.6,
+   "frontier": false,
+   "id": "f927d9ed397d7af0250e4dfb7681feb78ce79ebef8b59b20b386077a77d84f77",
+   "ilvl": 57,
+   "name": "Victory Edge",
+   "pdps": 113.9,
+   "price": "2 chaos",
+   "price_div": 0.0769,
+   "req_level": 39,
+   "sim": {
+    "dot_pct": -5.46,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 36.42,
+    "ehp_pct": 0.0,
+    "hit_pct": 36.43,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nVictory Edge\nBloodletting Dagger\nQuality: +20%\nItem Level: 57\nImplicits: 1\nAmbushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to 33% of Damage dealt\n+14 to Dexterity\n51% increased Physical Damage\nAdds 12 to 15 Physical Damage\nAdds 1 to 55 Lightning Damage\n+18 to Intelligence\nCauses 36% increased Stun Buildup\nLeeches 5% of Physical Damage as Mana\nBonded: 5% increased maximum Mana\n"
+  },
+  {
+   "base": "Obsidian Dagger",
+   "dps": 165.6,
+   "edps": 77.4,
+   "frontier": false,
+   "id": "f8a9cdb1f18e67d67a32f830f9fbd5ec788b4dbc021ed842cb21c17b681697d2",
+   "ilvl": 33,
+   "name": "Rapture Impaler",
+   "pdps": 88.2,
+   "price": "2 chaos",
+   "price_div": 0.0769,
+   "req_level": 33,
+   "sim": {
+    "dot_pct": 922.41,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 42.22,
+    "ehp_pct": 0.0,
+    "hit_pct": 42.14,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nRapture Impaler\nObsidian Dagger\nQuality: +20%\nItem Level: 33\nImplicits: 1\nAmbushing Hits with this weapon inflict Bleeding\n93% increased Physical Damage\nAdds 1 to 57 Lightning Damage\nAdds 9 to 19 Fire Damage\n+14% to Critical Damage Bonus\n+20 to Intelligence\n13% increased Critical Hit Chance\n18% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Bloodletting Dagger",
+   "dps": 150.49,
+   "edps": 46.46,
+   "frontier": false,
+   "id": "1623e157fe3c4814b19447704747e5f8d0dbc02e597142b7a9252a2b76b6915e",
+   "ilvl": 44,
+   "name": "Kraken Spiker",
+   "pdps": 104.03,
+   "price": "2 chaos",
+   "price_div": 0.0769,
+   "req_level": 39,
+   "sim": {
+    "dot_pct": 2328.8,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 30.12,
+    "ehp_pct": 0.0,
+    "hit_pct": 29.92,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nKraken Spiker\nBloodletting Dagger\nItem Level: 44\nImplicits: 1\nAmbushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to 21% of Damage dealt\n26% increased Physical Damage\nAdds 7 to 14 Physical Damage\n+48 to Accuracy Rating\n19% increased Attack Speed\nGain 12 Mana per enemy killed\n27% increased Critical Hit Chance\nAdds 18 to 28 Fire Damage\n"
+  },
+  {
+   "base": "Bloodletting Dagger",
+   "dps": 155.53,
+   "edps": 50.47,
+   "frontier": false,
+   "id": "547177e180f1f4862f9cad767ac792ffe6b3698584067325a408b32ea7ff7b4f",
+   "ilvl": 47,
+   "name": "Agony Slicer",
+   "pdps": 105.06,
+   "price": "2 chaos",
+   "price_div": 0.0769,
+   "req_level": 39,
+   "sim": {
+    "dot_pct": 4.66,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 29.72,
+    "ehp_pct": 0.0,
+    "hit_pct": 29.72,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nAgony Slicer\nBloodletting Dagger\nItem Level: 47\nImplicits: 1\nAmbushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to 32% of Damage dealt\nAdds 13 to 25 Physical Damage\nAdds 19 to 30 Cold Damage\n21% increased Attack Speed\nLeeches 6.51% of Physical Damage as Life\n"
+  },
+  {
+   "base": "Obsidian Dagger",
+   "dps": 153,
+   "edps": 79.2,
+   "frontier": false,
+   "id": "2b7e443d65eb8b4d45c418dc58260966edba8c2059e8c4d2926d24f974e878df",
+   "ilvl": 34,
+   "name": "Brood Spiker",
+   "pdps": 73.8,
+   "price": "2 chaos",
+   "price_div": 0.0769,
+   "req_level": 33,
+   "sim": {
+    "dot_pct": 2247.42,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 42.21,
+    "ehp_pct": 0.0,
+    "hit_pct": 42.02,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBrood Spiker\nObsidian Dagger\nQuality: +8%\nItem Level: 34\nImplicits: 1\nAmbushing Hits with this weapon inflict Bleeding\n75% increased Physical Damage\nAdds 19 to 29 Fire Damage\nAdds 9 to 10 Cold Damage\n+13% to Critical Damage Bonus\nCauses 39% increased Stun Buildup\n+1 to Level of all Melee Skills\nAdds 1 to 20 Lightning Damage\nBonded: 30% increased Magnitude of Shock you inflict\n"
+  },
+  {
+   "base": "Bloodletting Dagger",
+   "dps": 157.25,
+   "edps": 62.9,
+   "frontier": false,
+   "id": "4a3d5ca45f2b944bac69a163d07ff5d3b5238e39f87a3b0e61abc9a97c391295",
+   "ilvl": 42,
+   "name": "Horror Fang",
+   "pdps": 94.35,
+   "price": "2 chaos",
+   "price_div": 0.0769,
+   "req_level": 39,
+   "sim": {
+    "dot_pct": 1877.36,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 33.27,
+    "ehp_pct": 0.0,
+    "hit_pct": 33.11,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nHorror Fang\nBloodletting Dagger\nQuality: +20%\nItem Level: 42\nImplicits: 1\nAmbushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to 26% of Damage dealt\nAdds 19 to 29 Fire Damage\nAdds 1 to 25 Lightning Damage\nLeeches 7.62% of Physical Damage as Life\nGain 4 Mana per enemy killed\nCauses 43% increased Stun Buildup\nAdds 11 to 22 Physical Damage\n16% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Obsidian Dagger",
+   "dps": 154.44,
+   "edps": 58.41,
+   "frontier": false,
+   "id": "deb14e1996b0f744e903521a77b05fe1faa4b5b55ea50a92f73ade945ab707ef",
+   "ilvl": 37,
+   "name": "Plague Thirst",
+   "pdps": 96.03,
+   "price": "2 chaos",
+   "price_div": 0.0769,
+   "req_level": 33,
+   "sim": {
+    "dot_pct": 3.22,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 32.0,
+    "ehp_pct": 0.0,
+    "hit_pct": 32,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nPlague Thirst\nObsidian Dagger\nItem Level: 37\nImplicits: 1\nAmbushing Hits with this weapon inflict Bleeding\nAdds 1 to 37 Lightning Damage\n92% increased Physical Damage\nAdds 9 to 12 Cold Damage\n+15% to Critical Damage Bonus\n10% increased Attack Speed\n+13 to Intelligence\n16% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Bloodletting Dagger",
+   "dps": 172.55,
+   "edps": 124.1,
+   "frontier": true,
+   "id": "d66b5d5ad622b50462ca15a0e39571c4d6f29fb217eee8ebc01321dae4d73b0f",
+   "ilvl": 47,
+   "name": "Gale Etcher",
+   "pdps": 48.45,
+   "price": "2 chaos",
+   "price_div": 0.0769,
+   "req_level": 39,
+   "sim": {
+    "dot_pct": 2171.41,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 50.88,
+    "ehp_pct": 0.0,
+    "hit_pct": 50.7,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGale Etcher\nBloodletting Dagger\nItem Level: 47\nImplicits: 1\nAmbushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to 28% of Damage dealt\nAdds 20 to 32 Fire Damage\nAdds 15 to 22 Cold Damage\nAdds 1 to 56 Lightning Damage\n+21 to Accuracy Rating\n+18 to Intelligence\nGrants 4 Life per Enemy Hit\n10% increased Light Radius\n"
+  },
+  {
+   "base": "Obsidian Dagger",
+   "dps": 150.22,
+   "edps": 58.87,
+   "frontier": false,
+   "id": "965ea8f11b006aa3643674db11491c523eeb5447518ab51c6051dcb6be98084f",
+   "ilvl": 41,
+   "name": "Beast Sever",
+   "pdps": 91.35,
+   "price": "3 chaos",
+   "price_div": 0.11535,
+   "req_level": 33,
+   "sim": {
+    "dot_pct": 3202.53,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 31.25,
+    "ehp_pct": 0.0,
+    "hit_pct": 30.98,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBeast Sever\nObsidian Dagger\nItem Level: 41\nImplicits: 1\nAmbushing Hits with this weapon inflict Bleeding\n11% increased Critical Hit Chance\n44% increased Physical Damage\nAdds 6 to 7 Physical Damage\nAdds 18 to 22 Fire Damage\n13% increased Attack Speed\nGrants 3 Life per Enemy Hit\nAdds 7 to 11 Fire Damage\nBonded: 30% increased Ignite Magnitude\n"
+  },
+  {
+   "base": "Bloodletting Dagger",
+   "dps": 154.56,
+   "edps": 84.48,
+   "frontier": false,
+   "id": "d141177fd1cd33e551314d671ebb8163d4444f7e9633253dc379e13e49f30e44",
+   "ilvl": 40,
+   "name": "Corruption Hunger",
+   "pdps": 70.08,
+   "price": "3 chaos",
+   "price_div": 0.11535,
+   "req_level": 39,
+   "sim": {
+    "dot_pct": 385.28,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 44.84,
+    "ehp_pct": 0.0,
+    "hit_pct": 44.81,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCorruption Hunger\nBloodletting Dagger\nQuality: +14%\nItem Level: 40\nImplicits: 1\nAmbushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to 21% of Damage dealt\nAdds 1 to 52 Lightning Damage\nAdds 6 to 8 Physical Damage\nAdds 5 to 9 Fire Damage\n13% increased Attack Speed\n+1 to Level of all Melee Skills\n20% increased Critical Hit Chance\nAdds 1 to 20 Lightning Damage\nBonded: 30% increased Magnitude of Shock you inflict\n"
+  },
+  {
+   "base": "Obsidian Dagger",
+   "dps": 150.15,
+   "edps": 39,
+   "frontier": false,
+   "id": "8b69c2f0f4e0edbf0525e04a0f178a4412a4607239754091c0dafd22f2777354",
+   "ilvl": 34,
+   "name": "Kraken Bite",
+   "pdps": 111.15,
+   "price": "3 chaos",
+   "price_div": 0.11535,
+   "req_level": 33,
+   "sim": {
+    "dot_pct": 16.87,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 36.81,
+    "ehp_pct": 0.0,
+    "hit_pct": 36.81,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nKraken Bite\nObsidian Dagger\nQuality: +20%\nItem Level: 34\nImplicits: 1\nAmbushing Hits with this weapon inflict Bleeding\nAdds 15 to 25 Physical Damage\n21% increased Physical Damage\nAdds 1 to 18 Lightning Damage\n+40 to Accuracy Rating\n8% increased Attack Speed\n+13 to Dexterity\n18% increased Critical Hit Chance\nAdds 1 to 20 Lightning Damage\nBonded: 30% increased Magnitude of Shock you inflict\n"
+  },
+  {
+   "base": "Bloodletting Dagger",
+   "dps": 162.35,
+   "edps": 45.05,
+   "frontier": false,
+   "id": "2e1e6a23c5826301f2de77791f405600f94db2c11cae587206d55131f963db76",
+   "ilvl": 50,
+   "name": "Blood Fang",
+   "pdps": 117.3,
+   "price": "3 chaos",
+   "price_div": 0.11535,
+   "req_level": 39,
+   "sim": {
+    "dot_pct": 2466.6,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 35.22,
+    "ehp_pct": 0.0,
+    "hit_pct": 35.01,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBlood Fang\nBloodletting Dagger\nQuality: +20%\nItem Level: 50\nImplicits: 1\nAmbushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to 31% of Damage dealt\nAdds 20 to 33 Fire Damage\nGrants 3 Life per Enemy Hit\n26% increased Physical Damage\nAdds 14 to 20 Physical Damage\n+57 to Accuracy Rating\n+20 to Intelligence\n25% increased Critical Hit Chance\n16% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Bloodletting Dagger",
+   "dps": 161.99,
+   "edps": 63.05,
+   "frontier": false,
+   "id": "7c00a7f118dcf2224a48d57fb7896c2bae52ad75d6cb14656e13e4b5c8ff95bb",
+   "ilvl": 47,
+   "name": "Kraken Hunger",
+   "pdps": 98.94,
+   "price": "3 chaos",
+   "price_div": 0.11535,
+   "req_level": 39,
+   "sim": {
+    "dot_pct": 13.19,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 39.0,
+    "ehp_pct": 0.0,
+    "hit_pct": 39.01,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nKraken Hunger\nBloodletting Dagger\nQuality: +9%\nItem Level: 47\nImplicits: 1\nAmbushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to 32% of Damage dealt\nAdds 15 to 23 Physical Damage\nAdds 1 to 3 Cold Damage\nAdds 1 to 29 Lightning Damage\n14% increased Attack Speed\n+1 to Level of all Melee Skills\nAdds 1 to 30 Lightning Damage\nBonded: 30% increased Magnitude of Shock you inflict\n"
+  },
+  {
+   "base": "Bloodletting Dagger",
+   "dps": 160.89,
+   "edps": 66.96,
+   "frontier": false,
+   "id": "b55bc0b07bfeb522e799dc8422346fd1a1530c8e73cc47babcd5b7a52c50ed50",
+   "ilvl": 44,
+   "name": "Brimstone Razor",
+   "pdps": 93.93,
+   "price": "3 chaos",
+   "price_div": 0.11535,
+   "req_level": 39,
+   "sim": {
+    "dot_pct": 892.78,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 41.95,
+    "ehp_pct": 0.0,
+    "hit_pct": 41.88,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBrimstone Razor\nBloodletting Dagger\nItem Level: 44\nImplicits: 1\nAmbushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to 33% of Damage dealt\n62% increased Physical Damage\nAdds 9 to 17 Fire Damage\n9% increased Attack Speed\n+23 to Dexterity\nGain 7 Life per enemy killed\nAdds 20 to 26 Cold Damage\n16% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  },
+  {
+   "base": "Bloodletting Dagger",
+   "dps": 196.35,
+   "edps": 114.07,
+   "frontier": true,
+   "id": "c0b2db654b3aa52718726f4167ea85bb7af6b7d56284b6fd5e7f2c6a3e560bd9",
+   "ilvl": 45,
+   "name": "Gloom Impaler",
+   "pdps": 82.28,
+   "price": "3 chaos",
+   "price_div": 0.11535,
+   "req_level": 39,
+   "sim": {
+    "dot_pct": 4506.6,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 60.48,
+    "ehp_pct": 0.0,
+    "hit_pct": 60.09,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGloom Impaler\nBloodletting Dagger\nQuality: +20%\nItem Level: 45\nImplicits: 1\nAmbushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to 30% of Damage dealt\n10% increased Attack Speed\nAdds 9 to 18 Physical Damage\nAdds 17 to 27 Fire Damage\nAdds 1 to 48 Lightning Damage\n+1 to Level of all Melee Skills\n+18 to Intelligence\nAdds 13 to 16 Fire Damage\nBonded: 30% increased Ignite Magnitude\n"
+  },
+  {
+   "base": "Bloodletting Dagger",
+   "dps": 152.15,
+   "edps": 37.4,
+   "frontier": false,
+   "id": "feb790eb239ba87e64534b2269a0774cbcb995ce6c0183db463b4220f041d364",
+   "ilvl": 39,
+   "name": "Victory Gutter",
+   "pdps": 114.75,
+   "price": "3 chaos",
+   "price_div": 0.11535,
+   "req_level": 39,
+   "sim": {
+    "dot_pct": 1655.29,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 27.83,
+    "ehp_pct": 0.0,
+    "hit_pct": 27.69,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nVictory Gutter\nBloodletting Dagger\nQuality: +20%\nItem Level: 39\nImplicits: 1\nAmbushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to 24% of Damage dealt\n87% increased Physical Damage\nAdds 16 to 28 Fire Damage\n+13% to Critical Damage Bonus\nGrants 2 Life per Enemy Hit\nCauses 32% increased Stun Buildup\nAdds 6 to 7 Physical Damage\n25% increased Magnitude of Poison you inflict\n"
+  },
+  {
+   "base": "Bloodletting Dagger",
+   "dps": 175.1,
+   "edps": 93.5,
+   "frontier": false,
+   "id": "83fb5f8b8deacd8548378cdb377f56cb2f8671b037c391881d54afc317151347",
+   "ilvl": 47,
+   "name": "Dragon Razor",
+   "pdps": 81.6,
+   "price": "3 chaos",
+   "price_div": 0.11535,
+   "req_level": 39,
+   "sim": {
+    "dot_pct": 2781.4,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 45.4,
+    "ehp_pct": 0.0,
+    "hit_pct": 45.17,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDragon Razor\nBloodletting Dagger\nQuality: +20%\nItem Level: 47\nImplicits: 1\nAmbushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to 27% of Damage dealt\n+12 to Accuracy Rating\n5% increased Light Radius\nAdds 8 to 14 Physical Damage\nAdds 24 to 37 Fire Damage\nAdds 19 to 30 Cold Damage\n+16 to Intelligence\nGain 23 Life per enemy killed\n16% increased Physical Damage\nBonded: 20% increased effect of Fully Broken Armour\n"
+  }
+ ],
+ "slot": "Weapon 1",
+ "total": 178,
+ "ts": "2026-12-15T14:23:44Z",
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3VQ2w6CMAz9lz4TA1Ff-BlTt4JLNja6TiVk_y7MROGBp95OzzntDFFQUoR2Bh_E-AFaiKQS490S5Ao6Y4W4AGQKdNvUm1ShUO952vG8CIMfThr7nnjlYmQje8zSWmTyOqTxgNw-7RocvqG9nAuYxmSCo0EOVnQowZlFo7nWZUcY9ZH_wEbRT6Spq79D9UAfvxadieroAZ45BSG9u65DG8t5OX8Al5NqWmoBAAA"
+}

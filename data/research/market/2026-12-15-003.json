@@ -1,0 +1,331 @@
+{
+ "baseline": {
+  "dot": 0.01,
+  "dps": 142.3733828129,
+  "hit": 142.36
+ },
+ "build": {
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "level": 43,
+  "sha": "2b2deaddf866",
+  "source": "latest.json"
+ },
+ "calls": {
+  "fetch": 1,
+  "search": 1
+ },
+ "id": "2026-12-15-003",
+ "kind": "market",
+ "league": "Conquerors of Wraeclast",
+ "load_warnings": [
+  "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+ ],
+ "main_skill": "Shadow Assault",
+ "note": "手套:5 混沌内带攻击附加闪电的手套能不能超过现在这双 8 级三附加手套(现手套占暗影突袭 DPS 约 23–26%);只按闪电一条筛,有偏",
+ "objective": "dps_pct",
+ "query": {
+  "query": {
+   "filters": {
+    "misc_filters": {
+     "filters": {
+      "corrupted": {
+       "option": "false"
+      }
+     }
+    },
+    "req_filters": {
+     "filters": {
+      "lvl": {
+       "max": 43
+      }
+     }
+    },
+    "trade_filters": {
+     "filters": {
+      "price": {
+       "max": 5.0,
+       "option": "chaos"
+      }
+     }
+    },
+    "type_filters": {
+     "filters": {
+      "category": {
+       "option": "armour.gloves"
+      },
+      "rarity": {
+       "option": "rare"
+      }
+     }
+    }
+   },
+   "stats": [
+    {
+     "filters": [
+      {
+       "id": "explicit.stat_1754445556",
+       "value": {
+        "min": 1.0
+       }
+      }
+     ],
+     "type": "and"
+    }
+   ],
+   "status": {
+    "option": "securable"
+   }
+  },
+  "sort": {
+   "price": "asc"
+  }
+ },
+ "query_id": "H4sIAAAAAAAAA3VQQYrDMAz8i86lUDZuIV8pS9E6alfg1F5ZDi0lf6-cwDY5BB9sWTOj0bwgK2rJ0L4gJuV4hxYy-SL4EwjGHVw5KMkE0Geiy6JePD0q3aI8VzoofSyyv4U4UK5agsK6xtiXjRlrk_42xMMQ6tXjA9rmawKrYLflJQl7-ie43WeY_8WY52k9Z7-1SxQpSalbGb1iyJNTI9fMDHqeI6mb3jtYRGUNNjbQIwX2rPtKuBxOrmka59zRsAOGMptkUz-M47edN--DTxeOAQAA",
+ "rows": [
+  {
+   "base": "Ringmail Gauntlets",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "e418035bf52f7cad4c3a72e4b621c1027dbf7596918a2982f6264429c070f51c",
+   "ilvl": 18,
+   "name": "Gale Hold",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.03845,
+   "req_level": 12,
+   "sim": {
+    "dot_pct": -90.15,
+    "dps_key": "CombinedDPS",
+    "dps_pct": -5.5,
+    "ehp_pct": 8.99,
+    "hit_pct": -5.49,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGale Hold\nRingmail Gauntlets\nItem Level: 18\nImplicits: 0\n+16% to Lightning Resistance\nAdds 1 to 3 Fire damage to Attacks\nAdds 1 to 15 Lightning damage to Attacks\n+35 to maximum Life\n10% increased Critical Hit Chance\n+8 to Dexterity\n+10% to Lightning Resistance\nBonded: +20 to maximum Life\nBonded: +20 to maximum Mana\n"
+  },
+  {
+   "base": "Moulded Mitts",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "25f4594f9ed81bc6cfeb8c554861962575d7d075cae1965ec1b8851c88b9c7f7",
+   "ilvl": 34,
+   "name": "Demon Touch",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.03845,
+   "req_level": 33,
+   "sim": {
+    "dot_pct": -100,
+    "dps_key": "CombinedDPS",
+    "dps_pct": -1.06,
+    "ehp_pct": 3.78,
+    "hit_pct": -1.05,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nDemon Touch\nMoulded Mitts\nItem Level: 34\nImplicits: 0\nAdds 1 to 26 Lightning damage to Attacks\n+24 to maximum Life\n+34 to maximum Mana\n21% increased Critical Hit Chance\n+7% to Lightning Resistance\nGain 10 Mana per enemy killed\n"
+  },
+  {
+   "base": "Sectioned Bracers",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "476546e6b7e2cdac32914debb2297342241e4e515bef73a8e1919e013e4f1e8f",
+   "ilvl": 42,
+   "name": "Behemoth Hold",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.03845,
+   "req_level": 28,
+   "sim": {
+    "dot_pct": -100,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 6.32,
+    "ehp_pct": 2.64,
+    "hit_pct": 6.33,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBehemoth Hold\nSectioned Bracers\nItem Level: 42\nImplicits: 0\nAdds 1 to 25 Lightning damage to Attacks\n+146 to Accuracy Rating\n19% increased Critical Hit Chance\n+9% to Fire Resistance\nGain 3 Mana per enemy killed\n"
+  },
+  {
+   "base": "Stitched Gloves",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "8fb57376959d9a5ca837858401152be58c4274e27e722544b42e7a11fab34f01",
+   "ilvl": 24,
+   "name": "Corpse Clutches",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.03845,
+   "req_level": 16,
+   "sim": {
+    "dot_pct": -100,
+    "dps_key": "CombinedDPS",
+    "dps_pct": -17.75,
+    "ehp_pct": 1.28,
+    "hit_pct": -17.74,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nCorpse Clutches\nStitched Gloves\nItem Level: 24\nImplicits: 0\n+14 to maximum Energy Shield\nAdds 2 to 5 Physical Damage to Attacks\nAdds 1 to 5 Lightning damage to Attacks\nGain 2 Mana per enemy killed\n"
+  },
+  {
+   "base": "Sectioned Bracers",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "45b4c9c08a50659b00dc29209d8e14dd32f4bf8bf1a4cefdb2f56bc722a54f82",
+   "ilvl": 44,
+   "name": "Gale Fingers",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.03845,
+   "req_level": 32,
+   "sim": {
+    "dot_pct": 165.12,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 21.49,
+    "ehp_pct": 5.71,
+    "hit_pct": 21.48,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nGale Fingers\nSectioned Bracers\nItem Level: 44\nImplicits: 0\n+93 to Evasion Rating\nAdds 7 to 13 Fire damage to Attacks\nAdds 1 to 27 Lightning damage to Attacks\n18% increased Rarity of Items found\n+19 to Dexterity\nLeech 5.07% of Physical Attack Damage as Mana\n+18% to Fire Resistance\nBonded: +20 to maximum Life\nBonded: +20 to maximum Mana\n"
+  },
+  {
+   "base": "Firm Bracers",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "9a0d3abda25ad9012a3c6ba1f05cc66332e65e3b73c410e399788b9854b549f5",
+   "ilvl": 13,
+   "name": "Brimstone Vise",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.03845,
+   "req_level": 15,
+   "sim": {
+    "dot_pct": -100,
+    "dps_key": "CombinedDPS",
+    "dps_pct": -3.61,
+    "ehp_pct": 6.63,
+    "hit_pct": -3.6,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBrimstone Vise\nFirm Bracers\nItem Level: 13\nImplicits: 0\nAdds 2 to 5 Physical Damage to Attacks\nAdds 1 to 22 Lightning damage to Attacks\n+15 to maximum Life\n+6% to Cold Resistance\nGain 8 Life per enemy killed\nGain 4 Mana per enemy killed\n+14% to Lightning Resistance\nBonded: +20 to maximum Life\nBonded: +20 to maximum Mana\n"
+  },
+  {
+   "base": "Intricate Gloves",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "cb4acfdcdad77e022232882be8068e61f53800e35ef5cca61411136869a21d5e",
+   "ilvl": 53,
+   "name": "Rage Mitts",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.03845,
+   "req_level": 39,
+   "sim": {
+    "dot_pct": -100,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 21.27,
+    "ehp_pct": 7.88,
+    "hit_pct": 21.28,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nRage Mitts\nIntricate Gloves\nItem Level: 53\nImplicits: 0\nAdds 6 to 11 Cold damage to Attacks\nAdds 1 to 30 Lightning damage to Attacks\n+90 to Accuracy Rating\n+28% to Lightning Resistance\n+7% to Chaos Resistance\nGain 7 Life per enemy killed\n"
+  },
+  {
+   "base": "Spined Bracers",
+   "dps": null,
+   "edps": null,
+   "frontier": true,
+   "id": "2500c9bccfb29229047953a42151bfc131090a8c0916fb341a5e3b2a52e01117",
+   "ilvl": 62,
+   "name": "Brimstone Vise",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.03845,
+   "req_level": 43,
+   "sim": {
+    "dot_pct": 513.94,
+    "dps_key": "CombinedDPS",
+    "dps_pct": 38.47,
+    "ehp_pct": 7.09,
+    "hit_pct": 38.43,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBrimstone Vise\nSpined Bracers\nItem Level: 62\nImplicits: 0\n75% increased Evasion Rating\nAdds 12 to 19 Fire damage to Attacks\nAdds 2 to 35 Lightning damage to Attacks\n+18 to Dexterity\n+24% to Fire Resistance\nGain 3 Life per Enemy Hit with Attacks\n"
+  },
+  {
+   "base": "Ringmail Gauntlets",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "f84126710e8b80baae9c552900c554d2e0440dbbd8a026da9fded78a1a7da523",
+   "ilvl": 21,
+   "name": "Beast Talons",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.03845,
+   "req_level": 12,
+   "sim": {
+    "dot_pct": -100,
+    "dps_key": "CombinedDPS",
+    "dps_pct": -4.24,
+    "ehp_pct": 5.44,
+    "hit_pct": -4.23,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nBeast Talons\nRingmail Gauntlets\nQuality: +9%\nItem Level: 21\nImplicits: 0\n+12 to Armour\n+6 to Evasion Rating\nAdds 2 to 6 Physical Damage to Attacks\nAdds 1 to 21 Lightning damage to Attacks\n+8% to Fire Resistance\n+6% to Lightning Resistance\n+6% to Chaos Resistance\n+10% to Lightning Resistance\nBonded: +20 to maximum Life\nBonded: +20 to maximum Mana\n"
+  },
+  {
+   "base": "Linen Wraps",
+   "dps": null,
+   "edps": null,
+   "frontier": false,
+   "id": "0eaad47f342777b97ba41e3020738b13d31e94003b0143e33f15fb8fe30abad0",
+   "ilvl": 16,
+   "name": "Onslaught Mitts",
+   "pdps": null,
+   "price": "1 chaos",
+   "price_div": 0.03845,
+   "req_level": 16,
+   "sim": {
+    "dot_pct": -100,
+    "dps_key": "CombinedDPS",
+    "dps_pct": -10.99,
+    "ehp_pct": 6.13,
+    "hit_pct": -10.99,
+    "warnings": [
+     "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+    ]
+   },
+   "text": "Rarity: RARE\nOnslaught Mitts\nLinen Wraps\nItem Level: 16\nImplicits: 0\nAdds 1 to 14 Lightning damage to Attacks\n+22 to maximum Life\n+7 to Dexterity\n+11% to Fire Resistance\n+6% to Cold Resistance\n14% increased Armour, Evasion and Energy Shield\nBonded: +20 to maximum Life\nBonded: +20 to maximum Mana\n"
+  }
+ ],
+ "slot": "Gloves",
+ "stopped": "NetworkError: URLError: <urlopen error _ssl.c:1112: The handshake operation timed out>",
+ "total": 5216,
+ "ts": "2026-12-15T14:27:02Z",
+ "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3VQQYrDMAz8i86lUDZuIV8pS9E6alfg1F5ZDi0lf6-cwDY5BB9sWTOj0bwgK2rJ0L4gJuV4hxYy-SL4EwjGHVw5KMkE0Geiy6JePD0q3aI8VzoofSyyv4U4UK5agsK6xtiXjRlrk_42xMMQ6tXjA9rmawKrYLflJQl7-ie43WeY_8WY52k9Z7-1SxQpSalbGb1iyJNTI9fMDHqeI6mb3jtYRGUNNjbQIwX2rPtKuBxOrmka59zRsAOGMptkUz-M47edN--DTxeOAQAA"
+}

@@ -1,0 +1,141 @@
+{
+ "build": {
+  "character_level": 43,
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "sha": "2b2deaddf866",
+  "source": "data/builds/latest.json"
+ },
+ "caveats": [
+  "引擎未计月之匕首固有词条 Lunaris Boosted",
+  "任务奖励未计,精魂在引擎里为负",
+  "面板未与游戏校准"
+ ],
+ "cli": "pob4agents 0.2.8",
+ "date": "2026-12-15",
+ "enemy_config": "引擎默认(enemyIsBoss=Pinnacle),另有说明除外",
+ "gamePatch": "1.0.0",
+ "id": "2026-12-15-044",
+ "kind": "sensitivity",
+ "label": "单条词缀敏感度(自定义词条,全局生效)",
+ "main_skills": [
+  "Shadow Assault",
+  "Blade of Night"
+ ],
+ "note": "每条单独加到角色上看 DPS / 有效生命变化百分比;“物理伤害提高”这里是全局的,不是武器本地词条",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "results": {
+  "+1 to Level of all Melee Skills": {
+   "Blade of Night": {
+    "CombinedDPS": 5.95
+   },
+   "Shadow Assault": {
+    "CombinedDPS": 3.9
+   }
+  },
+  "+100 to Accuracy Rating": {
+   "Blade of Night": {
+    "CombinedDPS": 4.89
+   },
+   "Shadow Assault": {
+    "CombinedDPS": 4.92
+   }
+  },
+  "+100 to maximum Life": {
+   "Blade of Night": {
+    "TotalEHP": 9.84
+   },
+   "Shadow Assault": {
+    "TotalEHP": 9.84
+   }
+  },
+  "+2 to Level of all Melee Skills": {
+   "Blade of Night": {
+    "CombinedDPS": 11.16
+   },
+   "Shadow Assault": {
+    "CombinedDPS": 9.18
+   }
+  },
+  "+20 to Dexterity": {
+   "Blade of Night": {
+    "CombinedDPS": 5.43
+   },
+   "Shadow Assault": {
+    "CombinedDPS": 5.43
+   }
+  },
+  "+30% to Cold Resistance": {
+   "Blade of Night": {
+    "TotalEHP": 6.59
+   },
+   "Shadow Assault": {
+    "TotalEHP": 6.59
+   }
+  },
+  "+30% to Fire Resistance": {
+   "Blade of Night": {
+    "TotalEHP": 6.59
+   },
+   "Shadow Assault": {
+    "TotalEHP": 6.59
+   }
+  },
+  "+30% to Lightning Resistance": {
+   "Blade of Night": {
+    "TotalEHP": 6.59
+   },
+   "Shadow Assault": {
+    "TotalEHP": 6.59
+   }
+  },
+  "10% increased Attack Speed": {
+   "Blade of Night": {
+    "CombinedDPS": 8.39
+   },
+   "Shadow Assault": {
+    "CombinedDPS": 8.4
+   }
+  },
+  "20% increased Critical Hit Chance": {
+   "Blade of Night": {
+    "CombinedDPS": 2.22
+   },
+   "Shadow Assault": {
+    "CombinedDPS": 2.19
+   }
+  },
+  "20% increased Physical Damage": {
+   "Blade of Night": {
+    "CombinedDPS": 2.84
+   },
+   "Shadow Assault": {
+    "CombinedDPS": 2.98
+   }
+  },
+  "Adds 1 to 40 Lightning Damage to Attacks": {
+   "Blade of Night": {
+    "CombinedDPS": 23.42
+   },
+   "Shadow Assault": {
+    "CombinedDPS": 35.22
+   }
+  },
+  "Adds 10 to 16 Cold Damage to Attacks": {
+   "Blade of Night": {
+    "CombinedDPS": 25.55
+   },
+   "Shadow Assault": {
+    "CombinedDPS": 23.1
+   }
+  },
+  "Adds 10 to 16 Physical Damage to Attacks": {
+   "Blade of Night": {
+    "CombinedDPS": 16.19
+   },
+   "Shadow Assault": {
+    "CombinedDPS": 11.42
+   }
+  }
+ },
+ "tool": "pob4agents"
+}

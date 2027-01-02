@@ -1,0 +1,246 @@
+{
+ "add_groups": [
+  {
+   "gems": [
+    "Eclipse",
+    "Glorious Carnage"
+   ],
+   "level": 13
+  }
+ ],
+ "build": {
+  "character_level": 43,
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "sha": "2b2deaddf866",
+  "source": "data/builds/latest.json"
+ },
+ "caveats": [
+  "整套同时生效的结果,不是单项相加",
+  "引擎未计月神强化、日蚀、Shade 冲刺、捷的爆炸、裂碎刺刃;任务奖励未计",
+  "目标件是按说明书档位中值构造的,不是市场上的具体物品"
+ ],
+ "cli": "pob4agents 0.2.8",
+ "date": "2026-12-16",
+ "drop_groups": [
+  "Viper Strike"
+ ],
+ "gamePatch": "1.0.0",
+ "id": "2026-12-16-005",
+ "items": {
+  "Amulet": {
+   "price": null,
+   "src": null,
+   "tag": "target",
+   "text": "Rarity: RARE\nTarget Amulet\nSolar Amulet\nItem Level: 54\nImplicits: 1\n+12 to Spirit\n+110 to maximum Life\n+48 to Spirit\n+2 to Level of all Melee Skills\n+13% to all Elemental Resistances\n+22 to Dexterity\n"
+  },
+  "Belt": {
+   "price": null,
+   "src": null,
+   "tag": "target",
+   "text": "Rarity: RARE\nTarget Belt II\nRawhide Belt\nItem Level: 54\nImplicits: 2\nHas 2 Charm Slots\n39% increased Life Recovery from Flasks\n+125 to maximum Life\n+28% to Fire Resistance\n+28% to Lightning Resistance\n"
+  },
+  "Body Armour": {
+   "price": null,
+   "src": null,
+   "tag": "target",
+   "text": "Rarity: RARE\nTarget Body\nShaman Mantle\nItem Level: 54\nImplicits: 0\n+125 to maximum Life\n+48 to Spirit\n+28% to Cold Resistance\n+28% to Lightning Resistance\n"
+  },
+  "Boots": {
+   "price": null,
+   "src": null,
+   "tag": "target",
+   "text": "Rarity: RARE\nTarget Boots II\nPadded Leggings\nItem Level: 54\nImplicits: 0\n25% increased Movement Speed\n+125 to maximum Life\n+28% to Fire Resistance\n+28% to Lightning Resistance\n"
+  },
+  "Gloves": {
+   "price": null,
+   "src": null,
+   "tag": "target",
+   "text": "Rarity: RARE\nTarget Gloves\nSpined Bracers\nItem Level: 54\nImplicits: 0\nAdds 8 to 14 Physical Damage to Attacks\nAdds 1 to 36 Lightning damage to Attacks\n+110 to maximum Life\n12% increased Attack Speed\n+28% to Cold Resistance\n+22 to Dexterity\n"
+  },
+  "Helmet": {
+   "price": null,
+   "src": null,
+   "tag": "target",
+   "text": "Rarity: RARE\nTarget Helmet\nVeiled Mask\nItem Level: 54\nImplicits: 0\n35% increased Evasion and Energy Shield\n+125 to maximum Life\n+28% to Fire Resistance\n+28% to Cold Resistance\n"
+  },
+  "Ring 1": {
+   "price": null,
+   "src": null,
+   "tag": "target",
+   "text": "Rarity: RARE\nTarget Ring\nRuby Ring\nItem Level: 46\nImplicits: 1\n+25% to Fire Resistance\nAdds 6 to 11 Physical Damage to Attacks\nAdds 1 to 30 Lightning damage to Attacks\n+105 to maximum Life\n+28% to Lightning Resistance\n+12 to all Attributes\n"
+  },
+  "Ring 2": {
+   "price": null,
+   "src": null,
+   "tag": "target",
+   "text": "Rarity: RARE\nTarget Ring II\nSapphire Ring\nItem Level: 46\nImplicits: 1\n+25% to Cold Resistance\nAdds 6 to 11 Physical Damage to Attacks\nAdds 1 to 30 Lightning damage to Attacks\n+105 to maximum Life\n+28% to Lightning Resistance\n+12 to all Attributes\n"
+  },
+  "Weapon 1": {
+   "price": null,
+   "src": null,
+   "tag": "target",
+   "text": "Rarity: RARE\nTarget Dagger II\nParrying Dagger\nItem Level: 55\nImplicits: 0\n122% increased Physical Damage\nAdds 16 to 29 Physical Damage\nAdds 2 to 72 Lightning Damage\n+2 to Level of all Melee Skills\nLeeches 6.5% of Physical Damage as Mana\n"
+  },
+  "Weapon 2": {
+   "price": null,
+   "src": null,
+   "tag": "target",
+   "text": "Rarity: RARE\nTarget Dagger\nParrying Dagger\nItem Level: 55\nImplicits: 0\n122% increased Physical Damage\nAdds 16 to 29 Physical Damage\nAdds 2 to 72 Lightning Damage\n18% increased Attack Speed\nLeeches 6.5% of Physical Damage as Mana\n"
+  }
+ },
+ "kind": "loadout",
+ "label": "配装板整套:进图前(55 级)·两把都换",
+ "level": 55,
+ "loadout_id": "s2_dmg",
+ "note": "同上,但主手也换成好匕首,放弃冰冻链,夜刃的冰系辅助换成闪电同调 + 疾速攻击。纯面板最高;日蚀期间每一下都算伏击,到时冰冻链值多少引擎算不出来,这是 Dot 那边的日蚀 + 捷配法要定的事。",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "results": {
+  "Blade of Night": {
+   "boss": {
+    "Armour": 149,
+    "AverageDamage": 1035.7079444932,
+    "ChaosResist": 0,
+    "ColdResist": 62,
+    "CombinedDPS": 3210.2042519226,
+    "CritChance": 14.4,
+    "Dex": 139,
+    "EnergyShield": 87,
+    "Evasion": 187,
+    "FireResist": 62,
+    "HitChance": 96,
+    "Int": 65,
+    "Life": 1728,
+    "LightningResist": 75,
+    "Mana": 380,
+    "ManaCost": 29,
+    "ManaRegenRecovery": 17.5,
+    "Speed": 3.0995265306122,
+    "Spirit": 108,
+    "SpiritUnreserved": 48,
+    "Str": 61,
+    "TotalEHP": 3147.9711966572
+   },
+   "normal": {
+    "Armour": 149,
+    "AverageDamage": 1569.3331823661,
+    "ChaosResist": 0,
+    "ColdResist": 62,
+    "CombinedDPS": 4864.1898341139,
+    "CritChance": 15,
+    "Dex": 139,
+    "EnergyShield": 87,
+    "Evasion": 187,
+    "FireResist": 62,
+    "HitChance": 100,
+    "Int": 65,
+    "Life": 1728,
+    "LightningResist": 75,
+    "Mana": 380,
+    "ManaCost": 29,
+    "ManaRegenRecovery": 17.5,
+    "Speed": 3.0995265306122,
+    "Spirit": 108,
+    "SpiritUnreserved": 48,
+    "Str": 61,
+    "TotalEHP": 3777.183517887
+   }
+  },
+  "Shadow Assault": {
+   "boss": {
+    "Armour": 149,
+    "AverageDamage": 712.34521526318,
+    "ChaosResist": 0,
+    "ColdResist": 62,
+    "CombinedDPS": 2105.3028470982,
+    "CritChance": 14.4,
+    "Dex": 139,
+    "EnergyShield": 87,
+    "Evasion": 187,
+    "FireResist": 62,
+    "HitChance": 96,
+    "Int": 65,
+    "Life": 1728,
+    "LightningResist": 75,
+    "Mana": 380,
+    "ManaCost": 30,
+    "ManaRegenRecovery": 17.5,
+    "Speed": 2.9554530612245,
+    "Spirit": 108,
+    "SpiritUnreserved": 48,
+    "Str": 61,
+    "TotalEHP": 3147.9711966572
+   },
+   "normal": {
+    "Armour": 149,
+    "AverageDamage": 1059.5999975925,
+    "ChaosResist": 0,
+    "ColdResist": 62,
+    "CombinedDPS": 3131.5980565581,
+    "CritChance": 15,
+    "Dex": 139,
+    "EnergyShield": 87,
+    "Evasion": 187,
+    "FireResist": 62,
+    "HitChance": 100,
+    "Int": 65,
+    "Life": 1728,
+    "LightningResist": 75,
+    "Mana": 380,
+    "ManaCost": 30,
+    "ManaRegenRecovery": 17.5,
+    "Speed": 2.9554530612245,
+    "Spirit": 108,
+    "SpiritUnreserved": 48,
+    "Str": 61,
+    "TotalEHP": 3777.183517887
+   }
+  }
+ },
+ "skills": [
+  {
+   "add": [
+    "Chaos Attunement"
+   ],
+   "level": 13,
+   "skill": "Shadow Assault"
+  },
+  {
+   "add": [
+    "Lightning Attunement",
+    "Rapid Attacks I",
+    "Chaos Attunement"
+   ],
+   "level": 13,
+   "remove": [
+    "Cold Attunement",
+    "Ice Bite II"
+   ],
+   "skill": "Blade of Night"
+  }
+ ],
+ "tool": "pob4agents",
+ "tree": {
+  "attrs": {
+   "14446": "dex",
+   "47976": "dex",
+   "59538": "dex"
+  },
+  "nodes": [
+   50635,
+   25971,
+   59538,
+   47976,
+   14446,
+   58022,
+   5186,
+   6800,
+   32438,
+   55149,
+   4157,
+   34168
+  ]
+ },
+ "warnings": [
+  "技能组超限:引擎数到 11 组,上限 9(导入补回的重复组也被算进去了)"
+ ]
+}

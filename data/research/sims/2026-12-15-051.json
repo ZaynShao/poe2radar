@@ -1,0 +1,1018 @@
+{
+ "build": {
+  "character_level": 43,
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "sha": "2b2deaddf866",
+  "source": "data/builds/latest.json"
+ },
+ "cli": "pob4agents 0.2.8",
+ "date": "2026-12-15",
+ "gamePatch": "1.0.0",
+ "id": "2026-12-15-051",
+ "kind": "support-scan",
+ "label": "辅助宝石宽筛:引擎 Gems.lua 里全部辅助逐颗加进主技能组",
+ "note": "每次只多加一颗(不拆现有辅助),重新载入算 CombinedDPS,首领口径;只列有变化的。流血/中毒类增幅来自引擎的持续伤害估算;Tier=0 为传承等特殊辅助,来源未核",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "results": {
+  "Blade of Night": {
+   "baseline_dps": 188.82687093883,
+   "evaluated": 658,
+   "nonzero": 61,
+   "rows": [
+    {
+     "deltaPct": 57.9,
+     "name": "Bleed III",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 56.83,
+     "name": "Uul-Netol's Embrace",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 54.52,
+     "name": "Bleed II",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 53.14,
+     "name": "Zerphi's Infamy",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 50.87,
+     "name": "Chaos Attunement",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "3"
+    },
+    {
+     "deltaPct": 48.94,
+     "name": "Bleed I",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 40.0,
+     "name": "Hit and Run",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "4"
+    },
+    {
+     "deltaPct": 39.89,
+     "name": "Elemental Penetration",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 39.89,
+     "name": "Elemental Penetration",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 39.89,
+     "name": "Elemental Penetration",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 39.89,
+     "name": "Elemental Penetration",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "2"
+    },
+    {
+     "deltaPct": 27.8,
+     "name": "Poison II",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 27.8,
+     "name": "Poison III",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 24.29,
+     "name": "Poison I",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 23.37,
+     "name": "Esh's Radiance",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 19.47,
+     "name": "Dialla's Desire",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 18.61,
+     "name": "Close Combat II",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "5"
+    },
+    {
+     "deltaPct": 16.82,
+     "name": "Elemental Focus",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "3"
+    },
+    {
+     "deltaPct": 16.82,
+     "name": "Elemental Armament II",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "2"
+    },
+    {
+     "deltaPct": 16.77,
+     "name": "Rapid Attacks II",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "4"
+    },
+    {
+     "deltaPct": 15.5,
+     "name": "Ambrosia II",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "3"
+    },
+    {
+     "deltaPct": 13.68,
+     "name": "Heightened Accuracy I",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "1"
+    },
+    {
+     "deltaPct": 13.68,
+     "name": "Heightened Accuracy II",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "3"
+    },
+    {
+     "deltaPct": 13.38,
+     "name": "Elemental Armament I",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "1"
+    },
+    {
+     "deltaPct": 12.78,
+     "name": "Tul's Stillness",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 12.47,
+     "name": "Close Combat I",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "3"
+    },
+    {
+     "deltaPct": 12.45,
+     "name": "Garukhan's Resolve",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 12.26,
+     "name": "Rapid Attacks I",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "1"
+    },
+    {
+     "deltaPct": 11.79,
+     "name": "Ambrosia I",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "2"
+    },
+    {
+     "deltaPct": 11.16,
+     "name": "Uhtred's Augury",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 11.1,
+     "name": "Inexorable Critical",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 8.39,
+     "name": "Rage III",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "5"
+    },
+    {
+     "deltaPct": 7.99,
+     "name": "Xoph's Pyre",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 7.82,
+     "name": "Heft",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "5"
+    },
+    {
+     "deltaPct": 6.33,
+     "name": "Rigwald's Ferocity",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 5.91,
+     "name": "Supercritical",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "3"
+    },
+    {
+     "deltaPct": 5.35,
+     "name": "Avowed Inexorable Critical",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 5.26,
+     "name": "Culling Strike I",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "4"
+    },
+    {
+     "deltaPct": 5.26,
+     "name": "Culling Strike II",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "5"
+    },
+    {
+     "deltaPct": 4.79,
+     "name": "Fire Penetration II",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 3.81,
+     "name": "Overextend",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 1.18,
+     "name": "Pinpoint Critical",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": -10.07,
+     "name": "Searing Flame I",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "2"
+    },
+    {
+     "deltaPct": -10.32,
+     "name": "Heavy Swing",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "4"
+    },
+    {
+     "deltaPct": -11.17,
+     "name": "Lightning Attunement",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "1"
+    },
+    {
+     "deltaPct": -11.75,
+     "name": "Brutality II",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "2"
+    },
+    {
+     "deltaPct": -15.55,
+     "name": "Fire Attunement",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "1"
+    },
+    {
+     "deltaPct": -15.57,
+     "name": "Brutality I",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "1"
+    },
+    {
+     "deltaPct": -20.08,
+     "name": "Searing Flame II",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "3"
+    },
+    {
+     "deltaPct": -25.18,
+     "name": "Deadly Poison I",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "2"
+    },
+    {
+     "deltaPct": -25.18,
+     "name": "Deep Cuts I",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "3"
+    },
+    {
+     "deltaPct": -29.82,
+     "name": "Deadly Poison II",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "4"
+    },
+    {
+     "deltaPct": -29.82,
+     "name": "Deep Cuts II",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "5"
+    },
+    {
+     "deltaPct": -35.35,
+     "name": "Frantic Rapid Attacks",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": -49.9,
+     "name": "Relentless Stun",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "5"
+    },
+    {
+     "deltaPct": -55.07,
+     "name": "Pure Brutality",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "5"
+    },
+    {
+     "deltaPct": -61.09,
+     "name": "Overreach",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": -93.04,
+     "name": "Hourglass",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "1"
+    },
+    {
+     "deltaPct": -93.08,
+     "name": "Excise",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": -93.38,
+     "name": "Expanse",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "1"
+    },
+    {
+     "deltaPct": -93.38,
+     "name": "Execrate",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "0"
+    }
+   ],
+   "skipped": [
+    "Cold Attunement",
+    "Ice Bite II"
+   ]
+  },
+  "Shadow Assault": {
+   "baseline_dps": 142.3733828129,
+   "evaluated": 657,
+   "nonzero": 61,
+   "rows": [
+    {
+     "deltaPct": 65.05,
+     "name": "Uul-Netol's Embrace",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 63.77,
+     "name": "Bleed III",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 60.22,
+     "name": "Bleed II",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 57.87,
+     "name": "Chaos Attunement",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "3"
+    },
+    {
+     "deltaPct": 54.23,
+     "name": "Bleed I",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 51.61,
+     "name": "Zerphi's Infamy",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 40.34,
+     "name": "Hit and Run",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "4"
+    },
+    {
+     "deltaPct": 36.97,
+     "name": "Elemental Penetration",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 36.97,
+     "name": "Elemental Penetration",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 36.97,
+     "name": "Elemental Penetration",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 36.97,
+     "name": "Elemental Penetration",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "2"
+    },
+    {
+     "deltaPct": 35.99,
+     "name": "Ambrosia II",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "3"
+    },
+    {
+     "deltaPct": 30.87,
+     "name": "Poison II",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 30.87,
+     "name": "Poison III",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 27.83,
+     "name": "Ambrosia I",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "2"
+    },
+    {
+     "deltaPct": 27.21,
+     "name": "Esh's Radiance",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 26.98,
+     "name": "Poison I",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 21.01,
+     "name": "Crescendo II",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "4"
+    },
+    {
+     "deltaPct": 19.97,
+     "name": "Lightning Attunement",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "1"
+    },
+    {
+     "deltaPct": 16.81,
+     "name": "Rapid Attacks II",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "4"
+    },
+    {
+     "deltaPct": 15.65,
+     "name": "Tul's Stillness",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 15.55,
+     "name": "Elemental Armament II",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "2"
+    },
+    {
+     "deltaPct": 15.54,
+     "name": "Elemental Focus",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "3"
+    },
+    {
+     "deltaPct": 15.14,
+     "name": "Cold Attunement",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "1"
+    },
+    {
+     "deltaPct": 13.68,
+     "name": "Heightened Accuracy I",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "1"
+    },
+    {
+     "deltaPct": 13.68,
+     "name": "Heightened Accuracy II",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "3"
+    },
+    {
+     "deltaPct": 12.61,
+     "name": "Rapid Attacks I",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "1"
+    },
+    {
+     "deltaPct": 12.41,
+     "name": "Elemental Armament I",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "1"
+    },
+    {
+     "deltaPct": 11.94,
+     "name": "Garukhan's Resolve",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 10.97,
+     "name": "Inexorable Critical",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 10.81,
+     "name": "Fire Penetration II",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 9.7,
+     "name": "Xoph's Pyre",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 9.38,
+     "name": "Fire Attunement",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "1"
+    },
+    {
+     "deltaPct": 8.4,
+     "name": "Rage III",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "5"
+    },
+    {
+     "deltaPct": 8.27,
+     "name": "Heft",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "5"
+    },
+    {
+     "deltaPct": 6.88,
+     "name": "Rigwald's Ferocity",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 5.49,
+     "name": "Avowed Inexorable Critical",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 5.47,
+     "name": "Close Combat II",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "5"
+    },
+    {
+     "deltaPct": 5.26,
+     "name": "Culling Strike I",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "4"
+    },
+    {
+     "deltaPct": 5.26,
+     "name": "Culling Strike II",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "5"
+    },
+    {
+     "deltaPct": 5.04,
+     "name": "Supercritical",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "3"
+    },
+    {
+     "deltaPct": 3.9,
+     "name": "Dialla's Desire",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 3.29,
+     "name": "Overextend",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": 1.32,
+     "name": "Pinpoint Critical",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": -8.1,
+     "name": "Brutality II",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "2"
+    },
+    {
+     "deltaPct": -10.0,
+     "name": "Searing Flame I",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "2"
+    },
+    {
+     "deltaPct": -10.08,
+     "name": "Heavy Swing",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "4"
+    },
+    {
+     "deltaPct": -12.03,
+     "name": "Brutality I",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "1"
+    },
+    {
+     "deltaPct": -19.17,
+     "name": "Searing Flame II",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "3"
+    },
+    {
+     "deltaPct": -24.27,
+     "name": "Deadly Poison I",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "2"
+    },
+    {
+     "deltaPct": -24.27,
+     "name": "Deep Cuts I",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "3"
+    },
+    {
+     "deltaPct": -30.12,
+     "name": "Deadly Poison II",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "4"
+    },
+    {
+     "deltaPct": -30.12,
+     "name": "Deep Cuts II",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "5"
+    },
+    {
+     "deltaPct": -35.11,
+     "name": "Frantic Rapid Attacks",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": -49.59,
+     "name": "Pure Brutality",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "5"
+    },
+    {
+     "deltaPct": -49.86,
+     "name": "Relentless Stun",
+     "reqDex": "0",
+     "reqInt": "0",
+     "reqStr": "100",
+     "tier": "5"
+    },
+    {
+     "deltaPct": -61.12,
+     "name": "Overreach",
+     "reqDex": "100",
+     "reqInt": "0",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": -93.41,
+     "name": "Hourglass",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "1"
+    },
+    {
+     "deltaPct": -93.45,
+     "name": "Excise",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "0"
+    },
+    {
+     "deltaPct": -93.73,
+     "name": "Expanse",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "1"
+    },
+    {
+     "deltaPct": -93.73,
+     "name": "Execrate",
+     "reqDex": "0",
+     "reqInt": "100",
+     "reqStr": "0",
+     "tier": "0"
+    }
+   ],
+   "skipped": [
+    "Concentrated Area",
+    "Close Combat I",
+    "Crescendo I"
+   ]
+  }
+ },
+ "tool": "pob4agents"
+}

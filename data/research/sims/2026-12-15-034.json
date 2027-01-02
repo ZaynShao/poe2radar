@@ -1,0 +1,129 @@
+{
+ "build": {
+  "character_level": 43,
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "sha": "2b2deaddf866",
+  "source": "data/builds/latest.json"
+ },
+ "caveats": [
+  "引擎未计月之匕首固有词条 Lunaris Boosted",
+  "任务奖励未计,精魂在引擎里为负",
+  "面板未与游戏校准"
+ ],
+ "cli": "pob4agents 0.2.8",
+ "date": "2026-12-15",
+ "enemy_config": "引擎默认(enemyIsBoss=Pinnacle),另有说明除外",
+ "gamePatch": "1.0.0",
+ "id": "2026-12-15-034",
+ "kind": "config",
+ "label": "抗性惩罚按 -30%(引擎默认按终局 -60%)",
+ "main_skills": [
+  "Shadow Assault",
+  "Blade of Night"
+ ],
+ "note": "resistancePenalty=-30",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "results": {
+  "Blade of Night": {
+   "dps_key": "CombinedDPS",
+   "metrics": {
+    "ColdMaximumHitTaken": {
+     "after": 898,
+     "before": 719,
+     "delta": 179,
+     "deltaPct": 24.9
+    },
+    "ColdResist": {
+     "after": -21,
+     "before": -51,
+     "delta": 30,
+     "deltaPct": 58.82
+    },
+    "FireMaximumHitTaken": {
+     "after": 1075,
+     "before": 829,
+     "delta": 246,
+     "deltaPct": 29.67
+    },
+    "FireResist": {
+     "after": -1,
+     "before": -31,
+     "delta": 30,
+     "deltaPct": 96.77
+    },
+    "LightningMaximumHitTaken": {
+     "after": 3017,
+     "before": 1645,
+     "delta": 1372,
+     "deltaPct": 83.4
+    },
+    "LightningResist": {
+     "after": 67,
+     "before": 37,
+     "delta": 30,
+     "deltaPct": 81.08
+    },
+    "TotalEHP": {
+     "after": 1126.45,
+     "before": 917.42,
+     "delta": 209.03,
+     "deltaPct": 22.78
+    }
+   },
+   "warnings": [
+    "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+   ]
+  },
+  "Shadow Assault": {
+   "dps_key": "CombinedDPS",
+   "metrics": {
+    "ColdMaximumHitTaken": {
+     "after": 898,
+     "before": 719,
+     "delta": 179,
+     "deltaPct": 24.9
+    },
+    "ColdResist": {
+     "after": -21,
+     "before": -51,
+     "delta": 30,
+     "deltaPct": 58.82
+    },
+    "FireMaximumHitTaken": {
+     "after": 1075,
+     "before": 829,
+     "delta": 246,
+     "deltaPct": 29.67
+    },
+    "FireResist": {
+     "after": -1,
+     "before": -31,
+     "delta": 30,
+     "deltaPct": 96.77
+    },
+    "LightningMaximumHitTaken": {
+     "after": 3017,
+     "before": 1645,
+     "delta": 1372,
+     "deltaPct": 83.4
+    },
+    "LightningResist": {
+     "after": 67,
+     "before": 37,
+     "delta": 30,
+     "deltaPct": 81.08
+    },
+    "TotalEHP": {
+     "after": 1126.45,
+     "before": 917.42,
+     "delta": 209.03,
+     "deltaPct": 22.78
+    }
+   },
+   "warnings": [
+    "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+   ]
+  }
+ },
+ "tool": "pob4agents"
+}

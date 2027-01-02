@@ -1,0 +1,228 @@
+{
+ "add_groups": [],
+ "build": {
+  "character_level": 43,
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "sha": "2b2deaddf866",
+  "source": "data/builds/latest.json"
+ },
+ "caveats": [
+  "整套同时生效的结果,不是单项相加",
+  "引擎未计月神强化、日蚀、Shade 冲刺、捷的爆炸、裂碎刺刃;任务奖励未计",
+  "目标件是按说明书档位中值构造的,不是市场上的具体物品"
+ ],
+ "cli": "pob4agents 0.2.8",
+ "date": "2026-12-16",
+ "drop_groups": [
+  "Viper Strike"
+ ],
+ "gamePatch": "1.0.0",
+ "id": "2026-12-16-002",
+ "items": {
+  "Belt": {
+   "price": null,
+   "src": null,
+   "tag": "target",
+   "text": "Rarity: RARE\nTarget Belt\nRawhide Belt\nItem Level: 43\nImplicits: 2\nHas 2 Charm Slots\n39% increased Life Recovery from Flasks\n+90 to maximum Life\n+23% to Cold Resistance\n+18 to Strength\n"
+  },
+  "Boots": {
+   "price": null,
+   "src": null,
+   "tag": "target",
+   "text": "Rarity: RARE\nTarget Boots\nPadded Leggings\nItem Level: 43\nImplicits: 0\n20% increased Movement Speed\n+85 to maximum Life\n+23% to Fire Resistance\n+23% to Cold Resistance\n"
+  },
+  "Gloves": {
+   "price": "1 chaos",
+   "src": "market 2026-12-15-003(取样 2026-12-15 14:27 UTC)",
+   "tag": "market",
+   "text": "Rarity: RARE\nBrimstone Vise\nSpined Bracers\nItem Level: 62\nImplicits: 0\n75% increased Evasion Rating\nAdds 12 to 19 Fire damage to Attacks\nAdds 2 to 35 Lightning damage to Attacks\n+18 to Dexterity\n+24% to Fire Resistance\nGain 3 Life per Enemy Hit with Attacks\n"
+  },
+  "Weapon 2": {
+   "price": "10 chaos",
+   "src": "market 2026-12-15-002(取样 2026-12-15 14:25 UTC)",
+   "tag": "market",
+   "text": "Rarity: RARE\nBrimstone Song\nObsidian Dagger\nItem Level: 55\nImplicits: 1\nAmbushing Hits with this weapon inflict Bleeding\nAdds 4 to 72 Lightning Damage\nAdds 17 to 33 Physical Damage\nAdds 17 to 31 Cold Damage\n+20 to Dexterity\nGain 15 Mana per enemy killed\n18% increased Critical Hit Chance\n"
+  }
+ },
+ "kind": "loadout",
+ "label": "配装板整套:现在就能做·留冰冻链",
+ "level": 43,
+ "loadout_id": "s1_ice",
+ "note": "主手月之匕首不动(它在撑冰霜之捷),只换副手、手套、鞋、腰带,宝石升 11 级,两个主技能各加一颗混沌同调。约 11 混沌 + 商店。单看面板,“两把都换”更高;留这条换来的是冰冻和冰霜之捷的爆炸,这部分引擎不算。",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "results": {
+  "Blade of Night": {
+   "boss": {
+    "Armour": 262,
+    "AverageDamage": 221.31861753,
+    "ChaosResist": 0,
+    "ColdResist": -5,
+    "CombinedDPS": 494.01728450054,
+    "CritChance": 14.9628,
+    "Dex": 94,
+    "EnergyShield": 124,
+    "Evasion": 246,
+    "FireResist": 16,
+    "HitChance": 88.5,
+    "Int": 110,
+    "Life": 1075,
+    "LightningResist": 27,
+    "Mana": 462,
+    "ManaCost": 16,
+    "ManaRegenRecovery": 31.4,
+    "Speed": 2.232,
+    "Spirit": 36,
+    "SpiritUnreserved": -24,
+    "Str": 45,
+    "TotalEHP": 1255.1999939634
+   },
+   "frozen": {
+    "Armour": 262,
+    "AverageDamage": 276.43193841,
+    "ChaosResist": 0,
+    "ColdResist": -5,
+    "CombinedDPS": 617.0302167047,
+    "CritChance": 14.9628,
+    "Dex": 94,
+    "EnergyShield": 124,
+    "Evasion": 246,
+    "FireResist": 16,
+    "HitChance": 88.5,
+    "Int": 110,
+    "Life": 1075,
+    "LightningResist": 27,
+    "Mana": 462,
+    "ManaCost": 16,
+    "ManaRegenRecovery": 31.4,
+    "Speed": 2.232,
+    "Spirit": 36,
+    "SpiritUnreserved": -24,
+    "Str": 45,
+    "TotalEHP": 1255.1999939634
+   },
+   "normal": {
+    "Armour": 262,
+    "AverageDamage": 423.81773226214,
+    "ChaosResist": 0,
+    "ColdResist": -5,
+    "CombinedDPS": 948.68959080491,
+    "CritChance": 16.94,
+    "Dex": 94,
+    "EnergyShield": 124,
+    "Evasion": 246,
+    "FireResist": 16,
+    "HitChance": 100,
+    "Int": 110,
+    "Life": 1075,
+    "LightningResist": 27,
+    "Mana": 462,
+    "ManaCost": 16,
+    "ManaRegenRecovery": 31.4,
+    "Speed": 2.232,
+    "Spirit": 36,
+    "SpiritUnreserved": -24,
+    "Str": 45,
+    "TotalEHP": 1609.1531244526
+   }
+  },
+  "Shadow Assault": {
+   "boss": {
+    "Armour": 262,
+    "AverageDamage": 176.99962785,
+    "ChaosResist": 0,
+    "ColdResist": -5,
+    "CombinedDPS": 417.14228135751,
+    "CritChance": 14.9628,
+    "Dex": 94,
+    "EnergyShield": 124,
+    "Evasion": 246,
+    "FireResist": 16,
+    "HitChance": 88.5,
+    "Int": 110,
+    "Life": 1075,
+    "LightningResist": 27,
+    "Mana": 462,
+    "ManaCost": 18,
+    "ManaRegenRecovery": 31.4,
+    "Speed": 2.3562,
+    "Spirit": 36,
+    "SpiritUnreserved": -24,
+    "Str": 45,
+    "TotalEHP": 1255.1999939634
+   },
+   "frozen": {
+    "Armour": 262,
+    "AverageDamage": 221.57399253,
+    "ChaosResist": 0,
+    "ColdResist": -5,
+    "CombinedDPS": 522.16839941652,
+    "CritChance": 14.9628,
+    "Dex": 94,
+    "EnergyShield": 124,
+    "Evasion": 246,
+    "FireResist": 16,
+    "HitChance": 88.5,
+    "Int": 110,
+    "Life": 1075,
+    "LightningResist": 27,
+    "Mana": 462,
+    "ManaCost": 18,
+    "ManaRegenRecovery": 31.4,
+    "Speed": 2.3562,
+    "Spirit": 36,
+    "SpiritUnreserved": -24,
+    "Str": 45,
+    "TotalEHP": 1255.1999939634
+   },
+   "normal": {
+    "Armour": 262,
+    "AverageDamage": 334.77196781815,
+    "ChaosResist": 0,
+    "ColdResist": -5,
+    "CombinedDPS": 796.75730206663,
+    "CritChance": 16.94,
+    "Dex": 94,
+    "EnergyShield": 124,
+    "Evasion": 246,
+    "FireResist": 16,
+    "HitChance": 100,
+    "Int": 110,
+    "Life": 1075,
+    "LightningResist": 27,
+    "Mana": 462,
+    "ManaCost": 18,
+    "ManaRegenRecovery": 31.4,
+    "Speed": 2.3562,
+    "Spirit": 36,
+    "SpiritUnreserved": -24,
+    "Str": 45,
+    "TotalEHP": 1609.1531244526
+   }
+  }
+ },
+ "skills": [
+  {
+   "add": [
+    "Chaos Attunement"
+   ],
+   "level": 11,
+   "skill": "Shadow Assault"
+  },
+  {
+   "add": [
+    "Chaos Attunement"
+   ],
+   "level": 11,
+   "skill": "Blade of Night"
+  }
+ ],
+ "tool": "pob4agents",
+ "tree": {
+  "attrs": {},
+  "nodes": []
+ },
+ "warnings": [
+  "精魂不够:引擎算出的未保留精魂为负(引擎没计任务奖励的精魂)",
+  "技能组超限:引擎数到 10 组,上限 9(导入补回的重复组也被算进去了)"
+ ]
+}

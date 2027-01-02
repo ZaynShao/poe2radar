@@ -1,0 +1,755 @@
+{
+ "build": {
+  "character_level": 43,
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "sha": "2b2deaddf866",
+  "source": "data/builds/latest.json"
+ },
+ "cli": "pob4agents 0.2.8",
+ "date": "2026-12-15",
+ "gamePatch": "1.0.0",
+ "id": "2026-12-15-049",
+ "kind": "ablation",
+ "label": "逐槽位卸下:每件装备现在贡献多少",
+ "note": "what-if equip --unequip 逐个槽位;键为 主技能|敌人口径;卸主手后无法攻击所以为 -100%",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "results": {
+  "Blade of Night|None": {
+   "baseline": {
+    "CombinedDPS": 501.71401334901,
+    "Life": 946,
+    "TotalEHP": 1114.8870009207
+   },
+   "rows": {
+    "unequip:Amulet": {
+     "Int": {
+      "after": 92,
+      "before": 127,
+      "deltaPct": -27.56
+     },
+     "Life": {
+      "after": 879,
+      "before": 946,
+      "deltaPct": -7.08
+     },
+     "TotalEHP": {
+      "after": 1045.19,
+      "before": 1114.89,
+      "deltaPct": -6.25
+     }
+    },
+    "unequip:Belt": {
+     "Life": {
+      "after": 864,
+      "before": 946,
+      "deltaPct": -8.67
+     },
+     "TotalEHP": {
+      "after": 1029.59,
+      "before": 1114.89,
+      "deltaPct": -7.65
+     }
+    },
+    "unequip:Body Armour": {
+     "Life": {
+      "after": 872,
+      "before": 946,
+      "deltaPct": -7.82
+     },
+     "LightningResist": {
+      "after": 21,
+      "before": 37,
+      "deltaPct": -43.24
+     },
+     "Spirit": {
+      "after": 1,
+      "before": 36,
+      "deltaPct": -97.22
+     },
+     "TotalEHP": {
+      "after": 860.94,
+      "before": 1114.89,
+      "deltaPct": -22.78
+     }
+    },
+    "unequip:Boots": {
+     "LightningResist": {
+      "after": 27,
+      "before": 37,
+      "deltaPct": -27.03
+     },
+     "TotalEHP": {
+      "after": 1062.7,
+      "before": 1114.89,
+      "deltaPct": -4.68
+     }
+    },
+    "unequip:Gloves": {
+     "CombinedDPS": {
+      "after": 396.02,
+      "before": 501.71,
+      "deltaPct": -21.07
+     },
+     "Dex": {
+      "after": 56,
+      "before": 62,
+      "deltaPct": -9.68
+     },
+     "TotalEHP": {
+      "after": 1106.13,
+      "before": 1114.89,
+      "deltaPct": -0.79
+     }
+    },
+    "unequip:Helmet": {
+     "Int": {
+      "after": 107,
+      "before": 127,
+      "deltaPct": -15.75
+     },
+     "Life": {
+      "after": 858,
+      "before": 946,
+      "deltaPct": -9.3
+     },
+     "LightningResist": {
+      "after": 12,
+      "before": 37,
+      "deltaPct": -67.57
+     },
+     "TotalEHP": {
+      "after": 885.61,
+      "before": 1114.89,
+      "deltaPct": -20.57
+     }
+    },
+    "unequip:Ring 1": {
+     "CombinedDPS": {
+      "after": 469.92,
+      "before": 501.71,
+      "deltaPct": -6.34
+     },
+     "FireResist": {
+      "after": -60,
+      "before": -31,
+      "deltaPct": -93.55
+     },
+     "Life": {
+      "after": 897,
+      "before": 946,
+      "deltaPct": -5.18
+     },
+     "LightningResist": {
+      "after": 17,
+      "before": 37,
+      "deltaPct": -54.05
+     },
+     "TotalEHP": {
+      "after": 957.35,
+      "before": 1114.89,
+      "deltaPct": -14.13
+     }
+    },
+    "unequip:Ring 2": {
+     "ColdResist": {
+      "after": -60,
+      "before": -51,
+      "deltaPct": -17.65
+     },
+     "CombinedDPS": {
+      "after": 449.35,
+      "before": 501.71,
+      "deltaPct": -10.44
+     },
+     "LightningResist": {
+      "after": 11,
+      "before": 37,
+      "deltaPct": -70.27
+     },
+     "TotalEHP": {
+      "after": 1032.77,
+      "before": 1114.89,
+      "deltaPct": -7.37
+     }
+    },
+    "unequip:Weapon 1": {
+     "CombinedDPS": {
+      "after": 0,
+      "before": 501.71,
+      "deltaPct": -100
+     },
+     "Int": {
+      "after": 113,
+      "before": 127,
+      "deltaPct": -11.02
+     }
+    },
+    "unequip:Weapon 2": {
+     "CombinedDPS": {
+      "after": 316.26,
+      "before": 501.71,
+      "deltaPct": -36.96
+     },
+     "Int": {
+      "after": 110,
+      "before": 127,
+      "deltaPct": -13.39
+     }
+    }
+   }
+  },
+  "Blade of Night|Pinnacle": {
+   "baseline": {
+    "CombinedDPS": 188.82687093883,
+    "Life": 946,
+    "TotalEHP": 917.41871467584
+   },
+   "rows": {
+    "unequip:Amulet": {
+     "Int": {
+      "after": 92,
+      "before": 127,
+      "deltaPct": -27.56
+     },
+     "Life": {
+      "after": 879,
+      "before": 946,
+      "deltaPct": -7.08
+     },
+     "TotalEHP": {
+      "after": 856.92,
+      "before": 917.42,
+      "deltaPct": -6.59
+     }
+    },
+    "unequip:Belt": {
+     "Life": {
+      "after": 864,
+      "before": 946,
+      "deltaPct": -8.67
+     },
+     "TotalEHP": {
+      "after": 843.38,
+      "before": 917.42,
+      "deltaPct": -8.07
+     }
+    },
+    "unequip:Body Armour": {
+     "Life": {
+      "after": 872,
+      "before": 946,
+      "deltaPct": -7.82
+     },
+     "LightningResist": {
+      "after": 21,
+      "before": 37,
+      "deltaPct": -43.24
+     },
+     "Spirit": {
+      "after": 1,
+      "before": 36,
+      "deltaPct": -97.22
+     },
+     "TotalEHP": {
+      "after": 786.2,
+      "before": 917.42,
+      "deltaPct": -14.3
+     }
+    },
+    "unequip:Boots": {
+     "LightningResist": {
+      "after": 27,
+      "before": 37,
+      "deltaPct": -27.03
+     },
+     "TotalEHP": {
+      "after": 890.04,
+      "before": 917.42,
+      "deltaPct": -2.98
+     }
+    },
+    "unequip:Gloves": {
+     "CombinedDPS": {
+      "after": 143.02,
+      "before": 188.83,
+      "deltaPct": -24.26
+     },
+     "Dex": {
+      "after": 56,
+      "before": 62,
+      "deltaPct": -9.68
+     },
+     "TotalEHP": {
+      "after": 914.71,
+      "before": 917.42,
+      "deltaPct": -0.3
+     }
+    },
+    "unequip:Helmet": {
+     "Int": {
+      "after": 107,
+      "before": 127,
+      "deltaPct": -15.75
+     },
+     "Life": {
+      "after": 858,
+      "before": 946,
+      "deltaPct": -9.3
+     },
+     "LightningResist": {
+      "after": 12,
+      "before": 37,
+      "deltaPct": -67.57
+     },
+     "TotalEHP": {
+      "after": 773.5,
+      "before": 917.42,
+      "deltaPct": -15.69
+     }
+    },
+    "unequip:Ring 1": {
+     "CombinedDPS": {
+      "after": 175.01,
+      "before": 188.83,
+      "deltaPct": -7.32
+     },
+     "FireResist": {
+      "after": -60,
+      "before": -31,
+      "deltaPct": -93.55
+     },
+     "Life": {
+      "after": 897,
+      "before": 946,
+      "deltaPct": -5.18
+     },
+     "LightningResist": {
+      "after": 17,
+      "before": 37,
+      "deltaPct": -54.05
+     },
+     "TotalEHP": {
+      "after": 793.05,
+      "before": 917.42,
+      "deltaPct": -13.56
+     }
+    },
+    "unequip:Ring 2": {
+     "ColdResist": {
+      "after": -60,
+      "before": -51,
+      "deltaPct": -17.65
+     },
+     "CombinedDPS": {
+      "after": 166.98,
+      "before": 188.83,
+      "deltaPct": -11.57
+     },
+     "LightningResist": {
+      "after": 11,
+      "before": 37,
+      "deltaPct": -70.27
+     },
+     "TotalEHP": {
+      "after": 855.67,
+      "before": 917.42,
+      "deltaPct": -6.73
+     }
+    },
+    "unequip:Weapon 1": {
+     "CombinedDPS": {
+      "after": 0,
+      "before": 188.83,
+      "deltaPct": -100
+     },
+     "Int": {
+      "after": 113,
+      "before": 127,
+      "deltaPct": -11.02
+     }
+    },
+    "unequip:Weapon 2": {
+     "CombinedDPS": {
+      "after": 121.97,
+      "before": 188.83,
+      "deltaPct": -35.41
+     },
+     "Int": {
+      "after": 110,
+      "before": 127,
+      "deltaPct": -13.39
+     }
+    }
+   }
+  },
+  "Shadow Assault|None": {
+   "baseline": {
+    "CombinedDPS": 378.08369256753,
+    "Life": 946,
+    "TotalEHP": 1114.8870009207
+   },
+   "rows": {
+    "unequip:Amulet": {
+     "Int": {
+      "after": 92,
+      "before": 127,
+      "deltaPct": -27.56
+     },
+     "Life": {
+      "after": 879,
+      "before": 946,
+      "deltaPct": -7.08
+     },
+     "TotalEHP": {
+      "after": 1045.19,
+      "before": 1114.89,
+      "deltaPct": -6.25
+     }
+    },
+    "unequip:Belt": {
+     "Life": {
+      "after": 864,
+      "before": 946,
+      "deltaPct": -8.67
+     },
+     "TotalEHP": {
+      "after": 1029.59,
+      "before": 1114.89,
+      "deltaPct": -7.65
+     }
+    },
+    "unequip:Body Armour": {
+     "Life": {
+      "after": 872,
+      "before": 946,
+      "deltaPct": -7.82
+     },
+     "LightningResist": {
+      "after": 21,
+      "before": 37,
+      "deltaPct": -43.24
+     },
+     "Spirit": {
+      "after": 1,
+      "before": 36,
+      "deltaPct": -97.22
+     },
+     "TotalEHP": {
+      "after": 860.94,
+      "before": 1114.89,
+      "deltaPct": -22.78
+     }
+    },
+    "unequip:Boots": {
+     "LightningResist": {
+      "after": 27,
+      "before": 37,
+      "deltaPct": -27.03
+     },
+     "TotalEHP": {
+      "after": 1062.7,
+      "before": 1114.89,
+      "deltaPct": -4.68
+     }
+    },
+    "unequip:Gloves": {
+     "CombinedDPS": {
+      "after": 292.04,
+      "before": 378.08,
+      "deltaPct": -22.76
+     },
+     "Dex": {
+      "after": 56,
+      "before": 62,
+      "deltaPct": -9.68
+     },
+     "TotalEHP": {
+      "after": 1106.13,
+      "before": 1114.89,
+      "deltaPct": -0.79
+     }
+    },
+    "unequip:Helmet": {
+     "Int": {
+      "after": 107,
+      "before": 127,
+      "deltaPct": -15.75
+     },
+     "Life": {
+      "after": 858,
+      "before": 946,
+      "deltaPct": -9.3
+     },
+     "LightningResist": {
+      "after": 12,
+      "before": 37,
+      "deltaPct": -67.57
+     },
+     "TotalEHP": {
+      "after": 885.61,
+      "before": 1114.89,
+      "deltaPct": -20.57
+     }
+    },
+    "unequip:Ring 1": {
+     "CombinedDPS": {
+      "after": 342.55,
+      "before": 378.08,
+      "deltaPct": -9.4
+     },
+     "FireResist": {
+      "after": -60,
+      "before": -31,
+      "deltaPct": -93.55
+     },
+     "Life": {
+      "after": 897,
+      "before": 946,
+      "deltaPct": -5.18
+     },
+     "LightningResist": {
+      "after": 17,
+      "before": 37,
+      "deltaPct": -54.05
+     },
+     "TotalEHP": {
+      "after": 957.35,
+      "before": 1114.89,
+      "deltaPct": -14.13
+     }
+    },
+    "unequip:Ring 2": {
+     "ColdResist": {
+      "after": -60,
+      "before": -51,
+      "deltaPct": -17.65
+     },
+     "CombinedDPS": {
+      "after": 346.5,
+      "before": 378.08,
+      "deltaPct": -8.35
+     },
+     "LightningResist": {
+      "after": 11,
+      "before": 37,
+      "deltaPct": -70.27
+     },
+     "TotalEHP": {
+      "after": 1032.77,
+      "before": 1114.89,
+      "deltaPct": -7.37
+     }
+    },
+    "unequip:Weapon 1": {
+     "CombinedDPS": {
+      "after": 0,
+      "before": 378.08,
+      "deltaPct": -100
+     },
+     "Int": {
+      "after": 113,
+      "before": 127,
+      "deltaPct": -11.02
+     }
+    },
+    "unequip:Weapon 2": {
+     "CombinedDPS": {
+      "after": 290.68,
+      "before": 378.08,
+      "deltaPct": -23.12
+     },
+     "Int": {
+      "after": 110,
+      "before": 127,
+      "deltaPct": -13.39
+     }
+    }
+   }
+  },
+  "Shadow Assault|Pinnacle": {
+   "baseline": {
+    "CombinedDPS": 142.3733828129,
+    "Life": 946,
+    "TotalEHP": 917.41871467584
+   },
+   "rows": {
+    "unequip:Amulet": {
+     "Int": {
+      "after": 92,
+      "before": 127,
+      "deltaPct": -27.56
+     },
+     "Life": {
+      "after": 879,
+      "before": 946,
+      "deltaPct": -7.08
+     },
+     "TotalEHP": {
+      "after": 856.92,
+      "before": 917.42,
+      "deltaPct": -6.59
+     }
+    },
+    "unequip:Belt": {
+     "Life": {
+      "after": 864,
+      "before": 946,
+      "deltaPct": -8.67
+     },
+     "TotalEHP": {
+      "after": 843.38,
+      "before": 917.42,
+      "deltaPct": -8.07
+     }
+    },
+    "unequip:Body Armour": {
+     "Life": {
+      "after": 872,
+      "before": 946,
+      "deltaPct": -7.82
+     },
+     "LightningResist": {
+      "after": 21,
+      "before": 37,
+      "deltaPct": -43.24
+     },
+     "Spirit": {
+      "after": 1,
+      "before": 36,
+      "deltaPct": -97.22
+     },
+     "TotalEHP": {
+      "after": 786.2,
+      "before": 917.42,
+      "deltaPct": -14.3
+     }
+    },
+    "unequip:Boots": {
+     "LightningResist": {
+      "after": 27,
+      "before": 37,
+      "deltaPct": -27.03
+     },
+     "TotalEHP": {
+      "after": 890.04,
+      "before": 917.42,
+      "deltaPct": -2.98
+     }
+    },
+    "unequip:Gloves": {
+     "CombinedDPS": {
+      "after": 105.49,
+      "before": 142.37,
+      "deltaPct": -25.91
+     },
+     "Dex": {
+      "after": 56,
+      "before": 62,
+      "deltaPct": -9.68
+     },
+     "TotalEHP": {
+      "after": 914.71,
+      "before": 917.42,
+      "deltaPct": -0.3
+     }
+    },
+    "unequip:Helmet": {
+     "Int": {
+      "after": 107,
+      "before": 127,
+      "deltaPct": -15.75
+     },
+     "Life": {
+      "after": 858,
+      "before": 946,
+      "deltaPct": -9.3
+     },
+     "LightningResist": {
+      "after": 12,
+      "before": 37,
+      "deltaPct": -67.57
+     },
+     "TotalEHP": {
+      "after": 773.5,
+      "before": 917.42,
+      "deltaPct": -15.69
+     }
+    },
+    "unequip:Ring 1": {
+     "CombinedDPS": {
+      "after": 126.73,
+      "before": 142.37,
+      "deltaPct": -10.99
+     },
+     "FireResist": {
+      "after": -60,
+      "before": -31,
+      "deltaPct": -93.55
+     },
+     "Life": {
+      "after": 897,
+      "before": 946,
+      "deltaPct": -5.18
+     },
+     "LightningResist": {
+      "after": 17,
+      "before": 37,
+      "deltaPct": -54.05
+     },
+     "TotalEHP": {
+      "after": 793.05,
+      "before": 917.42,
+      "deltaPct": -13.56
+     }
+    },
+    "unequip:Ring 2": {
+     "ColdResist": {
+      "after": -60,
+      "before": -51,
+      "deltaPct": -17.65
+     },
+     "CombinedDPS": {
+      "after": 128.58,
+      "before": 142.37,
+      "deltaPct": -9.69
+     },
+     "LightningResist": {
+      "after": 11,
+      "before": 37,
+      "deltaPct": -70.27
+     },
+     "TotalEHP": {
+      "after": 855.67,
+      "before": 917.42,
+      "deltaPct": -6.73
+     }
+    },
+    "unequip:Weapon 1": {
+     "CombinedDPS": {
+      "after": 0,
+      "before": 142.37,
+      "deltaPct": -100
+     },
+     "Int": {
+      "after": 113,
+      "before": 127,
+      "deltaPct": -11.02
+     }
+    },
+    "unequip:Weapon 2": {
+     "CombinedDPS": {
+      "after": 111.44,
+      "before": 142.37,
+      "deltaPct": -21.73
+     },
+     "Int": {
+      "after": 110,
+      "before": 127,
+      "deltaPct": -13.39
+     }
+    }
+   }
+  }
+ },
+ "tool": "pob4agents"
+}

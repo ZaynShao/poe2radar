@@ -1,0 +1,122 @@
+{
+ "build": {
+  "character_level": 43,
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "sha": "2b2deaddf866",
+  "source": "data/builds/latest.json"
+ },
+ "caveats": [
+  "引擎未计 Lunaris Boosted;月神强化在主手时是否对两把武器的命中都生效未验证"
+ ],
+ "cli": "pob4agents 0.2.8",
+ "date": "2026-12-15",
+ "gamePatch": "1.0.0",
+ "id": "2026-12-15-052",
+ "kind": "market-replay",
+ "label": "保留主手月之匕首,只把副手换成交易站取回的匕首",
+ "note": "物品来自 market 2026-12-15-001/002 的取样,离线重算,无新请求;“冻结生效”= conditionFrozenEnemyRecently(Ice Bite II 触发)",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "results": [
+  {
+   "Blade of Night|冻结生效": {
+    "after": 300.28,
+    "before": 260.38,
+    "deltaPct": 15.32
+   },
+   "Blade of Night|默认": {
+    "after": 222.25,
+    "before": 188.83,
+    "deltaPct": 17.7
+   },
+   "Shadow Assault|冻结生效": {
+    "after": 219.01,
+    "before": 203.91,
+    "deltaPct": 7.41
+   },
+   "Shadow Assault|默认": {
+    "after": 151.74,
+    "before": 142.37,
+    "deltaPct": 6.58
+   },
+   "base": "Bloodletting Dagger",
+   "name": "Horror Scalpel",
+   "price": "1 chaos"
+  },
+  {
+   "Blade of Night|冻结生效": {
+    "after": 310.94,
+    "before": 260.38,
+    "deltaPct": 19.42
+   },
+   "Blade of Night|默认": {
+    "after": 228.55,
+    "before": 188.83,
+    "deltaPct": 21.04
+   },
+   "Shadow Assault|冻结生效": {
+    "after": 257.73,
+    "before": 203.91,
+    "deltaPct": 26.4
+   },
+   "Shadow Assault|默认": {
+    "after": 186.84,
+    "before": 142.37,
+    "deltaPct": 31.23
+   },
+   "base": "Bloodletting Dagger",
+   "name": "Gale Etcher",
+   "price": "2 chaos"
+  },
+  {
+   "Blade of Night|冻结生效": {
+    "after": 339.57,
+    "before": 260.38,
+    "deltaPct": 30.41
+   },
+   "Blade of Night|默认": {
+    "after": 245.42,
+    "before": 188.83,
+    "deltaPct": 29.97
+   },
+   "Shadow Assault|冻结生效": {
+    "after": 278.78,
+    "before": 203.91,
+    "deltaPct": 36.72
+   },
+   "Shadow Assault|默认": {
+    "after": 198.28,
+    "before": 142.37,
+    "deltaPct": 39.27
+   },
+   "base": "Bloodletting Dagger",
+   "name": "Gloom Impaler",
+   "price": "3 chaos"
+  },
+  {
+   "Blade of Night|冻结生效": {
+    "after": 364.82,
+    "before": 260.38,
+    "deltaPct": 40.11
+   },
+   "Blade of Night|默认": {
+    "after": 268.74,
+    "before": 188.83,
+    "deltaPct": 42.32
+   },
+   "Shadow Assault|冻结生效": {
+    "after": 288.9,
+    "before": 203.91,
+    "deltaPct": 41.68
+   },
+   "Shadow Assault|默认": {
+    "after": 206.13,
+    "before": 142.37,
+    "deltaPct": 44.78
+   },
+   "base": "Obsidian Dagger",
+   "name": "Brimstone Song",
+   "price": "10 chaos"
+  }
+ ],
+ "tool": "pob4agents"
+}

@@ -1,0 +1,146 @@
+{
+ "build": {
+  "character_level": 43,
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "sha": "2b2deaddf866",
+  "source": "data/builds/latest.json"
+ },
+ "cli": "pob4agents 0.2.8",
+ "date": "2026-12-15",
+ "enemy_config": "enemyIsBoss=None",
+ "gamePatch": "1.0.0",
+ "id": "2026-12-15-050",
+ "kind": "tree",
+ "label": "天赋轮排名·普通怪口径(只算暗影突袭)",
+ "note": "对照 045:敌人设为普通怪后,穿透和命中类天赋轮掉出前列",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "results": [
+  {
+   "nodes": [
+    "?: ",
+    "Physical Damage: 12% increased Physical Damage",
+    "Physical Damage: 12% increased Physical Damage",
+    "Staggering Palm: 25% increased Knockback Distance / 25% increased Magnitude of Daze / 25% increased Physical Damage"
+   ],
+   "notables": [
+    "Staggering Palm"
+   ],
+   "points": 4,
+   "sa_none": 15.413
+  },
+  {
+   "nodes": [
+    "Physical Damage: 10% increased Physical Damage",
+    "Physical Damage: 10% increased Physical Damage",
+    "Stylebender: Hits Break 30% increased Armour on targets with Ailments / +10 to Strength / 25% increased Physical Damage"
+   ],
+   "notables": [
+    "Stylebender"
+   ],
+   "points": 3,
+   "sa_none": 11.241
+  },
+  {
+   "nodes": [
+    "?: ",
+    "Critical Damage: 15% increased Critical Damage Bonus",
+    "Moment of Truth: 40% increased Critical Damage Bonus if you haven't dealt a Critical Hit Recently"
+   ],
+   "notables": [
+    "Moment of Truth"
+   ],
+   "points": 3,
+   "sa_none": 10.846
+  },
+  {
+   "nodes": [
+    "?: ",
+    "Physical Damage: 12% increased Physical Damage",
+    "Physical Damage: 12% increased Physical Damage",
+    "Shatter Palm: 30% increased Critical Damage Bonus / 30% increased Stun Buildup"
+   ],
+   "notables": [
+    "Shatter Palm"
+   ],
+   "points": 4,
+   "sa_none": 14.035
+  },
+  {
+   "nodes": [
+    "Wild Storm: Gain 4% of Damage as Extra Lightning Damage / Gain 4% of Damage as Extra Cold Damage / +10 to Dexterity",
+    "Lightning Damage: 12% increased Lightning Damage",
+    "Lightning Damage: 12% increased Lightning Damage",
+    "Lightning Damage: 12% increased Lightning Damage",
+    "Lightning Damage: 12% increased Lightning Damage"
+   ],
+   "notables": [
+    "Wild Storm"
+   ],
+   "points": 5,
+   "sa_none": 16.013
+  },
+  {
+   "nodes": [
+    "Blinding Strike: 10% increased Stun Buildup / 20% increased Attack Damage / 10% increased Blind Effect",
+    "Attribute: +5 to Strength",
+    "Attribute: +5 to Strength",
+    "Attribute: +5 to Strength",
+    "Attack Damage: 10% increased Attack Damage",
+    "Attack Damage: 10% increased Attack Damage"
+   ],
+   "notables": [
+    "Blinding Strike"
+   ],
+   "points": 6,
+   "sa_none": 18.41
+  },
+  {
+   "nodes": [
+    "Attack Damage and Combo: 5% increased Attack Damage / 5% Chance to build an additional Combo on Hit",
+    "Attribute: +5 to Strength",
+    "Attribute: +5 to Strength",
+    "Attack Damage: 10% increased Attack Damage",
+    "Attack Damage: 10% increased Attack Damage",
+    "Chakra of Impact: 20% increased Attack Damage / Skills deal 8% increased Damage per Combo consumed, up to 40%",
+    "Attribute: +5 to Strength"
+   ],
+   "notables": [
+    "Chakra of Impact"
+   ],
+   "points": 7,
+   "sa_none": 21.284
+  },
+  {
+   "nodes": [
+    "Tenfold Attacks: 4% increased Attack Speed / 6% increased Attack Speed if you've been Hit Recently / +10 to Strength",
+    "Attack Speed: 3% increased Attack Speed"
+   ],
+   "notables": [
+    "Tenfold Attacks"
+   ],
+   "points": 2,
+   "sa_none": 5.902
+  },
+  {
+   "nodes": [
+    "Attack Damage and Combo: 5% increased Attack Damage / 5% Chance to build an additional Combo on Hit",
+    "Combo Gain: 10% Chance to build an additional Combo on Hit",
+    "Attribute: +5 to Strength",
+    "Attribute: +5 to Strength",
+    "Attack Damage: 10% increased Attack Damage",
+    "Attack Damage: 10% increased Attack Damage",
+    "Chakra of Impact: 20% increased Attack Damage / Skills deal 8% increased Damage per Combo consumed, up to 40%",
+    "Chakra of Rhythm: 6% increased Attack Speed / 20% Chance to build an additional Combo on Hit",
+    "Attribute: +5 to Strength",
+    "Combo Gain: 10% Chance to build an additional Combo on Hit"
+   ],
+   "notables": [
+    "Chakra of Impact",
+    "Chakra of Rhythm"
+   ],
+   "points": 10,
+   "sa_none": 27.422
+  }
+ ],
+ "tool": "pob4agents"
+}

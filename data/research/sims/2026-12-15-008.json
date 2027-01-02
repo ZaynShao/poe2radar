@@ -1,0 +1,251 @@
+{
+ "build": {
+  "character_level": 43,
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "sha": "2b2deaddf866",
+  "source": "data/builds/latest.json"
+ },
+ "caveats": [
+  "引擎未计月之匕首固有词条 Lunaris Boosted",
+  "任务奖励(精魂/抗性/生命)未计,精魂在引擎里为负",
+  "面板未与游戏校准",
+  "候选件是按说明书档位中值构造的假想件,不是市场上的具体物品"
+ ],
+ "cli": "pob4agents 0.2.8",
+ "date": "2026-12-15",
+ "enemy_configs": {
+  "None": "enemyIsBoss=None(普通怪)",
+  "Pinnacle": "引擎默认(enemyIsBoss=Pinnacle)"
+ },
+ "gamePatch": "1.0.0",
+ "id": "2026-12-15-008",
+ "item_text": "Rarity: RARE\nSim W2-D\nPhantom Kris\nItem Level: 50\nImplicits: 1\n+6 to Maximum Darkness\n122% increased Physical Damage\nAdds 12 to 22 Physical Damage\nAdds 2 to 57 Lightning Damage\n18% increased Attack Speed\n",
+ "kind": "equip",
+ "label": "W2-D 副手也换幻影曲刃",
+ "main_skills": [
+  "Shadow Assault",
+  "Blade of Night"
+ ],
+ "note": "副手现为出血匕首 26-68 + 闪电 1-49",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "results": {
+  "Blade of Night|None": {
+   "baseline_dps": 501.71401334901,
+   "dps_key": "CombinedDPS",
+   "load_warnings": [
+    "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+   ],
+   "metrics": {
+    "AverageDamage": {
+     "after": 334.07,
+     "before": 231.23,
+     "delta": 102.84,
+     "deltaPct": 44.47
+    },
+    "CombinedDPS": {
+     "after": 798.09,
+     "before": 501.71,
+     "delta": 296.38,
+     "deltaPct": 59.07
+    },
+    "Int": {
+     "after": 110,
+     "before": 127,
+     "delta": -17,
+     "deltaPct": -13.39
+    },
+    "Mana": {
+     "after": 472,
+     "before": 506,
+     "delta": -34,
+     "deltaPct": -6.72
+    },
+    "Speed": {
+     "after": 2.39,
+     "before": 2.17,
+     "delta": 0.22,
+     "deltaPct": 10.12
+    },
+    "TotalDPS": {
+     "after": 797.67,
+     "before": 501.36,
+     "delta": 296.3,
+     "deltaPct": 59.1
+    }
+   },
+   "warnings": [
+    "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+   ]
+  },
+  "Blade of Night|Pinnacle": {
+   "baseline_dps": 188.82687093883,
+   "dps_key": "CombinedDPS",
+   "load_warnings": [
+    "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+   ],
+   "metrics": {
+    "AverageDamage": {
+     "after": 120.38,
+     "before": 87.09,
+     "delta": 33.3,
+     "deltaPct": 38.23
+    },
+    "CombinedDPS": {
+     "after": 287.45,
+     "before": 188.83,
+     "delta": 98.62,
+     "deltaPct": 52.23
+    },
+    "CritChance": {
+     "after": 12.3,
+     "before": 12.38,
+     "delta": -0.07,
+     "deltaPct": -0.61
+    },
+    "HitChance": {
+     "after": 82,
+     "before": 82.5,
+     "delta": -0.5,
+     "deltaPct": -0.61
+    },
+    "Int": {
+     "after": 110,
+     "before": 127,
+     "delta": -17,
+     "deltaPct": -13.39
+    },
+    "Mana": {
+     "after": 472,
+     "before": 506,
+     "delta": -34,
+     "deltaPct": -6.72
+    },
+    "Speed": {
+     "after": 2.39,
+     "before": 2.17,
+     "delta": 0.22,
+     "deltaPct": 10.12
+    },
+    "TotalDPS": {
+     "after": 287.44,
+     "before": 188.82,
+     "delta": 98.62,
+     "deltaPct": 52.23
+    }
+   },
+   "warnings": [
+    "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+   ]
+  },
+  "Shadow Assault|None": {
+   "baseline_dps": 378.08369256753,
+   "dps_key": "CombinedDPS",
+   "load_warnings": [
+    "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+   ],
+   "metrics": {
+    "AverageDamage": {
+     "after": 232.64,
+     "before": 164.66,
+     "delta": 67.98,
+     "deltaPct": 41.29
+    },
+    "CombinedDPS": {
+     "after": 587.85,
+     "before": 378.08,
+     "delta": 209.76,
+     "deltaPct": 55.48
+    },
+    "Int": {
+     "after": 110,
+     "before": 127,
+     "delta": -17,
+     "deltaPct": -13.39
+    },
+    "Mana": {
+     "after": 472,
+     "before": 506,
+     "delta": -34,
+     "deltaPct": -6.72
+    },
+    "Speed": {
+     "after": 2.52,
+     "before": 2.29,
+     "delta": 0.23,
+     "deltaPct": 10.12
+    },
+    "TotalDPS": {
+     "after": 586.4,
+     "before": 376.89,
+     "delta": 209.51,
+     "deltaPct": 55.59
+    }
+   },
+   "warnings": [
+    "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+   ]
+  },
+  "Shadow Assault|Pinnacle": {
+   "baseline_dps": 142.3733828129,
+   "dps_key": "CombinedDPS",
+   "load_warnings": [
+    "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+   ],
+   "metrics": {
+    "AverageDamage": {
+     "after": 80.66,
+     "before": 62.2,
+     "delta": 18.46,
+     "deltaPct": 29.68
+    },
+    "CombinedDPS": {
+     "after": 203.32,
+     "before": 142.37,
+     "delta": 60.95,
+     "deltaPct": 42.81
+    },
+    "CritChance": {
+     "after": 12.3,
+     "before": 12.38,
+     "delta": -0.07,
+     "deltaPct": -0.61
+    },
+    "HitChance": {
+     "after": 82,
+     "before": 82.5,
+     "delta": -0.5,
+     "deltaPct": -0.61
+    },
+    "Int": {
+     "after": 110,
+     "before": 127,
+     "delta": -17,
+     "deltaPct": -13.39
+    },
+    "Mana": {
+     "after": 472,
+     "before": 506,
+     "delta": -34,
+     "deltaPct": -6.72
+    },
+    "Speed": {
+     "after": 2.52,
+     "before": 2.29,
+     "delta": 0.23,
+     "deltaPct": 10.12
+    },
+    "TotalDPS": {
+     "after": 203.3,
+     "before": 142.36,
+     "delta": 60.94,
+     "deltaPct": 42.81
+    }
+   },
+   "warnings": [
+    "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+   ]
+  }
+ },
+ "slot": "Weapon 2",
+ "tool": "pob4agents"
+}

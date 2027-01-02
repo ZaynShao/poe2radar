@@ -1,0 +1,56 @@
+{
+ "build": {
+  "character_level": 43,
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "sha": "2b2deaddf866",
+  "source": "data/builds/latest.json"
+ },
+ "caveats": [
+  "引擎未计月之匕首固有词条 Lunaris Boosted",
+  "任务奖励未计,精魂在引擎里为负",
+  "面板未与游戏校准"
+ ],
+ "cli": "pob4agents 0.2.8",
+ "date": "2026-12-15",
+ "enemy_config": "引擎默认(enemyIsBoss=Pinnacle),另有说明除外",
+ "gamePatch": "1.0.0",
+ "id": "2026-12-15-032",
+ "kind": "config",
+ "label": "条件:贴脸(距离 10,Close Combat I 满额)",
+ "main_skills": [
+  "Shadow Assault",
+  "Blade of Night"
+ ],
+ "note": "enemyDistance=10;默认距离下 Close Combat I 约 +12%",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "results": {
+  "Blade of Night": {
+   "dps_key": "CombinedDPS",
+   "metrics": {},
+   "warnings": [
+    "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+   ]
+  },
+  "Shadow Assault": {
+   "dps_key": "CombinedDPS",
+   "metrics": {
+    "AverageDamage": {
+     "after": 66.75,
+     "before": 62.2,
+     "delta": 4.56,
+     "deltaPct": 7.32
+    },
+    "CombinedDPS": {
+     "after": 152.8,
+     "before": 142.37,
+     "delta": 10.43,
+     "deltaPct": 7.33
+    }
+   },
+   "warnings": [
+    "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+   ]
+  }
+ },
+ "tool": "pob4agents"
+}

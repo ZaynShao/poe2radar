@@ -1,0 +1,475 @@
+{
+ "build": {
+  "character_level": 43,
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "sha": "2b2deaddf866",
+  "source": "data/builds/latest.json"
+ },
+ "caveats": [
+  "引擎未计月之匕首固有词条 Lunaris Boosted",
+  "任务奖励(精魂/抗性/生命)未计,精魂在引擎里为负",
+  "面板未与游戏校准",
+  "候选件是按说明书档位中值构造的假想件,不是市场上的具体物品"
+ ],
+ "cli": "pob4agents 0.2.8",
+ "date": "2026-12-15",
+ "enemy_configs": {
+  "None": "enemyIsBoss=None(普通怪)",
+  "Pinnacle": "引擎默认(enemyIsBoss=Pinnacle)"
+ },
+ "gamePatch": "1.0.0",
+ "id": "2026-12-15-021",
+ "item_text": "Rarity: RARE\nSim W1-B\nBloodletting Dagger\nItem Level: 43\nImplicits: 1\nAmbushing Hits with this Weapon inflict Corrupted Blood on Hit equal to 26% of Damage dealt\n97% increased Physical Damage\nAdds 10 to 17 Physical Damage\nAdds 2 to 44 Lightning Damage\n\n---\nRarity: RARE\nSim G-B\nRope Cuffs\nItem Level: 43\nImplicits: 0\nAdds 5 to 10 Physical Damage to Attacks\nAdds 1 to 25 Lightning damage to Attacks\n+70 to maximum Life\n9% increased Attack Speed\n+23% to Cold Resistance\n\n---\nRarity: RARE\nSim R2-A\nSapphire Ring\nItem Level: 43\nImplicits: 1\n+25% to Cold Resistance\nAdds 5 to 10 Physical Damage to Attacks\nAdds 1 to 25 Lightning damage to Attacks\n+70 to maximum Life\n+23% to Cold Resistance\n",
+ "kind": "equip-combo",
+ "label": "套 1:现在就能做(换主手 W1-B + 手套 G-B + 戒指 2 R2-A)",
+ "main_skills": [
+  "Shadow Assault",
+  "Blade of Night"
+ ],
+ "note": "多件同时换",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "results": {
+  "Blade of Night|None": {
+   "baseline_dps": 501.71401334901,
+   "dps_key": "CombinedDPS",
+   "load_warnings": [
+    "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+   ],
+   "metrics": {
+    "AverageDamage": {
+     "after": 360.68224481263,
+     "before": 231.23232179292,
+     "delta": 129.44992301971,
+     "deltaPct": 55.98
+    },
+    "ColdMaximumHitTaken": {
+     "after": 1378,
+     "before": 719,
+     "delta": 659,
+     "deltaPct": 91.66
+    },
+    "ColdResist": {
+     "after": 11,
+     "before": -51,
+     "delta": 62,
+     "deltaPct": 121.57
+    },
+    "CombinedDPS": {
+     "after": 814.27623588899,
+     "before": 501.71401334901,
+     "delta": 312.56222253998,
+     "deltaPct": 62.3
+    },
+    "Dex": {
+     "after": 56,
+     "before": 62,
+     "delta": -6,
+     "deltaPct": -9.68
+    },
+    "FireMaximumHitTaken": {
+     "after": 936,
+     "before": 829,
+     "delta": 107,
+     "deltaPct": 12.91
+    },
+    "Int": {
+     "after": 113,
+     "before": 127,
+     "delta": -14,
+     "deltaPct": -11.02
+    },
+    "Life": {
+     "after": 1086,
+     "before": 946,
+     "delta": 140,
+     "deltaPct": 14.8
+    },
+    "LightningMaximumHitTaken": {
+     "after": 1378,
+     "before": 1724,
+     "delta": -346,
+     "deltaPct": -20.07
+    },
+    "LightningResist": {
+     "after": 11,
+     "before": 37,
+     "delta": -26,
+     "deltaPct": -70.27
+    },
+    "Mana": {
+     "after": 438,
+     "before": 506,
+     "delta": -68,
+     "deltaPct": -13.44
+    },
+    "PhysicalMaximumHitTaken": {
+     "after": 1254,
+     "before": 1114,
+     "delta": 140,
+     "deltaPct": 12.57
+    },
+    "Speed": {
+     "after": 2.2576,
+     "before": 2.1682285714286,
+     "delta": 0.08937142857140001,
+     "deltaPct": 4.12
+    },
+    "TotalDPS": {
+     "after": 814.27623588899,
+     "before": 501.36452674918,
+     "delta": 312.91170913980994,
+     "deltaPct": 62.41
+    },
+    "TotalEHP": {
+     "after": 1372.7890947437,
+     "before": 1114.8870009207,
+     "delta": 257.90209382299986,
+     "deltaPct": 23.13
+    }
+   },
+   "warnings": [
+    "You do not meet the Strength requirement of your total Strength support gems.",
+    "Your unreserved Spirit is negative",
+    "You have too many gem groups allocated. Max allowed is 9. You have 11 non-item/non-granted gem groups allocated."
+   ]
+  },
+  "Blade of Night|Pinnacle": {
+   "baseline_dps": 188.82687093883,
+   "dps_key": "CombinedDPS",
+   "load_warnings": [
+    "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+   ],
+   "metrics": {
+    "AverageDamage": {
+     "after": 123.63784805639,
+     "before": 87.086132869407,
+     "delta": 36.551715186983,
+     "deltaPct": 41.97
+    },
+    "ColdMaximumHitTaken": {
+     "after": 1333,
+     "before": 719,
+     "delta": 614,
+     "deltaPct": 85.4
+    },
+    "ColdResist": {
+     "after": 11,
+     "before": -51,
+     "delta": 62,
+     "deltaPct": 121.57
+    },
+    "CombinedDPS": {
+     "after": 279.1248057721,
+     "before": 188.82687093883,
+     "delta": 90.29793483326998,
+     "deltaPct": 47.82
+    },
+    "CritChance": {
+     "after": 11.775,
+     "before": 12.375,
+     "delta": -0.5999999999999996,
+     "deltaPct": -4.85
+    },
+    "Dex": {
+     "after": 56,
+     "before": 62,
+     "delta": -6,
+     "deltaPct": -9.68
+    },
+    "FireMaximumHitTaken": {
+     "after": 936,
+     "before": 829,
+     "delta": 107,
+     "deltaPct": 12.91
+    },
+    "HitChance": {
+     "after": 78.5,
+     "before": 82.5,
+     "delta": -4.0,
+     "deltaPct": -4.85
+    },
+    "Int": {
+     "after": 113,
+     "before": 127,
+     "delta": -14,
+     "deltaPct": -11.02
+    },
+    "Life": {
+     "after": 1086,
+     "before": 946,
+     "delta": 140,
+     "deltaPct": 14.8
+    },
+    "LightningMaximumHitTaken": {
+     "after": 1333,
+     "before": 1645,
+     "delta": -312,
+     "deltaPct": -18.97
+    },
+    "LightningResist": {
+     "after": 11,
+     "before": 37,
+     "delta": -26,
+     "deltaPct": -70.27
+    },
+    "Mana": {
+     "after": 438,
+     "before": 506,
+     "delta": -68,
+     "deltaPct": -13.44
+    },
+    "PhysicalMaximumHitTaken": {
+     "after": 1254,
+     "before": 1114,
+     "delta": 140,
+     "deltaPct": 12.57
+    },
+    "Speed": {
+     "after": 2.2576,
+     "before": 2.1682285714286,
+     "delta": 0.08937142857140001,
+     "deltaPct": 4.12
+    },
+    "TotalDPS": {
+     "after": 279.1248057721,
+     "before": 188.82264146267,
+     "delta": 90.30216430943,
+     "deltaPct": 47.82
+    },
+    "TotalEHP": {
+     "after": 1120.0438483602,
+     "before": 917.41871467584,
+     "delta": 202.62513368435998,
+     "deltaPct": 22.09
+    }
+   },
+   "warnings": [
+    "You do not meet the Strength requirement of your total Strength support gems.",
+    "Your unreserved Spirit is negative",
+    "You have too many gem groups allocated. Max allowed is 9. You have 11 non-item/non-granted gem groups allocated."
+   ]
+  },
+  "Shadow Assault|None": {
+   "baseline_dps": 378.08369256753,
+   "dps_key": "CombinedDPS",
+   "load_warnings": [
+    "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+   ],
+   "metrics": {
+    "AverageDamage": {
+     "after": 279.85111132035,
+     "before": 164.66189095143,
+     "delta": 115.18922036892002,
+     "deltaPct": 69.95
+    },
+    "ColdMaximumHitTaken": {
+     "after": 1378,
+     "before": 719,
+     "delta": 659,
+     "deltaPct": 91.66
+    },
+    "ColdResist": {
+     "after": 11,
+     "before": -51,
+     "delta": 62,
+     "deltaPct": 121.57
+    },
+    "CombinedDPS": {
+     "after": 669.85162005639,
+     "before": 378.08369256753,
+     "delta": 291.7679274888599,
+     "deltaPct": 77.17
+    },
+    "Dex": {
+     "after": 56,
+     "before": 62,
+     "delta": -6,
+     "deltaPct": -9.68
+    },
+    "FireMaximumHitTaken": {
+     "after": 936,
+     "before": 829,
+     "delta": 107,
+     "deltaPct": 12.91
+    },
+    "Int": {
+     "after": 113,
+     "before": 127,
+     "delta": -14,
+     "deltaPct": -11.02
+    },
+    "Life": {
+     "after": 1086,
+     "before": 946,
+     "delta": 140,
+     "deltaPct": 14.8
+    },
+    "LightningMaximumHitTaken": {
+     "after": 1378,
+     "before": 1724,
+     "delta": -346,
+     "deltaPct": -20.07
+    },
+    "LightningResist": {
+     "after": 11,
+     "before": 37,
+     "delta": -26,
+     "deltaPct": -70.27
+    },
+    "Mana": {
+     "after": 438,
+     "before": 506,
+     "delta": -68,
+     "deltaPct": -13.44
+    },
+    "PhysicalMaximumHitTaken": {
+     "after": 1254,
+     "before": 1114,
+     "delta": 140,
+     "deltaPct": 12.57
+    },
+    "Speed": {
+     "after": 2.3936,
+     "before": 2.28888,
+     "delta": 0.10472000000000037,
+     "deltaPct": 4.58
+    },
+    "TotalDPS": {
+     "after": 669.85162005639,
+     "before": 376.89130896091,
+     "delta": 292.96031109547994,
+     "deltaPct": 77.73
+    },
+    "TotalEHP": {
+     "after": 1372.7890947437,
+     "before": 1114.8870009207,
+     "delta": 257.90209382299986,
+     "deltaPct": 23.13
+    }
+   },
+   "warnings": [
+    "You do not meet the Strength requirement of your total Strength support gems.",
+    "Your unreserved Spirit is negative",
+    "You have too many gem groups allocated. Max allowed is 9. You have 11 non-item/non-granted gem groups allocated."
+   ]
+  },
+  "Shadow Assault|Pinnacle": {
+   "baseline_dps": 142.3733828129,
+   "dps_key": "CombinedDPS",
+   "load_warnings": [
+    "[spirit-negative] SpiritUnreserved=-24 (Spirit=36): Active weapon-set persistent Spirit is negative; verify enabled auras."
+   ],
+   "metrics": {
+    "AverageDamage": {
+     "after": 95.631920969992,
+     "before": 62.1968615625,
+     "delta": 33.435059407492,
+     "deltaPct": 53.76
+    },
+    "ColdMaximumHitTaken": {
+     "after": 1333,
+     "before": 719,
+     "delta": 614,
+     "deltaPct": 85.4
+    },
+    "ColdResist": {
+     "after": 11,
+     "before": -51,
+     "delta": 62,
+     "deltaPct": 121.57
+    },
+    "CombinedDPS": {
+     "after": 228.90456603377,
+     "before": 142.3733828129,
+     "delta": 86.53118322087002,
+     "deltaPct": 60.78
+    },
+    "CritChance": {
+     "after": 11.775,
+     "before": 12.375,
+     "delta": -0.5999999999999996,
+     "deltaPct": -4.85
+    },
+    "Dex": {
+     "after": 56,
+     "before": 62,
+     "delta": -6,
+     "deltaPct": -9.68
+    },
+    "FireMaximumHitTaken": {
+     "after": 936,
+     "before": 829,
+     "delta": 107,
+     "deltaPct": 12.91
+    },
+    "HitChance": {
+     "after": 78.5,
+     "before": 82.5,
+     "delta": -4.0,
+     "deltaPct": -4.85
+    },
+    "Int": {
+     "after": 113,
+     "before": 127,
+     "delta": -14,
+     "deltaPct": -11.02
+    },
+    "Life": {
+     "after": 1086,
+     "before": 946,
+     "delta": 140,
+     "deltaPct": 14.8
+    },
+    "LightningMaximumHitTaken": {
+     "after": 1333,
+     "before": 1645,
+     "delta": -312,
+     "deltaPct": -18.97
+    },
+    "LightningResist": {
+     "after": 11,
+     "before": 37,
+     "delta": -26,
+     "deltaPct": -70.27
+    },
+    "Mana": {
+     "after": 438,
+     "before": 506,
+     "delta": -68,
+     "deltaPct": -13.44
+    },
+    "PhysicalMaximumHitTaken": {
+     "after": 1254,
+     "before": 1114,
+     "delta": 140,
+     "deltaPct": 12.57
+    },
+    "Speed": {
+     "after": 2.3936,
+     "before": 2.28888,
+     "delta": 0.10472000000000037,
+     "deltaPct": 4.58
+    },
+    "TotalDPS": {
+     "after": 228.90456603377,
+     "before": 142.36115249318,
+     "delta": 86.54341354059002,
+     "deltaPct": 60.79
+    },
+    "TotalEHP": {
+     "after": 1120.0438483602,
+     "before": 917.41871467584,
+     "delta": 202.62513368435998,
+     "deltaPct": 22.09
+    }
+   },
+   "warnings": [
+    "You do not meet the Strength requirement of your total Strength support gems.",
+    "Your unreserved Spirit is negative",
+    "You have too many gem groups allocated. Max allowed is 9. You have 11 non-item/non-granted gem groups allocated."
+   ]
+  }
+ },
+ "slot": "Weapon 1+Gloves+Ring 2",
+ "tool": "pob4agents"
+}

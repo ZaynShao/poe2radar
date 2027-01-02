@@ -1,0 +1,81 @@
+{
+ "build": {
+  "character_level": 43,
+  "fetched_at": "2026-12-15T13:47:04Z",
+  "sha": "2b2deaddf866",
+  "source": "data/builds/latest.json"
+ },
+ "caveats": [
+  "引擎未计月之匕首固有词条 Lunaris Boosted",
+  "任务奖励未计,精魂在引擎里为负",
+  "面板未与游戏校准"
+ ],
+ "cli": "pob4agents 0.2.8",
+ "date": "2026-12-15",
+ "enemy_config": "引擎默认(enemyIsBoss=Pinnacle),另有说明除外",
+ "gamePatch": "1.0.0",
+ "id": "2026-12-15-029",
+ "kind": "skill",
+ "label": "主技能宝石 10 → 13 级(需求等级 52)",
+ "main_skills": [
+  "Shadow Assault",
+  "Blade of Night"
+ ],
+ "note": "只改主技能宝石等级,其余不动",
+ "pob2Version": "0.26.0+dev.3d6df1a66009",
+ "results": {
+  "Blade of Night": {
+   "dps_key": "CombinedDPS",
+   "metrics": {
+    "AverageDamage": {
+     "after": 101.96,
+     "before": 87.09,
+     "delta": 14.88,
+     "deltaPct": 17.08
+    },
+    "CombinedDPS": {
+     "after": 221.08,
+     "before": 188.83,
+     "delta": 32.26,
+     "deltaPct": 17.08
+    },
+    "ManaCost": {
+     "after": 17,
+     "before": 13,
+     "delta": 4,
+     "deltaPct": 30.77
+    }
+   },
+   "warnings": [
+    "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+   ]
+  },
+  "Shadow Assault": {
+   "dps_key": "CombinedDPS",
+   "metrics": {
+    "AverageDamage": {
+     "after": 72,
+     "before": 62.2,
+     "delta": 9.81,
+     "deltaPct": 15.77
+    },
+    "CombinedDPS": {
+     "after": 164.82,
+     "before": 142.37,
+     "delta": 22.45,
+     "deltaPct": 15.77
+    },
+    "ManaCost": {
+     "after": 18,
+     "before": 13,
+     "delta": 5,
+     "deltaPct": 38.46
+    }
+   },
+   "warnings": [
+    "[RED-TEXT-GATE] 1 core red-text lines unconfirmed (gateKey=956d81eaae0c; see pob2 audit; pass --red-text-ack <gateKey> ONLY after explicit user reply, never self-fill)"
+   ]
+  }
+ },
+ "tool": "pob4agents"
+}

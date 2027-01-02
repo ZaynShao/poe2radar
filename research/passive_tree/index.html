@@ -1,18 +1,18 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'">
-<title>天赋规划 · PoE2 Radar</title>
+<title>天賦規劃 · PoE2 Radar</title>
 <style>
-:root{color-scheme:dark;--bg:#0a1016;--pane:#131b24;--line:#2b3642;--muted:#a1afbd;--text:#f2f3f5;--gold:#f2c782;--blue:#7cbcf7;--violet:#bc9beb;--green:#69d8b6;--red:#ff9a88}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}header,section,.tools,.row,nav,.brand,.toggles,.flex,.legend{display:flex;align-items:center;gap:10px}.row,header{justify-content:space-between}button,input,select,textarea{border-radius:6px;border:1px solid #354353;background:#1a2531;color:var(--text);padding:8px 13px;font:inherit;min-width:0}button,select{cursor:pointer}button{white-space:nowrap}button:disabled{opacity:.45;cursor:default}button:hover:enabled,select:hover{border-color:var(--gold)}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--gold)}button.primary{background:var(--gold);border:1px solid var(--gold);color:#28211a;font-weight:650}button.primary:hover:enabled{background:#ffda9f}button.remove{color:#ffbcaa;background:#452d2b;border-color:#704038}button.quiet{background:none;border-color:transparent;color:#becad8;padding:5px 7px}button.quiet:hover:enabled{background:#1d2b3a;border-color:transparent}input::placeholder,textarea::placeholder{color:#8999a9}small,.muted{color:var(--muted);font-size:12px}h1,h2,h3,p{margin:0}h1{font-size:18px;letter-spacing:.06em;font-weight:600}h2{font-size:17px;font-weight:600}h3{font-size:14px}header{padding:0 24px;height:70px;background:#111821;border-bottom:1px solid var(--line)}.brand{gap:13px}.logo{width:33px;color:var(--gold)}.word{font:600 15px Georgia,serif;letter-spacing:.06em;color:var(--gold)}.divide{width:1px;height:21px;background:#394350;margin:0 4px}#character{font-size:13px;color:var(--muted)}main{display:grid;grid-template-columns:minmax(0,1fr) 336px;height:calc(100dvh - 70px);min-height:610px}
+:root{color-scheme:dark;--bg:#0a1016;--pane:#131b24;--line:#2b3642;--muted:#a1afbd;--text:#f2f3f5;--gold:#f2c782;--blue:#7cbcf7;--violet:#bc9beb;--green:#69d8b6;--red:#ff9a88;--plan:#ff5fa2}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}header,section,.tools,.row,nav,.brand,.toggles,.flex,.legend{display:flex;align-items:center;gap:10px}.row,header{justify-content:space-between}button,input,select,textarea{border-radius:6px;border:1px solid #354353;background:#1a2531;color:var(--text);padding:8px 13px;font:inherit;min-width:0}button,select{cursor:pointer}button{white-space:nowrap}button:disabled{opacity:.45;cursor:default}button:hover:enabled,select:hover{border-color:var(--gold)}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--gold)}button.primary{background:var(--gold);border:1px solid var(--gold);color:#28211a;font-weight:650}button.primary:hover:enabled{background:#ffda9f}button.remove{color:#ffbcaa;background:#452d2b;border-color:#704038}button.quiet{background:none;border-color:transparent;color:#becad8;padding:5px 7px}button.quiet:hover:enabled{background:#1d2b3a;border-color:transparent}input::placeholder,textarea::placeholder{color:#8999a9}small,.muted{color:var(--muted);font-size:12px}h1,h2,h3,p{margin:0}h1{font-size:18px;letter-spacing:.06em;font-weight:600}h2{font-size:17px;font-weight:600}h3{font-size:14px}header{padding:0 24px;height:70px;background:#111821;border-bottom:1px solid var(--line)}.brand{gap:13px}.logo{width:33px;color:var(--gold)}.word{font:600 15px Georgia,serif;letter-spacing:.06em;color:var(--gold)}.divide{width:1px;height:21px;background:#394350;margin:0 4px}#character{font-size:13px;color:var(--muted)}main{display:grid;grid-template-columns:minmax(0,1fr) 336px;height:calc(100dvh - 70px);min-height:610px}
 #stage{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 44%,#14202c,#090f16 82%)}#map{position:absolute;width:100%;height:100%;inset:0;touch-action:none;cursor:grab}#map:active{cursor:grabbing}
 .tools{position:absolute;top:16px;left:17px;right:17px;justify-content:space-between;pointer-events:none;gap:12px}.tools>*{pointer-events:auto}
 .float,#results{background:#101923f7;border:1px solid #344252;border-radius:8px;box-shadow:0 4px 14px #0005}.search{position:relative;width:min(300px,43%)}.search svg{position:absolute;left:13px;top:12px;color:var(--muted)}#search{width:100%;font-size:13px;padding:10px 12px 10px 38px}#results{position:absolute;top:48px;left:0;width:max(100%,270px);z-index:10;max-height:300px;overflow:auto}#results button{display:flex;justify-content:space-between;align-items:center;white-space:normal;text-align:left;width:100%;border:0;border-radius:0;background:transparent;padding:9px 12px}#results button:hover{background:#233345;color:var(--gold)}.toggles{gap:3px;padding:4px}.toggles button{font-size:13px;color:#bac5d2;border:1px solid transparent;padding:6px 11px;background:transparent}.toggles .on{background:#293746;color:#ffda9a}
 #tip{position:absolute;pointer-events:none;max-width:min(282px,80%);white-space:pre-line;padding:10px 14px;background:#0d151ff7;box-shadow:0 4px 20px #0009;border:1px solid #465469;border-radius:6px;font-size:13px;color:#d4dfed}#tip b{font-size:14px;color:var(--gold)}
-#zoom{position:absolute;right:18px;bottom:16px;gap:1px;padding:4px}#zoom button{font-size:18px;line-height:1.2;padding:4px 8px}#scale{min-width:47px;text-align:center}.legend{position:absolute;bottom:16px;left:17px;gap:14px;font-size:12px;color:#d2dce7;padding:10px 13px;pointer-events:none}.legend i{display:inline-block;margin-right:5px;width:8px;height:8px;border-radius:50%;background:currentColor}.legend .ring{background:transparent;border:1px solid var(--green)}
+#zoom{position:absolute;right:18px;bottom:16px;gap:1px;padding:4px}#zoom button{font-size:18px;line-height:1.2;padding:4px 8px}#scale{min-width:47px;text-align:center}.legend{position:absolute;bottom:16px;left:17px;gap:14px;font-size:12px;color:#d2dce7;padding:10px 13px;pointer-events:none}.legend i{display:inline-block;margin-right:5px;width:8px;height:8px;border-radius:50%;background:currentColor}.legend .ring{background:transparent;border:1px solid var(--green)}.legend label{display:flex;align-items:center;gap:5px;pointer-events:auto;cursor:pointer;color:var(--plan)}.legend label[hidden]{display:none}.legend input{width:14px;height:14px;margin:0;padding:0;accent-color:var(--plan)}.legend label i{margin:0;border:1px dashed var(--plan);background:transparent}
 #mini{position:absolute;bottom:69px;left:17px;width:137px;height:137px;cursor:crosshair;background:#0b121cdb}
 aside{background:var(--pane);border-left:1px solid var(--line);overflow:auto}section{padding:17px 20px;display:block;border-bottom:1px solid var(--line)}.meters{display:grid;grid-template-columns:1fr 1fr;gap:20px}.meters b{font-size:23px;line-height:1.2;font-weight:600;color:var(--gold)}.meters .row{align-items:baseline;gap:4px}.meters small{font-size:13px}.bar{height:4px;background:#34404e;border-radius:3px;overflow:hidden;margin:9px 0 15px}.bar i{height:100%;display:block;background:var(--gold)}.budget{display:flex;align-items:center;justify-content:space-between;gap:5px;color:var(--muted);font-size:12px}.budget label{display:flex;align-items:center;gap:6px}.budget input{width:58px;background:#0f1720;font-size:13px;padding:4px 5px;text-align:center}
 #modes{margin:9px 0;gap:6px}#modes button{flex:1;color:var(--accent);padding:7px 2px;font-size:13px;background:#0d151e}#modes button.on{border-color:var(--accent);background:#27303a}#modes b{display:block;font-size:17px}#countInfo{line-height:1.6}
@@ -25,45 +25,45 @@ aside{background:var(--pane);border-left:1px solid var(--line);overflow:auto}sec
 </head><body>
 <header>
 <div class="brand"><svg class="logo" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="18" cy="18" r="15"/><circle cx="18" cy="18" r="10" opacity=".45"/><path d="M5 25 18 18l9-12M18 18l8 10"/><g fill="currentColor"><circle cx="18" cy="18" r="3"/><circle cx="27" cy="6" r="2"/><circle cx="26" cy="28" r="1.8"/></g></svg>
-<div class="word">PoE2 RADAR</div><i class="divide"></i><div><h1>天赋规划</h1><span id="character"></span></div></div>
-<nav><button id="save">保存方案</button><button id="import" class="primary">导入方案</button></nav>
+<div class="word">PoE2 RADAR</div><i class="divide"></i><div><h1>天賦規劃</h1><span id="character"></span></div></div>
+<nav><button id="save">儲存方案</button><button id="import" class="primary">匯入方案</button></nav>
 </header>
 <main>
 <div id="stage">
-<canvas id="map" aria-label="天赋树，拖动平移、滚轮缩放，单击查看节点"></canvas>
+<canvas id="map" aria-label="天賦樹，拖曳平移、滾輪縮放，點一下查看節點"></canvas>
 <div class="tools"><div class="search">
 <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="6.5" cy="6.5" r="5"/><path d="m10 10 4.5 4.5"/></svg>
-<input type="search" class="float" id="search" placeholder="查找天赋、词条或编号" aria-label="搜索天赋" autocomplete="off"><div id="results" hidden></div></div>
-<div class="float toggles"><button id="world">全树</button><button id="mine">我的配点</button><button id="ascend">升华</button></div></div>
-<canvas class="float" id="mini" title="点击总览移动视野"></canvas>
-<div class="float legend"><span><i style="color:var(--gold)"></i>共享</span><span><i style="color:var(--blue)"></i>武器 I</span><span><i style="color:var(--violet)"></i>武器 II</span><span><i class="ring"></i>可连接</span></div>
-<div id="zoom" class="float flex"><button class="quiet" id="out" aria-label="缩小">−</button><small id="scale"></small><button class="quiet" id="in" aria-label="放大">＋</button></div>
+<input type="search" class="float" id="search" placeholder="搜尋天賦、詞條或編號" aria-label="搜尋天賦" autocomplete="off"><div id="results" hidden></div></div>
+<div class="float toggles"><button id="world">全樹</button><button id="mine">我的配點</button><button id="ascend">昇華</button></div></div>
+<canvas class="float" id="mini" title="點一下總覽移動視野"></canvas>
+<div class="float legend"><span><i style="color:var(--gold)"></i>共享</span><span><i style="color:var(--blue)"></i>武器 I</span><span><i style="color:var(--violet)"></i>武器 II</span><span><i class="ring"></i>可連接</span><label id="plannedToggle" hidden><input type="checkbox" id="showPlanned" checked><i></i>未來加點 <b id="plannedCount"></b></label></div>
+<div id="zoom" class="float flex"><button class="quiet" id="out" aria-label="縮小">−</button><small id="scale"></small><button class="quiet" id="in" aria-label="放大">＋</button></div>
 <div id="tip" hidden></div><div class="float" id="message" role="status" hidden></div>
 </div>
 <aside>
 <section><div class="meters">
-<div><div class="row"><span>普通点</span><div><b id="spent"></b><small id="limit"></small></div></div><div class="bar"><i id="spentBar"></i></div></div>
-<div><div class="row"><span>升华点</span><div><b id="asc"></b><small> / 8</small></div></div><div class="bar"><i id="ascBar"></i></div></div>
+<div><div class="row"><span>普通點</span><div><b id="spent"></b><small id="limit"></small></div></div><div class="bar"><i id="spentBar"></i></div></div>
+<div><div class="row"><span>昇華點</span><div><b id="asc"></b><small> / 8</small></div></div><div class="bar"><i id="ascBar"></i></div></div>
 </div>
-<div class="budget"><label>规划等级<input id="level" type="number" min="1" max="100"></label><label>任务点<input id="quests" type="number" min="0" max="24"></label></div>
+<div class="budget"><label>規劃等級<input id="level" type="number" min="1" max="100"></label><label>任務點<input id="quests" type="number" min="0" max="24"></label></div>
 </section>
 <section><div class="row"><h3>分配到</h3><small id="remaining"></small></div>
 <div id="modes" class="flex"></div><div id="countInfo" class="muted"></div></section>
 <section id="inspector">
 <div class="row"><small id="nodeType"></small><span id="badge"></span></div>
 <div id="node" class="flex"><canvas width="98" height="98" id="nodeIcon"></canvas><div><h2 id="nodeTitle"></h2><div id="nodeEn" class="muted"></div></div></div>
-<div class="stats" id="stats"></div><select id="choice" aria-label="节点属性或升华选择" hidden></select>
+<div class="stats" id="stats"></div><select id="choice" aria-label="節點屬性或昇華選擇" hidden></select>
 <button id="action" class="primary"></button><div id="reason" role="status"></div>
 </section>
-<section><div id="history" class="flex"><button id="undo">↶ 撤销</button><button id="redo">↷ 重做</button><button id="reset" class="quiet">还原方案</button></div>
-<p class="help">单击节点查看详情，双击加点或退点。拖动平移，滚轮缩放。任务奖励默认按 24 点规划，可按进度修改。<br>按标准天赋路径校验，不含特殊珠宝跨区和伤害模拟。保存为本工具的天赋 JSON。</p></section>
+<section><div id="history" class="flex"><button id="undo">↶ 復原</button><button id="redo">↷ 重做</button><button id="reset" class="quiet">重設方案</button></div>
+<p class="help">點一下節點查看詳情，點兩下加點或退點。拖曳平移，滾輪縮放。任務獎勵預設按 24 點規劃，可按進度修改。<br>按標準天賦路徑校驗，不含特殊珠寶跨區和傷害模擬。儲存為本工具的天賦 JSON。</p></section>
 </aside>
 </main>
-<dialog id="modal"><div class="row"><h2>导入天赋方案</h2><button id="close" class="quiet" aria-label="关闭">✕</button></div>
-<p class="muted">支持 PoB2 1_0 分享码、XML、poe2radar 角色快照和本工具保存的 JSON。多套方案读取当前激活的一套。仅在本机解析，成功后替换当前编辑。</p>
-<textarea rows="6" id="code" aria-label="方案内容" placeholder="在这里粘贴分享码、XML 或 JSON"></textarea>
-<div class="row"><button id="choose" class="link">选择本地文件…</button><small id="filename"></small></div><input type="file" id="file" accept=".xml,.txt,.json">
-<p class="error" id="importErr" role="alert"></p><div class="row"><button id="original">载入内置角色</button><button class="primary" id="confirm">导入并校验</button></div>
+<dialog id="modal"><div class="row"><h2>匯入天賦方案</h2><button id="close" class="quiet" aria-label="關閉">✕</button></div>
+<p class="muted">支援 PoB2 1_0 分享碼、XML、poe2radar 角色快照和本工具儲存的 JSON。多套方案讀取目前啟用的一套。僅在本機解析，成功後取代目前的編輯。</p>
+<textarea rows="6" id="code" aria-label="方案內容" placeholder="在這裡貼上分享碼、XML 或 JSON"></textarea>
+<div class="row"><button id="choose" class="link">選擇本機檔案…</button><small id="filename"></small></div><input type="file" id="file" accept=".xml,.txt,.json">
+<p class="error" id="importErr" role="alert"></p><div class="row"><button id="original">載入內建角色</button><button class="primary" id="confirm">匯入並校驗</button></div>
 </dialog>
 <script id="payload" type="application/json">__PAYLOAD__</script>
 <script>

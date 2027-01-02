@@ -1,11 +1,13 @@
 const $=id=>document.getElementById(id);
-const {tree,initial}=JSON.parse($('payload').textContent);
-const colors=['#f4c478','#75b9ff','#bf99ff','#f29693'];
-const kinds={start:'职业起点',ascStart:'升华起点',notable:'核心天赋',key:'基石天赋',attr:'属性点',socket:'珠宝槽'};
+const {tree,initial,planned}=JSON.parse($('payload').textContent);
+const colors=['#f4c478','#75b9ff','#bf99ff','#f29693'], planColor='#ff5fa2';
+const kinds={start:'職業起點',ascStart:'昇華起點',notable:'核心天賦',key:'基石天賦',attr:'屬性點',socket:'珠寶槽'};
 const canvas=$('map'), ctx=canvas.getContext('2d'), mini=$('mini'), atlas=new Image();
 const view={x:0,y:0,z:1};
 let planner, p, nodes, selected, mode, choice, hover, past, future;
 let width, height, pixel, overview, frame, notice, searchHits=new Set();
+// 未来加点图层：还没点上的规划点，可用图例里的勾选框开关。
+let showPlanned=true, todo=new Map();
 
 function tell(text) {
     clearTimeout(notice);
@@ -51,7 +53,7 @@ function refresh() {
     $('ascBar').style.width=100*c.asc/8+'%';
     $('level').value=p.level;
     $('quests').value=p.quests;
-    $('remaining').textContent='规划剩余 '+(max-c.used)+' 点';
+    $('remaining').textContent='規劃剩餘 '+(max-c.used)+' 點';
     $('modes').replaceChildren();
     if (mode>c.sets.length) mode=0;
     [c.shared,...c.sets].forEach((value,i)=>{
@@ -65,10 +67,14 @@ function refresh() {
         b.onclick=()=>{ mode=i; refresh(); };
         $('modes').append(b);
     });
-    $('countInfo').textContent='普通点 = 共享 + 武器组最大值。每组上限 '+(p.quests+c.weaponExtra)+' 点。';
+    $('countInfo').textContent='普通點 = 共享 + 武器組最大值。每組上限 '+(p.quests+c.weaponExtra)+' 點。';
     $('undo').disabled=!past.length;
     $('redo').disabled=!future.length;
     $('reset').disabled=p===planner.plan;
+    const left=plannedLeft(p.points,planned);
+    todo=new Map(showPlanned?left.map(x=>[x.id,x]):[]);
+    $('plannedToggle').hidden=!planned?.length;
+    $('plannedCount').textContent=left.length;
     select(selected);
     drawSoon();
 }
@@ -83,9 +89,9 @@ function select(id) {
     const options=n.kind==='attr'?ATTR:n.variants;
     el.hidden=!options;
     el.replaceChildren();
-    choice=p.attrs[id] || p.variants[id] || '';
+    choice=p.attrs[id] || p.variants[id] || todo.get(id)?.attr || '';
     if (options) {
-        el.add(new Option(n.kind==='attr'?'选择属性…':'选择升华效果…',''));
+        el.add(new Option(n.kind==='attr'?'選擇屬性…':'選擇昇華效果…',''));
         for (const [k,v] of Object.entries(options)) el.add(new Option(v.name || v,k));
         el.value=choice;
     }
@@ -99,21 +105,22 @@ function preview() {
         const next=n.kind==='attr'?{...p,attrs:{...p.attrs,[id]:choice}}:
             {...p,variants:{...p.variants,[id]:Number(choice)}};
         planner.check(next);
-        return {next, label:'更新选择'};
+        return {next, label:'更新選擇'};
     }
     const next=planner.change(p,id,mode,choice,Number(choice));
-    return {next, label:p.points[id]!=null?'− 退回此点':'+ 分配到'+SETS[mode]};
+    return {next, label:p.points[id]!=null?'− 退回此點':'+ 分配到'+SETS[mode]};
 }
 function inspect() {
     const n=planner.nodes[selected], m=p.points[selected], taken=m!=null;
     const shown=n.variants?.[choice] || display(n);
     $('nodeTitle').textContent=shown.name;
     $('nodeEn').textContent=shown.name===shown.en?'':shown.en;
-    $('nodeType').textContent=(kinds[n.kind] || '小天赋')+'　#'+selected;
-    $('badge').textContent=taken?(n.asc?'已点 · 升华':'已点 · '+SETS[m]):'未分配';
-    $('badge').style.color=taken?colors[m]:'#a8b7c6';
+    $('nodeType').textContent=(kinds[n.kind] || '小天賦')+'　#'+selected;
+    const plan=!taken && todo.get(selected);
+    $('badge').textContent=taken?(n.asc?'已點 · 昇華':'已點 · '+SETS[m]):plan?'未來加點 · 第 '+plan.step+' 點 · '+SETS[plan.mode]:'未分配';
+    $('badge').style.color=taken?colors[m]:plan?planColor:'#a8b7c6';
     const stats=n.kind==='attr' && choice?['+5 '+ATTR[choice]]:shown.stats;
-    $('stats').textContent=stats.join('\n') || (n.kind==='socket'?(p.sockets.includes(selected)?'已镶嵌珠宝':'空珠宝槽'):kinds[n.kind] || '');
+    $('stats').textContent=stats.join('\n') || (n.kind==='socket'?(p.sockets.includes(selected)?'已鑲嵌珠寶':'空珠寶槽'):kinds[n.kind] || '');
     const icon=$('nodeIcon').getContext('2d');
     icon.clearRect(0,0,98,98);
     disc(icon,49,49,43,shown.icon,taken?colors[m]:'#b6996b',true);
@@ -123,12 +130,12 @@ function inspect() {
         const cost=planner.count(next).used-planner.count(p).used;
         button.disabled=false;
         button.className=label.startsWith('−')?'remove':'primary';
-        button.textContent=n.asc && !taken?'+ 分配升华点':label;
+        button.textContent=n.asc && !taken?'+ 分配昇華點':label;
         $('reason').className='';
-        $('reason').textContent=n.asc?'升华点独立计数。':cost?'普通点数 '+(cost>0?'+':'')+cost+'，所有路径均连通。':'普通点数不变。';
+        $('reason').textContent=n.asc?'昇華點獨立計算。':cost?'普通點數 '+(cost>0?'+':'')+cost+'，所有路徑均連通。':'普通點數不變。';
     } catch(e) {
         button.disabled=true;
-        button.textContent=taken?'不能退点':'暂不可分配';
+        button.textContent=taken?'不能退點':'暫不可分配';
         button.className='';
         $('reason').textContent=e.message;
         $('reason').className='error';
@@ -139,6 +146,7 @@ function act() {
     catch(e) { tell(e.message); }
 }
 $('action').onclick=act;
+$('showPlanned').onchange=e=>{ showPlanned=e.target.checked; refresh(); };
 $('choice').onchange=e=>{ choice=e.target.value; inspect(); };
 $('undo').onclick=()=>undo(past,future);
 $('redo').onclick=()=>undo(future,past);
@@ -229,11 +237,12 @@ function draw() {
         n.sx=n.x*z+ox; n.sy=n.y*z+oy;
         if (n.sx>=-60 && n.sx<=width+60 && n.sy>=-60 && n.sy<=height+60) visible.push(n);
     }
-    const paths=Array.from({length:5},()=>new Path2D());
+    const paths=Array.from({length:5},()=>new Path2D()), planPath=new Path2D();
     for (const [i,j,cx,cy] of planner.edges) {
         const a=planner.nodes[i], b=planner.nodes[j], m=p.points[i], k=p.points[j];
         const active=m!=null && k!=null && (!m || !k || m===k);
-        const path=paths[active?(m||k)+1:0];
+        const soon=!active && (m!=null || todo.has(i)) && (k!=null || todo.has(j));
+        const path=soon?planPath:paths[active?(m||k)+1:0];
         path.moveTo(a.sx,a.sy);
         if (cx!=null) {
             const x=cx*z+ox,y=cy*z+oy;
@@ -246,13 +255,15 @@ function draw() {
         g.strokeStyle=i?colors[i-1]:'#354457';
         g.stroke(path);
     });
+    g.setLineDash([7,5]); g.lineWidth=Math.min(4,1.2+z*16); g.strokeStyle=planColor; g.stroke(planPath); g.setLineDash([]);
     const labels=[];
     for (const n of visible) {
         const x=n.sx,y=n.sy,id=n.id,r=radius(n),m=p.points[id], active=m!=null;
         const available=!active && n.kind!=='start' && !n.special && (!mode || !(n.asc || ['socket','key'].includes(n.kind))) &&
             n.adj.some(i=>p.points[i]===0 || p.points[i]===mode) &&
             (n.requires || []).every(i=>p.points[i]===0 || p.points[i]===mode);
-        const color=active?colors[m]:available?'#66cdb1':n.kind==='notable'?'#96815f':n.kind==='key'?'#c29a64':'#526273';
+        const plan=!active && todo.get(id);
+        const color=active?colors[m]:plan?planColor:available?'#66cdb1':n.kind==='notable'?'#96815f':n.kind==='key'?'#c29a64':'#526273';
         if (id===selected || id===hover || searchHits.has(id)) {
             g.beginPath(); g.arc(x,y,r+(id===selected?5:3),0,2*Math.PI);
             g.lineWidth=id===selected?2.5:1.6;
@@ -261,6 +272,14 @@ function draw() {
         if (r<=4) {
             g.fillStyle=color; g.beginPath();g.arc(x,y,active?r+0.65:r,0,2*Math.PI);g.fill();
         } else disc(g,x,y,r,display(n).icon,color,active);
+        if (plan) {
+            g.setLineDash([4,3]); g.beginPath(); g.arc(x,y,r+3.5,0,2*Math.PI); g.lineWidth=1.6; g.strokeStyle=planColor; g.stroke(); g.setLineDash([]);
+            if (z>.1) {
+                const bx=x+r*.8+4, by=y-r*.8-4;
+                g.beginPath(); g.arc(bx,by,8,0,2*Math.PI); g.fillStyle=planColor; g.fill();
+                g.font='600 10px -apple-system, sans-serif'; g.textAlign='center'; g.fillStyle='#2a0c1a'; g.fillText(plan.step,bx,by+3.5);
+            }
+        }
         if (n.kind==='socket' || n.kind==='key' || n.kind==='ascStart' || n.kind==='start') {
             g.beginPath();g.arc(x,y,r+2.2,0,2*Math.PI);g.lineWidth=1;g.strokeStyle=color;g.stroke();
         }
@@ -284,8 +303,8 @@ function draw() {
     mg.setTransform(pixel,0,0,pixel,0,0);
     mg.clearRect(0,0,w,h);
     for (const n of nodes) {
-        const m=p.points[n.id], sz=m!=null?1.9:0.9;
-        mg.fillStyle=m!=null?colors[m]:'#546273';
+        const m=p.points[n.id], soon=m==null && todo.has(n.id), sz=m!=null || soon?1.9:0.9;
+        mg.fillStyle=m!=null?colors[m]:soon?planColor:'#546273';
         mg.fillRect(w/2+(n.x-overview.x)*s-sz/2,h/2+(n.y-overview.y)*s-sz/2,sz,sz);
     }
     mg.strokeStyle='#ffe6aa';mg.lineWidth=1;
@@ -341,7 +360,8 @@ canvas.onpointermove=e=>{
     if (!n) return;
     const d=display(n), title=document.createElement('b');
     title.textContent=d.name+'  ·  '+n.id;
-    tip.replaceChildren(title,...d.stats.map(s=>'\n'+s));
+    const plan=p.points[n.id]==null && todo.get(n.id);
+    tip.replaceChildren(title,...(plan?['\n未來加點 · 第 '+plan.step+' 點']:[]),...d.stats.map(s=>'\n'+s));
     tip.style.left=Math.max(5,x+18+tip.offsetWidth>width?x-tip.offsetWidth-14:x+18)+'px';
     tip.style.top=Math.max(4,Math.min(height-tip.offsetHeight-7,y+13))+'px';
 };
@@ -370,11 +390,11 @@ $('search').oninput=()=>{
         if (String(n.id)===q || [d.name,d.en,d.search,...d.stats].join(' ').toLowerCase().includes(q)) searchHits.add(n.id);
     }
     results.hidden=false;
-    if (!searchHits.size) results.textContent='　未找到匹配的天赋';
+    if (!searchHits.size) results.textContent='　找不到符合的天賦';
     for (const id of [...searchHits].slice(0,60)) {
         const b=document.createElement('button'), meta=document.createElement('small');
         b.textContent=display(planner.nodes[id]).name;
-        meta.textContent=(p.points[id]!=null?'已点 ':'')+'#'+id;
+        meta.textContent=(p.points[id]!=null?'已點 ':'')+'#'+id;
         b.append(meta);
         b.onclick=()=>{clearSearch();center(planner.nodes[id]);};
         results.append(b);
@@ -390,20 +410,20 @@ document.addEventListener('pointerdown',e=>{if (!e.target.closest('.search') && 
 const maxBytes=4*1024*1024;
 async function parseImport(value) {
     let text=value.trim();
-    requirePlan(text && text.length<=maxBytes, '请提供 4 MB 以内的方案');
+    requirePlan(text && text.length<=maxBytes, '請提供 4 MB 以內的方案');
     if (text.startsWith('{')) {
         const obj=JSON.parse(text);
         if (obj.format==='poe2radar-tree-v1') {
             const {version,classId,ascId,ascInternal,sourceLevel,level,quests,points,sockets,attrs,variants}=obj.plan;
             return {version,classId,ascId,ascInternal,sourceLevel,level,quests,points,sockets,attrs,variants};
         }
-        requirePlan(typeof obj.pob_code==='string', 'JSON 中没有 pob_code 或本工具保存的方案');
+        requirePlan(typeof obj.pob_code==='string', 'JSON 中沒有 pob_code 或本工具儲存的方案');
         text=obj.pob_code.trim();
     }
     if (!text.startsWith('<')) {
-        requirePlan(!/^https?:/i.test(text), '请粘贴 PoB2 分享码，不接收网页链接');
+        requirePlan(!/^https?:/i.test(text), '請貼上 PoB2 分享碼，不接受網頁連結');
         const code=text.replace(/\s/g,'').replace(/-/g,'+').replace(/_/g,'/');
-        requirePlan(typeof DecompressionStream!=='undefined','该浏览器无法解压分享码，请使用 XML');
+        requirePlan(typeof DecompressionStream!=='undefined','此瀏覽器無法解壓分享碼，請使用 XML');
         try {
             const bytes=Uint8Array.from(atob(code),s=>s.charCodeAt(0));
             const reader=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate')).getReader();
@@ -417,17 +437,17 @@ async function parseImport(value) {
                 chunks.push(part.value);
             }
             text=await new Blob(chunks).text();
-        } catch { throw new Error('PoB2 分享码无法解压，请检查完整性或改用 XML'); }
+        } catch { throw new Error('PoB2 分享碼無法解壓，請檢查完整性或改用 XML'); }
     }
-    requirePlan(!/<!DOCTYPE|<!ENTITY/i.test(text), '不支持带外部声明的 XML');
+    requirePlan(!/<!DOCTYPE|<!ENTITY/i.test(text), '不支援帶外部宣告的 XML');
     const doc=new DOMParser().parseFromString(text,'application/xml');
     const root=doc.documentElement;
     requirePlan(root.tagName==='PathOfBuilding2' && !doc.querySelector('parsererror'), '需要完整的 PoB2 XML');
     const element=root.querySelector(':scope > Tree');
     const spec=element?.querySelectorAll(':scope > Spec')[Number(element.getAttribute('activeSpec') || 1)-1];
-    requirePlan(spec?.hasAttribute('nodes'), '找不到激活的天赋方案或节点列表');
+    requirePlan(spec?.hasAttribute('nodes'), '找不到啟用的天賦方案或節點清單');
     requirePlan(!spec.querySelector('Overrides AttributeOverride other') && !spec.getAttribute('masteryEffects'),
-        '此方案含暂未支持的属性或专精选项');
+        '此方案含暫未支援的屬性或專精選項');
     const attrs=n=>Object.fromEntries(Array.from(n?.attributes || [],a=>[a.name,a.value]));
     return fromSpec({
         level:root.querySelector(':scope > Build')?.getAttribute('level'),
@@ -450,7 +470,7 @@ $('file').onchange=async e=>{
     $('code').value='';
     $('filename').textContent=file.name;
     $('importErr').textContent='';
-    if (file.size>maxBytes) { $('importErr').textContent='文件不能超过 4 MB'; return; }
+    if (file.size>maxBytes) { $('importErr').textContent='檔案不能超過 4 MB'; return; }
     $('code').value=await file.text();
 };
 async function importPlan(original) {
@@ -459,9 +479,9 @@ async function importPlan(original) {
         load(next);
         $('modal').close();
         $('code').value=$('file').value='';
-        tell('校验通过，已载入 '+Object.keys(p.points).length+' 个节点（含起点）');
+        tell('校驗通過，已載入 '+Object.keys(p.points).length+' 個節點（含起點）');
     } catch(err) {
-        $('importErr').textContent=(err instanceof SyntaxError || err instanceof TypeError)?'方案结构有误，已保留原方案':err.message;
+        $('importErr').textContent=(err instanceof SyntaxError || err instanceof TypeError)?'方案結構有誤，已保留原方案':err.message;
     }
 }
 $('confirm').onclick=()=>importPlan(false);
@@ -470,7 +490,7 @@ $('save').onclick=()=>{
     const file=new Blob([JSON.stringify({format:'poe2radar-tree-v1',plan:p},null,2)],{type:'application/json'});
     const a=document.createElement('a');
     a.href=URL.createObjectURL(file);
-    a.download='PoE2-'+(planner.asc || planner.job)+'-天赋方案.json';
+    a.download='PoE2-'+(planner.asc || planner.job)+'-天賦方案.json';
     a.click();
     setTimeout(()=>URL.revokeObjectURL(a.href),1000);
 };

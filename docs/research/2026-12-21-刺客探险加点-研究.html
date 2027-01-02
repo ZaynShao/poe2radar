@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>刺客打探险:角色天赋和异界探险天赋怎么点(2026-12-21)</title>
+<style>
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; max-width: 920px; margin: 32px auto; padding: 0 20px; line-height: 1.7; color: #222; }
+  h1 { font-size: 22px; margin-bottom: 4px; }
+  h2 { font-size: 18px; margin-top: 34px; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
+  h3 { font-size: 15px; margin-top: 22px; }
+  .meta { color: #666; font-size: 13px; }
+  .tldr { background: #f5f7fa; border-left: 4px solid #3b6fb6; padding: 12px 16px; }
+  .tldr li { margin: 6px 0; }
+  .warn { background: #fff8e6; border-left: 4px solid #d9a100; padding: 10px 14px; font-size: 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; margin: 10px 0; }
+  th, td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: #f0f0f0; }
+  td.num, th.num { text-align: right; white-space: nowrap; }
+  .tag { display: inline-block; font-size: 12px; padding: 0 6px; border-radius: 3px; background: #eee; color: #555; white-space: nowrap; }
+  .tag.d { background: #e3f1e5; color: #256b33; }
+  .tag.g { background: #e6eefb; color: #2b56a0; }
+  .tag.s { background: #f1e9fb; color: #6a3aa8; }
+  .tag.i { background: #fdeee0; color: #a2560d; }
+  .tag.u { background: #fde4e4; color: #a02626; }
+  .note { color: #666; font-size: 13px; }
+  .en { color: #555; font-size: 13px; }
+  ol.src li { font-size: 13px; word-break: break-all; margin: 3px 0; }
+  code { background: #f3f3f3; padding: 0 4px; border-radius: 3px; font-size: 13px; }
+</style>
+</head>
+<body>
+<h1>刺客打探险:角色天赋和异界探险天赋怎么点</h1>
+<p class="meta">2026-12-21 · Claude Code · 只读调研 + 本机离线试算。没改代码,没查交易站,没看 poe.ninja 的角色页面,没登录任何网站。<br>
+游戏 1.0.0c,联赛 Conquerors of Wraeclast。角色口径:<code>data/builds/latest.json</code>,77 级刺客,快照 2026-12-20 20:03(北京时间)。</p>
+
+<p>我对问题的理解:"探险"指探險 / Expedition 玩法(国服叫先祖秘藏,俗称炸坟;用日志开的大型探险俗称航海)。"加点"有两层,这份报告都答:<b>角色天赋树</b>怎么为探险调整,<b>异界天赋里的探险子树</b>怎么点。</p>
+
+<p class="note">证据标签:
+<span class="tag d">数据</span> 游戏数据 / 官方补丁说明 / 编年史数据文件
+<span class="tag g">攻略</span> 作者经验,未验证
+<span class="tag s">试算</span> 本机 PoB 引擎离线试算
+<span class="tag i">推断</span> 我按词条推的
+<span class="tag u">未验证</span> 没有来源能确认</p>
+
+<h2>结论先行</h2>
+<div class="tldr">
+<ol>
+  <li><b>中文、英文都没有现成的"刺客探险加点"。</b>1.0 里演示刷探险的作者用的是召唤、远程和图腾;匕首刺客被拿去打高配探险,能找到的唯一记录是一条评论:"2000D 造了一车,进了张 200 亢高效能炸坟被两下拍死"。所以下面的点法是我用各家共识天赋 + 探险机制 + 本机试算拼出来的,不是抄来的。</li>
+  <li><b>角色天赋,接下来 11 点按这个顺序点:</b>虛空的第一準則(3 点)→ 守虛者(1 点)→ 砥礪之刃(3 点)→ 光譜守護(4 点)。试算结果:对稀有和传奇怪的伤害 +30%,有效生命 +25%,物理单次承伤 2,561 → 2,929,冰抗电抗各 +5%;另有诅咒效果减半、冰缓感电这类非伤害异常的效果 −35%(引擎不算这两条)。</li>
+  <li><b>光靠天赋补不齐。</b>把攻略里的防御大点全点上(21 点),有效生命也只到约 6,000;参考刺客是 6,900 到 16,000。差距在装备:电抗只有 15%(封顶后电系单次承伤能从 2,910 到约 9,900),胸甲闪避 697(参考约 3,000)。</li>
+  <li><b>异界探险天赋先走保守线:</b>戰略優勢选"符文怪物额外少 20% 生命"→ 任務繼續 + 孤注一擲选"不会添加符文词缀"→ 穩定開發选炸药 + 播種。等角色硬了,再换成堆词缀的选项。</li>
+  <li><b>图内两条习惯比加点更管用:</b>每个遗物少选符文(每多选一个多一波怪);引爆前逐个看词缀。你的伤害约 8 成是冰和电,遇到冰抗 75% 的蚁族和寄生族,暗影突袭要掉约三成。</li>
+  <li><b>现在就值得做低难度探险。</b>遗物奖励里有一次性的永久增益(+1 天赋点、+10 精魂上限、+5% 元素抗性),探险天赋点也只能靠探险任务线拿。</li>
+</ol>
+</div>
+
+<h2>一、1.0 的探险长什么样(只列影响加点的几条)</h2>
+<table>
+<tr><th style="width:36%">机制</th><th>对你意味着什么</th><th style="width:13%">证据</th></tr>
+<tr><td>0.5.0 起探险的遗物换成了<b>維里西姆遺物</b>(Verisium Remnant,国服叫维金残片):每个有 2 或 3 到 10 个符文栏位,你选符文拿奖励,<b>每多选一个符文多一波怪</b>,越后面的波词缀越多。1.0 没有再改流程。</td><td>难度主要是你自己选出来的。脆的时候少选符文,这是每一场都能用的旋钮。</td><td><span class="tag d">数据</span> 0.5.0 补丁说明、Maxroll(12-11 更新)</td></tr>
+<tr><td>被炸掉的遗物会把符文词缀带给<b>之后所有出土的怪和箱子</b>。</td><td>危险是沿着炸药链叠出来的。危险的遗物放链尾,或者干脆不连。</td><td><span class="tag d">数据</span> 编年史</td></tr>
+<tr><td>炸药默认<b>等上一批怪杀得差不多才继续炸</b>。</td><td>一次连很多炸药不等于一次全出怪,不用为了"分批"而拆成几条短链。</td><td><span class="tag d">数据</span> 编年史(哪个小版本加的没查到)</td></tr>
+<tr><td>现行 34 个怪物符文里<b>没有</b>物理免疫、不能被暴击、攻击必中。</td><td>没有一条符文能把你直接废掉,但有一批对贴身近战危险(见第五节)。</td><td><span class="tag d">数据</span> 编年史(页面没标版本)</td></tr>
+<tr><td>旧式遗物词缀(怪物免疫某种伤害、击中不能暴击、怪物的击中无法被闪避)编年史仍列着 62 条;一篇 1.0 攻略也按它们存在来写避坑。</td><td>1.0 里到底还出不出,<b>没有来源能定</b>。进图后把鼠标放到遗物上看一眼提示。你是物理 + 冰 + 电混伤,任何单一免疫都废不掉你。</td><td><span class="tag u">未验证</span></td></tr>
+<tr><td>探险怪分几个族群,新族群各带一种 75% 元素抗性:蚁族 Dezzic 和寄生族 Ylth 冰抗 75,甲壳族 Cecaelian 电抗 75,蛛族 Krell 火抗 75。39 个探险怪条目都没有物理抗性,混沌抗全是 0。</td><td>决定哪些探险好打。数字见第二节。</td><td><span class="tag d">数据</span> 本机 1.0 引擎怪物表</td></tr>
+<tr><td>遗物可选的奖励里有<b>一次性永久增益</b>:+1 天赋点、+10 精魂上限、+5% 元素抗性。Maxroll 原话:探险是唯一能多给一个天赋点的终局内容。</td><td>和"加点"直接相关:做探险本身就多一点。三项是都能拿还是只能取一项,页面没写清。</td><td><span class="tag g">攻略</span> Maxroll</td></tr>
+</table>
+
+<h2>二、你现在的角色</h2>
+<h3>配点</h3>
+<p>100 点(主树 78 + 武器组 22),升华 6 / 8。和各家攻略的共识主干基本重合:靈巧雙手、殺手本能、十重打擊、連續攻擊、眩旋橫掃、詭詐硬幣、偽裝、黑暗之債、兄弟會的誓言、無聲信步都已点。<b>缺的是两类</b>:</p>
+<ul>
+  <li>进攻里人人都点的<b>砥礪之刃</b>(Honed Blade,对稀有和传奇敌人的击中伤害提高 50%),离你 3 点。</li>
+  <li>进图后才补的防御点。你只有詭詐硬幣(敌人击中你的伤害 25% 几率取不幸值)、守護者的初次教誨、正念覺察三个;攻略里的野獸皮膚、光譜守護、靈魂經脈、守虛者一簇都没点。</li>
+</ul>
+<p class="note">更正一个容易看错的地方:天赋数据里暗影出生区有 7 个节点和武僧同位置、不同名。你武器组 I 上那个在通用数据里叫"秘術姿態"的点,暗影实际拿到的是<b>來自暗影</b>(From the Shadows:伏击伤害 +30%,潜行刚被打破时闪避 +30%),不是防御点。</p>
+
+<h3>面板和参考刺客对比</h3>
+<table>
+<tr><th>项目</th><th class="num">你(77 级)</th><th class="num">SiahZ 冰混伤</th><th class="num">Barczi 冰混沌</th><th class="num">UncoveringExile 毒</th></tr>
+<tr><td>生命</td><td class="num">1,869</td><td class="num">1,314</td><td class="num">1,846</td><td class="num">1,539</td></tr>
+<tr><td>能量护盾</td><td class="num">458</td><td class="num">1,054</td><td class="num">1,225</td><td class="num">2,467</td></tr>
+<tr><td>闪避值(闪避率)</td><td class="num">2,335(21%)</td><td class="num">8,262(47%)</td><td class="num">15,197(61%)</td><td class="num">9,279(50%)</td></tr>
+<tr><td>偏斜率</td><td class="num">3%</td><td class="num">13%</td><td class="num">45%</td><td class="num">53%</td></tr>
+<tr><td>有效生命(引擎口径)</td><td class="num">4,096</td><td class="num">6,893</td><td class="num">15,104</td><td class="num">15,946</td></tr>
+</table>
+<p class="note"><span class="tag s">试算</span> 你的数字来自本机引擎;三位作者的来自 poebuilds.cc 汇总的 PoB 面板,等级更高。你的生命并不低,差的是闪避、能量护盾和偏斜这三层。原因之一是你的头、鞋、手套是符文结界(Runic Ward)底子,不带闪避和能量护盾,天赋里"闪避和能量护盾提高 X%"的点可放大的底数小。</p>
+<p>抗性:引擎按快照算是<b>火 66 / 冰 46 / 电 15 / 混沌 12</b>,单次最大承伤 物理 2,561、火 6,922、冰 4,493、电 2,910、混沌 2,650。引擎没有计入任务奖励;如果三个抗性任务你都选了抗性,实际大约是火 75 / 冰 56 / 电 25。电抗封顶到 75% 时,电系单次承伤按比例是约 9,900,冰抗封顶是约 9,700 <span class="tag i">推断</span>(同一个血池除以 0.25)。这一项比任何天赋点都大。</p>
+
+<h3>你的伤害有多少是元素</h3>
+<table>
+<tr><th>技能</th><th class="num">物理等非元素</th><th class="num">冰</th><th class="num">电</th><th class="num">火</th></tr>
+<tr><td>潛影突襲(暗影突袭)</td><td class="num">18%</td><td class="num">43%</td><td class="num">31%</td><td class="num">9%</td></tr>
+<tr><td>夜刃(带野性殘暴 II)</td><td class="num">55%</td><td class="num">24%</td><td class="num">17%</td><td class="num">5%</td></tr>
+</table>
+<p class="note"><span class="tag s">试算</span> 敌人元素抗性为 0 时的构成,由逐项改敌人抗性反推。来源是主手的附加冰 48–69、附加电 3–114,副手寒冬嚙蝕没有物理伤害,戒指和手套还有附加冰电火。</p>
+<table>
+<tr><th>遇到的怪</th><th class="num">暗影突袭</th><th class="num">夜刃</th></tr>
+<tr><td>冰抗 75%:蚁族 Dezzic、寄生族 Ylth、破碎之环德鲁伊</td><td class="num">−32%</td><td class="num">−18%</td></tr>
+<tr><td>电抗 75%:甲壳族 Cecaelian</td><td class="num">−23%</td><td class="num">−13%</td></tr>
+<tr><td>火抗 75%:蛛族 Krell</td><td class="num">−6%</td><td class="num">−4%</td></tr>
+<tr><td>稜彩符文(Prismatic):全元素抗 +15%,力量符文强化后 +30%</td><td class="num">−12% / −25%</td><td class="num">−7% / −14%</td></tr>
+</table>
+<p class="note"><span class="tag s">试算</span> 相对于 0 抗的怪。结论:高抗族群面前夜刃比暗影突袭稳;冰转(把更多伤害转成冰)对探险是减分。</p>
+
+<h2>三、角色天赋怎么点</h2>
+<h3>接下来 11 点(78 到 88 级)</h3>
+<table>
+<tr><th style="width:4%">序</th><th style="width:24%">节点</th><th class="num" style="width:6%">点数</th><th>效果原文</th><th style="width:25%">试算与理由</th></tr>
+<tr><td>1</td><td><b>虛空的第一準則</b><br><span class="en">First Principle of the Hollow</span></td><td class="num">3</td><td>闪避值 +20%、能量护盾上限 +20%、冰抗 +5%、电抗 +5%;路上两个小点各是闪避和能量护盾 +12%。</td><td><span class="tag s">试算</span> 有效生命 +10.3%,冰系承伤 4,493 → 5,165,电系 2,910 → 3,236。挨着你已点的守護者的初次教誨。</td></tr>
+<tr><td>2</td><td><b>守虛者</b><br><span class="en">The Hollowkeeper</span></td><td class="num">1</td><td>诅咒对你的效果降低 50%;非伤害异常对你的效果降低 35%。要先点上一个才能点。</td><td><span class="tag i">推断</span> 引擎不算这两条。对症探险里的冰缓、感电、诅咒;ConquestCapped 说减速和时空锁链是这个流派的弱点。ZiggyD 的终局树、同区武僧攻略都点这一簇。</td></tr>
+<tr><td>3</td><td><b>砥礪之刃</b><br><span class="en">Honed Blade</span></td><td class="num">3</td><td>命中值 +15%;对稀有和传奇敌人的击中伤害提高 50%。</td><td><span class="tag s">试算</span> 暗影突袭 +30.4%,夜刃 +31.5%(首领口径)。中文圈对匕首刺客最集中的抱怨是"打精英怪很痛苦",探险又是稀有怪最密的玩法。</td></tr>
+<tr><td>4</td><td><b>光譜守護</b><br><span class="en">Spectral Ward</span></td><td class="num">4</td><td>胸甲上每 12 点物品闪避值给 +1 能量护盾上限;路上三个小点各是闪避和能量护盾 +12%。</td><td><span class="tag s">试算</span> 单点能量护盾 458 → 674,有效生命 +8.8%。换一件高闪避胸甲后它跟着涨。</td></tr>
+</table>
+<p><b>四步合计 11 点的试算:</b>对稀有和传奇怪伤害 +30%;有效生命 4,096 → 5,111(+24.8%);单次承伤 物理 2,561 → 2,929、冰 4,493 → 5,633、电 2,910 → 3,529;能量护盾 458 → 826;闪避值 2,335 → 3,402(闪避率 21% → 27%)。</p>
+<p>顺序上先防后攻,是因为第 1、2 步同时补抗性和异常;如果你现在的问题是清不动而不是站不住,把砥礪之刃提到最前也可以,合计结果一样。</p>
+
+<h3>之后的点</h3>
+<table>
+<tr><th style="width:26%">节点</th><th class="num" style="width:6%">点数</th><th>效果</th><th style="width:32%">试算与条件</th></tr>
+<tr><td><b>野獸皮膚</b> Beastial Skin(路上含熟能生巧 +25 敏捷)</td><td class="num">5</td><td>胸甲的闪避值提高 100%。</td><td><span class="tag s">试算</span> 现胸甲下闪避值 2,335 → 3,232,有效生命 +6.8%,伤害 +4.4%。<b>等换了高闪避胸甲再点更值</b>,Maxroll 给的目标是胸甲约 3,000 闪避。</td></tr>
+<tr><td><b>靈魂經脈</b> The Soul Meridian</td><td class="num">6</td><td>获得等同闪避值 8% 的偏斜值;魔力消耗效率 +10%;保留效率 +10%。</td><td><span class="tag s">试算</span> 偏斜率 3% → 7%,有效生命 +2.5%。闪避值上去以后才显效。</td></tr>
+<tr><td><b>強化反應</b> Enhanced Reflexes</td><td class="num">2</td><td>闪避值 +20%;获得等同闪避值 5% 的偏斜值;敏捷 +8%。</td><td>点了野獸皮膚后只差 2 点。</td></tr>
+<tr><td><b>收割</b> Reaping</td><td class="num">2</td><td>击杀时恢复 1% 生命;打出起手一击时获得 10 生命。</td><td>引擎不算回复。一波一波的小怪里有用;放血符文禁的是偷取,击杀回复不受影响 <span class="tag i">推断</span>。</td></tr>
+<tr><td><b>真相揭曉</b> Moment of Truth</td><td class="num">1</td><td>近期没有暴击过时,暴击伤害加成 +40%。</td><td><span class="tag s">试算</span> 引擎按条件一直成立算 +15%;实战只对起手那一刀成立,当成 1 点的小补。</td></tr>
+</table>
+<p><b>上限是多少:</b>守虛者一簇 + 光譜守護 + 野獸皮膚 + 靈魂經脈 + 強化反應共 21 点全点上,试算有效生命 6,004(+46.6%),物理单次承伤 2,949,闪避值 4,766(34%),偏斜 15%。仍低于上表最弱的参考刺客。<b>所以天赋是在现有装备上多撑一口气,真正的台阶是抗性和胸甲。</b></p>
+
+<h3>三套 12 到 13 点的对比</h3>
+<table>
+<tr><th>组合</th><th class="num">点数</th><th class="num">伤害</th><th class="num">有效生命</th><th class="num">物理承伤</th><th>说明</th></tr>
+<tr><td><b>推荐:上面四步 + 真相揭曉</b></td><td class="num">12</td><td class="num">+49.8%</td><td class="num">+24.8%</td><td class="num">2,929</td><td>去掉真相揭曉就是 11 点、伤害 +30%。</td></tr>
+<tr><td>偏防:守虛者一簇 + 光譜守護 + 野獸皮膚</td><td class="num">13</td><td class="num">+4.4%</td><td class="num">+34.7%</td><td class="num">2,929</td><td>闪避值到 4,299(32%)。</td></tr>
+<tr><td>纯进攻:砥礪之刃 + 風暴浪潮 + 真相揭曉 + 物質固化 + 暗殺</td><td class="num">12</td><td class="num">+116%</td><td class="num">0</td><td class="num">2,561</td><td>引擎上限。其中穿透只对有抗性的怪有用,见下。</td></tr>
+</table>
+
+<h3>不建议现在点的</h3>
+<ul>
+  <li><b>夢醒 / 思維脈輪</b>(伤害先由魔力承担 8% 到 16%):试算有效生命 +16% / +7%,但引擎同时提示暗影突袭已在耗蓝红线上(再升 1 级宝石就回不上蓝)。拿魔力去挡伤害,会和出手抢蓝。</li>
+  <li><b>風暴浪潮 / 風暴洶湧</b>(冰电穿透,各 2 点):对 0 抗的怪增伤是 0;敌人冰抗 75% 时暗影突袭 +24%。只在你专门去打高抗族群时值得。<span class="tag s">试算</span></li>
+  <li><b>擁抱黑夜</b>(基石,1 点):没有精魂,换来按等级算的夜卫,77 级是 870。巴哈有人推荐给"起手就死"的刺客;代价是幽冥血契、鬼舞这些精魂技能全丢,和你"长期日蚀"的方向冲突。</li>
+</ul>
+
+<h3>升华的第四个点</h3>
+<p>你现在是第一滴血、普洛斯彼羅之刃、死神之觸,还差 2 点。攻略里和探险有关的说法:</p>
+<ul>
+  <li><b>Into the Shadows 选 Elusive Shade</b>:受击时自动进潜行并造一个幽影,潜行中偏斜所有击中。ZiggyD 和 ConquestCapped 都说这是防御选择;milkybk 的终局树为了它放弃了死神之觸。<span class="tag g">攻略</span></li>
+  <li><b>漆黑餽贈 Dark Fortune</b>:每秒回 3 点黑暗,配日蚀;黑暗残迹给的暗影斗篷能减物理击中伤害。和你已定的"长期日蚀"方向一致。<span class="tag g">攻略</span></li>
+  <li><b>魂魄蒐集者 Soul Collector</b>:连杀到 25 层就有"闪避和能量护盾总增 15%",8 秒不杀怪只回落到已达到的最高档,探险的节奏保得住这一档。ksc小波第四个点的是它。<span class="tag g">攻略</span></li>
+</ul>
+<p>我的建议:目标是探险时,第四个点选 Into the Shadows(Elusive Shade);日蚀启动本来就吃紧的话保漆黑餽贈。这三个引擎都算不了,是按攻略给的 <span class="tag i">推断</span>。</p>
+
+<h3>武器组天赋(要你确认)</h3>
+<p>快照里武器组 II 的主手是厚背刀(单手剑),而组 II 的 22 点点的是匕首攻速 ×3、暴击伤害 ×6、十重打擊、干擾目標、風格轉換。匕首技能不能用剑放,所以夜刃和暗影突袭吃不到组 II 这些点,"匕首攻速"对剑也无效。如果组 II 只是给黃沙爆破用,可以照 ZiggyD 的组 II 点法(無盡苦痛 + 穿刺提取几率、攻击范围、晕眩)重点;武器组点数是单独的一池,重点不占主树。快照不带游戏里的技能绑定,这一条是我按装备推的 <span class="tag u">未验证</span>。</p>
+
+<h2>四、异界探险天赋怎么点</h2>
+<h3>结构</h3>
+<p><span class="tag d">数据</span> 探险在 1.0 仍是独立子树,和 75 点的核心树分开算点。共 24 个可点节点:从起点发出 6 条互不相连的支线,每个大点前要先点一个"日誌機率"小点(符文怪物掉落的探险日志数量 +5%)。节点之间没有互斥,只有 6 个多选节点内部一次只能生效一个选项。</p>
+<table>
+<tr><th style="width:9%">支线</th><th>路径(每段 2 点:1 小点 + 1 大点)</th><th class="num" style="width:7%">点数</th></tr>
+<tr><td>短</td><td>戰略優勢 Strategic Advantage(多选)</td><td class="num">2</td></tr>
+<tr><td>短</td><td>好手氣 Feeling Lucky?</td><td class="num">2</td></tr>
+<tr><td>短</td><td>深埋野心 Buried Ambition</td><td class="num">2</td></tr>
+<tr><td>长</td><td>任務繼續 The Quest Continues → 孤注一擲 Double or Nothing(多选)→ 海洋栽培 Cultivate the Sea(多选)</td><td class="num">6</td></tr>
+<tr><td>长</td><td>穩定開發 Steady Development(多选)→ 播種 Sown Seeds → 直面過往 Face the Past</td><td class="num">6</td></tr>
+<tr><td>长</td><td>領土擴張 Expanding Territory(多选)→ 站穩腳跟 Gaining Traction → 精算投資 Calculated Investment(多选)</td><td class="num">6</td></tr>
+</table>
+<p>点数来源:探险任务线的首领,加上 4 本 Runic Book of Knowledge,每本 2 点;第一本是"The Grand Quest"的任务奖励,同时送一块探险碑牌。每个首领给几点、实际能不能拿满 24 点,没有来源写明 <span class="tag u">未验证</span>。</p>
+
+<h3>给你的点法(保守线)</h3>
+<table>
+<tr><th style="width:4%">序</th><th style="width:25%">节点</th><th class="num" style="width:6%">点数</th><th>选什么</th><th style="width:33%">理由</th></tr>
+<tr><td>1</td><td><b>戰略優勢</b><br><span class="en">国服:战略优势</span></td><td class="num">2</td><td>符文怪物生成时<b>额外失去 20% 生命</b>。</td><td>直接让最硬的怪少两成血。Fubgun 的大型探险树选它;ConquestCapped:符文怪打着吃力才选它。另一项"只等 50% 怪被杀就继续炸"会让场上同时活着的怪更多。</td></tr>
+<tr><td>2</td><td><b>任務繼續</b> → <b>孤注一擲</b><br><span class="en">国服:任务继续、孤注一掷</span></td><td class="num">4</td><td>孤注一擲选<b>"不会添加符文词缀"</b>。</td><td>遗物不再把词缀传给后面的怪,难度不再沿链叠加;奖励也跟着降。ConquestCapped:配装期选它,成型后再换。任務繼續是必经的前置,它只影响大型探险(最多 3 条词缀、区域等级 +1),对普通地图里的探险没有影响。</td></tr>
+<tr><td>3</td><td><b>穩定開發</b> → <b>播種</b><br><span class="en">国服:稳步发展、播撒种子</span></td><td class="num">4</td><td>穩定開發选<b>炸药</b>。</td><td>多一颗炸药由你决定炸哪里,难度可控;选遗物是多几波怪。播種让符文怪物按词缀数多掉日志,日志是整个玩法的瓶颈。注意:第 2 步选了不传词缀,播種的收益会变小。</td></tr>
+<tr><td>4</td><td><b>海洋栽培</b><br><span class="en">国服:耕耘海洋</span></td><td class="num">2</td><td>选<b>水域</b>或<b>山地</b>。</td><td>让海洋和岛屿图吃到核心树对应群系的加成。水域精通可选箱子通货 +20%,山地精通可选碑牌数量,都不增强怪物。</td></tr>
+<tr><td>5</td><td>直面過往、好手氣</td><td class="num">4</td><td>—</td><td>直面過往多一个可进可不进的首领房(殞落騎士之墓);好手氣让法羅卖液态维里西姆。都不改变怪物强度。</td></tr>
+<tr><td>6</td><td>領土擴張 → 站穩腳跟 → 精算投資</td><td class="num">6</td><td>領土擴張选探险遭遇几率 +25%;精算投資选每条符文词缀掉落数量 +1%。</td><td>最后再点。站穩腳跟会让后面的遗物怪更多稀有。</td></tr>
+<tr><td>7</td><td>深埋野心<br><span class="en">国服:隐秘野心</span></td><td class="num">2</td><td>先不点。</td><td>加维里西姆守望,给全区怪物加符文词缀,0.5.5 起可叠加。危险和奖励一起涨。</td></tr>
+</table>
+
+<h3>角色硬了以后换成什么</h3>
+<table>
+<tr><th>节点</th><th>保守线(Fubgun 大型探险树、gamerch、ConquestCapped 配装期)</th><th>堆词缀线(小天QoQ、poe bota、Fubgun 顶配)</th></tr>
+<tr><td>戰略優勢</td><td>符文怪少 20% 生命</td><td>只等 50% 怪被杀就继续炸</td></tr>
+<tr><td>孤注一擲</td><td>不会添加符文词缀</td><td>25% 几率额外添加一条符文词缀</td></tr>
+<tr><td>穩定開發</td><td>炸药</td><td>遗物</td></tr>
+<tr><td>領土擴張</td><td>探险遭遇几率 +25%</td><td>10% 几率多一个遗物遭遇</td></tr>
+<tr><td>精算投資</td><td>掉落数量</td><td>掉落数量(Fubgun、小天QoQ)或力量符文(poe bota)</td></tr>
+<tr><td>海洋栽培</td><td>水域 / 山地</td><td>沙漠</td></tr>
+</table>
+<div class="warn">沙漠的理由已经变弱:1.0.0c(约 12-17)移除了沙漠嫻熟的"稀有怪物效能翻倍"和怪物韧性 +20%。12-17 之前的视频和帖子里"选沙漠吃双倍效能"的说法都要打折。<span class="tag d">数据</span> 官方 1.0.0c 补丁说明</div>
+<p class="note">多选节点在 0.5.4 的报道里可以随时切换;1.0 是否仍然免费随时切,官方没提 <span class="tag u">未验证</span>。</p>
+
+<h3>配套:最省事的赚钱打法是只开箱子</h3>
+<p><span class="tag g">攻略</span> 大型探险(日志开的岛)没有固有怪物,15 颗炸药路线自选。Fubgun 的大型探险树和 aoeah 的 1.0 文章是同一个思路:海洋栽培选水域,核心树点水域精通的箱子通货 +20%,进图只炸通货箱,不用碑牌,不堆词缀。B 站评论也有人说"坟里没 D,真不如开箱子"。这是目前能找到的、对脆皮最友好的探险赚钱方式;收益数字只有卖金站自述(三四小时 20 多神圣),没有可靠来源。</p>
+<p><span class="tag d">数据</span> 探险碑牌的后缀里,of Knowledge(符文怪物掉落的日志数量 +15% 到 25%)、of Verisium(维里西姆掉落)、of Treasure(埋藏的保险箱)、of the Demolition(爆炸范围)不加难度;of Twins(复制符文怪物)、of Ancient Fiends(额外符文词缀)、of Sentinels(额外守望)、of Power(怪物稀有度)是加压的 <span class="tag i">推断</span>。你在石板价格视频里看到的"额外维金残片几率"对应 of Remnants(+30% 到 40% 几率多一个遗物),也属于加怪的一类。中文评论普遍说 1.0 纯炸坟的收益比 0.5.5 砍了很多、更看脸 <span class="tag g">攻略</span>。</p>
+
+<h2>五、图内怎么选符文</h2>
+<table>
+<tr><th style="width:17%">类别</th><th style="width:36%">符文</th><th>为什么</th></tr>
+<tr><td>贴身近战危险</td><td>火山(Volcanic)、劇毒(Toxic)、星界(Celestial)、電刑(Electrocuting)</td><td>燃烧地面、死亡爆炸、感电地面和电刑定身。你要冲进怪堆出手,躲不开。你的混沌抗只有 12%,劇毒尤其伤。<span class="tag g">攻略</span> ConquestCapped 把它们列在"对多数流派危险"一档</td></tr>
+<tr><td>专克你的短板</td><td>祕法(Arcane)、放血(Bloodletting)、動能(Momentum)、憤怒(Rage)</td><td>祕法给怪额外能量护盾,护盾破时放晕眩新星;放血禁生命和能量护盾偷取,命中附腐化之血;動能让怪更快且不吃减速;憤怒周期性狂暴。</td></tr>
+<tr><td>削你的元素伤害</td><td>稜彩(Prismatic)、適應(Adaptive)、風暴(Tempest)</td><td>稜彩全元素抗 +15% 到 30%;適應让怪适应你打得最多的那种元素,该元素伤害总降 30%;風暴让怪更难被冰缓和感电。数字见第二节。</td></tr>
+<tr><td>更肉</td><td>生命(Life)、Ward、岩石(Stone)</td><td>拖长战斗。岩石加护甲和晕眩门槛,对夜刃的物理部分影响更大。</td></tr>
+<tr><td>值钱但会滚雪球</td><td>奢華(Opulent,国服丰饶)、力量(Power)、死亡(Death)、羈絆(Bond)、時間(Time)、誓言(Oath)、重生(Rebirth)</td><td>收益向的符文,各家榜单都排最前;但死亡、時間、誓言、重生会让怪合并、升阶、召唤、复活。B 站有人打到最后一个节点"怪物一直不停地复活"。秒不掉时先别拿。</td></tr>
+</table>
+<p class="note">符文效果来自编年史的 Verisium Remnant 页,个别条目只有占位文本;危险分级是 ConquestCapped 站方的早期判断,它自己也说 1.0 还没有知名作者出完整榜。</p>
+<p>如果在遗物提示里看到旧式词缀,这几条直接跳过:<b>怪物的击中无法被闪避</b>、<b>怪物击中始终为暴击</b>、<b>击中怪物不能造成暴击</b>、<b>怪物免疫冰霜伤害</b>(你暗影突袭 43% 的伤害)。高配大型探险里死一次的代价很大:复活次数随引路石词缀数减少。</p>
+
+<h2>六、类似定位的角色怎么做</h2>
+<table>
+<tr><th style="width:21%">角色</th><th>防御思路,和你不同的地方</th><th style="width:30%">和探险有关的说法</th></tr>
+<tr><td>毒系刺客<br><span class="en">UncoveringExile,12-18</span></td><td>偏斜 53%、有效生命约 1.6 万。树上有守虛者整簇、靈魂經脈、強化反應、癒合偏斜、活力偏斜、光譜守護、野獸皮膚;升华带 Elusive Shade + 魂魄蒐集者。</td><td>视频标题自称"唯一探险友好的刺客",理由没读到。毒路线你已定不用,这里只借它的防御壳。</td></tr>
+<tr><td>冰 / 混伤刺客<br><span class="en">Barczi、SiahZ</span></td><td>寒冬嚙蝕 + 冰霜之捷,闪避率 47% 到 61%。</td><td>ConquestCapped:混合伤害对探险是大加分,单一伤害要多跳遗物。你现在已经是混伤。</td></tr>
+<tr><td>武僧 Martial Artist<br><span class="en">Maxroll milkybk,12-19</span></td><td>異靈之體 + 大能量护盾,用能量护盾换晕眩和异常门槛(貶抑、閃亮幻象),同样点守虛者整簇。</td><td>ConquestCapped 汇总的开荒榜评 S,刺客是 B。作者说两个门槛点是必需的,否则会被一直晕或冻住。</td></tr>
+<tr><td>黑武僧</td><td>护盾 + 魔力 + 血量,同样用匕首和日蚀。</td><td>中文圈说它下限高、几 D 就能启动,是从暗影匕首转出去的首选;没人拿它测过探险。</td></tr>
+<tr><td>女猎手 Amazon<br><span class="en">Maxroll,12-20</span></td><td>闪避 + 偏斜质量节点,后期补能量护盾。作者给的目标是胸甲约 3,000 闪避。</td><td>投射物流派,不是近战。</td></tr>
+<tr><td>潜伏者 Infiltrator</td><td>受到的伤害 20% 先由幽影承担。</td><td>榜单 S;ZiggyD 说这套匕首玩法两个升华都能走。</td></tr>
+<tr><td>实际在刷探险的<br><span class="en">1.0 中文视频</span></td><td>召唤(猿神)、锐眼冰射、地炼。</td><td>观众总结的共同点:躲的时候不耽误输出。匕首刺客正相反,躲就等于停手。</td></tr>
+</table>
+<p>这些角色给你的可借鉴项都指向同一处:<b>守虛者一簇是这一带进了终局就该有的公共防御簇</b>;再往上就是偏斜和能量护盾,而那需要先有闪避值的底子。</p>
+
+<h2>七、没验证的,和什么时候要重算</h2>
+<ul>
+  <li><b>没有任何游戏内实测。</b>试算是引擎面板,没有和你的游戏面板核对过;引擎不算死神之觸的叠层、月影强化、日蚀、幽影多段,以及伏击、致盲、高度警戒这些条件加成。武器组 II 的点在组 I 生效时不计入。</li>
+  <li><b>符文怪物算不算稀有怪</b>没有来源。这决定砥礪之刃和死神之觸对它们是否生效。</li>
+  <li><b>旧式遗物词缀在 1.0 是否还出现</b>没有来源能定,见第一节。</li>
+  <li><b>探险天赋点的总数和每个首领给几点</b>没有来源写明。</li>
+  <li>有效生命含闪避和偏斜的期望,判断会不会被一下打死要看单次承伤。</li>
+  <li>来源限制:Reddit、Mobalytics、poe2wiki 读不到;B 站未登录,靠简介、评论和逐帧读画面,其间关掉过一次登录弹窗继续看公开画面;部分数字是 360p 小字,已在笔记里标存疑。卖金站的收益数字一律没有采用。</li>
+  <li>重算条件:换胸甲或武器、补完抗性、升到 85 级以上、换主技能或辅助、出新补丁。</li>
+</ul>
+<p class="note">试算存档:<code>data/research/sims/2026-12-21-expedition-tree.json</code>(pob2 CLI 0.2.19 离线,PoB2 0.26.0,游戏 1.0.0;主技能手动指定为潛影突襲或夜刃,引擎默认首领口径)。四路调研笔记在 <code>state/research_notes/</code>,不进 git。</p>
+
+<h2>来源</h2>
+<ol class="src">
+  <li>官方 1.0.0 补丁说明(核心异界树重做为 75 点;探险子树不受巅峰首领给点改动影响):https://pathofexile2.com/community/post/683</li>
+  <li>官方 1.0.0c 补丁说明(沙漠嫻熟改动):https://pathofexile2.com/community/post/12865</li>
+  <li>官方 0.5.4 补丁说明(新增探险异界天赋树):https://www.pathofexile.com/forum/view-thread/3975218</li>
+  <li>编年史 1.0 异界天赋数据(探险子树 25 个节点,繁中 / 英文;本次抽查核对过):https://poe2db.tw/data/atlas-skill-tree/1.0/data_tw.json</li>
+  <li>编年史 Expedition 页(机制说明、碑牌后缀、旧式遗物词缀表;页面没标版本):https://poe2db.tw/us/Expedition · 繁中 https://poe2db.tw/tw/Expedition · 国服译名 https://poe2db.tw/cn/Expedition</li>
+  <li>编年史 Verisium Remnant 页(34 个符文):https://poe2db.tw/us/Verisium_Remnant</li>
+  <li>编年史 0.5.0 补丁说明镜像(遗物改版):https://poe2db.tw/us/markdown_raw?oldid=2842</li>
+  <li>Maxroll 探险资料页(Cptn Garbage,12-11 更新):https://maxroll.gg/poe2/resources/expedition</li>
+  <li>Maxroll Eclipse Blade of Night Assassin(milkybk,12-20):https://maxroll.gg/poe2/build-guides/eclipse-blade-of-night-assassin</li>
+  <li>Maxroll The Dagger Shadow Leveling Guide(ZiggyD,12-20):https://maxroll.gg/poe2/build-guides/the-dagger-shadow-leveling-guide</li>
+  <li>Maxroll Falling Thunder Martial Artist(milkybk,12-19):https://maxroll.gg/poe2/build-guides/falling-thunder-martial-artist-build-guide</li>
+  <li>Maxroll Lightning Spear Amazon(12-20):https://maxroll.gg/poe2/build-guides/lightning-spear-amazon</li>
+  <li>ConquestCapped 探险系列与刺客系列(Dmitro、Sylla,12-11 至 12-16;代练站,当攻略看):https://conquestcapped.com/guides/path-of-exile-2/expedition-farming-atlas/ · https://conquestcapped.com/guides/path-of-exile-2/expedition-tier-list/ · https://conquestcapped.com/guides/path-of-exile-2/expedition-remnants-runes/ · https://conquestcapped.com/guides/path-of-exile-2/blade-of-night-assassin-build/ · https://conquestcapped.com/guides/path-of-exile-2/assassin-ascendancy/</li>
+  <li>poeatlasplanner(收录 Fubgun、poe bota 的 1.0 探险树,12-13):https://poeatlasplanner.com/poe2/best-atlas-tree</li>
+  <li>poebuilds.cc 刺客条目(Barczi、SiahZ、UncoveringExile、Scorpius 的面板汇总):https://www.poebuilds.cc/poe2/assassin</li>
+  <li>MetaBot 异界天赋(标"Verified for 1.0.0b"):https://metabot.gg/en/path-of-exile-2/atlas-tree</li>
+  <li>gamerch《輿圖天賦推薦點法【1.0】》(12-19 更新):https://gamerch.com/poe2/892744?hl=zh-TW</li>
+  <li>B 站 小天QoQ《一天产出300+神圣石,航海符文流进阶玩法》(12-16):https://www.bilibili.com/video/BV1mpmmzSEEF/</li>
+  <li>B 站 苏丹你好搬运 Fubgun《远征炸坟怎样刷爆1000神圣石》(12-18):https://www.bilibili.com/video/BV1SYUtzPEQD/</li>
+  <li>B 站 ksc小波 刺客匕首专栏文档(12-15 编辑):https://www.bilibili.com/opus/1280254039317020672</li>
+  <li>B 站 如果不是七 暗影视频评论区("2000D…被两下拍死"):https://www.bilibili.com/video/BV1MTUezjE4P/</li>
+  <li>巴哈《給會死的刺客起手的玩家》(12-13,擁抱黑夜):https://forum.gamer.com.tw/C.php?bsn=82273&amp;snA=4471</li>
+  <li>巴哈《大探險獎勵非常豐富 但是遺物怪噁心到令人不舒服》(0.5,7-08):https://forum.gamer.com.tw/C.php?bsn=82273&amp;snA=3946</li>
+  <li>本机 PoB2 引擎数据(1.0 天赋树、怪物表、词条说明):<code>~/.local/share/pob4agents2/engine/PoE2/</code>,PoB2 0.26.0+dev.3d6df1a6</li>
+  <li>项目知识库:KN-0080(1.0 天赋树改动)、KN-0107(幽影上限节点)、KN-0119 / KN-0120(武器组用法、暗影突袭不清图)</li>
+</ol>
+</body>
+</html>

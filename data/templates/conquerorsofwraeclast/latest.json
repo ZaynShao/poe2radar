@@ -1,12 +1,12 @@
 {
- "div_ex": 331.0124454815679,
+ "div_ex": 342.4874759566306,
  "last_round": {
-  "capped": true,
+  "capped": false,
   "errors": [],
-  "requests": 24,
-  "results": 8,
-  "stopped": null,
-  "ts": "2027-01-01T14:05:56Z"
+  "requests": 6,
+  "results": 1,
+  "stopped": "NetworkError: URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+  "ts": "2027-01-02T02:05:50Z"
  },
  "league": "Conquerors of Wraeclast",
  "min_list_div": 0.05,
@@ -1427,7 +1427,7 @@
    "category": "armour",
    "exclude_corrupted": false,
    "gate": "trial",
-   "gate_reason": "最近 2 轮置信度 B/C,含 C",
+   "gate_reason": "最近 2 轮置信度 C/A,含 C",
    "ilvl_min": 82,
    "kind": "base",
    "note": "白装底子;每天抽一次一口价",
@@ -1435,26 +1435,19 @@
    "require": [],
    "steps": {
     "base": {
-     "acct_top_share": 0.05,
-     "ask1": 0.00848180359665393,
-     "ask3": 0.025445410789961792,
-     "ask5": 0.04236,
-     "confidence": "C",
+     "acct_top_share": 0.1,
+     "ask1": 0.011679259187003155,
+     "ask3": 0.014599073983753943,
+     "ask5": 0.014599073983753943,
+     "confidence": "A",
      "cur_mix": {
-      "chaos": 6,
-      "exalted": 4
+      "exalted": 10
      },
-     "disp": 4.994220806611345,
+     "disp": 1.25,
      "evidence_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WNsQrDMAxEf6VoztSpZCz5j6IGtYjIVpDkQgj-99qZkpuke8fdDh4YxWHcQddgzTCC01wM30JQB_iwBNkRiG2l1-k_nTMGfdW2Sw9a0mK9xNA4rjCrJZQOWX7SUeLmP-61aTi2WmoyXMgXzrenajjUPxJkQfOxAAAA",
      "fees": [
       2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2179,
-      2375,
-      2179,
+      2353,
       2179,
       2179,
       2179,
@@ -1462,45 +1455,51 @@
       2179,
       2179,
       2179,
-      2701,
       2179,
       2179,
+      2179,
+      2179,
+      2179,
+      2179,
+      2179,
+      2179,
+      2658,
       2179,
       2179
      ],
      "filters": [],
      "floor_ids": [
-      "f9b52b5ceadba15304f5dea9672967f9661c104e080b78e4f6b02bd24df6e55f",
-      "774353cff325212aefc4a31a4f2d852dc18e727825093401a6467fbbf4a7bea3",
-      "f2f94c766b34b518664808add0c3748b1f3b9b8df5315d40b786776227032e3b",
-      "ce089fcd248af4d67254ff81017550d3dbb6fb409a39feed6ffb9e16846c07ab",
-      "6345471c0fd17d12ff872760179ee9bd3b194f71a7ffd1e05a8923e992a5cf42",
-      "2de8cf3033dee8594e153ea448b31fdcfc1f0805d78b479b417ed3794a7d9e08",
-      "3784cb42d0f3c5e5c634be2ad61b815d403f5924e3e392018606004d5657b6d9",
-      "6a1bc2a23a10b8ebd968f59b209205734b4237c0b06c910827a5f8ce63a9b01a",
-      "83c4c7325cb58fa4a75195d33f561abe9a0cdddb633643317a1682be83a41403",
-      "7fc764ed2aa43e47175a95d5bcab9c1d0c9cad334b86c9a37a7ff8adddc555c1"
+      "dcea7d779b64a476e773e3f78b9469503e3b4bff9fb7273dd95e28008553b749",
+      "524d5a7ef0c2835ca6fe2f5a61841d18049043ef6dd545a64a51112abff4cf34",
+      "5d934aab149c733bd89f10773e8f9923cc66f994cf648e9d796b87939f7838e3",
+      "f5b79927888360fa1f434a20d65d97646deb680bf07e5ff0f7924cbd6160893a",
+      "da341190fd0586151833d36d2e159214ab9dce7f9bd14527e5002ff4fd9a235f",
+      "e08d44a38bd9a04d5e0c751b50a8636ec8119d7784ec6ba73bf30be5bfbbb57b",
+      "a14e08d34e231901d08605c10efbf810e705cefdc8333d877cdd17f38664a3e8",
+      "c5391ae142bc684d293ae839cfbd5caf27e7212943682b7a684c003e4b9343b2",
+      "5a6e302e1b3765e87204cc4955637884141df31c94e2ea776f5e1a2f5c7a2c94",
+      "8f9f097b007222b7e8c3339c42afb58bfdccaca7253f650b807c61c90be91c84"
      ],
-     "n_dedup": 20,
+     "n_dedup": 18,
      "qf": [
-      7,
+      3,
       "exalted"
      ],
-     "qf_div": 0.019790875058859174,
-     "qp_div": 0.04236,
+     "qf_div": 0.008759444390252367,
+     "qp_div": 0.014599073983753943,
      "query_id": "H4sIAAAAAAAAA1WNsQrDMAxEf6VoztSpZCz5j6IGtYjIVpDkQgj-99qZkpuke8fdDh4YxWHcQddgzTCC01wM30JQB_iwBNkRiG2l1-k_nTMGfdW2Sw9a0mK9xNA4rjCrJZQOWX7SUeLmP-61aTi2WmoyXMgXzrenajjUPxJkQfOxAAAA",
      "saturated": false,
      "step": "base",
      "template": "base-drakeskin-boots",
-     "total": 512,
-     "ts": "2026-12-27T14:06:19Z",
+     "total": 730,
+     "ts": "2027-01-02T02:05:50Z",
      "verdict": {
       "price": null,
-      "price_div": null,
-      "reason": "可信度 C,样本不足或价格太分散",
-      "verdict": "需人工"
+      "price_div": 0.008759444390252367,
+      "reason": "快速成交价低于最低挂单价 0.05 Div",
+      "verdict": "不值得"
      },
-     "wall": 0.04236
+     "wall": 0.014599073983753943
     }
    },
    "tag": null
@@ -9893,9 +9892,9 @@
   }
  },
  "unit_div": {
-  "chaos": 0.05811231001787334,
+  "chaos": 0.05632761759490995,
   "divine": 1.0,
-  "exalted": 0.003021034446439519
+  "exalted": 0.002919814796750789
  },
- "updated": "2027-01-01T14:05:56Z"
+ "updated": "2027-01-02T02:05:50Z"
 }

@@ -1,6 +1,6 @@
 # Amulet(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.1.2.2;trade2 ae45b679fe4e
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.105;repoe 1.0.1.2.3;trade2 a2b52a93951b
 
 ## 底子
 
@@ -14,8 +14,8 @@
 | Crimson Amulet | 赤紅項鍊 | 1 | — | — | (2-4) Life Regeneration per second | Amulet#1 |
 | Distorted Amulet | 歪曲護身符 | 1 | — | — | -1 Suffix Modifier allowed | Amulet#1 |
 | Dusk Amulet | 幽暗項鍊 | 1 | — | — | +1 Prefix Modifier allowed<br>-1 Suffix Modifier allowed | Amulet#1 |
-| Enriched Bloodstone Amulet | — | 65 | — | — | (5-7)% increased maximum Life | Amulet#1 |
-| Enriched Crimson Amulet | — | 65 | — | — | Regenerate (1.5-3)% of maximum Life per second | Amulet#1 |
+| Enriched Bloodstone Amulet | 濃郁血石護身符 | 65 | — | — | (5-7)% increased maximum Life | Amulet#1 |
+| Enriched Crimson Amulet | 濃郁赤紅護身符 | 65 | — | — | Regenerate (1.5-3)% of maximum Life per second | Amulet#1 |
 | Gloam Amulet | 黃昏項鍊 | 1 | — | — | -1 Prefix Modifier allowed<br>+1 Suffix Modifier allowed | Amulet#1 |
 | Gold Amulet | 帝金護身符 | 35 | — | — | (12-20)% increased Rarity of Items found | Amulet#1 |
 | Jade Amulet | 翠玉護身符 | 8 | — | — | +(10-15) to Dexterity | Amulet#1 |

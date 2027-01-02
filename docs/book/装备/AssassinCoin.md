@@ -1,6 +1,6 @@
 # AssassinCoin(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.1.2.2;trade2 ae45b679fe4e
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.105;repoe 1.0.1.2.3;trade2 a2b52a93951b
 
 ## 底子
 
@@ -689,13 +689,13 @@ to #% of the Accuracy Rating on the Weapon(交易网站 explicit.stat_888649875;
 |---|---|---|---|---|
 | T1 | - Penetrate | 1 | Attacks using your Weapons have Added Physical Damage equal<br>to (10-12)% of the Accuracy Rating on the Weapon | 未知 |
 
-#### AssassinCoinPriceofPower:Spells which do not already consume Power Charges consume a Power Charge if able to deal #% more Damage(交易网站 explicit.stat_582172718;繁中 无)
+#### AssassinCoinPriceofPower:Spells which do not already consume Power Charges consume a Power Charge if able to deal #% more Damage(交易网站 explicit.stat_582172718;繁中 原先不會消耗暴擊球的法術若允許，則會消耗一顆暴擊球並造成#%更多傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Price of Power | 1 | Spells which do not already consume Power Charges consume a Power Charge if able to deal (15-20)% more Damage | 未知 |
 
-#### AssassinCoinPyromanticPact:Non-Channelling Spells Gain #% of Damage as extra Fire damage for each 100 current Mana you have(交易网站 explicit.stat_2095463804, explicit.stat_772107001;繁中 无)
+#### AssassinCoinPyromanticPact:Non-Channelling Spells Gain #% of Damage as extra Fire damage for each 100 current Mana you have(交易网站 explicit.stat_2095463804, explicit.stat_772107001;繁中 你當下每有100魔力，非引導法術會獲得等同於#%傷害的額外火焰傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -804,25 +804,25 @@ determining your Physical Damage Reduction from Armour(交易网站 无;繁中 �
 |---|---|---|---|---|
 | T1 | - Weapon Mastery: Determination | 1 | Your Strikes are Vampirically Boosted once every 6 seconds | 未知 |
 
-#### AssassinInfiltratorLeaveNoTrace:Skills detonated by Detonators deal #% more Damage(交易网站 explicit.stat_7517087;繁中 无)
+#### AssassinInfiltratorLeaveNoTrace:Skills detonated by Detonators deal #% more Damage(交易网站 explicit.stat_7517087;繁中 由引爆器所引爆的技能會造成#%更多傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Leave No Trace | 1 | Skills detonated by Detonators deal 10% more Damage | 未知 |
 
-#### AssassinIntegratedEfficiencyDamage:Skills deal #% increased Damage per Connected Red Support Gem(交易网站 explicit.stat_3947148752;繁中 增加#%每個連接的紅色輔助寶石使技能傷害)
+#### AssassinIntegratedEfficiencyDamage:Skills deal #% increased Damage per Connected Red Support Gem(交易网站 explicit.stat_3947148752;繁中 每個連接的紅色輔助寶石都會增加#%技能傷害)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Integrated Efficiency | 1 | Skills deal (10-12)% increased Damage per Connected Red Support Gem | 未知 |
 
-#### AssassinIntegratedEfficiencyMovementSpeed:Skills have #% increased Critical Hit Chance per Connected Blue Support Gem(交易网站 explicit.stat_610095670;繁中 增加#%每個連接的藍色輔助寶石使技能暴擊率)
+#### AssassinIntegratedEfficiencyMovementSpeed:Skills have #% increased Critical Hit Chance per Connected Blue Support Gem(交易网站 explicit.stat_610095670;繁中 每個連接的藍色輔助寶石都會增加#%技能暴擊率)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
 | T1 | - Integrated Efficiency | 1 | Skills have (6-8)% increased Critical Hit Chance per Connected Blue Support Gem | 未知 |
 
-#### AssassinIntegratedEfficiencySkillSpeed:Skills have #% increased Skill Speed per Connected Green Support Gem(交易网站 explicit.stat_1943936136;繁中 增加#%每個連接的綠色輔助寶石使技能技能速度)
+#### AssassinIntegratedEfficiencySkillSpeed:Skills have #% increased Skill Speed per Connected Green Support Gem(交易网站 explicit.stat_1943936136;繁中 每個連接的綠色輔助寶石都會增加#%技能速度)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1117,7 +1117,7 @@ determining your Physical Damage Reduction from Armour(交易网站 无;繁中 �
 |---|---|---|---|---|
 | T1 | - Unbound Avatar | 1 | (40-45)% increased Elemental Damage | 100 |
 
-#### ElementalDamageRemovedFromManaBeforeLife:#% of Elemental Damage is taken from Mana before Life(交易网站 explicit.stat_2776884566;繁中 无)
+#### ElementalDamageRemovedFromManaBeforeLife:#% of Elemental Damage is taken from Mana before Life(交易网站 explicit.stat_2776884566;繁中 承受的#%元素傷害在減少生命之前會先減少魔力)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|
@@ -1519,7 +1519,7 @@ stay within 1.5 metres for 0.5 seconds(交易网站 explicit.stat_3314057862;繁
 |---|---|---|---|---|
 | T1 | - From the Ashes | 1 | Ignites you inflict spread to other Enemies that<br>stay within 1.5 metres for 0.5 seconds | 未知 |
 
-#### ShadeTakeDamageBeforeYou:#% of Damage from Hits is taken from your nearest Shade's Life before you(交易网站 explicit.stat_240994661;繁中 无)
+#### ShadeTakeDamageBeforeYou:#% of Damage from Hits is taken from your nearest Shade's Life before you(交易网站 explicit.stat_240994661;繁中 承受擊中傷害的#%會先由離你最近的幽影生命扣除)
 
 | 档 | 名称 | 物品等级 | 数值 | 权重 |
 |---|---|---|---|---|

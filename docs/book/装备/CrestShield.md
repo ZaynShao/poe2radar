@@ -1,6 +1,6 @@
 # CrestShield(装备底子与词缀)
 
-> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.104;repoe 1.0.1.2.2;trade2 ae45b679fe4e
+> 程序生成(`python -m poe2radar.book refresh`),不要手改。数据版本:coe 1797218034;ee2 v1.0.105;repoe 1.0.1.2.3;trade2 a2b52a93951b
 
 ## 底子
 
@@ -39,7 +39,7 @@
 | Runeforged Vaal Crest Shield | 符鍛瓦爾紋章盾 | 75 | dexterity 0 intelligence 59 level 75 strength 59 | armour 126-126 block 25 energy_shield 35-35 movement_speed -150 | — | CrestShield#1 |
 | Runeforged Wayward Crest Shield | 符鍛剛愎紋章盾 | 45 | dexterity 0 intelligence 36 level 45 strength 36 | armour 80-80 block 25 energy_shield 23-23 movement_speed -150 | — | CrestShield#1 |
 | Runemastered Blazon Crest Shield | 符煉家徽紋章盾 | 40 | dexterity 0 intelligence 32 level 40 strength 32 | armour 43-43 block 25 energy_shield 13-13 movement_speed -150 | — | CrestShield#1 |
-| Runemastered Deified Crest Shield | — | 65 | dexterity 0 intelligence 50 level 65 strength 50 | armour 56-56 energy_shield 16-16 movement_speed -150 | — | CrestShield#1 |
+| Runemastered Deified Crest Shield | 符煉神化紋章盾 | 65 | dexterity 0 intelligence 50 level 65 strength 50 | armour 56-56 energy_shield 16-16 movement_speed -150 | — | CrestShield#1 |
 | Runemastered Emblem Crest Shield | 符煉徽印紋章盾 | 38 | dexterity 0 intelligence 31 level 38 strength 31 | armour 48-48 block 25 energy_shield 14-14 movement_speed -150 | — | CrestShield#1 |
 | Runemastered Intricate Crest Shield | 符煉錯綜紋章盾 | 65 | dexterity 0 intelligence 50 level 65 strength 50 | armour 78-78 block 25 energy_shield 22-22 movement_speed -150 | — | CrestShield#1 |
 | Runemastered Jingling Crest Shield | 符煉響聲紋章盾 | 38 | dexterity 0 intelligence 31 level 38 strength 31 | armour 41-41 block 25 energy_shield 12-12 movement_speed -150 | — | CrestShield#1 |

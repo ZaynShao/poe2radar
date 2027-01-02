@@ -382,7 +382,7 @@
   "description": null,
   "directions": null,
   "stack": null,
-  "zh": null
+  "zh": "蝙蝠魔偶"
  },
  "Bear Idol": {
   "class": "SoulCore",
@@ -424,7 +424,7 @@
   "description": "Removes a random modifier and augments a Rare Martial Weapon with a\nnew guaranteed modifier",
   "directions": "Right click this item then left click a Rare item to apply it.",
   "stack": 10,
-  "zh": null
+  "zh": "血縛精髓"
  },
  "Bloodvial of Eldra": {
   "class": "StackableCurrency",
@@ -942,7 +942,7 @@
   "description": "Removes a random modifier and augments a Rare Caster Weapon with a\nnew guaranteed modifier",
   "directions": "Right click this item then left click a Rare item to apply it.",
   "stack": 10,
-  "zh": null
+  "zh": "桑古爾精髓 "
  },
  "Estazunti's Soul Core of Convalescence": {
   "class": "SoulCore",
@@ -2252,6 +2252,13 @@
   "directions": "",
   "stack": 10,
   "zh": "低階肉體符文"
+ },
+ "Lesser Charging Rune": {
+  "class": "SoulCore",
+  "description": "",
+  "directions": "",
+  "stack": 10,
+  "zh": null
  },
  "Lesser Desert Rune": {
   "class": "SoulCore",
@@ -3672,21 +3679,21 @@
   "description": "Apply an Upgrading Forgemark to a modifier of your choice on an Amulet or Ring, allowing you to upgrade the tier of the modifier at the Reforging Bench",
   "directions": "Right click this item then left click an amulet or ring to apply it.",
   "stack": 20,
-  "zh": "腥紅銀錠"
+  "zh": "腥紅潤油"
  },
  "Sanguar Resin": {
   "class": "StackableCurrency",
   "description": "Apply an Upgrading Forgemark to a modifier of your choice on a Weapon or Quiver, allowing you to upgrade the tier of the modifier at the Reforging Bench",
   "directions": "Right click this item then left click a weapon or quiver to apply it.",
   "stack": 1,
-  "zh": "腥紅銅錠"
+  "zh": "腥紅樹脂"
  },
  "Sanguar Thread": {
   "class": "StackableCurrency",
   "description": "Apply an Upgrading Forgemark to a modifier of your choice on an Armour or Belt, allowing you to upgrade the tier of the modifier at the Reforging Bench",
   "directions": "Right click this item then left click an armour or belt to apply it.",
   "stack": 20,
-  "zh": "腥紅皮革"
+  "zh": "腥紅絲綢"
  },
  "Sanguine Iron": {
   "class": "StackableCurrency",
